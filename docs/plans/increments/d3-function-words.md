@@ -1,6 +1,6 @@
 # D3 Function-word inventory
 
-Status: in review
+Status: done (PR #23)
 
 Depends on: D2
 
