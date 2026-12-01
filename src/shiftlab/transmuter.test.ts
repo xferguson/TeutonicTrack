@@ -197,6 +197,24 @@ describe('buildTransmuter', () => {
     expect(buildTransmuter([bad, rule('bad2', 'k', 'g', ['de'], [ex('de', 'sky', 'Himmel')])], ['de'], seeded(1))).toBeNull();
   });
 
+  it('does not take a pair from a rule that lists it in a language it does not cover, even if another rule explains it', () => {
+    const odd = rule('odd', 't', 'z', ['de'], [ex('nl', 'ten', 'zehn')]);
+    const nlTz = rule('nltz', 't', 'z', ['nl'], [ex('nl', 'two', 'zwei')]);
+    for (const seed of SEEDS) {
+      const p = buildTransmuter([odd, nlTz, PPF], ['nl'], seeded(seed))!;
+      expect(p.word).toBe('two');
+    }
+  });
+
+  it('does not take a pair from a rule whose own patterns do not explain it, even if another rule does', () => {
+    const stray = rule('stray', 't', 'z', ['de'], [ex('de', 'pan', 'Pfanne')]);
+    const ppf = rule('ppf2', 'p', 'pf', ['de'], [ex('de', 'pound', 'Pfund')]);
+    for (const seed of SEEDS) {
+      const p = buildTransmuter([stray, ppf], ['de'], seeded(seed))!;
+      expect(p.word).toBe('pound');
+    }
+  });
+
   it('branches into every active language that has the word, at most three, one per language', () => {
     let sawThree = false;
     for (const seed of SEEDS) {
