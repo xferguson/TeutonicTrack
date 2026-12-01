@@ -27,13 +27,15 @@
     "id": "what",
     "tier": "function",
     "gloss": "what?",
-    "forms": { "en": "what", "de": "was", "nl": "wat", "af": "wat", "sv": "vad", "nb": "hva", "da": "hvad", "is": "hvað" }
+    "forms": { "en": "what", "de": "was", "nl": "wat", "af": "wat", "sv": "vad", "nb": "hva", "da": "hvad", "is": "hvað" },
+    "rules": { "de": ["t-ss"], "nb": ["wh-hv"], "da": ["wh-hv", "t-d"], "is": ["wh-hv"] }
   },
   {
     "id": "who",
     "tier": "function",
     "gloss": "who?",
-    "forms": { "en": "who", "de": "wer", "nl": "wie", "af": "wie", "sv": "vem", "nb": "hvem", "da": "hvem", "is": "hver" }
+    "forms": { "en": "who", "de": "wer", "nl": "wie", "af": "wie", "sv": "vem", "nb": "hvem", "da": "hvem", "is": "hver" },
+    "rules": { "nb": ["wh-hv"], "da": ["wh-hv"], "is": ["wh-hv"] }
   },
   {
     "id": "not",
@@ -51,7 +53,8 @@
     "id": "with",
     "tier": "function",
     "gloss": "with",
-    "forms": { "en": "with", "de": "mit", "nl": "met", "af": "met", "sv": "med", "nb": "med", "da": "med", "is": "með" }
+    "forms": { "en": "with", "de": "mit", "nl": "met", "af": "met", "sv": "med", "nb": "med", "da": "med", "is": "með" },
+    "rules": { "sv": ["th-d"], "nb": ["th-d"], "da": ["th-d"], "is": ["th-eth"] }
   },
   {
     "id": "be",
@@ -63,31 +66,36 @@
     "id": "house",
     "tier": "core",
     "gloss": "house",
-    "forms": { "en": "house", "de": "Haus", "nl": "huis", "af": "huis", "sv": "hus", "nb": "hus", "da": "hus", "is": "hús" }
+    "forms": { "en": "house", "de": "Haus", "nl": "huis", "af": "huis", "sv": "hus", "nb": "hus", "da": "hus", "is": "hús" },
+    "rules": { "de": ["ou-au"], "nl": ["ou-ui"], "af": ["ou-ui"], "sv": ["ou-u"], "nb": ["ou-u"], "da": ["ou-u"], "is": ["ou-u-acute"] }
   },
   {
     "id": "water",
     "tier": "core",
     "gloss": "water",
-    "forms": { "en": "water", "de": "Wasser", "nl": "water", "af": "water", "sv": "vatten", "nb": "vann", "da": "vand", "is": "vatn" }
+    "forms": { "en": "water", "de": "Wasser", "nl": "water", "af": "water", "sv": "vatten", "nb": "vann", "da": "vand", "is": "vatn" },
+    "rules": { "de": ["t-ss"] }
   },
   {
     "id": "three",
     "tier": "core",
     "gloss": "three (3)",
-    "forms": { "en": "three", "de": "drei", "nl": "drie", "af": "drie", "sv": "tre", "nb": "tre", "da": "tre", "is": "þrír" }
+    "forms": { "en": "three", "de": "drei", "nl": "drie", "af": "drie", "sv": "tre", "nb": "tre", "da": "tre", "is": "þrír" },
+    "rules": { "de": ["th-d"], "nl": ["th-d", "ee-ie"], "af": ["th-d", "ee-ie"], "sv": ["th-t"], "nb": ["th-t"], "da": ["th-t"], "is": ["th-thorn"] }
   },
   {
     "id": "book",
     "tier": "core",
     "gloss": "book",
-    "forms": { "en": "book", "de": "Buch", "nl": "boek", "af": "boek", "sv": "bok", "nb": "bok", "da": "bog", "is": "bók" }
+    "forms": { "en": "book", "de": "Buch", "nl": "boek", "af": "boek", "sv": "bok", "nb": "bok", "da": "bog", "is": "bók" },
+    "rules": { "de": ["k-ch", "oo-u"], "nl": ["oo-oe"], "af": ["oo-oe"], "sv": ["oo-o"], "nb": ["oo-o"], "da": ["oo-o", "k-g"], "is": ["oo-o-acute"] }
   },
   {
     "id": "day",
     "tier": "core",
     "gloss": "day",
-    "forms": { "en": "day", "de": "Tag", "nl": "dag", "af": "dag", "sv": "dag", "nb": "dag", "da": "dag", "is": "dagur" }
+    "forms": { "en": "day", "de": "Tag", "nl": "dag", "af": "dag", "sv": "dag", "nb": "dag", "da": "dag", "is": "dagur" },
+    "rules": { "de": ["d-t", "ay-ag"], "nl": ["ay-ag"], "af": ["ay-ag"], "sv": ["ay-ag"], "nb": ["ay-ag"], "da": ["ay-ag"], "is": ["ay-ag"] }
   },
   {
     "id": "hand",
@@ -99,19 +107,22 @@
     "id": "mother",
     "tier": "core",
     "gloss": "mother",
-    "forms": { "en": "mother", "de": "Mutter", "nl": "moeder", "af": "moeder", "sv": "mor", "nb": "mor", "da": "mor", "is": "móðir" }
+    "forms": { "en": "mother", "de": "Mutter", "nl": "moeder", "af": "moeder", "sv": "mor", "nb": "mor", "da": "mor", "is": "móðir" },
+    "rules": { "nl": ["th-d"], "af": ["th-d"], "is": ["th-eth"] }
   },
   {
     "id": "father",
     "tier": "core",
     "gloss": "father",
-    "forms": { "en": "father", "de": "Vater", "nl": "vader", "af": "vader", "sv": "far", "nb": "far", "da": "far", "is": "faðir" }
+    "forms": { "en": "father", "de": "Vater", "nl": "vader", "af": "vader", "sv": "far", "nb": "far", "da": "far", "is": "faðir" },
+    "rules": { "nl": ["th-d", "f-v"], "af": ["th-d", "f-v"], "is": ["th-eth"] }
   },
   {
     "id": "ship",
     "tier": "core",
     "gloss": "ship",
-    "forms": { "en": "ship", "de": "Schiff", "nl": "schip", "af": "skip", "sv": "skepp", "nb": "skip", "da": "skib", "is": "skip" }
+    "forms": { "en": "ship", "de": "Schiff", "nl": "schip", "af": "skip", "sv": "skepp", "nb": "skip", "da": "skib", "is": "skip" },
+    "rules": { "de": ["p-f", "sh-sch"], "nl": ["sh-sch"], "af": ["sh-sk"], "sv": ["sh-sk"], "nb": ["sh-sk"], "da": ["sh-sk", "p-b"], "is": ["sh-sk"] }
   },
   {
     "id": "come",
@@ -123,13 +134,15 @@
     "id": "drink",
     "tier": "core",
     "gloss": "to drink",
-    "forms": { "en": "drink", "de": "trinken", "nl": "drinken", "af": "drink", "sv": "dricka", "nb": "drikke", "da": "drikke", "is": "drekka" }
+    "forms": { "en": "drink", "de": "trinken", "nl": "drinken", "af": "drink", "sv": "dricka", "nb": "drikke", "da": "drikke", "is": "drekka" },
+    "rules": { "de": ["d-t"], "sv": ["nk-kk"], "nb": ["nk-kk"], "da": ["nk-kk"], "is": ["nk-kk"] }
   },
   {
     "id": "give",
     "tier": "core",
     "gloss": "to give",
-    "forms": { "en": "give", "de": "geben", "nl": "geven", "af": "gee", "sv": "ge", "nb": "gi", "da": "give", "is": "gefa" }
+    "forms": { "en": "give", "de": "geben", "nl": "geven", "af": "gee", "sv": "ge", "nb": "gi", "da": "give", "is": "gefa" },
+    "rules": { "de": ["v-b"] }
   },
   {
     "id": "green",
@@ -141,6 +154,7 @@
     "id": "sun",
     "tier": "core",
     "gloss": "sun",
-    "forms": { "en": "sun", "de": "Sonne", "nl": "zon", "af": "son", "sv": "sol", "nb": "sol", "da": "sol", "is": "sól" }
+    "forms": { "en": "sun", "de": "Sonne", "nl": "zon", "af": "son", "sv": "sol", "nb": "sol", "da": "sol", "is": "sól" },
+    "rules": { "nl": ["s-z"] }
   }
 ]

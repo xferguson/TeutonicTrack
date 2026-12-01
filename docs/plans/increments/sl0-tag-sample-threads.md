@@ -1,6 +1,6 @@
 # SL0 Tag the sample threads
 
-Status: in progress
+Status: done (PR #33)
 
 Depends on: none
 

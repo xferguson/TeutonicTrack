@@ -1,8 +1,9 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import type { Thread } from '../../src/contracts/content';
 import { formatThreads, tagSample } from './tag-sample.mjs';
 
-const water = { id: 'water', tier: 'core', gloss: 'water', forms: { en: 'water', de: 'Wasser', nl: 'water' } };
+const water: Thread = { id: 'water', tier: 'core', gloss: 'water', forms: { en: 'water', de: 'Wasser', nl: 'water' } };
 const sampleFile = new URL('../../data/sample/threads.json', import.meta.url);
 
 describe('tagSample', () => {
@@ -12,7 +13,7 @@ describe('tagSample', () => {
   });
 
   it('leaves out `rules` when nothing fires, and never adds `why`', () => {
-    const plain = { id: 'x', tier: 'core', gloss: 'x', forms: { en: 'x' } };
+    const plain: Thread = { id: 'x', tier: 'core', gloss: 'x', forms: { en: 'x' } };
     const [t] = tagSample([plain]);
     expect('rules' in t).toBe(false);
     expect('why' in t).toBe(false);
