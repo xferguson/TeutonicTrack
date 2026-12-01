@@ -37,7 +37,7 @@ Status: in review
 
 ### I3 Sample content (about 20 threads, all 8 languages)
 
-Status: planned
+Status: in review
 
 ### I4 Manuscript theme
 
