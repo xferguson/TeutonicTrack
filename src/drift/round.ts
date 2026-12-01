@@ -1,5 +1,6 @@
 import type { LangCode } from '../contracts/content';
 import type { DriftPair } from '../contracts/drift';
+import { shuffle, type Random } from '../lib/random';
 
 /** How often a pair was answered, and how often rightly. */
 export interface PairProgress {
@@ -7,18 +8,6 @@ export interface PairProgress {
   correct: number;
 }
 export type DriftProgress = Readonly<Record<string, PairProgress>>;
-/** Returns a number in [0, 1), like Math.random; injected so order is testable. */
-export type Random = () => number;
-
-export function shuffle<T>(items: readonly T[], random: Random): T[] {
-  const out = [...items];
-  for (let i = out.length - 1; i > 0; i--) {
-    const j = Math.floor(random() * (i + 1));
-    [out[i], out[j]] = [out[j], out[i]];
-  }
-  return out;
-}
-
 /** 0 = never answered, 1 = answered wrongly at least once, 2 = only ever right. */
 export function tier(progress: DriftProgress, id: string): number {
   const p = Object.hasOwn(progress, id) ? progress[id] : undefined;

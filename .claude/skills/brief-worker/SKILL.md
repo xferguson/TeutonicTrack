@@ -8,9 +8,13 @@ description: Brief a subagent worker to build one increment (e.g. /brief-worker 
 Argument: the brief file stem, e.g. `i8-cards-storage`.
 
 1. Check it is ready: its `Status:` is `planned` and every `Depends on:` increment is `done` (grep the `Status:` lines in `docs/plans/increments/`).
-2. Spawn one `general-purpose` agent with `isolation: "worktree"` and `run_in_background: true`.
+2. Check the brief answers three questions (the second-games retro found them missing); if not, add the answers to the brief before spawning:
+   - What events does it emit, and who listens?
+   - Where does its data come from when the content source changes?
+   - What does it show before async data has loaded?
+3. Spawn one `general-purpose` agent with `isolation: "worktree"` and `run_in_background: true`.
    Never run more than two workers at once.
-3. Use this prompt, filling in `<stem>`, `<branch>` (from the brief) and the hotspot warning (name any other running worker that edits the same shared file):
+4. Use this prompt, filling in `<stem>`, `<branch>` (from the brief) and the hotspot warning (name any other running worker that edits the same shared file):
 
 > You are a worker on TeutonicTrack (repo xferguson/TeutonicTrack). Increment: `<stem>`.
 > Read `AGENTS.md` and `docs/plans/increments/<stem>.md` first. The brief is your spec; touch only the files it lists, plus new test files.
@@ -23,4 +27,4 @@ Argument: the brief file stem, e.g. `i8-cards-storage`.
 > Commit trailers: `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>` and the `Claude-Session:` line. PR body ends with the Claude Code attribution lines.
 > Final report under 200 words: PR number, what was built, test counts, deviations, risks, and any friction or bugs (for the issue log).
 
-4. When the worker reports, run `/review-gate`.
+5. When the worker reports, run `/review-gate`.

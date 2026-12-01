@@ -1,4 +1,3 @@
-import { signal } from '@preact/signals';
 import { useEffect, useState } from 'preact/hooks';
 import './forecast.css';
 import { events } from '../app/events';
@@ -8,7 +7,7 @@ import type { PlacementEvent } from '../contracts/round';
 import { language } from '../lang/languages';
 import { ruleCatalogue } from '../loom/roundEndRules';
 import type { ModeProps } from '../screens/ShiftLabScreen';
-import { cards as storedCards, loadCards } from '../srs/cardStore';
+import { cards as storedCards, whenCardsLoaded } from '../srs/cardStore';
 import {
   answer,
   highlight,
@@ -22,9 +21,6 @@ import {
   type Outcome,
   type PickInput,
 } from './forecast';
-
-/** The threads of the active content source; set once at startup by the composition root, null until loaded. */
-export const forecastThreads = signal<readonly Thread[] | null>(null);
 
 // The catalogue is validated at load (parseCatalogue); Forecast reads the parts it needs.
 const RULES = ruleCatalogue.rules as unknown as ForecastRule[];
@@ -42,12 +38,12 @@ const emitPlacement = (event: PlacementEvent) => events.emit('placement', event)
 
 /** The Forecast mode as the lab opens it: supplies the app's threads and cards. */
 export function ForecastMode(props: ModeProps) {
-  const threads = forecastThreads.value;
+  const { threads } = props;
   const [seen, setSeen] = useState<ReadonlyMap<string, CardRecord> | null>(null);
   const [failure, setFailure] = useState<string | null>(null);
   // "Never seen" is judged only after the stored cards have loaded.
   useEffect(() => {
-    loadSeen(loadCards, () => storedCards.peek()).then(setSeen, (err: unknown) => {
+    loadSeen(whenCardsLoaded, () => storedCards.peek()).then(setSeen, (err: unknown) => {
       console.error('Could not load your words', err);
       setFailure('Your words could not be loaded, so Forecast cannot tell which are new.');
     });

@@ -2,7 +2,6 @@ import '../drift/drift.css';
 import type { ComponentChild } from 'preact';
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import driftJson from '../../data/drift/drift.json';
-import { createWebSpeaker } from '../audio/webSpeaker';
 import { useVoiceAvailability } from '../audio/useVoiceAvailability';
 import type { LangCode } from '../contracts/content';
 import type { DriftData, DriftPair } from '../contracts/drift';
@@ -35,9 +34,6 @@ const MODES: DriftMode[] = [
   { id: 'meaning', label: 'What does it mean?', Component: MeaningRound },
   { id: 'odd', label: 'Odd one out', Component: OddOneOutMode, lockedReason: oddUnlockReason },
 ];
-
-let sharedSpeaker: Speaker | undefined;
-const defaultSpeaker = () => (sharedSpeaker ??= createWebSpeaker());
 
 function langNames(codes: readonly LangCode[]): string {
   return codes.map((c) => language(c).name).join(', ');
@@ -154,7 +150,7 @@ function Round({ pair, speaker, onNext }: { pair: DriftPair; speaker: Speaker; o
 interface Props {
   /** Defaults to the bundled data/drift/drift.json (validated); tests can pass their own. */
   data?: unknown;
-  speaker?: Speaker;
+  speaker: Speaker;
 }
 
 export function DriftScreen({ data: raw = driftJson, speaker }: Props) {
@@ -192,7 +188,7 @@ export function DriftScreen({ data: raw = driftJson, speaker }: Props) {
       })}
       {parsed.data &&
         (loaded.value && settingsLoaded.value ? (
-          <mode.Component key={mode.id} data={parsed.data} active={activeLangs.value} speaker={speaker ?? defaultSpeaker()} />
+          <mode.Component key={mode.id} data={parsed.data} active={activeLangs.value} speaker={speaker} />
         ) : (
           <p class="muted">Loading…</p>
         ))}

@@ -1,8 +1,10 @@
 import type { CardRecord } from '../contracts/cards';
 import type { LangCode, Thread } from '../contracts/content';
 import type { PlacementEvent } from '../contracts/round';
+import { shuffle, type Random } from '../lib/random';
+import { HINT_AFTER_MISSES } from '../loom/hints';
 import { cardId } from '../srs/scheduler';
-import type { Random, RuleExample } from './detective';
+import type { RuleExample } from './detective';
 
 /** The part of a catalogue rule Forecast reads. */
 export interface ForecastRule {
@@ -45,16 +47,6 @@ const CHOICES = 4;
 /** Near-misses from a rule's counter-examples, so the rest of the choices stay ordinary words. */
 const MAX_NEAR_MISSES = 2;
 
-/** A shuffled copy (Fisher-Yates). */
-function shuffled<T>(items: readonly T[], random: Random): T[] {
-  const out = [...items];
-  for (let i = out.length - 1; i > 0; i--) {
-    const j = Math.min(i, Math.floor(random() * (i + 1)));
-    [out[i], out[j]] = [out[j], out[i]];
-  }
-  return out;
-}
-
 /** The languages a word can be offered in: switched on, has a form, and no card yet ("never seen"). */
 export function unseenLangs(
   thread: Thread,
@@ -96,7 +88,7 @@ export function buildItem(
   const distractors: string[] = [];
   const take = (pool: readonly string[], limit: number) => {
     let taken = 0;
-    for (const form of shuffled(pool, random)) {
+    for (const form of shuffle(pool, random)) {
       const key = form.toLowerCase();
       if (taken === limit || distractors.length === CHOICES - 1 || seen.has(key)) continue;
       seen.add(key);
@@ -107,7 +99,7 @@ export function buildItem(
   take(near, MAX_NEAR_MISSES);
   take(others, CHOICES);
   if (distractors.length < CHOICES - 1) return null;
-  return { lang, answer: answerForm, choices: shuffled([answerForm, ...distractors], random), rules: shown };
+  return { lang, answer: answerForm, choices: shuffle([answerForm, ...distractors], random), rules: shown };
 }
 
 /**
@@ -115,11 +107,11 @@ export function buildItem(
  * Null when there is no such word.
  */
 export function pickRound({ threads, cards, active, rule, rules }: PickInput, random: Random): ForecastRound | null {
-  for (const thread of shuffled(threads, random)) {
+  for (const thread of shuffle(threads, random)) {
     const unseen = unseenLangs(thread, cards, active);
     const showing = unseen.filter((l) => showsRule(thread, l, rule));
     if (showing.length === 0) continue;
-    const order = [...shuffled(showing, random), ...shuffled(unseen.filter((l) => !showing.includes(l)), random)];
+    const order = [...shuffle(showing, random), ...shuffle(unseen.filter((l) => !showing.includes(l)), random)];
     const items: ForecastItem[] = [];
     for (const lang of order) {
       if (items.length === MAX_LANGS) break;
@@ -220,7 +212,7 @@ export function answer(
     threadId: round.thread.id,
     lang,
     result: correct ? 'correct' : 'wrong',
-    priorMisses: current.wrong.length + (state.hintUsed ? 1 : 0),
+    priorMisses: current.wrong.length + (state.hintUsed ? HINT_AFTER_MISSES : 0),
   };
   const next: ItemState = correct
     ? { wrong: current.wrong, outcome: current.wrong.length > 0 ? 'miss' : state.hintUsed ? 'hint' : 'first' }

@@ -1,6 +1,7 @@
-import { describe, expect, it } from 'vitest';
+import { beforeEach, describe, expect, it } from 'vitest';
 import type { CardRecord } from '../../contracts/cards';
 import type { Thread } from '../../contracts/content';
+import { cardsLoaded } from '../../srs/cardStore';
 import { newCard } from '../../srs/scheduler';
 import { isStrong, planFray, STRONG_STABILITY } from './plan';
 
@@ -34,8 +35,19 @@ describe('isStrong', () => {
   });
 });
 
+beforeEach(() => {
+  cardsLoaded.value = true;
+});
+
 describe('planFray', () => {
   const rng = () => 0.5;
+
+  it('does not fray until the cards have loaded, then frays a strong card in the first round', () => {
+    cardsLoaded.value = false;
+    expect(planFray(thread, ['en', 'de'], deck(strong('de')), rng)).toBeNull();
+    cardsLoaded.value = true;
+    expect(planFray(thread, ['en', 'de'], deck(strong('de')), rng)).not.toBeNull();
+  });
 
   it('never frays a thread the learner has not met', () => {
     expect(planFray(thread, ['en', 'de', 'nl'], new Map(), rng)).toBeNull();

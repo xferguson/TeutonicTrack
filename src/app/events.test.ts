@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest';
-import { createEventBus } from './events';
+import { createEventBus, events } from './events';
 
 type E = { a: number; b: string };
 
@@ -21,6 +21,16 @@ describe('event bus', () => {
     bus.on('b', fn);
     bus.emit('a', 1);
     expect(fn).not.toHaveBeenCalled();
+  });
+
+  it('exposes gameRoundComplete separately from roundComplete', () => {
+    const round = vi.fn();
+    const game = vi.fn();
+    const off = [events.on('roundComplete', round), events.on('gameRoundComplete', game)];
+    events.emit('gameRoundComplete', { game: 'forecast', id: 'x', correct: false });
+    off.forEach((f) => f());
+    expect(game).toHaveBeenCalledWith({ game: 'forecast', id: 'x', correct: false });
+    expect(round).not.toHaveBeenCalled();
   });
 
   it('keeps delivering when a listener throws, and reports it', () => {

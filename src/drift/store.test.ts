@@ -56,6 +56,32 @@ describe('drift store', () => {
     expect(seen).toEqual([]);
   });
 
+  it('emits gameRoundComplete for each answer', async () => {
+    const seen: unknown[] = [];
+    const unsub = events.on('gameRoundComplete', (e) => seen.push(e));
+    await loadDrift();
+    answerPair('deer-tier', false);
+    answerPair('town-zaun', true);
+    unsub();
+    expect(seen).toEqual([
+      { game: 'drift', id: 'deer-tier', correct: false },
+      { game: 'drift', id: 'town-zaun', correct: true },
+    ]);
+  });
+
+  it('emits gameRoundComplete for each answer', async () => {
+    const seen: unknown[] = [];
+    const unsub = events.on('gameRoundComplete', (e) => seen.push(e));
+    await loadDrift();
+    answerPair('deer-tier', false);
+    answerPair('town-zaun', true);
+    unsub();
+    expect(seen).toEqual([
+      { game: 'drift', id: 'deer-tier', correct: false },
+      { game: 'drift', id: 'town-zaun', correct: true },
+    ]);
+  });
+
   it('a slow load never overwrites newer answers', async () => {
     await (await getDB()).put('drift', { a: { seen: 3, correct: 3 }, b: { seen: 1, correct: 0 } }, 'pairs');
     const loading = loadDrift();

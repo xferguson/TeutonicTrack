@@ -1,28 +1,10 @@
 import { expect, test, type Page } from '@playwright/test';
 import { currentThread, solveRound } from './loom';
+import { readStore } from './support/idb';
 
 const node = (page: Page, title: string) => page.getByRole('button', { name: new RegExp(`^${title},`) });
 
-/** Read a journey record straight from IndexedDB, so a test can wait for a save before reloading. */
-function storedJourney(page: Page, key: string): Promise<unknown> {
-  return page.evaluate(
-    (key) =>
-      new Promise((resolve, reject) => {
-        const open = indexedDB.open('teutonictrack');
-        open.onerror = () => reject(open.error);
-        open.onsuccess = () => {
-          const db = open.result;
-          const req = db.transaction('journey').objectStore('journey').get(key);
-          req.onsuccess = () => {
-            resolve(req.result);
-            db.close();
-          };
-          req.onerror = () => reject(req.error);
-        };
-      }),
-    key,
-  );
-}
+const storedJourney = (page: Page, key: string) => readStore(page, 'journey', key);
 
 /** Weave `count` rounds on the Loom, one after another. */
 async function weave(page: Page, count: number) {
@@ -65,6 +47,25 @@ test('finishing a node unlocks its neighbours, and the learner picks the route',
   await expect(page).toHaveURL(/#\/loom$/);
   const next = await currentThread(page);
   expect(['water', 'sun', 'day', 'green', 'ship']).toContain(next.id);
+});
+
+test('the Loom plays only the chosen node, says so, and can go back to all threads', async ({ page }) => {
+  const sunAndSea = ['water', 'sun', 'day', 'green', 'ship'];
+  await page.goto('#/journey');
+  await node(page, 'Little words').click();
+  await weave(page, 10);
+  await page.getByRole('link', { name: 'Journey' }).click();
+  await node(page, 'Sun and sea').click();
+
+  await expect(page.getByText('Playing: Sun and sea')).toBeVisible();
+  for (let i = 0; i < 7; i++) {
+    expect(sunAndSea).toContain((await currentThread(page)).id);
+    await solveRound(page);
+    await page.getByRole('button', { name: 'Next ▸' }).click();
+  }
+
+  await page.getByRole('button', { name: 'All threads' }).click();
+  await expect(page.getByText(/^Playing:/)).toHaveCount(0);
 });
 
 test('progress and the chosen node survive a reload', async ({ page }) => {

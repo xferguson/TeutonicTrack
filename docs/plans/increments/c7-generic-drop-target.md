@@ -1,6 +1,6 @@
 # C7 A generic drop target (remove the Fray cast)
 
-Status: planned
+Status: in review
 
 Depends on: none
 

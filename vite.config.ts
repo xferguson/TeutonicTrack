@@ -1,6 +1,7 @@
 /// <reference types="vitest/config" />
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
+import { pigmentsPlugin } from './src/theme/pigmentTokens';
 
 // GitHub Pages serves project sites from /<repo>/. Override with BASE_PATH if needed
 // (e.g. BASE_PATH=/ for a custom domain).
@@ -9,6 +10,7 @@ const base = process.env.BASE_PATH ?? '/TeutonicTrack/';
 export default defineConfig({
   base,
   plugins: [
+    pigmentsPlugin(),
     VitePWA({
       registerType: 'prompt',
       includeAssets: ['favicon.svg', 'apple-touch-icon.png'],

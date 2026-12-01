@@ -4,6 +4,7 @@ import { closeDB, DB_NAME, getDB } from '../storage';
 import {
   chooseNode,
   chosen,
+  clearChosen,
   completed,
   journeyError,
   journeyLoaded,
@@ -25,6 +26,15 @@ afterEach(async () => {
 
 const finish = (threadId: string) => events.emit('roundComplete', { threadId, misses: 0 });
 const stored = async (key: string) => (await getDB()).get('journey', key);
+
+describe('journey and game events', () => {
+  it('ignores gameRoundComplete, so game ids never become completed threads', async () => {
+    const stop = startJourney();
+    events.emit('gameRoundComplete', { game: 'drift', id: 'deer-tier', correct: true });
+    expect(completed.value.size).toBe(0);
+    stop();
+  });
+});
 
 describe('journey store', () => {
   it('records finished threads from roundComplete events and persists them', async () => {
@@ -69,6 +79,16 @@ describe('journey store', () => {
     await loadJourney();
     expect(chosen.value).toBe('new-node');
     await vi.waitFor(async () => expect(await stored('chosen')).toBe('new-node'));
+  });
+
+  it('clearChosen forgets the node, in memory and in storage', async () => {
+    chooseNode('sun-and-sea');
+    await vi.waitFor(async () => expect(await stored('chosen')).toBe('sun-and-sea'));
+    clearChosen();
+    expect(chosen.value).toBeNull();
+    await vi.waitFor(async () => expect(await stored('chosen')).toBeUndefined());
+    await loadJourney();
+    expect(chosen.value).toBeNull();
   });
 
   it('ignores malformed stored data, with a warning, and still loads', async () => {

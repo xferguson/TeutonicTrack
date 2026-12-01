@@ -1,7 +1,8 @@
 import type { LangCode } from '../contracts/content';
 import type { OddItem, OddSet } from '../contracts/drift';
 import { language } from '../lang/languages';
-import { shuffle, tier, type DriftProgress, type Random } from './round';
+import { shuffle, type Random } from '../lib/random';
+import { tier, type DriftProgress } from './round';
 
 /** How many drift pairs must have been answered correctly before odd one out is offered. */
 export const ODD_GATE = 5;

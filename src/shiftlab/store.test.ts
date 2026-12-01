@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { createEventBus, type AppEvents } from '../app/events';
+import { createEventBus, events, type AppEvents } from '../app/events';
 import type { LangCode, Thread } from '../contracts/content';
 import { closeDB, DB_NAME, getDB } from '../storage';
 import { UNLOCK_THRESHOLD } from './exposure';
@@ -176,6 +176,26 @@ describe('unlocking', () => {
 });
 
 describe('learning', () => {
+  it('emits gameRoundComplete for a solved detective rule, and not for an unknown rule', () => {
+    const seen: unknown[] = [];
+    const unsub = events.on('gameRoundComplete', (e) => seen.push(e));
+    vi.spyOn(console, 'warn').mockImplementation(() => {});
+    ruleProgress.markLearned('t-z');
+    ruleProgress.markLearned('no-such-rule');
+    unsub();
+    expect(seen).toEqual([{ game: 'detective', id: 't-z', correct: true }]);
+  });
+
+  it('emits gameRoundComplete for a solved detective rule, and not for an unknown rule', () => {
+    const seen: unknown[] = [];
+    const unsub = events.on('gameRoundComplete', (e) => seen.push(e));
+    vi.spyOn(console, 'warn').mockImplementation(() => {});
+    ruleProgress.markLearned('t-z');
+    ruleProgress.markLearned('no-such-rule');
+    unsub();
+    expect(seen).toEqual([{ game: 'detective', id: 't-z', correct: true }]);
+  });
+
   it('marks a rule learned and persists it', async () => {
     const { stop, done } = setup();
     await done();
