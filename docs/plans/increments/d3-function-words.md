@@ -1,6 +1,6 @@
 # D3 Function-word inventory
 
-Status: in progress
+Status: in review
 
 Depends on: D2
 
