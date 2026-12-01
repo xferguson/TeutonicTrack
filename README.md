@@ -42,4 +42,5 @@ The site is served from `/TeutonicTrack/`; set `BASE_PATH=/` when building for a
 
 Pull requests auto-merge when CI passes, unless labelled `needs-approval` or still a draft.
 Docs- and comment-only changes run a minimal CI.
-See [`AGENTS.md`](AGENTS.md) for contribution rules (TDD, conflict-friendly docs, merging).
+See [`AGENTS.md`](AGENTS.md) for contribution rules (TDD, engineering standards, process, merging).
+Product, design and technical plans live in [`docs/plans/`](docs/plans/); decisions in [`docs/adr/`](docs/adr/).
