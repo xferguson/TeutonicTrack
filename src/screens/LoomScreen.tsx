@@ -13,6 +13,7 @@ import type { FrayPlan } from '../loom/fray/round';
 import { hintFor, showHint } from '../loom/hints';
 import { startIndex } from '../loom/progress';
 import { createRound, isComplete, place } from '../loom/round';
+import { RoundEnd } from '../loom/roundEndView';
 import { loomThreadId, setLoomThread, soundOn } from '../settings/store';
 import { cards, startScheduling } from '../srs/cardStore';
 import { pickNext } from '../srs/picker';
@@ -137,7 +138,17 @@ export function LoomScreen({ threads, active, speaker }: Props) {
         <svg viewBox="-50 -50 100 100" aria-hidden="true">
           <polygon class="frame" points={corners.map((p) => `${p.x},${p.y}`).join(' ')} />
           {round.corners.map((c, i) =>
-            c.placed ? <line class="thread" x1="0" y1="0" x2={corners[i].x} y2={corners[i].y} /> : null,
+            c.placed ? (
+              <line
+                class={`thread${done ? ' weave' : ''}`}
+                style={{ '--i': String(i) }}
+                pathLength="1"
+                x1="0"
+                y1="0"
+                x2={corners[i].x}
+                y2={corners[i].y}
+              />
+            ) : null,
           )}
         </svg>
         {round.corners.map((c, i) => (
@@ -175,9 +186,7 @@ export function LoomScreen({ threads, active, speaker }: Props) {
         ))}
 
       {done ? (
-        <button type="button" class="next" onClick={nextRound}>
-          Next ▸
-        </button>
+        <RoundEnd round={round} speaker={speaker} soundOn={soundOn.value} onNext={nextRound} />
       ) : (
         <div class="tray" aria-label="Words to place">
           {round.tray.map((t) => (
