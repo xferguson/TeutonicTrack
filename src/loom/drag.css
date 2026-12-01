@@ -1,0 +1,6 @@
+.tile { touch-action: none; user-select: none; -webkit-user-select: none; transition: transform 0.15s ease; }
+.tile.dragging { transition: none; position: relative; z-index: 10; box-shadow: 0 4px 12px rgb(0 0 0 / 0.3); cursor: grabbing; }
+.hint { margin: 0; max-width: 32rem; text-align: center; color: var(--muted); }
+@media (prefers-reduced-motion: reduce) {
+  .tile { transition: none; }
+}
