@@ -1,6 +1,6 @@
 # I12 Switch to pipeline data
 
-Status: planned
+Status: in progress
 
 Depends on: D4, I8, I9
 
