@@ -49,6 +49,25 @@ test('finishing a node unlocks its neighbours, and the learner picks the route',
   expect(['water', 'sun', 'day', 'green', 'ship']).toContain(next.id);
 });
 
+test('the Loom plays only the chosen node, says so, and can go back to all threads', async ({ page }) => {
+  const sunAndSea = ['water', 'sun', 'day', 'green', 'ship'];
+  await page.goto('#/journey');
+  await node(page, 'Little words').click();
+  await weave(page, 10);
+  await page.getByRole('link', { name: 'Journey' }).click();
+  await node(page, 'Sun and sea').click();
+
+  await expect(page.getByText('Playing: Sun and sea')).toBeVisible();
+  for (let i = 0; i < 7; i++) {
+    expect(sunAndSea).toContain((await currentThread(page)).id);
+    await solveRound(page);
+    await page.getByRole('button', { name: 'Next ▸' }).click();
+  }
+
+  await page.getByRole('button', { name: 'All threads' }).click();
+  await expect(page.getByText(/^Playing:/)).toHaveCount(0);
+});
+
 test('progress and the chosen node survive a reload', async ({ page }) => {
   await page.goto('#/journey');
   await node(page, 'Little words').click();

@@ -53,7 +53,12 @@ export async function loadJourney(): Promise<void> {
 /** Saves run one at a time, each writing the latest in-memory value. */
 function save(key: string, read: () => unknown) {
   queue = queue
-    .then(async () => (await getDB()).put('journey', read(), key))
+    .then(async () => {
+      const db = await getDB();
+      const value = read();
+      if (value === null) await db.delete('journey', key);
+      else await db.put('journey', value, key);
+    })
     .catch((err) => {
       console.error(`Could not save journey ${key}`, err);
       journeyError.value = 'Your journey progress could not be saved on this device.';
@@ -71,6 +76,13 @@ export function chooseNode(id: string): void {
   choiceTouched = true;
   chosen.value = id;
   save(CHOSEN_KEY, () => chosen.value);
+}
+
+/** Leave the chosen node: the Loom goes back to serving every thread. */
+export function clearChosen(): void {
+  choiceTouched = true;
+  chosen.value = null;
+  save(CHOSEN_KEY, () => null);
 }
 
 /** Subscribe to finished rounds and load stored progress. Returns an unsubscribe function. */

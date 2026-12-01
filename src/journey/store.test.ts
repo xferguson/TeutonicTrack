@@ -4,6 +4,7 @@ import { closeDB, DB_NAME, getDB } from '../storage';
 import {
   chooseNode,
   chosen,
+  clearChosen,
   completed,
   journeyError,
   journeyLoaded,
@@ -69,6 +70,16 @@ describe('journey store', () => {
     await loadJourney();
     expect(chosen.value).toBe('new-node');
     await vi.waitFor(async () => expect(await stored('chosen')).toBe('new-node'));
+  });
+
+  it('clearChosen forgets the node, in memory and in storage', async () => {
+    chooseNode('sun-and-sea');
+    await vi.waitFor(async () => expect(await stored('chosen')).toBe('sun-and-sea'));
+    clearChosen();
+    expect(chosen.value).toBeNull();
+    await vi.waitFor(async () => expect(await stored('chosen')).toBeUndefined());
+    await loadJourney();
+    expect(chosen.value).toBeNull();
   });
 
   it('ignores malformed stored data, with a warning, and still loads', async () => {
