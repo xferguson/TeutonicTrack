@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import raw from '../../data/sample/threads.json';
+import { tagThreads } from '../../scripts/data/build.mjs';
+import { loadCatalogue } from '../../scripts/data/rules/catalogue.mjs';
 import { LANGUAGES } from '../lang/languages';
 import { createRound } from '../loom/round';
 import { sampleSource } from './sampleSource';
@@ -32,10 +34,17 @@ describe('sample threads', () => {
     expect(new Set(en).size).toBe(en.length);
   });
 
-  it('carry no rule tags or why notes yet (the D4 tagger owns rules)', () => {
-    for (const t of validateThreads(raw)) {
-      expect(t.rules, t.id).toBeUndefined();
-      expect(t.why, t.id).toBeUndefined();
+  it('carry no invented why notes', () => {
+    for (const t of validateThreads(raw)) expect(t.why, t.id).toBeUndefined();
+  });
+
+  // Stronger than "no tags": the tagger owns rules, so any hand-edited or stale tag fails here.
+  it('carry exactly the rule tags the D1 tagger finds, all in the catalogue', () => {
+    const known = new Set(loadCatalogue().rules.map((r) => r.id));
+    const tagged = tagThreads(validateThreads(raw));
+    for (const [i, t] of validateThreads(raw).entries()) {
+      expect(t.rules, t.id).toEqual(tagged[i].rules);
+      for (const ids of Object.values(t.rules ?? {})) for (const id of ids) expect(known.has(id), `${t.id}: ${id}`).toBe(true);
     }
   });
 
