@@ -7,8 +7,10 @@ import { useVoiceAvailability } from '../audio/useVoiceAvailability';
 import type { LangCode } from '../contracts/content';
 import type { DriftData, DriftPair } from '../contracts/drift';
 import type { Speaker } from '../contracts/speaker';
+import { OddOneOutMode } from '../drift/OddOneOutBoard';
+import { oddUnlockReason } from '../drift/oddOneOut';
 import { validateDrift } from '../drift/schema';
-import { nextPair, shuffleChoices } from '../drift/round';
+import { nextPair, shuffleChoices, type DriftProgress } from '../drift/round';
 import { answerPair, loadDrift, loadError, loaded, progress, saveError } from '../drift/store';
 import { language } from '../lang/languages';
 import { activeLangs, settingsLoaded, soundOn } from '../settings/store';
@@ -25,9 +27,14 @@ interface DriftMode {
   id: string;
   label: string;
   Component: (props: ModeProps) => ComponentChild;
+  /** Why the mode is not offered yet, given the pair progress; null or absent when it is open. */
+  lockedReason?: (pairs: DriftProgress) => string | null;
 }
 
-const MODES: DriftMode[] = [{ id: 'meaning', label: 'What does it mean?', Component: MeaningRound }];
+const MODES: DriftMode[] = [
+  { id: 'meaning', label: 'What does it mean?', Component: MeaningRound },
+  { id: 'odd', label: 'Odd one out', Component: OddOneOutMode, lockedReason: oddUnlockReason },
+];
 
 let sharedSpeaker: Speaker | undefined;
 const defaultSpeaker = () => (sharedSpeaker ??= createWebSpeaker());
@@ -160,7 +167,10 @@ export function DriftScreen({ data: raw = driftJson, speaker }: Props) {
       return { data: null, error: String(err) };
     }
   }, [raw]);
-  const mode = MODES.find((m) => m.id === modeId) ?? MODES[0];
+  // until the stored progress is read, gated modes stay out of sight rather than flash open
+  const reasonFor = (m: DriftMode) => (loaded.value ? (m.lockedReason?.(progress.value) ?? null) : null);
+  const open = MODES.filter((m) => !m.lockedReason || (loaded.value && !reasonFor(m)));
+  const mode = open.find((m) => m.id === modeId) ?? open[0];
 
   return (
     <section class="drift" aria-label="Drift">
@@ -170,12 +180,16 @@ export function DriftScreen({ data: raw = driftJson, speaker }: Props) {
       {loadError.value && <p role="alert">Your saved Drift progress could not be read, so new answers will not be saved: {loadError.value}</p>}
       {saveError.value && <p role="alert">Could not save your Drift progress. It will be lost when you close the app.</p>}
       <div role="group" aria-label="Modes" class="drift-modes">
-        {MODES.map((m) => (
+        {open.map((m) => (
           <button type="button" key={m.id} aria-pressed={m.id === mode.id} onClick={() => setModeId(m.id)}>
             {m.label}
           </button>
         ))}
       </div>
+      {MODES.map((m) => {
+        const reason = reasonFor(m);
+        return reason && <p class="muted" key={m.id}>{reason}</p>;
+      })}
       {parsed.data &&
         (loaded.value && settingsLoaded.value ? (
           <mode.Component key={mode.id} data={parsed.data} active={activeLangs.value} speaker={speaker ?? defaultSpeaker()} />
