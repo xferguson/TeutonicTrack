@@ -17,7 +17,7 @@ Planning docs, ADRs, research tickets, engineering standards and process in `AGE
 
 ### I1 Tracer bullet
 
-Status: in review
+Status: done (PR #3)
 
 Covers:
 
@@ -33,11 +33,11 @@ Exit: playable on a phone at the live URL.
 
 ### I2 Polygon N = 2–8 and language toggles
 
-Status: in review
+Status: done (PR #5)
 
 ### I3 Sample content (about 20 threads, all 8 languages)
 
-Status: in review
+Status: done (PR #7)
 
 ### I4 Manuscript theme
 
@@ -59,7 +59,7 @@ Status: planned
 
 ### D1 Sound-rule engine
 
-Status: in review
+Status: done (PR #6)
 
 ### D2 Source fetch and cognate grouping
 
