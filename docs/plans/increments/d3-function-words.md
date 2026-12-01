@@ -1,6 +1,6 @@
 # D3 Function-word inventory
 
-Status: planned
+Status: done (PR #23)
 
 Depends on: D2
 
