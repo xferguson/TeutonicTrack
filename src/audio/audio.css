@@ -9,6 +9,7 @@
   font-size: 0.85em;
 }
 
-.voice-status.missing {
+.voice-status.missing,
+.voice-status.checking {
   opacity: 0.7;
 }

@@ -1,6 +1,6 @@
 # C9 Small UI fixes: phone nav and voice status
 
-Status: planned
+Status: done
 
 Depends on: C3
 

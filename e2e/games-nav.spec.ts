@@ -33,6 +33,16 @@ test('existing nav links keep their names', async ({ page }) => {
   }
 });
 
+test('the nav fits on one line at 360 px', async ({ page }) => {
+  await page.setViewportSize({ width: 360, height: 740 });
+  await page.goto('#/loom');
+  const nav = page.getByRole('navigation', { name: 'Main' });
+  const tops = await nav.getByRole('link').evaluateAll((els) => els.map((e) => Math.round(e.getBoundingClientRect().top)));
+  expect(new Set(tops).size).toBe(1);
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  expect(overflow).toBeLessThanOrEqual(0);
+});
+
 test('an unknown hash still goes to the Loom', async ({ page }) => {
   await page.goto('#/nope');
   await expect(page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Loom' })).toHaveAttribute(
