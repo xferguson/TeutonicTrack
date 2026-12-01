@@ -238,6 +238,15 @@ describe('pickRound', () => {
     expect(pickRound(input({ threads: [] }), seeded(1))).toBeNull();
   });
 
+  it('does not offer a word whose rule language cannot make a question, even if another language can', () => {
+    const noDe = (t: Thread): Thread => ({ ...t, forms: { en: t.forms.en, nl: t.forms.nl } });
+    const threads = [word(1, { de: ['R'] }), ...THREADS.slice(2).map(noDe)]; // only w1 has a German form; no other word shows R
+    const bare = { ...R, counterExamples: [] };
+    for (const seed of SEEDS) {
+      expect(pickRound(input({ threads, rule: bare, rules: [bare] }), seeded(seed))).toBeNull();
+    }
+  });
+
   it('skips a language that cannot make 4 choices and offers the rest', () => {
     const threads = [word(1, { de: ['R'], nl: ['R'] }), word(2), word(3)];
     const round = pickRound(input({ threads }), seeded(1));
