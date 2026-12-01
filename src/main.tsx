@@ -9,6 +9,8 @@ import { createWebSpeaker } from './audio/webSpeaker';
 import { pipelineSource } from './content/pipelineSource';
 import { sampleSource } from './content/sampleSource';
 import type { ContentSource, Thread } from './contracts/content';
+import type { JourneyGraph } from './contracts/journey';
+import { loadJourneyGraph } from './journey/journeyGraph';
 import { JourneyScreen } from './screens/JourneyScreen';
 import { LoomScreen } from './screens/LoomScreen';
 import { SettingsScreen } from './screens/SettingsScreen';
@@ -24,6 +26,7 @@ void pipelineSource; // keeps the generated data in the bundle graph, so flippin
 const speaker = createWebSpeaker();
 
 const threads = signal<Thread[] | null>(null);
+const graph = signal<JourneyGraph | null>(null);
 const loadError = signal<string | null>(null);
 const updateReady = signal(false);
 
@@ -47,8 +50,9 @@ function Screen() {
     case 'settings':
       return <SettingsScreen />;
     case 'journey':
-      if (!threads.value) return <p class="muted">Loading…</p>;
-      return <JourneyScreen threads={threads.value} />;
+      if (loadError.value) return <p role="alert">Could not load the journey map: {loadError.value}</p>;
+      if (!graph.value) return <p class="muted">Loading…</p>;
+      return <JourneyScreen graph={graph.value} />;
     case 'tapestry':
       return <TapestryScreen threads={threads.value ?? []} />;
     case 'loom':
@@ -100,7 +104,10 @@ void loadSettings().catch((err) => console.error('settings unavailable', err));
 startApp();
 // Ask once at startup so the learner's progress isn't evicted under storage pressure.
 void requestPersistentStorage().catch((err) => console.error('persistent storage request failed', err));
-content.loadThreads().then(
-  (t) => (threads.value = t),
-  (err: unknown) => (loadError.value = String(err)),
-);
+content
+  .loadThreads()
+  .then(async (t) => {
+    graph.value = await loadJourneyGraph(content, t); // whichever source is active; throws if the two disagree
+    threads.value = t;
+  })
+  .catch((err: unknown) => (loadError.value = String(err)));
