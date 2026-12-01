@@ -76,6 +76,24 @@ describe('odd one out store', () => {
     expect(seen).toEqual([]);
   });
 
+  it('emits gameRoundComplete as oddOneOut', async () => {
+    const seen: unknown[] = [];
+    const unsub = events.on('gameRoundComplete', (e) => seen.push(e));
+    await oddStore.load();
+    oddStore.answer('and-och', true);
+    unsub();
+    expect(seen).toEqual([{ game: 'oddOneOut', id: 'and-och', correct: true }]);
+  });
+
+  it('emits gameRoundComplete as oddOneOut', async () => {
+    const seen: unknown[] = [];
+    const unsub = events.on('gameRoundComplete', (e) => seen.push(e));
+    await oddStore.load();
+    oddStore.answer('and-och', true);
+    unsub();
+    expect(seen).toEqual([{ game: 'oddOneOut', id: 'and-och', correct: true }]);
+  });
+
   it('a slow load never overwrites newer answers', async () => {
     await (await getDB()).put('drift', { a: { seen: 3, correct: 3 }, b: { seen: 1, correct: 0 } }, ODD_KEY);
     const loading = oddStore.load();
