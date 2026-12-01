@@ -1,4 +1,5 @@
 import type { LangCode } from '../contracts/content';
+import { shuffle, type Random } from '../lib/random';
 
 export interface RuleExample {
   lang: LangCode;
@@ -32,7 +33,7 @@ export interface DetectivePuzzle {
   answer: string;
 }
 
-export type Random = () => number;
+export type { Random };
 
 /** Examples needed in one language: the pairs shown (at least 3) plus the held-back one. */
 const MIN_EXAMPLES = 4;
@@ -48,16 +49,6 @@ export function eligibleLangs(rule: DetectiveRule, active?: readonly LangCode[])
   );
 }
 
-/** A shuffled copy (Fisher-Yates). */
-function shuffled<T>(items: readonly T[], random: Random): T[] {
-  const out = [...items];
-  for (let i = out.length - 1; i > 0; i--) {
-    const j = Math.min(i, Math.floor(random() * (i + 1)));
-    [out[i], out[j]] = [out[j], out[i]];
-  }
-  return out;
-}
-
 /**
  * One puzzle for a rule in one language, or null if the data can't make a well-formed one.
  * Shows 3 or 4 pairs, then asks for the form of a held-back example from 4 distinct choices.
@@ -65,7 +56,7 @@ function shuffled<T>(items: readonly T[], random: Random): T[] {
  * (unshown ones before shown ones), and are never a case-insensitive copy of the answer.
  */
 export function buildPuzzle(rule: DetectiveRule, lang: LangCode, random: Random): DetectivePuzzle | null {
-  const pool = shuffled(examplesIn(rule, lang), random);
+  const pool = shuffle(examplesIn(rule, lang), random);
   if (pool.length < MIN_EXAMPLES) return null;
   const [held, ...rest] = pool;
   const shownCount = Math.min(3 + Math.floor(random() * 2), rest.length);
@@ -76,7 +67,7 @@ export function buildPuzzle(rule: DetectiveRule, lang: LangCode, random: Random)
   const seen = new Set([held.target.toLowerCase()]);
   const distractors: string[] = [];
   for (const tier of [counters, unshown, shown]) {
-    for (const e of shuffled(tier, random)) {
+    for (const e of shuffle(tier, random)) {
       const key = e.target.toLowerCase();
       if (seen.has(key) || distractors.length === CHOICES - 1) continue;
       seen.add(key);
@@ -90,14 +81,14 @@ export function buildPuzzle(rule: DetectiveRule, lang: LangCode, random: Random)
     lang,
     pairs: shown.map((e) => ({ en: e.en, target: e.target })),
     prompt: held.en,
-    choices: shuffled([held.target, ...distractors], random),
+    choices: shuffle([held.target, ...distractors], random),
     answer: held.target,
   };
 }
 
 /** A puzzle in a random eligible language, skipping any language that can't make one. */
 export function pickPuzzle(rule: DetectiveRule, random: Random, active?: readonly LangCode[]): DetectivePuzzle | null {
-  for (const lang of shuffled(eligibleLangs(rule, active), random)) {
+  for (const lang of shuffle(eligibleLangs(rule, active), random)) {
     const puzzle = buildPuzzle(rule, lang, random);
     if (puzzle) return puzzle;
   }

@@ -1,3 +1,5 @@
+import { shuffle } from '../../lib/random';
+
 /** Letters that show a sound rule, keyed by rule id in data/rules/catalogue.json (a test keeps the keys real). Unknown ids are ignored. */
 export const RULE_LETTERS: Record<string, string[]> = {
   't-z': ['z'],
@@ -34,15 +36,6 @@ export function gapCount(letters: number): number {
   return Math.min(MAX_GAPS, Math.max(1, Math.floor(letters / 3)));
 }
 
-function shuffled<T>(xs: T[], rng: () => number): T[] {
-  const out = [...xs];
-  for (let i = out.length - 1; i > 0; i--) {
-    const j = Math.floor(rng() * (i + 1));
-    [out[i], out[j]] = [out[j], out[i]];
-  }
-  return out;
-}
-
 const ALPHABET = Array.from('abcdefghijklmnopqrstuvwxyz');
 export const DECOY_COUNT = 2;
 
@@ -53,7 +46,7 @@ export const DECOY_COUNT = 2;
 export function pickDecoys(missing: string[], pool: string, rng: () => number, count = DECOY_COUNT): string[] {
   const banned = new Set(missing.map((l) => l.toLowerCase()));
   const pick = (candidates: string[], out: string[]) => {
-    for (const l of shuffled(candidates, rng)) {
+    for (const l of shuffle(candidates, rng)) {
       if (out.length >= count) break;
       const k = l.toLowerCase();
       if (banned.has(k)) continue;
@@ -83,5 +76,5 @@ export function chooseGaps(word: string, { rules = [], rng = Math.random }: GapO
   const wanted = new Set(rules.flatMap((r) => RULE_LETTERS[r] ?? []));
   const preferred = letters.filter((i) => wanted.has(chars[i].toLowerCase()));
   const others = letters.filter((i) => !preferred.includes(i));
-  return [...shuffled(preferred, rng), ...shuffled(others, rng)].slice(0, count).sort((a, b) => a - b);
+  return [...shuffle(preferred, rng), ...shuffle(others, rng)].slice(0, count).sort((a, b) => a - b);
 }
