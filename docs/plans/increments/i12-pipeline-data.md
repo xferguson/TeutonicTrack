@@ -1,6 +1,6 @@
 # I12 Switch to pipeline data
 
-Status: in review
+Status: done (PR #26)
 
 Depends on: D4, I8, I9
 
