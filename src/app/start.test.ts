@@ -3,6 +3,8 @@ import { cards, resetCardsForTests } from '../srs/cardStore';
 import { completed, resetJourneyForTests } from '../journey/store';
 import { activeLangs } from '../settings/store';
 import { resetTapestryForTests, rows } from '../tapestry/store';
+import { sampleSource } from '../content/sampleSource';
+import { exposureCounts, resetShiftLabForTests } from '../shiftlab/store';
 import { closeDB, DB_NAME } from '../storage';
 import type { PlacementEvent } from '../contracts/round';
 import { events } from './events';
@@ -16,6 +18,8 @@ afterEach(async () => {
   resetCardsForTests();
   resetJourneyForTests();
   resetTapestryForTests();
+  resetShiftLabForTests();
+  vi.restoreAllMocks();
   await closeDB();
   await new Promise<void>((res, rej) => {
     const r = indexedDB.deleteDatabase(DB_NAME);
@@ -64,19 +68,32 @@ describe('startApp (real stores, real bus)', () => {
   });
 });
 
+describe('startApp (rule exposure)', () => {
+  it('counts a correct placement of a rule-tagged form, and not a wrong one', async () => {
+    const water = { id: 'water', tier: 'core', gloss: 'water', forms: { en: 'water', de: 'Wasser' }, rules: { de: ['t-ss'] } };
+    vi.spyOn(sampleSource, 'loadThreads').mockResolvedValue([water as never]);
+    stop = startApp();
+    events.emit('placement', { ...placement, result: 'wrong' });
+    events.emit('placement', placement);
+    await vi.waitFor(() => expect(exposureCounts.value).toEqual({ 't-ss': 1 }));
+  });
+});
+
 describe('startApp (fakes)', () => {
   it('starts each part once and unsubscribes each once', () => {
-    const off = [vi.fn(), vi.fn(), vi.fn()];
+    const off = [vi.fn(), vi.fn(), vi.fn(), vi.fn()];
     const deps = {
       startScheduling: vi.fn(() => off[0]),
       startJourney: vi.fn(() => off[1]),
       startTapestry: vi.fn(() => off[2]),
+      startShiftLab: vi.fn(() => off[3]),
     };
     const a = startApp(deps);
     startApp(deps);
     expect(deps.startScheduling).toHaveBeenCalledTimes(1);
     expect(deps.startJourney).toHaveBeenCalledTimes(1);
     expect(deps.startTapestry).toHaveBeenCalledTimes(1);
+    expect(deps.startShiftLab).toHaveBeenCalledTimes(1);
     a();
     a();
     off.forEach((fn) => expect(fn).toHaveBeenCalledTimes(1));
