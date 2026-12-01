@@ -1,5 +1,6 @@
-import { useRef, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import '../loom/drag.css';
+import { events } from '../app/events';
 import type { LangCode, Thread } from '../contracts/content';
 import type { RoundState } from '../contracts/round';
 import type { Speaker } from '../contracts/speaker';
@@ -7,9 +8,11 @@ import { language } from '../lang/languages';
 import { beginDrag, finishDrag, moveDrag, type DragState } from '../loom/drag';
 import { fitCorners, SLOT, wordScale } from '../loom/geometry';
 import { hintFor, showHint } from '../loom/hints';
-import { nextIndex, startIndex } from '../loom/progress';
+import { startIndex } from '../loom/progress';
 import { createRound, isComplete, place } from '../loom/round';
 import { loomThreadId, setLoomThread, soundOn } from '../settings/store';
+import { cards, startScheduling } from '../srs/cardStore';
+import { pickNext } from '../srs/picker';
 
 interface Props {
   threads: Thread[];
@@ -37,8 +40,12 @@ export function LoomScreen({ threads, active, speaker }: Props) {
     setDrag(next);
   }
 
+  // background spaced repetition listens to placement events; it never shows in the UI
+  useEffect(() => startScheduling(), []);
+
   function nextRound() {
-    const next = nextIndex(index, threads.length);
+    const picked = pickNext({ threads, active, cards: cards.value, now: new Date(), exclude: threads[index].id });
+    const next = threads.indexOf(picked);
     setIndex(next);
     void setLoomThread(threads[next].id);
     setRound(createRound(threads[next], active));
@@ -54,6 +61,11 @@ export function LoomScreen({ threads, active, speaker }: Props) {
     const outcome = place(round, tileId, lang);
     setRound(outcome.round);
     setSelected(null);
+    events.emit('placement', outcome.event);
+    if (isComplete(outcome.round)) {
+      const misses = Object.values(outcome.round.misses).reduce((a, b) => a + b, 0);
+      events.emit('roundComplete', { threadId: outcome.round.thread.id, misses });
+    }
     if (outcome.result === 'correct') {
       setMessage(`${tile.text} — ${language(lang).name}.`);
       if (soundOn.value) void speaker.speak(lang, tile.text);

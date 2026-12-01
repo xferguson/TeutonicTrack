@@ -1,7 +1,7 @@
 import { DB_VERSION, getDB, type StoreName } from './db';
 
 /** Every store included in backups. Keep in sync with TeutonicDB. */
-const STORES: StoreName[] = ['settings'];
+const STORES: StoreName[] = ['settings', 'cards', 'journey', 'tapestry'];
 
 export interface Backup {
   app: 'teutonictrack';
