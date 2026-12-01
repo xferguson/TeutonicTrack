@@ -7,9 +7,13 @@ import type { Speaker } from '../contracts/speaker';
 import { language } from '../lang/languages';
 import { beginDrag, finishDrag, moveDrag, type DragState } from '../loom/drag';
 import { fitCorners, SLOT, wordScale } from '../loom/geometry';
+import { FrayBoard } from '../loom/fray/FrayBoard';
+import { planFray } from '../loom/fray/plan';
+import type { FrayPlan } from '../loom/fray/round';
 import { hintFor, showHint } from '../loom/hints';
 import { startIndex } from '../loom/progress';
 import { createRound, isComplete, place } from '../loom/round';
+import { RoundEnd } from '../loom/roundEndView';
 import { loomThreadId, setLoomThread, soundOn } from '../settings/store';
 import { cards, startScheduling } from '../srs/cardStore';
 import { pickNext } from '../srs/picker';
@@ -30,6 +34,9 @@ export function LoomScreen({ threads, active, speaker }: Props) {
   const [selected, setSelected] = useState<string | null>(null);
   const [message, setMessage] = useState(INSTRUCTION);
   const [drag, setDrag] = useState<DragState | null>(null);
+  // a strong thread comes frayed (mode switch); the first round is always the plain Loom
+  const [fray, setFray] = useState<FrayPlan | null>(null);
+  const frayRounds = useRef(0); // remounts the fray board even when the same thread comes round again
   const dragRef = useRef<DragState | null>(null);
   const boardRef = useRef<HTMLDivElement>(null);
   // a drag ends in a click on the tile; swallow that one click
@@ -49,6 +56,8 @@ export function LoomScreen({ threads, active, speaker }: Props) {
     setIndex(next);
     void setLoomThread(threads[next].id);
     setRound(createRound(threads[next], active));
+    setFray(planFray(threads[next], active, cards.value));
+    frayRounds.current += 1;
     setSelected(null);
     setMessage(INSTRUCTION);
   }
@@ -121,13 +130,25 @@ export function LoomScreen({ threads, active, speaker }: Props) {
 
   const hints = round.tray.filter((t) => showHint(round.misses[t.id]));
 
+  if (fray) return <FrayBoard key={frayRounds.current} thread={round.thread} plan={fray} speaker={speaker} onNext={nextRound} />;
+
   return (
     <section class="loom" aria-label="The Loom">
       <div class="board" ref={boardRef}>
         <svg viewBox="-50 -50 100 100" aria-hidden="true">
           <polygon class="frame" points={corners.map((p) => `${p.x},${p.y}`).join(' ')} />
           {round.corners.map((c, i) =>
-            c.placed ? <line class="thread" x1="0" y1="0" x2={corners[i].x} y2={corners[i].y} /> : null,
+            c.placed ? (
+              <line
+                class={`thread${done ? ' weave' : ''}`}
+                style={{ '--i': String(i) }}
+                pathLength="1"
+                x1="0"
+                y1="0"
+                x2={corners[i].x}
+                y2={corners[i].y}
+              />
+            ) : null,
           )}
         </svg>
         {round.corners.map((c, i) => (
@@ -165,9 +186,7 @@ export function LoomScreen({ threads, active, speaker }: Props) {
         ))}
 
       {done ? (
-        <button type="button" class="next" onClick={nextRound}>
-          Next ▸
-        </button>
+        <RoundEnd round={round} speaker={speaker} soundOn={soundOn.value} onNext={nextRound} />
       ) : (
         <div class="tray" aria-label="Words to place">
           {round.tray.map((t) => (
