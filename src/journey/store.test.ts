@@ -27,6 +27,15 @@ afterEach(async () => {
 const finish = (threadId: string) => events.emit('roundComplete', { threadId, misses: 0 });
 const stored = async (key: string) => (await getDB()).get('journey', key);
 
+describe('journey and game events', () => {
+  it('ignores gameRoundComplete, so game ids never become completed threads', async () => {
+    const stop = startJourney();
+    events.emit('gameRoundComplete', { game: 'drift', id: 'deer-tier', correct: true });
+    expect(completed.value.size).toBe(0);
+    stop();
+  });
+});
+
 describe('journey store', () => {
   it('records finished threads from roundComplete events and persists them', async () => {
     const stop = startJourney();

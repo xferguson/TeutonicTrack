@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { createEventBus, type AppEvents } from '../app/events';
 import { closeDB, DB_NAME, getDB } from '../storage';
-import { loadError, loaded, resetTapestryForTests, rows, saveError, startTapestry } from './store';
+import { gameRows, loadError, loaded, resetTapestryForTests, rows, saveError, startTapestry } from './store';
 
 afterEach(async () => {
   resetTapestryForTests();
@@ -23,13 +23,48 @@ const complete = (bus: ReturnType<typeof setup>['bus'], threadId = 'water') =>
   bus.emit('roundComplete', { threadId, misses: 0 });
 const stored = async () => (await getDB()).get('tapestry', 'main');
 
+describe('tapestry store: games', () => {
+  it('records a game result as its own row and persists it, leaving thread rows alone', async () => {
+    const { bus, stop, done } = setup();
+    await done();
+    bus.emit('gameRoundComplete', { game: 'drift', id: 'deer-tier', correct: true });
+    expect(gameRows.value).toEqual([{ game: 'drift', id: 'deer-tier', plays: 1, correct: 1 }]);
+    expect(rows.value).toEqual([]);
+    await vi.waitFor(async () =>
+      expect(await stored()).toEqual({ rows: [], gameRows: [{ game: 'drift', id: 'deer-tier', plays: 1, correct: 1 }] }),
+    );
+    stop();
+  });
+
+  it('roundComplete does not add game rows', async () => {
+    const { bus, stop, done } = setup();
+    await done();
+    complete(bus);
+    expect(gameRows.value).toEqual([]);
+    stop();
+  });
+
+  it('loads stored game rows and keeps ones recorded before the load finished', async () => {
+    await (await getDB()).put(
+      'tapestry',
+      { rows: [], gameRows: [{ game: 'drift', id: 'a', plays: 2, correct: 1 }] },
+      'main',
+    );
+    const { bus, stop, done } = setup();
+    bus.emit('gameRoundComplete', { game: 'drift', id: 'a', correct: true });
+    await done();
+    expect(gameRows.value).toEqual([{ game: 'drift', id: 'a', plays: 3, correct: 2 }]);
+    stop();
+  });
+});
+
 describe('tapestry store', () => {
   it('weaves a row on roundComplete and persists it', async () => {
     const { bus, stop, done } = setup();
     await done();
     complete(bus);
     expect(rows.value).toEqual([{ threadId: 'water', langs: ['de', 'nl'], weaves: 1 }]);
-    await vi.waitFor(async () => expect(await stored()).toEqual({ rows: rows.value }));
+    await vi.waitFor(async () => expect(await stored()).toEqual({ rows: rows.value, gameRows: [] }));
     stop();
   });
 
@@ -55,7 +90,7 @@ describe('tapestry store', () => {
     complete(bus, 'b'); // before the load has resolved
     await done();
     expect(rows.value.map((r) => r.threadId)).toEqual(['a', 'b']);
-    await vi.waitFor(async () => expect(await stored()).toEqual({ rows: rows.value }));
+    await vi.waitFor(async () => expect(await stored()).toEqual({ rows: rows.value, gameRows: [] }));
     stop();
   });
 
@@ -94,7 +129,7 @@ describe('tapestry store', () => {
     put.mockRestore();
     complete(bus, 'b');
     await vi.waitFor(() => expect(saveError.value).toBe(false));
-    expect((await stored()) as { rows: unknown[] }).toEqual({ rows: rows.value });
+    expect((await stored()) as { rows: unknown[] }).toEqual({ rows: rows.value, gameRows: [] });
     stop();
   });
 

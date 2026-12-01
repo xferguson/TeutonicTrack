@@ -1,5 +1,5 @@
 import { computed, signal } from '@preact/signals';
-import type { AppEvents, EventBus } from '../app/events';
+import { events, type AppEvents, type EventBus } from '../app/events';
 import type { Thread } from '../contracts/content';
 import type { RuleProgress } from '../contracts/shiftlab';
 import { ruleCatalogue } from '../loom/roundEndRules';
@@ -99,6 +99,8 @@ function markLearned(ruleId: string): void {
     console.warn(`Ignoring unknown rule "${ruleId}"`);
     return;
   }
+  // every solved puzzle is a finished round, even when the rule was learned before
+  events.emit('gameRoundComplete', { game: 'detective', id: ruleId, correct: true });
   if (learned.value.has(ruleId)) return;
   learned.value = new Set(learned.value).add(ruleId);
   save('rulebook');

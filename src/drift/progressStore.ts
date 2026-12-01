@@ -1,4 +1,5 @@
 import { signal, type Signal } from '@preact/signals';
+import { events, type GameName } from '../app/events';
 import { getDB } from '../storage';
 import { applyAnswer, parseProgress, type DriftProgress } from './round';
 
@@ -13,7 +14,7 @@ export interface ProgressStore {
   saveError: Signal<boolean>;
   /** Read the stored progress once per session; later calls return the same promise. */
   load(): Promise<void>;
-  /** Record one answer and save it. Call once per round. Emits no event. */
+  /** Record one answer and save it. Call once per round. Emits `gameRoundComplete`, never `roundComplete`. */
   answer(id: string, correct: boolean): void;
   resetForTests(): void;
 }
@@ -22,7 +23,7 @@ export interface ProgressStore {
  * Progress for one game, kept under `key` in the `drift` store.
  * A slow load never overwrites newer answers, saves run one at a time, and unreadable stored data is never overwritten.
  */
-export function createProgressStore(key: string): ProgressStore {
+export function createProgressStore(key: string, game: GameName): ProgressStore {
   const progress = signal<DriftProgress>({});
   const loaded = signal(false);
   const loadError = signal<string | null>(null);
@@ -82,6 +83,7 @@ export function createProgressStore(key: string): ProgressStore {
       if (!loaded.value) early.push({ id, correct });
       progress.value = applyAnswer(progress.value, id, correct);
       save();
+      events.emit('gameRoundComplete', { game, id, correct });
     },
     resetForTests() {
       progress.value = {};

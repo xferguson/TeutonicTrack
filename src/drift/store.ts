@@ -1,6 +1,6 @@
 import { createProgressStore } from './progressStore';
 
-const store = createProgressStore('pairs');
+const store = createProgressStore('pairs', 'drift');
 
 /** Seen and correct counts per pair id. Updated in memory first, then saved. */
 export const { progress, loaded, loadError, saveError } = store;
@@ -10,8 +10,7 @@ export const loadDrift = store.load;
 
 /**
  * Record one answer and save it. Call once per round.
- * Deliberately emits no `roundComplete`: the journey and tapestry stores record whatever thread id they
- * receive, so a Drift pair id would add bogus rows. A typed Drift event or an id filter is a follow-up.
+ * Emits `gameRoundComplete`, not `roundComplete`: the journey and tapestry would take a pair id for a thread.
  */
 export const answerPair = store.answer;
 

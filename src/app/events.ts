@@ -34,9 +34,21 @@ export interface RoundCompleteEvent {
   misses: number;
 }
 
+/** The games that report results. They are not threads, so they get their own event, not `roundComplete`. */
+export const GAMES = ['drift', 'oddOneOut', 'detective', 'transmuter', 'forecast'] as const;
+export type GameName = (typeof GAMES)[number];
+
+export interface GameRoundCompleteEvent {
+  game: GameName;
+  /** The game's own id (a pair, a set, a rule ...), never assumed to be a thread id. */
+  id: string;
+  correct: boolean;
+}
+
 export interface AppEvents extends Record<string, unknown> {
   placement: PlacementEvent;
   roundComplete: RoundCompleteEvent;
+  gameRoundComplete: GameRoundCompleteEvent;
 }
 
 /** The app-wide bus. */
