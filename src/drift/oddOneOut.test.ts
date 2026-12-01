@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { OddSet } from '../contracts/drift';
-import { correctPairCount, isOdd, nextSet, ODD_GATE, oddUnlockReason, orderSets, playableSets, shuffleItems } from './oddOneOut';
+import { correctPairCount, isOdd, nextSet, ODD_GATE, oddUnlockReason, optionLabel, orderSets, playableSets, shuffleItems } from './oddOneOut';
 import type { DriftProgress } from './round';
 
 const set = (id: string, langs: OddSet['items'][number]['lang'][] = ['en', 'de', 'nl', 'sv'], odd = langs[3]): OddSet => ({
@@ -121,5 +121,25 @@ describe('shuffleItems and isOdd', () => {
 
   it('marks only the odd language as odd', () => {
     expect(s.items.filter((i) => isOdd(s, i.lang)).map((i) => i.lang)).toEqual(['nl']);
+  });
+});
+
+describe('optionLabel', () => {
+  it('names the form and its language', () => {
+    expect(optionLabel({ lang: 'sv', form: 'och' })).toBe('och, Swedish');
+  });
+
+  it('is unique for every option in a set, even when a spelling repeats across languages', () => {
+    const repeated: OddSet = {
+      ...set('city'),
+      items: [
+        { lang: 'en', form: 'town' },
+        { lang: 'de', form: 'Stadt' },
+        { lang: 'nl', form: 'stad' },
+        { lang: 'sv', form: 'stad' },
+      ],
+    };
+    const labels = repeated.items.map(optionLabel);
+    expect(new Set(labels).size).toBe(4);
   });
 });

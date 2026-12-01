@@ -1,5 +1,6 @@
 import type { LangCode } from '../contracts/content';
 import type { OddItem, OddSet } from '../contracts/drift';
+import { language } from '../lang/languages';
 import { shuffle, tier, type DriftProgress, type Random } from './round';
 
 /** How many drift pairs must have been answered correctly before odd one out is offered. */
@@ -60,4 +61,9 @@ export function shuffleItems(set: OddSet, random: Random): OddItem[] {
 
 export function isOdd(set: OddSet, lang: LangCode): boolean {
   return set.odd === lang;
+}
+
+/** The accessible name of an option: the form plus its language, so repeated spellings stay distinct. */
+export function optionLabel(item: OddItem): string {
+  return `${item.form}, ${language(item.lang).name}`;
 }

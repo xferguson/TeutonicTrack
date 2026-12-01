@@ -6,7 +6,7 @@ import type { DriftData, OddSet } from '../contracts/drift';
 import type { Speaker } from '../contracts/speaker';
 import { language } from '../lang/languages';
 import { soundOn } from '../settings/store';
-import { isOdd, nextSet, shuffleItems } from './oddOneOut';
+import { isOdd, nextSet, optionLabel, shuffleItems } from './oddOneOut';
 import { oddStore } from './oddStore';
 
 interface Props {
@@ -96,6 +96,7 @@ function Round({ set, speaker, onNext }: { set: OddSet; speaker: Speaker; onNext
             type="button"
             key={item.lang}
             lang={item.lang}
+            aria-label={optionLabel(item)}
             class={`lang-${item.lang}${answer !== null && isOdd(set, item.lang) ? ' right' : ''}`}
             aria-pressed={answer === item.lang}
             aria-disabled={answer !== null}

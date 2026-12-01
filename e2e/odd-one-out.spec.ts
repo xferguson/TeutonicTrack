@@ -27,7 +27,7 @@ async function shown(page: Page): Promise<OddSet> {
 const oddForm = (s: OddSet) => s.items.find((i) => i.lang === s.odd)!.form;
 const choices = (page: Page) => page.getByRole('group', { name: /odd one out/ });
 /** A form by its text; a few sets repeat a spelling across languages, so use `.first()`. */
-const form = (page: Page, name: string) => choices(page).getByRole('button', { name, exact: true }).first();
+const form = (page: Page, name: string) => choices(page).getByRole('button', { name: new RegExp(`^${name}, `) }).first();
 const byLang = (page: Page, lang: string) => choices(page).locator(`button[lang="${lang}"]`);
 
 /** Pretend `n` different pairs were answered correctly, then reload so the screen reads them. */
@@ -184,6 +184,14 @@ test('works by keyboard alone', async ({ page }) => {
   await page.getByRole('button', { name: 'Next set' }).focus();
   await page.keyboard.press('Enter');
   await expect(reveal(page)).toHaveCount(0);
+});
+
+test('every option has its own accessible name, with its language', async ({ page }) => {
+  await open(page);
+  const set = await shown(page);
+  const names = await choices(page).getByRole('button').evaluateAll((els) => els.map((e) => e.getAttribute('aria-label')));
+  expect(new Set(names).size).toBe(4);
+  for (const item of set.items) await expect(byLang(page, item.lang)).toHaveAccessibleName(new RegExp(`^${item.form}, `));
 });
 
 test('each form carries its language, for screen readers and styling', async ({ page }) => {
