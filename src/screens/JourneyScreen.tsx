@@ -4,14 +4,10 @@ import type { JourneyNode, NodeState } from '../contracts/journey';
 import { validateGraph } from '../journey/graph';
 import { rows } from '../journey/layout';
 import { SAMPLE_GRAPH } from '../journey/sampleGraph';
-import { chooseNode, chosen, completed, journeyError, journeyLoaded, startJourney } from '../journey/store';
+import { chooseNode, chosen, completed, journeyError, journeyLoaded } from '../journey/store';
 import { nodeProgress, nodeStates, startThreadId } from '../journey/unlock';
 import { setLoomThread } from '../settings/store';
 import '../journey/journey.css';
-
-// Finished rounds happen on the Loom, so progress is recorded for the whole session, not only while
-// this screen is open. Loading and subscribing are idempotent.
-startJourney();
 
 const KIND_LABEL: Record<JourneyNode['kind'], string> = {
   little: 'Little words',

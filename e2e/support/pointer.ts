@@ -9,7 +9,7 @@ async function centre(loc: Locator) {
 
 /**
  * Raw mouse input does not wait for layout like click() does, so wait until the source
- * and the target have held still for a few samples (the page may reflow).
+ * and the target have held still for a few samples (returning tiles glide, the page may reflow).
  */
 export async function settled(from: Locator, to: Target) {
   let last = '';
