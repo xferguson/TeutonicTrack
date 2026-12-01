@@ -4,3 +4,8 @@ dev-dist/
 coverage/
 *.local
 .DS_Store
+test-results/
+playwright-report/
+
+# Agent git worktrees (parallel workers)
+.claude/worktrees/

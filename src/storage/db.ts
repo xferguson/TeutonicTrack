@@ -14,9 +14,24 @@ export interface TeutonicDB extends DBSchema {
     key: string;
     value: unknown;
   };
+  /** One FSRS card per thread × language, keyed `${threadId}:${lang}`. Validated on read (src/srs). */
+  cards: {
+    key: string;
+    value: unknown;
+  };
+  /** Learner's journey through the content (shape owned by the journey feature). */
+  journey: {
+    key: string;
+    value: unknown;
+  };
+  /** The learner's woven tapestry (shape owned by the tapestry feature). */
+  tapestry: {
+    key: string;
+    value: unknown;
+  };
 }
 
-export type StoreName = 'settings';
+export type StoreName = 'settings' | 'cards' | 'journey' | 'tapestry';
 
 type Migration = (db: IDBPDatabase<TeutonicDB>) => void;
 
@@ -24,6 +39,12 @@ const MIGRATIONS: Migration[] = [
   // v1: initial schema
   (db) => {
     db.createObjectStore('settings');
+  },
+  // v2: spaced-repetition cards, journey and tapestry
+  (db) => {
+    db.createObjectStore('cards');
+    db.createObjectStore('journey');
+    db.createObjectStore('tapestry');
   },
 ];
 

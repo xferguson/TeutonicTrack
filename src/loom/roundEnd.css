@@ -1,0 +1,18 @@
+.round-end { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); max-width: 32rem; }
+.knot { width: 4rem; height: 4rem; fill: none; stroke-width: 1.6; opacity: 0; animation: knot-in 0.5s ease 0.6s forwards; }
+.round-end-notice { margin: 0; color: var(--muted); text-align: center; }
+.why-chip { padding: 0.25rem 0.9rem; min-height: var(--tap); border: 1px solid var(--border); border-radius: 999px; background: var(--card); }
+.why-notes { text-align: left; border-left: 2px solid var(--accent); padding-left: var(--space-2); }
+.why-notes[hidden] { display: none; }
+.why-notes p { margin: 0 0 var(--space-2); }
+
+/* the threads draw in from the centre, one after another, when the round ends */
+.thread.weave { stroke-dasharray: 1; stroke-dashoffset: 0; animation: thread-draw 0.45s ease backwards; animation-delay: calc(var(--i, 0) * 0.12s); }
+
+@keyframes thread-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes knot-in { from { opacity: 0; transform: scale(0.8); } to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .knot { opacity: 1; animation: none; }
+  .thread.weave { animation: none; stroke-dasharray: none; }
+}
