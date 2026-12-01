@@ -59,7 +59,7 @@ Status: planned
 
 ### D1 Sound-rule engine
 
-Status: planned
+Status: in review
 
 ### D2 Source fetch and cognate grouping
 
