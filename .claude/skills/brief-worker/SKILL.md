@@ -19,6 +19,7 @@ Argument: the brief file stem, e.g. `i8-cards-storage`.
 > 3. Stage only files you own (never `git add -A`). Run `npm run typecheck`, `npm test`, `npm run build` (plus any e2e). Do not edit package.json or the lockfile.
 > 4. Set the brief to `Status: in review`, merge origin/main, push, leave the PR as draft.
 > 5. Be economical: no needless re-reads, no long narration.
+> 6. Practicalities: a fresh worktree has no node_modules, so run `npm ci --offline`. The full e2e suite takes about 2 minutes, so run it in the background. Run the FULL unit and e2e suites before reporting, never only your own spec. Don't use heredocs or long compound Bash commands (the sandbox refuses them, sometimes silently); use short calls and the Write tool. Don't change the accessible name of existing controls; add information as a sibling with `aria-describedby`.
 > Commit trailers: `Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>` and the `Claude-Session:` line. PR body ends with the Claude Code attribution lines.
 > Final report under 200 words: PR number, what was built, test counts, deviations, risks, and any friction or bugs (for the issue log).
 
