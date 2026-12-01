@@ -1,6 +1,6 @@
 # C6 Round-end specs on the real tagged sample
 
-Status: planned
+Status: done
 
 Depends on: none
 
