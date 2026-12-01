@@ -164,6 +164,17 @@ test('the four forms come in different orders over many rounds', async ({ page }
   expect(seen.size).toBeGreaterThan(1);
 });
 
+test('the forms are shuffled from the data order by the random source', async ({ page }) => {
+  await page.addInitScript(() => {
+    Math.random = () => 0; // Fisher-Yates then rotates the list one place left
+  });
+  await open(page);
+  const set = await shown(page);
+  const langs = await choices(page).getByRole('button').evaluateAll((els) => els.map((e) => e.getAttribute('lang')));
+  const data = set.items.map((i) => i.lang);
+  expect(langs).toEqual([...data.slice(1), data[0]]);
+});
+
 test('works by keyboard alone', async ({ page }) => {
   await open(page);
   const set = await shown(page);
