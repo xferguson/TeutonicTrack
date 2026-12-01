@@ -1,6 +1,6 @@
 # DR2 Drift game
 
-Status: planned
+Status: in progress
 
 Depends on: G0, DR1
 
