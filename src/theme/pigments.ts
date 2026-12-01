@@ -13,7 +13,7 @@ export interface Pigment {
 
 /**
  * One manuscript pigment per language, the single place colours are chosen.
- * `tokens.css` carries the same values as `--lang-<code>`; a test keeps the two in step.
+ * `pigmentTokens.ts` generates the `--lang-<code>` and `--paper` custom properties in `tokens.css` from this table at build time.
  * The values were tuned so every pair stays at least 12 apart (CIE76) for normal vision,
  * protanopia, deuteranopia and tritanopia, and 3:1 against the paper (see colourBlind.test.ts).
  */
