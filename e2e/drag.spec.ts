@@ -2,27 +2,40 @@ import { expect, test, type Locator, type Page } from '@playwright/test';
 import type { LangCode } from '../src/contracts/content';
 import { currentThread, langName, loomStatus } from './loom';
 
-/** Drag with real pointer events: press, stepped moves, release. */
-async function drag(page: Page, from: Locator, to: { x: number; y: number }) {
-  // a tile that just returned glides back; start only once it has settled
-  let box = (await from.boundingBox())!;
-  await expect
-    .poll(async () => {
-      const next = (await from.boundingBox())!;
-      const still = next.x === box.x && next.y === box.y;
-      box = next;
-      return still;
-    })
-    .toBe(true);
-  await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
-  await page.mouse.down();
-  await page.mouse.move(to.x, to.y, { steps: 8 });
-  await page.mouse.up();
-}
+type Target = Locator | { x: number; y: number };
 
 async function centre(loc: Locator) {
   const b = (await loc.boundingBox())!;
   return { x: b.x + b.width / 2, y: b.y + b.height / 2 };
+}
+
+/**
+ * Raw mouse input does not wait for layout like click() does, so wait until the tile
+ * and the target have held still for a few samples (returning tiles glide, the page may reflow).
+ */
+async function settled(from: Locator, to: Target) {
+  let last = '';
+  let same = 0;
+  await expect
+    .poll(async () => {
+      const here = await centre(from);
+      const there = 'x' in to ? to : await centre(to);
+      const now = JSON.stringify([here, there]);
+      same = now === last ? same + 1 : 0;
+      last = now;
+      return same >= 3;
+    }, { intervals: [50] })
+    .toBe(true);
+  return JSON.parse(last) as [{ x: number; y: number }, { x: number; y: number }];
+}
+
+/** Drag with real pointer events: press, stepped moves, release. */
+async function drag(page: Page, from: Locator, to: Target) {
+  const [start, end] = await settled(from, to);
+  await page.mouse.move(start.x, start.y);
+  await page.mouse.down();
+  await page.mouse.move(end.x, end.y, { steps: 8 });
+  await page.mouse.up();
 }
 
 const tile = (page: Page, word: string) => page.getByRole('button', { name: word, exact: true }).first();
@@ -36,7 +49,7 @@ test('completes a round by dragging, phone viewport', async ({ page }) => {
   const thread = await currentThread(page);
   for (const lang of ['de', 'nl'] as const) {
     const word = thread.forms[lang]!;
-    await drag(page, tile(page, word), await centre(emptyCorner(page, lang)));
+    await drag(page, tile(page, word), emptyCorner(page, lang));
     await expect(page.getByRole('button', { name: `${langName(lang)} corner: ${word}` })).toBeVisible();
   }
   await expect(loomStatus(page)).toHaveText(`Woven: ${thread.gloss}.`);
@@ -62,7 +75,7 @@ test('two misses on a tile show a spelling hint, not the answer', async ({ page 
   test.skip(de === nl, 'needs distinct forms');
   for (let i = 0; i < 2; i++) {
     await expect(page.locator('.hint')).toHaveCount(0);
-    await drag(page, tile(page, nl!), await centre(emptyCorner(page, 'de')));
+    await drag(page, tile(page, nl!), emptyCorner(page, 'de'));
     await expect(loomStatus(page)).toContainText('Not German');
   }
   const hint = page.locator('.hint');
