@@ -109,7 +109,7 @@ render(<App />, document.getElementById('app')!);
 
 void loadSettings().catch((err) => console.error('settings unavailable', err));
 // Background features listen to the event bus for the whole session, whichever screen is open.
-startApp();
+startApp(content);
 // Ask once at startup so the learner's progress isn't evicted under storage pressure.
 void requestPersistentStorage().catch((err) => console.error('persistent storage request failed', err));
 content

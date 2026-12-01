@@ -1,4 +1,4 @@
-import { sampleSource } from '../content/sampleSource';
+import type { ContentSource } from '../contracts/content';
 import { startJourney } from '../journey/store';
 import { activeLangs } from '../settings/store';
 import { startShiftLab } from '../shiftlab/store';
@@ -13,15 +13,12 @@ export interface StartDeps {
   startShiftLab: () => () => void;
 }
 
-/** Finds a thread in the app's content (keep in step with the content switch in `src/main.tsx`). */
-const findThread = async (id: string) => (await sampleSource.loadThreads()).find((t) => t.id === id);
-
-const realDeps: StartDeps = {
+const realDeps = (content: ContentSource): StartDeps => ({
   startScheduling: () => startScheduling(),
   startJourney: () => startJourney(),
   startTapestry: () => startTapestry(events, () => activeLangs.value),
-  startShiftLab: () => startShiftLab(events, findThread),
-};
+  startShiftLab: () => startShiftLab(events, async (id) => (await content.loadThreads()).find((t) => t.id === id)),
+});
 
 let running: (() => void) | null = null;
 
@@ -30,7 +27,7 @@ let running: (() => void) | null = null;
  * the tapestry, rule exposure) for the whole session, whichever screen is open. The one place they are wired.
  * Calling it again while running returns the same unsubscribe; it never subscribes twice.
  */
-export function startApp(deps: StartDeps = realDeps): () => void {
+export function startApp(content: ContentSource, deps: StartDeps = realDeps(content)): () => void {
   if (running) return running;
   const stops = [deps.startScheduling(), deps.startJourney(), deps.startTapestry(), deps.startShiftLab()];
   const stop = () => {
