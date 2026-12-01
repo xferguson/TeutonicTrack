@@ -61,3 +61,20 @@ describe('finishDrag', () => {
     expect(finishDrag(dragged, at(2, 50, 25), targets)).toBeNull();
   });
 });
+
+describe('generic drop-target keys', () => {
+  const gaps: DropTarget<'0' | '1'>[] = [
+    { lang: '0', rect: { left: 0, top: 0, right: 10, bottom: 10 } },
+    { lang: '1', rect: { left: 20, top: 0, right: 30, bottom: 10 } },
+  ];
+  it('resolves a non-language key without a cast', () => {
+    const key: '0' | '1' | null = cornerAt(gaps, 25, 5);
+    expect(key).toBe('1');
+  });
+  it('carries the key type through finishDrag', () => {
+    const d = moveDrag(beginDrag(null, 't1', at(1, 0, 0))!, at(1, 5, 5));
+    const result = finishDrag(d, at(1, 25, 5), gaps);
+    const key: '0' | '1' | null | undefined = result?.lang;
+    expect(key).toBe('1');
+  });
+});
