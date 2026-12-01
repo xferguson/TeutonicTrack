@@ -1,6 +1,6 @@
 # SL3 Transmuter
 
-Status: planned
+Status: in progress
 
 Depends on: SL2
 
