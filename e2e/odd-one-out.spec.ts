@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { expect, test, type Page } from '@playwright/test';
+import { readStore, seedStore } from './support/idb';
 import { fakeSpeech } from './support/speech';
 
 interface OddSet {
@@ -36,24 +37,7 @@ async function seedPairs(page: Page, n: number) {
   await expect(modes(page)).toBeVisible();
   await expect(page.getByText('Loading…')).toHaveCount(0);
   const progress = Object.fromEntries(Array.from({ length: n }, (_, i) => [`seed-${i}`, { seen: 1, correct: 1 }]));
-  await page.evaluate(
-    (progress) =>
-      new Promise<void>((resolve, reject) => {
-        const open = indexedDB.open('teutonictrack');
-        open.onerror = () => reject(open.error);
-        open.onsuccess = () => {
-          const db = open.result;
-          const tx = db.transaction('drift', 'readwrite');
-          tx.objectStore('drift').put(progress, 'pairs');
-          tx.oncomplete = () => {
-            db.close();
-            resolve();
-          };
-          tx.onerror = () => reject(tx.error);
-        };
-      }),
-    progress,
-  );
+  await seedStore(page, 'drift', 'pairs', progress);
   await page.reload();
   await expect(modes(page)).toBeVisible();
 }
@@ -64,25 +48,8 @@ async function open(page: Page, n = 5) {
   await expect(question(page)).toBeVisible();
 }
 
-function stored(page: Page, key: string): Promise<Record<string, { seen: number; correct: number }> | undefined> {
-  return page.evaluate(
-    (key) =>
-      new Promise((resolve, reject) => {
-        const open = indexedDB.open('teutonictrack');
-        open.onerror = () => reject(open.error);
-        open.onsuccess = () => {
-          const db = open.result;
-          const req = db.transaction('drift').objectStore('drift').get(key);
-          req.onsuccess = () => {
-            resolve(req.result);
-            db.close();
-          };
-          req.onerror = () => reject(req.error);
-        };
-      }),
-    key,
-  );
-}
+const stored = (page: Page, key: string) =>
+  readStore<Record<string, { seen: number; correct: number }>>(page, 'drift', key);
 
 test('before five pairs are right it is listed with the reason, not offered', async ({ page }) => {
   await seedPairs(page, 4);

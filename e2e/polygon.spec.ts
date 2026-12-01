@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 import { currentThread, placeWord, solveRound } from './loom';
-import { storedSetting } from './storage';
+import { storedSetting } from './support/idb';
 
 const corners = (page: Page) => page.getByRole('button', { name: / corner(:|,)/ });
 const langBox = (page: Page, name: string) => page.getByRole('checkbox', { name, exact: true });

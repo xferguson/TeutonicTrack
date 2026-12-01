@@ -1,5 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { expect, test, type Page } from '@playwright/test';
+import { readStore } from './support/idb';
 import { fakeSpeech } from './support/speech';
 
 interface Pair {
@@ -27,25 +28,8 @@ async function shown(page: Page): Promise<Pair> {
 const choice = (page: Page, name: string) => page.getByRole('button', { name, exact: true });
 const reveal = (page: Page) => page.getByRole('status').filter({ hasText: 'Shared ancestor' });
 
-/** Read the stored progress straight from IndexedDB, so a test can wait for a save before reloading. */
-function storedProgress(page: Page): Promise<Record<string, { seen: number; correct: number }> | undefined> {
-  return page.evaluate(
-    () =>
-      new Promise((resolve, reject) => {
-        const open = indexedDB.open('teutonictrack');
-        open.onerror = () => reject(open.error);
-        open.onsuccess = () => {
-          const db = open.result;
-          const req = db.transaction('drift').objectStore('drift').get('pairs');
-          req.onsuccess = () => {
-            resolve(req.result);
-            db.close();
-          };
-          req.onerror = () => reject(req.error);
-        };
-      }),
-  );
-}
+const storedProgress = (page: Page) =>
+  readStore<Record<string, { seen: number; correct: number }>>(page, 'drift', 'pairs');
 
 test('a round shows both forms side by side in their colours and asks what the foreign form means', async ({ page }) => {
   await page.goto('#/drift');

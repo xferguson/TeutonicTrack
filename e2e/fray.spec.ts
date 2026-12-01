@@ -1,6 +1,7 @@
 import { expect, test, type Page } from '@playwright/test';
 import threads from '../data/sample/threads.json' with { type: 'json' };
 import { currentClue, loomStatus, solveRound } from './loom';
+import { seedEntries } from './support/idb';
 import { drag } from './support/pointer';
 
 const fray = (page: Page) => page.locator('.fray');
@@ -28,23 +29,10 @@ async function seedStrongCards(page: Page) {
       last_review: last,
     })),
   );
-  await page.evaluate(
-    (cards) =>
-      new Promise<void>((resolve, reject) => {
-        const open = indexedDB.open('teutonictrack');
-        open.onerror = () => reject(open.error);
-        open.onsuccess = () => {
-          const db = open.result;
-          const tx = db.transaction('cards', 'readwrite');
-          for (const c of cards) tx.objectStore('cards').put(c, c.id);
-          tx.oncomplete = () => {
-            db.close();
-            resolve();
-          };
-          tx.onerror = () => reject(tx.error);
-        };
-      }),
-    cards,
+  await seedEntries(
+    page,
+    'cards',
+    cards.map((c) => [c.id, c]),
   );
 }
 

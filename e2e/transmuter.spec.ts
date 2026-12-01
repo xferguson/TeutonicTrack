@@ -2,7 +2,7 @@ import { expect, test, type Locator, type Page } from '@playwright/test';
 import catalogue from '../data/rules/catalogue.json' with { type: 'json' };
 import { tagRules } from '../scripts/data/rules/tag-rules.mjs';
 import { fakeSpeech } from './support/speech';
-import { openLabWithLearned } from './support/seed';
+import { openLabWithLearned } from './support/idb';
 
 const title = (id: string) => (catalogue as { rules: { id: string; title: string }[] }).rules.find((r) => r.id === id)!.title;
 

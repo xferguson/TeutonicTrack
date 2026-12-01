@@ -1,28 +1,10 @@
 import { expect, test, type Page } from '@playwright/test';
 import { currentThread, solveRound } from './loom';
+import { readStore } from './support/idb';
 
 const node = (page: Page, title: string) => page.getByRole('button', { name: new RegExp(`^${title},`) });
 
-/** Read a journey record straight from IndexedDB, so a test can wait for a save before reloading. */
-function storedJourney(page: Page, key: string): Promise<unknown> {
-  return page.evaluate(
-    (key) =>
-      new Promise((resolve, reject) => {
-        const open = indexedDB.open('teutonictrack');
-        open.onerror = () => reject(open.error);
-        open.onsuccess = () => {
-          const db = open.result;
-          const req = db.transaction('journey').objectStore('journey').get(key);
-          req.onsuccess = () => {
-            resolve(req.result);
-            db.close();
-          };
-          req.onerror = () => reject(req.error);
-        };
-      }),
-    key,
-  );
-}
+const storedJourney = (page: Page, key: string) => readStore(page, 'journey', key);
 
 /** Weave `count` rounds on the Loom, one after another. */
 async function weave(page: Page, count: number) {
