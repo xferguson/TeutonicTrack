@@ -1,6 +1,6 @@
 # SL2 Shift Lab screen and Detective
 
-Status: planned
+Status: in progress
 
 Depends on: SL1
 
