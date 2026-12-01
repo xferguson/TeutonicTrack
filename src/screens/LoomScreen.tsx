@@ -1,10 +1,13 @@
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
+import '../loom/drag.css';
 import { events } from '../app/events';
 import type { LangCode, Thread } from '../contracts/content';
 import type { RoundState } from '../contracts/round';
 import type { Speaker } from '../contracts/speaker';
 import { language } from '../lang/languages';
+import { beginDrag, finishDrag, moveDrag, type DragState } from '../loom/drag';
 import { fitCorners, SLOT, wordScale } from '../loom/geometry';
+import { hintFor, showHint } from '../loom/hints';
 import { startIndex } from '../loom/progress';
 import { createRound, isComplete, place } from '../loom/round';
 import { loomThreadId, setLoomThread, soundOn } from '../settings/store';
@@ -26,6 +29,16 @@ export function LoomScreen({ threads, active, speaker }: Props) {
   const [round, setRound] = useState<RoundState>(() => createRound(threads[index], active));
   const [selected, setSelected] = useState<string | null>(null);
   const [message, setMessage] = useState(INSTRUCTION);
+  const [drag, setDrag] = useState<DragState | null>(null);
+  const dragRef = useRef<DragState | null>(null);
+  const boardRef = useRef<HTMLDivElement>(null);
+  // a drag ends in a click on the tile; swallow that one click
+  const swallowClick = useRef(false);
+
+  function updateDrag(next: DragState | null) {
+    dragRef.current = next;
+    setDrag(next);
+  }
 
   // background spaced repetition listens to placement events; it never shows in the UI
   useEffect(() => startScheduling(), []);
@@ -43,10 +56,9 @@ export function LoomScreen({ threads, active, speaker }: Props) {
   const corners = fitCorners(round.corners.length, SLOT).points;
   const done = isComplete(round);
 
-  function onCorner(lang: LangCode) {
-    if (!selected) return;
-    const tile = round.tray.find((t) => t.id === selected)!;
-    const outcome = place(round, selected, lang);
+  function attempt(tileId: string, lang: LangCode) {
+    const tile = round.tray.find((t) => t.id === tileId)!;
+    const outcome = place(round, tileId, lang);
     setRound(outcome.round);
     setSelected(null);
     events.emit('placement', outcome.event);
@@ -62,9 +74,56 @@ export function LoomScreen({ threads, active, speaker }: Props) {
     }
   }
 
+  function onCorner(lang: LangCode) {
+    if (selected) attempt(selected, lang);
+  }
+
+  /** Empty corners currently on screen, as drop targets. */
+  function dropTargets() {
+    const els = boardRef.current?.querySelectorAll<HTMLElement>('.corner:not(.filled)') ?? [];
+    return [...els].map((el) => ({ lang: el.dataset.lang as LangCode, rect: el.getBoundingClientRect() }));
+  }
+
+  function onTileDown(e: PointerEvent, tileId: string) {
+    if (!e.isPrimary || dragRef.current) return;
+    swallowClick.current = false;
+    (e.currentTarget as HTMLElement).setPointerCapture?.(e.pointerId);
+    updateDrag(beginDrag(null, tileId, { pointerId: e.pointerId, x: e.clientX, y: e.clientY }));
+  }
+
+  function onTileMove(e: PointerEvent) {
+    const d = dragRef.current;
+    if (d) updateDrag(moveDrag(d, { pointerId: e.pointerId, x: e.clientX, y: e.clientY }));
+  }
+
+  function onTileUp(e: PointerEvent) {
+    const d = dragRef.current;
+    if (!d) return;
+    const result = finishDrag(d, { pointerId: e.pointerId, x: e.clientX, y: e.clientY }, dropTargets());
+    if (!result) return;
+    updateDrag(null);
+    if (!result.moved) return;
+    swallowClick.current = true;
+    if (result.lang) attempt(result.tileId, result.lang);
+  }
+
+  function onTileCancel(e: PointerEvent) {
+    if (dragRef.current?.pointerId === e.pointerId) updateDrag(null);
+  }
+
+  function onTileClick(tileId: string) {
+    if (swallowClick.current) {
+      swallowClick.current = false;
+      return;
+    }
+    setSelected(selected === tileId ? null : tileId);
+  }
+
+  const hints = round.tray.filter((t) => showHint(round.misses[t.id]));
+
   return (
     <section class="loom" aria-label="The Loom">
-      <div class="board">
+      <div class="board" ref={boardRef}>
         <svg viewBox="-50 -50 100 100" aria-hidden="true">
           <polygon class="frame" points={corners.map((p) => `${p.x},${p.y}`).join(' ')} />
           {round.corners.map((c, i) =>
@@ -98,6 +157,13 @@ export function LoomScreen({ threads, active, speaker }: Props) {
         {done ? `Woven: ${round.thread.gloss}.` : message}
       </p>
 
+      {!done &&
+        hints.map((t) => (
+          <p class="hint">
+            “{t.text}”: {hintFor(t.text)}
+          </p>
+        ))}
+
       {done ? (
         <button type="button" class="next" onClick={nextRound}>
           Next ▸
@@ -107,9 +173,14 @@ export function LoomScreen({ threads, active, speaker }: Props) {
           {round.tray.map((t) => (
             <button
               type="button"
-              class={`tile${selected === t.id ? ' selected' : ''}`}
+              class={`tile${selected === t.id ? ' selected' : ''}${drag?.tileId === t.id && drag.moved ? ' dragging' : ''}`}
+              style={drag?.tileId === t.id && drag.moved ? { transform: `translate(${drag.x - drag.startX}px, ${drag.y - drag.startY}px)` } : undefined}
               aria-pressed={selected === t.id}
-              onClick={() => setSelected(selected === t.id ? null : t.id)}
+              onPointerDown={(e) => onTileDown(e, t.id)}
+              onPointerMove={onTileMove}
+              onPointerUp={onTileUp}
+              onPointerCancel={onTileCancel}
+              onClick={() => onTileClick(t.id)}
             >
               {t.text}
             </button>
