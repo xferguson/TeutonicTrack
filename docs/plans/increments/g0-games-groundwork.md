@@ -1,6 +1,6 @@
 # G0 Games groundwork
 
-Status: planned
+Status: in progress
 
 Depends on: none
 
