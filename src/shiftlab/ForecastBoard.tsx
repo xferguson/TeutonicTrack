@@ -1,5 +1,5 @@
 import { signal } from '@preact/signals';
-import { useState } from 'preact/hooks';
+import { useEffect, useState } from 'preact/hooks';
 import './forecast.css';
 import { events } from '../app/events';
 import type { CardRecord } from '../contracts/cards';
@@ -8,11 +8,12 @@ import type { PlacementEvent } from '../contracts/round';
 import { language } from '../lang/languages';
 import { ruleCatalogue } from '../loom/roundEndRules';
 import type { ModeProps } from '../screens/ShiftLabScreen';
-import { cards as storedCards } from '../srs/cardStore';
+import { cards as storedCards, loadCards } from '../srs/cardStore';
 import {
   answer,
   highlight,
   isComplete,
+  loadSeen,
   newSession,
   pickRound,
   useHint,
@@ -42,8 +43,18 @@ const emitPlacement = (event: PlacementEvent) => events.emit('placement', event)
 /** The Forecast mode as the lab opens it: supplies the app's threads and cards. */
 export function ForecastMode(props: ModeProps) {
   const threads = forecastThreads.value;
-  if (!threads) return <p class="muted">Loading…</p>;
-  return <ForecastBoard {...props} threads={threads} cards={storedCards.peek()} />;
+  const [seen, setSeen] = useState<ReadonlyMap<string, CardRecord> | null>(null);
+  const [failure, setFailure] = useState<string | null>(null);
+  // "Never seen" is judged only after the stored cards have loaded.
+  useEffect(() => {
+    loadSeen(loadCards, () => storedCards.peek()).then(setSeen, (err: unknown) => {
+      console.error('Could not load your words', err);
+      setFailure('Your words could not be loaded, so Forecast cannot tell which are new.');
+    });
+  }, []);
+  if (failure) return <p role="alert">{failure}</p>;
+  if (!threads || !seen) return <p class="muted" role="status">Loading your words…</p>;
+  return <ForecastBoard {...props} threads={threads} cards={seen} />;
 }
 
 export function ForecastBoard({

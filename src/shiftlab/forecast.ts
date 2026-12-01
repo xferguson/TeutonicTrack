@@ -228,6 +228,15 @@ export function answer(
   return { state: { ...state, items: { ...state.items, [lang]: next } }, event };
 }
 
+/** The cards to judge "never seen" by: read only after the stored cards have loaded, so a known word is never mistaken for new. */
+export async function loadSeen(
+  load: () => Promise<void>,
+  read: () => ReadonlyMap<string, CardRecord>,
+): Promise<ReadonlyMap<string, CardRecord>> {
+  await load();
+  return read();
+}
+
 /** True once every language has been answered correctly. */
 export function isComplete(state: SessionState, round: ForecastRound): boolean {
   return round.items.every((i) => state.items[i.lang]?.outcome !== undefined);

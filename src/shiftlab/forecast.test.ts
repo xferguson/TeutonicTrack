@@ -7,6 +7,7 @@ import {
   buildItem,
   highlight,
   isComplete,
+  loadSeen,
   newSession,
   pickRound,
   unseenLangs,
@@ -304,6 +305,24 @@ describe('highlight', () => {
     expect(highlight('Wasser', [{ ...R, target: undefined }])).toEqual([{ text: 'Wasser', hit: false }]);
     expect(highlight('Wasser', [{ ...R, target: { pattern: '(' } }])).toEqual([{ text: 'Wasser', hit: false }]);
     expect(highlight('', [R])).toEqual([]);
+  });
+});
+
+describe('loadSeen', () => {
+  it('reads the cards only after the load has finished', async () => {
+    let store: ReadonlyMap<string, CardRecord> = new Map();
+    const load = async () => {
+      await Promise.resolve();
+      store = cardMap(['w1', 'de']);
+    };
+    const seen = await loadSeen(load, () => store);
+    expect(seen.has(cardId('w1', 'de'))).toBe(true);
+    // so a word whose card is only in storage is not offered as new
+    expect(unseenLangs(THREADS[0], seen, ['de', 'nl'])).toEqual(['nl']);
+  });
+
+  it('rejects when the load fails, rather than returning an empty map', async () => {
+    await expect(loadSeen(() => Promise.reject(new Error('no db')), () => new Map())).rejects.toThrow('no db');
   });
 });
 
