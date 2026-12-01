@@ -1,6 +1,6 @@
 # C7 A generic drop target (remove the Fray cast)
 
-Status: done
+Status: done (PR #48)
 
 Depends on: none
 

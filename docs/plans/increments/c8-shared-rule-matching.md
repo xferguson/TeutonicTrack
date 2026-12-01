@@ -1,6 +1,6 @@
 # C8 One rule matcher for the pipeline and the Transmuter
 
-Status: done
+Status: done (PR #47)
 
 Depends on: none
 

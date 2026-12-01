@@ -1,6 +1,6 @@
 # C11 Game results reach the tapestry and journey
 
-Status: done
+Status: done (PR #53)
 
 Depends on: C1, C4
 

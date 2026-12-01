@@ -1,6 +1,6 @@
 # C9 Small UI fixes: phone nav and voice status
 
-Status: done
+Status: done (PR #51)
 
 Depends on: C3
 

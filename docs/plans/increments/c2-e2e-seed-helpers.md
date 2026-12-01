@@ -1,6 +1,6 @@
 # C2 One way to seed IndexedDB in e2e
 
-Status: done
+Status: done (PR #49)
 
 Depends on: none
 
