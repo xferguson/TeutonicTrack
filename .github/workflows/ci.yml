@@ -1,0 +1,117 @@
+name: CI
+
+# Full CI (typecheck, tests, build) for code changes; a minimal check for changes that
+# only touch docs or comments. When CI passes on a ready (non-draft) PR into main, the
+# PR is merged automatically unless it carries the `needs-approval` label.
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, unlabeled]
+  push:
+    branches-ignore: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event_name }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  changes:
+    name: Classify changes
+    runs-on: ubuntu-latest
+    outputs:
+      docs-only: ${{ steps.classify.outputs.docs-only }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - id: classify
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          base="${BASE:-$(git merge-base origin/main "$HEAD" 2>/dev/null || true)}"
+          if [ -z "$base" ]; then
+            echo "No base to diff against; running full CI."
+            echo "docs-only=false" >> "$GITHUB_OUTPUT"
+          else
+            git diff --unified=0 "$base...$HEAD" | node scripts/ci/classify-changes.mjs
+          fi
+
+  docs:
+    name: Minimal checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: No leftover merge-conflict markers
+        run: |
+          if git grep -nE '^(<{7}|>{7}|={7})( |$)' -- . ':!package-lock.json'; then
+            echo "::error::Merge-conflict markers found"; exit 1
+          fi
+
+  full:
+    name: Typecheck, test, build
+    needs: changes
+    if: needs.changes.outputs.docs-only != 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+
+  ci-ok:
+    # Single status to require in branch protection: passes when every job that ran passed.
+    name: CI passed
+    needs: [changes, docs, full]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - if: contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled')
+        run: exit 1
+      - run: echo "All checks passed (docs-only=${{ needs.changes.outputs.docs-only }})."
+
+  automerge:
+    name: Auto-merge
+    needs: ci-ok
+    if: >-
+      github.event_name == 'pull_request' &&
+      github.event.pull_request.base.ref == 'main' &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PR: ${{ github.event.pull_request.number }}
+      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+    steps:
+      - name: Merge if ready and not held for approval
+        id: merge
+        run: |
+          # Re-read the PR: labels/draft state may have changed while CI ran.
+          pr="$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR")"
+          if [ "$(jq -r .draft <<<"$pr")" = true ]; then
+            echo "Draft PR; not merging."; exit 0
+          fi
+          if jq -e '.labels | map(.name) | index("needs-approval")' <<<"$pr" >/dev/null; then
+            echo "Labelled needs-approval; waiting for a human."; exit 0
+          fi
+          # Passing sha makes the merge fail if new commits landed after this CI run.
+          gh api -X PUT "repos/$GITHUB_REPOSITORY/pulls/$PR/merge" \
+            -f merge_method=squash -f sha="$HEAD_SHA"
+          echo "merged=true" >> "$GITHUB_OUTPUT"
+      - name: Deploy
+        # Merges made with GITHUB_TOKEN don't fire `push` workflows, so start the deploy explicitly.
+        if: steps.merge.outputs.merged == 'true'
+        run: gh workflow run deploy.yml --repo "$GITHUB_REPOSITORY" --ref main
