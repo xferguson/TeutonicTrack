@@ -13,6 +13,18 @@ Don't rely on any earlier conversation; the repo holds the state.
 4. Claim a ready increment as the execution plan describes, or continue an abandoned one.
 5. Give the user a progress update (below) before starting work.
 
+## Keep statuses in the repo as you go
+
+The repo is the only memory shared between sessions, so every status change is committed when it happens, not at the end:
+
+- **Increment claimed:** set its brief's `Status:` to `in progress` in the claim commit.
+- **Increment blocked:** set `blocked: <reason and what would unblock it>`.
+- **Increment finished:** set `done (PR #n)` in the same PR, before it is marked ready.
+- **Retros, research tickets and ADRs:** keep their `Status:` lines current too (`due`, `in progress`, `done`; `open`, `deferred`, `closed`; `accepted`, `superseded by …`).
+- **No PR to carry the change** (e.g. something blocked before any code exists): open a small docs-only PR for it.
+- **The tracker** mirrors these statuses; update it in the same step.
+- **Before stopping,** a session checks that every brief's status matches the open PRs, and fixes any mismatch.
+
 ## Progress updates
 
 The user follows progress through these updates and the tracker, so every session gives them the same way.
