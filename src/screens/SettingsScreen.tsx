@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'preact/hooks';
 import { offlineReady } from '../app/pwa';
-import { setSoundOn, soundOn } from '../settings/store';
+import { LANGUAGES } from '../lang/languages';
+import type { LangCode } from '../contracts/content';
+import { activeLangs, setLanguageActive, setSoundOn, soundOn } from '../settings/store';
 import { isStoragePersisted } from '../storage';
 
 export function SettingsScreen() {
@@ -11,6 +13,12 @@ export function SettingsScreen() {
   async function onSound(on: boolean) {
     setSaveError(!(await setSoundOn(on)));
   }
+
+  async function onLanguage(code: LangCode, on: boolean) {
+    setSaveError(!(await setLanguageActive(code, on)));
+  }
+
+  const active = activeLangs.value;
 
   return (
     <section class="settings" aria-label="Settings">
@@ -23,6 +31,27 @@ export function SettingsScreen() {
         />
         Speak words as they are placed
       </label>
+      <fieldset class="languages">
+        <legend>Languages on the Loom</legend>
+        <p class="muted">English is always shown. Keep at least one other language.</p>
+        {LANGUAGES.filter((l) => l.code !== 'en').map((l) => {
+          const on = active.includes(l.code);
+          return (
+            <label class="toggle" key={l.code}>
+              <input
+                type="checkbox"
+                checked={on}
+                disabled={on && active.length === 1}
+                onChange={(e) => void onLanguage(l.code, (e.target as HTMLInputElement).checked)}
+              />
+              <span class="code" aria-hidden="true">
+                {l.code.toUpperCase()}
+              </span>
+              {l.name}
+            </label>
+          );
+        })}
+      </fieldset>
       {saveError && <p role="alert">Couldn’t save that setting on this device.</p>}
       <p class="muted">
         Progress is stored on this device{persistent ? ' (persistent)' : ''}.{' '}

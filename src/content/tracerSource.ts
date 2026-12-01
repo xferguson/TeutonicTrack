@@ -5,7 +5,7 @@ const HOUSE: Thread = {
   id: 'house',
   tier: 'core',
   gloss: 'house',
-  forms: { en: 'house', de: 'Haus', nl: 'huis' },
+  forms: { en: 'house', de: 'Haus', nl: 'huis', af: 'huis', sv: 'hus', nb: 'hus', da: 'hus', is: 'hús' },
   rules: { de: ['ou-au'], nl: ['ou-ui'] },
 };
 

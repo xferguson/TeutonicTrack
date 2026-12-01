@@ -1,7 +1,15 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import * as storage from '../storage';
 import { closeDB, DB_NAME, getSetting } from '../storage';
-import { loadSettings, resetSettingsForTests, setSoundOn, soundOn } from './store';
+import {
+  activeLangs,
+  loadSettings,
+  resetSettingsForTests,
+  setLanguageActive,
+  setSoundOn,
+  settingsLoaded,
+  soundOn,
+} from './store';
 
 afterEach(async () => {
   vi.restoreAllMocks();
@@ -10,7 +18,7 @@ afterEach(async () => {
   indexedDB.deleteDatabase(DB_NAME);
 });
 
-describe('settings store', () => {
+describe('settings store: sound', () => {
   it('defaults sound to off and persists changes', async () => {
     await loadSettings();
     expect(soundOn.value).toBe(false);
@@ -31,5 +39,113 @@ describe('settings store', () => {
     vi.spyOn(console, 'error').mockImplementation(() => {});
     expect(await setSoundOn(true)).toBe(false);
     expect(soundOn.value).toBe(false);
+  });
+
+  it('a failed save does not undo a later choice that saved', async () => {
+    vi.spyOn(storage, 'setSetting').mockRejectedValueOnce(new Error('blocked'));
+    vi.spyOn(console, 'error').mockImplementation(() => {});
+    const a = setSoundOn(true);
+    const b = setSoundOn(false);
+    const c = setSoundOn(true);
+    expect([await a, await b, await c]).toEqual([false, true, true]);
+    expect(soundOn.value).toBe(true);
+    expect(await getSetting('soundOn', null)).toBe(true);
+  });
+});
+
+describe('settings store: active languages', () => {
+  it('defaults to German and Dutch', async () => {
+    await loadSettings();
+    expect(activeLangs.value).toEqual(['de', 'nl']);
+  });
+
+  it('persists a toggle, keeping languages in display order', async () => {
+    expect(await setLanguageActive('sv', true)).toBe(true);
+    expect(await setLanguageActive('af', true)).toBe(true);
+    expect(activeLangs.value).toEqual(['de', 'nl', 'af', 'sv']);
+    expect(await getSetting('activeLangs', null)).toEqual(['de', 'nl', 'af', 'sv']);
+    expect(await setLanguageActive('de', false)).toBe(true);
+    expect(activeLangs.value).toEqual(['nl', 'af', 'sv']);
+  });
+
+  it('loads a stored choice', async () => {
+    await storage.setSetting('activeLangs', ['is', 'da']);
+    await loadSettings();
+    expect(activeLangs.value).toEqual(['da', 'is']);
+  });
+
+  it('ignores a stored value that is not a usable language list', async () => {
+    await storage.setSetting('activeLangs', ['xx', 'en']);
+    await loadSettings();
+    expect(activeLangs.value).toEqual(['de', 'nl']);
+  });
+
+  it('keeps at least one non-English language active', async () => {
+    expect(await setLanguageActive('de', false)).toBe(true);
+    expect(await setLanguageActive('nl', false)).toBe(false);
+    expect(activeLangs.value).toEqual(['nl']);
+  });
+
+  it('never treats English as a toggleable language', async () => {
+    expect(await setLanguageActive('en', true)).toBe(false);
+    expect(activeLangs.value).toEqual(['de', 'nl']);
+  });
+
+  it('does not let a late load overwrite a choice the user already made', async () => {
+    await storage.setSetting('activeLangs', ['de']);
+    const loading = loadSettings();
+    await setLanguageActive('sv', true);
+    await loading;
+    expect(activeLangs.value).toEqual(['de', 'nl', 'sv']);
+  });
+
+  it('a sound change does not block loading the stored languages', async () => {
+    await storage.setSetting('activeLangs', ['is']);
+    const loading = loadSettings();
+    await setSoundOn(true);
+    await loading;
+    expect(activeLangs.value).toEqual(['is']);
+  });
+
+  it('reverts and reports failure when saving fails', async () => {
+    vi.spyOn(storage, 'setSetting').mockRejectedValueOnce(new Error('blocked'));
+    vi.spyOn(console, 'error').mockImplementation(() => {});
+    expect(await setLanguageActive('sv', true)).toBe(false);
+    expect(activeLangs.value).toEqual(['de', 'nl']);
+  });
+
+  it('a failed save undoes only its own toggle, and storage matches what is shown', async () => {
+    vi.spyOn(storage, 'setSetting').mockRejectedValueOnce(new Error('blocked'));
+    vi.spyOn(console, 'error').mockImplementation(() => {});
+    const a = setLanguageActive('sv', true);
+    const b = setLanguageActive('da', true);
+    expect(activeLangs.value).toEqual(['de', 'nl', 'sv', 'da']);
+    expect([await a, await b]).toEqual([false, true]);
+    expect(activeLangs.value).toEqual(['de', 'nl', 'da']);
+    expect(await getSetting('activeLangs', null)).toEqual(['de', 'nl', 'da']);
+  });
+
+  it('a failed save does not stop the stored value from loading', async () => {
+    vi.spyOn(storage, 'setSetting').mockRejectedValueOnce(new Error('blocked'));
+    vi.spyOn(console, 'error').mockImplementation(() => {});
+    expect(await setLanguageActive('sv', true)).toBe(false);
+    await storage.setSetting('activeLangs', ['is']);
+    await loadSettings();
+    expect(activeLangs.value).toEqual(['is']);
+  });
+});
+
+describe('settings store: loaded flag', () => {
+  it('is false until settings have loaded', async () => {
+    expect(settingsLoaded.value).toBe(false);
+    await loadSettings();
+    expect(settingsLoaded.value).toBe(true);
+  });
+
+  it('is set even when loading fails, so the app can carry on with defaults', async () => {
+    vi.spyOn(storage, 'getSetting').mockRejectedValue(new Error('blocked'));
+    await expect(loadSettings()).rejects.toThrow('blocked');
+    expect(settingsLoaded.value).toBe(true);
+    expect(activeLangs.value).toEqual(['de', 'nl']);
   });
 });

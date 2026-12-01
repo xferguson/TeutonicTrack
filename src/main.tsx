@@ -6,17 +6,16 @@ import { offlineReady } from './app/pwa';
 import { route, type Route } from './app/router';
 import { createWebSpeaker } from './audio/webSpeaker';
 import { tracerSource } from './content/tracerSource';
-import type { LangCode, Thread } from './contracts/content';
+import type { Thread } from './contracts/content';
 import { LoomScreen } from './screens/LoomScreen';
 import { Placeholder } from './screens/Placeholder';
 import { SettingsScreen } from './screens/SettingsScreen';
-import { loadSettings } from './settings/store';
+import { activeLangs, loadSettings, settingsLoaded } from './settings/store';
 import { requestPersistentStorage } from './storage';
 
 // Composition root: the only place concrete implementations are chosen.
 const content = tracerSource;
 const speaker = createWebSpeaker();
-const ACTIVE: LangCode[] = ['de', 'nl'];
 
 const threads = signal<Thread[] | null>(null);
 const loadError = signal<string | null>(null);
@@ -47,8 +46,15 @@ function Screen() {
       return <Placeholder title="Tapestry" />;
     case 'loom':
       if (loadError.value) return <p role="alert">Could not load words: {loadError.value}</p>;
-      if (!threads.value) return <p class="muted">Loading…</p>;
-      return <LoomScreen key={ACTIVE.join()} threads={threads.value} active={ACTIVE} speaker={speaker} />;
+      if (!threads.value || !settingsLoaded.value) return <p class="muted">Loading…</p>;
+      return (
+        <LoomScreen
+          key={activeLangs.value.join()}
+          threads={threads.value}
+          active={activeLangs.value}
+          speaker={speaker}
+        />
+      );
   }
 }
 

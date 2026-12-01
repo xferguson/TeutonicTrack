@@ -3,7 +3,7 @@ import type { LangCode, Thread } from '../contracts/content';
 import type { RoundState } from '../contracts/round';
 import type { Speaker } from '../contracts/speaker';
 import { language } from '../lang/languages';
-import { polygonCorners } from '../loom/geometry';
+import { fitCorners, SLOT, wordScale } from '../loom/geometry';
 import { createRound, isComplete, place } from '../loom/round';
 import { soundOn } from '../settings/store';
 
@@ -13,7 +13,6 @@ interface Props {
   speaker: Speaker;
 }
 
-const R = 38; // corner radius as % of the board
 const INSTRUCTION = 'Tap a word, then tap its language.';
 
 /** Remount (via `key`) when threads or active languages change. */
@@ -31,7 +30,7 @@ export function LoomScreen({ threads, active, speaker }: Props) {
     setMessage(INSTRUCTION);
   }
 
-  const corners = polygonCorners(round.corners.length, R);
+  const corners = fitCorners(round.corners.length, SLOT).points;
   const done = isComplete(round);
 
   function onCorner(lang: LangCode) {
@@ -62,13 +61,20 @@ export function LoomScreen({ threads, active, speaker }: Props) {
             type="button"
             class={`corner${c.placed ? ' filled' : ''}`}
             data-lang={c.lang}
-            style={{ left: `${50 + corners[i].x}%`, top: `${50 + corners[i].y}%` }}
+            style={{
+              left: `${50 + corners[i].x}%`,
+              top: `${50 + corners[i].y}%`,
+              width: `${SLOT.w}%`,
+              height: `${SLOT.h}%`,
+            }}
             aria-label={`${language(c.lang).name} corner${c.placed ? `: ${c.placed}` : ', empty'}`}
             disabled={c.placed !== null || !selected}
             onClick={() => onCorner(c.lang)}
           >
             <span class="code">{c.lang.toUpperCase()}</span>
-            <span class="word">{c.placed ?? '·'}</span>
+            <span class="word" style={{ '--fit': String(c.placed ? wordScale(c.placed) : 1) }}>
+              {c.placed ?? '·'}
+            </span>
           </button>
         ))}
       </div>
