@@ -5,7 +5,7 @@ import type { LangCode, Thread } from '../contracts/content';
 import type { RoundState } from '../contracts/round';
 import type { Speaker } from '../contracts/speaker';
 import { language } from '../lang/languages';
-import { beginDrag, finishDrag, moveDrag, type DragState } from '../loom/drag';
+import { beginDrag, finishDrag, moveDrag, type DragState, type DropTarget } from '../loom/drag';
 import { fitCorners, SLOT, wordScale } from '../loom/geometry';
 import { FrayBoard } from '../loom/fray/FrayBoard';
 import { planFray } from '../loom/fray/plan';
@@ -85,7 +85,7 @@ export function LoomScreen({ threads, active, speaker }: Props) {
   }
 
   /** Empty corners currently on screen, as drop targets. */
-  function dropTargets() {
+  function dropTargets(): DropTarget<LangCode>[] {
     const els = boardRef.current?.querySelectorAll<HTMLElement>('.corner:not(.filled)') ?? [];
     return [...els].map((el) => ({ lang: el.dataset.lang as LangCode, rect: el.getBoundingClientRect() }));
   }

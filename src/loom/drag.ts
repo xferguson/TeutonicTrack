@@ -1,5 +1,3 @@
-import type { LangCode } from '../contracts/content';
-
 /** Pixels a pointer must travel before a press counts as a drag rather than a tap. */
 export const DRAG_THRESHOLD = 8;
 
@@ -10,8 +8,9 @@ export interface Rect {
   bottom: number;
 }
 
-export interface DropTarget {
-  lang: LangCode;
+/** A drop zone identified by a string key (a language code in the Loom, a gap index in the Fray). */
+export interface DropTarget<K extends string = string> {
+  lang: K;
   rect: Rect;
 }
 
@@ -32,14 +31,14 @@ export interface DragState {
   moved: boolean;
 }
 
-export interface DragResult {
+export interface DragResult<K extends string = string> {
   tileId: string;
   moved: boolean;
   /** The corner dropped on, or null for a tap or a drop outside every corner. */
-  lang: LangCode | null;
+  lang: K | null;
 }
 
-export function cornerAt(targets: DropTarget[], x: number, y: number): LangCode | null {
+export function cornerAt<K extends string>(targets: DropTarget<K>[], x: number, y: number): K | null {
   const hit = targets.find((t) => x >= t.rect.left && x <= t.rect.right && y >= t.rect.top && y <= t.rect.bottom);
   return hit ? hit.lang : null;
 }
@@ -57,7 +56,7 @@ export function moveDrag(state: DragState, e: PointerPoint): DragState {
 }
 
 /** Finish a drag; null when the release belongs to another pointer. */
-export function finishDrag(state: DragState, e: PointerPoint, targets: DropTarget[]): DragResult | null {
+export function finishDrag<K extends string>(state: DragState, e: PointerPoint, targets: DropTarget<K>[]): DragResult<K> | null {
   if (e.pointerId !== state.pointerId) return null;
   const moved = state.moved || Math.hypot(e.x - state.startX, e.y - state.startY) >= DRAG_THRESHOLD;
   return { tileId: state.tileId, moved, lang: moved ? cornerAt(targets, e.x, e.y) : null };

@@ -2,11 +2,11 @@ import { useRef, useState } from 'preact/hooks';
 import '../drag.css';
 import '../fray.css';
 import { events } from '../../app/events';
-import type { LangCode, Thread } from '../../contracts/content';
+import type { Thread } from '../../contracts/content';
 import type { Speaker } from '../../contracts/speaker';
 import { language } from '../../lang/languages';
 import { soundOn } from '../../settings/store';
-import { beginDrag, finishDrag, moveDrag, type DragState } from '../drag';
+import { beginDrag, finishDrag, moveDrag, type DragState, type DropTarget } from '../drag';
 import { randomShuffle } from '../round';
 import { createFray, isFrayComplete, placeLetter, type FrayPlan } from './round';
 
@@ -50,10 +50,10 @@ export function FrayBoard({ thread, plan, speaker, onNext }: Props) {
     }
   }
 
-  /** Open gaps on screen, as drop targets. A gap's "lang" is its character index (drag.ts only needs a key). */
-  function dropTargets() {
+  /** Open gaps on screen, as drop targets. A gap's key is its character index (drag.ts only needs a string key). */
+  function dropTargets(): DropTarget[] {
     const els = rootRef.current?.querySelectorAll<HTMLElement>('.fray-gap:not(.filled)') ?? [];
-    return [...els].map((el) => ({ lang: el.dataset.index as LangCode, rect: el.getBoundingClientRect() }));
+    return [...els].map((el) => ({ lang: el.dataset.index ?? '', rect: el.getBoundingClientRect() }));
   }
 
   function onDown(e: PointerEvent, id: string) {
