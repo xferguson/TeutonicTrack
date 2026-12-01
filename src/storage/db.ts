@@ -14,9 +14,39 @@ export interface TeutonicDB extends DBSchema {
     key: string;
     value: unknown;
   };
+  /** One FSRS card per thread × language, keyed `${threadId}:${lang}`. Validated on read (src/srs). */
+  cards: {
+    key: string;
+    value: unknown;
+  };
+  /** Learner's journey through the content (shape owned by the journey feature). */
+  journey: {
+    key: string;
+    value: unknown;
+  };
+  /** The learner's woven tapestry (shape owned by the tapestry feature). */
+  tapestry: {
+    key: string;
+    value: unknown;
+  };
+  /** How often the learner has met each sound rule (shape owned by Shift Lab). */
+  ruleExposure: {
+    key: string;
+    value: unknown;
+  };
+  /** The learner's rulebook of discovered rules (shape owned by Shift Lab). */
+  rulebook: {
+    key: string;
+    value: unknown;
+  };
+  /** Progress in the Drift game (shape owned by Drift). */
+  drift: {
+    key: string;
+    value: unknown;
+  };
 }
 
-export type StoreName = 'settings';
+export type StoreName = 'settings' | 'cards' | 'journey' | 'tapestry' | 'ruleExposure' | 'rulebook' | 'drift';
 
 type Migration = (db: IDBPDatabase<TeutonicDB>) => void;
 
@@ -24,6 +54,18 @@ const MIGRATIONS: Migration[] = [
   // v1: initial schema
   (db) => {
     db.createObjectStore('settings');
+  },
+  // v2: spaced-repetition cards, journey and tapestry
+  (db) => {
+    db.createObjectStore('cards');
+    db.createObjectStore('journey');
+    db.createObjectStore('tapestry');
+  },
+  // v3: Shift Lab and Drift
+  (db) => {
+    db.createObjectStore('ruleExposure');
+    db.createObjectStore('rulebook');
+    db.createObjectStore('drift');
   },
 ];
 

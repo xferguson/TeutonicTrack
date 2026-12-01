@@ -53,7 +53,7 @@ jobs:
           fi
 
   full:
-    name: Typecheck, test, build
+    name: Typecheck, test, build, e2e
     needs: changes
     if: needs.changes.outputs.docs-only != 'true'
     runs-on: ubuntu-latest
@@ -67,6 +67,8 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run e2e
 
   ci-ok:
     # Single status to require in branch protection: passes when every job that ran passed.

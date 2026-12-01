@@ -1,0 +1,41 @@
+/* Language inks come from the theme tokens (--lang-xx); the fallbacks only show if a token is missing. */
+.drift {
+  --dr-en: var(--lang-en, #95160a);
+  --dr-de: var(--lang-de, #3768ca);
+  --dr-nl: var(--lang-nl, #1c7a4b);
+  --dr-af: var(--lang-af, #976e00);
+  --dr-sv: var(--lang-sv, #5d198c);
+  --dr-nb: var(--lang-nb, #582c20);
+  --dr-da: var(--lang-da, #41535f);
+  --dr-is: var(--lang-is, #ae528d);
+}
+
+.drift .drift-modes { display: flex; flex-wrap: wrap; gap: var(--space-2, 0.5rem); margin: var(--space-3, 0.75rem) 0; }
+.drift button { min-height: var(--tap, 2.75rem); padding: 0 var(--space-4, 1rem); font: inherit; cursor: pointer; }
+.drift button[aria-pressed='true'] { border-width: 2px; }
+
+.drift .drift-forms { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: var(--space-4, 1rem); margin: var(--space-4, 1rem) 0; }
+.drift .drift-form { font-size: 2rem; font-weight: 600; }
+.drift .drift-form.lang-en { color: var(--dr-en); }
+.drift .drift-form.lang-de { color: var(--dr-de); }
+.drift .drift-form.lang-nl { color: var(--dr-nl); }
+.drift .drift-form.lang-af { color: var(--dr-af); }
+.drift .drift-form.lang-sv { color: var(--dr-sv); }
+.drift .drift-form.lang-nb { color: var(--dr-nb); }
+.drift .drift-form.lang-da { color: var(--dr-da); }
+.drift .drift-form.lang-is { color: var(--dr-is); }
+
+.drift .drift-choices { display: grid; gap: var(--space-2, 0.5rem); max-width: 28rem; }
+.drift .drift-choices button { text-align: left; }
+.drift .drift-choices button[aria-disabled='true'] { cursor: default; }
+.drift .drift-choices button.right { border-width: 2px; border-style: solid; }
+
+.drift .drift-reveal { margin-top: var(--space-4, 1rem); padding: var(--space-3, 0.75rem); border: 1px solid var(--border, #cdbf9f); border-radius: var(--radius, 0.375rem); max-width: 28rem; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .drift .drift-reveal { animation: drift-reveal 0.3s ease-out both; }
+}
+@keyframes drift-reveal {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

@@ -1,7 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Family tree: Proto-Germanic splitting into North, West and East Germanic. -->
   <rect width="512" height="512" rx="96" fill="#2f3e46"/>
-  <g fill="none" stroke="#f6f1e7" stroke-width="28" stroke-linecap="round">
-    <path d="M128 136h256M256 136v248"/>
-    <path d="M160 384h192" stroke="#84a98c"/>
+  <g fill="none" stroke="#f6f1e7" stroke-width="32" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M256 392V268"/>
+    <path d="M256 290C256 220 160 220 156 152"/>
+    <path d="M256 268V136"/>
+    <path d="M256 290C256 220 352 220 356 152"/>
   </g>
+  <circle cx="156" cy="146" r="30" fill="#84a98c"/>
+  <circle cx="256" cy="128" r="30" fill="#d4a373"/>
+  <circle cx="356" cy="146" r="30" fill="#84a98c"/>
 </svg>

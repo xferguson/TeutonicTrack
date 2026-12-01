@@ -1,0 +1,349 @@
+{
+  "pairs": [
+    {
+      "id": "deer-tier",
+      "lang": "de",
+      "english": { "form": "deer", "meaning": "a hoofed wild animal with antlers" },
+      "foreign": { "form": "Tier", "meaning": "an animal" },
+      "ancestor": "Proto-Germanic *deuzą",
+      "choices": ["an animal", "a deer", "wild game meat"],
+      "history": "The old word simply meant a wild beast, and German still uses it that way. English slowly narrowed it until it named just one kind of animal.",
+      "source": "Wiktionary: deer (English), Tier (German)",
+      "reviewed": false
+    },
+    {
+      "id": "starve-sterben",
+      "lang": "de",
+      "english": { "form": "starve", "meaning": "to suffer or die from lack of food" },
+      "foreign": { "form": "sterben", "meaning": "to die" },
+      "ancestor": "Proto-Germanic *sterbaną",
+      "choices": ["to die", "to go hungry", "to freeze"],
+      "history": "The verb once meant dying of any cause, and German kept that. In English it came to mean dying of hunger, and later just being very hungry.",
+      "source": "Wiktionary: starve (English), sterben (German)",
+      "reviewed": false
+    },
+    {
+      "id": "town-zaun",
+      "lang": "de",
+      "english": { "form": "town", "meaning": "a settlement larger than a village" },
+      "foreign": { "form": "Zaun", "meaning": "a fence" },
+      "ancestor": "Proto-West-Germanic *tūn",
+      "choices": ["a fence", "a village", "a courtyard"],
+      "history": "The word began as the fence around a farmstead. English let it grow from the fenced place into a whole settlement, while German kept just the fence.",
+      "source": "Wiktionary: town (English), Zaun (German)",
+      "reviewed": false
+    },
+    {
+      "id": "hound-hund",
+      "lang": "de",
+      "english": { "form": "hound", "meaning": "a dog bred for hunting" },
+      "foreign": { "form": "Hund", "meaning": "a dog (any kind)" },
+      "ancestor": "Proto-Germanic *hundaz",
+      "choices": ["a dog (any kind)", "a hunting dog", "a wolf"],
+      "history": "This was once the ordinary word for a dog in English too. Another word, dog, took over the everyday meaning and left hound for the hunting breeds.",
+      "source": "Wiktionary: hound (English), Hund (German)",
+      "reviewed": false
+    },
+    {
+      "id": "knight-knecht",
+      "lang": "de",
+      "english": { "form": "knight", "meaning": "a mounted warrior of noble rank" },
+      "foreign": { "form": "Knecht", "meaning": "a servant or farmhand" },
+      "ancestor": "Proto-West-Germanic *knehtu",
+      "choices": ["a servant or farmhand", "a soldier on horseback", "a young nobleman"],
+      "history": "Both began as a word for a boy or young man in service. English raised it to a noble rank, while German let it stay at the humble end.",
+      "source": "Wiktionary: knight (English), Knecht (German)",
+      "reviewed": false
+    },
+    {
+      "id": "knight-knaegt",
+      "lang": "da",
+      "english": { "form": "knight", "meaning": "a mounted warrior of noble rank" },
+      "foreign": { "form": "knægt", "meaning": "a lad or young fellow" },
+      "ancestor": "Proto-West-Germanic *knehtu",
+      "choices": ["a lad or young fellow", "a soldier", "a servant girl"],
+      "history": "Danish took the word from Low German, where it meant a boy or servant. It now means a young lad, far from the knight of English.",
+      "source": "Wiktionary: knight (English), knægt (Danish)",
+      "reviewed": false
+    },
+    {
+      "id": "sky-sky",
+      "lang": "nb",
+      "english": { "form": "sky", "meaning": "the space above us, where the sun and clouds appear" },
+      "foreign": { "form": "sky", "meaning": "a cloud" },
+      "ancestor": "Proto-Germanic *skiwją",
+      "choices": ["a cloud", "the sky", "fog"],
+      "history": "English borrowed this word from Old Norse, where it meant a cloud. In English it came to mean the heavens as a whole, while Norwegian still uses it for a single cloud.",
+      "source": "Wiktionary: sky (English), sky (Norwegian Bokmål)",
+      "reviewed": false
+    },
+    {
+      "id": "timber-zimmer",
+      "lang": "de",
+      "english": { "form": "timber", "meaning": "wood prepared for building" },
+      "foreign": { "form": "Zimmer", "meaning": "a room" },
+      "ancestor": "Proto-Germanic *timbrą",
+      "choices": ["a room", "building wood", "a wooden house"],
+      "history": "The old word meant building material and also a structure built from it. German let the sense slide from the timber building to a room inside it.",
+      "source": "Wiktionary: timber (English), Zimmer (German)",
+      "reviewed": false
+    },
+    {
+      "id": "read-raten",
+      "lang": "de",
+      "english": { "form": "read", "meaning": "to look at writing and understand it" },
+      "foreign": { "form": "raten", "meaning": "to guess, or to advise" },
+      "ancestor": "Proto-Germanic *rēdaną",
+      "choices": ["to guess, or to advise", "to read aloud", "to count"],
+      "history": "The older sense was to give counsel and to work out the meaning of something puzzling. English narrowed it to making sense of written signs, while German kept the advising and guessing.",
+      "source": "Wiktionary: read (English), raten (German)",
+      "reviewed": false
+    },
+    {
+      "id": "fare-fahren",
+      "lang": "de",
+      "english": { "form": "fare", "meaning": "the price of a journey" },
+      "foreign": { "form": "fahren", "meaning": "to travel or drive" },
+      "ancestor": "Proto-Germanic *faraną",
+      "choices": ["to travel or drive", "to pay", "to carry"],
+      "history": "The verb meant to go or travel, and German still uses it that way for any vehicle. English kept the noun for the cost of a trip, and the verb survives only in words like farewell.",
+      "source": "Wiktionary: fare (English), fahren (German)",
+      "reviewed": false
+    },
+    {
+      "id": "harvest-herbst",
+      "lang": "de",
+      "english": { "form": "harvest", "meaning": "the gathering of ripe crops" },
+      "foreign": { "form": "Herbst", "meaning": "autumn" },
+      "ancestor": "Proto-Germanic *harbistaz",
+      "choices": ["autumn", "the gathering of crops", "a feast"],
+      "history": "The word named the season when crops are gathered. English kept the activity, and in the end a French word, autumn, took over as the name of the season.",
+      "source": "Wiktionary: harvest (English), Herbst (German)",
+      "reviewed": false
+    },
+    {
+      "id": "gift-gift",
+      "lang": "de",
+      "english": { "form": "gift", "meaning": "a present" },
+      "foreign": { "form": "Gift", "meaning": "poison" },
+      "ancestor": "Proto-Germanic *giftiz",
+      "choices": ["poison", "a present", "a talent"],
+      "history": "Both come from the idea of something given. English kept the happy sense of a present, while German narrowed it to a harmful dose, so it is a classic false friend.",
+      "source": "Wiktionary: gift (English), Gift (German)",
+      "reviewed": false
+    },
+    {
+      "id": "stool-stuhl",
+      "lang": "de",
+      "english": { "form": "stool", "meaning": "a seat with no back" },
+      "foreign": { "form": "Stuhl", "meaning": "a chair" },
+      "ancestor": "Proto-Germanic *stōlaz",
+      "choices": ["a chair", "a bench", "a throne"],
+      "history": "The word meant a seat of any kind, even a throne. English left it with the simplest seat, while German uses it for the ordinary chair.",
+      "source": "Wiktionary: stool (English), Stuhl (German)",
+      "reviewed": false
+    },
+    {
+      "id": "fast-fest",
+      "lang": "de",
+      "english": { "form": "fast", "meaning": "quick" },
+      "foreign": { "form": "fest", "meaning": "firm or fixed" },
+      "ancestor": "Proto-Germanic *fastuz",
+      "choices": ["firm or fixed", "quick", "tired"],
+      "history": "The old meaning was firmly in place, and that survives in German. English still has it in words like stand fast, and the sense of moving quickly grew out of holding on hard and pressing forward.",
+      "source": "Wiktionary: fast (English), fest (German)",
+      "reviewed": false
+    },
+    {
+      "id": "sheen-schoon",
+      "lang": "nl",
+      "english": { "form": "sheen", "meaning": "a soft shine on a surface" },
+      "foreign": { "form": "schoon", "meaning": "clean" },
+      "ancestor": "Proto-Germanic *skauniz",
+      "choices": ["clean", "beautiful", "shiny"],
+      "history": "The root meant bright or fair to look at. English kept the idea of shine, and Dutch moved from bright to spotless, to clean.",
+      "source": "Wiktionary: sheen (English), schoon (Dutch)",
+      "reviewed": false
+    },
+    {
+      "id": "fee-fe",
+      "lang": "nb",
+      "english": { "form": "fee", "meaning": "a payment charged for a service" },
+      "foreign": { "form": "fe", "meaning": "cattle or livestock" },
+      "ancestor": "Proto-Germanic *fehu",
+      "choices": ["cattle or livestock", "money", "a farm"],
+      "history": "In early farming societies livestock was wealth, so the word stood for both animals and property. English followed the money side and Norwegian kept the animals.",
+      "source": "Wiktionary: fee (English), fe (Norwegian Bokmål)",
+      "reviewed": false
+    },
+    {
+      "id": "mood-mod",
+      "lang": "sv",
+      "english": { "form": "mood", "meaning": "a state of mind or feeling" },
+      "foreign": { "form": "mod", "meaning": "courage" },
+      "ancestor": "Proto-Germanic *mōdaz",
+      "choices": ["courage", "a feeling", "anger"],
+      "history": "The old word covered the whole inner spirit, including its boldness. English settled on the changing state of mind, while Swedish kept the brave side.",
+      "source": "Wiktionary: mood (English), mod (Swedish)",
+      "reviewed": false
+    },
+    {
+      "id": "board-bord",
+      "lang": "is",
+      "english": { "form": "board", "meaning": "a flat piece of wood" },
+      "foreign": { "form": "borð", "meaning": "a table" },
+      "ancestor": "Proto-Germanic *burdą",
+      "choices": ["a table", "a plank", "a shelf"],
+      "history": "The word meant a plank, and a table is just planks put to use. English kept the plank, and Icelandic uses the word for the table itself.",
+      "source": "Wiktionary: board (English), borð (Icelandic)",
+      "reviewed": false
+    },
+    {
+      "id": "meat-mat",
+      "lang": "sv",
+      "english": { "form": "meat", "meaning": "the flesh of animals eaten as food" },
+      "foreign": { "form": "mat", "meaning": "food" },
+      "ancestor": "Proto-Germanic *matiz",
+      "choices": ["food", "meat", "a meal"],
+      "history": "The word once meant food in general, and Swedish still has that. English narrowed it to the flesh of animals, though a trace of the old sense lives on in sweetmeat.",
+      "source": "Wiktionary: meat (English), mat (Swedish)",
+      "reviewed": false
+    },
+    {
+      "id": "thing-thing",
+      "lang": "is",
+      "english": { "form": "thing", "meaning": "an object or matter of any kind" },
+      "foreign": { "form": "þing", "meaning": "an assembly or parliament" },
+      "ancestor": "Proto-Germanic *þingą",
+      "choices": ["an assembly or parliament", "an object", "a lawsuit"],
+      "history": "The word first meant a meeting where matters were settled. English moved from the matters discussed to any matter or object, while Icelandic kept the meeting, as in the Althing.",
+      "source": "Wiktionary: thing (English), þing (Icelandic)",
+      "reviewed": false
+    },
+    {
+      "id": "tide-zeit",
+      "lang": "de",
+      "english": { "form": "tide", "meaning": "the regular rise and fall of the sea" },
+      "foreign": { "form": "Zeit", "meaning": "time" },
+      "ancestor": "Proto-Germanic *tīdiz",
+      "choices": ["time", "the sea", "a season"],
+      "history": "The word meant a span of time, and English still has it in yuletide and eventide. The sea's rhythm took the name, until tide meant mostly the water.",
+      "source": "Wiktionary: tide (English), Zeit (German)",
+      "reviewed": false
+    }
+  ],
+  "oddSets": [
+    {
+      "id": "and-och",
+      "gloss": "and",
+      "items": [
+        { "lang": "en", "form": "and" },
+        { "lang": "de", "form": "und" },
+        { "lang": "nl", "form": "en" },
+        { "lang": "sv", "form": "och" }
+      ],
+      "odd": "sv",
+      "reason": "English, German and Dutch share one old word. Swedish och comes from the Old Norse ok, a different word that also gave Danish and Norwegian og.",
+      "source": "Wiktionary: and, und, en (Dutch), och",
+      "reviewed": false
+    },
+    {
+      "id": "dog-hund",
+      "gloss": "dog",
+      "items": [
+        { "lang": "en", "form": "dog" },
+        { "lang": "de", "form": "Hund" },
+        { "lang": "nl", "form": "hond" },
+        { "lang": "sv", "form": "hund" }
+      ],
+      "odd": "en",
+      "reason": "German, Dutch and Swedish all use the old shared word for dog. English dog is a newer word of unclear origin, and the old word survives in English only as hound.",
+      "source": "Wiktionary: dog, Hund, hond, hund",
+      "reviewed": false
+    },
+    {
+      "id": "city-stad",
+      "gloss": "town or city",
+      "items": [
+        { "lang": "en", "form": "town" },
+        { "lang": "de", "form": "Stadt" },
+        { "lang": "nl", "form": "stad" },
+        { "lang": "sv", "form": "stad" }
+      ],
+      "odd": "en",
+      "reason": "German, Dutch and Swedish use a word related to English stead, a place. English town is a different word, once meaning a fenced farm, like German Zaun.",
+      "source": "Wiktionary: town, Stadt, stad (Dutch), stad (Swedish)",
+      "reviewed": false
+    },
+    {
+      "id": "eat-borda",
+      "gloss": "to eat",
+      "items": [
+        { "lang": "en", "form": "eat" },
+        { "lang": "de", "form": "essen" },
+        { "lang": "sv", "form": "äta" },
+        { "lang": "is", "form": "borða" }
+      ],
+      "odd": "is",
+      "reason": "English, German and Swedish share the old verb for eating. Icelandic borða is built on borð, the table, so it began as to sit at table.",
+      "source": "Wiktionary: eat, essen, äta, borða",
+      "reviewed": false
+    },
+    {
+      "id": "thing-sak",
+      "gloss": "thing",
+      "items": [
+        { "lang": "en", "form": "thing" },
+        { "lang": "de", "form": "Ding" },
+        { "lang": "nl", "form": "ding" },
+        { "lang": "sv", "form": "sak" }
+      ],
+      "odd": "sv",
+      "reason": "English, German and Dutch use the word that first meant an assembly. Swedish sak, the everyday word, comes from a word for a legal case, related to English sake.",
+      "source": "Wiktionary: thing, Ding, ding (Dutch), sak",
+      "reviewed": false
+    },
+    {
+      "id": "speak-tala",
+      "gloss": "to speak",
+      "items": [
+        { "lang": "en", "form": "speak" },
+        { "lang": "de", "form": "sprechen" },
+        { "lang": "nl", "form": "spreken" },
+        { "lang": "sv", "form": "tala" }
+      ],
+      "odd": "sv",
+      "reason": "English, German and Dutch share one verb for speaking. Swedish tala comes from a different root, the one behind English tell and German zählen, to count.",
+      "source": "Wiktionary: speak, sprechen, spreken, tala",
+      "reviewed": false
+    },
+    {
+      "id": "run-springa",
+      "gloss": "to run",
+      "items": [
+        { "lang": "en", "form": "run" },
+        { "lang": "de", "form": "rennen" },
+        { "lang": "nl", "form": "rennen" },
+        { "lang": "sv", "form": "springa" }
+      ],
+      "odd": "sv",
+      "reason": "English, German and Dutch use the old verb for running. Swedish springa is the verb behind English spring and German springen, which in Swedish came to mean running.",
+      "source": "Wiktionary: run, rennen, rennen (Dutch), springa",
+      "reviewed": false
+    },
+    {
+      "id": "sea-hav",
+      "gloss": "the sea",
+      "items": [
+        { "lang": "en", "form": "sea" },
+        { "lang": "de", "form": "See" },
+        { "lang": "nl", "form": "zee" },
+        { "lang": "sv", "form": "hav" }
+      ],
+      "odd": "sv",
+      "reason": "English, German and Dutch share one old word for sea. Swedish hav is a different word, from Old Norse haf, whose relative in German is Haff, a coastal lagoon.",
+      "source": "Wiktionary: sea, See, zee, hav",
+      "reviewed": false
+    }
+  ]
+}

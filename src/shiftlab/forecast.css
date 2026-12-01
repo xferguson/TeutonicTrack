@@ -1,0 +1,8 @@
+/* Forecast: one question per language. Colours come from the theme tokens only; the choices reuse .choice from shiftlab.css. */
+.forecast-lang { margin: var(--space-3) 0; padding-left: var(--space-3); border-left: 3px solid var(--lang, var(--border)); }
+.forecast-lang .lang-name { margin: 0 0 var(--space-2); color: var(--lang, var(--fg)); font-weight: 700; }
+.forecast-hint { margin: var(--space-2) 0; padding: var(--space-2) var(--space-3); border: 1px dashed var(--accent); border-radius: var(--radius); }
+.forecast-hint p { margin: var(--space-2) 0; }
+.choice mark { background: transparent; color: var(--lang, var(--accent)); font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; }
+.forecast .results { margin: 0; }
+.forecast .results p { margin: 0.2rem 0; }
