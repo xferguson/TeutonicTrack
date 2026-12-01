@@ -1,6 +1,6 @@
 # I5 Drag and hints
 
-Status: planned
+Status: in progress
 
 Depends on: none (I3 done)
 
