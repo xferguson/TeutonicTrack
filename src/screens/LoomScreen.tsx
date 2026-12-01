@@ -4,8 +4,9 @@ import type { RoundState } from '../contracts/round';
 import type { Speaker } from '../contracts/speaker';
 import { language } from '../lang/languages';
 import { fitCorners, SLOT, wordScale } from '../loom/geometry';
+import { nextIndex, startIndex } from '../loom/progress';
 import { createRound, isComplete, place } from '../loom/round';
-import { soundOn } from '../settings/store';
+import { loomThreadId, setLoomThread, soundOn } from '../settings/store';
 
 interface Props {
   threads: Thread[];
@@ -17,14 +18,16 @@ const INSTRUCTION = 'Tap a word, then tap its language.';
 
 /** Remount (via `key`) when threads or active languages change. */
 export function LoomScreen({ threads, active, speaker }: Props) {
-  const [index, setIndex] = useState(0);
-  const [round, setRound] = useState<RoundState>(() => createRound(threads[0], active));
+  // the position lives in the settings store, so a remount (language change) or reload keeps it
+  const [index, setIndex] = useState(() => startIndex(threads, loomThreadId.value));
+  const [round, setRound] = useState<RoundState>(() => createRound(threads[index], active));
   const [selected, setSelected] = useState<string | null>(null);
   const [message, setMessage] = useState(INSTRUCTION);
 
   function nextRound() {
-    const next = (index + 1) % threads.length;
+    const next = nextIndex(index, threads.length);
     setIndex(next);
+    void setLoomThread(threads[next].id);
     setRound(createRound(threads[next], active));
     setSelected(null);
     setMessage(INSTRUCTION);

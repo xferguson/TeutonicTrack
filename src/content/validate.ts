@@ -5,7 +5,10 @@ import { LANGUAGES } from '../lang/languages';
 const TIER_SET: Record<ThreadTier, true> = { function: true, core: true, drift: true, compound: true, affix: true };
 const TIERS = Object.keys(TIER_SET);
 const LANG_CODES = new Set<string>(LANGUAGES.map((l) => l.code));
-const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+/** Every Thread field, keyed so the compiler flags a field added to the contract but not here. */
+const THREAD_KEY_SET: Record<keyof Thread, true> = { id: true, tier: true, gloss: true, forms: true, rules: true, why: true };
+const THREAD_KEYS = new Set<string>(Object.keys(THREAD_KEY_SET));
+const SLUG =/^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
 type Fail = (msg: string) => never;
 
@@ -32,6 +35,8 @@ function validateThread(raw: unknown, index: number): Thread {
     throw new Error(`Invalid content: thread #${index}${id}: ${msg}`);
   };
   if (!isRecord(raw)) return fail('expected an object');
+  for (const key of Object.keys(raw))
+    if (!THREAD_KEYS.has(key)) fail(`unknown key "${key}" (expected ${[...THREAD_KEYS].join(', ')})`);
 
   const id = cleanString(raw.id, 'id', fail);
   if (!SLUG.test(id)) fail('id must be a kebab-case slug (lowercase letters, digits and hyphens)');
@@ -69,13 +74,22 @@ function validateThread(raw: unknown, index: number): Thread {
  */
 export function validateThreads(input: unknown): Thread[] {
   if (!Array.isArray(input)) throw new Error('Invalid content: expected an array of threads');
-  const firstIndex = new Map<string, number>();
+  const byId = new Map<string, number>();
+  // the English clue identifies the round, so it must be unique too
+  const byClue = new Map<string, { index: number; id: string }>();
   return input.map((raw, index) => {
     const thread = validateThread(raw, index);
-    const prior = firstIndex.get(thread.id);
-    if (prior !== undefined)
-      throw new Error(`Invalid content: thread #${index} ("${thread.id}"): duplicate id, first used by thread #${prior}`);
-    firstIndex.set(thread.id, index);
+    const where = `Invalid content: thread #${index} ("${thread.id}")`;
+    const prior = byId.get(thread.id);
+    if (prior !== undefined) throw new Error(`${where}: duplicate id, first used by thread #${prior}`);
+    byId.set(thread.id, index);
+    const clue = thread.forms.en.toLowerCase();
+    const same = byClue.get(clue);
+    if (same)
+      throw new Error(
+        `${where}: forms.en "${thread.forms.en}" duplicates the English clue of thread #${same.index} ("${same.id}")`,
+      );
+    byClue.set(clue, { index, id: thread.id });
     return thread;
   });
 }

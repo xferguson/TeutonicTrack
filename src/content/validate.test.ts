@@ -63,6 +63,19 @@ describe('validateThreads', () => {
     );
   });
 
+  it.each(['rule', 'Why', 'notes'])('rejects the unknown key %s, naming thread and key', (key) => {
+    expect(() => validateThreads([{ ...house(), [key]: 'x' }])).toThrow(
+      new RegExp(`thread #0 \\("house"\\): unknown key "${key}"`),
+    );
+  });
+
+  it('rejects duplicate English clues, ignoring case', () => {
+    const home = { id: 'home', tier: 'core', gloss: 'home', forms: { en: 'House', de: 'Heim' } };
+    expect(() => validateThreads([house(), home])).toThrow(
+      /thread #1 \("home"\): forms\.en "House" duplicates the English clue of thread #0 \("house"\)/,
+    );
+  });
+
   it('does not return the caller’s objects, so later mutation cannot corrupt them', () => {
     const input = [house()];
     const [out] = validateThreads(input);

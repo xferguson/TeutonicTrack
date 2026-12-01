@@ -26,7 +26,10 @@ export async function currentThread(page: Page): Promise<Thread> {
   return thread;
 }
 
-export const langName = (code: LangCode) => LANGUAGES.find((l) => l.code === code)!.name;
+/** The Loom's own status line (scoped, so the app's update banner can't match). */
+export const loomStatus = (page: Page) => page.getByRole('region', { name: 'The Loom' }).getByRole('status');
+
+export const langName =(code: LangCode) => LANGUAGES.find((l) => l.code === code)!.name;
 
 /** Tap the tile showing `word`, then the corner for `lang`, and check it landed. */
 export async function placeWord(page: Page, word: string, lang: LangCode) {
@@ -43,6 +46,6 @@ export async function solveRound(page: Page): Promise<Thread> {
     els.map((e) => e.getAttribute('data-lang')),
   );
   for (const lang of empty as LangCode[]) await placeWord(page, thread.forms[lang]!, lang);
-  await expect(page.getByRole('status')).toHaveText(`Woven: ${thread.gloss}.`);
+  await expect(loomStatus(page)).toHaveText(`Woven: ${thread.gloss}.`);
   return thread;
 }

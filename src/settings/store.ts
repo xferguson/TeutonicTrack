@@ -87,6 +87,10 @@ const languages = new Setting<LangCode[]>('activeLangs', DEFAULT_LANGS, (raw) =>
   return langs.length > 0 ? langs : null;
 });
 
+const loomThread = new Setting<string | null>('loomThread', null, (raw) =>
+  typeof raw === 'string' && raw !== '' ? raw : null,
+);
+
 /** Sound is off until the learner turns it on (design direction). */
 export const soundOn = sound.value;
 
@@ -98,9 +102,14 @@ export const settingsLoaded = signal(false);
 
 export async function loadSettings(): Promise<void> {
   try {
-    const [s, l] = await Promise.all([getSetting<unknown>('soundOn', null), getSetting<unknown>('activeLangs', null)]);
+    const [s, l, t] = await Promise.all([
+      getSetting<unknown>('soundOn', null),
+      getSetting<unknown>('activeLangs', null),
+      getSetting<unknown>('loomThread', null),
+    ]);
     sound.loaded(s);
     languages.loaded(l);
+    loomThread.loaded(t);
   } finally {
     settingsLoaded.value = true;
   }
@@ -124,8 +133,17 @@ export function setLanguageActive(code: LangCode, on: boolean): Promise<boolean>
   });
 }
 
+/** Id of the thread the Loom is on, so it keeps its place across remounts and reloads; null at the start. */
+export const loomThreadId = loomThread.value;
+
+/** Remember the thread the Loom is on. Returns false if saving failed. */
+export function setLoomThread(id: string): Promise<boolean> {
+  return loomThread.change(() => id);
+}
+
 export function resetSettingsForTests(): void {
   sound.reset();
   languages.reset();
+  loomThread.reset();
   settingsLoaded.value = false;
 }
