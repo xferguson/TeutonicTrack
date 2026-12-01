@@ -1,6 +1,6 @@
 # Tracer bullet, small increments, orchestrated agents
 
-Status: accepted
+Status: accepted, amended by `2026-12-01-parallel-sessions.md` (claims, per-increment briefs, several sessions)
 
 ## Context
 

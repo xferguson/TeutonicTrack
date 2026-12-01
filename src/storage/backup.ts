@@ -47,3 +47,8 @@ export async function requestPersistentStorage(): Promise<boolean> {
   if (await navigator.storage.persisted()) return true;
   return navigator.storage.persist();
 }
+
+/** Whether the browser has granted persistent storage (does not prompt). */
+export async function isStoragePersisted(): Promise<boolean> {
+  return (await navigator.storage?.persisted?.()) ?? false;
+}
