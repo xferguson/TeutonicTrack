@@ -7,7 +7,7 @@ import type { PlacementEvent } from '../contracts/round';
 import { language } from '../lang/languages';
 import { ruleCatalogue } from '../loom/roundEndRules';
 import type { ModeProps } from '../screens/ShiftLabScreen';
-import { cards as storedCards, loadCards } from '../srs/cardStore';
+import { cards as storedCards, whenCardsLoaded } from '../srs/cardStore';
 import {
   answer,
   highlight,
@@ -43,7 +43,7 @@ export function ForecastMode(props: ModeProps) {
   const [failure, setFailure] = useState<string | null>(null);
   // "Never seen" is judged only after the stored cards have loaded.
   useEffect(() => {
-    loadSeen(loadCards, () => storedCards.peek()).then(setSeen, (err: unknown) => {
+    loadSeen(whenCardsLoaded, () => storedCards.peek()).then(setSeen, (err: unknown) => {
       console.error('Could not load your words', err);
       setFailure('Your words could not be loaded, so Forecast cannot tell which are new.');
     });

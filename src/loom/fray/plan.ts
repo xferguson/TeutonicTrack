@@ -1,5 +1,6 @@
 import type { CardRecord } from '../../contracts/cards';
 import type { LangCode, Thread } from '../../contracts/content';
+import { cardsLoaded } from '../../srs/cardStore';
 import { cardId } from '../../srs/scheduler';
 import { chooseGaps, pickDecoys } from './gaps';
 import type { FrayPlan } from './round';
@@ -18,7 +19,7 @@ export function isStrong(card: CardRecord | undefined): boolean {
 /**
  * Decide whether this thread should come frayed, and how. Pure.
  * Frays the active language whose card is strongest; null when no active card is strong
- * (which includes every thread the learner has not met).
+ * (which includes every thread the learner has not met), and until the stored cards have loaded.
  */
 export function planFray(
   thread: Thread,
@@ -26,6 +27,7 @@ export function planFray(
   cards: ReadonlyMap<string, CardRecord>,
   rng: () => number = Math.random,
 ): FrayPlan | null {
+  if (!cardsLoaded.peek()) return null;
   const candidates = [...new Set(active)]
     .filter((l) => l !== 'en' && thread.forms[l] !== undefined)
     .map((lang) => ({ lang, card: cards.get(cardId(thread.id, lang)) }))

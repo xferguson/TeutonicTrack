@@ -1,6 +1,6 @@
 # C4 A cards-loaded signal, and rate "Hard" only after a real hint
 
-Status: planned
+Status: done
 
 Depends on: C3
 

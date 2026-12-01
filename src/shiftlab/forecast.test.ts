@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import type { CardRecord } from '../contracts/cards';
 import type { LangCode, Thread } from '../contracts/content';
+import { HINT_AFTER_MISSES } from '../loom/hints';
 import { cardId, newCard, ratingFor } from '../srs/scheduler';
 import {
   answer,
@@ -357,11 +358,11 @@ describe('a Forecast session and the scheduler', () => {
     expect(s.items.de!.wrong).toEqual(['x1', 'x2']);
   });
 
-  it('a correct answer after a miss emits Hard and is outcome miss', () => {
+  it('a correct answer after one miss (no hint) emits Good and is outcome miss', () => {
     const s = answer(newSession(round), round, 'de', 'x1').state;
     const { state, event } = answer(s, round, 'de', 'd1');
     expect(event).toEqual({ threadId: 'w1', lang: 'de', result: 'correct', priorMisses: 1 });
-    expect(ratingFor(event!)).toBe('hard');
+    expect(ratingFor(event!)).toBe('good');
     expect(state.items.de!.outcome).toBe('miss');
   });
 
@@ -369,7 +370,7 @@ describe('a Forecast session and the scheduler', () => {
     const s = useHint(newSession(round));
     expect(s.hintUsed).toBe(true);
     const { state, event } = answer(s, round, 'nl', 'n1');
-    expect(event).toEqual({ threadId: 'w1', lang: 'nl', result: 'correct', priorMisses: 1 });
+    expect(event).toEqual({ threadId: 'w1', lang: 'nl', result: 'correct', priorMisses: HINT_AFTER_MISSES });
     expect(ratingFor(event!)).toBe('hard');
     expect(state.items.nl!.outcome).toBe('hint');
   });
@@ -378,9 +379,9 @@ describe('a Forecast session and the scheduler', () => {
     const hinted = useHint(newSession(round));
     const wrong = answer(hinted, round, 'de', 'x1');
     expect(ratingFor(wrong.event!)).toBe('again');
-    expect(wrong.event!.priorMisses).toBe(1);
+    expect(wrong.event!.priorMisses).toBe(HINT_AFTER_MISSES);
     const right = answer(wrong.state, round, 'de', 'd1');
-    expect(right.event!.priorMisses).toBe(2);
+    expect(right.event!.priorMisses).toBe(HINT_AFTER_MISSES + 1);
     expect(ratingFor(right.event!)).toBe('hard');
     expect(right.state.items.de!.outcome).toBe('miss');
   });

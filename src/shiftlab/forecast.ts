@@ -2,6 +2,7 @@ import type { CardRecord } from '../contracts/cards';
 import type { LangCode, Thread } from '../contracts/content';
 import type { PlacementEvent } from '../contracts/round';
 import { shuffle, type Random } from '../lib/random';
+import { HINT_AFTER_MISSES } from '../loom/hints';
 import { cardId } from '../srs/scheduler';
 import type { RuleExample } from './detective';
 
@@ -211,7 +212,7 @@ export function answer(
     threadId: round.thread.id,
     lang,
     result: correct ? 'correct' : 'wrong',
-    priorMisses: current.wrong.length + (state.hintUsed ? 1 : 0),
+    priorMisses: current.wrong.length + (state.hintUsed ? HINT_AFTER_MISSES : 0),
   };
   const next: ItemState = correct
     ? { wrong: current.wrong, outcome: current.wrong.length > 0 ? 'miss' : state.hintUsed ? 'hint' : 'first' }

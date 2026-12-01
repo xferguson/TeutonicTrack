@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { PlacementEvent } from '../contracts/round';
+import { HINT_AFTER_MISSES } from '../loom/hints';
 import { cardId, newCard, parseCard, ratingFor, review } from './scheduler';
 
 const NOW = new Date('2026-12-01T10:00:00Z');
@@ -14,8 +15,13 @@ const ev = (over: Partial<PlacementEvent> = {}): PlacementEvent => ({
 describe('ratingFor', () => {
   it('first try is good, after misses is hard, wrong is again', () => {
     expect(ratingFor(ev())).toBe('good');
-    expect(ratingFor(ev({ priorMisses: 2 }))).toBe('hard');
+    expect(ratingFor(ev({ priorMisses: HINT_AFTER_MISSES }))).toBe('hard');
     expect(ratingFor(ev({ result: 'wrong' }))).toBe('again');
+  });
+
+  it('one miss without a hint is still good: Hard needs a hint actually shown', () => {
+    expect(ratingFor(ev({ priorMisses: HINT_AFTER_MISSES - 1 }))).toBe('good');
+    expect(ratingFor(ev({ priorMisses: HINT_AFTER_MISSES + 1 }))).toBe('hard');
   });
 });
 

@@ -8,12 +8,37 @@ import { parseCard, review } from './scheduler';
 /** All cards, in memory. Reviews update this first, then persist in order. */
 export const cards = signal<ReadonlyMap<string, CardRecord>>(new Map());
 
+/** True once the stored cards have been read, or the read failed (see `whenCardsLoaded`). */
+export const cardsLoaded = signal(false);
+let loadError: unknown;
+let inflight: Promise<void> | null = null;
+
 /** Ids reviewed in this session: a load must never overwrite them. */
 const touched = new Set<string>();
 let queue: Promise<unknown> = Promise.resolve();
 
 /** Load stored cards. Invalid records are skipped with a warning; newer in-memory reviews win. */
 export async function loadCards(): Promise<void> {
+  try {
+    await readStored();
+    loadError = undefined;
+  } catch (err) {
+    loadError = err;
+    throw err;
+  } finally {
+    cardsLoaded.value = true;
+  }
+}
+
+/** Resolves once the cards are loaded (starting the load if needed); rejects if the load failed. */
+export async function whenCardsLoaded(): Promise<void> {
+  if (!cardsLoaded.value) {
+    inflight ??= loadCards().finally(() => (inflight = null));
+    await inflight;
+  } else if (loadError !== undefined) throw loadError;
+}
+
+async function readStored(): Promise<void> {
   const stored = await (await getDB()).getAll('cards');
   const merged = new Map(cards.value);
   for (const raw of stored) {
@@ -48,6 +73,9 @@ export function startScheduling(clock: () => Date = () => new Date()): () => voi
 
 export function resetCardsForTests(): void {
   cards.value = new Map();
+  cardsLoaded.value = false;
+  loadError = undefined;
+  inflight = null;
   touched.clear();
   queue = Promise.resolve();
 }
