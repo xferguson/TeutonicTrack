@@ -1,6 +1,6 @@
 # D4 Output, overrides and regeneration
 
-Status: planned
+Status: done (PR #25)
 
 Depends on: D2, D3
 
