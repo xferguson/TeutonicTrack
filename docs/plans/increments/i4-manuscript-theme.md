@@ -1,6 +1,6 @@
 # I4 Manuscript theme
 
-Status: planned
+Status: in progress
 
 Depends on: none
 
