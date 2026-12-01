@@ -1,6 +1,7 @@
 import { defineConfig, devices } from '@playwright/test';
 
-const PORT = 4173;
+// Parallel worktrees must not share a preview server: set E2E_PORT to a free port of your own.
+const PORT = Number(process.env.E2E_PORT ?? 4173);
 const BASE = process.env.BASE_PATH ?? '/TeutonicTrack/';
 
 export default defineConfig({
