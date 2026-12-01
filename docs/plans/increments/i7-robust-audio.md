@@ -1,6 +1,6 @@
 # I7 Robust audio
 
-Status: planned
+Status: done (PR #14)
 
 Depends on: none
 
