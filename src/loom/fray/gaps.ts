@@ -1,11 +1,28 @@
-/** Letters that show a sound rule, keyed by rule id (one table, easy to extend). Unknown ids are ignored. */
+/** Letters that show a sound rule, keyed by rule id in data/rules/catalogue.json (a test keeps the keys real). Unknown ids are ignored. */
 export const RULE_LETTERS: Record<string, string[]> = {
   't-z': ['z'],
-  'th-d': ['d'],
+  't-tz': ['t', 'z'],
+  'p-pf': ['p', 'f'],
   'p-f': ['f'],
-  'p-pf': ['f'],
-  'k-ch': ['k', 'c', 'h'],
+  'k-ch': ['c', 'h'],
   'd-t': ['t'],
+  'th-d': ['d'],
+  'th-t': ['t'],
+  'th-thorn': ['þ'],
+  'th-eth': ['ð'],
+  'd-eth': ['ð'],
+  'sh-sch': ['s', 'c', 'h'],
+  'v-b': ['b'],
+  'f-v': ['v'],
+  's-z': ['z'],
+  'ou-au': ['a', 'u'],
+  'i-ei': ['e', 'i'],
+  'i-ij': ['i', 'j'],
+  'ee-ie': ['i', 'e'],
+  'umlaut-e-ae': ['ä'],
+  't-d': ['d'],
+  'p-b': ['b'],
+  'k-g': ['g'],
 };
 
 const MAX_GAPS = 4;

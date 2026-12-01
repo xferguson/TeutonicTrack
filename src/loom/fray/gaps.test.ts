@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import catalogue from '../../../data/rules/catalogue.json' with { type: 'json' };
 import { chooseGaps, gapCount, RULE_LETTERS } from './gaps';
 
 /** A deterministic "random" source that walks through fixed values. */
@@ -6,6 +7,20 @@ const seq = (...xs: number[]) => {
   let i = 0;
   return () => xs[i++ % xs.length];
 };
+
+describe('RULE_LETTERS', () => {
+  const ids = new Set(catalogue.rules.map((r) => r.id));
+  it('only names rules that exist in the D1 catalogue', () => {
+    const unknown = Object.keys(RULE_LETTERS).filter((k) => !ids.has(k));
+    expect(unknown).toEqual([]);
+  });
+  it('maps each rule to non-empty lower-case single letters', () => {
+    for (const letters of Object.values(RULE_LETTERS)) {
+      expect(letters.length).toBeGreaterThan(0);
+      for (const l of letters) expect(Array.from(l)).toHaveLength(1);
+    }
+  });
+});
 
 describe('gapCount', () => {
   it('removes one letter from short words and never more than four', () => {

@@ -1,6 +1,6 @@
 # I11 Fray build tier
 
-Status: in review
+Status: done (PR #22)
 
 Depends on: I5, I8
 
