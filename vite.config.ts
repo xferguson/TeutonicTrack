@@ -1,5 +1,6 @@
 /// <reference types="vitest/config" />
 import { defineConfig } from 'vite';
+import preact from '@preact/preset-vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
 // GitHub Pages serves project sites from /<repo>/. Override with BASE_PATH if needed
@@ -9,6 +10,7 @@ const base = process.env.BASE_PATH ?? '/TeutonicTrack/';
 export default defineConfig({
   base,
   plugins: [
+    preact(),
     VitePWA({
       registerType: 'prompt',
       includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
