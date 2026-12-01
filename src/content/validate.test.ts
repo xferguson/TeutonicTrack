@@ -19,8 +19,8 @@ describe('validateThreads', () => {
     expect(validateThreads([t])).toEqual([t]);
   });
 
-  it('accepts an empty array', () => {
-    expect(validateThreads([])).toEqual([]);
+  it('rejects an empty array, since the Loom needs at least one thread', () => {
+    expect(() => validateThreads([])).toThrow(/Invalid content: expected at least one thread/);
   });
 
   it('rejects a non-array', () => {

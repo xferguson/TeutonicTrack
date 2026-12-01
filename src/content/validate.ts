@@ -74,6 +74,8 @@ function validateThread(raw: unknown, index: number): Thread {
  */
 export function validateThreads(input: unknown): Thread[] {
   if (!Array.isArray(input)) throw new Error('Invalid content: expected an array of threads');
+  // the Loom always shows a round, so it needs at least one thread
+  if (input.length === 0) throw new Error('Invalid content: expected at least one thread, got an empty array');
   const byId = new Map<string, number>();
   // the English clue identifies the round, so it must be unique too
   const byClue = new Map<string, { index: number; id: string }>();
