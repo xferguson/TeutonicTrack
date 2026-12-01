@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test';
+import { storedSetting } from './storage';
 
 test('plays one Loom round by tap-tap', async ({ page }) => {
   await page.goto('#/loom');
@@ -26,6 +27,7 @@ test('remembers the sound setting across reloads', async ({ page }) => {
   const toggle = page.getByLabel('Speak words as they are placed');
   await expect(toggle).not.toBeChecked();
   await toggle.check();
+  await expect.poll(() => storedSetting(page, 'soundOn')).toBe(true);
   await page.reload();
   await expect(page.getByLabel('Speak words as they are placed')).toBeChecked();
 });

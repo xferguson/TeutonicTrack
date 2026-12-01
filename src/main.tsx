@@ -10,7 +10,7 @@ import type { Thread } from './contracts/content';
 import { LoomScreen } from './screens/LoomScreen';
 import { Placeholder } from './screens/Placeholder';
 import { SettingsScreen } from './screens/SettingsScreen';
-import { activeLangs, loadSettings } from './settings/store';
+import { activeLangs, loadSettings, settingsLoaded } from './settings/store';
 import { requestPersistentStorage } from './storage';
 
 // Composition root: the only place concrete implementations are chosen.
@@ -46,7 +46,7 @@ function Screen() {
       return <Placeholder title="Tapestry" />;
     case 'loom':
       if (loadError.value) return <p role="alert">Could not load words: {loadError.value}</p>;
-      if (!threads.value) return <p class="muted">Loading…</p>;
+      if (!threads.value || !settingsLoaded.value) return <p class="muted">Loading…</p>;
       return (
         <LoomScreen
           key={activeLangs.value.join()}

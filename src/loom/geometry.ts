@@ -27,6 +27,18 @@ export function polygonCorners(n: number, radius: number): Point[] {
   });
 }
 
+/** Characters that fit across a slot at full size (see `.corner .word` in style.css). */
+export const WORD_FIT_CHARS = 8;
+
+/**
+ * Font scale for a word in a corner slot: 1 for short words, smaller for long ones so they fit
+ * rather than being cut off. Never below 0.5; anything longer wraps.
+ */
+export function wordScale(text: string): number {
+  const length = [...text.normalize('NFC')].length;
+  return Math.max(0.5, Math.min(1, WORD_FIT_CHARS / length));
+}
+
 /** Whether two slots of the same size, centred on a and b, share any area. */
 export function slotsOverlap(a: Point, b: Point, slot: Size): boolean {
   const eps = 1e-9;

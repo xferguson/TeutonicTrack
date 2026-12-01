@@ -24,7 +24,7 @@ main { max-width: 32rem; margin: 0 auto; padding: 1rem; }
 button { font: inherit; color: inherit; cursor: pointer; }
 
 .loom { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
-.board { position: relative; width: min(100%, 22rem); aspect-ratio: 1; }
+.board { position: relative; width: min(100%, 22rem); aspect-ratio: 1; container-type: inline-size; }
 .board svg { width: 100%; height: 100%; overflow: visible; }
 .frame { fill: none; stroke: var(--border); stroke-width: 0.6; }
 .thread { stroke: var(--accent); stroke-width: 0.8; }
@@ -32,12 +32,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
   position: absolute; transform: translate(-50%, -50%);
   /* width and height come from SLOT in src/loom/geometry.ts, so the layout maths holds */
   display: flex; flex-direction: column; align-items: center; justify-content: center;
-  padding: 0.125rem 0.25rem; overflow: hidden; border: 1px dashed var(--border); border-radius: 0.5rem; background: var(--card);
+  padding: 0.125rem 0.25rem; border: 1px dashed var(--border); border-radius: 0.5rem; background: var(--card);
 }
 .corner.filled { border-style: solid; border-color: var(--accent); }
 .corner:disabled { cursor: default; opacity: 1; }
-.corner .code { font-size: 0.7rem; line-height: 1.2; letter-spacing: 0.1em; color: var(--muted); }
-.corner .word { font-size: 1.05rem; line-height: 1.2; max-width: 100%; overflow-wrap: anywhere; }
+.corner .code { font-size: min(0.7rem, 3.4cqw); line-height: 1.2; letter-spacing: 0.1em; color: var(--muted); }
+/* Capped by board width so text never outgrows its fixed-size slot; --fit shrinks long words (wordScale). */
+.corner .word { font-size: calc(min(1.05rem, 5.1cqw) * var(--fit, 1)); line-height: 1.2; max-width: 100%; overflow-wrap: anywhere; }
 .status { min-height: 1.5em; margin: 0; text-align: center; }
 .tray { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; width: 100%; }
 .tile, .next { padding: 0.5rem 0.9rem; border: 1px solid var(--border); border-radius: 0.5rem; background: var(--card); font-size: 1.1rem; }

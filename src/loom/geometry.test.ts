@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { fitCorners, polygonCorners, slotsOverlap, SLOT, type Point, type Size } from './geometry';
+import { fitCorners, polygonCorners, slotsOverlap, SLOT, wordScale, WORD_FIT_CHARS, type Point, type Size } from './geometry';
 
 const close = (a: number, b: number) => Math.abs(a - b) < 1e-9;
 
@@ -75,5 +75,27 @@ describe('fitCorners', () => {
   it('works for other slot sizes', () => {
     const slot = { w: 20, h: 14 };
     for (let n = 2; n <= 8; n++) assertUsable(fitCorners(n, slot).points, slot);
+  });
+});
+
+describe('wordScale', () => {
+  it('leaves short words at full size', () => {
+    expect(wordScale('hus')).toBe(1);
+    expect(wordScale('x'.repeat(WORD_FIT_CHARS))).toBe(1);
+  });
+
+  it('shrinks long words in proportion so they fit the slot', () => {
+    expect(wordScale('ziekenhuis')).toBeCloseTo(WORD_FIT_CHARS / 10);
+    expect(wordScale('Wasserstoff')).toBeCloseTo(WORD_FIT_CHARS / 11);
+    expect(wordScale('Wasserstoff') * 11).toBeLessThanOrEqual(WORD_FIT_CHARS + 1e-9);
+  });
+
+  it('counts accented letters once', () => {
+    expect(wordScale('hús')).toBe(1);
+    expect(wordScale('sjúkrahúsið')).toBeCloseTo(WORD_FIT_CHARS / 11);
+  });
+
+  it('never shrinks below half size; longer words wrap instead', () => {
+    expect(wordScale('Krankenhausaufenthaltsdauer')).toBe(0.5);
   });
 });

@@ -3,7 +3,7 @@ import type { LangCode, Thread } from '../contracts/content';
 import type { RoundState } from '../contracts/round';
 import type { Speaker } from '../contracts/speaker';
 import { language } from '../lang/languages';
-import { fitCorners, SLOT } from '../loom/geometry';
+import { fitCorners, SLOT, wordScale } from '../loom/geometry';
 import { createRound, isComplete, place } from '../loom/round';
 import { soundOn } from '../settings/store';
 
@@ -72,7 +72,9 @@ export function LoomScreen({ threads, active, speaker }: Props) {
             onClick={() => onCorner(c.lang)}
           >
             <span class="code">{c.lang.toUpperCase()}</span>
-            <span class="word">{c.placed ?? '·'}</span>
+            <span class="word" style={{ '--fit': String(c.placed ? wordScale(c.placed) : 1) }}>
+              {c.placed ?? '·'}
+            </span>
           </button>
         ))}
       </div>

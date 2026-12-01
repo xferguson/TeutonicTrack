@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { storedSetting } from './storage';
 
 const corners = (page: Page) => page.getByRole('button', { name: / corner(:|,)/ });
 const langBox = (page: Page, name: string) => page.getByRole('checkbox', { name, exact: true });
@@ -10,6 +11,12 @@ async function enable(page: Page, names: string[]) {
     await langBox(page, name).check();
     await expect(langBox(page, name)).toBeChecked();
   }
+  // wait for the save to land, so a reload or a fresh page load sees it
+  const checked = await page
+    .getByRole('group', { name: 'Languages on the Loom' })
+    .getByRole('checkbox', { checked: true })
+    .count();
+  await expect.poll(async () => ((await storedSetting(page, 'activeLangs')) as string[] | undefined)?.length).toBe(checked);
 }
 
 test('toggling languages in Settings changes the corner count', async ({ page }) => {
@@ -64,6 +71,19 @@ test('remembers the active languages across reloads', async ({ page }) => {
   await page.getByRole('link', { name: 'Loom' }).click();
   await expect(corners(page)).toHaveCount(4);
   await expect(page.getByRole('button', { name: 'Danish corner, empty' })).toBeVisible();
+});
+
+test('opens the Loom with the stored languages, and a started round is not reset', async ({ page }) => {
+  await enable(page, ['Danish']);
+  await page.goto('#/loom');
+  await page.reload();
+  // the very first board already has the stored languages
+  await expect(page.getByRole('button', { name: /English corner/ })).toBeVisible();
+  expect(await corners(page).count()).toBe(4);
+  await page.getByRole('button', { name: 'Haus', exact: true }).click();
+  await page.getByRole('button', { name: 'German corner, empty' }).click();
+  await page.waitForTimeout(300);
+  await expect(page.getByRole('button', { name: 'German corner: Haus' })).toBeVisible();
 });
 
 test('corners stay on screen and apart on a 360 px phone at every N', async ({ page }) => {
