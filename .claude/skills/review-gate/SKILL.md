@@ -19,4 +19,5 @@ Argument: PR number.
    - brief status and docs updated.
 4. Send findings back to the same worker with SendMessage (cheaper than a new agent), or fix small ones directly.
 5. Log recurring or notable findings in `docs/log/issues/YYYY-MM-DD-slug.md` (what, root cause, fix, `Pattern:`).
-6. When clean and CI is green: set the brief to `done (PR #n)` in that PR, mark it ready (`gh api repos/xferguson/TeutonicTrack/pulls/<n>/ccr/ready_for_review -X POST`), and update the tracker.
+6. If `main` moved since the worker last merged it (another PR landed), merge `main` into the branch and run `npm run typecheck`, `npm test` and `npm run build` before marking ready: two green PRs can break each other (for example an import that becomes unused).
+7. When clean and CI is green: set the brief to `done (PR #n)` in that PR, mark it ready (`gh api repos/xferguson/TeutonicTrack/pulls/<n>/ccr/ready_for_review -X POST`), and update the tracker.
