@@ -1,6 +1,6 @@
 # G0 Games groundwork
 
-Status: in progress
+Status: done (PR #30)
 
 Depends on: none
 

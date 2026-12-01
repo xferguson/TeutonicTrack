@@ -6,6 +6,10 @@ describe('parseRoute', () => {
     expect(parseRoute('#/settings')).toBe('settings');
     expect(parseRoute('#journey')).toBe('journey');
   });
+  it('reads the game routes', () => {
+    expect(parseRoute('#/shift-lab')).toBe('shift-lab');
+    expect(parseRoute('#/drift')).toBe('drift');
+  });
   it('falls back to the Loom for empty or unknown hashes', () => {
     expect(parseRoute('')).toBe('loom');
     expect(parseRoute('#/nope')).toBe('loom');

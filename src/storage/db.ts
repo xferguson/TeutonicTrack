@@ -29,9 +29,24 @@ export interface TeutonicDB extends DBSchema {
     key: string;
     value: unknown;
   };
+  /** How often the learner has met each sound rule (shape owned by Shift Lab). */
+  ruleExposure: {
+    key: string;
+    value: unknown;
+  };
+  /** The learner's rulebook of discovered rules (shape owned by Shift Lab). */
+  rulebook: {
+    key: string;
+    value: unknown;
+  };
+  /** Progress in the Drift game (shape owned by Drift). */
+  drift: {
+    key: string;
+    value: unknown;
+  };
 }
 
-export type StoreName = 'settings' | 'cards' | 'journey' | 'tapestry';
+export type StoreName = 'settings' | 'cards' | 'journey' | 'tapestry' | 'ruleExposure' | 'rulebook' | 'drift';
 
 type Migration = (db: IDBPDatabase<TeutonicDB>) => void;
 
@@ -45,6 +60,12 @@ const MIGRATIONS: Migration[] = [
     db.createObjectStore('cards');
     db.createObjectStore('journey');
     db.createObjectStore('tapestry');
+  },
+  // v3: Shift Lab and Drift
+  (db) => {
+    db.createObjectStore('ruleExposure');
+    db.createObjectStore('rulebook');
+    db.createObjectStore('drift');
   },
 ];
 

@@ -12,8 +12,10 @@ import type { ContentSource, Thread } from './contracts/content';
 import type { JourneyGraph } from './contracts/journey';
 import { loadJourneyGraph } from './journey/journeyGraph';
 import { JourneyScreen } from './screens/JourneyScreen';
+import { DriftScreen } from './screens/DriftScreen';
 import { LoomScreen } from './screens/LoomScreen';
 import { SettingsScreen } from './screens/SettingsScreen';
+import { ShiftLabScreen } from './screens/ShiftLabScreen';
 import { TapestryScreen } from './screens/TapestryScreen';
 import { activeLangs, loadSettings, settingsLoaded } from './settings/store';
 import { requestPersistentStorage } from './storage';
@@ -42,6 +44,8 @@ const NAV: [Route, string][] = [
   ['loom', 'Loom'],
   ['journey', 'Journey'],
   ['tapestry', 'Tapestry'],
+  ['shift-lab', 'Shift Lab'],
+  ['drift', 'Drift'],
   ['settings', 'Settings'],
 ];
 
@@ -55,6 +59,10 @@ function Screen() {
       return <JourneyScreen graph={graph.value} />;
     case 'tapestry':
       return <TapestryScreen threads={threads.value ?? []} />;
+    case 'shift-lab':
+      return <ShiftLabScreen />;
+    case 'drift':
+      return <DriftScreen />;
     case 'loom':
       if (loadError.value) return <p role="alert">Could not load words: {loadError.value}</p>;
       if (!threads.value || !settingsLoaded.value) return <p class="muted">Loading…</p>;
