@@ -1,0 +1,22 @@
+/* The Loom screen: polygon, corner slots (language ink + code) and the tile tray. */
+.loom { display: flex; flex-direction: column; align-items: center; gap: var(--space-4); }
+.board { position: relative; width: min(100%, 22rem); aspect-ratio: 1; container-type: inline-size; }
+.board svg { width: 100%; height: 100%; overflow: visible; }
+.frame { fill: none; stroke: var(--border); stroke-width: 0.6; }
+.thread { stroke: var(--accent); stroke-width: 0.8; }
+.corner {
+  position: absolute; transform: translate(-50%, -50%);
+  /* width and height come from SLOT in src/loom/geometry.ts, so the layout maths holds */
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 0.125rem 0.25rem; border: 1px dashed var(--lang, var(--border)); border-radius: var(--radius); background: var(--card);
+}
+.corner.filled { border-style: solid; border-width: 2px; }
+.corner:disabled { cursor: default; opacity: 1; }
+.corner .code { font-size: min(0.75rem, 3.6cqw); font-weight: 700; line-height: 1.2; letter-spacing: 0.12em; color: var(--lang, var(--muted)); }
+/* Capped by board width so text never outgrows its fixed-size slot; --fit shrinks long words (wordScale). */
+.corner .word { font-size: calc(min(1.1rem, 5.3cqw) * var(--fit, 1)); line-height: 1.2; max-width: 100%; overflow-wrap: anywhere; }
+.status { min-height: 1.5em; margin: 0; text-align: center; }
+.tray { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-2); width: 100%; }
+.tile, .next { padding: var(--space-2) 0.9rem; min-height: var(--tap); border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); font-size: 1.15rem; }
+.tile.selected { outline: 2px solid var(--accent); }
+.next { border-color: var(--accent); color: var(--accent); font-weight: 700; }

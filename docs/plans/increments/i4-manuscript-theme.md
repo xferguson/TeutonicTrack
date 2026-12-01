@@ -1,6 +1,6 @@
 # I4 Manuscript theme
 
-Status: in progress
+Status: in review
 
 Depends on: none
 
