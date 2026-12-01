@@ -1,9 +1,5 @@
-import { useMemo } from 'preact/hooks';
-import type { Thread } from '../contracts/content';
-import type { JourneyNode, NodeState } from '../contracts/journey';
-import { validateGraph } from '../journey/graph';
+import type { JourneyGraph, JourneyNode, NodeState } from '../contracts/journey';
 import { rows } from '../journey/layout';
-import { SAMPLE_GRAPH } from '../journey/sampleGraph';
 import { chooseNode, chosen, completed, journeyError, journeyLoaded } from '../journey/store';
 import { nodeProgress, nodeStates, startThreadId } from '../journey/unlock';
 import { setLoomThread } from '../settings/store';
@@ -44,26 +40,18 @@ function NodeButton({ node, state }: { node: JourneyNode; state: NodeState }) {
   );
 }
 
-export function JourneyScreen({ threads }: { threads: Thread[] }) {
-  const result = useMemo(() => {
-    try {
-      return { graph: validateGraph(SAMPLE_GRAPH, new Set(threads.map((t) => t.id))) };
-    } catch (err) {
-      return { error: String(err) };
-    }
-  }, [threads]);
-
-  if ('error' in result) return <p role="alert">Could not load the journey map: {result.error}</p>;
+/** The graph comes already validated against the content (see loadJourneyGraph). */
+export function JourneyScreen({ graph }: { graph: JourneyGraph }) {
   if (!journeyLoaded.value) return <p class="muted">Loading…</p>;
 
-  const states = nodeStates(result.graph, completed.value);
+  const states = nodeStates(graph, completed.value);
   return (
     <section class="journey" aria-label="The Journey">
       <h2>Journey</h2>
       <p class="muted">Finish a node to open the ones beyond it, then choose your route.</p>
       {journeyError.value && <p role="alert">{journeyError.value}</p>}
       <div class="map">
-        {rows(result.graph).map((row, i) => (
+        {rows(graph).map((row, i) => (
           <>
             {i > 0 && <div class="plait" aria-hidden="true" />}
             <ul class="row">
