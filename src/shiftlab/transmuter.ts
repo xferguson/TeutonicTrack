@@ -1,14 +1,13 @@
 import type { LangCode } from '../contracts/content';
+import { locateRule } from '../../scripts/data/rules/match-rule.mjs';
 import { language } from '../lang/languages';
 import type { LabRule, Random } from './detective';
 
 /*
  * The Transmuter: given an English word and its cognate, pick the learned sound rules that turn one into the other.
  *
- * Pairs come from the catalogue's own examples, not from the data tagger: the tagger lives in scripts/data/rules and
- * reads the catalogue from disk, so the app cannot import it. `findChange` below applies the same matching rule as
- * the tagger's `matchRule` (patterns on folded forms, matches in the same syllable); a test checks the two agree on
- * every catalogue example, so they cannot drift apart unnoticed.
+ * Pairs come from the catalogue's own examples. Whether a rule shows in a pair is decided by the same pure matcher the data
+ * tagger uses (`scripts/data/rules/match-rule.mjs`), so the two cannot drift apart.
  */
 
 export type Normalisation = 'case' | 'diacritics';
@@ -63,101 +62,9 @@ export const MIN_LEARNED = 2;
 const MAX_BRANCHES = 3;
 const MAX_DISTRACTORS = 2;
 
-const VOWELS = new Set('aeiouyäöüåæøáéíóúýàèëïòôûâêî');
-
-interface Folded {
-  text: string;
-  /** For each folded character, where it starts and ends in the NFC written form. */
-  starts: number[];
-  ends: number[];
-}
-
-function fold(word: string, normalise: readonly Normalisation[]): Folded {
-  const written = word.normalize('NFC');
-  const out: Folded = { text: '', starts: [], ends: [] };
-  let i = 0;
-  for (const ch of written) {
-    let f = ch;
-    if (normalise.includes('case')) f = f.toLowerCase();
-    if (normalise.includes('diacritics')) f = f.normalize('NFD').replace(/\p{M}/gu, '').normalize('NFC');
-    for (let k = 0; k < f.length; k++) {
-      out.starts.push(i);
-      out.ends.push(i + ch.length);
-    }
-    out.text += f;
-    i += ch.length;
-  }
-  return out;
-}
-
-/** A y before a vowel is a consonant; anywhere else it is a vowel. */
-function isVowelAt(word: string, i: number): boolean {
-  const ch = word[i].toLowerCase();
-  if (ch === 'y') return !(i + 1 < word.length && VOWELS.has(word[i + 1].toLowerCase()));
-  return VOWELS.has(ch);
-}
-
-function vowelGroupsBefore(word: string, index: number): number {
-  let groups = 0;
-  let inVowel = false;
-  for (let i = 0; i < index; i++) {
-    const vowel = isVowelAt(word, i);
-    if (vowel && !inVowel) groups++;
-    inVowel = vowel;
-  }
-  return groups;
-}
-
-function inPosition(span: Span, length: number, position: Side['position']): boolean {
-  switch (position) {
-    case 'initial':
-      return span.start === 0;
-    case 'final':
-      return span.end === length;
-    case 'medial':
-      return span.start > 0 && span.end < length;
-    case 'any':
-      return true;
-  }
-}
-
-const regexCache = new Map<string, RegExp>();
-
-function findSpans(word: string, side: Side): Span[] {
-  let re = regexCache.get(side.pattern);
-  if (!re) {
-    re = new RegExp(side.pattern, 'gu');
-    regexCache.set(side.pattern, re);
-  }
-  const spans: Span[] = [];
-  for (const m of word.matchAll(re)) {
-    const span = { start: m.index, end: m.index + m[0].length };
-    if (span.end > span.start && inPosition(span, word.length, side.position)) spans.push(span);
-  }
-  return spans;
-}
-
-const toWritten = (f: Folded, s: Span): Span => ({ start: f.starts[s.start], end: f.ends[s.end - 1] });
-
-/** Where (if anywhere) the rule shows in the pair. Ignores the rule's languages. */
-export function findChange(rule: TransmuterRule, en: string, target: string): Change | null {
-  const folds = rule.normalise ?? [];
-  const e = fold(en, folds);
-  const t = fold(target, folds);
-  const enSpans = findSpans(e.text, rule.en);
-  if (!enSpans.length) return null;
-  const targetSpans = findSpans(t.text, rule.target);
-  for (const enSpan of enSpans) {
-    const groups = vowelGroupsBefore(e.text, enSpan.start);
-    const targetSpan = targetSpans.find((s) => vowelGroupsBefore(t.text, s.start) === groups);
-    if (targetSpan) return { en: toWritten(e, enSpan), target: toWritten(t, targetSpan) };
-  }
-  return null;
-}
-
 /** The rules (of those given) that apply in `lang` and show in the pair, in the order given. */
 export function explainingRules(rules: readonly TransmuterRule[], lang: LangCode, en: string, target: string): TransmuterRule[] {
-  return rules.filter((r) => r.languages.includes(lang) && findChange(r, en, target) !== null);
+  return rules.filter((r) => r.languages.includes(lang) && locateRule(r, en, target) !== null);
 }
 
 /** A shuffled copy (Fisher-Yates). */
@@ -197,7 +104,7 @@ export function buildTransmuter(learned: readonly TransmuterRule[], active: read
   const pool = new Map<string, Map<LangCode, string[]>>();
   for (const rule of learned) {
     for (const e of rule.examples) {
-      if (!rule.languages.includes(e.lang) || !active.includes(e.lang) || !findChange(rule, e.en, e.target)) continue;
+      if (!rule.languages.includes(e.lang) || !active.includes(e.lang) || !locateRule(rule, e.en, e.target)) continue;
       const byLang = pool.get(e.en) ?? new Map<LangCode, string[]>();
       const targets = byLang.get(e.lang) ?? [];
       if (!targets.includes(e.target)) targets.push(e.target);
@@ -237,7 +144,7 @@ export function buildSteps(rules: readonly TransmuterRule[], en: string, target:
   const steps: Step[] = [];
   for (const id of ids) {
     const rule = rules.find((r) => r.id === id);
-    const change = rule && findChange(rule, en, target);
+    const change = rule && locateRule(rule, en, target);
     if (!rule || !change) continue;
     const enParts = segments(en, change.en);
     const targetParts = segments(target, change.target);

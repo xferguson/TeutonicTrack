@@ -1,13 +1,13 @@
 import { describe, expect, it } from 'vitest';
 import type { LangCode } from '../contracts/content';
 import { ruleCatalogue } from '../loom/roundEndRules';
+import { locateRule } from '../../scripts/data/rules/match-rule.mjs';
 import { tagRules } from '../../scripts/data/rules/tag-rules.mjs';
 import type { RuleExample } from './detective';
 import {
   buildSteps,
   buildTransmuter,
   explainingRules,
-  findChange,
   isRight,
   MIN_LEARNED,
   transmuterGate,
@@ -48,37 +48,37 @@ const THT = rule('tht', 'th', 't', ['sv'], [ex('sv', 'three', 'tre'), ex('sv', '
 const ALL = [TZ, PPF, THD, THT];
 const ALL_LANGS: LangCode[] = ['de', 'nl', 'af', 'sv', 'nb', 'da', 'is'];
 
-describe('findChange', () => {
+describe('locateRule on Transmuter rules', () => {
   it('finds the changed letters in both forms', () => {
-    expect(findChange(TZ, 'ten', 'zehn')).toEqual({ en: { start: 0, end: 1 }, target: { start: 0, end: 1 } });
-    expect(findChange(PPF, 'pan', 'Pfanne')).toEqual({ en: { start: 0, end: 1 }, target: { start: 0, end: 2 } });
-    expect(findChange(THD, 'three', 'drei')).toEqual({ en: { start: 0, end: 2 }, target: { start: 0, end: 1 } });
+    expect(locateRule(TZ, 'ten', 'zehn')).toEqual({ en: { start: 0, end: 1 }, target: { start: 0, end: 1 } });
+    expect(locateRule(PPF, 'pan', 'Pfanne')).toEqual({ en: { start: 0, end: 1 }, target: { start: 0, end: 2 } });
+    expect(locateRule(THD, 'three', 'drei')).toEqual({ en: { start: 0, end: 2 }, target: { start: 0, end: 1 } });
   });
 
   it('is null when either side does not match', () => {
-    expect(findChange(TZ, 'ten', 'Haus')).toBeNull();
-    expect(findChange(TZ, 'house', 'zehn')).toBeNull();
+    expect(locateRule(TZ, 'ten', 'Haus')).toBeNull();
+    expect(locateRule(TZ, 'house', 'zehn')).toBeNull();
   });
 
   it('pairs matches that sit in the same syllable', () => {
     // t at 0 and 2 in "tat"; the z that lines up with the first t is at 0, not at the last syllable
-    expect(findChange(TZ, 'tat', 'zaz')).toEqual({ en: { start: 0, end: 1 }, target: { start: 0, end: 1 } });
+    expect(locateRule(TZ, 'tat', 'zaz')).toEqual({ en: { start: 0, end: 1 }, target: { start: 0, end: 1 } });
     // en t is in the second vowel group, target z only in the first: no corresponding place
-    expect(findChange(TZ, 'ata', 'zab')).toBeNull();
+    expect(locateRule(TZ, 'ata', 'zab')).toBeNull();
   });
 
   it('honours the position of each side', () => {
     const initial = rule('i', 'f', 'v', ['nl'], [], { en: { pattern: 'f', position: 'initial' } });
-    expect(findChange(initial, 'fish', 'vis')).not.toBeNull();
-    expect(findChange(initial, 'life', 'vie')).toBeNull();
+    expect(locateRule(initial, 'fish', 'vis')).not.toBeNull();
+    expect(locateRule(initial, 'life', 'vie')).toBeNull();
   });
 
   it('folds case, and diacritics when the rule says so, and reports spans on the written form', () => {
     const folding = rule('f', 'o', 'u', ['de'], [], { normalise: ['case', 'diacritics'] });
-    expect(findChange(folding, 'Sob', 'Süb')).toEqual({ en: { start: 1, end: 2 }, target: { start: 1, end: 2 } });
+    expect(locateRule(folding, 'Sob', 'Süb')).toEqual({ en: { start: 1, end: 2 }, target: { start: 1, end: 2 } });
     // without the folding the capital and the umlaut do not match the plain patterns
     const plain = rule('p', 'o', 'u', ['de'], [], { normalise: [] });
-    expect(findChange(plain, 'Sob', 'Süb')).toBeNull();
+    expect(locateRule(plain, 'Sob', 'Süb')).toBeNull();
   });
 });
 
@@ -319,7 +319,7 @@ describe('buildSteps', () => {
     for (const r of [TZ, PPF, THD]) {
       for (const e of r.examples) {
         const [step] = buildSteps([r], e.en, e.target, [r.id]);
-        const change = findChange(r, e.en, e.target)!;
+        const change = locateRule(r, e.en, e.target)!;
         expect(step.en.filter((s) => s.changed).map((s) => s.text).join('')).toBe(e.en.slice(change.en.start, change.en.end));
         expect(step.target.filter((s) => s.changed).map((s) => s.text).join('')).toBe(e.target.slice(change.target.start, change.target.end));
         expect(step.from).toBe(e.en.slice(change.en.start, change.en.end));
