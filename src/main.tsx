@@ -7,6 +7,7 @@ import { route, type Route } from './app/router';
 import { createWebSpeaker } from './audio/webSpeaker';
 import { sampleSource } from './content/sampleSource';
 import type { Thread } from './contracts/content';
+import { JourneyScreen } from './screens/JourneyScreen';
 import { LoomScreen } from './screens/LoomScreen';
 import { Placeholder } from './screens/Placeholder';
 import { SettingsScreen } from './screens/SettingsScreen';
@@ -41,7 +42,8 @@ function Screen() {
     case 'settings':
       return <SettingsScreen />;
     case 'journey':
-      return <Placeholder title="Journey" />;
+      if (!threads.value) return <p class="muted">Loading…</p>;
+      return <JourneyScreen threads={threads.value} />;
     case 'tapestry':
       return <Placeholder title="Tapestry" />;
     case 'loom':
