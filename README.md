@@ -39,3 +39,7 @@ Node version is pinned in `.nvmrc`.
 typecheck, tests and build on pull requests and other branches.
 
 The site is served from `/TeutonicTrack/`; set `BASE_PATH=/` when building for a custom domain.
+
+Pull requests auto-merge when CI passes, unless labelled `needs-approval` or still a draft.
+Docs- and comment-only changes run a minimal CI.
+See [`AGENTS.md`](AGENTS.md) for contribution rules (TDD, conflict-friendly docs, merging).
