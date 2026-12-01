@@ -1,6 +1,6 @@
 # SL1 Rule exposure and unlocking
 
-Status: planned
+Status: done (PR #32)
 
 Depends on: G0
 
