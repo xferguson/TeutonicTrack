@@ -10,7 +10,7 @@ export type DriftProgress = Readonly<Record<string, PairProgress>>;
 /** Returns a number in [0, 1), like Math.random; injected so order is testable. */
 export type Random = () => number;
 
-function shuffle<T>(items: readonly T[], random: Random): T[] {
+export function shuffle<T>(items: readonly T[], random: Random): T[] {
   const out = [...items];
   for (let i = out.length - 1; i > 0; i--) {
     const j = Math.floor(random() * (i + 1));
@@ -20,7 +20,7 @@ function shuffle<T>(items: readonly T[], random: Random): T[] {
 }
 
 /** 0 = never answered, 1 = answered wrongly at least once, 2 = only ever right. */
-function tier(progress: DriftProgress, id: string): number {
+export function tier(progress: DriftProgress, id: string): number {
   const p = Object.hasOwn(progress, id) ? progress[id] : undefined;
   if (!p || p.seen === 0) return 0;
   return p.correct < p.seen ? 1 : 2;

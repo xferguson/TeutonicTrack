@@ -1,6 +1,6 @@
 # DR3 Odd one out
 
-Status: planned
+Status: done (PR #36)
 
 Depends on: DR2
 
