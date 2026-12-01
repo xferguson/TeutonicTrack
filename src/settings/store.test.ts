@@ -4,8 +4,10 @@ import { closeDB, DB_NAME, getSetting } from '../storage';
 import {
   activeLangs,
   loadSettings,
+  loomThreadId,
   resetSettingsForTests,
   setLanguageActive,
+  setLoomThread,
   setSoundOn,
   settingsLoaded,
   soundOn,
@@ -132,6 +134,31 @@ describe('settings store: active languages', () => {
     await storage.setSetting('activeLangs', ['is']);
     await loadSettings();
     expect(activeLangs.value).toEqual(['is']);
+  });
+});
+
+describe('settings store: Loom position', () => {
+  it('has no saved thread by default', async () => {
+    await loadSettings();
+    expect(loomThreadId.value).toBeNull();
+  });
+
+  it('persists the current thread', async () => {
+    expect(await setLoomThread('water')).toBe(true);
+    expect(loomThreadId.value).toBe('water');
+    expect(await getSetting('loomThread', null)).toBe('water');
+  });
+
+  it('loads a stored thread', async () => {
+    await storage.setSetting('loomThread', 'house');
+    await loadSettings();
+    expect(loomThreadId.value).toBe('house');
+  });
+
+  it('ignores a stored value that is not a thread id', async () => {
+    await storage.setSetting('loomThread', 7);
+    await loadSettings();
+    expect(loomThreadId.value).toBeNull();
   });
 });
 

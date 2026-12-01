@@ -1,0 +1,146 @@
+[
+  {
+    "id": "and",
+    "tier": "function",
+    "gloss": "and",
+    "forms": { "en": "and", "de": "und", "nl": "en", "af": "en", "sv": "och", "nb": "og", "da": "og", "is": "og" }
+  },
+  {
+    "id": "i",
+    "tier": "function",
+    "gloss": "I (myself)",
+    "forms": { "en": "I", "de": "ich", "nl": "ik", "af": "ek", "sv": "jag", "nb": "jeg", "da": "jeg", "is": "ég" }
+  },
+  {
+    "id": "you-singular",
+    "tier": "function",
+    "gloss": "you (one person, familiar)",
+    "forms": { "en": "you", "de": "du", "nl": "jij", "af": "jy", "sv": "du", "nb": "du", "da": "du", "is": "þú" }
+  },
+  {
+    "id": "we",
+    "tier": "function",
+    "gloss": "we",
+    "forms": { "en": "we", "de": "wir", "nl": "wij", "af": "ons", "sv": "vi", "nb": "vi", "da": "vi", "is": "við" }
+  },
+  {
+    "id": "what",
+    "tier": "function",
+    "gloss": "what?",
+    "forms": { "en": "what", "de": "was", "nl": "wat", "af": "wat", "sv": "vad", "nb": "hva", "da": "hvad", "is": "hvað" }
+  },
+  {
+    "id": "who",
+    "tier": "function",
+    "gloss": "who?",
+    "forms": { "en": "who", "de": "wer", "nl": "wie", "af": "wie", "sv": "vem", "nb": "hvem", "da": "hvem", "is": "hver" }
+  },
+  {
+    "id": "not",
+    "tier": "function",
+    "gloss": "not",
+    "forms": { "en": "not", "de": "nicht", "nl": "niet", "af": "nie", "sv": "inte", "nb": "ikke", "da": "ikke", "is": "ekki" }
+  },
+  {
+    "id": "in",
+    "tier": "function",
+    "gloss": "in",
+    "forms": { "en": "in", "de": "in", "nl": "in", "af": "in", "sv": "i", "nb": "i", "da": "i", "is": "í" }
+  },
+  {
+    "id": "with",
+    "tier": "function",
+    "gloss": "with",
+    "forms": { "en": "with", "de": "mit", "nl": "met", "af": "met", "sv": "med", "nb": "med", "da": "med", "is": "með" }
+  },
+  {
+    "id": "be",
+    "tier": "function",
+    "gloss": "to be",
+    "forms": { "en": "be", "de": "sein", "nl": "zijn", "af": "wees", "sv": "vara", "nb": "være", "da": "være", "is": "vera" }
+  },
+  {
+    "id": "house",
+    "tier": "core",
+    "gloss": "house",
+    "forms": { "en": "house", "de": "Haus", "nl": "huis", "af": "huis", "sv": "hus", "nb": "hus", "da": "hus", "is": "hús" }
+  },
+  {
+    "id": "water",
+    "tier": "core",
+    "gloss": "water",
+    "forms": { "en": "water", "de": "Wasser", "nl": "water", "af": "water", "sv": "vatten", "nb": "vann", "da": "vand", "is": "vatn" }
+  },
+  {
+    "id": "three",
+    "tier": "core",
+    "gloss": "three (3)",
+    "forms": { "en": "three", "de": "drei", "nl": "drie", "af": "drie", "sv": "tre", "nb": "tre", "da": "tre", "is": "þrír" }
+  },
+  {
+    "id": "book",
+    "tier": "core",
+    "gloss": "book",
+    "forms": { "en": "book", "de": "Buch", "nl": "boek", "af": "boek", "sv": "bok", "nb": "bok", "da": "bog", "is": "bók" }
+  },
+  {
+    "id": "day",
+    "tier": "core",
+    "gloss": "day",
+    "forms": { "en": "day", "de": "Tag", "nl": "dag", "af": "dag", "sv": "dag", "nb": "dag", "da": "dag", "is": "dagur" }
+  },
+  {
+    "id": "hand",
+    "tier": "core",
+    "gloss": "hand",
+    "forms": { "en": "hand", "de": "Hand", "nl": "hand", "af": "hand", "sv": "hand", "nb": "hånd", "da": "hånd", "is": "hönd" }
+  },
+  {
+    "id": "mother",
+    "tier": "core",
+    "gloss": "mother",
+    "forms": { "en": "mother", "de": "Mutter", "nl": "moeder", "af": "moeder", "sv": "mor", "nb": "mor", "da": "mor", "is": "móðir" }
+  },
+  {
+    "id": "father",
+    "tier": "core",
+    "gloss": "father",
+    "forms": { "en": "father", "de": "Vater", "nl": "vader", "af": "vader", "sv": "far", "nb": "far", "da": "far", "is": "faðir" }
+  },
+  {
+    "id": "ship",
+    "tier": "core",
+    "gloss": "ship",
+    "forms": { "en": "ship", "de": "Schiff", "nl": "schip", "af": "skip", "sv": "skepp", "nb": "skip", "da": "skib", "is": "skip" }
+  },
+  {
+    "id": "come",
+    "tier": "core",
+    "gloss": "to come",
+    "forms": { "en": "come", "de": "kommen", "nl": "komen", "af": "kom", "sv": "komma", "nb": "komme", "da": "komme", "is": "koma" }
+  },
+  {
+    "id": "drink",
+    "tier": "core",
+    "gloss": "to drink",
+    "forms": { "en": "drink", "de": "trinken", "nl": "drinken", "af": "drink", "sv": "dricka", "nb": "drikke", "da": "drikke", "is": "drekka" }
+  },
+  {
+    "id": "give",
+    "tier": "core",
+    "gloss": "to give",
+    "forms": { "en": "give", "de": "geben", "nl": "geven", "af": "gee", "sv": "ge", "nb": "gi", "da": "give", "is": "gefa" }
+  },
+  {
+    "id": "green",
+    "tier": "core",
+    "gloss": "green (colour)",
+    "forms": { "en": "green", "de": "grün", "nl": "groen", "af": "groen", "sv": "grön", "nb": "grønn", "da": "grøn", "is": "grænn" }
+  },
+  {
+    "id": "sun",
+    "tier": "core",
+    "gloss": "sun",
+    "forms": { "en": "sun", "de": "Sonne", "nl": "zon", "af": "son", "sv": "sol", "nb": "sol", "da": "sol", "is": "sól" }
+  }
+]

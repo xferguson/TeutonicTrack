@@ -5,7 +5,7 @@ import { registerSW } from 'virtual:pwa-register';
 import { offlineReady } from './app/pwa';
 import { route, type Route } from './app/router';
 import { createWebSpeaker } from './audio/webSpeaker';
-import { tracerSource } from './content/tracerSource';
+import { sampleSource } from './content/sampleSource';
 import type { Thread } from './contracts/content';
 import { LoomScreen } from './screens/LoomScreen';
 import { Placeholder } from './screens/Placeholder';
@@ -14,7 +14,7 @@ import { activeLangs, loadSettings, settingsLoaded } from './settings/store';
 import { requestPersistentStorage } from './storage';
 
 // Composition root: the only place concrete implementations are chosen.
-const content = tracerSource;
+const content = sampleSource;
 const speaker = createWebSpeaker();
 
 const threads = signal<Thread[] | null>(null);

@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { currentThread, placeWord, solveRound } from './loom';
 import { storedSetting } from './storage';
 
 const corners = (page: Page) => page.getByRole('button', { name: / corner(:|,)/ });
@@ -46,22 +47,8 @@ test('plays a full round at N = 8 by tap-tap', async ({ page }) => {
   await enable(page, ['Afrikaans', 'Swedish', 'Norwegian Bokmål', 'Danish', 'Icelandic']);
   await page.getByRole('link', { name: 'Loom' }).click();
   await expect(corners(page)).toHaveCount(8);
-
-  const answers: [string, string][] = [
-    ['German', 'Haus'],
-    ['Dutch', 'huis'],
-    ['Afrikaans', 'huis'],
-    ['Swedish', 'hus'],
-    ['Norwegian Bokmål', 'hus'],
-    ['Danish', 'hus'],
-    ['Icelandic', 'hús'],
-  ];
-  for (const [lang, word] of answers) {
-    await page.getByRole('button', { name: word, exact: true }).first().click();
-    await page.getByRole('button', { name: `${lang} corner, empty` }).click();
-    await expect(page.getByRole('button', { name: `${lang} corner: ${word}` })).toBeVisible();
-  }
-  await expect(page.getByRole('status')).toHaveText('Woven: house.');
+  // solveRound places all seven words and checks the round is woven
+  await solveRound(page);
 });
 
 test('remembers the active languages across reloads', async ({ page }) => {
@@ -80,10 +67,10 @@ test('opens the Loom with the stored languages, and a started round is not reset
   // the very first board already has the stored languages
   await expect(page.getByRole('button', { name: /English corner/ })).toBeVisible();
   expect(await corners(page).count()).toBe(4);
-  await page.getByRole('button', { name: 'Haus', exact: true }).click();
-  await page.getByRole('button', { name: 'German corner, empty' }).click();
+  const german = (await currentThread(page)).forms.de!;
+  await placeWord(page, german, 'de');
   await page.waitForTimeout(300);
-  await expect(page.getByRole('button', { name: 'German corner: Haus' })).toBeVisible();
+  await expect(page.getByRole('button', { name: `German corner: ${german}` })).toBeVisible();
 });
 
 test('corners stay on screen and apart on a 360 px phone at every N', async ({ page }) => {
