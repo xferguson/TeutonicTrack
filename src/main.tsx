@@ -11,6 +11,9 @@ import { sampleSource } from './content/sampleSource';
 import type { ContentSource, Thread } from './contracts/content';
 import type { JourneyGraph } from './contracts/journey';
 import { loadJourneyGraph } from './journey/journeyGraph';
+import { loomScope } from './journey/loomScope';
+import { NodeBanner } from './journey/NodeBanner';
+import { chosen } from './journey/store';
 import { JourneyScreen } from './screens/JourneyScreen';
 import { DriftScreen } from './screens/DriftScreen';
 import { LoomScreen } from './screens/LoomScreen';
@@ -49,6 +52,22 @@ const NAV: [Route, string][] = [
   ['settings', 'Settings'],
 ];
 
+/** The Loom plays the chosen Journey node's threads, or every thread when none is chosen. */
+function Loom({ all }: { all: Thread[] }) {
+  const { node, threads } = loomScope(graph.value, all, chosen.value);
+  return (
+    <>
+      {node && <NodeBanner node={node} />}
+      <LoomScreen
+        key={`${node?.id ?? ''}|${activeLangs.value.join()}`}
+        threads={threads}
+        active={activeLangs.value}
+        speaker={speaker}
+      />
+    </>
+  );
+}
+
 function Screen() {
   switch (route.value) {
     case 'settings':
@@ -66,14 +85,7 @@ function Screen() {
     case 'loom':
       if (loadError.value) return <p role="alert">Could not load words: {loadError.value}</p>;
       if (!threads.value || !settingsLoaded.value) return <p class="muted">Loading…</p>;
-      return (
-        <LoomScreen
-          key={activeLangs.value.join()}
-          threads={threads.value}
-          active={activeLangs.value}
-          speaker={speaker}
-        />
-      );
+      return <Loom all={threads.value} />;
   }
 }
 
