@@ -693,7 +693,7 @@
       "counterExamples": [
         { "lang": "de", "en": "wolf", "target": "Wolf" }
       ],
-      "why": "Between vowels English let an old b-like sound relax into v or f, while German firmed it up into b (have, haben). Same word, different lip tension."
+      "why": "After a vowel, l or r, German hardened an old soft b-like sound into a real b, while English kept it soft as v or f (have, haben). Same word, different lip tension."
     },
     {
       "id": "f-v",
@@ -1047,8 +1047,7 @@
         { "lang": "is", "en": "blood", "target": "blóð" },
         { "lang": "is", "en": "flood", "target": "flóð" },
         { "lang": "is", "en": "stool", "target": "stóll" },
-        { "lang": "is", "en": "doom", "target": "dómur" },
-        { "lang": "is", "en": "mood", "target": "móður" }
+        { "lang": "is", "en": "doom", "target": "dómur" }
       ],
       "why": "Icelandic marks the old long o with an accent (book, bók). It now sounds like the o in English go."
     },

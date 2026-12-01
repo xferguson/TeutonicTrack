@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { loadCatalogue, type Catalogue, type Normalisation, type Side } from './catalogue.mjs';
+import { loadCatalogue } from './catalogue.mjs';
+import type { Catalogue, Normalisation, Side } from './schema.mjs';
 import { tagRules } from './tag-rules.mjs';
 
 const shipped = loadCatalogue();
@@ -113,9 +114,26 @@ describe('tagRules position handling', () => {
   });
 
   it('treats an initial y before a vowel as a consonant', () => {
-    const cat = single({ pattern: 'l', position: 'any' }, { pattern: 'l', position: 'any' });
-    // "yellow": l after one vowel group (e), not two.
-    expect(tagRules('yellow', 'gelb', 'de', cat)).toEqual(['x']);
+    const cat = single({ pattern: 'e', position: 'any' }, { pattern: 'e', position: 'any' });
+    // "yes": the e opens the first vowel group, so it lines up with the e of "es".
+    // Read as a vowel, y would put the e after one group.
+    expect(tagRules('yes', 'es', 'de', cat)).toEqual(['x']);
+  });
+
+  it('treats a medial y before a vowel as a consonant', () => {
+    const cat = single({ pattern: 'n', position: 'any' }, { pattern: 'n', position: 'any' });
+    // "beyond": n after two vowel groups (e, o), not one merged "eyo".
+    expect(tagRules('beyond', 'bajond', 'de', cat)).toEqual(['x']);
+    expect(tagRules('beyond', 'bond', 'de', cat)).toEqual([]);
+    // "lawyer": r after two groups (a, e).
+    const r = single({ pattern: 'r', position: 'any' }, { pattern: 'r', position: 'any' });
+    expect(tagRules('lawyer', 'laier', 'de', r)).toEqual([]);
+    expect(tagRules('lawyer', 'lajer', 'de', r)).toEqual(['x']);
+  });
+
+  it('treats a y before a consonant or at the end as a vowel', () => {
+    const cat = single({ pattern: 'g', position: 'any' }, { pattern: 'g', position: 'any' });
+    expect(tagRules('hygge', 'hagge', 'de', cat)).toEqual(['x']);
   });
 });
 

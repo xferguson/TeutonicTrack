@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { loadCatalogue, parseCatalogue, TARGET_LANGS, validateCatalogue } from './catalogue.mjs';
+import { loadCatalogue } from './catalogue.mjs';
+import { parseCatalogue, TARGET_LANGS, validateCatalogue } from './schema.mjs';
 
 /** A minimal valid rule; tests break one field at a time. */
 const rule = (overrides: Record<string, unknown> = {}) => ({
@@ -37,13 +38,19 @@ describe('validateCatalogue', () => {
   });
 
   it('rejects missing or non-kebab-case ids', () => {
-    expect(errorsFor(rule({ id: undefined })).join()).toMatch(/id/);
+    expect(errorsFor(rule({ id: undefined })).join()).toMatch(/\.id: missing/);
     expect(errorsFor(rule({ id: 'TZ' })).join()).toMatch(/kebab-case/);
     expect(errorsFor(rule({ id: 't_z' })).join()).toMatch(/kebab-case/);
   });
 
   it('rejects duplicate ids', () => {
-    expect(validateCatalogue(catalogue(rule(), rule())).join()).toMatch(/duplicate/);
+    expect(validateCatalogue(catalogue(rule(), rule())).join()).toMatch(/duplicate id/);
+  });
+
+  it('does not report rules without ids as duplicates of each other', () => {
+    const errors = validateCatalogue(catalogue(rule({ id: undefined }), rule({ id: undefined }), rule({ id: 3 })));
+    expect(errors.join()).toMatch(/\.id: missing/);
+    expect(errors.join()).not.toMatch(/duplicate id/);
   });
 
   it('rejects an empty title', () => {
@@ -53,7 +60,7 @@ describe('validateCatalogue', () => {
   it('rejects unknown languages, English and duplicates', () => {
     expect(errorsFor(rule({ languages: [] })).join()).toMatch(/languages/);
     expect(errorsFor(rule({ languages: ['fr'] })).join()).toMatch(/fr/);
-    expect(errorsFor(rule({ languages: ['en'] })).join()).toMatch(/en/);
+    expect(errorsFor(rule({ languages: ['en'] })).join()).toMatch(/unknown target language en\b/);
     expect(errorsFor(rule({ languages: ['de', 'de'] })).join()).toMatch(/duplicate/);
   });
 
@@ -86,6 +93,12 @@ describe('validateCatalogue', () => {
   it('requires a short why of one or two sentences', () => {
     expect(errorsFor(rule({ why: '' })).join()).toMatch(/why/);
     expect(errorsFor(rule({ why: 'One. Two. Three.' })).join()).toMatch(/why/);
+  });
+
+  it('does not count common abbreviations as sentence ends in why', () => {
+    expect(errorsFor(rule({ why: 'Some words, e.g. ten, changed. Others, i.e. the rest, did not.' }))).toEqual([]);
+    expect(errorsFor(rule({ why: 'Compare cf. Dutch, etc. and vs. Danish. Fine.' }))).toEqual([]);
+    expect(errorsFor(rule({ why: 'One, e.g. this. Two. Three.' })).join()).toMatch(/why/);
   });
 
   it('rejects unknown fields', () => {

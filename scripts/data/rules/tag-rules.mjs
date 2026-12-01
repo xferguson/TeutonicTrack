@@ -11,18 +11,22 @@
  */
 import { loadCatalogue } from './catalogue.mjs';
 
-/** @typedef {import('./catalogue.mjs').Catalogue} Catalogue */
-/** @typedef {import('./catalogue.mjs').Rule} Rule */
-/** @typedef {import('./catalogue.mjs').Side} Side */
-/** @typedef {import('./catalogue.mjs').Normalisation} Normalisation */
+/** @typedef {import('./schema.mjs').Catalogue} Catalogue */
+/** @typedef {import('./schema.mjs').Rule} Rule */
+/** @typedef {import('./schema.mjs').Side} Side */
+/** @typedef {import('./schema.mjs').Normalisation} Normalisation */
 /** @typedef {{ start: number, end: number }} Span */
 /** @typedef {{ en: Span, target: Span }} RuleMatch spans index the normalised forms */
 
 const VOWELS = new Set('aeiouyäöüåæøáéíóúýàèëïòôûâêî');
 
 /**
- * Fold case and/or diacritics. Letters such as ø, æ, þ and ð are letters, not
- * diacritics, and survive diacritic folding.
+ * Fold case and/or diacritics.
+ * - `case`: lower-cases the form (ß stays ß).
+ * - `diacritics`: decomposes to NFD and drops every combining mark, so accents, umlaut dots
+ *   and rings all go: á→a, é→e, í→i, ó→o, ú→u, ý→y, ä→a, ö→o, ü→u, å→a.
+ *   Letters with no decomposition are kept as they are: ø, æ, þ, ð and ß.
+ *   Write patterns for the folded form (for example `[ao]` covers å and ö, but `ø` stays `ø`).
  * @param {string} word
  * @param {readonly Normalisation[]} normalise
  */
@@ -33,10 +37,13 @@ export function normalise(word, normalise) {
   return out;
 }
 
-/** @param {string} word @param {number} i */
+/**
+ * A y before a vowel is a consonant (yes, beyond, lawyer); anywhere else it is a vowel.
+ * @param {string} word @param {number} i
+ */
 function isVowelAt(word, i) {
   const ch = word[i].toLowerCase();
-  if (ch === 'y') return !(i === 0 && i + 1 < word.length && VOWELS.has(word[i + 1].toLowerCase()));
+  if (ch === 'y') return !(i + 1 < word.length && VOWELS.has(word[i + 1].toLowerCase()));
   return VOWELS.has(ch);
 }
 
