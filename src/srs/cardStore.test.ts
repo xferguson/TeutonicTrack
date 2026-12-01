@@ -1,7 +1,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { events } from '../app/events';
 import { closeDB, DB_NAME, getDB } from '../storage';
-import { cards, loadCards, resetCardsForTests, startScheduling } from './cardStore';
+import { cards, cardsLoaded, loadCards, resetCardsForTests, startScheduling, whenCardsLoaded } from './cardStore';
 import { cardId } from './scheduler';
 
 afterEach(async () => {
@@ -54,5 +54,31 @@ describe('card store', () => {
     expect([...cards.value.keys()]).toEqual([cardId('a', 'nl')]);
     expect(warn).toHaveBeenCalled();
     warn.mockRestore();
+  });
+
+  it('cardsLoaded is false until the stored cards are read, then true', async () => {
+    expect(cardsLoaded.value).toBe(false);
+    await loadCards();
+    expect(cardsLoaded.value).toBe(true);
+  });
+
+  it('whenCardsLoaded loads on demand and resolves with cards in place', async () => {
+    const stop = startScheduling(() => NOW);
+    placement('a', 'nl');
+    await vi.waitFor(async () => expect(await storedCount()).toBe(1));
+    stop();
+    resetCardsForTests();
+    await whenCardsLoaded();
+    expect(cardsLoaded.value).toBe(true);
+    expect(cards.value.has(cardId('a', 'nl'))).toBe(true);
+  });
+
+  it('a failed read still sets cardsLoaded, and whenCardsLoaded reports the failure', async () => {
+    const db = await getDB();
+    const spy = vi.spyOn(db, 'getAll').mockRejectedValue(new Error('no db'));
+    await expect(loadCards()).rejects.toThrow('no db');
+    expect(cardsLoaded.value).toBe(true);
+    await expect(whenCardsLoaded()).rejects.toThrow('no db');
+    spy.mockRestore();
   });
 });

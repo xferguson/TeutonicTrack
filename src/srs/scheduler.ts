@@ -2,6 +2,7 @@ import { createEmptyCard, fsrs, Rating, type Card, type Grade, type State } from
 import type { CardRating, CardRecord } from '../contracts/cards';
 import type { LangCode } from '../contracts/content';
 import type { PlacementEvent } from '../contracts/round';
+import { showHint } from '../loom/hints';
 import { LANGUAGES } from '../lang/languages';
 
 const scheduler = fsrs();
@@ -9,10 +10,10 @@ const LANG_CODES = new Set<string>(LANGUAGES.map((l) => l.code));
 
 export const cardId = (threadId: string, lang: LangCode) => `${threadId}:${lang}`;
 
-/** First try is Good, correct after a miss (hint) is Hard, wrong is Again. */
+/** First try is Good, correct after a hint was shown (HINT_AFTER_MISSES misses) is Hard, wrong is Again. */
 export function ratingFor(event: PlacementEvent): CardRating {
   if (event.result === 'wrong') return 'again';
-  return event.priorMisses > 0 ? 'hard' : 'good';
+  return showHint(event.priorMisses) ? 'hard' : 'good';
 }
 
 const FSRS_RATING: Record<CardRating, Grade> = {
