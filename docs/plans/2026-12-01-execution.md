@@ -33,7 +33,7 @@ Exit: playable on a phone at the live URL.
 
 ### I2 Polygon N = 2–8 and language toggles
 
-Status: planned
+Status: in review
 
 ### I3 Sample content (about 20 threads, all 8 languages)
 
