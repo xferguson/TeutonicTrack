@@ -1,6 +1,6 @@
 # I8 Cards and storage v2
 
-Status: planned
+Status: done (PR #11)
 
 Depends on: none
 
