@@ -1,6 +1,6 @@
 # C1 One shared shuffle
 
-Status: planned
+Status: in review
 
 Depends on: none
 

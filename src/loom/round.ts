@@ -1,17 +1,10 @@
 import type { LangCode, Thread } from '../contracts/content';
+import { shuffle } from '../lib/random';
 import type { PlacementEvent, PlaceResult, RoundState, Tile } from '../contracts/round';
 
 export type Shuffle = <T>(xs: T[]) => T[];
 
-/** Fisher–Yates shuffle returning a new array. */
-export const randomShuffle: Shuffle = (xs) => {
-  const out = [...xs];
-  for (let i = out.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [out[i], out[j]] = [out[j], out[i]];
-  }
-  return out;
-};
+export const randomShuffle: Shuffle = (xs) => shuffle(xs, Math.random);
 
 /** Build a Loom round: English is the pre-placed clue, other active languages become tray tiles. */
 export function createRound(thread: Thread, active: LangCode[], shuffle: Shuffle = randomShuffle): RoundState {

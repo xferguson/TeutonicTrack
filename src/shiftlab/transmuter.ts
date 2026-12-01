@@ -1,6 +1,7 @@
 import type { LangCode } from '../contracts/content';
 import { language } from '../lang/languages';
-import type { LabRule, Random } from './detective';
+import { shuffle, type Random } from '../lib/random';
+import type { LabRule } from './detective';
 
 /*
  * The Transmuter: given an English word and its cognate, pick the learned sound rules that turn one into the other.
@@ -160,30 +161,20 @@ export function explainingRules(rules: readonly TransmuterRule[], lang: LangCode
   return rules.filter((r) => r.languages.includes(lang) && findChange(r, en, target) !== null);
 }
 
-/** A shuffled copy (Fisher-Yates). */
-function shuffled<T>(items: readonly T[], random: Random): T[] {
-  const out = [...items];
-  for (let i = out.length - 1; i > 0; i--) {
-    const j = Math.min(i, Math.floor(random() * (i + 1)));
-    [out[i], out[j]] = [out[j], out[i]];
-  }
-  return out;
-}
-
 /** The branch for one pair, or null when no learned rule explains it or nothing is left to tell it apart from. */
 function buildBranch(learned: readonly TransmuterRule[], lang: LangCode, en: string, target: string, random: Random): Branch | null {
   const answer = explainingRules(learned, lang, en, target);
   if (answer.length === 0) return null;
   const others = learned.filter((r) => !answer.includes(r));
-  const sameLang = shuffled(others.filter((r) => r.languages.includes(lang)), random);
-  const otherLang = shuffled(others.filter((r) => !r.languages.includes(lang)), random);
+  const sameLang = shuffle(others.filter((r) => r.languages.includes(lang)), random);
+  const otherLang = shuffle(others.filter((r) => !r.languages.includes(lang)), random);
   const distractors = [...sameLang, ...otherLang].slice(0, MAX_DISTRACTORS);
   if (distractors.length === 0) return null;
   return {
     lang,
     target,
     answer: answer.map((r) => r.id),
-    tiles: shuffled([...answer, ...distractors], random).map((r) => r.id),
+    tiles: shuffle([...answer, ...distractors], random).map((r) => r.id),
   };
 }
 
@@ -205,10 +196,10 @@ export function buildTransmuter(learned: readonly TransmuterRule[], active: read
       pool.set(e.en, byLang);
     }
   }
-  for (const word of shuffled([...pool.keys()], random)) {
+  for (const word of shuffle([...pool.keys()], random)) {
     const branches: Branch[] = [];
-    for (const [lang, targets] of shuffled([...pool.get(word)!], random)) {
-      for (const target of shuffled(targets, random)) {
+    for (const [lang, targets] of shuffle([...pool.get(word)!], random)) {
+      for (const target of shuffle(targets, random)) {
         const branch = buildBranch(learned, lang, word, target, random);
         if (branch) {
           branches.push(branch);
