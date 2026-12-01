@@ -1,6 +1,6 @@
 # C1 One shared shuffle
 
-Status: done
+Status: done (PR #42)
 
 Depends on: none
 

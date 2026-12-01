@@ -1,6 +1,6 @@
 # C3 Wire the speaker and threads in one place
 
-Status: done
+Status: done (PR #45)
 
 Depends on: none
 

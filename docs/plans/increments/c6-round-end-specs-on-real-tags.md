@@ -1,6 +1,6 @@
 # C6 Round-end specs on the real tagged sample
 
-Status: done
+Status: done (PR #46)
 
 Depends on: none
 

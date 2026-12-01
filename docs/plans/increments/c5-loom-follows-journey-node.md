@@ -1,6 +1,6 @@
 # C5 The Loom plays the chosen journey node
 
-Status: done
+Status: done (PR #52)
 
 Depends on: C3
 
