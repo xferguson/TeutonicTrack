@@ -93,3 +93,12 @@ export function buildThreads({ entries, frequency, langs = DEFAULT_LANGS }) {
     return { id: n === 1 ? base : `${base}-${n}`, ...d };
   });
 }
+
+/**
+ * Keep threads where at least `min` target languages have a cognate (non-divergent) form.
+ * @param {Thread[]} threads @param {number} min
+ * @returns {Thread[]}
+ */
+export function withCognates(threads, min) {
+  return threads.filter((t) => Object.values(t.forms).filter((fs) => fs.some((f) => !f.divergent)).length >= min);
+}

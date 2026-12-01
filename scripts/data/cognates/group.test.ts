@@ -1,5 +1,22 @@
 import { describe, expect, it } from 'vitest';
-import { buildThreads } from './group.mjs';
+import { buildThreads, withCognates } from './group.mjs';
+
+describe('withCognates', () => {
+  const thread = (id: string, forms: Record<string, { word: string; divergent: boolean }[]>) =>
+    ({ id, word: id, pos: 'noun', gloss: null, rank: null, root: null, forms }) as Parameters<typeof withCognates>[0][number];
+  const ok = { word: 'x', divergent: false };
+  const bad = { word: 'y', divergent: true };
+
+  it('keeps threads with at least the given number of languages showing a cognate form', () => {
+    const threads = [thread('a', { de: [ok], sv: [ok] }), thread('b', { de: [ok], sv: [bad] }), thread('c', { de: [bad] })];
+    expect(withCognates(threads, 2).map((t) => t.id)).toEqual(['a']);
+    expect(withCognates(threads, 1).map((t) => t.id)).toEqual(['a', 'b']);
+  });
+
+  it('handles zero threads', () => {
+    expect(withCognates([], 2)).toEqual([]);
+  });
+});
 
 type E = Parameters<typeof buildThreads>[0]['entries'][number];
 const e = (over: Partial<E> & Pick<E, 'lang' | 'word'>): E => ({
