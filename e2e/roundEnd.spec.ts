@@ -26,8 +26,9 @@ test('finishing a round shows the knot and Next, but no Why chip for a thread wi
 });
 
 test('the Why chip opens and closes a note from the thread', async ({ page }) => {
-  await tagOpeningThread(page, 'why:`Old little word, bound to everything.`');
+  const tagged = await tagOpeningThread(page, 'why:`Old little word, bound to everything.`');
   await page.goto('#/loom');
+  tagged.assertApplied();
   await solveRound(page);
   const chip = whyChip(page);
   await expect(chip).toHaveAttribute('aria-expanded', 'false');
@@ -41,8 +42,9 @@ test('the Why chip opens and closes a note from the thread', async ({ page }) =>
 });
 
 test('tagged rules show their catalogue note', async ({ page }) => {
-  await tagOpeningThread(page, 'rules:{de:[`t-z`]}');
+  const tagged = await tagOpeningThread(page, 'rules:{de:[`t-z`]}');
   await page.goto('#/loom');
+  tagged.assertApplied();
   await solveRound(page);
   await whyChip(page).click();
   await expect(page.getByText('English t ↔ German z')).toBeVisible();
@@ -50,8 +52,9 @@ test('tagged rules show their catalogue note', async ({ page }) => {
 });
 
 test('Next closes the note and starts a fresh round', async ({ page }) => {
-  await tagOpeningThread(page, 'why:`Old little word.`');
+  const tagged = await tagOpeningThread(page, 'why:`Old little word.`');
   await page.goto('#/loom');
+  tagged.assertApplied();
   await solveRound(page);
   await whyChip(page).click();
   await next(page).click();

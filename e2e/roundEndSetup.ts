@@ -1,4 +1,5 @@
 import type { Page } from '@playwright/test';
+import { injectFields, OPENING_THREAD_MARKER } from './injectFields';
 
 declare global {
   interface Window {
@@ -45,9 +46,19 @@ export async function fakeSpeech(page: Page, voiceLangs: string[], opts: { slow?
  * Needs `test.use({ serviceWorkers: 'block' })`, so the rewritten bundle is what runs.
  */
 export async function tagOpeningThread(page: Page, fields: string) {
+  let applied = 0;
   await page.route('**/assets/*.js', async (route) => {
     const res = await route.fetch();
-    const body = (await res.text()).replace('id:`and`,tier:`function`,gloss:`and`,', (m) => `${m}${fields},`);
-    await route.fulfill({ response: res, body });
+    const source = await res.text();
+    const tagged = source.includes(OPENING_THREAD_MARKER);
+    if (tagged) applied++;
+    await route.fulfill({ response: res, body: tagged ? injectFields(source, fields) : source });
   });
+  return {
+    /** Call after page.goto: fails loudly if no script had the thread to tag. */
+    assertApplied() {
+      if (applied === 0)
+        throw new Error(`tagOpeningThread: bundle format changed, no script contained ${OPENING_THREAD_MARKER}`);
+    },
+  };
 }
