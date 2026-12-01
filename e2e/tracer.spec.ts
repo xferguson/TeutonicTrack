@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 import { currentClue, currentThread, loomStatus, placeWord, solveRound } from './loom';
-import { storedSetting } from './storage';
+import { storedSetting } from './support/idb';
 
 test('plays one Loom round by tap-tap', async ({ page }) => {
   await page.goto('#/loom');

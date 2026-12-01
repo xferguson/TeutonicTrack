@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 import catalogue from '../data/rules/catalogue.json' with { type: 'json' };
-import { seedStore as seed } from './support/seed';
+import { readStore, seedStore as seed } from './support/idb';
 import { fakeSpeech } from './support/speech';
 
 interface Rule {
@@ -101,21 +101,7 @@ test('a learned rule stays in the Rulebook after a reload', async ({ page }) => 
   await detective(page, TZ).click();
   const { answer } = await ask(page, TZ);
   await choices(page).filter({ hasText: new RegExp(`^${answer}$`) }).click();
-  await expect.poll(() =>
-    page.evaluate(
-      () =>
-        new Promise((resolve) => {
-          const open = indexedDB.open('teutonictrack');
-          open.onsuccess = () => {
-            const req = open.result.transaction('rulebook').objectStore('rulebook').get('main');
-            req.onsuccess = () => {
-              resolve(req.result);
-              open.result.close();
-            };
-          };
-        }),
-    ),
-  ).toEqual({ learned: [TZ.id] });
+  await expect.poll(() => readStore(page, 'rulebook', 'main')).toEqual({ learned: [TZ.id] });
   await page.reload();
   await expect(page.getByRole('region', { name: 'Rulebook' })).toContainText(TZ.why);
 });

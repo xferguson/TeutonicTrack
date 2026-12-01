@@ -1,5 +1,6 @@
 import { expect, test } from '@playwright/test';
 import { solveRound } from './loom';
+import { readStore } from './support/idb';
 
 const cloth = (page: import('@playwright/test').Page) => page.getByRole('img', { name: /rows? woven/ });
 
@@ -20,22 +21,7 @@ test('a finished round becomes a row that survives a reload', async ({ page }) =
 
   // wait for the save to land before reloading
   await expect
-    .poll(() =>
-      page.evaluate(
-        () =>
-          new Promise((resolve) => {
-            const open = indexedDB.open('teutonictrack');
-            open.onsuccess = () => {
-              const db = open.result;
-              const req = db.transaction('tapestry').objectStore('tapestry').get('main');
-              req.onsuccess = () => {
-                resolve(req.result?.rows?.length);
-                db.close();
-              };
-            };
-          }),
-      ),
-    )
+    .poll(async () => (await readStore<{ rows?: unknown[] }>(page, 'tapestry', 'main'))?.rows?.length)
     .toBe(1);
 
   await page.reload();

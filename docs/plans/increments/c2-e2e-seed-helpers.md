@@ -1,6 +1,6 @@
 # C2 One way to seed IndexedDB in e2e
 
-Status: planned
+Status: in review
 
 Depends on: none
 
