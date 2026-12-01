@@ -1,8 +1,7 @@
 import type { ComponentChildren } from 'preact';
 import { useState } from 'preact/hooks';
 import '../shiftlab/shiftlab.css';
-import { createWebSpeaker } from '../audio/webSpeaker';
-import type { LangCode } from '../contracts/content';
+import type { LangCode, Thread } from '../contracts/content';
 import type { RuleProgress } from '../contracts/shiftlab';
 import type { Speaker } from '../contracts/speaker';
 import { language } from '../lang/languages';
@@ -19,6 +18,8 @@ export interface ModeProps {
   rule: LabRule;
   progress: RuleProgress;
   speaker: Speaker;
+  /** The threads of the active content source. */
+  threads: readonly Thread[] | null;
   soundOn: boolean;
   random: Random;
   /** The languages the learner has switched on. */
@@ -47,16 +48,15 @@ const MODES: LabMode[] = [
 // The catalogue is validated at load (parseCatalogue); the round-end view only types the part it reads.
 const RULES = ruleCatalogue.rules as unknown as LabRule[];
 
-let defaultSpeaker: Speaker | undefined;
-const webSpeaker = () => (defaultSpeaker ??= createWebSpeaker());
-
 interface Props {
   progress?: RuleProgress;
-  speaker?: Speaker;
+  speaker: Speaker;
+  /** Null until the content source has loaded. */
+  threads: readonly Thread[] | null;
   random?: Random;
 }
 
-export function ShiftLabScreen({ progress = ruleProgress, speaker, random = Math.random }: Props) {
+export function ShiftLabScreen({ progress = ruleProgress, speaker, threads, random = Math.random }: Props) {
   const [open, setOpen] = useState<{ mode: LabMode; rule: LabRule } | null>(null);
   const sound = soundOn.value;
   const active = activeLangs.value;
@@ -69,7 +69,8 @@ export function ShiftLabScreen({ progress = ruleProgress, speaker, random = Math
         <mode.Play
           rule={rule}
           progress={progress}
-          speaker={speaker ?? webSpeaker()}
+          speaker={speaker}
+          threads={threads}
           soundOn={sound}
           random={random}
           active={active}

@@ -16,7 +16,6 @@ import { DriftScreen } from './screens/DriftScreen';
 import { LoomScreen } from './screens/LoomScreen';
 import { SettingsScreen } from './screens/SettingsScreen';
 import { ShiftLabScreen } from './screens/ShiftLabScreen';
-import { forecastThreads } from './shiftlab/ForecastBoard';
 import { TapestryScreen } from './screens/TapestryScreen';
 import { activeLangs, loadSettings, settingsLoaded } from './settings/store';
 import { requestPersistentStorage } from './storage';
@@ -61,9 +60,9 @@ function Screen() {
     case 'tapestry':
       return <TapestryScreen threads={threads.value ?? []} />;
     case 'shift-lab':
-      return <ShiftLabScreen />;
+      return <ShiftLabScreen speaker={speaker} threads={threads.value} />;
     case 'drift':
-      return <DriftScreen />;
+      return <DriftScreen speaker={speaker} />;
     case 'loom':
       if (loadError.value) return <p role="alert">Could not load words: {loadError.value}</p>;
       if (!threads.value || !settingsLoaded.value) return <p class="muted">Loading…</p>;
@@ -117,6 +116,6 @@ content
   .loadThreads()
   .then(async (t) => {
     graph.value = await loadJourneyGraph(content, t); // whichever source is active; throws if the two disagree
-    threads.value = forecastThreads.value = t;
+    threads.value = t;
   })
   .catch((err: unknown) => (loadError.value = String(err)));
