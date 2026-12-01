@@ -11,6 +11,7 @@ import { JourneyScreen } from './screens/JourneyScreen';
 import { LoomScreen } from './screens/LoomScreen';
 import { Placeholder } from './screens/Placeholder';
 import { SettingsScreen } from './screens/SettingsScreen';
+import { TapestryScreen } from './screens/TapestryScreen';
 import { activeLangs, loadSettings, settingsLoaded } from './settings/store';
 import { requestPersistentStorage } from './storage';
 
@@ -45,7 +46,7 @@ function Screen() {
       if (!threads.value) return <p class="muted">Loading…</p>;
       return <JourneyScreen threads={threads.value} />;
     case 'tapestry':
-      return <Placeholder title="Tapestry" />;
+      return <TapestryScreen threads={threads.value ?? []} />;
     case 'loom':
       if (loadError.value) return <p role="alert">Could not load words: {loadError.value}</p>;
       if (!threads.value || !settingsLoaded.value) return <p class="muted">Loading…</p>;

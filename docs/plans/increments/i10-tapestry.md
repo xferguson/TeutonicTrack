@@ -1,6 +1,6 @@
 # I10 Tapestry view
 
-Status: planned
+Status: done (PR #17)
 
 Depends on: I8
 
