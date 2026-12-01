@@ -1,6 +1,6 @@
 # Cleanup batch
 
-Status: planned
+Status: done
 
 A batch of cleanup, refactoring, efficiency and small-bug increments collected from the reviews, the issue log and the retros so far.
 Each item has its own brief in `docs/plans/increments/` (C1 to C12), claimed and run like any other increment.
