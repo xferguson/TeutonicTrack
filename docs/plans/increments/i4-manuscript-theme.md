@@ -1,6 +1,6 @@
 # I4 Manuscript theme
 
-Status: in review
+Status: done (PR #15)
 
 Depends on: none
 
