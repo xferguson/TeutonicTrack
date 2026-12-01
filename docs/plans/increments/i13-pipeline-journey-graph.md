@@ -1,6 +1,6 @@
 # I13 Pipeline Journey graph
 
-Status: in review
+Status: done (PR #27)
 
 Depends on: I9, I12
 

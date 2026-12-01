@@ -35,6 +35,11 @@ describe('buildGraph', () => {
     expect(() => validateGraph(graph)).not.toThrow();
   });
 
+  it('keeps a file of exactly 15 threads whole, and splits one of 16', () => {
+    expect(buildGraph([file('core-001.json', 15)]).nodes.map((n) => n.threads.length)).toEqual([15]);
+    expect(buildGraph([file('core-001.json', 16)]).nodes.map((n) => n.threads.length)).toEqual([12, 4]);
+  });
+
   it('keeps every thread exactly once, in order', () => {
     const files = [file('function-a.json', 20), file('core-001.json', 12), file('core-002.json', 7)];
     const flat = buildGraph(files).nodes.flatMap((n) => n.threads);
