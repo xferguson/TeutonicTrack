@@ -1,6 +1,6 @@
 # C10 Language colours defined once
 
-Status: planned
+Status: in review
 
 Depends on: none
 
