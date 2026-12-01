@@ -10,6 +10,7 @@ import { ruleCatalogue } from '../loom/roundEndRules';
 import { activeLangs, soundOn } from '../settings/store';
 import { eligibleLangs, pickPuzzle, type LabRule, type Random } from '../shiftlab/detective';
 import { UNLOCK_THRESHOLD } from '../shiftlab/exposure';
+import { ForecastMode } from '../shiftlab/ForecastBoard';
 import { ruleProgress, shiftLabError, shiftLabLoaded } from '../shiftlab/store';
 import { learnedRules as transmuterRules, TransmuterBoard, TransmuterHome } from '../shiftlab/TransmuterBoard';
 
@@ -38,6 +39,7 @@ export interface LabMode {
 // One entry per line, so later modes add a line without touching their neighbours.
 const MODES: LabMode[] = [
   { id: 'detective', label: 'Detective', available: (r, active) => eligibleLangs(r, active).length > 0, Play: DetectiveMode },
+  { id: 'forecast', label: 'Forecast', available: (r, active) => r.languages.some((l) => active.includes(l)), Play: ForecastMode },
   // Whole-rulebook mode: it has its own entry in the lab home (TransmuterHome), so it is never offered per rule.
   { id: 'transmuter', label: 'Transmuter', available: () => false, Play: TransmuterBoard },
 ];

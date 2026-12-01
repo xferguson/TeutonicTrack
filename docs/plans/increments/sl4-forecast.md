@@ -1,6 +1,6 @@
 # SL4 Forecast
 
-Status: planned
+Status: done (PR #39)
 
 Depends on: SL2
 
