@@ -1,6 +1,6 @@
 # D3 Function-word inventory
 
-Status: planned
+Status: in progress
 
 Depends on: D2
 
