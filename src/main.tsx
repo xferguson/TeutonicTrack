@@ -2,6 +2,7 @@ import './style.css';
 import { render } from 'preact';
 import { signal } from '@preact/signals';
 import { registerSW } from 'virtual:pwa-register';
+import { offlineReady } from './app/pwa';
 import { route, type Route } from './app/router';
 import { createWebSpeaker } from './audio/webSpeaker';
 import { tracerSource } from './content/tracerSource';
@@ -10,6 +11,7 @@ import { LoomScreen } from './screens/LoomScreen';
 import { Placeholder } from './screens/Placeholder';
 import { SettingsScreen } from './screens/SettingsScreen';
 import { loadSettings } from './settings/store';
+import { requestPersistentStorage } from './storage';
 
 // Composition root: the only place concrete implementations are chosen.
 const content = tracerSource;
@@ -20,7 +22,13 @@ const threads = signal<Thread[] | null>(null);
 const loadError = signal<string | null>(null);
 const updateReady = signal(false);
 
-const updateSW = registerSW({ onNeedRefresh: () => (updateReady.value = true) });
+const updateSW = registerSW({
+  onNeedRefresh: () => (updateReady.value = true),
+  onOfflineReady: () => (offlineReady.value = true),
+  onRegistered: (reg) => {
+    if (reg?.active) offlineReady.value = true;
+  },
+});
 
 const NAV: [Route, string][] = [
   ['loom', 'Loom'],
@@ -40,7 +48,7 @@ function Screen() {
     case 'loom':
       if (loadError.value) return <p role="alert">Could not load words: {loadError.value}</p>;
       if (!threads.value) return <p class="muted">Loading…</p>;
-      return <LoomScreen threads={threads.value} active={ACTIVE} speaker={speaker} />;
+      return <LoomScreen key={ACTIVE.join()} threads={threads.value} active={ACTIVE} speaker={speaker} />;
   }
 }
 
@@ -75,6 +83,8 @@ function App() {
 render(<App />, document.getElementById('app')!);
 
 void loadSettings().catch((err) => console.error('settings unavailable', err));
+// Ask once at startup so the learner's progress isn't evicted under storage pressure.
+void requestPersistentStorage().catch((err) => console.error('persistent storage request failed', err));
 content.loadThreads().then(
   (t) => (threads.value = t),
   (err: unknown) => (loadError.value = String(err)),

@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'preact/hooks';
+import { useState } from 'preact/hooks';
 import type { LangCode, Thread } from '../contracts/content';
 import type { RoundState } from '../contracts/round';
 import type { Speaker } from '../contracts/speaker';
@@ -14,14 +14,22 @@ interface Props {
 }
 
 const R = 38; // corner radius as % of the board
+const INSTRUCTION = 'Tap a word, then tap its language.';
 
+/** Remount (via `key`) when threads or active languages change. */
 export function LoomScreen({ threads, active, speaker }: Props) {
   const [index, setIndex] = useState(0);
   const [round, setRound] = useState<RoundState>(() => createRound(threads[0], active));
   const [selected, setSelected] = useState<string | null>(null);
-  const [message, setMessage] = useState('Tap a word, then tap its language.');
+  const [message, setMessage] = useState(INSTRUCTION);
 
-  useEffect(() => setRound(createRound(threads[index], active)), [index, threads, active]);
+  function nextRound() {
+    const next = (index + 1) % threads.length;
+    setIndex(next);
+    setRound(createRound(threads[next], active));
+    setSelected(null);
+    setMessage(INSTRUCTION);
+  }
 
   const corners = polygonCorners(round.corners.length, R);
   const done = isComplete(round);
@@ -70,7 +78,7 @@ export function LoomScreen({ threads, active, speaker }: Props) {
       </p>
 
       {done ? (
-        <button type="button" class="next" onClick={() => setIndex((index + 1) % threads.length)}>
+        <button type="button" class="next" onClick={nextRound}>
           Next ▸
         </button>
       ) : (

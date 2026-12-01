@@ -15,7 +15,10 @@ test('plays one Loom round by tap-tap', async ({ page }) => {
   await page.getByRole('button', { name: 'German corner, empty' }).click();
 
   await expect(page.getByRole('status')).toHaveText('Woven: house.');
-  await expect(page.getByRole('button', { name: 'Next ▸' })).toBeVisible();
+  // Next starts a fresh round, even with a single thread
+  await page.getByRole('button', { name: 'Next ▸' }).click();
+  await expect(page.getByRole('button', { name: 'German corner, empty' })).toBeVisible();
+  await expect(page.getByRole('status')).toHaveText('Tap a word, then tap its language.');
 });
 
 test('remembers the sound setting across reloads', async ({ page }) => {

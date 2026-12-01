@@ -4,6 +4,9 @@ import { language } from '../lang/languages';
 
 /** The subset of `speechSynthesis` we use (lets tests inject a fake). */
 export type SpeechLike = Pick<SpeechSynthesis, 'getVoices' | 'speak' | 'cancel'>;
+/** Voice language prefixes accepted for each of our codes. */
+const ALIASES: Partial<Record<LangCode, string[]>> = { nb: ['nb', 'no'] };
+
 type UtteranceCtor = new (text: string) => SpeechSynthesisUtterance;
 
 /**
@@ -14,21 +17,23 @@ export function createWebSpeaker(
   synth: SpeechLike | undefined = globalThis.speechSynthesis,
   Utterance: UtteranceCtor | undefined = globalThis.SpeechSynthesisUtterance,
 ): Speaker {
+  const voices = () => synth?.getVoices() ?? [];
   const voiceFor = (lang: LangCode) => {
-    if (!synth) return undefined;
-    const prefix = lang.toLowerCase();
-    return synth.getVoices().find((v) => v.lang.toLowerCase().replace('_', '-').split('-')[0] === prefix);
+    const accepted = ALIASES[lang] ?? [lang];
+    return voices().find((v) => accepted.includes(v.lang.toLowerCase().split(/[-_]/)[0]));
   };
 
   return {
     available: (lang) => voiceFor(lang) !== undefined,
     speak(lang, text) {
       const voice = voiceFor(lang);
-      if (!synth || !Utterance || !voice) return Promise.resolve();
+      // Chrome/Android report no voices until `voiceschanged`; then let the engine pick by tag.
+      const voicesLoaded = voices().length > 0;
+      if (!synth || !Utterance || (voicesLoaded && !voice)) return Promise.resolve();
       return new Promise<void>((resolve) => {
         const u = new Utterance(text);
         u.lang = language(lang).bcp47;
-        u.voice = voice;
+        if (voice) u.voice = voice;
         u.onend = () => resolve();
         u.onerror = () => resolve();
         synth.speak(u);
