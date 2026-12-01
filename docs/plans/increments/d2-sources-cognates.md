@@ -1,6 +1,6 @@
 # D2 Source fetch and cognate grouping
 
-Status: planned
+Status: done (PR #20)
 
 Depends on: D1
 
