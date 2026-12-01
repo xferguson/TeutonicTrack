@@ -1,6 +1,6 @@
 # I8 Cards and storage v2
 
-Status: in progress
+Status: in review
 
 Depends on: none
 
