@@ -1,0 +1,24 @@
+/* The Shift Lab: rule lists and the Detective puzzle. Colours come from the theme tokens only. */
+.lab h3 { margin: var(--space-4) 0 var(--space-2); }
+.rule-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-2); }
+.rule { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); padding: var(--space-2) var(--space-3); border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); }
+.rule.locked { border-style: dashed; color: var(--muted); background: transparent; }
+.rule.learned { flex-direction: column; align-items: flex-start; border-color: var(--accent); }
+.rule-name { flex: 1 1 12rem; }
+.lang-chip { display: inline-block; margin-left: 0.2rem; padding: 0 0.35rem; border: 1px solid var(--lang, var(--border)); border-radius: 999px; color: var(--lang, var(--muted)); font-size: var(--text-small); font-weight: 700; letter-spacing: 0.06em; }
+.met { font-size: var(--text-small); }
+.mode-button, .pair, .choice { min-height: var(--tap); padding: var(--space-2) 0.9rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); transition: background-color 0.2s ease, border-color 0.2s ease; }
+.mode-button { border-color: var(--accent); color: var(--accent); font-weight: 700; }
+.pairs { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.pair .target { color: var(--lang, var(--accent)); font-weight: 700; }
+.question { font-weight: 700; }
+.choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2); }
+.choice { font-size: 1.15rem; overflow-wrap: anywhere; }
+.choice:disabled { cursor: default; color: var(--muted); border-style: dashed; }
+.choice.right:disabled { color: var(--fg); border: 2px solid var(--lang, var(--accent)); border-style: solid; }
+.status { min-height: 1.5em; margin: var(--space-2) 0; }
+.why-card { margin: var(--space-2) 0; padding: 0 var(--space-3); border-left: 2px solid var(--lang, var(--accent)); text-align: left; }
+.why-card p { margin: var(--space-2) 0; }
+@media (prefers-reduced-motion: reduce) {
+  .mode-button, .pair, .choice { transition: none; }
+}
