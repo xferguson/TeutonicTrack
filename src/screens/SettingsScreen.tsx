@@ -40,23 +40,30 @@ export function SettingsScreen() {
         {LANGUAGES.filter((l) => l.code !== 'en').map((l) => {
           const on = active.includes(l.code);
           return (
-            <label class="toggle" key={l.code}>
-              <input
-                type="checkbox"
-                checked={on}
-                disabled={on && active.length === 1}
-                onChange={(e) => void onLanguage(l.code, (e.target as HTMLInputElement).checked)}
-              />
-              <span class="code" aria-hidden="true">
-                {l.code.toUpperCase()}
-              </span>
-              {l.name}
+            <div class="language-row" key={l.code}>
+              <label class="toggle">
+                <input
+                  type="checkbox"
+                  checked={on}
+                  disabled={on && active.length === 1}
+                  aria-describedby={`voice-${l.code}`}
+                  onChange={(e) => void onLanguage(l.code, (e.target as HTMLInputElement).checked)}
+                />
+                <span class="code" aria-hidden="true">
+                  {l.code.toUpperCase()}
+                </span>
+                {l.name}
+              </label>
               {voiceFor(l.code) ? (
-                <span class="voice-status">voice available</span>
+                <span id={`voice-${l.code}`} class="voice-status">
+                  voice available
+                </span>
               ) : (
-                <span class="voice-status missing">no voice on this device</span>
+                <span id={`voice-${l.code}`} class="voice-status missing">
+                  no voice on this device
+                </span>
               )}
-            </label>
+            </div>
           );
         })}
       </fieldset>

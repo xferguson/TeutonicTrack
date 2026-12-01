@@ -35,7 +35,7 @@ async function fakeSpeech(page: Page, voiceLangs: string[]) {
   }, voiceLangs);
 }
 
-const row = (page: Page, name: string) => page.getByRole('group', { name: 'Languages on the Loom' }).locator('label', { hasText: name });
+const row = (page: Page, name: string) => page.getByRole('group', { name: 'Languages on the Loom' }).locator('.language-row', { hasText: name });
 
 test('settings shows which languages have a voice, updating when voices load late', async ({ page }) => {
   await fakeSpeech(page, ['de-DE', 'no-NO']);
@@ -47,6 +47,14 @@ test('settings shows which languages have a voice, updating when voices load lat
   await expect(row(page, 'Norwegian')).toContainText('voice available');
   await expect(row(page, 'Dutch')).toContainText('no voice on this device');
   await expect(row(page, 'Icelandic')).toContainText('no voice on this device');
+});
+
+test('the voice status does not change a language checkbox name', async ({ page }) => {
+  await fakeSpeech(page, ['de-DE']);
+  await page.goto('#/settings');
+  const box = page.getByRole('checkbox', { name: 'Icelandic', exact: true });
+  await expect(box).toBeVisible();
+  await expect(box).toHaveAccessibleDescription('no voice on this device');
 });
 
 test('the first tap unlocks speech with a silent utterance', async ({ page }) => {
