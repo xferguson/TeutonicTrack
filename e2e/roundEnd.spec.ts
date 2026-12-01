@@ -1,6 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 import { solveRound } from './loom';
-import { tagOpeningThread } from './roundEndSetup';
+import { openOnThread, withOpeningWhy } from './roundEndSetup';
 import { fakeSpeech } from './support/speech';
 
 test.use({ serviceWorkers: 'block' });
@@ -27,7 +27,7 @@ test('finishing a round shows the knot and Next, but no Why chip for a thread wi
 });
 
 test('the Why chip opens and closes a note from the thread', async ({ page }) => {
-  const tagged = await tagOpeningThread(page, 'why:`Old little word, bound to everything.`');
+  const tagged = await withOpeningWhy(page, 'Old little word, bound to everything.');
   await page.goto('#/loom');
   tagged.assertApplied();
   await solveRound(page);
@@ -43,17 +43,16 @@ test('the Why chip opens and closes a note from the thread', async ({ page }) =>
 });
 
 test('tagged rules show their catalogue note', async ({ page }) => {
-  const tagged = await tagOpeningThread(page, 'rules:{de:[`t-z`]}');
-  await page.goto('#/loom');
-  tagged.assertApplied();
+  // "water" is tagged t-ss in the shipped sample, so no bundle rewrite is needed
+  await openOnThread(page, 'water');
   await solveRound(page);
   await whyChip(page).click();
-  await expect(page.getByText('English t ↔ German z')).toBeVisible();
-  await expect(page.getByText(/High German turned t into z/)).toBeVisible();
+  await expect(page.getByText('English t ↔ German ss/ß/s')).toBeVisible();
+  await expect(page.getByText(/German t melted into a hiss/)).toBeVisible();
 });
 
 test('Next closes the note and starts a fresh round', async ({ page }) => {
-  const tagged = await tagOpeningThread(page, 'why:`Old little word.`');
+  const tagged = await withOpeningWhy(page, 'Old little word.');
   await page.goto('#/loom');
   tagged.assertApplied();
   await solveRound(page);
