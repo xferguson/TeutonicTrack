@@ -40,7 +40,7 @@ The user follows progress through these updates and the tracker, so every sessio
 Start with one bold line, then a short table by milestone, then one or two sentences on what it means.
 
 ```markdown
-**Progress: 5 of 17 done (29%) · in progress: I4, D2 · in review: I5**
+**Progress: 5 of 41 done (12%) · in progress: I4, D2 · in review: I5**
 
 | Milestone | Done | Status |
 |---|---|---|
@@ -53,7 +53,7 @@ Start with one bold line, then a short table by milestone, then one or two sente
 
 - Count from the `Status:` lines in `docs/plans/increments/`.
 - Say in plain words what the learner can now do on the live site, and what the next milestone unlocks.
-  The first game is out when all 17 are done.
+  The first game is out when its milestone's increments are done.
 - Name anything blocked and what would unblock it.
 
 ### The tracker
@@ -63,7 +63,7 @@ The progress tracker is a private artifact: https://claude.ai/artifact/WoRD2hrJW
 Keep it in step with the brief statuses using the `ArtifactData` tool:
 
 - Collection `data/progress/increments`.
-- One document per increment, id `I0`…`I12`, `D1`…`D4`.
+- One document per increment, id `I0`…`I13`, `D1`…`D4`, `G0`, `SL0`…`SL4`, `DR1`…`DR3`, `C1`…`C12`.
 - Fields:
   - `status`: one of `done`, `review`, `progress`, `planned`, `blocked`;
   - `pr`: a number;

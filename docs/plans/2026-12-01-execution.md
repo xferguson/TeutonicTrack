@@ -1,7 +1,7 @@
 # Execution plan
 
 How the first playable game (the Loom MVP) gets built.
-There are 17 increments, each one small PR that leaves the live app working.
+Each increment is one small PR that leaves the live app working.
 
 Each increment has its own brief in `docs/plans/increments/`.
 The brief holds the increment's status, dependencies, files owned and acceptance criteria.
