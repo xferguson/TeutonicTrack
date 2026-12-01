@@ -1,6 +1,6 @@
 # SL2 Shift Lab screen and Detective
 
-Status: in progress
+Status: done (PR #35)
 
 Depends on: SL1
 
