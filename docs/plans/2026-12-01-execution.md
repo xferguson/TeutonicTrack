@@ -9,7 +9,7 @@ Update only the increment you are working on.
 
 ### I0 Planning record
 
-Status: in progress
+Status: done (PR #2)
 
 Planning docs, ADRs, research tickets, engineering standards and process in `AGENTS.md`.
 
@@ -17,7 +17,7 @@ Planning docs, ADRs, research tickets, engineering standards and process in `AGE
 
 ### I1 Tracer bullet
 
-Status: planned
+Status: in review
 
 Covers:
 
