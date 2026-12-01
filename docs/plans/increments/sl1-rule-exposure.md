@@ -1,6 +1,6 @@
 # SL1 Rule exposure and unlocking
 
-Status: in progress
+Status: done (PR #32)
 
 Depends on: G0
 
