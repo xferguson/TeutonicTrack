@@ -1,6 +1,6 @@
 # I10 Tapestry view
 
-Status: in progress
+Status: in review
 
 Depends on: I8
 
