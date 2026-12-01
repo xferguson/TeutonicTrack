@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { createEventBus, type AppEvents } from '../app/events';
+import { events } from '../app/events';
 import { closeDB, DB_NAME, getDB } from '../storage';
 import { answerPair, loadDrift, loadError, loaded, progress, resetDriftForTests, saveError } from './store';
 
@@ -15,7 +15,6 @@ afterEach(async () => {
 });
 
 const stored = async () => (await getDB()).get('drift', 'pairs');
-const bus = () => createEventBus<AppEvents>();
 
 describe('drift store', () => {
   it('loads stored progress', async () => {
@@ -34,36 +33,33 @@ describe('drift store', () => {
 
   it('records an answer in memory at once and persists it', async () => {
     await loadDrift();
-    answerPair('a', true, bus());
+    answerPair('a', true);
     expect(progress.value).toEqual({ a: { seen: 1, correct: 1 } });
     await vi.waitFor(async () => expect(await stored()).toEqual({ a: { seen: 1, correct: 1 } }));
   });
 
   it('counts each answer once, and a wrong answer as seen only', async () => {
     await loadDrift();
-    answerPair('a', false, bus());
-    answerPair('a', true, bus());
+    answerPair('a', false);
+    answerPair('a', true);
     expect(progress.value).toEqual({ a: { seen: 2, correct: 1 } });
     await vi.waitFor(async () => expect(await stored()).toEqual({ a: { seen: 2, correct: 1 } }));
   });
 
-  it('emits roundComplete with the miss count', async () => {
-    const b = bus();
+  it('emits no roundComplete: the tapestry and journey would record the non-thread id', async () => {
     const seen: unknown[] = [];
-    b.on('roundComplete', (e) => seen.push(e));
+    const unsub = events.on('roundComplete', (e) => seen.push(e));
     await loadDrift();
-    answerPair('deer-tier', false, b);
-    answerPair('town-zaun', true, b);
-    expect(seen).toEqual([
-      { threadId: 'drift:deer-tier', misses: 1 },
-      { threadId: 'drift:town-zaun', misses: 0 },
-    ]);
+    answerPair('deer-tier', false);
+    answerPair('town-zaun', true);
+    unsub();
+    expect(seen).toEqual([]);
   });
 
   it('a slow load never overwrites newer answers', async () => {
     await (await getDB()).put('drift', { a: { seen: 3, correct: 3 }, b: { seen: 1, correct: 0 } }, 'pairs');
     const loading = loadDrift();
-    answerPair('a', false, bus()); // answered before the load finished
+    answerPair('a', false); // answered before the load finished
     await loading;
     expect(progress.value).toEqual({ a: { seen: 4, correct: 3 }, b: { seen: 1, correct: 0 } });
     await vi.waitFor(async () => expect(await stored()).toEqual(progress.value));
@@ -75,7 +71,7 @@ describe('drift store', () => {
     await loadDrift();
     expect(loaded.value).toBe(true);
     expect(loadError.value).toMatch(/not in a form/);
-    answerPair('a', true, bus());
+    answerPair('a', true);
     expect(progress.value).toEqual({ a: { seen: 1, correct: 1 } }); // still playable
     await new Promise((r) => setTimeout(r, 50));
     expect(await stored()).toBe('garbage');
@@ -95,18 +91,17 @@ describe('drift store', () => {
     await loadDrift();
     const db = await getDB();
     const put = vi.spyOn(db, 'put').mockRejectedValueOnce(new Error('quota'));
-    answerPair('a', true, bus());
+    answerPair('a', true);
     await vi.waitFor(() => expect(saveError.value).toBe(true));
     expect(progress.value).toEqual({ a: { seen: 1, correct: 1 } });
     put.mockRestore();
-    answerPair('b', true, bus());
+    answerPair('b', true);
     await vi.waitFor(() => expect(saveError.value).toBe(false));
   });
 
   it('saves one at a time, the last write holding the latest progress', async () => {
     await loadDrift();
-    const b = bus();
-    for (let i = 0; i < 5; i++) answerPair('a', true, b);
+    for (let i = 0; i < 5; i++) answerPair('a', true);
     await vi.waitFor(async () => expect(await stored()).toEqual({ a: { seen: 5, correct: 5 } }));
   });
 });

@@ -1,5 +1,4 @@
 import { signal } from '@preact/signals';
-import { events, type AppEvents, type EventBus } from '../app/events';
 import { getDB } from '../storage';
 import { applyAnswer, parseProgress, type DriftProgress } from './round';
 
@@ -61,14 +60,14 @@ function save() {
 }
 
 /**
- * Record one answer, save it, and announce the finished round so the tapestry and journey can pick it up.
- * Call once per round; the id is namespaced so it can't be mistaken for a Loom thread.
+ * Record one answer and save it. Call once per round.
+ * Deliberately emits no `roundComplete`: the journey and tapestry stores record whatever thread id they
+ * receive, so a Drift pair id would add bogus rows. A typed Drift event or an id filter is a follow-up.
  */
-export function answerPair(id: string, correct: boolean, bus: Pick<EventBus<AppEvents>, 'emit'> = events): void {
+export function answerPair(id: string, correct: boolean): void {
   if (!loaded.value) early.push({ id, correct });
   progress.value = applyAnswer(progress.value, id, correct);
   save();
-  bus.emit('roundComplete', { threadId: `drift:${id}`, misses: correct ? 0 : 1 });
 }
 
 export function resetDriftForTests(): void {
