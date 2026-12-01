@@ -1,6 +1,6 @@
 # DR2 Drift game
 
-Status: in progress
+Status: done (PR #34)
 
 Depends on: G0, DR1
 
