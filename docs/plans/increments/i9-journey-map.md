@@ -1,6 +1,6 @@
 # I9 Journey map
 
-Status: planned
+Status: in progress
 
 Depends on: I8
 
