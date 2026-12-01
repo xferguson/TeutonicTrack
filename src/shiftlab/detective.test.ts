@@ -176,6 +176,26 @@ describe('pickPuzzle', () => {
   });
 });
 
+describe('active languages', () => {
+  const both = () => rule({ languages: ['de', 'is'], examples: [...de(6), ...de(6).map((e) => ({ ...e, lang: 'is' as const }))] });
+
+  it('eligibleLangs only lists active languages', () => {
+    expect(eligibleLangs(both(), ['de'])).toEqual(['de']);
+    expect(eligibleLangs(both(), ['is'])).toEqual(['is']);
+    expect(eligibleLangs(both(), ['nl'])).toEqual([]);
+    expect(eligibleLangs(both(), [])).toEqual([]);
+    expect(eligibleLangs(both())).toEqual(['de', 'is']);
+  });
+
+  it('with only de active a de/is rule only ever yields de', () => {
+    for (const s of SEEDS) expect(pickPuzzle(both(), seeded(s), ['de'])!.lang).toBe('de');
+  });
+
+  it('returns null when no covered language is active', () => {
+    expect(pickPuzzle(both(), seeded(1), ['nl', 'sv'])).toBeNull();
+  });
+});
+
 describe('the real catalogue', () => {
   it('builds a valid puzzle for every eligible rule and language', () => {
     let built = 0;

@@ -66,6 +66,17 @@ test('the lab shows locked, unlocked and learned rules with what is needed', asy
   await expect(page.getByRole('heading', { level: 3, name: 'Still locked' })).toBeVisible();
 });
 
+test('a rule whose languages are all switched off is listed but not playable, and says why', async ({ page }) => {
+  await page.goto('#/shift-lab');
+  await expect(page.getByRole('heading', { level: 2, name: 'Shift Lab' })).toBeVisible();
+  await seed(page, 'ruleExposure', 'main', { counts: { [TZ.id]: 3 } });
+  await seed(page, 'settings', 'activeLangs', ['nl']);
+  await page.reload();
+  const item = page.getByRole('listitem').filter({ hasText: TZ.title });
+  await expect(item).toContainText('Switch on German in Settings to play this rule.');
+  await expect(detective(page, TZ)).toHaveCount(0);
+});
+
 test('a rule never met shows met 0 of 3', async ({ page }) => {
   await openLab(page, {});
   await expect(page.getByRole('listitem').filter({ hasText: PPF.title })).toContainText('Met 0 of 3');

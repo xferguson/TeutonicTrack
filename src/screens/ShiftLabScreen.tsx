@@ -7,7 +7,7 @@ import type { RuleProgress } from '../contracts/shiftlab';
 import type { Speaker } from '../contracts/speaker';
 import { language } from '../lang/languages';
 import { ruleCatalogue } from '../loom/roundEndRules';
-import { soundOn } from '../settings/store';
+import { activeLangs, soundOn } from '../settings/store';
 import { eligibleLangs, pickPuzzle, type LabRule, type Random } from '../shiftlab/detective';
 import { UNLOCK_THRESHOLD } from '../shiftlab/exposure';
 import { ruleProgress, shiftLabError, shiftLabLoaded } from '../shiftlab/store';
@@ -19,6 +19,8 @@ export interface ModeProps {
   speaker: Speaker;
   soundOn: boolean;
   random: Random;
+  /** The languages the learner has switched on. */
+  active: readonly LangCode[];
   /** Leave the mode and return to the lab home. */
   onDone: () => void;
 }
@@ -28,13 +30,13 @@ export interface LabMode {
   id: string;
   label: string;
   /** Whether this mode has something to play for the rule. */
-  available: (rule: LabRule) => boolean;
+  available: (rule: LabRule, active: readonly LangCode[]) => boolean;
   Play: (props: ModeProps) => ComponentChildren;
 }
 
 // One entry per line, so later modes add a line without touching their neighbours.
 const MODES: LabMode[] = [
-  { id: 'detective', label: 'Detective', available: (r) => eligibleLangs(r).length > 0, Play: DetectiveMode },
+  { id: 'detective', label: 'Detective', available: (r, active) => eligibleLangs(r, active).length > 0, Play: DetectiveMode },
 ];
 
 // The catalogue is validated at load (parseCatalogue); the round-end view only types the part it reads.
@@ -52,6 +54,7 @@ interface Props {
 export function ShiftLabScreen({ progress = ruleProgress, speaker, random = Math.random }: Props) {
   const [open, setOpen] = useState<{ mode: LabMode; rule: LabRule } | null>(null);
   const sound = soundOn.value;
+  const active = activeLangs.value;
 
   if (open) {
     const { mode, rule } = open;
@@ -64,6 +67,7 @@ export function ShiftLabScreen({ progress = ruleProgress, speaker, random = Math
           speaker={speaker ?? webSpeaker()}
           soundOn={sound}
           random={random}
+          active={active}
           onDone={() => setOpen(null)}
         />
       </section>
@@ -91,12 +95,12 @@ export function ShiftLabScreen({ progress = ruleProgress, speaker, random = Math
                 {ready.map((rule) => (
                   <li class="rule unlocked">
                     <RuleName rule={rule} />
-                    {MODES.filter((m) => m.available(rule)).map((mode) => (
+                    {MODES.filter((m) => m.available(rule, active)).map((mode) => (
                       <button type="button" class="mode-button" onClick={() => setOpen({ mode, rule })}>
                         {mode.label}: {rule.title}
                       </button>
                     ))}
-                    {!MODES.some((m) => m.available(rule)) && <span class="muted">No puzzle for this rule yet.</span>}
+                    {!MODES.some((m) => m.available(rule, active)) && <span class="muted">{unplayable(rule, active)}</span>}
                   </li>
                 ))}
               </ul>
@@ -134,6 +138,16 @@ export function ShiftLabScreen({ progress = ruleProgress, speaker, random = Math
   );
 }
 
+/** Why a rule can't be played: its languages are switched off, or it has no puzzle at all. */
+function unplayable(rule: LabRule, active: readonly LangCode[]): string {
+  const off = rule.languages.filter((l) => !active.includes(l));
+  const covered = rule.languages.some((l) => active.includes(l));
+  if (covered) return 'No puzzle for this rule yet.';
+  const names = off.map((l) => language(l).name);
+  const list = names.length < 2 ? names.join('') : `${names.slice(0, -1).join(', ')} or ${names[names.length - 1]}`;
+  return `Switch on ${list} in Settings to play this rule.`;
+}
+
 function LangChips({ langs }: { langs: LangCode[] }) {
   return (
     <>
@@ -162,8 +176,8 @@ function WhyCard({ rule }: { rule: LabRule }) {
   );
 }
 
-function DetectiveMode({ rule, progress, speaker, soundOn: sound, random, onDone }: ModeProps) {
-  const [puzzle] = useState(() => pickPuzzle(rule, random));
+function DetectiveMode({ rule, progress, speaker, soundOn: sound, random, active, onDone }: ModeProps) {
+  const [puzzle] = useState(() => pickPuzzle(rule, random, active));
   const [wrong, setWrong] = useState<string[]>([]);
   const [solved, setSolved] = useState(false);
   const [silent, setSilent] = useState<LangCode | null>(null);

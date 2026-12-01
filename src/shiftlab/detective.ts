@@ -42,8 +42,10 @@ const examplesIn = (rule: DetectiveRule, lang: LangCode) =>
   rule.languages.includes(lang) ? rule.examples.filter((e) => e.lang === lang) : [];
 
 /** The rule's languages that have enough examples for a puzzle; the others are skipped. */
-export function eligibleLangs(rule: DetectiveRule): LangCode[] {
-  return rule.languages.filter((lang) => examplesIn(rule, lang).length >= MIN_EXAMPLES);
+export function eligibleLangs(rule: DetectiveRule, active?: readonly LangCode[]): LangCode[] {
+  return rule.languages.filter(
+    (lang) => (!active || active.includes(lang)) && examplesIn(rule, lang).length >= MIN_EXAMPLES,
+  );
 }
 
 /** A shuffled copy (Fisher-Yates). */
@@ -94,8 +96,8 @@ export function buildPuzzle(rule: DetectiveRule, lang: LangCode, random: Random)
 }
 
 /** A puzzle in a random eligible language, skipping any language that can't make one. */
-export function pickPuzzle(rule: DetectiveRule, random: Random): DetectivePuzzle | null {
-  for (const lang of shuffled(eligibleLangs(rule), random)) {
+export function pickPuzzle(rule: DetectiveRule, random: Random, active?: readonly LangCode[]): DetectivePuzzle | null {
+  for (const lang of shuffled(eligibleLangs(rule, active), random)) {
     const puzzle = buildPuzzle(rule, lang, random);
     if (puzzle) return puzzle;
   }
