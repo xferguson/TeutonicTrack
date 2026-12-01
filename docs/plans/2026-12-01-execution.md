@@ -20,6 +20,8 @@ Status lives only in that file, so parallel sessions never edit the same lines.
 - **Second games:** G0, then Shift Lab (SL1, SL2, SL3, SL4) and Drift (DR1, DR2, DR3).
   G0 does the shared routes and storage once; after that the two games run in parallel sessions without touching each other's files.
   Decided in `docs/adr/2026-12-01-second-games.md`.
+- **Cleanup batch:** C1 to C12, refactors and small bugs collected from reviews and retros.
+  See `docs/plans/2026-12-01-cleanup-batch.md`.
 
 ## Dependency graph
 
@@ -44,6 +46,11 @@ graph LR
   SL2 --> SL4
   G0 --> DR2
   DR1 --> DR2 --> DR3
+  C3 --> C4
+  C3 --> C5
+  C3 --> C9
+  C1 --> C11
+  C4 --> C11
 ```
 
 An increment is **ready** when its status is `planned` and every increment it depends on is `done`.
