@@ -4,6 +4,7 @@ import { signal } from '@preact/signals';
 import { registerSW } from 'virtual:pwa-register';
 import { offlineReady } from './app/pwa';
 import { route, type Route } from './app/router';
+import { startApp } from './app/start';
 import { createWebSpeaker } from './audio/webSpeaker';
 import { sampleSource } from './content/sampleSource';
 import type { Thread } from './contracts/content';
@@ -91,6 +92,8 @@ function App() {
 render(<App />, document.getElementById('app')!);
 
 void loadSettings().catch((err) => console.error('settings unavailable', err));
+// Background features listen to the event bus for the whole session, whichever screen is open.
+startApp();
 // Ask once at startup so the learner's progress isn't evicted under storage pressure.
 void requestPersistentStorage().catch((err) => console.error('persistent storage request failed', err));
 content.loadThreads().then(

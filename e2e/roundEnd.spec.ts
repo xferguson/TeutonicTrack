@@ -1,6 +1,7 @@
 import { expect, test, type Page } from '@playwright/test';
 import { solveRound } from './loom';
-import { fakeSpeech, tagOpeningThread } from './roundEndSetup';
+import { tagOpeningThread } from './roundEndSetup';
+import { fakeSpeech } from './support/speech';
 
 test.use({ serviceWorkers: 'block' });
 

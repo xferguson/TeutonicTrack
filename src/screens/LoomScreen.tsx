@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'preact/hooks';
+import { useRef, useState } from 'preact/hooks';
 import '../loom/drag.css';
 import { events } from '../app/events';
 import type { LangCode, Thread } from '../contracts/content';
@@ -15,7 +15,7 @@ import { startIndex } from '../loom/progress';
 import { createRound, isComplete, place } from '../loom/round';
 import { RoundEnd } from '../loom/roundEndView';
 import { loomThreadId, setLoomThread, soundOn } from '../settings/store';
-import { cards, startScheduling } from '../srs/cardStore';
+import { cards } from '../srs/cardStore';
 import { pickNext } from '../srs/picker';
 
 interface Props {
@@ -46,9 +46,6 @@ export function LoomScreen({ threads, active, speaker }: Props) {
     dragRef.current = next;
     setDrag(next);
   }
-
-  // background spaced repetition listens to placement events; it never shows in the UI
-  useEffect(() => startScheduling(), []);
 
   function nextRound() {
     const picked = pickNext({ threads, active, cards: cards.value, now: new Date(), exclude: threads[index].id });

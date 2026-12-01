@@ -1,7 +1,7 @@
 import { expect, test, type Page } from '@playwright/test';
 import threads from '../data/sample/threads.json' with { type: 'json' };
 import { currentClue, loomStatus, solveRound } from './loom';
-import { drag } from './pointer';
+import { drag } from './support/pointer';
 
 const fray = (page: Page) => page.locator('.fray');
 const gaps = (page: Page) => fray(page).getByRole('button', { name: /^Missing letter/ });

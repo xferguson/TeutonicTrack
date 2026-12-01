@@ -1,12 +1,7 @@
 import '../tapestry/tapestry.css';
-import { events } from '../app/events';
 import type { Thread } from '../contracts/content';
-import { activeLangs } from '../settings/store';
-import { loadError, loaded, rows, saveError, startTapestry } from '../tapestry/store';
+import { loadError, loaded, rows, saveError } from '../tapestry/store';
 import { summarise, type TapestryRow } from '../tapestry/rows';
-
-// Weave rows from the moment the app starts, not only while this screen is open.
-startTapestry(events, () => activeLangs.value);
 
 const ROW_HEIGHT = 10;
 const GAP = 2;
