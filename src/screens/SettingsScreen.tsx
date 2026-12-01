@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
 import { offlineReady } from '../app/pwa';
+import '../audio/audio.css';
+import { useVoiceAvailability } from '../audio/useVoiceAvailability';
 import { LANGUAGES } from '../lang/languages';
 import type { LangCode } from '../contracts/content';
 import { activeLangs, setLanguageActive, setSoundOn, soundOn } from '../settings/store';
@@ -19,6 +21,7 @@ export function SettingsScreen() {
   }
 
   const active = activeLangs.value;
+  const voiceFor = useVoiceAvailability();
 
   return (
     <section class="settings" aria-label="Settings">
@@ -48,6 +51,11 @@ export function SettingsScreen() {
                 {l.code.toUpperCase()}
               </span>
               {l.name}
+              {voiceFor(l.code) ? (
+                <span class="voice-status">voice available</span>
+              ) : (
+                <span class="voice-status missing">no voice on this device</span>
+              )}
             </label>
           );
         })}
