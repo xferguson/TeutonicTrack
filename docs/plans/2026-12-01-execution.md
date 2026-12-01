@@ -17,6 +17,9 @@ Status lives only in that file, so parallel sessions never edit the same lines.
   This runs alongside the other milestones.
 - **Learning loop:** I8, I9, I10, I11, I12.
   When it is done, the first game is out.
+- **Second games:** G0, then Shift Lab (SL1, SL2, SL3, SL4) and Drift (DR1, DR2, DR3).
+  G0 does the shared routes and storage once; after that the two games run in parallel sessions without touching each other's files.
+  Decided in `docs/adr/2026-12-01-second-games.md`.
 
 ## Dependency graph
 
@@ -36,6 +39,11 @@ graph LR
   I3 --> I4
   I3 --> I7
   I3 --> I8
+  G0 --> SL1 --> SL2
+  SL2 --> SL3
+  SL2 --> SL4
+  G0 --> DR2
+  DR1 --> DR2 --> DR3
 ```
 
 An increment is **ready** when its status is `planned` and every increment it depends on is `done`.
