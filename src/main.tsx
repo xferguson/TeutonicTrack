@@ -16,6 +16,7 @@ import { DriftScreen } from './screens/DriftScreen';
 import { LoomScreen } from './screens/LoomScreen';
 import { SettingsScreen } from './screens/SettingsScreen';
 import { ShiftLabScreen } from './screens/ShiftLabScreen';
+import { forecastThreads } from './shiftlab/ForecastBoard';
 import { TapestryScreen } from './screens/TapestryScreen';
 import { activeLangs, loadSettings, settingsLoaded } from './settings/store';
 import { requestPersistentStorage } from './storage';
@@ -116,6 +117,6 @@ content
   .loadThreads()
   .then(async (t) => {
     graph.value = await loadJourneyGraph(content, t); // whichever source is active; throws if the two disagree
-    threads.value = t;
+    threads.value = forecastThreads.value = t;
   })
   .catch((err: unknown) => (loadError.value = String(err)));
