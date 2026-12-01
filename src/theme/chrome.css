@@ -1,7 +1,7 @@
 /* App chrome: masthead, navigation and the update banner. */
 .masthead { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-2); padding: var(--space-3) var(--space-4); border-bottom: 1px solid var(--border); }
 .masthead h1 { margin: 0; font-size: 1.4rem; font-weight: 700; letter-spacing: 0.02em; color: var(--accent); }
-.masthead nav { display: flex; gap: var(--space-3); }
+.masthead nav { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-3); }
 .masthead a { color: var(--muted); text-decoration: none; }
 .masthead a[aria-current='page'] { color: var(--fg); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 0.25em; }
 .banner {
