@@ -1,11 +1,17 @@
 import { useEffect, useState } from 'preact/hooks';
 import { offlineReady } from '../app/pwa';
 import '../audio/audio.css';
-import { useVoiceAvailability } from '../audio/useVoiceAvailability';
+import { useVoiceStatus, type VoiceStatus } from '../audio/useVoiceAvailability';
 import { LANGUAGES } from '../lang/languages';
 import type { LangCode } from '../contracts/content';
 import { activeLangs, setLanguageActive, setSoundOn, soundOn } from '../settings/store';
 import { isStoragePersisted } from '../storage';
+
+const VOICE_TEXT: Record<VoiceStatus, string> = {
+  checking: 'checking voices…',
+  available: 'voice available',
+  missing: 'no voice on this device',
+};
 
 export function SettingsScreen() {
   const [persistent, setPersistent] = useState(false);
@@ -21,7 +27,7 @@ export function SettingsScreen() {
   }
 
   const active = activeLangs.value;
-  const voiceFor = useVoiceAvailability();
+  const voiceFor = useVoiceStatus();
 
   return (
     <section class="settings" aria-label="Settings">
@@ -54,15 +60,9 @@ export function SettingsScreen() {
                 </span>
                 {l.name}
               </label>
-              {voiceFor(l.code) ? (
-                <span id={`voice-${l.code}`} class="voice-status">
-                  voice available
-                </span>
-              ) : (
-                <span id={`voice-${l.code}`} class="voice-status missing">
-                  no voice on this device
-                </span>
-              )}
+              <span id={`voice-${l.code}`} class={`voice-status ${voiceFor(l.code)}`}>
+                {VOICE_TEXT[voiceFor(l.code)]}
+              </span>
             </div>
           );
         })}
