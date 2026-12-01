@@ -12,6 +12,7 @@ import { eligibleLangs, pickPuzzle, type LabRule, type Random } from '../shiftla
 import { UNLOCK_THRESHOLD } from '../shiftlab/exposure';
 import { ForecastMode } from '../shiftlab/ForecastBoard';
 import { ruleProgress, shiftLabError, shiftLabLoaded } from '../shiftlab/store';
+import { learnedRules as transmuterRules, TransmuterBoard, TransmuterHome } from '../shiftlab/TransmuterBoard';
 
 /** What every lab mode is given when it opens on a rule. */
 export interface ModeProps {
@@ -39,6 +40,8 @@ export interface LabMode {
 const MODES: LabMode[] = [
   { id: 'detective', label: 'Detective', available: (r, active) => eligibleLangs(r, active).length > 0, Play: DetectiveMode },
   { id: 'forecast', label: 'Forecast', available: (r, active) => r.languages.some((l) => active.includes(l)), Play: ForecastMode },
+  // Whole-rulebook mode: it has its own entry in the lab home (TransmuterHome), so it is never offered per rule.
+  { id: 'transmuter', label: 'Transmuter', available: () => false, Play: TransmuterBoard },
 ];
 
 // The catalogue is validated at load (parseCatalogue); the round-end view only types the part it reads.
@@ -76,6 +79,11 @@ export function ShiftLabScreen({ progress = ruleProgress, speaker, random = Math
     );
   }
 
+  const openTransmuter = () => {
+    const mode = MODES.find((m) => m.id === 'transmuter');
+    const rule = transmuterRules(progress)[0];
+    if (mode && rule) setOpen({ mode, rule });
+  };
   const unlocked = progress.unlocked.value;
   const learnedRules = RULES.filter((r) => progress.isLearned(r.id));
   const ready = RULES.filter((r) => !progress.isLearned(r.id) && unlocked.has(r.id));
@@ -121,6 +129,7 @@ export function ShiftLabScreen({ progress = ruleProgress, speaker, random = Math
               </ul>
             </section>
           )}
+          <TransmuterHome progress={progress} active={active} onOpen={openTransmuter} />
           <section aria-label="Still locked">
             <h3>Still locked</h3>
             <ul class="rule-list">

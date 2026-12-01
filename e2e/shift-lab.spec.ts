@@ -1,5 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
 import catalogue from '../data/rules/catalogue.json' with { type: 'json' };
+import { seedStore as seed } from './support/seed';
 import { fakeSpeech } from './support/speech';
 
 interface Rule {
@@ -13,28 +14,6 @@ const rule = (id: string) => rules.find((r) => r.id === id)!;
 
 const TZ = rule('t-z'); // German only: ten/zehn, two/zwei, tongue/Zunge ...
 const PPF = rule('p-pf');
-
-/** Put a value straight into one of the app's IndexedDB stores (the database exists once the app has loaded). */
-function seed(page: Page, store: string, key: string, value: unknown) {
-  return page.evaluate(
-    ({ store, key, value }) =>
-      new Promise<void>((resolve, reject) => {
-        const open = indexedDB.open('teutonictrack');
-        open.onerror = () => reject(open.error);
-        open.onsuccess = () => {
-          const db = open.result;
-          const tx = db.transaction(store, 'readwrite');
-          tx.objectStore(store).put(value, key);
-          tx.oncomplete = () => {
-            db.close();
-            resolve();
-          };
-          tx.onerror = () => reject(tx.error);
-        };
-      }),
-    { store, key, value },
-  );
-}
 
 /** Open the lab with the given exposure counts (and optionally sound on) already stored. */
 async function openLab(page: Page, counts: Record<string, number>, soundOn = false) {

@@ -1,6 +1,6 @@
 # SL3 Transmuter
 
-Status: planned
+Status: done (PR #38)
 
 Depends on: SL2
 
