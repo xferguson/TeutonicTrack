@@ -12,18 +12,35 @@ const declarations = (theme: ThemeName) =>
 export const pigmentTokensCss = () =>
   `:root {\n${declarations('light')}\n}\n@media (prefers-color-scheme: dark) {\n  :root {\n${declarations('dark').replace(/^/gm, '  ')}\n  }\n}`;
 
-export function injectPigmentTokens(css: string): string {
-  if (!css.includes(PIGMENT_MARKER)) throw new Error(`tokens.css is missing the ${PIGMENT_MARKER} marker`);
-  return css.replace(PIGMENT_MARKER, pigmentTokensCss());
+/** The comment text that marks the spot in `tokens.css` (without the comment delimiters). */
+const MARKER_TEXT = PIGMENT_MARKER.slice(2, -2).trim();
+
+/** Minimal slice of the PostCSS API this plugin touches, so the module needs no postcss import. */
+interface CommentNode {
+  text: string;
+  replaceWith(nodes: unknown): void;
+}
+interface Helpers {
+  postcss: { parse(css: string): { nodes: unknown[] } };
 }
 
-/** Vite plugin: fills the marker in `tokens.css` at build time, so the colours are in the stylesheet from first paint. */
+/**
+ * PostCSS plugin: swaps the marker comment for the generated tokens.
+ * It runs after `@import` inlining, so it sees `tokens.css` however it is pulled in.
+ */
+export const pigmentsPostcss = {
+  postcssPlugin: 'teutonic-pigment-tokens',
+  Once(root: { walkComments(cb: (c: CommentNode) => void): void }, { postcss }: Helpers) {
+    root.walkComments((comment) => {
+      if (comment.text.trim() === MARKER_TEXT) comment.replaceWith(postcss.parse(pigmentTokensCss()).nodes);
+    });
+  },
+};
+
+/** Vite plugin: the colours land in the built stylesheet itself, so they are there from first paint. */
 export function pigmentsPlugin() {
   return {
     name: 'teutonic-pigment-tokens',
-    enforce: 'pre' as const,
-    transform(code: string, id: string) {
-      return id.split('?')[0].endsWith('/theme/tokens.css') ? injectPigmentTokens(code) : null;
-    },
+    config: () => ({ css: { postcss: { plugins: [pigmentsPostcss] } } }),
   };
 }

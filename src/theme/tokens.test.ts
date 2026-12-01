@@ -2,10 +2,11 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { LANGUAGES } from '../lang/languages';
 import { PAPER, PIGMENTS } from './pigments';
-import { PIGMENT_MARKER, injectPigmentTokens, pigmentTokensCss, pigmentsPlugin } from './pigmentTokens';
+import postcss from 'postcss';
+import { PIGMENT_MARKER, pigmentTokensCss, pigmentsPlugin, pigmentsPostcss } from './pigmentTokens';
 
 const source = readFileSync(new URL('./tokens.css', import.meta.url), 'utf8');
-const css = injectPigmentTokens(source);
+const css = postcss([pigmentsPostcss]).process(source, { from: undefined }).css;
 
 /** The `:root` block of each theme: light is the first, dark sits inside the media query. */
 const [lightBlock, darkBlock] = css.split('@media (prefers-color-scheme: dark)');
@@ -33,18 +34,15 @@ describe('tokens.css gets its colours from the pigment table', () => {
     expect(darkBlock).toBeDefined();
   });
 
-  it('fails loudly when the marker is missing', () => {
-    expect(() => injectPigmentTokens('a {}')).toThrow(/marker/);
-  });
-
   it('generates a block per theme', () => {
     expect(pigmentTokensCss()).toMatch(/prefers-color-scheme: dark/);
   });
 
-  it('plugin rewrites tokens.css only', () => {
-    const run = (id: string, code: string) =>
-      (pigmentsPlugin().transform as (c: string, i: string) => unknown)(code, id);
-    expect(run('/x/src/theme/tokens.css', source)).toBe(css);
-    expect(run('/x/src/theme/base.css', 'a{}')).toBeNull();
+  it('leaves no marker behind', () => {
+    expect(css).not.toContain(PIGMENT_MARKER);
+  });
+
+  it('is registered with Vite as a PostCSS plugin', () => {
+    expect(pigmentsPlugin().config().css.postcss.plugins).toContain(pigmentsPostcss);
   });
 });
