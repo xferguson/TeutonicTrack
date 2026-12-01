@@ -9,7 +9,6 @@ import { sampleSource } from './content/sampleSource';
 import type { Thread } from './contracts/content';
 import { JourneyScreen } from './screens/JourneyScreen';
 import { LoomScreen } from './screens/LoomScreen';
-import { Placeholder } from './screens/Placeholder';
 import { SettingsScreen } from './screens/SettingsScreen';
 import { TapestryScreen } from './screens/TapestryScreen';
 import { activeLangs, loadSettings, settingsLoaded } from './settings/store';
