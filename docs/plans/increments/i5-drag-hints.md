@@ -1,6 +1,6 @@
 # I5 Drag and hints
 
-Status: in review
+Status: done (PR #12)
 
 Depends on: none (I3 done)
 
