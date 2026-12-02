@@ -2,6 +2,8 @@ import { useEffect, useState } from 'preact/hooks';
 import { offlineReady } from '../app/pwa';
 import '../audio/audio.css';
 import { useVoiceStatus, type VoiceStatus } from '../audio/useVoiceAvailability';
+import '../content/unreviewed.css';
+import { isUnreviewed, UNREVIEWED_LABEL } from '../content/provenance';
 import { LANGUAGES } from '../lang/languages';
 import type { LangCode } from '../contracts/content';
 import { activeLangs, setLanguageActive, setSoundOn, soundOn } from '../settings/store';
@@ -45,6 +47,7 @@ export function SettingsScreen() {
         <p class="muted">English is always shown. Keep at least one other language.</p>
         {LANGUAGES.filter((l) => l.code !== 'en').map((l) => {
           const on = active.includes(l.code);
+          const unreviewed = isUnreviewed(l.code);
           return (
             <div class="language-row" key={l.code}>
               <label class="toggle">
@@ -52,7 +55,9 @@ export function SettingsScreen() {
                   type="checkbox"
                   checked={on}
                   disabled={on && active.length === 1}
-                  aria-describedby={`voice-${l.code}`}
+                  aria-describedby={
+                    unreviewed ? `voice-${l.code} unreviewed-${l.code}` : `voice-${l.code}`
+                  }
                   onChange={(e) => void onLanguage(l.code, (e.target as HTMLInputElement).checked)}
                 />
                 <span class="code" aria-hidden="true">
@@ -63,6 +68,11 @@ export function SettingsScreen() {
               <span id={`voice-${l.code}`} class={`voice-status ${voiceFor(l.code)}`}>
                 {VOICE_TEXT[voiceFor(l.code)]}
               </span>
+              {unreviewed && (
+                <span id={`unreviewed-${l.code}`} class="unreviewed-note">
+                  {UNREVIEWED_LABEL}
+                </span>
+              )}
             </div>
           );
         })}

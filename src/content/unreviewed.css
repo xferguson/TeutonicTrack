@@ -1,0 +1,11 @@
+.language-row:has(.unreviewed-note) {
+  flex-wrap: wrap;
+}
+
+.unreviewed-note {
+  flex-basis: 100%;
+  font-size: 0.85em;
+  font-style: italic;
+  opacity: 0.8;
+  overflow-wrap: anywhere;
+}
