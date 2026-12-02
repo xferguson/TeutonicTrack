@@ -12,6 +12,14 @@
       "af": "blom",
       "nb": "blomst",
       "is": "blóm"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "trap",
       "nb": "trapp",
       "is": "tröppur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "pl"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "woonstel",
       "nb": "leilighet",
       "is": "íbúð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -57,6 +81,14 @@
       "af": "kombers",
       "nb": "pledd",
       "is": "ábreiða"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -72,6 +104,14 @@
       "af": "tapyt",
       "nb": "teppe",
       "is": "gólfteppi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -87,6 +127,14 @@
       "af": "gelykvloers",
       "nb": "første etasje",
       "is": "jarðhæð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -102,6 +150,14 @@
       "af": "kelder",
       "nb": "kjeller",
       "is": "kjallari"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -122,6 +178,14 @@
       "da": [
         "p-b"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -137,6 +201,14 @@
       "af": "weegskaal",
       "nb": "vekt",
       "is": "vog"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   }
 ]

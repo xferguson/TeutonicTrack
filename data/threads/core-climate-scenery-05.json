@@ -12,6 +12,14 @@
       "af": "maan",
       "nb": "måne",
       "is": "tungl"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -51,6 +59,14 @@
       "is": [
         "sh-sk"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -71,6 +87,14 @@
       "de": [
         "d-t"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -86,6 +110,14 @@
       "af": "vallei",
       "nb": "dal",
       "is": "dalur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -106,6 +138,14 @@
       "is": [
         "nk-kk"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -121,6 +161,14 @@
       "af": "duisternis",
       "nb": "mørke",
       "is": "myrkur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -136,6 +184,14 @@
       "af": "golf",
       "nb": "bølge",
       "is": "alda"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -156,6 +212,14 @@
       "da": [
         "ay-ag"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   }
 ]

@@ -12,6 +12,14 @@
       "af": "bespreking",
       "nb": "diskusjon",
       "is": "umræða"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "vakbond",
       "nb": "fagforening",
       "is": "verkalýðsfélag"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "draai",
       "nb": "sving",
       "is": "snúningur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -77,6 +101,14 @@
       "is": [
         "th-thorn"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -92,6 +124,14 @@
       "af": "begeerte",
       "nb": "ønske",
       "is": "ósk"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -107,6 +147,14 @@
       "af": "reklame",
       "nb": "reklame",
       "is": "auglýsingar"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "pl"
     }
   },
   {
@@ -133,6 +181,14 @@
       "af": [
         "f-v"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -148,6 +204,14 @@
       "af": "skyf",
       "nb": "skive",
       "is": "skífa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   }
 ]

@@ -1,6 +1,6 @@
 # W8 Grammatical gender in the games
 
-Status: planned
+Status: done (PR #67)
 
 Depends on: W1
 

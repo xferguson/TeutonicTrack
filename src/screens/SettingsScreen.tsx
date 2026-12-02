@@ -4,6 +4,7 @@ import '../audio/audio.css';
 import { useVoiceStatus, type VoiceStatus } from '../audio/useVoiceAvailability';
 import '../content/unreviewed.css';
 import { isUnreviewed, UNREVIEWED_LABEL } from '../content/provenance';
+import { genderTint, loadGenderTint, setGenderTint } from '../lang/genderTint';
 import { LANGUAGES } from '../lang/languages';
 import type { LangCode } from '../contracts/content';
 import { activeLangs, setLanguageActive, setSoundOn, soundOn } from '../settings/store';
@@ -18,10 +19,15 @@ const VOICE_TEXT: Record<VoiceStatus, string> = {
 export function SettingsScreen() {
   const [persistent, setPersistent] = useState(false);
   const [saveError, setSaveError] = useState(false);
+  useEffect(() => void loadGenderTint(), []);
   useEffect(() => void isStoragePersisted().then(setPersistent, () => setPersistent(false)), []);
 
   async function onSound(on: boolean) {
     setSaveError(!(await setSoundOn(on)));
+  }
+
+  async function onGenderTint(on: boolean) {
+    setSaveError(!(await setGenderTint(on)));
   }
 
   async function onLanguage(code: LangCode, on: boolean) {
@@ -42,6 +48,15 @@ export function SettingsScreen() {
         />
         Speak words as they are placed
       </label>
+      <label class="toggle">
+        <input
+          type="checkbox"
+          checked={genderTint.value}
+          onChange={(e) => void onGenderTint((e.target as HTMLInputElement).checked)}
+        />
+        Tint nouns by gender
+      </label>
+      <p class="muted">The small gender marks (m, f, n, c, pl) stay either way.</p>
       <fieldset class="languages">
         <legend>Languages on the Loom</legend>
         <p class="muted">English is always shown. Keep at least one other language.</p>

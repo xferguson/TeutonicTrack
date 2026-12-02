@@ -12,6 +12,14 @@
       "af": "bagasiebewaarplek",
       "nb": "oppbevaring",
       "is": "farangursgeymsla"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "noodrem",
       "nb": "nødbrems",
       "is": "neyðarhemill"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "stoptrein",
       "nb": "persontog",
       "is": "hæglest"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -62,6 +86,14 @@
       "de": [
         "p-f"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -85,6 +117,14 @@
       "de": [
         "k-ch"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -100,6 +140,14 @@
       "af": "kaartjieskantoor",
       "nb": "billettkontor",
       "is": "miðasala"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -115,6 +163,14 @@
       "af": "inligtingskantoor",
       "nb": "opplysningskontor",
       "is": "upplýsingastofa"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -130,6 +186,14 @@
       "af": "handkoffer",
       "nb": "håndkoffert",
       "is": "handtaska"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -145,6 +209,14 @@
       "af": "bagasiewa",
       "nb": "bagasjevogn",
       "is": "farangursvagn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

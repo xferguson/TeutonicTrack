@@ -12,6 +12,14 @@
       "af": "bewys",
       "nb": "bevis",
       "is": "sönnun"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "eiendom",
       "nb": "eiendom",
       "is": "eign"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -62,6 +78,14 @@
       "is": [
         "i-i-acute"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -100,6 +124,14 @@
       "is": [
         "j-loss"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -115,6 +147,14 @@
       "af": "behandeling",
       "nb": "behandling",
       "is": "meðferð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -135,6 +175,14 @@
       "de": [
         "d-t"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -155,6 +203,14 @@
       "is": [
         "dge-gg"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -170,6 +226,14 @@
       "af": "slag",
       "nb": "slag",
       "is": "högg"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   }
 ]

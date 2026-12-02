@@ -12,6 +12,14 @@
       "af": "klank",
       "nb": "lyd",
       "is": "hljóð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -38,6 +46,14 @@
       "nb": [
         "th-t"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -53,6 +69,14 @@
       "af": "gebrek",
       "nb": "mangel",
       "is": "skortur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -68,6 +92,14 @@
       "af": "reis",
       "nb": "reise",
       "is": "ferð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -83,6 +115,14 @@
       "af": "rus",
       "nb": "hvile",
       "is": "hvíld"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -98,6 +138,14 @@
       "af": "leier",
       "nb": "leder",
       "is": "leiðtogi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -113,6 +161,14 @@
       "af": "stuk",
       "nb": "stykke",
       "is": "stykki"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -128,6 +184,14 @@
       "af": "belangstelling",
       "nb": "interesse",
       "is": "áhugi"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

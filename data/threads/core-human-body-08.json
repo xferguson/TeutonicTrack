@@ -12,6 +12,14 @@
       "af": "ruggraat",
       "nb": "ryggrad",
       "is": "hryggur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -32,6 +40,14 @@
       "nl": [
         "ee-ie"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -58,6 +74,14 @@
       "is": [
         "ay-ag"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -73,6 +97,14 @@
       "af": "ingewande",
       "nb": "tarmer",
       "is": "innyfli"
+    },
+    "gender": {
+      "sv": "pl",
+      "da": "pl",
+      "nl": "pl",
+      "de": "pl",
+      "nb": "pl",
+      "is": "pl"
     }
   },
   {
@@ -88,6 +120,14 @@
       "af": "tandvleis",
       "nb": "tannkjøtt",
       "is": "tannhold"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -103,6 +143,14 @@
       "af": "voetsool",
       "nb": "fotsåle",
       "is": "il"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -135,6 +183,14 @@
       "is": [
         "ay-ag"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -165,6 +221,14 @@
       "af": [
         "th-d"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "pl",
+      "nb": "c",
+      "is": "f"
     }
   }
 ]

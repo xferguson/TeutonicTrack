@@ -12,6 +12,14 @@
       "af": "komkommer",
       "nb": "agurk",
       "is": "agúrka"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -50,6 +58,14 @@
       "is": [
         "ea-au"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -65,6 +81,14 @@
       "af": "hawer",
       "nb": "havre",
       "is": "hafrar"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "pl"
     }
   },
   {
@@ -80,6 +104,14 @@
       "af": "spinasie",
       "nb": "spinat",
       "is": "spínat"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -95,6 +127,14 @@
       "af": "rog",
       "nb": "rug",
       "is": "rúgur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -110,6 +150,14 @@
       "af": "wortel",
       "nb": "gulrot",
       "is": "gulrót"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -125,6 +173,14 @@
       "af": "aspersie",
       "nb": "asparges",
       "is": "spergill"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -140,6 +196,14 @@
       "af": "blomkool",
       "nb": "blomkål",
       "is": "blómkál"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -155,6 +219,14 @@
       "af": "pietersielie",
       "nb": "persille",
       "is": "steinselja"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   }
 ]

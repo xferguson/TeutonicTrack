@@ -1,6 +1,9 @@
 /** ISO-style codes for every language TeutonicTrack knows. English is always the anchor. */
 export type LangCode = 'en' | 'de' | 'nl' | 'af' | 'sv' | 'nb' | 'da' | 'is';
 
+/** Grammatical gender of a noun: masculine, feminine, neuter, common (Dutch and Scandinavian de/en), or plural-only. */
+export type Gender = 'm' | 'f' | 'n' | 'c' | 'pl';
+
 /** Bodmer's priority tiers for introducing threads. */
 export type ThreadTier = 'function' | 'core' | 'drift' | 'compound' | 'affix';
 
@@ -16,6 +19,8 @@ export interface Thread {
   forms: Partial<Record<LangCode, string>> & { en: string };
   /** Sound-correspondence rule ids each form shows, e.g. { de: ['t-z'] }. */
   rules?: Partial<Record<LangCode, string[]>>;
+  /** Gender of the noun in each language that has one; absent for words that are not nouns and for the sample. */
+  gender?: Partial<Record<LangCode, Gender>>;
   /** Optional short "why" note in our own words. */
   why?: string;
 }

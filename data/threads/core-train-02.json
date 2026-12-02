@@ -12,6 +12,14 @@
       "af": "kaartjie",
       "nb": "billett",
       "is": "miði"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "vertrek",
       "nb": "avgang",
       "is": "brottför"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "uitgang",
       "nb": "utgang",
       "is": "útgangur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -68,6 +92,14 @@
       "af": [
         "ay-ag"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -83,6 +115,14 @@
       "af": "visum",
       "nb": "visum",
       "is": "vegabréfsáritun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -98,6 +138,14 @@
       "af": "passasier",
       "nb": "passasjer",
       "is": "farþegi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -113,6 +161,14 @@
       "af": "bagasie",
       "nb": "bagasje",
       "is": "farangur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -128,6 +184,14 @@
       "af": "perron",
       "nb": "plattform",
       "is": "brautarpallur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -143,6 +207,14 @@
       "af": "koffer",
       "nb": "koffert",
       "is": "koffort"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -158,6 +230,13 @@
       "af": "retoerkaartjie",
       "nb": "returbillett",
       "is": "farmiði fram og til baka"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]
