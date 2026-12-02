@@ -1,6 +1,6 @@
 # W6 Native-review kit
 
-Status: planned
+Status: done (PR #62)
 
 Depends on: none
 
