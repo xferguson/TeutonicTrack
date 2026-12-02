@@ -36,6 +36,18 @@ describe('journey and game events', () => {
   });
 });
 
+describe('journey store with progress from older content', () => {
+  it('keeps stored thread and node ids it has never heard of, without throwing', async () => {
+    const db = await getDB();
+    await db.put('journey', ['water', 'gone-from-the-sheet'], 'completed');
+    await db.put('journey', 'node-that-no-longer-exists', 'chosen');
+    await loadJourney();
+    expect(journeyError.value).toBeNull();
+    expect([...completed.value]).toEqual(['water', 'gone-from-the-sheet']);
+    expect(chosen.value).toBe('node-that-no-longer-exists');
+  });
+});
+
 describe('journey store', () => {
   it('records finished threads from roundComplete events and persists them', async () => {
     const stop = startJourney();

@@ -7,7 +7,6 @@ import { route, type Route } from './app/router';
 import { startApp } from './app/start';
 import { createWebSpeaker } from './audio/webSpeaker';
 import { pipelineSource } from './content/pipelineSource';
-import { sampleSource } from './content/sampleSource';
 import type { ContentSource, Thread } from './contracts/content';
 import type { JourneyGraph } from './contracts/journey';
 import { loadJourneyGraph } from './journey/journeyGraph';
@@ -24,10 +23,9 @@ import { activeLangs, loadSettings, settingsLoaded } from './settings/store';
 import { requestPersistentStorage } from './storage';
 
 // Composition root: the only place concrete implementations are chosen.
-// THE content switch. Until the Regenerate data workflow has committed data/threads/*.json this must stay
-// `sampleSource`; to serve the full catalogue change it to `pipelineSource` (a missing or invalid file then shows an error).
-const content: ContentSource = sampleSource;
-void pipelineSource; // keeps the generated data in the bundle graph, so flipping is the one-line change above
+// THE content switch: the word sheet's threads in data/threads/ (a missing or invalid file shows an error).
+// `sampleSource` stays for tests only.
+const content: ContentSource = pipelineSource;
 const speaker = createWebSpeaker();
 
 const threads = signal<Thread[] | null>(null);

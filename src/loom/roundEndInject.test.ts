@@ -8,6 +8,6 @@ describe('injectFields', () => {
   });
 
   it('throws a clear error when the marker is absent, naming the pattern', () => {
-    expect(() => injectFields('var a=1', 'why:`x`')).toThrow(/bundle format changed.*id:`and`/);
+    expect(() => injectFields('var a=1', 'why:`x`')).toThrow(/bundle format changed.*id:`not`/);
   });
 });

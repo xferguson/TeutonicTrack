@@ -1,6 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
-import threads from '../data/sample/threads.json' with { type: 'json' };
-import { currentClue, loomStatus, solveRound } from './loom';
+import { allThreads, currentClue, loomStatus, solveRound } from './loom';
 import { seedEntries } from './support/idb';
 import { drag } from './support/pointer';
 
@@ -9,11 +8,11 @@ const gaps = (page: Page) => fray(page).getByRole('button', { name: /^Missing le
 const letter = (page: Page, l: string) =>
   page.getByRole('group', { name: 'Letters to place' }).getByRole('button', { name: l, exact: true }).first();
 
-/** Give every sample thread strong, not-yet-due cards in German and Dutch (the default languages). */
+/** Give every thread strong, not-yet-due cards in German and Dutch (the default languages). */
 async function seedStrongCards(page: Page) {
   const due = new Date(Date.now() + 30 * 864e5).toISOString();
   const last = new Date().toISOString();
-  const cards = (threads as { id: string }[]).flatMap((t) =>
+  const cards = allThreads.flatMap((t) =>
     ['de', 'nl'].map((lang) => ({
       id: `${t.id}:${lang}`,
       threadId: t.id,

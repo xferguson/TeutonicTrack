@@ -14,6 +14,9 @@
     "data:words": "node scripts/data/build-words.ts",
     "data:frequency": "python3 scripts/data/frequency.py",
     "data:branches": "node scripts/data/build-branches.ts",
+    "data:threads": "node scripts/data/build-sheet-threads.ts",
+    "data:review": "node scripts/data/review-export.ts export",
+    "data:all": "npm run data:words && npm run data:branches && npm run data:threads && npm run data:review",
     "e2e": "playwright test"
   },
   "dependencies": {
