@@ -1,34 +1,5 @@
 [
   {
-    "id": "whole",
-    "tier": "core",
-    "gloss": "whole",
-    "forms": {
-      "en": "whole",
-      "sv": "hel",
-      "da": "hel",
-      "nl": "geheel",
-      "de": "ganz",
-      "af": "heel",
-      "nb": "hel",
-      "is": "heill"
-    },
-    "rules": {
-      "sv": [
-        "o-e"
-      ],
-      "da": [
-        "o-e"
-      ],
-      "af": [
-        "o-ee"
-      ],
-      "is": [
-        "o-ei"
-      ]
-    }
-  },
-  {
     "id": "short",
     "tier": "core",
     "gloss": "short",
@@ -61,6 +32,26 @@
       "af": "gelyk",
       "nb": "lik",
       "is": "jafn"
+    }
+  },
+  {
+    "id": "real",
+    "tier": "core",
+    "gloss": "real",
+    "forms": {
+      "en": "real",
+      "sv": "verklig",
+      "da": "virkelig",
+      "nl": "werkelijk",
+      "de": "wirklich",
+      "af": "werklik",
+      "nb": "virkelig",
+      "is": "raunverulegur"
+    },
+    "rules": {
+      "is": [
+        "ea-au"
+      ]
     }
   },
   {

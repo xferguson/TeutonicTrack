@@ -1,20 +1,5 @@
 [
   {
-    "id": "to-wrap-up",
-    "tier": "core",
-    "gloss": "to wrap up",
-    "forms": {
-      "en": "to wrap up",
-      "sv": "inpacka",
-      "da": "pakke ind",
-      "nl": "inpakken",
-      "de": "einpacken",
-      "af": "toedraai",
-      "nb": "pakke inn",
-      "is": "pakka inn"
-    }
-  },
-  {
     "id": "to-kick",
     "tier": "core",
     "gloss": "to kick",
@@ -117,6 +102,21 @@
       "af": "trap op",
       "nb": "tråkke på",
       "is": "stíga á"
+    }
+  },
+  {
+    "id": "to-knock",
+    "tier": "core",
+    "gloss": "to knock",
+    "forms": {
+      "en": "to knock",
+      "sv": "knacka",
+      "da": "banke",
+      "nl": "kloppen",
+      "de": "klopfen",
+      "af": "klop",
+      "nb": "banke",
+      "is": "banka"
     }
   }
 ]

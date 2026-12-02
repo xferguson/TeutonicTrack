@@ -1,5 +1,20 @@
 [
   {
+    "id": "to-cure",
+    "tier": "core",
+    "gloss": "to cure",
+    "forms": {
+      "en": "to cure",
+      "sv": "bota",
+      "da": "helbrede",
+      "nl": "genezen",
+      "de": "heilen",
+      "af": "genees",
+      "nb": "helbrede",
+      "is": "lækna"
+    }
+  },
+  {
     "id": "to-interfere",
     "tier": "core",
     "gloss": "to interfere",
@@ -110,21 +125,6 @@
       "de": [
         "t-z"
       ]
-    }
-  },
-  {
-    "id": "to-scream",
-    "tier": "core",
-    "gloss": "to scream",
-    "forms": {
-      "en": "to scream",
-      "sv": "skrika",
-      "da": "skrige",
-      "nl": "gillen",
-      "de": "schreien",
-      "af": "skree",
-      "nb": "skrike",
-      "is": "öskra"
     }
   }
 ]

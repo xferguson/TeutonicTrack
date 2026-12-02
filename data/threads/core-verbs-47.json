@@ -1,5 +1,20 @@
 [
   {
+    "id": "to-strike",
+    "tier": "core",
+    "gloss": "to strike",
+    "forms": {
+      "en": "to strike",
+      "sv": "stryka",
+      "da": "strejke",
+      "nl": "staken",
+      "de": "streiken",
+      "af": "staak",
+      "nb": "streike",
+      "is": "fara í verkfall"
+    }
+  },
+  {
     "id": "to-draw",
     "tier": "core",
     "gloss": "to draw",
@@ -111,21 +126,6 @@
       "de": [
         "t-z"
       ]
-    }
-  },
-  {
-    "id": "to-publish",
-    "tier": "core",
-    "gloss": "to publish",
-    "forms": {
-      "en": "to publish",
-      "sv": "förlågga",
-      "da": "udgive",
-      "nl": "uitgeven",
-      "de": "herausgeben",
-      "af": "uitgee",
-      "nb": "utgi",
-      "is": "gefa út"
     }
   },
   {

@@ -1,20 +1,5 @@
 [
   {
-    "id": "switzerland",
-    "tier": "core",
-    "gloss": "Switzerland",
-    "forms": {
-      "en": "Switzerland",
-      "sv": "Schweiz",
-      "da": "Svejts",
-      "nl": "Zwitserland",
-      "de": "Schweiz",
-      "af": "Switserland",
-      "nb": "Sveits",
-      "is": "Sviss"
-    }
-  },
-  {
     "id": "an-american",
     "tier": "core",
     "gloss": "an American",
@@ -27,6 +12,21 @@
       "af": "Amerikaner",
       "nb": "amerikaner",
       "is": "Bandaríkjamaður"
+    }
+  },
+  {
+    "id": "switzerland",
+    "tier": "core",
+    "gloss": "Switzerland",
+    "forms": {
+      "en": "Switzerland",
+      "sv": "Schweiz",
+      "da": "Schweiz",
+      "nl": "Zwitserland",
+      "de": "Schweiz",
+      "af": "Switserland",
+      "nb": "Sveits",
+      "is": "Sviss"
     }
   },
   {

@@ -1,20 +1,5 @@
 [
   {
-    "id": "dear-beloved",
-    "tier": "core",
-    "gloss": "dear (beloved)",
-    "forms": {
-      "en": "dear (beloved)",
-      "sv": "kär",
-      "da": "kær",
-      "nl": "liet",
-      "de": "lieb",
-      "af": "lief",
-      "nb": "kjær",
-      "is": "kær"
-    }
-  },
-  {
     "id": "broad",
     "tier": "core",
     "gloss": "broad",
@@ -170,6 +155,31 @@
       "af": "uiterste",
       "nb": "ytterst",
       "is": "öfgafullur"
+    }
+  },
+  {
+    "id": "friendly",
+    "tier": "core",
+    "gloss": "friendly",
+    "forms": {
+      "en": "friendly",
+      "sv": "vänlig",
+      "da": "venlig",
+      "nl": "vriendelijk",
+      "de": "freundlich",
+      "af": "vriendelik",
+      "nb": "vennlig",
+      "is": "vingjarnlegur"
+    },
+    "rules": {
+      "nl": [
+        "f-v",
+        "ee-ie"
+      ],
+      "af": [
+        "f-v",
+        "ee-ie"
+      ]
     }
   }
 ]

@@ -1,5 +1,28 @@
 [
   {
+    "id": "seldom",
+    "tier": "function",
+    "gloss": "seldom",
+    "forms": {
+      "en": "seldom",
+      "sv": "sällan",
+      "da": "sjælden",
+      "nl": "zelden",
+      "de": "selten",
+      "af": "selde",
+      "nb": "sjelden",
+      "is": "sjaldan"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ],
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
     "id": "nowadays",
     "tier": "function",
     "gloss": "nowadays",
@@ -105,26 +128,6 @@
       ],
       "is": [
         "d-eth"
-      ]
-    }
-  },
-  {
-    "id": "it-is-five-o-clock",
-    "tier": "function",
-    "gloss": "it is five o'clock",
-    "forms": {
-      "en": "it is five o'clock",
-      "sv": "klockan är fem",
-      "da": "Klokken er fem",
-      "nl": "het is vijf uur",
-      "de": "es ies fünf Uhr",
-      "af": "dit is vyf uur",
-      "nb": "klokka er fem",
-      "is": "klukkan er fimm"
-    },
-    "rules": {
-      "de": [
-        "t-ss"
       ]
     }
   },

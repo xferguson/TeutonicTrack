@@ -89,6 +89,21 @@
     }
   },
   {
+    "id": "sweden",
+    "tier": "core",
+    "gloss": "Sweden",
+    "forms": {
+      "en": "Sweden",
+      "sv": "Sverige",
+      "da": "Sverige",
+      "nl": "Zweden",
+      "de": "Schweden",
+      "af": "Swede",
+      "nb": "Sverige",
+      "is": "Svíþjóð"
+    }
+  },
+  {
     "id": "america",
     "tier": "core",
     "gloss": "America",
@@ -101,21 +116,6 @@
       "af": "Amerika",
       "nb": "Amerika",
       "is": "Ameríka"
-    }
-  },
-  {
-    "id": "sweden",
-    "tier": "core",
-    "gloss": "Sweden",
-    "forms": {
-      "en": "Sweden",
-      "sv": "Sverige",
-      "da": "Sverrig",
-      "nl": "Zweden",
-      "de": "Schweden",
-      "af": "Swede",
-      "nb": "Sverige",
-      "is": "Svíþjóð"
     }
   },
   {

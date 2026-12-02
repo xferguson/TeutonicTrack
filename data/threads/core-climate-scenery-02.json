@@ -1,5 +1,43 @@
 [
   {
+    "id": "earth",
+    "tier": "core",
+    "gloss": "earth",
+    "forms": {
+      "en": "earth",
+      "sv": "jord",
+      "da": "Jord",
+      "nl": "aarde",
+      "de": "Erde",
+      "af": "aarde",
+      "nb": "jord",
+      "is": "jörð"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    }
+  },
+  {
     "id": "east",
     "tier": "core",
     "gloss": "east",
@@ -172,29 +210,6 @@
     "rules": {
       "nl": [
         "s-z"
-      ]
-    }
-  },
-  {
-    "id": "field",
-    "tier": "core",
-    "gloss": "field",
-    "forms": {
-      "en": "field",
-      "sv": "fält",
-      "da": "mark",
-      "nl": "veld",
-      "de": "Feld",
-      "af": "veld",
-      "nb": "mark",
-      "is": "völlur"
-    },
-    "rules": {
-      "nl": [
-        "f-v"
-      ],
-      "af": [
-        "f-v"
       ]
     }
   }

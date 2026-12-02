@@ -30,6 +30,21 @@
     }
   },
   {
+    "id": "snake",
+    "tier": "core",
+    "gloss": "snake",
+    "forms": {
+      "en": "snake",
+      "sv": "orm",
+      "da": "Slange",
+      "nl": "slang",
+      "de": "Schlange",
+      "af": "slang",
+      "nb": "slange",
+      "is": "snákur"
+    }
+  },
+  {
     "id": "eagle",
     "tier": "core",
     "gloss": "eagle",
@@ -133,21 +148,6 @@
       "af": "aap",
       "nb": "ape",
       "is": "api"
-    }
-  },
-  {
-    "id": "snake",
-    "tier": "core",
-    "gloss": "snake",
-    "forms": {
-      "en": "snake",
-      "sv": "orm",
-      "da": "Slange",
-      "nl": "slang",
-      "de": "Schnecke",
-      "af": "slang",
-      "nb": "slange",
-      "is": "snákur"
     }
   }
 ]

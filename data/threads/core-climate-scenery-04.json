@@ -1,12 +1,27 @@
 [
   {
+    "id": "forest",
+    "tier": "core",
+    "gloss": "forest",
+    "forms": {
+      "en": "forest",
+      "sv": "skog",
+      "da": "Skov",
+      "nl": "bosch",
+      "de": "Wald",
+      "af": "bos",
+      "nb": "skog",
+      "is": "skógur"
+    }
+  },
+  {
     "id": "current",
     "tier": "core",
     "gloss": "current",
     "forms": {
       "en": "current",
       "sv": "ström",
-      "da": "Strøn",
+      "da": "Strøm",
       "nl": "stroom",
       "de": "Strömung",
       "af": "stroom",
@@ -122,44 +137,6 @@
       "af": "rots",
       "nb": "klippe",
       "is": "klettur"
-    }
-  },
-  {
-    "id": "earth",
-    "tier": "core",
-    "gloss": "earth",
-    "forms": {
-      "en": "earth",
-      "sv": "jord",
-      "da": "Jord",
-      "nl": "aarde",
-      "de": "Erda",
-      "af": "aarde",
-      "nb": "jord",
-      "is": "jörð"
-    },
-    "rules": {
-      "sv": [
-        "th-d"
-      ],
-      "da": [
-        "th-d"
-      ],
-      "nl": [
-        "th-d"
-      ],
-      "de": [
-        "th-d"
-      ],
-      "af": [
-        "th-d"
-      ],
-      "nb": [
-        "th-d"
-      ],
-      "is": [
-        "th-eth"
-      ]
     }
   }
 ]

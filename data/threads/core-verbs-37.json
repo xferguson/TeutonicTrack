@@ -30,21 +30,6 @@
     }
   },
   {
-    "id": "to-prnounce",
-    "tier": "core",
-    "gloss": "to prnounce",
-    "forms": {
-      "en": "to prnounce",
-      "sv": "uttala",
-      "da": "udtale",
-      "nl": "uitspreken",
-      "de": "aussprechen",
-      "af": "uitspreek",
-      "nb": "uttale",
-      "is": "bera fram"
-    }
-  },
-  {
     "id": "to-ring-intrans",
     "tier": "core",
     "gloss": "to ring (intrans.)",
@@ -57,6 +42,21 @@
       "af": "lui",
       "nb": "ringe",
       "is": "hljóma"
+    }
+  },
+  {
+    "id": "to-kiss",
+    "tier": "core",
+    "gloss": "to kiss",
+    "forms": {
+      "en": "to kiss",
+      "sv": "kyssa",
+      "da": "kysse",
+      "nl": "kussen",
+      "de": "küssen",
+      "af": "soen",
+      "nb": "kysse",
+      "is": "kyssa"
     }
   },
   {

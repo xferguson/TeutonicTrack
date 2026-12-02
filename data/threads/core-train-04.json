@@ -53,14 +53,14 @@
       "sv": "sovvagn",
       "da": "Sovevogn",
       "nl": "slaapwagen",
-      "de": "Die Schlafwagen",
+      "de": "Schlafwagen",
       "af": "slaapwa",
       "nb": "sovevogn",
       "is": "svefnvagn"
     },
     "rules": {
       "de": [
-        "ee-ie"
+        "p-f"
       ]
     }
   },

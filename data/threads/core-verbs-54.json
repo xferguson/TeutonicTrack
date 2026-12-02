@@ -1,5 +1,20 @@
 [
   {
+    "id": "to-swing",
+    "tier": "core",
+    "gloss": "to swing",
+    "forms": {
+      "en": "to swing",
+      "sv": "svänga",
+      "da": "svinge",
+      "nl": "schommelen",
+      "de": "schwingen",
+      "af": "swaai",
+      "nb": "svinge",
+      "is": "sveifla"
+    }
+  },
+  {
     "id": "to-broadcast",
     "tier": "core",
     "gloss": "to broadcast",
@@ -35,6 +50,21 @@
     }
   },
   {
+    "id": "to-praise",
+    "tier": "core",
+    "gloss": "to praise",
+    "forms": {
+      "en": "to praise",
+      "sv": "berömma",
+      "da": "rose",
+      "nl": "roemen",
+      "de": "loben",
+      "af": "prys",
+      "nb": "rose",
+      "is": "hrósa"
+    }
+  },
+  {
     "id": "to-add-to",
     "tier": "core",
     "gloss": "to add to",
@@ -65,33 +95,6 @@
     }
   },
   {
-    "id": "to-shoot-dead",
-    "tier": "core",
-    "gloss": "to shoot dead",
-    "forms": {
-      "en": "to shoot dead",
-      "sv": "sjuta ihjäl",
-      "da": "ihjelskyde",
-      "nl": "doodschieten",
-      "de": "erschießen",
-      "af": "doodskiet",
-      "nb": "skyte ned",
-      "is": "skjóta til bana"
-    },
-    "rules": {
-      "nl": [
-        "sh-sch"
-      ],
-      "de": [
-        "t-ss",
-        "sh-sch"
-      ],
-      "af": [
-        "sh-sk"
-      ]
-    }
-  },
-  {
     "id": "to-deceive-intrans",
     "tier": "core",
     "gloss": "to deceive (intrans.)",
@@ -119,21 +122,6 @@
       "af": "afhang van",
       "nb": "avhenge av",
       "is": "velta á"
-    }
-  },
-  {
-    "id": "to-burst",
-    "tier": "core",
-    "gloss": "to burst",
-    "forms": {
-      "en": "to burst",
-      "sv": "brista",
-      "da": "briste",
-      "nl": "barsten",
-      "de": "platzen",
-      "af": "bars",
-      "nb": "sprekke",
-      "is": "springa"
     }
   }
 ]

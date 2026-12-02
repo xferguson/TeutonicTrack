@@ -1,20 +1,5 @@
 [
   {
-    "id": "to-knock",
-    "tier": "core",
-    "gloss": "to knock",
-    "forms": {
-      "en": "to knock",
-      "sv": "knacka",
-      "da": "banke",
-      "nl": "kloppen",
-      "de": "klopfen",
-      "af": "klop",
-      "nb": "banke",
-      "is": "banka"
-    }
-  },
-  {
     "id": "to-advise",
     "tier": "core",
     "gloss": "to advise",
@@ -42,6 +27,33 @@
       "af": "organiseer",
       "nb": "organisere",
       "is": "skipa til"
+    }
+  },
+  {
+    "id": "to-shoot-dead",
+    "tier": "core",
+    "gloss": "to shoot dead",
+    "forms": {
+      "en": "to shoot dead",
+      "sv": "skjuta ihjäl",
+      "da": "ihjelskyde",
+      "nl": "doodschieten",
+      "de": "erschießen",
+      "af": "doodskiet",
+      "nb": "skyte ned",
+      "is": "skjóta til bana"
+    },
+    "rules": {
+      "nl": [
+        "sh-sch"
+      ],
+      "de": [
+        "t-ss",
+        "sh-sch"
+      ],
+      "af": [
+        "sh-sk"
+      ]
     }
   },
   {

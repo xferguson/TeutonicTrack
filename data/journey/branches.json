@@ -184,7 +184,7 @@
       "id": "core-adjectives",
       "tier": "core",
       "theme": "adjectives",
-      "score": 5.5378011204481785,
+      "score": 5.533619047619047,
       "files": [
         "core-adjectives-01.json",
         "core-adjectives-02.json",
@@ -235,7 +235,7 @@
       "id": "core-climate-scenery",
       "tier": "core",
       "theme": "climate-scenery",
-      "score": 5.096285714285714,
+      "score": 5.096333333333333,
       "files": [
         "core-climate-scenery-01.json",
         "core-climate-scenery-02.json",
@@ -295,7 +295,7 @@
       "id": "core-countries-and-peoples",
       "tier": "core",
       "theme": "countries-and-peoples",
-      "score": 4.8821177944862155,
+      "score": 4.884142857142857,
       "files": [
         "core-countries-and-peoples-01.json",
         "core-countries-and-peoples-02.json",

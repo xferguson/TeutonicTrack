@@ -1,6 +1,6 @@
 # W1 Sheet words as threads
 
-Status: in review
+Status: done (PR #64)
 
 Depends on: D5
 

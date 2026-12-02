@@ -147,6 +147,21 @@
     }
   },
   {
+    "id": "last-night",
+    "tier": "function",
+    "gloss": "last night",
+    "forms": {
+      "en": "last night",
+      "sv": "i går kväll",
+      "da": "sidste Nat",
+      "nl": "gisteravond",
+      "de": "gestern abend",
+      "af": "gisteraand",
+      "nb": "i går kveld",
+      "is": "í gærkvöldi"
+    }
+  },
+  {
     "id": "at-first",
     "tier": "function",
     "gloss": "at first",
@@ -159,21 +174,6 @@
       "af": "eers",
       "nb": "først",
       "is": "fyrst"
-    }
-  },
-  {
-    "id": "last-night",
-    "tier": "function",
-    "gloss": "last night",
-    "forms": {
-      "en": "last night",
-      "sv": "i går kvåll",
-      "da": "sidste Nat",
-      "nl": "gisteravond",
-      "de": "gestern abend",
-      "af": "gisteraand",
-      "nb": "i går kveld",
-      "is": "í gærkvöldi"
     }
   }
 ]

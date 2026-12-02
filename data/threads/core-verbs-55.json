@@ -1,5 +1,20 @@
 [
   {
+    "id": "to-burst",
+    "tier": "core",
+    "gloss": "to burst",
+    "forms": {
+      "en": "to burst",
+      "sv": "brista",
+      "da": "briste",
+      "nl": "barsten",
+      "de": "platzen",
+      "af": "bars",
+      "nb": "sprekke",
+      "is": "springa"
+    }
+  },
+  {
     "id": "to-harvest",
     "tier": "core",
     "gloss": "to harvest",
@@ -27,21 +42,6 @@
       "af": "oplos",
       "nb": "oppløse",
       "is": "leysa upp"
-    }
-  },
-  {
-    "id": "to-praise",
-    "tier": "core",
-    "gloss": "to praise",
-    "forms": {
-      "en": "to praise",
-      "sv": "berömma",
-      "da": "rose",
-      "nl": "roemen",
-      "de": "løben",
-      "af": "prys",
-      "nb": "rose",
-      "is": "hrósa"
     }
   },
   {

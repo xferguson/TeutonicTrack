@@ -113,29 +113,18 @@
     }
   },
   {
-    "id": "thought",
+    "id": "pressure-2",
     "tier": "core",
-    "gloss": "thought",
+    "gloss": "pressure (2)",
     "forms": {
-      "en": "thought",
-      "sv": "tänkte",
-      "da": "Tankte",
-      "nl": "gedachte",
-      "de": "Gedanke",
-      "af": "gedagte",
-      "nb": "tanke",
-      "is": "hugsun"
-    },
-    "rules": {
-      "sv": [
-        "th-t"
-      ],
-      "da": [
-        "th-t"
-      ],
-      "nb": [
-        "th-t"
-      ]
+      "en": "pressure (2)",
+      "sv": "tryck",
+      "da": "Tryk",
+      "nl": "druk",
+      "de": "Druck",
+      "af": "druk",
+      "nb": "trykk",
+      "is": "þrýstingur"
     }
   }
 ]

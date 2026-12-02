@@ -98,6 +98,21 @@
     }
   },
   {
+    "id": "to-pronounce",
+    "tier": "core",
+    "gloss": "to pronounce",
+    "forms": {
+      "en": "to pronounce",
+      "sv": "uttala",
+      "da": "udtale",
+      "nl": "uitspreken",
+      "de": "aussprechen",
+      "af": "uitspreek",
+      "nb": "uttale",
+      "is": "bera fram"
+    }
+  },
+  {
     "id": "to-arrive",
     "tier": "core",
     "gloss": "to arrive",
@@ -110,21 +125,6 @@
       "af": "aankom",
       "nb": "ankomme",
       "is": "koma"
-    }
-  },
-  {
-    "id": "to-cure",
-    "tier": "core",
-    "gloss": "to cure",
-    "forms": {
-      "en": "to cure",
-      "sv": "bota",
-      "da": "helbrede",
-      "nl": "genezen",
-      "de": "heilen",
-      "af": "genees",
-      "nb": "helbrede",
-      "is": "lækna"
     }
   }
 ]

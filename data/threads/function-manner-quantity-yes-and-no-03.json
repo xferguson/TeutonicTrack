@@ -58,6 +58,21 @@
     }
   },
   {
+    "id": "less-and-less",
+    "tier": "function",
+    "gloss": "less and less",
+    "forms": {
+      "en": "less and less",
+      "sv": "mindre och mindre",
+      "da": "mindre og mindre",
+      "nl": "minder en minder",
+      "de": "immer weniger",
+      "af": "al hoe minder",
+      "nb": "stadig mindre",
+      "is": "sífellt minna"
+    }
+  },
+  {
     "id": "directly",
     "tier": "function",
     "gloss": "directly",
@@ -139,26 +154,6 @@
     "rules": {
       "da": [
         "k-g"
-      ]
-    }
-  },
-  {
-    "id": "not-at-all",
-    "tier": "function",
-    "gloss": "not at all",
-    "forms": {
-      "en": "not at all",
-      "sv": "inte alls",
-      "da": "slet ikke",
-      "nl": "in't geheel niet",
-      "de": "durchaus nicht",
-      "af": "glad nie",
-      "nb": "slett ikke",
-      "is": "alls ekki"
-    },
-    "rules": {
-      "de": [
-        "t-ss"
       ]
     }
   }

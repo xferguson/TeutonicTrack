@@ -1,20 +1,5 @@
 [
   {
-    "id": "pressure-2",
-    "tier": "core",
-    "gloss": "pressure (2)",
-    "forms": {
-      "en": "pressure (2)",
-      "sv": "tryck",
-      "da": "Tryk",
-      "nl": "druk",
-      "de": "Druck",
-      "af": "druk",
-      "nb": "trykk",
-      "is": "þrýstingur"
-    }
-  },
-  {
     "id": "sound",
     "tier": "core",
     "gloss": "sound",
@@ -27,6 +12,32 @@
       "af": "klank",
       "nb": "lyd",
       "is": "hljóð"
+    }
+  },
+  {
+    "id": "thought",
+    "tier": "core",
+    "gloss": "thought",
+    "forms": {
+      "en": "thought",
+      "sv": "tänkte",
+      "da": "Tanke",
+      "nl": "gedachte",
+      "de": "Gedanke",
+      "af": "gedagte",
+      "nb": "tanke",
+      "is": "hugsun"
+    },
+    "rules": {
+      "sv": [
+        "th-t"
+      ],
+      "da": [
+        "th-t"
+      ],
+      "nb": [
+        "th-t"
+      ]
     }
   },
   {

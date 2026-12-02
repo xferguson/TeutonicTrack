@@ -1,5 +1,20 @@
 [
   {
+    "id": "to-apologize",
+    "tier": "core",
+    "gloss": "to apologize",
+    "forms": {
+      "en": "to apologize",
+      "sv": "ursäkta sig",
+      "da": "undskylde sig",
+      "nl": "zich verontschuldigen",
+      "de": "sich entschuldigen",
+      "af": "verskoning vra",
+      "nb": "beklage",
+      "is": "afsaka sig"
+    }
+  },
+  {
     "id": "to-dream",
     "tier": "core",
     "gloss": "to dream",
@@ -102,21 +117,6 @@
       "af": "veroordeel",
       "nb": "dømme",
       "is": "fordæma"
-    }
-  },
-  {
-    "id": "to-strike",
-    "tier": "core",
-    "gloss": "to strike",
-    "forms": {
-      "en": "to strike",
-      "sv": "stryka",
-      "da": "strejke",
-      "nl": "staken",
-      "de": "streiken",
-      "af": "staak",
-      "nb": "streike",
-      "is": "fara í verkfall"
     }
   }
 ]

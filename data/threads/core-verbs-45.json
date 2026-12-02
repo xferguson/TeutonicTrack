@@ -1,5 +1,25 @@
 [
   {
+    "id": "to-translate",
+    "tier": "core",
+    "gloss": "to translate",
+    "forms": {
+      "en": "to translate",
+      "sv": "översätta",
+      "da": "oversætte",
+      "nl": "vertalen",
+      "de": "übersetzen",
+      "af": "vertaal",
+      "nb": "oversette",
+      "is": "þýða"
+    },
+    "rules": {
+      "de": [
+        "t-tz"
+      ]
+    }
+  },
+  {
     "id": "to-screw",
     "tier": "core",
     "gloss": "to screw",
@@ -107,21 +127,6 @@
       "af": "lyk op",
       "nb": "ligne",
       "is": "líkjast"
-    }
-  },
-  {
-    "id": "to-apologize",
-    "tier": "core",
-    "gloss": "to apologize",
-    "forms": {
-      "en": "to apologize",
-      "sv": "ursäkta sig",
-      "da": "undskylde sig",
-      "nl": "zich verontschuldigen",
-      "de": "sich entschuldigen",
-      "af": "verskoning vra",
-      "nb": "beklage",
-      "is": "afsaka sig"
     }
   }
 ]

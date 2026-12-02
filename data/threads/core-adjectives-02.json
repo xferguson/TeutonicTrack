@@ -1,20 +1,5 @@
 [
   {
-    "id": "small",
-    "tier": "core",
-    "gloss": "small",
-    "forms": {
-      "en": "small",
-      "sv": "liten",
-      "da": "lille",
-      "nl": "klein",
-      "de": "klein",
-      "af": "klein",
-      "nb": "liten",
-      "is": "lítill"
-    }
-  },
-  {
     "id": "high",
     "tier": "core",
     "gloss": "high",
@@ -140,6 +125,35 @@
       ],
       "af": [
         "ay-ag"
+      ]
+    }
+  },
+  {
+    "id": "whole",
+    "tier": "core",
+    "gloss": "whole",
+    "forms": {
+      "en": "whole",
+      "sv": "hel",
+      "da": "hel",
+      "nl": "geheel",
+      "de": "ganz",
+      "af": "heel",
+      "nb": "hel",
+      "is": "heill"
+    },
+    "rules": {
+      "sv": [
+        "o-e"
+      ],
+      "da": [
+        "o-e"
+      ],
+      "af": [
+        "o-ee"
+      ],
+      "is": [
+        "o-ei"
       ]
     }
   }

@@ -147,26 +147,6 @@
     }
   },
   {
-    "id": "real",
-    "tier": "core",
-    "gloss": "real",
-    "forms": {
-      "en": "real",
-      "sv": "verklig",
-      "da": "virkelig",
-      "nl": "wekelijk",
-      "de": "wirklich",
-      "af": "werklik",
-      "nb": "virkelig",
-      "is": "raunverulegur"
-    },
-    "rules": {
-      "is": [
-        "ea-au"
-      ]
-    }
-  },
-  {
     "id": "old",
     "tier": "core",
     "gloss": "old",
@@ -190,6 +170,21 @@
       "af": [
         "al-ou"
       ]
+    }
+  },
+  {
+    "id": "small",
+    "tier": "core",
+    "gloss": "small",
+    "forms": {
+      "en": "small",
+      "sv": "liten",
+      "da": "lille",
+      "nl": "klein",
+      "de": "klein",
+      "af": "klein",
+      "nb": "liten",
+      "is": "lítill"
     }
   }
 ]

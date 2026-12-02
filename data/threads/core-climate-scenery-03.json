@@ -1,5 +1,28 @@
 [
   {
+    "id": "field",
+    "tier": "core",
+    "gloss": "field",
+    "forms": {
+      "en": "field",
+      "sv": "fält",
+      "da": "mark",
+      "nl": "veld",
+      "de": "Feld",
+      "af": "veld",
+      "nb": "mark",
+      "is": "völlur"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
     "id": "star",
     "tier": "core",
     "gloss": "star",
@@ -137,21 +160,6 @@
       "is": [
         "ay-ag"
       ]
-    }
-  },
-  {
-    "id": "forest",
-    "tier": "core",
-    "gloss": "forest",
-    "forms": {
-      "en": "forest",
-      "sv": "skog",
-      "da": "Skov",
-      "nl": "bosch",
-      "de": "Wald",
-      "af": "bos",
-      "nb": "skog",
-      "is": "skógur"
     }
   }
 ]

@@ -15,26 +15,6 @@
     }
   },
   {
-    "id": "to-disappoint",
-    "tier": "core",
-    "gloss": "to disappoint",
-    "forms": {
-      "en": "to disappoint",
-      "sv": "svika",
-      "da": "skuffe",
-      "nl": "teleustellen",
-      "de": "enttäuschen",
-      "af": "teleurstel",
-      "nb": "skuffe",
-      "is": "valda vonbrigðum"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
-    }
-  },
-  {
     "id": "to-exclude",
     "tier": "core",
     "gloss": "to exclude",
@@ -102,6 +82,26 @@
       "af": "kloof",
       "nb": "splitte",
       "is": "kljúfa"
+    }
+  },
+  {
+    "id": "to-disappoint",
+    "tier": "core",
+    "gloss": "to disappoint",
+    "forms": {
+      "en": "to disappoint",
+      "sv": "svika",
+      "da": "skuffe",
+      "nl": "teleurstellen",
+      "de": "enttäuschen",
+      "af": "teleurstel",
+      "nb": "skuffe",
+      "is": "valda vonbrigðum"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
     }
   },
   {

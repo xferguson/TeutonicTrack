@@ -1,5 +1,26 @@
 [
   {
+    "id": "it-is-half-past-five",
+    "tier": "function",
+    "gloss": "it is half past five",
+    "forms": {
+      "en": "it is half past five",
+      "sv": "klockan är halv sex",
+      "da": "Klokken er halv seks",
+      "nl": "het is half zes",
+      "de": "es ist halb sechs Uhr",
+      "af": "dit is half ses",
+      "nb": "klokka er halv seks",
+      "is": "klukkan er hálf sex"
+    },
+    "rules": {
+      "de": [
+        "t-ss",
+        "v-b"
+      ]
+    }
+  },
+  {
     "id": "formerly",
     "tier": "function",
     "gloss": "formerly",
@@ -131,29 +152,6 @@
       "af": "soggens",
       "nb": "om morgenen",
       "is": "á morgnana"
-    }
-  },
-  {
-    "id": "seldom",
-    "tier": "function",
-    "gloss": "seldom",
-    "forms": {
-      "en": "seldom",
-      "sv": "sällan",
-      "da": "sjælden",
-      "nl": "zelden",
-      "de": "selten",
-      "af": "selde",
-      "nb": "sjelden",
-      "is": "sjaldan"
-    },
-    "rules": {
-      "nl": [
-        "s-z"
-      ],
-      "de": [
-        "d-t"
-      ]
     }
   }
 ]

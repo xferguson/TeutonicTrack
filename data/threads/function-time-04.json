@@ -115,23 +115,22 @@
     }
   },
   {
-    "id": "it-is-half-past-five",
+    "id": "it-is-five-o-clock",
     "tier": "function",
-    "gloss": "it is half past five",
+    "gloss": "it is five o'clock",
     "forms": {
-      "en": "it is half past five",
-      "sv": "klockan är halv sex",
-      "da": "Klokken er halv seks",
-      "nl": "het is half zes",
-      "de": "es ist halb sechs Uhr",
-      "af": "dit is half ses",
-      "nb": "klokka er halv seks",
-      "is": "klukkan er hálf sex"
+      "en": "it is five o'clock",
+      "sv": "klockan är fem",
+      "da": "Klokken er fem",
+      "nl": "het is vijf uur",
+      "de": "es ist fünf Uhr",
+      "af": "dit is vyf uur",
+      "nb": "klokka er fem",
+      "is": "klukkan er fimm"
     },
     "rules": {
       "de": [
-        "t-ss",
-        "v-b"
+        "t-ss"
       ]
     }
   }

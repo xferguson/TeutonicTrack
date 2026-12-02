@@ -45,6 +45,21 @@
     }
   },
   {
+    "id": "to-publish",
+    "tier": "core",
+    "gloss": "to publish",
+    "forms": {
+      "en": "to publish",
+      "sv": "förlägga",
+      "da": "udgive",
+      "nl": "uitgeven",
+      "de": "herausgeben",
+      "af": "uitgee",
+      "nb": "utgi",
+      "is": "gefa út"
+    }
+  },
+  {
     "id": "to-bore-tire",
     "tier": "core",
     "gloss": "to bore (tire)",
@@ -118,21 +133,6 @@
       "da": [
         "o-e"
       ]
-    }
-  },
-  {
-    "id": "to-swing",
-    "tier": "core",
-    "gloss": "to swing",
-    "forms": {
-      "en": "to swing",
-      "sv": "svänga",
-      "da": "svinge",
-      "nl": "schommelen",
-      "de": "schwingen",
-      "af": "swaai",
-      "nb": "svinge",
-      "is": "sveifla"
     }
   }
 ]
