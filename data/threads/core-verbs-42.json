@@ -12,6 +12,20 @@
       "af": "seil",
       "nb": "seile",
       "is": "sigla"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "nl": [
+        "s-z"
+      ],
+      "de": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
     }
   },
   {
@@ -27,6 +41,11 @@
       "af": "duik",
       "nb": "dykke",
       "is": "kafa"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
     }
   },
   {
@@ -45,10 +64,7 @@
     },
     "rules": {
       "de": [
-        "d-t"
-      ],
-      "is": [
-        "ou-u-acute"
+        "ea-au"
       ]
     }
   },
@@ -95,6 +111,14 @@
       "af": "suig",
       "nb": "suge",
       "is": "sjúga"
+    },
+    "rules": {
+      "da": [
+        "k-g"
+      ],
+      "nl": [
+        "s-z"
+      ]
     }
   },
   {

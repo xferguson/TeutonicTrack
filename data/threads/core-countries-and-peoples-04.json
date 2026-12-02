@@ -123,14 +123,6 @@
       "nb": "kineser",
       "is": "Kínverji"
     },
-    "rules": {
-      "sv": [
-        "ch-k"
-      ],
-      "da": [
-        "ch-k"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",

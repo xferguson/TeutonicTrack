@@ -145,11 +145,6 @@
       "nb": "engelskmann",
       "is": "Englendingur"
     },
-    "rules": {
-      "nl": [
-        "sh-sch"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -171,17 +166,6 @@
       "af": "Argentyner",
       "nb": "argentiner",
       "is": "Argentínumaður"
-    },
-    "rules": {
-      "sv": [
-        "i-i"
-      ],
-      "da": [
-        "i-i"
-      ],
-      "nl": [
-        "i-ij"
-      ]
     },
     "gender": {
       "sv": "c",

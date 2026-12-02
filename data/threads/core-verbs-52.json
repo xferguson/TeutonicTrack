@@ -42,6 +42,11 @@
       "af": "gooi",
       "nb": "helle",
       "is": "hella"
+    },
+    "rules": {
+      "sv": [
+        "ou-u"
+      ]
     }
   },
   {
@@ -91,6 +96,9 @@
     "rules": {
       "nl": [
         "sh-sch"
+      ],
+      "af": [
+        "sh-sk"
       ]
     }
   },

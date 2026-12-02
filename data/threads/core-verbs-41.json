@@ -57,6 +57,20 @@
       "af": "skud",
       "nb": "riste",
       "is": "hrista"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "nl": [
+        "sh-sch"
+      ],
+      "de": [
+        "sh-sch"
+      ],
+      "af": [
+        "sh-sk"
+      ]
     }
   },
   {
@@ -72,11 +86,6 @@
       "af": "mik op",
       "nb": "sikte på",
       "is": "miða á"
-    },
-    "rules": {
-      "de": [
-        "t-z"
-      ]
     }
   },
   {
@@ -107,6 +116,14 @@
       "af": "wonder",
       "nb": "undre seg",
       "is": "undrast"
+    },
+    "rules": {
+      "sv": [
+        "w-loss"
+      ],
+      "is": [
+        "w-loss"
+      ]
     }
   },
   {
@@ -122,6 +139,14 @@
       "af": "sink",
       "nb": "synke",
       "is": "sökkva"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ],
+      "is": [
+        "nk-kk"
+      ]
     }
   }
 ]

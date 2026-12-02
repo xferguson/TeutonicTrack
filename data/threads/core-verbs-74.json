@@ -27,11 +27,6 @@
       "af": "verwaarloos",
       "nb": "forsømme",
       "is": "vanrækja"
-    },
-    "rules": {
-      "de": [
-        "umlaut-e-ae"
-      ]
     }
   },
   {
@@ -77,6 +72,17 @@
       "af": "simpatiseer",
       "nb": "sympatisere",
       "is": "hafa samúð"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nb": [
+        "i-i"
+      ]
     }
   },
   {
@@ -92,6 +98,29 @@
       "af": "gaap",
       "nb": "gjespe",
       "is": "geispa"
+    },
+    "rules": {
+      "sv": [
+        "y-g"
+      ],
+      "da": [
+        "y-g"
+      ],
+      "nl": [
+        "y-g"
+      ],
+      "de": [
+        "y-g"
+      ],
+      "af": [
+        "y-g"
+      ],
+      "nb": [
+        "y-g"
+      ],
+      "is": [
+        "y-g"
+      ]
     }
   },
   {
@@ -122,6 +151,17 @@
       "af": "opsê",
       "nb": "resitere",
       "is": "þylja"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nb": [
+        "i-i"
+      ]
     }
   }
 ]

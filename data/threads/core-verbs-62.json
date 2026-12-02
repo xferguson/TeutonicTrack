@@ -30,7 +30,7 @@
     },
     "rules": {
       "de": [
-        "t-z"
+        "d-t"
       ]
     }
   },
@@ -62,11 +62,6 @@
       "af": "aarsel",
       "nb": "nøle",
       "is": "hika"
-    },
-    "rules": {
-      "de": [
-        "t-z"
-      ]
     }
   },
   {
@@ -112,6 +107,11 @@
       "af": "vrot",
       "nb": "råtne",
       "is": "rotna"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ]
     }
   },
   {

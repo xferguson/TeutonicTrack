@@ -145,15 +145,6 @@
       "nb": "greker",
       "is": "Grikki"
     },
-    "rules": {
-      "nl": [
-        "ee-ie"
-      ],
-      "de": [
-        "k-ch",
-        "ee-ie"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -197,11 +188,6 @@
       "af": "Fransman",
       "nb": "franskmann",
       "is": "Frakki"
-    },
-    "rules": {
-      "da": [
-        "ch-k"
-      ]
     },
     "gender": {
       "sv": "c",

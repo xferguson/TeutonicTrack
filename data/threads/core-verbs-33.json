@@ -57,6 +57,11 @@
       "af": "wed",
       "nb": "vedde",
       "is": "veðja"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ]
     }
   },
   {

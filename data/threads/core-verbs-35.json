@@ -29,7 +29,7 @@
       "is": "snerta"
     },
     "rules": {
-      "nl": [
+      "af": [
         "ch-k"
       ]
     }
@@ -92,6 +92,11 @@
       "af": "skat",
       "nb": "anslå",
       "is": "meta"
+    },
+    "rules": {
+      "de": [
+        "umlaut-e-ae"
+      ]
     }
   },
   {

@@ -27,6 +27,17 @@
       "af": "kou",
       "nb": "tygge",
       "is": "tyggja"
+    },
+    "rules": {
+      "nl": [
+        "ch-k"
+      ],
+      "de": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ]
     }
   },
   {
@@ -57,11 +68,6 @@
       "af": "vergruis",
       "nb": "knuse",
       "is": "mylja"
-    },
-    "rules": {
-      "de": [
-        "t-z"
-      ]
     }
   },
   {

@@ -120,11 +120,6 @@
       "nb": "fornavn",
       "is": "skírnarnafn"
     },
-    "rules": {
-      "is": [
-        "ch-k"
-      ]
-    },
     "gender": {
       "sv": "n",
       "da": "n",

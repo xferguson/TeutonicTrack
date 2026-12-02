@@ -12,11 +12,6 @@
       "af": "ontwerp",
       "nb": "utforme",
       "is": "hanna"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
     }
   },
   {
@@ -77,6 +72,11 @@
       "af": "groet",
       "nb": "hilse",
       "is": "heilsa"
+    },
+    "rules": {
+      "de": [
+        "t-ss"
+      ]
     }
   },
   {
@@ -109,14 +109,8 @@
       "is": "hætta"
     },
     "rules": {
-      "sv": [
-        "ea-o-umlaut"
-      ],
-      "da": [
-        "ea-o-umlaut"
-      ],
-      "nb": [
-        "ea-o-umlaut"
+      "de": [
+        "ea-au"
       ]
     }
   },

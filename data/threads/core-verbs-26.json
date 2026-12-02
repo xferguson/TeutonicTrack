@@ -27,6 +27,26 @@
       "af": "beskryf",
       "nb": "beskrive",
       "is": "lýsa"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nl": [
+        "i-ij"
+      ],
+      "de": [
+        "i-ei"
+      ],
+      "af": [
+        "i-y"
+      ],
+      "nb": [
+        "i-i"
+      ]
     }
   },
   {
@@ -57,12 +77,6 @@
       "af": "breek",
       "nb": "brekke",
       "is": "brjóta"
-    },
-    "rules": {
-      "de": [
-        "t-z",
-        "k-ch"
-      ]
     }
   },
   {
@@ -108,6 +122,26 @@
       "af": "reën",
       "nb": "regne",
       "is": "rigna"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "da": [
+        "ay-ag"
+      ],
+      "nl": [
+        "ay-ag"
+      ],
+      "de": [
+        "ay-ag"
+      ],
+      "nb": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
     }
   },
   {
@@ -123,6 +157,14 @@
       "af": "skoonmaak",
       "nb": "rengjøre",
       "is": "hreinsa"
+    },
+    "rules": {
+      "nl": [
+        "ea-oo"
+      ],
+      "af": [
+        "ea-oo"
+      ]
     }
   }
 ]

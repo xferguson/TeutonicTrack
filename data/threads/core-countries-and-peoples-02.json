@@ -135,14 +135,6 @@
       "nb": "Forente stater",
       "is": "Bandaríkin"
     },
-    "rules": {
-      "da": [
-        "t-d"
-      ],
-      "de": [
-        "d-t"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",
