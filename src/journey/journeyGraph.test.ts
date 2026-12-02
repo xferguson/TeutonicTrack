@@ -105,6 +105,26 @@ describe('loadJourneyGraph with a branch manifest', () => {
   });
 });
 
+describe('loadJourneyGraph adds sound-rule nodes from the threads it is given', () => {
+  // nine core words that all show English th ↔ d, in one node: enough for a sound node and for unlocking it
+  const tagged: Thread[] = Array.from({ length: 9 }, (_, i) => ({
+    id: `th-word-${i + 1}`,
+    tier: 'core',
+    gloss: `th word ${i + 1}`,
+    forms: { en: `th word ${i + 1}` },
+    rules: { de: ['th-d'] },
+  }));
+  const manifest = { branches: [{ id: 'core-verbs', tier: 'core', theme: 'verbs', files: ['core-verbs-01.json'] }] };
+
+  it('builds a sound node titled from the rule catalogue, opened by the core node that holds its words', async () => {
+    const s = createPipelineSource({ 'core-verbs-01.json': loader(tagged) });
+    const graph = await loadJourneyGraph(s, await s.loadThreads(), manifest);
+    const sound = graph.nodes.find((n) => n.kind === 'sound');
+    expect(sound).toMatchObject({ id: 'sound-th-d', title: 'Sound rule: English th ↔ d' });
+    expect(graph.nodes.find((n) => n.id === 'core-verbs-01')!.next).toContain('sound-th-d');
+  });
+});
+
 describe('assertCoversThreads', () => {
   const graph = { nodes: [{ id: 'a', title: 'A', kind: 'core' as const, threads: ['x', 'y'], next: [] }] };
 
