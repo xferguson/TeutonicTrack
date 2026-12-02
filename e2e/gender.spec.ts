@@ -1,5 +1,6 @@
 import { expect, test, type Page } from '@playwright/test';
-import { currentClue, solveRound } from './loom';
+import { currentClue, currentThread, solveRound } from './loom';
+import { storedSetting } from './support/idb';
 import { seedStrongCards } from './support/strongCards';
 
 // the sample threads carry no gender, so give every bundled thread one: German feminine, Dutch common
@@ -48,11 +49,26 @@ test('a frayed noun is tinted by gender with a text mark, a name and a legend', 
   await expect(page.locator('.gender-legend')).toContainText(name);
 });
 
+test('Loom tray tiles are tinted by gender, keep their names, and are described by the gender', async ({ page }) => {
+  const assertApplied = await withGenders(page);
+  await page.goto('#/loom');
+  const thread = await currentThread(page);
+  assertApplied();
+  const tile = page.getByRole('region', { name: 'The Loom' }).getByRole('button', { name: thread.forms.de!, exact: true }).first();
+  await expect(tile).toHaveClass(/gendered/);
+  await expect(tile.locator('.gender-mark')).toHaveText('f');
+  await expect(tile).toHaveAccessibleDescription('feminine');
+  const nl = page.getByRole('region', { name: 'The Loom' }).getByRole('button', { name: thread.forms.nl!, exact: true }).first();
+  if (thread.forms.nl !== thread.forms.de) await expect(nl).toHaveAccessibleDescription('common');
+});
+
 test('the Settings toggle turns the tint off and keeps the marks, and the choice survives a reload', async ({ page }) => {
   await page.goto('#/settings');
   const toggle = page.getByRole('checkbox', { name: 'Tint nouns by gender' });
   await expect(toggle).toBeChecked();
   await toggle.uncheck();
+  // the UI updates before the write lands; wait for it so the reload reads the saved choice
+  await expect.poll(() => storedSetting(page, 'genderTint')).toBe(false);
   await page.reload();
   await expect(page.getByRole('checkbox', { name: 'Tint nouns by gender' })).not.toBeChecked();
   await reachFray(page);

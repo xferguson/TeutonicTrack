@@ -4,7 +4,7 @@
 @media (prefers-color-scheme: dark) {
   .gendered { --gender: var(--g-dark); }
 }
-.gendered {
+.gendered, .tile.gendered {
   border-left: 0.3rem solid var(--gender);
   background: var(--card);
   background: color-mix(in srgb, var(--gender) var(--g-wash, 22%), var(--card));
