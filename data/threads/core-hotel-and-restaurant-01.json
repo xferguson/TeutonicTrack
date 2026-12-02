@@ -12,6 +12,14 @@
       "af": "kantoor",
       "nb": "kontor",
       "is": "skrifstofa"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "hotel",
       "nb": "hotell",
       "is": "hótel"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -65,6 +81,14 @@
       "is": [
         "th-eth"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -80,6 +104,14 @@
       "af": "rekening",
       "nb": "regning",
       "is": "reikningur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -95,6 +127,14 @@
       "af": "bestuurder",
       "nb": "direktør",
       "is": "forstjóri"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -110,6 +150,14 @@
       "af": "restaurant",
       "nb": "restaurant",
       "is": "veitingahús"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -125,6 +173,14 @@
       "af": "hysbak",
       "nb": "heis",
       "is": "lyfta"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -154,6 +210,14 @@
       "is": [
         "ch-k"
       ]
+    },
+    "gender": {
+      "sv": "pl",
+      "da": "pl",
+      "nl": "n",
+      "de": "n",
+      "nb": "pl",
+      "is": "f"
     }
   }
 ]

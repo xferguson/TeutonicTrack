@@ -12,6 +12,14 @@
       "af": "bank",
       "nb": "bank",
       "is": "banki"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "dokter",
       "nb": "lege",
       "is": "læknir"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -50,6 +66,14 @@
       "af": [
         "dge-gg"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -65,6 +89,14 @@
       "af": "winkel",
       "nb": "butikk",
       "is": "verslun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -80,6 +112,14 @@
       "af": "skrywer",
       "nb": "forfatter",
       "is": "rithöfundur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -95,6 +135,14 @@
       "af": "onderwyser",
       "nb": "lærer",
       "is": "kennari"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -110,6 +158,14 @@
       "af": "akteur",
       "nb": "skuespiller",
       "is": "leikari"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -125,6 +181,14 @@
       "af": "klant",
       "nb": "kunde",
       "is": "viðskiptavinur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -140,6 +204,14 @@
       "af": "joernalis",
       "nb": "journalist",
       "is": "blaðamaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

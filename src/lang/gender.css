@@ -1,0 +1,15 @@
+/* Grammatical gender: a wash and a left bar on the tile, plus a text mark. The inks come inline from genderColours.ts
+   (--g-light, --g-dark, --g-wash), so the palette has one source. Gender colours are washes and bars, language colours are ink. */
+.gendered { --gender: var(--g-light); }
+@media (prefers-color-scheme: dark) {
+  .gendered { --gender: var(--g-dark); }
+}
+.gendered, .tile.gendered {
+  border-left: 0.3rem solid var(--gender);
+  background: var(--card);
+  background: color-mix(in srgb, var(--gender) var(--g-wash, 22%), var(--card));
+}
+.gender-mark { margin-left: var(--space-2); padding: 0 0.35rem; border: 1px solid var(--border); border-radius: var(--radius); font-size: var(--text-small); font-style: italic; color: var(--muted); }
+.gender-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.gender-legend { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: var(--space-2) 0; font-size: var(--text-small); }
+.gender-key { padding: 0 var(--space-2); border-radius: var(--radius); border-left-width: 0.3rem; color: var(--fg); }

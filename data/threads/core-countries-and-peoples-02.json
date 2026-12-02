@@ -12,6 +12,13 @@
       "af": "Japan",
       "nb": "Japan",
       "is": "Japan"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -27,6 +34,13 @@
       "af": "Italië",
       "nb": "Italia",
       "is": "Ítalía"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -42,6 +56,13 @@
       "af": "Spanje",
       "nb": "Spania",
       "is": "Spánn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -57,6 +78,14 @@
       "af": "Turkye",
       "nb": "Tyrkia",
       "is": "Tyrkland"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -83,6 +112,13 @@
       "is": [
         "ay-ag"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -98,6 +134,14 @@
       "af": "Verenigde State",
       "nb": "Forente stater",
       "is": "Bandaríkin"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "pl",
+      "is": "pl"
     }
   },
   {
@@ -118,6 +162,13 @@
       "de": [
         "umlaut-e-ae"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -145,6 +196,13 @@
       "af": [
         "ea-oo"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -160,6 +218,13 @@
       "af": "Indië",
       "nb": "India",
       "is": "Indland"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
     }
   }
 ]

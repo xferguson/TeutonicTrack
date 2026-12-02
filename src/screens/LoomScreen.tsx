@@ -4,6 +4,7 @@ import { events } from '../app/events';
 import type { LangCode, Thread } from '../contracts/content';
 import type { RoundState } from '../contracts/round';
 import type { Speaker } from '../contracts/speaker';
+import { genderTile, useGenderTintLoaded } from '../lang/genderView';
 import { language } from '../lang/languages';
 import { beginDrag, finishDrag, moveDrag, type DragState, type DropTarget } from '../loom/drag';
 import { fitCorners, SLOT, wordScale } from '../loom/geometry';
@@ -126,6 +127,7 @@ export function LoomScreen({ threads, active, speaker }: Props) {
   }
 
   const hints = round.tray.filter((t) => showHint(round.misses[t.id]));
+  useGenderTintLoaded();
 
   if (fray) return <FrayBoard key={frayRounds.current} thread={round.thread} plan={fray} speaker={speaker} onNext={nextRound} />;
 
@@ -186,21 +188,30 @@ export function LoomScreen({ threads, active, speaker }: Props) {
         <RoundEnd round={round} speaker={speaker} soundOn={soundOn.value} onNext={nextRound} />
       ) : (
         <div class="tray" aria-label="Words to place">
-          {round.tray.map((t) => (
-            <button
-              type="button"
-              class={`tile${selected === t.id ? ' selected' : ''}${drag?.tileId === t.id && drag.moved ? ' dragging' : ''}`}
-              style={drag?.tileId === t.id && drag.moved ? { transform: `translate(${drag.x - drag.startX}px, ${drag.y - drag.startY}px)` } : undefined}
-              aria-pressed={selected === t.id}
-              onPointerDown={(e) => onTileDown(e, t.id)}
-              onPointerMove={onTileMove}
-              onPointerUp={onTileUp}
-              onPointerCancel={onTileCancel}
-              onClick={() => onTileClick(t.id)}
-            >
-              {t.text}
-            </button>
-          ))}
+          {round.tray.map((t) => {
+            const g = genderTile(round.thread, t.lang, `tile-${t.id}`);
+            const dragged = drag?.tileId === t.id && drag.moved;
+            return (
+              <>
+                <button
+                  type="button"
+                  class={`tile${selected === t.id ? ' selected' : ''}${dragged ? ' dragging' : ''}${g.attrs.class ? ` ${g.attrs.class}` : ''}`}
+                  style={{ ...g.attrs.style, ...(dragged ? { transform: `translate(${drag.x - drag.startX}px, ${drag.y - drag.startY}px)` } : {}) }}
+                  aria-pressed={selected === t.id}
+                  aria-describedby={g.attrs['aria-describedby']}
+                  onPointerDown={(e) => onTileDown(e, t.id)}
+                  onPointerMove={onTileMove}
+                  onPointerUp={onTileUp}
+                  onPointerCancel={onTileCancel}
+                  onClick={() => onTileClick(t.id)}
+                >
+                  {t.text}
+                  {g.letter}
+                </button>
+                {g.description}
+              </>
+            );
+          })}
         </div>
       )}
     </section>

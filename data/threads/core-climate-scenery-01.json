@@ -17,6 +17,14 @@
       "de": [
         "d-t"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -37,6 +45,14 @@
       "de": [
         "t-ss"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -52,6 +68,14 @@
       "af": "platteland",
       "nb": "land",
       "is": "sveit"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -67,6 +91,14 @@
       "af": "lig",
       "nb": "lys",
       "is": "ljós"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -90,6 +122,14 @@
       "is": [
         "th-eth"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -110,6 +150,14 @@
       "af": [
         "ay-ag"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -148,6 +196,14 @@
       "is": [
         "th-eth"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -183,6 +239,14 @@
       "is": [
         "th-eth"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -198,6 +262,14 @@
       "af": "meer",
       "nb": "innsjø",
       "is": "vatn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   }
 ]

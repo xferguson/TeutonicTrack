@@ -1,12 +1,13 @@
-import type { LangCode, Thread, ThreadTier } from '../contracts/content';
-import { LANGUAGES } from '../lang/languages';
+import type { Gender, LangCode, Thread, ThreadTier } from '../contracts/content';
+import { GENDER_LANGS } from '../lang/genderColours';
+import { LANGUAGES, language } from '../lang/languages';
 
 /** Every tier, keyed so the compiler flags a tier added to the contract but not here. */
 const TIER_SET: Record<ThreadTier, true> = { function: true, core: true, drift: true, compound: true, affix: true };
 const TIERS = Object.keys(TIER_SET);
 const LANG_CODES = new Set<string>(LANGUAGES.map((l) => l.code));
 /** Every Thread field, keyed so the compiler flags a field added to the contract but not here. */
-const THREAD_KEY_SET: Record<keyof Thread, true> = { id: true, tier: true, gloss: true, forms: true, rules: true, why: true };
+const THREAD_KEY_SET: Record<keyof Thread, true> = { id: true, tier: true, gloss: true, forms: true, rules: true, gender: true, why: true };
 const THREAD_KEYS = new Set<string>(Object.keys(THREAD_KEY_SET));
 const SLUG =/^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
@@ -61,6 +62,18 @@ function validateThread(raw: unknown, index: number): Thread {
       rules[lang] = (ids as unknown[]).map((r, i) => cleanString(r, `rules.${lang}[${i}]`, fail));
     }
     thread.rules = rules;
+  }
+
+  if (raw.gender !== undefined) {
+    const gender: Partial<Record<LangCode, Gender>> = {};
+    for (const [lang, value] of langKeyed(raw.gender, 'gender', fail)) {
+      const allowed = GENDER_LANGS[lang];
+      if (allowed === undefined) fail(`gender.${lang}: ${language(lang).name} has no grammatical gender`);
+      if (typeof value !== 'string' || !(allowed as readonly string[]).includes(value))
+        fail(`gender.${lang}: ${JSON.stringify(value)} is not one of ${allowed!.join(', ')}`);
+      gender[lang] = value as Gender;
+    }
+    thread.gender = gender;
   }
 
   if (raw.why !== undefined) thread.why = cleanString(raw.why, 'why', fail);

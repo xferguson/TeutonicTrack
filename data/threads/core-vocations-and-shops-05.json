@@ -12,6 +12,14 @@
       "af": "bediende",
       "nb": "tjener",
       "is": "þjónn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "polisieman",
       "nb": "politimann",
       "is": "lögreglumaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "apteek",
       "nb": "apotek",
       "is": "apótek"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -82,6 +106,14 @@
       "is": [
         "oo-o-acute"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -97,6 +129,14 @@
       "af": "notaris",
       "nb": "notarius",
       "is": "lögbókandi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -112,6 +152,14 @@
       "af": "haarkapper",
       "nb": "frisør",
       "is": "hárgreiðslumaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -138,6 +186,14 @@
       "nb": [
         "ch-k"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -153,6 +209,14 @@
       "af": "posbode",
       "nb": "postbud",
       "is": "póstburðarmaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -193,6 +257,14 @@
       "is": [
         "sh-sk"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

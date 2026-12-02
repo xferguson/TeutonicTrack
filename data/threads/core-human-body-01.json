@@ -12,6 +12,14 @@
       "af": "hand",
       "nb": "hånd",
       "is": "hönd"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -35,6 +43,14 @@
       "de": [
         "ea-o"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -50,6 +66,14 @@
       "af": "hare",
       "nb": "hår",
       "is": "hár"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -70,6 +94,14 @@
       "de": [
         "t-z"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -90,6 +122,14 @@
       "da": [
         "k-g"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -105,6 +145,14 @@
       "af": "gesig",
       "nb": "ansikt",
       "is": "andlit"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -120,6 +168,14 @@
       "af": "liggaam",
       "nb": "kropp",
       "is": "líkami"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -152,6 +208,14 @@
       "is": [
         "ay-ag"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -192,6 +256,14 @@
         "d-eth",
         "oo-o-acute"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   }
 ]

@@ -12,6 +12,14 @@
       "af": "man",
       "nb": "mann",
       "is": "maður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "vrou",
       "nb": "kvinne",
       "is": "kona"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "familie",
       "nb": "familie",
       "is": "fjölskylda"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -57,6 +81,14 @@
       "af": "man",
       "nb": "ektemann",
       "is": "eiginmaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -83,6 +115,14 @@
       "af": [
         "ch-k"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -129,6 +169,14 @@
         "th-eth",
         "ea-au"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -149,6 +197,14 @@
       "nl": [
         "s-z"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -164,6 +220,14 @@
       "af": "ouers",
       "nb": "foreldre",
       "is": "foreldrar"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "pl",
+      "is": "pl"
     }
   },
   {
@@ -179,6 +243,14 @@
       "af": "meisie",
       "nb": "jente",
       "is": "stúlka"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -194,6 +266,14 @@
       "af": "vrou",
       "nb": "kone",
       "is": "eiginkona"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   }
 ]

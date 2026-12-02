@@ -12,6 +12,14 @@
       "af": "herberg",
       "nb": "vertshus",
       "is": "gistihús"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "katedraal",
       "nb": "katedral",
       "is": "dómkirkja"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "openbare toilet",
       "nb": "offentlig toalett",
       "is": "almenningssalerni"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -57,6 +81,14 @@
       "af": "kaserne",
       "nb": "kaserne",
       "is": "herbúðir"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "pl"
     }
   },
   {
@@ -72,6 +104,14 @@
       "af": "konsulaat",
       "nb": "konsulat",
       "is": "ræðismannsskrifstofa"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -87,6 +127,14 @@
       "af": "voorstad",
       "nb": "forstad",
       "is": "úthverfi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -102,6 +150,14 @@
       "af": "sypaadjie",
       "nb": "fortau",
       "is": "gangstétt"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -117,6 +173,14 @@
       "af": "gedenkteken",
       "nb": "monument",
       "is": "minnismerki"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -132,6 +196,14 @@
       "af": "gesantskap",
       "nb": "legasjon",
       "is": "sendiráð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   }
 ]

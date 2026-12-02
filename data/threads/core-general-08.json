@@ -20,6 +20,14 @@
       "is": [
         "d-eth"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -35,6 +43,14 @@
       "af": "rigting",
       "nb": "retning",
       "is": "stefna"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -50,6 +66,14 @@
       "af": "krag",
       "nb": "kraft",
       "is": "kraftur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -65,6 +89,14 @@
       "af": "blik",
       "nb": "blikk",
       "is": "augnaráð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -80,6 +112,14 @@
       "af": "stem",
       "nb": "stemme",
       "is": "rödd"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -95,6 +135,14 @@
       "af": "veiligheid",
       "nb": "sikkerhet",
       "is": "öryggi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -110,6 +158,14 @@
       "af": "tree",
       "nb": "skritt",
       "is": "skref"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -125,6 +181,14 @@
       "af": "druk",
       "nb": "trykk",
       "is": "þrýstingur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
     }
   }
 ]

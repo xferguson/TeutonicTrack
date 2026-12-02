@@ -29,6 +29,14 @@
       "is": [
         "oo-o-acute"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -44,6 +52,14 @@
       "af": "stad",
       "nb": "by",
       "is": "bær"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -82,6 +98,14 @@
       "is": [
         "ch-k"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -97,6 +121,14 @@
       "af": "universiteit",
       "nb": "universitet",
       "is": "háskóli"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -120,6 +152,14 @@
       "de": [
         "t-ss"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -135,6 +175,14 @@
       "af": "gebou",
       "nb": "bygning",
       "is": "bygging"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -150,6 +198,14 @@
       "af": "mark",
       "nb": "marked",
       "is": "markaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -165,6 +221,14 @@
       "af": "gevangenis",
       "nb": "fengsel",
       "is": "fangelsi"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -180,6 +244,14 @@
       "af": "plein",
       "nb": "torg",
       "is": "torg"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -195,6 +267,14 @@
       "af": "dorp",
       "nb": "landsby",
       "is": "þorp"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
     }
   }
 ]

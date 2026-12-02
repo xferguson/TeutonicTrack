@@ -28,6 +28,14 @@
       "af": [
         "o-ee"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -43,6 +51,14 @@
       "af": "katoen",
       "nb": "bomull",
       "is": "bómull"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -58,6 +74,14 @@
       "af": "kraag",
       "nb": "krage",
       "is": "kragi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -99,6 +123,14 @@
       "is": [
         "i-i-acute"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -114,6 +146,14 @@
       "af": "bril",
       "nb": "briller",
       "is": "gleraugu"
+    },
+    "gender": {
+      "sv": "pl",
+      "da": "pl",
+      "nl": "c",
+      "de": "f",
+      "nb": "pl",
+      "is": "pl"
     }
   },
   {
@@ -129,6 +169,14 @@
       "af": "sigaret",
       "nb": "sigarett",
       "is": "sígaretta"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -144,6 +192,14 @@
       "af": "naald",
       "nb": "nål",
       "is": "nál"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -159,6 +215,14 @@
       "af": "onderbaadjie",
       "nb": "vest",
       "is": "vesti"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -174,6 +238,14 @@
       "af": "gordel",
       "nb": "belte",
       "is": "belti"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   }
 ]

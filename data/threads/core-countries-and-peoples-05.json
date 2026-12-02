@@ -12,6 +12,13 @@
       "af": "Pool",
       "nb": "polakk",
       "is": "Pólverji"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -27,6 +34,13 @@
       "af": "Duitser",
       "nb": "tysker",
       "is": "Þjóðverji"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -42,6 +56,13 @@
       "af": "Switser",
       "nb": "sveitser",
       "is": "Svisslendingur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -57,6 +78,13 @@
       "af": "Noor",
       "nb": "nordmann",
       "is": "Norðmaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -72,6 +100,13 @@
       "af": "Deen",
       "nb": "dansk",
       "is": "Dani"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -87,6 +122,13 @@
       "af": "Sweed",
       "nb": "svenske",
       "is": "Svíi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -102,6 +144,13 @@
       "af": "Griek",
       "nb": "greker",
       "is": "Grikki"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -117,6 +166,13 @@
       "af": "Brasilianer",
       "nb": "brasilianer",
       "is": "Brasilíumaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -132,6 +188,13 @@
       "af": "Fransman",
       "nb": "franskmann",
       "is": "Frakki"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

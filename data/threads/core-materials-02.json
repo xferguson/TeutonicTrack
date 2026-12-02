@@ -17,6 +17,14 @@
       "af": [
         "o-ee"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -40,6 +48,14 @@
       "af": [
         "ea-oo"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -55,6 +71,14 @@
       "af": "beton",
       "nb": "betong",
       "is": "steinsteypa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -78,6 +102,14 @@
       "de": [
         "p-pf"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -93,6 +125,14 @@
       "af": "klei",
       "nb": "leire",
       "is": "leir"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -108,6 +148,14 @@
       "af": "rubber",
       "nb": "gummi",
       "is": "gúmmí"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -123,6 +171,14 @@
       "af": "marmer",
       "nb": "marmor",
       "is": "marmari"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -138,6 +194,14 @@
       "af": "kalk",
       "nb": "kalk",
       "is": "kalk"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   }
 ]

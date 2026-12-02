@@ -12,6 +12,14 @@
       "af": "geskiedenis",
       "nb": "historie",
       "is": "saga"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "gebruik",
       "nb": "bruk",
       "is": "notkun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -60,6 +76,14 @@
         "d-eth",
         "w-loss"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -75,6 +99,14 @@
       "af": "staat",
       "nb": "stat",
       "is": "ríki"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -90,6 +122,14 @@
       "af": "voorbeeld",
       "nb": "eksempel",
       "is": "dæmi"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -105,6 +145,14 @@
       "af": "wet",
       "nb": "lov",
       "is": "lög"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "pl"
     }
   },
   {
@@ -120,6 +168,14 @@
       "af": "einde",
       "nb": "slutt",
       "is": "endir"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -157,6 +213,14 @@
       "is": [
         "d-eth"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -172,6 +236,14 @@
       "af": "spel",
       "nb": "lek",
       "is": "leikur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

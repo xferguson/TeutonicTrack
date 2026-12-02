@@ -12,6 +12,14 @@
       "af": "toeter",
       "nb": "horn",
       "is": "flauta"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "verdeler",
       "nb": "fordeler",
       "is": "kveikjulok"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "vonkprop",
       "nb": "tennplugg",
       "is": "kerti"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -57,6 +81,14 @@
       "af": "spooroorgang",
       "nb": "planovergang",
       "is": "járnbrautarvegamót"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "pl"
     }
   },
   {
@@ -72,6 +104,14 @@
       "af": "pedaal",
       "nb": "pedal",
       "is": "pedali"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -87,6 +127,14 @@
       "af": "stuurwiel",
       "nb": "ratt",
       "is": "stýri"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -102,6 +150,14 @@
       "af": "verkoeler",
       "nb": "radiator",
       "is": "vatnskassi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -117,6 +173,14 @@
       "af": "enjinkap",
       "nb": "panser",
       "is": "vélarhlíf"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   }
 ]

@@ -35,6 +35,14 @@
       "is": [
         "th-thorn"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -50,6 +58,14 @@
       "af": "bedrog",
       "nb": "svindel",
       "is": "svik"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -65,6 +81,14 @@
       "af": "omtrek",
       "nb": "omkrets",
       "is": "ummál"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -80,6 +104,14 @@
       "af": "noodsaaklikheid",
       "nb": "nødvendighet",
       "is": "nauðsyn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -95,6 +127,14 @@
       "af": "herhaling",
       "nb": "gjentakelse",
       "is": "endurtekning"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -110,6 +150,14 @@
       "af": "vlek",
       "nb": "flekk",
       "is": "blettur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -125,6 +173,14 @@
       "af": "verbranding",
       "nb": "forbrenning",
       "is": "bruni"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -140,6 +196,14 @@
       "af": "aantrekkingskrag",
       "nb": "tiltrekningskraft",
       "is": "aðdráttarafl"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   }
 ]

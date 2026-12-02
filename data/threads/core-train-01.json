@@ -20,6 +20,14 @@
       "de": [
         "t-tz"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -49,6 +57,14 @@
       "nb": [
         "ay-ag"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -64,6 +80,14 @@
       "af": "stasie",
       "nb": "stasjon",
       "is": "stöð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -79,6 +103,14 @@
       "af": "aansluiting",
       "nb": "forbindelse",
       "is": "tenging"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -99,6 +131,14 @@
       "de": [
         "t-z"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -114,6 +154,14 @@
       "af": "paspoort",
       "nb": "pass",
       "is": "vegabréf"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -129,6 +177,14 @@
       "af": "halte",
       "nb": "holdeplass",
       "is": "stoppistöð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -144,6 +200,14 @@
       "af": "wa",
       "nb": "vogn",
       "is": "vagn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -159,6 +223,14 @@
       "af": "aankoms",
       "nb": "ankomst",
       "is": "koma"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -174,6 +246,14 @@
       "af": "ingang",
       "nb": "inngang",
       "is": "inngangur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

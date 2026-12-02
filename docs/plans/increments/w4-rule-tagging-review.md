@@ -1,6 +1,6 @@
 # W4 Sound-rule tagging on the sheet
 
-Status: in review
+Status: done (PR #68)
 
 Depends on: W1
 
