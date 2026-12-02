@@ -3,8 +3,6 @@
 Rules for any AI agent (or human) working in this repository.
 Project context is in `README.md`.
 
-<<<<<<< HEAD
-=======
 ## Starting or resuming a session
 
 Don't rely on any earlier conversation; the repo holds the state.
@@ -74,7 +72,6 @@ Keep it in step with the brief statuses using the `ArtifactData` tool:
   A failed write means someone else changed it, so re-read and retry.
 - If the tracker can't be reached from a session, say so in the update; the brief files remain the source of truth.
 
->>>>>>> origin/main
 ## Red-green TDD, always
 
 Every change to behaviour follows red → green → refactor:
@@ -166,13 +163,6 @@ Lay them out so two unrelated edits never touch the same or adjacent lines:
 ### Increments and roles
 
 - Work is split into small increments, each one PR that leaves the live app working.
-<<<<<<< HEAD
-  See `docs/plans/2026-12-01-execution.md`.
-- The **orchestrator** briefs workers, reviews their diffs, merges and updates the execution log.
-  It alone edits the shared hotspots: `src/main.tsx`, `package.json` and the lockfile, `src/contracts/**`.
-- A **worker** works only within the files its brief says it owns, on branch `tt/<increment>-<slug>`.
-  It asks the orchestrator for new dependencies or contract changes.
-=======
   See `docs/plans/2026-12-01-execution.md` and the briefs in `docs/plans/increments/`.
 - Any session can be an **orchestrator**.
   It claims increments (the branch is the claim), briefs workers from the increment's brief, reviews their diffs, merges, and updates the brief status and the tracker.
@@ -180,7 +170,6 @@ Lay them out so two unrelated edits never touch the same or adjacent lines:
 - A **worker** works only within the files the brief says it owns, on the increment's branch.
 - **Shared hotspots** change only as the execution plan's conflict rules allow:
   `src/main.tsx`, `package.json` and the lockfile, existing files in `src/contracts/`, `src/screens/LoomScreen.tsx`.
->>>>>>> origin/main
 
 ### Review gate (before a PR is marked ready)
 
@@ -193,11 +182,7 @@ The orchestrator reviews the **diff only**, against this checklist:
 - tests cover the new behaviour, including the edges;
 - nothing outside the files the brief assigns is touched;
 - it works offline; it is accessible (tap alternative, labels, reduced motion);
-<<<<<<< HEAD
-- the docs, ADRs and execution log are updated where needed.
-=======
 - the brief's `Status:` line, docs and ADRs are updated where needed.
->>>>>>> origin/main
 
 ### Decisions, issues, retros
 
