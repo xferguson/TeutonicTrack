@@ -1,6 +1,6 @@
 # W3 Serve the sheet content
 
-Status: in review
+Status: done (PR #66)
 
 Depends on: W1, W2
 

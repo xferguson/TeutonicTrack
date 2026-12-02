@@ -12,7 +12,7 @@ import type { JourneyGraph } from './contracts/journey';
 import { loadJourneyGraph } from './journey/journeyGraph';
 import { loomScope } from './journey/loomScope';
 import { NodeBanner } from './journey/NodeBanner';
-import { chosen } from './journey/store';
+import { chosen, journeyLoaded } from './journey/store';
 import { JourneyScreen } from './screens/JourneyScreen';
 import { DriftScreen } from './screens/DriftScreen';
 import { LoomScreen } from './screens/LoomScreen';
@@ -82,7 +82,8 @@ function Screen() {
       return <DriftScreen speaker={speaker} />;
     case 'loom':
       if (loadError.value) return <p role="alert">Could not load words: {loadError.value}</p>;
-      if (!threads.value || !settingsLoaded.value) return <p class="muted">Loading…</p>;
+      // wait for the stored Journey choice too, so the Loom never starts on another word and then jumps
+      if (!threads.value || !settingsLoaded.value || !journeyLoaded.value) return <p class="muted">Loading…</p>;
       return <Loom all={threads.value} />;
   }
 }
