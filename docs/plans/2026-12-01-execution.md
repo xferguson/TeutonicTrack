@@ -15,6 +15,8 @@ Status lives only in that file, so parallel sessions never edit the same lines.
   When it is done, the Loom is a real game played with sample words.
 - **Word data:** D1, D2, D3, D4, and D5 (the user's word sheets).
   This runs alongside the other milestones.
+- **Word-sheet content:** W1 to W10, putting the sheet's 2,276 words into the games.
+  See `docs/plans/2026-12-02-word-sheet-content.md` for the waves and shared formats.
 - **Learning loop:** I8, I9, I10, I11, I12.
   When it is done, the first game is out.
 - **Second games:** G0, then Shift Lab (SL1, SL2, SL3, SL4) and Drift (DR1, DR2, DR3).
@@ -38,6 +40,16 @@ graph LR
   D2 --> D4
   D3 --> D4
   D4 --> I12
+  D5 --> W1
+  D5 --> W7
+  W1 --> W3
+  W2 --> W3
+  W1 --> W4
+  W1 --> W8
+  W1 --> W9
+  W4 --> W9
+  W2 --> W10
+  W4 --> W10
   I8 --> I12
   I9 --> I12
   I3 --> I4
