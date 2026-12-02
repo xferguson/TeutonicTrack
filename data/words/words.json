@@ -1529,7 +1529,7 @@
     "text": "last night"
    },
    "sv": {
-    "text": "i går kvåll"
+    "text": "i går kväll"
    },
    "da": {
     "text": "sidste Nat"
@@ -2593,7 +2593,7 @@
     "text": "het is vijf uur"
    },
    "de": {
-    "text": "es ies fünf Uhr"
+    "text": "es ist fünf Uhr"
    },
    "af": {
     "text": "dit is vyf uur"
@@ -3768,7 +3768,7 @@
     "text": "mindre og mindre"
    },
    "nl": {
-    "text": "minder em minder"
+    "text": "minder en minder"
    },
    "de": {
     "text": "immer weniger"
@@ -4577,7 +4577,7 @@
     "text": "ongetwijfeld"
    },
    "de": {
-    "text": "weifel"
+    "text": "ohne Zweifel"
    },
    "af": {
     "text": "ongetwyfeld"
@@ -5149,7 +5149,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Strøn",
+    "text": "Strøm",
     "gender": "c"
    },
    "nl": {
@@ -5305,7 +5305,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Erda",
+    "text": "Erde",
     "gender": "f"
    },
    "af": {
@@ -5412,7 +5412,7 @@
     "gender": "n"
    },
    "nl": {
-    "text": "schium",
+    "text": "schuim",
     "gender": "n"
    },
    "de": {
@@ -9563,8 +9563,8 @@
     "gender": "c"
    },
    "de": {
-    "text": "Hals die Kehle",
-    "gender": "m"
+    "text": "Kehle",
+    "gender": "f"
    },
    "af": {
     "text": "keel"
@@ -10637,7 +10637,7 @@
    },
    "de": {
     "text": "Krebs",
-    "gender": "f"
+    "gender": "m"
    },
    "af": {
     "text": "kreef"
@@ -12635,7 +12635,7 @@
    },
    "de": {
     "text": "Schaf",
-    "gender": "f"
+    "gender": "n"
    },
    "af": {
     "text": "skaap"
@@ -12708,7 +12708,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Schnecke",
+    "text": "Schlange",
     "gender": "f"
    },
    "af": {
@@ -13781,7 +13781,8 @@
     "gender": "c"
    },
    "de": {
-    "text": "Die Johannisbeere"
+    "text": "Johannisbeere",
+    "gender": "f"
    },
    "af": {
     "text": "aalbessie"
@@ -31115,7 +31116,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sverrig",
+    "text": "Sverige",
     "gender": "c"
    },
    "nl": {
@@ -31187,7 +31188,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Svejts",
+    "text": "Schweiz",
     "gender": "c"
    },
    "nl": {
@@ -33899,7 +33900,8 @@
     "gender": "c"
    },
    "de": {
-    "text": "Die Schlafwagen"
+    "text": "Schlafwagen",
+    "gender": "m"
    },
    "af": {
     "text": "slaapwa"
@@ -36448,7 +36450,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "numberbord",
+    "text": "nummerbord",
     "gender": "n"
    },
    "de": {
@@ -48136,7 +48138,8 @@
     "gender": "c"
    },
    "de": {
-    "text": "dis Ritze"
+    "text": "Ritze",
+    "gender": "f"
    },
    "af": {
     "text": "skraap"
@@ -49950,7 +49953,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tankte",
+    "text": "Tanke",
     "gender": "c"
    },
    "nl": {
@@ -56222,7 +56225,7 @@
     "text": "skuffe"
    },
    "nl": {
-    "text": "teleustellen"
+    "text": "teleurstellen"
    },
    "de": {
     "text": "enttäuschen"
@@ -60438,7 +60441,7 @@
     "text": "kysse"
    },
    "nl": {
-    "text": "kussem"
+    "text": "kussen"
    },
    "de": {
     "text": "küssen"
@@ -63007,7 +63010,7 @@
     "text": "roemen"
    },
    "de": {
-    "text": "løben"
+    "text": "loben"
    },
    "af": {
     "text": "prys"
@@ -63337,12 +63340,12 @@
   }
  },
  {
-  "id": "verb-to-prnounce",
+  "id": "verb-to-pronounce",
   "pos": "verb",
   "category": "verbs",
   "forms": {
    "en": {
-    "text": "to prnounce"
+    "text": "to pronounce"
    },
    "sv": {
     "text": "uttala"
@@ -63502,7 +63505,7 @@
     "gloss": "of publisher"
    },
    "sv": {
-    "text": "förlågga"
+    "text": "förlägga"
    },
    "da": {
     "text": "udgive"
@@ -66072,7 +66075,7 @@
     "text": "to shoot dead"
    },
    "sv": {
-    "text": "sjuta ihjäl"
+    "text": "skjuta ihjäl"
    },
    "da": {
     "text": "ihjelskyde"
@@ -71780,7 +71783,7 @@
     "text": "kær"
    },
    "nl": {
-    "text": "liet"
+    "text": "lief"
    },
    "de": {
     "text": "lieb"
@@ -75796,7 +75799,7 @@
     "text": "virkelig"
    },
    "nl": {
-    "text": "wekelijk"
+    "text": "werkelijk"
    },
    "de": {
     "text": "wirklich"

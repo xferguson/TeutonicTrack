@@ -24,7 +24,7 @@ function fixtureSource(threads: Thread[] = sample): PipelineSource {
 describe('loadJourneyGraph', () => {
   it('uses the sample graph for the sample source and covers exactly its threads', async () => {
     const threads = await sampleSource.loadThreads();
-    const graph = await loadJourneyGraph(sampleSource, threads);
+    const graph = await loadJourneyGraph(sampleSource, threads, null);
     expect(graph.nodes.map((n) => n.id)).toContain('little-words');
     expect(graph.nodes.flatMap((n) => n.threads).sort()).toEqual(threads.map((t) => t.id).sort());
   });
@@ -32,7 +32,7 @@ describe('loadJourneyGraph', () => {
   it('builds the graph from the node files of a pipeline source', async () => {
     const source = fixtureSource();
     const threads = await source.loadThreads();
-    const graph = await loadJourneyGraph(source, threads);
+    const graph = await loadJourneyGraph(source, threads, null);
     expect(graph.nodes[0].id).toBe('function-pronoun');
     expect(graph.nodes.at(-1)!.next).toEqual([]);
     expect(() => validateGraph(graph, new Set(threads.map((t) => t.id)))).not.toThrow();
@@ -42,25 +42,66 @@ describe('loadJourneyGraph', () => {
   it('works for a pipeline with a single file', async () => {
     const one = sample.slice(0, 1);
     const source = createPipelineSource({ 'core-001.json': loader(one) });
-    const graph = await loadJourneyGraph(source, await source.loadThreads());
+    const graph = await loadJourneyGraph(source, await source.loadThreads(), null);
     expect(graph.nodes).toHaveLength(1);
   });
 
   it('fails clearly when the pipeline has no files', async () => {
-    await expect(loadJourneyGraph(createPipelineSource({}), [])).rejects.toThrow(/no threads/i);
+    await expect(loadJourneyGraph(createPipelineSource({}), [], null)).rejects.toThrow(/no threads/i);
   });
 
   it('fails loudly when the graph names a thread that was not loaded', async () => {
     const source = fixtureSource();
     const threads = (await source.loadThreads()).slice(1);
-    await expect(loadJourneyGraph(source, threads)).rejects.toThrow(/graph names thread/);
+    await expect(loadJourneyGraph(source, threads, null)).rejects.toThrow(/graph names thread/);
   });
 
   it('fails loudly when a loaded thread is missing from the graph', async () => {
     const source = fixtureSource();
     const extra: Thread = { ...sample[0], id: 'zzz-extra', forms: { en: 'zzz-extra' } };
     const threads = [...(await source.loadThreads()), extra];
-    await expect(loadJourneyGraph(source, threads)).rejects.toThrow(/not in the journey graph/);
+    await expect(loadJourneyGraph(source, threads, null)).rejects.toThrow(/not in the journey graph/);
+  });
+});
+
+describe('loadJourneyGraph with a branch manifest', () => {
+  const manifest = {
+    branches: [
+      { id: 'function-time', tier: 'little', theme: 'time', files: ['function-time-01.json'] },
+      { id: 'core-verbs', tier: 'core', theme: 'verbs', files: ['core-verbs-01.json', 'core-verbs-02.json'] },
+    ],
+  };
+  const fn = sample.filter((t) => t.tier === 'function').slice(0, 2);
+  const core = sample.filter((t) => t.tier !== 'function').slice(0, 4);
+  const source = () =>
+    createPipelineSource({
+      'function-time-01.json': loader(fn),
+      'core-verbs-01.json': loader(core.slice(0, 2)),
+      'core-verbs-02.json': loader(core.slice(2)),
+    });
+
+  it('builds the themed graph from the manifest', async () => {
+    const s = source();
+    const graph = await loadJourneyGraph(s, await s.loadThreads(), manifest);
+    expect(graph.nodes.map((n) => n.title)).toEqual(['Little words: time', 'Verbs 1', 'Verbs 2']);
+    expect(graph.nodes[0].next).toEqual(['core-verbs-01']);
+  });
+
+  it('still insists the graph covers exactly the loaded threads', async () => {
+    const s = source();
+    const threads = (await s.loadThreads()).slice(1);
+    await expect(loadJourneyGraph(s, threads, manifest)).rejects.toThrow(/graph names thread/);
+  });
+
+  it('ignores a manifest for a non-pipeline source', async () => {
+    const threads = await sampleSource.loadThreads();
+    const graph = await loadJourneyGraph(sampleSource, threads, manifest);
+    expect(graph.nodes.map((n) => n.id)).toContain('little-words');
+  });
+
+  it('fails clearly when the manifest names a file the source lacks', async () => {
+    const s = createPipelineSource({ 'function-time-01.json': loader(fn) });
+    await expect(loadJourneyGraph(s, fn, manifest)).rejects.toThrow(/core-verbs-01\.json/);
   });
 });
 

@@ -41,28 +41,28 @@
      "adverb-of-course",
      "adverb-about",
      "adverb-so-much-the-better",
+     "adverb-less-and-less",
      "adverb-directly",
      "adverb-exactly",
      "adverb-easily",
      "adverb-probably",
-     "adverb-so-to-speak",
-     "adverb-not-at-all"
+     "adverb-so-to-speak"
     ],
-    "score": 5.167883597883598
+    "score": 5.1889417989418
    },
    {
     "id": "little-manner_quantity_yes_and_no-4",
     "wordIds": [
+     "adverb-not-at-all",
      "adverb-badly",
      "adverb-loud",
      "adverb-indeed",
-     "adverb-less-and-less",
      "adverb-as-much",
      "adverb-as-a-matter-of-fact",
      "adverb-at-least",
      "adverb-quickly"
     ],
-    "score": 4.961964285714286
+    "score": 4.966607142857143
    },
    {
     "id": "little-manner_quantity_yes_and_no-5",
@@ -104,7 +104,7 @@
      "adverb-by-no-means",
      "adverb-apparently"
     ],
-    "score": 4.33781770602978
+    "score": 4.346347117794486
    },
    {
     "id": "little-manner_quantity_yes_and_no-8",
@@ -168,10 +168,10 @@
      "adverb-last-week",
      "adverb-soon",
      "adverb-yesterday",
-     "adverb-at-first",
-     "adverb-last-night"
+     "adverb-last-night",
+     "adverb-at-first"
     ],
-    "score": 5.115118351434141
+    "score": 5.116984126984127
    },
    {
     "id": "little-time-4",
@@ -183,37 +183,37 @@
      "adverb-tomorrow-evening",
      "adverb-this-evening",
      "adverb-at-once",
-     "adverb-it-is-half-past-five"
+     "adverb-it-is-five-o-clock"
     ],
-    "score": 4.852609649122807
+    "score": 4.860109649122807
    },
    {
     "id": "little-time-5",
     "wordIds": [
+     "adverb-it-is-half-past-five",
      "adverb-formerly",
      "adverb-thereafter",
      "adverb-recently",
      "adverb-in-the-evening",
      "adverb-this-afternoon",
      "adverb-tomorrow-morning",
-     "adverb-in-the-morning",
-     "adverb-seldom"
+     "adverb-in-the-morning"
     ],
-    "score": 4.555592105263159
+    "score": 4.593449248120301
    },
    {
     "id": "little-time-6",
     "wordIds": [
+     "adverb-seldom",
      "adverb-nowadays",
      "adverb-yearly",
      "adverb-afterward",
      "adverb-in-future",
      "adverb-repeatedly",
-     "adverb-it-is-five-o-clock",
      "adverb-constantly",
      "adverb-it-is-a-quarter-to-five"
     ],
-    "score": 4.206726190476191
+    "score": 4.2318452380952385
    },
    {
     "id": "little-time-7",
@@ -805,14 +805,14 @@
     "wordIds": [
      "verb-to-behave",
      "verb-to-pick-up",
-     "verb-to-prnounce",
      "verb-to-ring-2",
+     "verb-to-kiss",
      "verb-to-attract",
      "verb-to-doubt",
      "verb-to-feed-2",
      "verb-to-fall-in-love-with"
     ],
-    "score": 4.136562656641604
+    "score": 4.136193609022556
    },
    {
     "id": "core-verbs-38",
@@ -823,38 +823,38 @@
      "verb-to-marry",
      "verb-to-greet",
      "verb-to-weigh",
-     "verb-to-kiss",
-     "verb-to-cease"
+     "verb-to-cease",
+     "verb-to-wrap-up"
     ],
-    "score": 4.111428571428571
+    "score": 4.111308602388323
    },
    {
     "id": "core-verbs-39",
     "wordIds": [
-     "verb-to-wrap-up",
      "verb-to-kick",
      "verb-to-risk",
      "verb-to-import",
      "verb-to-escape",
      "verb-to-march",
      "verb-to-smell",
-     "verb-to-tread-on"
+     "verb-to-tread-on",
+     "verb-to-knock"
     ],
-    "score": 4.085261683620818
+    "score": 4.080521708683474
    },
    {
     "id": "core-verbs-40",
     "wordIds": [
-     "verb-to-knock",
      "verb-to-advise",
      "verb-to-organize",
+     "verb-to-shoot-dead",
      "verb-to-let",
      "verb-to-punish",
      "verb-to-possess",
      "verb-to-be-ashamed-of",
      "verb-to-flow"
     ],
-    "score": 4.053528674627746
+    "score": 4.053005491670352
    },
    {
     "id": "core-verbs-41",
@@ -879,80 +879,80 @@
      "verb-to-rejoice",
      "verb-to-climb",
      "verb-to-suck",
-     "verb-to-arrive",
-     "verb-to-cure"
+     "verb-to-pronounce",
+     "verb-to-arrive"
     ],
-    "score": 4.004642857142858
+    "score": 4.005357142857143
    },
    {
     "id": "core-verbs-43",
     "wordIds": [
+     "verb-to-cure",
      "verb-to-interfere",
      "verb-to-invite",
      "verb-to-seize",
      "verb-to-forgive",
      "verb-to-protest",
      "verb-to-sink",
-     "verb-to-quote",
-     "verb-to-scream"
+     "verb-to-quote"
     ],
-    "score": 3.9866897759103637
+    "score": 3.9887731092436973
    },
    {
     "id": "core-verbs-44",
     "wordIds": [
+     "verb-to-scream",
      "verb-to-bite",
      "verb-to-shine",
      "verb-to-smile",
      "verb-to-include",
      "verb-to-distribute",
      "verb-to-bother-oneself-about",
-     "verb-to-deduce",
-     "verb-to-translate"
+     "verb-to-deduce"
     ],
-    "score": 3.9597732843137257
+    "score": 3.9637613795518214
    },
    {
     "id": "core-verbs-45",
     "wordIds": [
+     "verb-to-translate",
      "verb-to-screw",
      "verb-to-laugh-at",
      "verb-to-compel",
      "verb-to-wind-up",
      "verb-to-emphasize",
      "verb-to-dye",
-     "verb-to-resemble",
-     "verb-to-apologize"
+     "verb-to-resemble"
     ],
-    "score": 3.9393049719887956
+    "score": 3.942221638655462
    },
    {
     "id": "core-verbs-46",
     "wordIds": [
+     "verb-to-apologize",
      "verb-to-dream",
      "verb-to-lean-on",
      "verb-to-assure",
      "verb-to-gather",
      "verb-to-pump",
      "verb-to-illuminate",
-     "verb-to-condemn",
-     "verb-to-strike"
+     "verb-to-condemn"
     ],
-    "score": 3.919493402624208
+    "score": 3.9208029264337316
    },
    {
     "id": "core-verbs-47",
     "wordIds": [
+     "verb-to-strike",
      "verb-to-draw",
      "verb-to-threaten",
      "verb-to-finish-2",
      "verb-to-smoke",
      "verb-to-bathe",
      "verb-to-leave-behind",
-     "verb-to-publish",
      "verb-to-depart"
     ],
-    "score": 3.8946585213032585
+    "score": 3.8980952380952383
    },
    {
     "id": "core-verbs-48",
@@ -1030,41 +1030,41 @@
      "verb-to-govern",
      "verb-to-scratch",
      "verb-to-empty",
+     "verb-to-publish",
      "verb-to-bore-2",
      "verb-to-concern",
      "verb-to-reveal",
-     "verb-to-stroke",
-     "verb-to-swing"
+     "verb-to-stroke"
     ],
-    "score": 3.7770107253427687
+    "score": 3.778677392009435
    },
    {
     "id": "core-verbs-54",
     "wordIds": [
+     "verb-to-swing",
      "verb-to-broadcast",
      "verb-to-melt",
+     "verb-to-praise",
      "verb-to-add-to",
      "verb-to-confess",
-     "verb-to-shoot-dead",
      "verb-to-deceive-2",
-     "verb-to-depend-upon",
-     "verb-to-burst"
+     "verb-to-depend-upon"
     ],
-    "score": 3.7511599310776944
+    "score": 3.754270833333333
    },
    {
     "id": "core-verbs-55",
     "wordIds": [
+     "verb-to-burst",
      "verb-to-harvest",
      "verb-to-dissolve",
-     "verb-to-praise",
      "verb-to-bore",
      "verb-to-persuade",
      "verb-to-wind-around",
      "verb-to-hinder",
      "verb-to-creep"
     ],
-    "score": 3.7384077380952387
+    "score": 3.7387531328320804
    },
    {
     "id": "core-verbs-56",
@@ -1112,15 +1112,15 @@
     "id": "core-verbs-59",
     "wordIds": [
      "verb-to-foresee",
-     "verb-to-disappoint",
      "verb-to-exclude",
      "verb-to-postpone",
      "verb-to-drown",
      "verb-to-split",
+     "verb-to-disappoint",
      "verb-to-alight-from",
      "verb-to-roast"
     ],
-    "score": 3.645409663865546
+    "score": 3.643154761904762
    },
    {
     "id": "core-verbs-60",
@@ -1469,15 +1469,15 @@
      "noun-voice",
      "noun-safety",
      "noun-step",
-     "noun-thought"
+     "noun-pressure-2"
     ],
-    "score": 4.9583605889724325
+    "score": 4.956505952380954
    },
    {
     "id": "core-general-9",
     "wordIds": [
-     "noun-pressure-2",
      "noun-sound",
+     "noun-thought",
      "noun-want",
      "noun-journey",
      "noun-rest",
@@ -1485,7 +1485,7 @@
      "noun-piece",
      "noun-interest"
     ],
-    "score": 4.9105357142857144
+    "score": 4.909464285714286
    },
    {
     "id": "core-general-10",
@@ -2003,7 +2003,7 @@
      "noun-scratch",
      "noun-reproach"
     ],
-    "score": 3.217460839598998
+    "score": 3.219710839598998
    },
    {
     "id": "core-general-47",
@@ -2025,7 +2025,7 @@
   "id": "core-adjectives",
   "tier": "core",
   "category": "adjectives",
-  "score": 5.5378011204481785,
+  "score": 5.533619047619047,
   "nodes": [
    {
     "id": "core-adjectives-1",
@@ -2037,38 +2037,38 @@
      "adjective-long",
      "adjective-sure",
      "adjective-right-2",
-     "adjective-real",
-     "adjective-old"
+     "adjective-old",
+     "adjective-small"
     ],
-    "score": 5.557450980392156
+    "score": 5.554550264550264
    },
    {
     "id": "core-adjectives-2",
     "wordIds": [
-     "adjective-small",
      "adjective-high",
      "adjective-clear",
      "adjective-free",
      "adjective-own",
      "adjective-important",
      "adjective-full",
-     "adjective-straight"
+     "adjective-straight",
+     "adjective-whole"
     ],
-    "score": 5.318392857142857
+    "score": 5.307738095238095
    },
    {
     "id": "core-adjectives-3",
     "wordIds": [
-     "adjective-whole",
      "adjective-short",
      "adjective-equal",
+     "adjective-real",
      "adjective-bad",
      "adjective-white",
      "adjective-dead",
      "adjective-light",
      "adjective-open"
     ],
-    "score": 5.2325
+    "score": 5.23029761904762
    },
    {
     "id": "core-adjectives-4",
@@ -2213,30 +2213,30 @@
    {
     "id": "core-adjectives-14",
     "wordIds": [
-     "adjective-dear",
      "adjective-broad",
      "adjective-alive",
      "adjective-yellow",
      "adjective-weak",
      "adjective-special",
      "adjective-past",
-     "adjective-extreme"
+     "adjective-extreme",
+     "adjective-friendly"
     ],
-    "score": 4.466025855078874
+    "score": 4.46019252174554
    },
    {
     "id": "core-adjectives-15",
     "wordIds": [
-     "adjective-friendly",
      "adjective-guilty",
      "adjective-mean",
+     "adjective-dear",
      "adjective-probable",
      "adjective-awake",
      "adjective-careful",
      "adjective-sudden",
      "adjective-practical"
     ],
-    "score": 4.424660714285714
+    "score": 4.422636904761904
    },
    {
     "id": "core-adjectives-16",
@@ -2537,7 +2537,7 @@
   "id": "core-climate_scenery",
   "tier": "core",
   "category": "climate_scenery",
-  "score": 5.096285714285714,
+  "score": 5.096333333333333,
   "nodes": [
    {
     "id": "core-climate_scenery-1",
@@ -2557,6 +2557,7 @@
    {
     "id": "core-climate_scenery-2",
     "wordIds": [
+     "noun-earth",
      "noun-east",
      "noun-west",
      "noun-island",
@@ -2564,14 +2565,14 @@
      "noun-spring",
      "noun-nature",
      "noun-sea",
-     "noun-sun",
-     "noun-field"
+     "noun-sun"
     ],
-    "score": 4.818835978835979
+    "score": 4.831693121693122
    },
    {
     "id": "core-climate_scenery-3",
     "wordIds": [
+     "noun-field",
      "noun-star",
      "noun-river",
      "noun-wind",
@@ -2579,14 +2580,14 @@
      "noun-mountain",
      "noun-sky",
      "noun-view",
-     "noun-rain",
-     "noun-forest"
+     "noun-rain"
     ],
-    "score": 4.616825396825397
+    "score": 4.636455026455026
    },
    {
     "id": "core-climate_scenery-4",
     "wordIds": [
+     "noun-forest",
      "noun-current",
      "noun-snow",
      "noun-storm",
@@ -2594,10 +2595,9 @@
      "noun-hill",
      "noun-sand",
      "noun-grass",
-     "noun-rock",
-     "noun-earth"
+     "noun-rock"
     ],
-    "score": 4.4058944583681425
+    "score": 4.434777777777779
    },
    {
     "id": "core-climate_scenery-5",
@@ -2653,7 +2653,7 @@
      "noun-dew",
      "noun-thaw"
     ],
-    "score": 3.395879464285714
+    "score": 3.3980357142857143
    }
   ]
  },
@@ -2734,7 +2734,7 @@
      "noun-muscle",
      "noun-lung"
     ],
-    "score": 3.8412023809523808
+    "score": 3.843202380952381
    },
    {
     "id": "core-human_body-6",
@@ -2980,7 +2980,7 @@
   "id": "core-countries_and_peoples",
   "tier": "core",
   "category": "countries_and_peoples",
-  "score": 4.8821177944862155,
+  "score": 4.884142857142857,
   "nodes": [
    {
     "id": "core-countries_and_peoples-1",
@@ -2990,12 +2990,12 @@
      "noun-china",
      "noun-russia",
      "noun-france",
-     "noun-america",
      "noun-sweden",
+     "noun-america",
      "noun-england",
      "noun-africa"
     ],
-    "score": 4.903622946254526
+    "score": 4.905873015873016
    },
    {
     "id": "core-countries_and_peoples-2",
@@ -3015,8 +3015,8 @@
    {
     "id": "core-countries_and_peoples-3",
     "wordIds": [
-     "noun-switzerland",
      "noun-an-american",
+     "noun-switzerland",
      "noun-poland",
      "noun-greece",
      "noun-austria",
@@ -3025,7 +3025,7 @@
      "noun-ireland",
      "noun-holland"
     ],
-    "score": 4.370601503759399
+    "score": 4.368201058201058
    },
    {
     "id": "core-countries_and_peoples-4",
@@ -3470,7 +3470,7 @@
      "noun-mudguard",
      "noun-horsepower"
     ],
-    "score": 2.744049733709273
+    "score": 2.732018483709273
    }
   ]
  },
@@ -3515,15 +3515,15 @@
     "wordIds": [
      "noun-lion",
      "noun-wing",
+     "noun-snake",
      "noun-eagle",
      "noun-rabbit",
      "noun-lamb",
      "noun-salmon",
      "noun-cock",
-     "noun-monkey",
-     "noun-snake"
+     "noun-monkey"
     ],
-    "score": 3.919433862433862
+    "score": 3.934248677248677
    },
    {
     "id": "core-animals-4",
