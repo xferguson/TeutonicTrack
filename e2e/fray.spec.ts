@@ -1,40 +1,12 @@
 import { expect, test, type Page } from '@playwright/test';
-import threads from '../data/sample/threads.json' with { type: 'json' };
 import { currentClue, loomStatus, solveRound } from './loom';
-import { seedEntries } from './support/idb';
 import { drag } from './support/pointer';
+import { seedStrongCards } from './support/strongCards';
 
 const fray = (page: Page) => page.locator('.fray');
 const gaps = (page: Page) => fray(page).getByRole('button', { name: /^Missing letter/ });
 const letter = (page: Page, l: string) =>
   page.getByRole('group', { name: 'Letters to place' }).getByRole('button', { name: l, exact: true }).first();
-
-/** Give every sample thread strong, not-yet-due cards in German and Dutch (the default languages). */
-async function seedStrongCards(page: Page) {
-  const due = new Date(Date.now() + 30 * 864e5).toISOString();
-  const last = new Date().toISOString();
-  const cards = (threads as { id: string }[]).flatMap((t) =>
-    ['de', 'nl'].map((lang) => ({
-      id: `${t.id}:${lang}`,
-      threadId: t.id,
-      lang,
-      due,
-      stability: 40,
-      difficulty: 5,
-      scheduled_days: 30,
-      learning_steps: 0,
-      reps: 5,
-      lapses: 0,
-      state: 2,
-      last_review: last,
-    })),
-  );
-  await seedEntries(
-    page,
-    'cards',
-    cards.map((c) => [c.id, c]),
-  );
-}
 
 /** Seed strong cards, reload, weave the first (normal) round, and go on to the next one. */
 async function reachFray(page: Page) {

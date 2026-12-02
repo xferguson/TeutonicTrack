@@ -29,7 +29,7 @@ test('finishing a round shows the knot and Next, but no Why chip for a thread wi
 test('the Why chip opens and closes a note from the thread', async ({ page }) => {
   const tagged = await withOpeningWhy(page, 'Old little word, bound to everything.');
   await page.goto('#/loom');
-  tagged.assertApplied();
+  await tagged.assertApplied();
   await solveRound(page);
   const chip = whyChip(page);
   await expect(chip).toHaveAttribute('aria-expanded', 'false');
@@ -54,7 +54,7 @@ test('tagged rules show their catalogue note', async ({ page }) => {
 test('Next closes the note and starts a fresh round', async ({ page }) => {
   const tagged = await withOpeningWhy(page, 'Old little word.');
   await page.goto('#/loom');
-  tagged.assertApplied();
+  await tagged.assertApplied();
   await solveRound(page);
   await whyChip(page).click();
   await next(page).click();

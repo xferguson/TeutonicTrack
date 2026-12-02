@@ -10,6 +10,15 @@ const graph: JourneyGraph = {
 };
 const states = (done: string[]) => Object.fromEntries(nodeStates(graph, new Set(done)));
 
+describe('progress saved against ids the content no longer has', () => {
+  it('ignores unknown thread ids in states, progress and start thread', () => {
+    const stale = new Set(['old-water', 'old-sun', 'a1']);
+    expect(Object.fromEntries(nodeStates(graph, stale))).toMatchObject({ a: 'unlocked', b: 'locked' });
+    expect(nodeProgress(graph.nodes[0], stale)).toEqual({ done: 1, total: 2 });
+    expect(startThreadId(graph.nodes[0], stale)).toBe('a2');
+  });
+});
+
 describe('nodeStates', () => {
   it('opens only the roots at the start', () => {
     expect(states([])).toEqual({ a: 'unlocked', b: 'locked', c: 'locked', d: 'locked', e: 'unlocked' });
