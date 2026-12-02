@@ -1,6 +1,6 @@
 # W6 Native-review kit
 
-Status: in progress
+Status: in review
 
 Depends on: none
 
