@@ -25,5 +25,16 @@ The sheet was typed by hand from a printed word list.
 
 ## Fix
 
-Not yet fixed.
-Correct the cell in the sheet and re-export, or add a manual override.
+Partly fixed in W7.
+The obvious slips are corrected in `data/source/corrections.csv`, which is applied when the words load; the exported sheets stay unchanged.
+Each correction row carries a note naming the slip.
+Correct the rest in the same file.
+
+Not fixed, because the right answer is unclear:
+
+- Danish *Tiltagen* for *increase*: the intended word is uncertain.
+- Swedish *smålöje* for *smile*: it is a real, poetic Swedish word, so it may not be a slip; *småleende* is the common one.
+- Swedish *tänkte* for *thought* (noun): probably *tanke*, but the Danish *Tankte* was the only one fixed.
+- The verb *to deceive (intrans.)* carries the translations for *to decide*; the row should probably be removed or retranslated, which is a decision for the sheet owner.
+- Dutch pre-1947 spellings (*vleesch*, *bosch*, *oostersch*): a modernisation pass, not a slip.
+- *Svejtser* (Danish, *a Swiss*) is an older spelling and was left.
