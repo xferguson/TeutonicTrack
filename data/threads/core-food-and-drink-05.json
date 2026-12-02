@@ -40,14 +40,6 @@
       "nb": "kokt egg",
       "is": "soðið egg"
     },
-    "rules": {
-      "de": [
-        "d-t"
-      ],
-      "is": [
-        "d-eth"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",

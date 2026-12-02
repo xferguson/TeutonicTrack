@@ -12,6 +12,19 @@
       "af": "vou",
       "nb": "brette",
       "is": "brjóta saman"
+    },
+    "rules": {
+      "nl": [
+        "f-v",
+        "al-ou"
+      ],
+      "de": [
+        "d-t"
+      ],
+      "af": [
+        "f-v",
+        "al-ou"
+      ]
     }
   },
   {
@@ -42,6 +55,11 @@
       "af": "omverwerp",
       "nb": "velte",
       "is": "velta um koll"
+    },
+    "rules": {
+      "de": [
+        "t-ss"
+      ]
     }
   },
   {
@@ -59,11 +77,9 @@
       "is": "frysta"
     },
     "rules": {
-      "nl": [
+      "af": [
+        "f-v",
         "ee-ie"
-      ],
-      "de": [
-        "t-z"
       ]
     }
   },
@@ -125,11 +141,6 @@
       "af": "weerstaan",
       "nb": "motsette seg",
       "is": "standast"
-    },
-    "rules": {
-      "da": [
-        "o-e"
-      ]
     }
   }
 ]

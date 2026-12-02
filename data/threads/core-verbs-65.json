@@ -27,6 +27,14 @@
       "af": "vasmaak",
       "nb": "feste",
       "is": "festa"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
     }
   },
   {
@@ -44,13 +52,16 @@
       "is": "kafna"
     },
     "rules": {
-      "da": [
-        "o-e"
-      ],
-      "nl": [
+      "sv": [
         "ch-k"
       ],
-      "af": [
+      "da": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ],
+      "is": [
         "ch-k"
       ]
     }
@@ -100,8 +111,17 @@
       "is": "kæfa"
     },
     "rules": {
+      "sv": [
+        "ch-k"
+      ],
       "da": [
-        "o-e"
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
       ]
     }
   },
@@ -133,11 +153,6 @@
       "af": "snuit",
       "nb": "pusse nesen",
       "is": "snýta sér"
-    },
-    "rules": {
-      "da": [
-        "o-e"
-      ]
     }
   }
 ]

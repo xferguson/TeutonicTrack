@@ -87,11 +87,6 @@
       "af": "twyfel",
       "nb": "tvile",
       "is": "efast"
-    },
-    "rules": {
-      "de": [
-        "t-z"
-      ]
     }
   },
   {
@@ -107,6 +102,14 @@
       "af": "voed",
       "nb": "made",
       "is": "næra"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
     }
   },
   {

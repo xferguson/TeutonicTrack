@@ -42,6 +42,11 @@
       "af": "sterf",
       "nb": "dø",
       "is": "deyja"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
     }
   },
   {
@@ -87,11 +92,6 @@
       "af": "verloor",
       "nb": "miste",
       "is": "tapa"
-    },
-    "rules": {
-      "da": [
-        "o-e"
-      ]
     }
   },
   {

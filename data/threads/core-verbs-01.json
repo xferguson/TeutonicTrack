@@ -12,6 +12,11 @@
       "af": "hê",
       "nb": "ha",
       "is": "hafa"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
     }
   },
   {
@@ -27,6 +32,11 @@
       "af": "doen",
       "nb": "gjøre",
       "is": "gera"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
     }
   },
   {
@@ -42,6 +52,15 @@
       "af": "sien",
       "nb": "se",
       "is": "sjá"
+    },
+    "rules": {
+      "nl": [
+        "s-z",
+        "ee-ie"
+      ],
+      "af": [
+        "ee-ie"
+      ]
     }
   },
   {
@@ -57,6 +76,11 @@
       "af": "maak",
       "nb": "lage",
       "is": "búa til"
+    },
+    "rules": {
+      "de": [
+        "k-ch"
+      ]
     }
   },
   {
@@ -117,11 +141,6 @@
       "af": "kom",
       "nb": "komme",
       "is": "koma"
-    },
-    "rules": {
-      "da": [
-        "o-e"
-      ]
     }
   },
   {
@@ -137,6 +156,24 @@
       "af": "sê",
       "nb": "si",
       "is": "segja"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "da": [
+        "ay-ag"
+      ],
+      "nl": [
+        "ay-ag",
+        "s-z"
+      ],
+      "de": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
     }
   }
 ]

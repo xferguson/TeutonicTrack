@@ -107,6 +107,14 @@
       "af": "voel",
       "nb": "føle seg",
       "is": "líða"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
     }
   },
   {
@@ -122,6 +130,17 @@
       "af": "sit",
       "nb": "sitte",
       "is": "sitja"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "nl": [
+        "s-z"
+      ],
+      "de": [
+        "t-tz"
+      ]
     }
   }
 ]

@@ -12,11 +12,6 @@
       "af": "glad nie",
       "nb": "slett ikke",
       "is": "alls ekki"
-    },
-    "rules": {
-      "de": [
-        "t-ss"
-      ]
     }
   },
   {
@@ -90,9 +85,6 @@
       "is": "jafnmikið"
     },
     "rules": {
-      "sv": [
-        "ch-k"
-      ],
       "is": [
         "ch-k"
       ]

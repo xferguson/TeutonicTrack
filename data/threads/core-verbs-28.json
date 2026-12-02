@@ -12,11 +12,6 @@
       "af": "ontdek",
       "nb": "oppdage",
       "is": "uppgötva"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
     }
   },
   {
@@ -32,11 +27,6 @@
       "af": "skuld",
       "nb": "skylde",
       "is": "skulda"
-    },
-    "rules": {
-      "da": [
-        "o-e"
-      ]
     }
   },
   {

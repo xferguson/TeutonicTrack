@@ -72,12 +72,6 @@
       "af": "toesluit",
       "nb": "stenge inne",
       "is": "loka inni"
-    },
-    "rules": {
-      "de": [
-        "t-ss",
-        "sh-sch"
-      ]
     }
   },
   {
@@ -123,14 +117,6 @@
       "af": "deursoek",
       "nb": "gjennomsøke",
       "is": "leita"
-    },
-    "rules": {
-      "sv": [
-        "ch-k"
-      ],
-      "af": [
-        "ch-k"
-      ]
     }
   }
 ]

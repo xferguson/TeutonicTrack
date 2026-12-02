@@ -12,11 +12,6 @@
       "af": "besig wees met",
       "nb": "være opptatt med",
       "is": "vera upptekinn af"
-    },
-    "rules": {
-      "nb": [
-        "th-d"
-      ]
     }
   },
   {
@@ -47,6 +42,14 @@
       "af": "vul",
       "nb": "fylle",
       "is": "fylla"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
     }
   },
   {

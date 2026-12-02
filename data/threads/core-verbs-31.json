@@ -12,6 +12,23 @@
       "af": "wens",
       "nb": "ønske",
       "is": "óska"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "de": [
+        "sh-sch"
+      ],
+      "nb": [
+        "sh-sk"
+      ],
+      "is": [
+        "sh-sk"
+      ]
     }
   },
   {

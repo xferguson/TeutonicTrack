@@ -27,6 +27,17 @@
       "af": "kies",
       "nb": "velge",
       "is": "velja"
+    },
+    "rules": {
+      "da": [
+        "o-e"
+      ],
+      "nl": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ]
     }
   },
   {
@@ -57,11 +68,6 @@
       "af": "inwerk op",
       "nb": "virke på",
       "is": "hafa áhrif á"
-    },
-    "rules": {
-      "de": [
-        "p-f"
-      ]
     }
   },
   {
@@ -77,6 +83,17 @@
       "af": "vergeet",
       "nb": "glemme",
       "is": "gleyma"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "de": [
+        "t-ss"
+      ],
+      "af": [
+        "f-v"
+      ]
     }
   },
   {
@@ -107,6 +124,17 @@
       "af": "soek",
       "nb": "søke",
       "is": "leita að"
+    },
+    "rules": {
+      "da": [
+        "k-g"
+      ],
+      "nl": [
+        "s-z"
+      ],
+      "de": [
+        "k-ch"
+      ]
     }
   },
   {
@@ -122,6 +150,11 @@
       "af": "slaap",
       "nb": "sove",
       "is": "sofa"
+    },
+    "rules": {
+      "de": [
+        "p-f"
+      ]
     }
   }
 ]

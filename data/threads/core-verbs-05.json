@@ -27,6 +27,11 @@
       "af": "wag",
       "nb": "vente",
       "is": "bíða"
+    },
+    "rules": {
+      "af": [
+        "ay-ag"
+      ]
     }
   },
   {
@@ -42,11 +47,6 @@
       "af": "kant kies met",
       "nb": "ta parti for",
       "is": "taka afstöðu með"
-    },
-    "rules": {
-      "is": [
-        "th-eth"
-      ]
     }
   },
   {
@@ -92,6 +92,26 @@
       "af": "skryf",
       "nb": "skrive",
       "is": "skrifa"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nl": [
+        "i-ij"
+      ],
+      "de": [
+        "i-ei"
+      ],
+      "af": [
+        "i-y"
+      ],
+      "nb": [
+        "i-i"
+      ]
     }
   },
   {
@@ -107,6 +127,11 @@
       "af": "praat",
       "nb": "snakke",
       "is": "tala"
+    },
+    "rules": {
+      "de": [
+        "k-ch"
+      ]
     }
   },
   {

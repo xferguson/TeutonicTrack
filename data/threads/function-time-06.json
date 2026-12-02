@@ -37,14 +37,8 @@
       "is": "nú til dags"
     },
     "rules": {
-      "da": [
-        "ay-ag"
-      ],
       "de": [
         "d-t",
-        "ay-ag"
-      ],
-      "is": [
         "ay-ag"
       ]
     }
@@ -159,11 +153,6 @@
       "af": "dit is kwart voor vyf",
       "nb": "klokka er kvart på fem",
       "is": "klukkan er korter í fimm"
-    },
-    "rules": {
-      "de": [
-        "t-ss"
-      ]
     }
   }
 ]

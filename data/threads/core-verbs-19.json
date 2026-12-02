@@ -27,11 +27,6 @@
       "af": "tel",
       "nb": "telle",
       "is": "telja"
-    },
-    "rules": {
-      "de": [
-        "t-z"
-      ]
     }
   },
   {
@@ -62,6 +57,23 @@
       "af": "hoor",
       "nb": "høre",
       "is": "heyra"
+    },
+    "rules": {
+      "sv": [
+        "ea-o-umlaut"
+      ],
+      "da": [
+        "ea-o-umlaut"
+      ],
+      "nl": [
+        "ea-oo"
+      ],
+      "af": [
+        "ea-oo"
+      ],
+      "nb": [
+        "ea-o-umlaut"
+      ]
     }
   },
   {
@@ -107,6 +119,11 @@
       "af": "sing",
       "nb": "synge",
       "is": "syngja"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
     }
   },
   {
@@ -122,6 +139,32 @@
       "af": "skiet",
       "nb": "skyte",
       "is": "skjóta"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk",
+        "t-d"
+      ],
+      "nl": [
+        "sh-sch"
+      ],
+      "de": [
+        "t-ss",
+        "sh-sch"
+      ],
+      "af": [
+        "sh-sk"
+      ],
+      "nb": [
+        "sh-sk"
+      ],
+      "is": [
+        "sh-sk",
+        "oo-o-acute"
+      ]
     }
   }
 ]
