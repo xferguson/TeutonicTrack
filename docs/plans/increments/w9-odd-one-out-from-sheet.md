@@ -1,6 +1,6 @@
 # W9 Odd-one-out sets from the sheet
 
-Status: in progress
+Status: in review
 
 Depends on: W1, W4
 
