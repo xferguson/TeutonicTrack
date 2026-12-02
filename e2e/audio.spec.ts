@@ -21,7 +21,7 @@ test('the voice status does not change a language checkbox name', async ({ page 
   const box = page.getByRole('checkbox', { name: 'Icelandic', exact: true });
   await expect(box).toBeVisible();
   await page.evaluate(() => window.__loadVoices!());
-  await expect(box).toHaveAccessibleDescription('no voice on this device');
+  await expect(box).toHaveAccessibleDescription('no voice on this device drafted, not yet checked by a native speaker');
 });
 
 test('the first tap unlocks speech with a silent utterance', async ({ page }) => {
