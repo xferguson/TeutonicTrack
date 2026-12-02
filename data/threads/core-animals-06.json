@@ -12,6 +12,14 @@
       "af": "kewer",
       "nb": "bille",
       "is": "bjalla"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "kalkoen",
       "nb": "kalkun",
       "is": "kalkúnn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "haring",
       "nb": "sild",
       "is": "síld"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -65,6 +89,14 @@
       "af": [
         "f-v"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -103,6 +135,14 @@
       "is": [
         "oo-o-acute"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -118,6 +158,14 @@
       "af": "snawel",
       "nb": "nebb",
       "is": "goggur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -138,6 +186,14 @@
       "de": [
         "v-b"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -153,6 +209,14 @@
       "af": "ratel",
       "nb": "grevling",
       "is": "greifingi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -168,6 +232,14 @@
       "af": "kreef",
       "nb": "hummer",
       "is": "humar"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

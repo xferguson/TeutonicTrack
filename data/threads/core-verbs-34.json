@@ -59,8 +59,8 @@
       "is": "gera ráð fyrir"
     },
     "rules": {
-      "da": [
-        "o-e"
+      "af": [
+        "o-ee"
       ]
     }
   },
@@ -77,6 +77,17 @@
       "af": "vlug",
       "nb": "flykte",
       "is": "flýja"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "de": [
+        "ee-ie"
+      ],
+      "af": [
+        "f-v"
+      ]
     }
   },
   {
@@ -92,6 +103,14 @@
       "af": "voorstel",
       "nb": "foreslå",
       "is": "leggja til"
+    },
+    "rules": {
+      "sv": [
+        "o-e"
+      ],
+      "da": [
+        "o-e"
+      ]
     }
   },
   {
@@ -122,6 +141,11 @@
       "af": "droog",
       "nb": "tørke",
       "is": "þurrka"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
     }
   }
 ]

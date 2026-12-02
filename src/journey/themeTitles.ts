@@ -37,3 +37,6 @@ export function nodeTitle(tier: 'little' | 'core', theme: string, index: number,
   const base = tier === 'little' ? `Little words: ${label}` : label;
   return total > 1 ? `${base} ${index}` : base;
 }
+
+/** Title for a sound-rule node, from the rule's catalogue title (e.g. "English th ↔ d"). */
+export const soundTitle = (ruleTitle: string): string => `Sound rule: ${ruleTitle}`;

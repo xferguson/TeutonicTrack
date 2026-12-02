@@ -17,6 +17,14 @@
       "nl": [
         "s-z"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -37,6 +45,14 @@
       "de": [
         "k-ch"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -57,6 +73,14 @@
       "de": [
         "d-t"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -72,6 +96,14 @@
       "af": "mol",
       "nb": "muldvarp",
       "is": "moldvarpa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -87,6 +119,14 @@
       "af": "os",
       "nb": "okse",
       "is": "uxi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -102,6 +142,14 @@
       "af": "skub",
       "nb": "skjell",
       "is": "hreistur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -117,6 +165,14 @@
       "af": "kabeljou",
       "nb": "torsk",
       "is": "þorskur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -132,6 +188,14 @@
       "af": "mier",
       "nb": "maur",
       "is": "maur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

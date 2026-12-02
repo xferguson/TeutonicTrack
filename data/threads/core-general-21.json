@@ -12,6 +12,14 @@
       "af": "vrede",
       "nb": "fred",
       "is": "friður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "trek",
       "nb": "drag",
       "is": "tog"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "smaak",
       "nb": "smak",
       "is": "bragð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -57,6 +81,14 @@
       "af": "regering",
       "nb": "regjering",
       "is": "ríkisstjórn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -72,6 +104,14 @@
       "af": "gemiddelde",
       "nb": "gjennomsnitt",
       "is": "meðaltal"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -95,6 +135,14 @@
       "af": [
         "f-v"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -110,6 +158,14 @@
       "af": "mededinging",
       "nb": "konkurranse",
       "is": "samkeppni"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -130,6 +186,14 @@
       "de": [
         "d-t"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

@@ -12,6 +12,14 @@
       "af": "raai",
       "nb": "råde",
       "is": "ráðleggja"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ],
+      "is": [
+        "d-eth"
+      ]
     }
   },
   {
@@ -27,6 +35,17 @@
       "af": "organiseer",
       "nb": "organisere",
       "is": "skipa til"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nb": [
+        "i-i"
+      ]
     }
   },
   {
@@ -42,18 +61,6 @@
       "af": "doodskiet",
       "nb": "skyte ned",
       "is": "skjóta til bana"
-    },
-    "rules": {
-      "nl": [
-        "sh-sch"
-      ],
-      "de": [
-        "t-ss",
-        "sh-sch"
-      ],
-      "af": [
-        "sh-sk"
-      ]
     }
   },
   {
@@ -69,6 +76,11 @@
       "af": "verhuur",
       "nb": "leie ut",
       "is": "leigja út"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ]
     }
   },
   {
@@ -129,6 +141,14 @@
       "af": "vloei",
       "nb": "flyte",
       "is": "renna"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
     }
   }
 ]

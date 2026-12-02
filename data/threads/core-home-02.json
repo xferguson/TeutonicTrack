@@ -12,6 +12,14 @@
       "af": "dak",
       "nb": "tak",
       "is": "þak"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "verdieping",
       "nb": "etasje",
       "is": "hæð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "venster",
       "nb": "vindu",
       "is": "gluggi"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -57,6 +81,14 @@
       "af": "hoek",
       "nb": "hjørne",
       "is": "horn"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -72,6 +104,14 @@
       "af": "muur",
       "nb": "mur",
       "is": "múr"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -101,6 +141,14 @@
       "nb": [
         "ch-k"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -121,6 +169,14 @@
       "da": [
         "ay-ag"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -144,6 +200,14 @@
       "de": [
         "k-ch"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -159,6 +223,14 @@
       "af": "wand",
       "nb": "vegg",
       "is": "veggur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

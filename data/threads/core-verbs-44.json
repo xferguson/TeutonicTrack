@@ -27,6 +27,31 @@
       "af": "byt",
       "nb": "bite",
       "is": "bíta"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i",
+        "t-d"
+      ],
+      "nl": [
+        "i-ij"
+      ],
+      "de": [
+        "t-ss",
+        "i-ei"
+      ],
+      "af": [
+        "i-y"
+      ],
+      "nb": [
+        "i-i"
+      ],
+      "is": [
+        "i-i-acute"
+      ]
     }
   },
   {
@@ -42,6 +67,36 @@
       "af": "skyn",
       "nb": "skinne",
       "is": "skína"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk",
+        "i-i"
+      ],
+      "da": [
+        "sh-sk",
+        "i-i"
+      ],
+      "nl": [
+        "sh-sch",
+        "i-ij"
+      ],
+      "de": [
+        "sh-sch",
+        "i-ei"
+      ],
+      "af": [
+        "sh-sk",
+        "i-y"
+      ],
+      "nb": [
+        "sh-sk",
+        "i-i"
+      ],
+      "is": [
+        "sh-sk",
+        "i-i-acute"
+      ]
     }
   },
   {
@@ -57,6 +112,14 @@
       "af": "glimlag",
       "nb": "smile",
       "is": "brosa"
+    },
+    "rules": {
+      "da": [
+        "i-i"
+      ],
+      "nb": [
+        "i-i"
+      ]
     }
   },
   {
@@ -87,11 +150,6 @@
       "af": "versprei",
       "nb": "fordele",
       "is": "dreifa"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
     }
   },
   {

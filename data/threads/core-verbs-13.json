@@ -42,6 +42,11 @@
       "af": "bestel",
       "nb": "bestille",
       "is": "panta"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
     }
   },
   {
@@ -117,6 +122,11 @@
       "af": "pas",
       "nb": "passe",
       "is": "passa"
+    },
+    "rules": {
+      "de": [
+        "t-ss"
+      ]
     }
   }
 ]

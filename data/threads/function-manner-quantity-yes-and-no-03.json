@@ -50,11 +50,6 @@
       "af": "soveel te beter",
       "nb": "så mye bedre",
       "is": "þeim mun betra"
-    },
-    "rules": {
-      "sv": [
-        "ch-k"
-      ]
     }
   },
   {
@@ -150,11 +145,6 @@
       "af": "so te sê",
       "nb": "så å si",
       "is": "svo að segja"
-    },
-    "rules": {
-      "da": [
-        "k-g"
-      ]
     }
   }
 ]

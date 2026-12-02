@@ -36,6 +36,14 @@
       "is": [
         "i-i-acute"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -68,6 +76,14 @@
       "is": [
         "i-i-acute"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -83,6 +99,14 @@
       "af": "deel",
       "nb": "del",
       "is": "hluti"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -115,6 +139,14 @@
       "is": [
         "ay-ag"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -130,6 +162,14 @@
       "af": "werk",
       "nb": "arbeid",
       "is": "vinna"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -145,6 +185,14 @@
       "af": "reg",
       "nb": "rett",
       "is": "réttur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -160,6 +208,14 @@
       "af": "geld",
       "nb": "penger",
       "is": "peningar"
+    },
+    "gender": {
+      "sv": "pl",
+      "da": "pl",
+      "nl": "n",
+      "de": "n",
+      "nb": "pl",
+      "is": "pl"
     }
   },
   {
@@ -175,6 +231,14 @@
       "af": "volk",
       "nb": "folk",
       "is": "þjóð"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -190,6 +254,14 @@
       "af": "wil",
       "nb": "vilje",
       "is": "vilji"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

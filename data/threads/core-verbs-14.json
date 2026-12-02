@@ -27,6 +27,12 @@
       "af": "sluit",
       "nb": "lukke",
       "is": "loka"
+    },
+    "rules": {
+      "de": [
+        "t-ss",
+        "sh-sch"
+      ]
     }
   },
   {
@@ -42,6 +48,14 @@
       "af": "oopmaak",
       "nb": "åpne",
       "is": "opna"
+    },
+    "rules": {
+      "da": [
+        "p-b"
+      ],
+      "de": [
+        "p-f"
+      ]
     }
   },
   {
@@ -102,11 +116,6 @@
       "af": "luister",
       "nb": "lytte",
       "is": "hlusta"
-    },
-    "rules": {
-      "de": [
-        "t-z"
-      ]
     }
   },
   {

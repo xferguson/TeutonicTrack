@@ -12,11 +12,6 @@
       "af": "vertaal",
       "nb": "oversette",
       "is": "þýða"
-    },
-    "rules": {
-      "de": [
-        "t-tz"
-      ]
     }
   },
   {
@@ -62,11 +57,6 @@
       "af": "dwing",
       "nb": "tvinge",
       "is": "neyða"
-    },
-    "rules": {
-      "de": [
-        "t-z"
-      ]
     }
   },
   {

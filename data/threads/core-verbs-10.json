@@ -87,6 +87,23 @@
       "af": "drink",
       "nb": "drikke",
       "is": "drekka"
+    },
+    "rules": {
+      "sv": [
+        "nk-kk"
+      ],
+      "da": [
+        "nk-kk"
+      ],
+      "de": [
+        "d-t"
+      ],
+      "nb": [
+        "nk-kk"
+      ],
+      "is": [
+        "nk-kk"
+      ]
     }
   },
   {
@@ -102,11 +119,6 @@
       "af": "wys",
       "nb": "vise",
       "is": "sýna"
-    },
-    "rules": {
-      "de": [
-        "t-z"
-      ]
     }
   },
   {
@@ -122,6 +134,11 @@
       "af": "ontmoet",
       "nb": "møte",
       "is": "hitta"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ]
     }
   }
 ]

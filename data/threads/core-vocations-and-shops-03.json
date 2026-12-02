@@ -12,6 +12,14 @@
       "af": "predikant",
       "nb": "prest",
       "is": "prestur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "musikant",
       "nb": "musiker",
       "is": "tónlistarmaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "skilder",
       "nb": "maler",
       "is": "málari"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -62,6 +86,14 @@
       "da": [
         "k-g"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -77,6 +109,14 @@
       "af": "fotograaf",
       "nb": "fotograf",
       "is": "ljósmyndari"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -115,6 +155,14 @@
       "is": [
         "th-eth"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -130,6 +178,14 @@
       "af": "werker",
       "nb": "arbeider",
       "is": "verkamaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -145,6 +201,14 @@
       "af": "tandarts",
       "nb": "tannlege",
       "is": "tannlæknir"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -160,6 +224,14 @@
       "af": "reisiger",
       "nb": "reisende",
       "is": "ferðamaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

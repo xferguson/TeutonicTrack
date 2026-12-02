@@ -12,11 +12,6 @@
       "af": "verdedig",
       "nb": "forsvare",
       "is": "verja"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
     }
   },
   {
@@ -32,6 +27,11 @@
       "af": "verdien",
       "nb": "tjene",
       "is": "vinna sér inn"
+    },
+    "rules": {
+      "sv": [
+        "ea-o-umlaut"
+      ]
     }
   },
   {
@@ -47,6 +47,14 @@
       "af": "lieg",
       "nb": "lyve",
       "is": "ljúga"
+    },
+    "rules": {
+      "nl": [
+        "ee-ie"
+      ],
+      "af": [
+        "ee-ie"
+      ]
     }
   },
   {
@@ -107,11 +115,6 @@
       "af": "aanpas",
       "nb": "tilpasse",
       "is": "laga"
-    },
-    "rules": {
-      "de": [
-        "t-ss"
-      ]
     }
   },
   {

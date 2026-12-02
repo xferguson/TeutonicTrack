@@ -27,6 +27,17 @@
       "af": "nies",
       "nb": "nyse",
       "is": "hnerra"
+    },
+    "rules": {
+      "nl": [
+        "ee-ie"
+      ],
+      "de": [
+        "ee-ie"
+      ],
+      "af": [
+        "ee-ie"
+      ]
     }
   },
   {
@@ -42,6 +53,17 @@
       "af": "kniel",
       "nb": "knele",
       "is": "krjúpa"
+    },
+    "rules": {
+      "nl": [
+        "ee-ie"
+      ],
+      "de": [
+        "ee-ie"
+      ],
+      "af": [
+        "ee-ie"
+      ]
     }
   },
   {
@@ -57,11 +79,6 @@
       "af": "spog",
       "nb": "skryte",
       "is": "monta sig"
-    },
-    "rules": {
-      "da": [
-        "o-e"
-      ]
     }
   },
   {
@@ -107,6 +124,11 @@
       "af": "weef",
       "nb": "veve",
       "is": "vefa"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
     }
   },
   {
@@ -122,11 +144,6 @@
       "af": "verag",
       "nb": "forakte",
       "is": "fyrirlíta"
-    },
-    "rules": {
-      "is": [
-        "i-i-acute"
-      ]
     }
   }
 ]

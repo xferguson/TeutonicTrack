@@ -14,8 +14,27 @@
       "is": "þakka"
     },
     "rules": {
-      "af": [
+      "sv": [
+        "th-t",
+        "nk-kk"
+      ],
+      "da": [
+        "th-t",
+        "nk-kk"
+      ],
+      "nl": [
         "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "nb": [
+        "th-t",
+        "nk-kk"
+      ],
+      "is": [
+        "th-thorn",
+        "nk-kk"
       ]
     }
   },
@@ -62,11 +81,6 @@
       "af": "ontwikkel",
       "nb": "utvikle",
       "is": "þróa"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
     }
   },
   {
@@ -112,6 +126,14 @@
       "af": "vlieg",
       "nb": "fly",
       "is": "fljúga"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
     }
   },
   {

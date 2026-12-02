@@ -27,6 +27,11 @@
       "af": "gee",
       "nb": "gi",
       "is": "gefa"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
     }
   },
   {
@@ -42,6 +47,11 @@
       "af": "sit",
       "nb": "sette",
       "is": "setja"
+    },
+    "rules": {
+      "de": [
+        "t-tz"
+      ]
     }
   },
   {

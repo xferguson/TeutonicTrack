@@ -42,11 +42,6 @@
       "af": "weerkaats",
       "nb": "reflektere",
       "is": "endurspegla"
-    },
-    "rules": {
-      "de": [
-        "t-z"
-      ]
     }
   },
   {
@@ -122,14 +117,6 @@
       "af": "vergader",
       "nb": "samles",
       "is": "safnast saman"
-    },
-    "rules": {
-      "nl": [
-        "th-d"
-      ],
-      "af": [
-        "th-d"
-      ]
     }
   }
 ]

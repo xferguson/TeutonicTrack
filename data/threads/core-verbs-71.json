@@ -27,6 +27,11 @@
       "af": "skraap",
       "nb": "skrape",
       "is": "skafa"
+    },
+    "rules": {
+      "da": [
+        "p-b"
+      ]
     }
   },
   {
@@ -42,11 +47,6 @@
       "af": "bewe",
       "nb": "skjelve",
       "is": "skjálfa"
-    },
-    "rules": {
-      "de": [
-        "t-z"
-      ]
     }
   },
   {
@@ -62,11 +62,6 @@
       "af": "bedrieg",
       "nb": "bedra",
       "is": "blekkja"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
     }
   },
   {

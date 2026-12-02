@@ -12,6 +12,11 @@
       "af": "verbaas",
       "nb": "forbause",
       "is": "undra"
+    },
+    "rules": {
+      "de": [
+        "sh-sch"
+      ]
     }
   },
   {
@@ -27,6 +32,11 @@
       "af": "ploeg",
       "nb": "pløye",
       "is": "plægja"
+    },
+    "rules": {
+      "de": [
+        "p-pf"
+      ]
     }
   },
   {
@@ -42,6 +52,11 @@
       "af": "sug",
       "nb": "sukke",
       "is": "andvarpa"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
     }
   },
   {
@@ -57,6 +72,11 @@
       "af": "opblaas",
       "nb": "blåse opp",
       "is": "blása upp"
+    },
+    "rules": {
+      "de": [
+        "t-ss"
+      ]
     }
   },
   {
@@ -72,11 +92,6 @@
       "af": "twis",
       "nb": "krangle",
       "is": "rífast"
-    },
-    "rules": {
-      "de": [
-        "t-z"
-      ]
     }
   },
   {
@@ -94,8 +109,8 @@
       "is": "fella niður"
     },
     "rules": {
-      "da": [
-        "t-d"
+      "de": [
+        "t-ss"
       ]
     }
   },
@@ -115,16 +130,22 @@
     },
     "rules": {
       "da": [
-        "th-d"
+        "th-t"
       ],
       "nl": [
+        "th-d"
+      ],
+      "de": [
         "th-d"
       ],
       "af": [
         "th-d"
       ],
       "nb": [
-        "th-d"
+        "th-t"
+      ],
+      "is": [
+        "th-thorn"
       ]
     }
   },

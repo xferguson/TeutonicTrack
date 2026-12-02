@@ -12,6 +12,14 @@
       "af": "nommerplaat",
       "nb": "registreringsskilt",
       "is": "númeraplata"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "suier",
       "nb": "stempel",
       "is": "stimpill"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "koplig",
       "nb": "frontlykt",
       "is": "framljós"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -62,6 +86,14 @@
       "da": [
         "o-e"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "n",
+      "is": "pl"
     }
   },
   {
@@ -82,6 +114,14 @@
       "de": [
         "umlaut-e-ae"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -97,6 +137,14 @@
       "af": "vergasser",
       "nb": "forgasser",
       "is": "blöndungur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -117,6 +165,14 @@
       "de": [
         "d-t"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -132,6 +188,14 @@
       "af": "perdekrag",
       "nb": "hestekraft",
       "is": "hestafl"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   }
 ]

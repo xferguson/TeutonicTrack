@@ -12,6 +12,14 @@
       "af": "motorkar",
       "nb": "bil",
       "is": "bíll"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "druk",
       "nb": "trykk",
       "is": "þrýstingur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -47,6 +63,14 @@
       "is": [
         "d-eth"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -62,6 +86,14 @@
       "af": "boete",
       "nb": "bot",
       "is": "sekt"
+    },
+    "gender": {
+      "sv": "pl",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -77,6 +109,14 @@
       "af": "band",
       "nb": "dekk",
       "is": "hjólbarði"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -92,6 +132,14 @@
       "af": "versekering",
       "nb": "forsikring",
       "is": "trygging"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -107,6 +155,14 @@
       "af": "fiets",
       "nb": "sykkel",
       "is": "reiðhjól"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -122,6 +178,14 @@
       "af": "bestuurslisensie",
       "nb": "førerkort",
       "is": "ökuskírteini"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   }
 ]

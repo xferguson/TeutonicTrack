@@ -12,6 +12,14 @@
       "af": "vergadering",
       "nb": "samling",
       "is": "samkoma"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "roep",
       "nb": "rop",
       "is": "kall"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "mengsel",
       "nb": "blanding",
       "is": "blanda"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -57,6 +81,14 @@
       "af": "komitee",
       "nb": "komité",
       "is": "nefnd"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -72,6 +104,14 @@
       "af": "honger",
       "nb": "sult",
       "is": "hungur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -87,6 +127,14 @@
       "af": "luukse",
       "nb": "luksus",
       "is": "munaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -102,6 +150,14 @@
       "af": "bestaan",
       "nb": "eksistens",
       "is": "tilvera"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -117,6 +173,14 @@
       "af": "voertuig",
       "nb": "kjøretøy",
       "is": "farartæki"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   }
 ]

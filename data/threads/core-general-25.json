@@ -20,6 +20,14 @@
       "nb": [
         "i-i"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -35,6 +43,14 @@
       "af": "verrassing",
       "nb": "overraskelse",
       "is": "undrun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -50,6 +66,14 @@
       "af": "hitte",
       "nb": "varme",
       "is": "varmi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -65,6 +89,14 @@
       "af": "uitsondering",
       "nb": "unntak",
       "is": "undantekning"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -80,6 +112,14 @@
       "af": "straf",
       "nb": "straff",
       "is": "refsing"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -95,6 +135,14 @@
       "af": "loon",
       "nb": "lønn",
       "is": "laun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "pl"
     }
   },
   {
@@ -110,6 +158,14 @@
       "af": "skoonheid",
       "nb": "skjønnhet",
       "is": "fegurð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -130,6 +186,14 @@
       "de": [
         "v-b"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   }
 ]

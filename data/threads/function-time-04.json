@@ -27,11 +27,6 @@
       "af": "volgende week",
       "nb": "neste uke",
       "is": "í næstu viku"
-    },
-    "rules": {
-      "de": [
-        "umlaut-e-ae"
-      ]
     }
   },
   {
@@ -127,11 +122,6 @@
       "af": "dit is vyf uur",
       "nb": "klokka er fem",
       "is": "klukkan er fimm"
-    },
-    "rules": {
-      "de": [
-        "t-ss"
-      ]
     }
   }
 ]

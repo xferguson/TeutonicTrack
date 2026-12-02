@@ -12,6 +12,14 @@
       "af": "stingel",
       "nb": "stilk",
       "is": "stilkur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "ertjie",
       "nb": "ert",
       "is": "erta"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -43,10 +59,12 @@
       "nb": "rosenkål",
       "is": "rósakál"
     },
-    "rules": {
-      "nl": [
-        "ou-ui"
-      ]
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -67,6 +85,14 @@
       "de": [
         "t-z"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -82,6 +108,14 @@
       "af": "raap",
       "nb": "nepe",
       "is": "næpa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -97,6 +131,14 @@
       "af": "lensie",
       "nb": "linse",
       "is": "linsa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -117,6 +159,14 @@
       "de": [
         "sh-sch"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -132,6 +182,14 @@
       "af": "peperwortel",
       "nb": "pepperrot",
       "is": "piparrót"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   }
 ]

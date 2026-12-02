@@ -12,6 +12,14 @@
       "af": "hoek",
       "nb": "vinkel",
       "is": "vinkill"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "wandeling",
       "nb": "spasertur",
       "is": "gönguferð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -68,6 +84,14 @@
       "nb": [
         "sh-sk"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -83,6 +107,14 @@
       "af": "menigte",
       "nb": "menneskemengde",
       "is": "mannfjöldi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -98,6 +130,14 @@
       "af": "vermaak",
       "nb": "underholdning",
       "is": "skemmtun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -113,6 +153,14 @@
       "af": "toename",
       "nb": "økning",
       "is": "aukning"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -141,6 +189,14 @@
       "nb": [
         "th-d"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -156,6 +212,14 @@
       "af": "vrye tyd",
       "nb": "fritid",
       "is": "frítími"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

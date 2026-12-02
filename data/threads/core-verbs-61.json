@@ -14,10 +14,8 @@
       "is": "frjósa"
     },
     "rules": {
-      "nl": [
-        "ee-ie"
-      ],
-      "de": [
+      "af": [
+        "f-v",
         "ee-ie"
       ]
     }
@@ -50,6 +48,17 @@
       "af": "smeer",
       "nb": "smøre",
       "is": "maka"
+    },
+    "rules": {
+      "sv": [
+        "ea-o-umlaut"
+      ],
+      "da": [
+        "ea-o-umlaut"
+      ],
+      "nb": [
+        "ea-o-umlaut"
+      ]
     }
   },
   {
@@ -125,11 +134,6 @@
       "af": "verwerp",
       "nb": "avvise",
       "is": "hafna"
-    },
-    "rules": {
-      "de": [
-        "t-z"
-      ]
     }
   }
 ]

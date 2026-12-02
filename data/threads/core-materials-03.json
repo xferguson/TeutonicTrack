@@ -12,6 +12,14 @@
       "af": "sement",
       "nb": "sement",
       "is": "sement"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -50,6 +58,14 @@
       "is": [
         "ch-k"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -70,6 +86,14 @@
       "de": [
         "t-z"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -85,6 +109,14 @@
       "af": "baksteen",
       "nb": "murstein",
       "is": "múrsteinn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -100,6 +132,14 @@
       "af": "teer",
       "nb": "tjære",
       "is": "tjara"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -115,6 +155,14 @@
       "af": "kwik",
       "nb": "kvikksølv",
       "is": "kvikasilfur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -130,6 +178,14 @@
       "af": "geelkoper",
       "nb": "messing",
       "is": "messing"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -145,6 +201,14 @@
       "af": "legering",
       "nb": "legering",
       "is": "málmblanda"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   }
 ]

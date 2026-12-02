@@ -12,6 +12,14 @@
       "af": "juwelier",
       "nb": "gullsmed",
       "is": "gullsmiður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "melkery",
       "nb": "meieri",
       "is": "mjólkurbú"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "banketbakkery",
       "nb": "konditori",
       "is": "kondítorí"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -83,6 +107,14 @@
       "is": [
         "oo-o-acute"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -98,6 +130,14 @@
       "af": "wassery",
       "nb": "vaskeri",
       "is": "þvottahús"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -121,6 +161,14 @@
       "de": [
         "k-ch"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -136,6 +184,14 @@
       "af": "tikster",
       "nb": "maskinskriverske",
       "is": "vélritari"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -151,6 +207,14 @@
       "af": "skryfbehoeftewinkel",
       "nb": "papirhandel",
       "is": "ritfangaverslun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -166,6 +230,14 @@
       "af": "hoedemaker",
       "nb": "modist",
       "is": "hattagerðarmaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

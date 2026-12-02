@@ -57,11 +57,6 @@
       "af": "boor",
       "nb": "bore",
       "is": "bora"
-    },
-    "rules": {
-      "da": [
-        "o-e"
-      ]
     }
   },
   {
@@ -122,6 +117,14 @@
       "af": "kruip",
       "nb": "krype",
       "is": "skríða"
+    },
+    "rules": {
+      "da": [
+        "p-b"
+      ],
+      "de": [
+        "ee-ie"
+      ]
     }
   }
 ]

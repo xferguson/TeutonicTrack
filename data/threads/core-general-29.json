@@ -12,6 +12,14 @@
       "af": "toestemming",
       "nb": "tillatelse",
       "is": "leyfi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "slag",
       "nb": "slag",
       "is": "orrusta"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "res",
       "nb": "rest",
       "is": "afgangur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -57,6 +81,14 @@
       "af": "weerstand",
       "nb": "motstand",
       "is": "mótstaða"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -72,6 +104,14 @@
       "af": "vyand",
       "nb": "fiende",
       "is": "óvinur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -87,6 +127,14 @@
       "af": "rand",
       "nb": "kant",
       "is": "brún"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -102,6 +150,14 @@
       "af": "waarskuwing",
       "nb": "advarsel",
       "is": "viðvörun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -117,6 +173,14 @@
       "af": "oorsprong",
       "nb": "opprinnelse",
       "is": "uppruni"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

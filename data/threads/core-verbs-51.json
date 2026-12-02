@@ -12,11 +12,6 @@
       "af": "beperk",
       "nb": "begrense",
       "is": "takmarka"
-    },
-    "rules": {
-      "de": [
-        "umlaut-e-ae"
-      ]
     }
   },
   {
@@ -62,11 +57,6 @@
       "af": "ontslaan",
       "nb": "avskjedige",
       "is": "reka"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
     }
   },
   {

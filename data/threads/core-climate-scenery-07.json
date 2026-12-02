@@ -12,6 +12,14 @@
       "af": "hooi",
       "nb": "høy",
       "is": "hey"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -29,10 +37,6 @@
       "is": "saltvatn"
     },
     "rules": {
-      "nl": [
-        "s-z",
-        "al-ou"
-      ],
       "de": [
         "t-z",
         "t-ss"
@@ -40,6 +44,14 @@
       "af": [
         "al-ou"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -75,6 +87,14 @@
       "is": [
         "th-thorn"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -90,6 +110,14 @@
       "af": "vloed",
       "nb": "flo",
       "is": "flóð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -116,6 +144,14 @@
       "nb": [
         "sh-sk"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -148,6 +184,14 @@
       "is": [
         "sh-sk"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -168,6 +212,14 @@
       "de": [
         "t-ss"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -183,6 +235,14 @@
       "af": "weiland",
       "nb": "eng",
       "is": "engi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   }
 ]

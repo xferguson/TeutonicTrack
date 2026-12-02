@@ -12,6 +12,11 @@
       "af": "skrikmaak",
       "nb": "skremme",
       "is": "hræða"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ]
     }
   },
   {
@@ -59,12 +64,14 @@
       "is": "leggja í bleyti"
     },
     "rules": {
-      "da": [
-        "o-e"
+      "nl": [
+        "o-ee"
       ],
       "de": [
-        "k-ch",
         "o-ei"
+      ],
+      "af": [
+        "o-ee"
       ]
     }
   },

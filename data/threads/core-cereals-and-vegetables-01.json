@@ -35,6 +35,14 @@
       "is": [
         "i-i-acute"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "pl"
     }
   },
   {
@@ -50,6 +58,14 @@
       "af": "ui",
       "nb": "løk",
       "is": "laukur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -65,6 +81,14 @@
       "af": "aartappel",
       "nb": "potet",
       "is": "kartafla"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -80,6 +104,14 @@
       "af": "knoffel",
       "nb": "hvitløk",
       "is": "hvítlaukur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -107,6 +139,14 @@
       "is": [
         "wh-hv"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -122,6 +162,14 @@
       "af": "kool",
       "nb": "kål",
       "is": "kál"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -137,6 +185,14 @@
       "af": "blaarslaai",
       "nb": "salat",
       "is": "salat"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -152,6 +208,14 @@
       "af": "sampioen",
       "nb": "sopp",
       "is": "sveppur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -167,6 +231,14 @@
       "af": "gars",
       "nb": "bygg",
       "is": "bygg"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
     }
   }
 ]

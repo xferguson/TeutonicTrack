@@ -1,0 +1,57 @@
+import type { Gender, LangCode, Thread } from '../contracts/content';
+
+/**
+ * Grammatical gender as the learner sees it: a tint, a one-letter mark and a spoken name.
+ * The single place the gender colours are chosen (language inks are in `theme/pigments.ts`).
+ * Tuned so every gender stays at least 12 apart (CIE76) from every other gender and from every language ink,
+ * for normal vision, protanopia, deuteranopia and tritanopia, and 3:1 against the paper (see genderColours.test.ts).
+ * Colour is never the only cue: the mark and the name carry the gender too.
+ */
+export interface GenderInfo {
+  /** The text mark on the tile. */
+  mark: string;
+  /** What assistive technology says. */
+  name: string;
+  /** `#rrggbb` on cream paper. */
+  light: string;
+  /** `#rrggbb` on candle-lit vellum. */
+  dark: string;
+}
+
+export const GENDER_INFO: Record<Gender, GenderInfo> = {
+  m: { mark: 'm', name: 'masculine', light: '#0a95b8', dark: '#e3f98b' },
+  f: { mark: 'f', name: 'feminine', light: '#df0c4b', dark: '#cc66b8' },
+  n: { mark: 'n', name: 'neuter', light: '#600cdf', dark: '#743df5' },
+  c: { mark: 'c', name: 'common', light: '#821777', dark: '#f5e23d' },
+  pl: { mark: 'pl', name: 'plural', light: '#df0cdf', dark: '#f53df5' },
+};
+
+/**
+ * The genders each language can have. English and Afrikaans have no grammatical gender on nouns, so they are absent.
+ * Used to validate content and to decide which tiles are tinted.
+ */
+export const GENDER_LANGS: Partial<Record<LangCode, readonly Gender[]>> = {
+  de: ['m', 'f', 'n', 'pl'],
+  is: ['m', 'f', 'n', 'pl'],
+  nl: ['c', 'n', 'pl'],
+  sv: ['c', 'n', 'pl'],
+  nb: ['c', 'n', 'pl'],
+  da: ['c', 'n', 'pl'],
+};
+
+/** The gender of a thread's form in a language, or null when it has none to show (untinted). */
+export function genderOf(thread: Thread, lang: LangCode): (GenderInfo & { gender: Gender }) | null {
+  if (GENDER_LANGS[lang] === undefined) return null;
+  const gender = thread.gender?.[lang];
+  return gender === undefined ? null : { gender, ...GENDER_INFO[gender] };
+}
+
+/** How much of the gender ink a tinted tile's background takes. */
+export const WASH = 0.22;
+
+/** `ink` laid over `base` at `amount` (0 to 1), as `#rrggbb`; what the wash on a tile looks like. */
+export function mixOver(ink: string, base: string, amount: number = WASH): string {
+  const rgb = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+  const [a, b] = [rgb(ink), rgb(base)];
+  return `#${a.map((c, i) => Math.round(c * amount + b[i]! * (1 - amount)).toString(16).padStart(2, '0')).join('')}`;
+}

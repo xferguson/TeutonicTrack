@@ -27,6 +27,11 @@
       "af": "leen",
       "nb": "låne",
       "is": "fá lánað"
+    },
+    "rules": {
+      "de": [
+        "ow-g"
+      ]
     }
   },
   {
@@ -72,11 +77,6 @@
       "af": "kreun",
       "nb": "stønne",
       "is": "stynja"
-    },
-    "rules": {
-      "da": [
-        "o-e"
-      ]
     }
   },
   {
@@ -95,7 +95,7 @@
     },
     "rules": {
       "da": [
-        "o-e"
+        "k-g"
       ]
     }
   },

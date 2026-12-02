@@ -25,12 +25,6 @@
       ],
       "af": [
         "ay-ag"
-      ],
-      "nb": [
-        "ay-ag"
-      ],
-      "is": [
-        "ay-ag"
       ]
     }
   },
@@ -49,23 +43,11 @@
       "is": "í tæka tíð"
     },
     "rules": {
-      "sv": [
-        "i-i"
-      ],
-      "da": [
-        "i-i"
-      ],
-      "nl": [
-        "i-ij"
-      ],
       "de": [
         "i-ei"
       ],
       "af": [
         "i-y"
-      ],
-      "nb": [
-        "i-i"
       ]
     }
   },
@@ -112,18 +94,6 @@
       "af": "hoe laat is dit?",
       "nb": "hva er klokka?",
       "is": "hvað er klukkan?"
-    },
-    "rules": {
-      "da": [
-        "wh-hv",
-        "t-d"
-      ],
-      "nb": [
-        "wh-hv"
-      ],
-      "is": [
-        "wh-hv"
-      ]
     }
   },
   {

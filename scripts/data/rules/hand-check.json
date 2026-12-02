@@ -1,0 +1,873 @@
+[
+  {
+    "rule": "al-ou",
+    "lang": "af",
+    "en": "cold (adjective)",
+    "form": "koud",
+    "verdict": "ok"
+  },
+  {
+    "rule": "al-ou",
+    "lang": "af",
+    "en": "gold",
+    "form": "goud",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ay-ag",
+    "lang": "nb",
+    "en": "rainbow",
+    "form": "regnbue",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ay-ag",
+    "lang": "is",
+    "en": "nail (2)",
+    "form": "nagli",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ch-k",
+    "lang": "nl",
+    "en": "beech",
+    "form": "beuk",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ch-k",
+    "lang": "sv",
+    "en": "toothache",
+    "form": "tandvärk",
+    "verdict": "ok"
+  },
+  {
+    "rule": "d-eth",
+    "lang": "is",
+    "en": "mud",
+    "form": "leðja",
+    "verdict": "false-positive",
+    "note": "not cognate (mud, leðja)"
+  },
+  {
+    "rule": "d-eth",
+    "lang": "is",
+    "en": "board",
+    "form": "borð",
+    "verdict": "ok"
+  },
+  {
+    "rule": "d-t",
+    "lang": "de",
+    "en": "dust",
+    "form": "Staub",
+    "verdict": "false-positive",
+    "note": "the t of Staub is not a d"
+  },
+  {
+    "rule": "d-t",
+    "lang": "de",
+    "en": "to hold",
+    "form": "halten",
+    "verdict": "ok"
+  },
+  {
+    "rule": "dge-ck",
+    "lang": "de",
+    "en": "bridge",
+    "form": "Brücke",
+    "verdict": "ok"
+  },
+  {
+    "rule": "dge-ck",
+    "lang": "de",
+    "en": "bridge (2)",
+    "form": "Brücke",
+    "verdict": "ok"
+  },
+  {
+    "rule": "dge-gg",
+    "lang": "af",
+    "en": "bridge",
+    "form": "brug",
+    "verdict": "ok"
+  },
+  {
+    "rule": "dge-gg",
+    "lang": "nl",
+    "en": "bridge (2)",
+    "form": "brug",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ea-au",
+    "lang": "de",
+    "en": "deaf",
+    "form": "taub",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ea-au",
+    "lang": "is",
+    "en": "wealth",
+    "form": "auður",
+    "verdict": "false-positive",
+    "note": "not cognate"
+  },
+  {
+    "rule": "ea-o",
+    "lang": "de",
+    "en": "bean",
+    "form": "Bohne",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ea-o",
+    "lang": "de",
+    "en": "death (2)",
+    "form": "Tod",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ea-o-umlaut",
+    "lang": "da",
+    "en": "eagle",
+    "form": "Ørn",
+    "verdict": "false-positive",
+    "note": "not cognate (Latin aquila, Ørn)"
+  },
+  {
+    "rule": "ea-o-umlaut",
+    "lang": "nb",
+    "en": "hearing",
+    "form": "hørsel",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ea-oo",
+    "lang": "nl",
+    "en": "deaf and dumb",
+    "form": "doofstom",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ea-oo",
+    "lang": "nl",
+    "en": "head",
+    "form": "hoofd",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ee-ie",
+    "lang": "nl",
+    "en": "coffee",
+    "form": "koffie",
+    "verdict": "false-positive",
+    "note": "loan word, no shift"
+  },
+  {
+    "rule": "ee-ie",
+    "lang": "af",
+    "en": "to lie (tell lie)",
+    "form": "lieg",
+    "verdict": "false-positive",
+    "note": "ie on both sides is no shift"
+  },
+  {
+    "rule": "f-v",
+    "lang": "nl",
+    "en": "frost",
+    "form": "vorst",
+    "verdict": "ok"
+  },
+  {
+    "rule": "f-v",
+    "lang": "nl",
+    "en": "to fight",
+    "form": "vechten",
+    "verdict": "ok"
+  },
+  {
+    "rule": "i-ei",
+    "lang": "de",
+    "en": "wine",
+    "form": "Wein",
+    "verdict": "ok"
+  },
+  {
+    "rule": "i-ei",
+    "lang": "de",
+    "en": "to describe",
+    "form": "beschreiben",
+    "verdict": "ok"
+  },
+  {
+    "rule": "i-i",
+    "lang": "da",
+    "en": "wine",
+    "form": "Vin",
+    "verdict": "ok"
+  },
+  {
+    "rule": "i-i",
+    "lang": "sv",
+    "en": "to describe",
+    "form": "beskriva",
+    "verdict": "ok"
+  },
+  {
+    "rule": "i-i-acute",
+    "lang": "is",
+    "en": "pipe",
+    "form": "pípa",
+    "verdict": "ok"
+  },
+  {
+    "rule": "i-i-acute",
+    "lang": "is",
+    "en": "line",
+    "form": "lína",
+    "verdict": "ok"
+  },
+  {
+    "rule": "i-ij",
+    "lang": "nl",
+    "en": "wine",
+    "form": "wijn",
+    "verdict": "ok"
+  },
+  {
+    "rule": "i-ij",
+    "lang": "nl",
+    "en": "file",
+    "form": "vijl",
+    "verdict": "ok"
+  },
+  {
+    "rule": "i-y",
+    "lang": "af",
+    "en": "wine",
+    "form": "wyn",
+    "verdict": "ok"
+  },
+  {
+    "rule": "i-y",
+    "lang": "af",
+    "en": "to write",
+    "form": "skryf",
+    "verdict": "ok"
+  },
+  {
+    "rule": "j-loss",
+    "lang": "sv",
+    "en": "yearly (adjective)",
+    "form": "årlig",
+    "verdict": "ok"
+  },
+  {
+    "rule": "j-loss",
+    "lang": "sv",
+    "en": "yesterday",
+    "form": "igår",
+    "verdict": "ok"
+  },
+  {
+    "rule": "k-ch",
+    "lang": "de",
+    "en": "cake",
+    "form": "Kuchen",
+    "verdict": "ok"
+  },
+  {
+    "rule": "k-ch",
+    "lang": "de",
+    "en": "to stroke",
+    "form": "streicheln",
+    "verdict": "ok"
+  },
+  {
+    "rule": "k-g",
+    "lang": "da",
+    "en": "back (noun)",
+    "form": "Ryg",
+    "verdict": "false-positive",
+    "note": "not cognate (Ryg is ridge)"
+  },
+  {
+    "rule": "k-g",
+    "lang": "da",
+    "en": "to stroke",
+    "form": "stryge",
+    "verdict": "ok"
+  },
+  {
+    "rule": "nk-kk",
+    "lang": "is",
+    "en": "thankful",
+    "form": "þakklátur",
+    "verdict": "ok"
+  },
+  {
+    "rule": "nk-kk",
+    "lang": "is",
+    "en": "to drink",
+    "form": "drekka",
+    "verdict": "ok"
+  },
+  {
+    "rule": "o-e",
+    "lang": "da",
+    "en": "oak",
+    "form": "Eg",
+    "verdict": "ok"
+  },
+  {
+    "rule": "o-e",
+    "lang": "sv",
+    "en": "to quote",
+    "form": "citera",
+    "verdict": "false-positive",
+    "note": "Latin loan, the e is a suffix"
+  },
+  {
+    "rule": "o-ee",
+    "lang": "af",
+    "en": "soap",
+    "form": "seep",
+    "verdict": "ok"
+  },
+  {
+    "rule": "o-ee",
+    "lang": "af",
+    "en": "to suppose",
+    "form": "aanneem",
+    "verdict": "false-positive",
+    "note": "not cognate"
+  },
+  {
+    "rule": "o-ei",
+    "lang": "de",
+    "en": "soap",
+    "form": "Seife",
+    "verdict": "ok"
+  },
+  {
+    "rule": "o-ei",
+    "lang": "is",
+    "en": "stone",
+    "form": "steinn",
+    "verdict": "ok"
+  },
+  {
+    "rule": "oo-o",
+    "lang": "sv",
+    "en": "root",
+    "form": "rot",
+    "verdict": "ok"
+  },
+  {
+    "rule": "oo-o",
+    "lang": "da",
+    "en": "to cook",
+    "form": "koge",
+    "verdict": "ok"
+  },
+  {
+    "rule": "oo-o-acute",
+    "lang": "is",
+    "en": "school",
+    "form": "skóli",
+    "verdict": "ok"
+  },
+  {
+    "rule": "oo-o-acute",
+    "lang": "is",
+    "en": "book",
+    "form": "bók",
+    "verdict": "ok"
+  },
+  {
+    "rule": "oo-oe",
+    "lang": "af",
+    "en": "hoof",
+    "form": "hoef",
+    "verdict": "ok"
+  },
+  {
+    "rule": "oo-oe",
+    "lang": "nl",
+    "en": "book",
+    "form": "boek",
+    "verdict": "ok"
+  },
+  {
+    "rule": "oo-u",
+    "lang": "de",
+    "en": "school",
+    "form": "Schule",
+    "verdict": "false-positive",
+    "note": "both from Latin schola, no shift"
+  },
+  {
+    "rule": "oo-u",
+    "lang": "de",
+    "en": "book",
+    "form": "Buch",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ou-au",
+    "lang": "de",
+    "en": "sour",
+    "form": "sauer",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ou-au",
+    "lang": "de",
+    "en": "loud (adverb)",
+    "form": "laut",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ou-u",
+    "lang": "nb",
+    "en": "louse",
+    "form": "lus",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ou-u",
+    "lang": "da",
+    "en": "to encourage",
+    "form": "opmuntre",
+    "verdict": "false-positive",
+    "note": "not cognate"
+  },
+  {
+    "rule": "ou-u-acute",
+    "lang": "is",
+    "en": "mouse",
+    "form": "mús",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ou-u-acute",
+    "lang": "is",
+    "en": "house",
+    "form": "hús",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ou-ui",
+    "lang": "af",
+    "en": "outer",
+    "form": "buitenste",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ou-ui",
+    "lang": "nl",
+    "en": "house",
+    "form": "huis",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ow-g",
+    "lang": "da",
+    "en": "to follow",
+    "form": "følge",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ow-g",
+    "lang": "is",
+    "en": "to follow",
+    "form": "fylgja",
+    "verdict": "ok"
+  },
+  {
+    "rule": "p-b",
+    "lang": "da",
+    "en": "apple",
+    "form": "Æble",
+    "verdict": "ok"
+  },
+  {
+    "rule": "p-b",
+    "lang": "da",
+    "en": "copper",
+    "form": "Kobber",
+    "verdict": "ok"
+  },
+  {
+    "rule": "p-f",
+    "lang": "de",
+    "en": "soap",
+    "form": "Seife",
+    "verdict": "ok"
+  },
+  {
+    "rule": "p-f",
+    "lang": "de",
+    "en": "approval",
+    "form": "Beifall",
+    "verdict": "false-positive",
+    "note": "Latin loan, not cognate with Beifall"
+  },
+  {
+    "rule": "p-pf",
+    "lang": "de",
+    "en": "pipe",
+    "form": "Pfeife",
+    "verdict": "ok"
+  },
+  {
+    "rule": "p-pf",
+    "lang": "de",
+    "en": "copper",
+    "form": "Kupfer",
+    "verdict": "ok"
+  },
+  {
+    "rule": "s-z",
+    "lang": "nl",
+    "en": "silk",
+    "form": "zijde",
+    "verdict": "ok"
+  },
+  {
+    "rule": "s-z",
+    "lang": "nl",
+    "en": "to send",
+    "form": "zenden",
+    "verdict": "ok"
+  },
+  {
+    "rule": "sh-sch",
+    "lang": "de",
+    "en": "shadow",
+    "form": "Schatten",
+    "verdict": "ok"
+  },
+  {
+    "rule": "sh-sch",
+    "lang": "de",
+    "en": "to shoot",
+    "form": "schießen",
+    "verdict": "ok"
+  },
+  {
+    "rule": "sh-sk",
+    "lang": "nb",
+    "en": "fresh water",
+    "form": "ferskvann",
+    "verdict": "ok"
+  },
+  {
+    "rule": "sh-sk",
+    "lang": "da",
+    "en": "ship",
+    "form": "Skib",
+    "verdict": "ok"
+  },
+  {
+    "rule": "t-d",
+    "lang": "da",
+    "en": "fat",
+    "form": "Fedt",
+    "verdict": "ok"
+  },
+  {
+    "rule": "t-d",
+    "lang": "da",
+    "en": "to sit",
+    "form": "sidde",
+    "verdict": "ok"
+  },
+  {
+    "rule": "t-ss",
+    "lang": "de",
+    "en": "salt water",
+    "form": "Salzwasser",
+    "verdict": "ok"
+  },
+  {
+    "rule": "t-ss",
+    "lang": "de",
+    "en": "to suit",
+    "form": "passen",
+    "verdict": "false-positive",
+    "note": "not cognate"
+  },
+  {
+    "rule": "t-tz",
+    "lang": "de",
+    "en": "scratch",
+    "form": "Ritze",
+    "verdict": "false-positive",
+    "note": "not cognate"
+  },
+  {
+    "rule": "t-tz",
+    "lang": "de",
+    "en": "to sit",
+    "form": "sitzen",
+    "verdict": "ok"
+  },
+  {
+    "rule": "t-z",
+    "lang": "de",
+    "en": "toothbrush",
+    "form": "Zahnbürste",
+    "verdict": "ok"
+  },
+  {
+    "rule": "t-z",
+    "lang": "de",
+    "en": "tin",
+    "form": "Zinn",
+    "verdict": "ok"
+  },
+  {
+    "rule": "th-d",
+    "lang": "de",
+    "en": "thunder",
+    "form": "Donner",
+    "verdict": "ok"
+  },
+  {
+    "rule": "th-d",
+    "lang": "sv",
+    "en": "breath",
+    "form": "ande",
+    "verdict": "false-positive",
+    "note": "not cognate"
+  },
+  {
+    "rule": "th-eth",
+    "lang": "is",
+    "en": "north",
+    "form": "norður",
+    "verdict": "ok"
+  },
+  {
+    "rule": "th-eth",
+    "lang": "is",
+    "en": "wealth",
+    "form": "auður",
+    "verdict": "false-positive",
+    "note": "not cognate"
+  },
+  {
+    "rule": "th-t",
+    "lang": "da",
+    "en": "thirsty",
+    "form": "tørstig",
+    "verdict": "ok"
+  },
+  {
+    "rule": "th-t",
+    "lang": "sv",
+    "en": "thirst",
+    "form": "törst",
+    "verdict": "ok"
+  },
+  {
+    "rule": "th-thorn",
+    "lang": "is",
+    "en": "thirsty",
+    "form": "þyrstur",
+    "verdict": "ok"
+  },
+  {
+    "rule": "th-thorn",
+    "lang": "is",
+    "en": "to thank",
+    "form": "þakka",
+    "verdict": "ok"
+  },
+  {
+    "rule": "umlaut-e-ae",
+    "lang": "de",
+    "en": "length",
+    "form": "Länge",
+    "verdict": "ok"
+  },
+  {
+    "rule": "umlaut-e-ae",
+    "lang": "de",
+    "en": "to sew",
+    "form": "nähen",
+    "verdict": "false-positive",
+    "note": "not cognate"
+  },
+  {
+    "rule": "v-b",
+    "lang": "de",
+    "en": "evening meal",
+    "form": "Abendessen",
+    "verdict": "ok"
+  },
+  {
+    "rule": "v-b",
+    "lang": "de",
+    "en": "to live (be alive)",
+    "form": "leben",
+    "verdict": "ok"
+  },
+  {
+    "rule": "w-loss",
+    "lang": "nb",
+    "en": "worm",
+    "form": "orm",
+    "verdict": "ok"
+  },
+  {
+    "rule": "w-loss",
+    "lang": "da",
+    "en": "word",
+    "form": "Ord",
+    "verdict": "ok"
+  },
+  {
+    "rule": "wh-hv",
+    "lang": "da",
+    "en": "whale",
+    "form": "Hval",
+    "verdict": "ok"
+  },
+  {
+    "rule": "wh-hv",
+    "lang": "is",
+    "en": "wheat",
+    "form": "hveiti",
+    "verdict": "ok"
+  },
+  {
+    "rule": "y-g",
+    "lang": "nb",
+    "en": "yellow",
+    "form": "gul",
+    "verdict": "ok"
+  },
+  {
+    "rule": "y-g",
+    "lang": "af",
+    "en": "to yawn",
+    "form": "gaap",
+    "verdict": "ok"
+  },
+  {
+    "rule": "t-z",
+    "lang": "de",
+    "en": "to show",
+    "form": "zeigen",
+    "verdict": "fixed",
+    "note": "the \"to\" of the infinitive was read as the t"
+  },
+  {
+    "rule": "t-z",
+    "lang": "de",
+    "en": "to count",
+    "form": "zählen",
+    "verdict": "fixed",
+    "note": "the \"to\" of the infinitive was read as the t"
+  },
+  {
+    "rule": "o-e",
+    "lang": "da",
+    "en": "to hope",
+    "form": "håbe",
+    "verdict": "fixed",
+    "note": "the final e is a suffix"
+  },
+  {
+    "rule": "o-e",
+    "lang": "da",
+    "en": "to come",
+    "form": "komme",
+    "verdict": "fixed",
+    "note": "the final e is a suffix"
+  },
+  {
+    "rule": "t-ss",
+    "lang": "de",
+    "en": "it is five o'clock",
+    "form": "es ist fünf Uhr",
+    "verdict": "fixed",
+    "note": "a phrase, aligned letter by letter"
+  },
+  {
+    "rule": "d-t",
+    "lang": "de",
+    "en": "United States",
+    "form": "Vereinigten Staaten",
+    "verdict": "fixed",
+    "note": "a phrase, aligned letter by letter"
+  },
+  {
+    "rule": "sh-sch",
+    "lang": "nl",
+    "en": "fish",
+    "form": "visch",
+    "verdict": "fixed",
+    "note": "old spelling, modern Dutch is vis"
+  },
+  {
+    "rule": "sh-sch",
+    "lang": "nl",
+    "en": "fresh",
+    "form": "versch",
+    "verdict": "fixed",
+    "note": "old spelling, modern Dutch is vers"
+  },
+  {
+    "rule": "sh-sch",
+    "lang": "nl",
+    "en": "flesh",
+    "form": "vleesch",
+    "verdict": "fixed",
+    "note": "old spelling, modern Dutch is vlees"
+  },
+  {
+    "rule": "sh-sch",
+    "lang": "nl",
+    "en": "ash (2)",
+    "form": "asch",
+    "verdict": "fixed",
+    "note": "old spelling, modern Dutch is as"
+  },
+  {
+    "rule": "sh-sch",
+    "lang": "nl",
+    "en": "wish",
+    "form": "wensch",
+    "verdict": "fixed",
+    "note": "old spelling, modern Dutch is wens"
+  },
+  {
+    "rule": "ch-k",
+    "lang": "nb",
+    "en": "school",
+    "form": "skole",
+    "verdict": "fixed",
+    "note": "Greek ch, not the Germanic one"
+  },
+  {
+    "rule": "ch-k",
+    "lang": "is",
+    "en": "school",
+    "form": "skóli",
+    "verdict": "fixed",
+    "note": "Greek ch, not the Germanic one"
+  },
+  {
+    "rule": "ch-k",
+    "lang": "is",
+    "en": "Christian name",
+    "form": "skírnarnafn",
+    "verdict": "fixed",
+    "note": "Greek ch, not the Germanic one"
+  }
+]

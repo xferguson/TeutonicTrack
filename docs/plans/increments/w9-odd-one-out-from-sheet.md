@@ -1,6 +1,6 @@
 # W9 Odd-one-out sets from the sheet
 
-Status: planned
+Status: done (PR #71)
 
 Depends on: W1, W4
 

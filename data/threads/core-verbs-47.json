@@ -12,6 +12,11 @@
       "af": "staak",
       "nb": "streike",
       "is": "fara í verkfall"
+    },
+    "rules": {
+      "de": [
+        "i-ei"
+      ]
     }
   },
   {
@@ -27,11 +32,6 @@
       "af": "teken",
       "nb": "tegne",
       "is": "teikna"
-    },
-    "rules": {
-      "de": [
-        "t-z"
-      ]
     }
   },
   {
@@ -49,12 +49,14 @@
       "is": "hóta"
     },
     "rules": {
-      "nl": [
+      "da": [
+        "th-t"
+      ],
+      "af": [
         "th-d"
       ],
-      "de": [
-        "th-d",
-        "ea-o"
+      "nb": [
+        "th-t"
       ]
     }
   },
@@ -71,6 +73,14 @@
       "af": "voltooi",
       "nb": "fullføre",
       "is": "klára"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
     }
   },
   {
@@ -89,7 +99,10 @@
     },
     "rules": {
       "da": [
-        "o-e"
+        "k-g"
+      ],
+      "de": [
+        "k-ch"
       ]
     }
   },
@@ -106,6 +119,26 @@
       "af": "bad",
       "nb": "bade",
       "is": "baða sig"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ]
     }
   },
   {
@@ -121,11 +154,6 @@
       "af": "agterlaat",
       "nb": "etterlate",
       "is": "skilja eftir"
-    },
-    "rules": {
-      "de": [
-        "t-z"
-      ]
     }
   },
   {
