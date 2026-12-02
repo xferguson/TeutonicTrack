@@ -4,6 +4,7 @@ import '../fray.css';
 import { events } from '../../app/events';
 import type { Thread } from '../../contracts/content';
 import type { Speaker } from '../../contracts/speaker';
+import { GenderLegend, useGenderTile } from '../../lang/genderView';
 import { language } from '../../lang/languages';
 import { soundOn } from '../../settings/store';
 import { beginDrag, finishDrag, moveDrag, type DragState, type DropTarget } from '../drag';
@@ -30,6 +31,7 @@ export function FrayBoard({ thread, plan, speaker, onNext }: Props) {
   const swallowClick = useRef(false);
   const done = isFrayComplete(state);
   const lang = language(plan.lang);
+  const gender = useGenderTile(thread, plan.lang, 'fray');
 
   function updateDrag(next: DragState | null) {
     dragRef.current = next;
@@ -96,8 +98,10 @@ export function FrayBoard({ thread, plan, speaker, onNext }: Props) {
       <div class="fray" ref={rootRef} data-word={plan.word} data-lang={plan.lang} style={{ '--lang': `var(--lang-${plan.lang}, var(--accent))` }}>
         <p class="fray-clue">
           <span class="code">{plan.lang.toUpperCase()}</span> {thread.forms.en}
+          {gender.mark}
         </p>
-        <div class="fray-word" role="group" aria-label={`${lang.name} word to rebuild`}>
+        <GenderLegend langs={gender.mark ? [plan.lang] : []} />
+        <div class={`fray-word${gender.attrs.class ? ` ${gender.attrs.class}` : ''}`} style={gender.attrs.style} aria-describedby={gender.attrs['aria-describedby']} role="group" aria-label={`${lang.name} word to rebuild`}>
           {state.chars.map((c, i) => {
             if (!plan.gaps.includes(i)) return <span class="fray-char">{c}</span>;
             const n = plan.gaps.indexOf(i) + 1;

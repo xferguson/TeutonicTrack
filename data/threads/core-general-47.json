@@ -12,6 +12,14 @@
       "af": "luiheid",
       "nb": "latskap",
       "is": "leti"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "beleefdheid",
       "nb": "høflighet",
       "is": "kurteisi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "spysvertering",
       "nb": "fordøyelse",
       "is": "melting"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -57,6 +81,14 @@
       "af": "ongedierte",
       "nb": "utøy",
       "is": "meindýr"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -77,6 +109,14 @@
       "de": [
         "d-t"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -97,6 +137,14 @@
       "de": [
         "d-t"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -112,6 +160,14 @@
       "af": "vyandskap",
       "nb": "fiendskap",
       "is": "fjandskapur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -127,6 +183,14 @@
       "af": "toespeling",
       "nb": "antydning",
       "is": "vísun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   }
 ]

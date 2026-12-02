@@ -12,6 +12,14 @@
       "af": "ontwikkeling",
       "nb": "utvikling",
       "is": "þróun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "ouderdom",
       "nb": "alder",
       "is": "aldur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "antwoord",
       "nb": "svar",
       "is": "svar"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -67,6 +91,14 @@
         "f-v",
         "ee-ie"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -90,6 +122,14 @@
       "de": [
         "p-f"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -105,6 +145,14 @@
       "af": "plan",
       "nb": "plan",
       "is": "áætlun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -120,6 +168,14 @@
       "af": "ruimte",
       "nb": "rom",
       "is": "rými"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -135,6 +191,14 @@
       "af": "geloof",
       "nb": "tro",
       "is": "trú"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -150,6 +214,14 @@
       "af": "punt",
       "nb": "punkt",
       "is": "punktur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
     }
   }
 ]

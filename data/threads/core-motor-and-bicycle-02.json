@@ -12,6 +12,14 @@
       "af": "rat",
       "nb": "gir",
       "is": "gír"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "laer",
       "nb": "lager",
       "is": "legur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -50,6 +66,14 @@
       "af": [
         "ee-ie"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -88,6 +112,14 @@
       "is": [
         "ch-k"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -103,6 +135,14 @@
       "af": "draai",
       "nb": "sving",
       "is": "beygja"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -118,6 +158,14 @@
       "af": "petrol",
       "nb": "bensin",
       "is": "bensín"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -133,6 +181,14 @@
       "af": "tenk",
       "nb": "tank",
       "is": "tankur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -148,6 +204,14 @@
       "af": "as",
       "nb": "aksel",
       "is": "öxull"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

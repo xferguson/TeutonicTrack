@@ -20,6 +20,14 @@
       "af": [
         "f-v"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -35,6 +43,14 @@
       "af": "ster",
       "nb": "stjerne",
       "is": "stjarna"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -50,6 +66,14 @@
       "af": "rivier",
       "nb": "elv",
       "is": "á"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -65,6 +89,14 @@
       "af": "wind",
       "nb": "vind",
       "is": "vindur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -80,6 +112,14 @@
       "af": "strand",
       "nb": "strand",
       "is": "strönd"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -95,6 +135,14 @@
       "af": "berg",
       "nb": "fjell",
       "is": "fjall"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -110,6 +158,14 @@
       "af": "lug",
       "nb": "himmel",
       "is": "himinn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -125,6 +181,14 @@
       "af": "uitsig",
       "nb": "utsikt",
       "is": "útsýni"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -160,6 +224,14 @@
       "is": [
         "ay-ag"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
     }
   }
 ]

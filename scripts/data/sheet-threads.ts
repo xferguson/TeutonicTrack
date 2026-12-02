@@ -7,7 +7,8 @@
  */
 import { mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
-import type { Thread } from '../../src/contracts/content';
+import type { LangCode, Thread } from '../../src/contracts/content';
+import { GENDER_LANGS } from '../../src/lang/genderColours.ts';
 import { SHEET_FILE, tagThreads } from './build.mjs';
 import type { Branch, Tier } from './prioritize.ts';
 import type { Pos, Word } from './wordlist.ts';
@@ -100,7 +101,21 @@ function sampleIds(words: Word[], sample: Thread[]): Map<number, string> {
 }
 
 /**
- * Every sheet word as a tagged `Thread`, keyed by the word's id. Gender and notes are not carried over.
+ * The gender of each form that has one to show: the sheet's gender, or `pl` for a plural-only form.
+ * Languages without grammatical gender (English, Afrikaans) are left out. Undefined when no form has one.
+ */
+function genderOf(word: Word): Thread['gender'] {
+  const out: NonNullable<Thread['gender']> = {};
+  for (const [lang, form] of Object.entries(word.forms) as [LangCode, Word['forms'][LangCode]][]) {
+    if (GENDER_LANGS[lang] === undefined) continue;
+    const gender = form.plural ? 'pl' : form.gender;
+    if (gender !== undefined) out[lang] = gender;
+  }
+  return Object.keys(out).length > 0 ? out : undefined;
+}
+
+/**
+ * Every sheet word as a tagged `Thread`, keyed by the word's id. Notes are not carried over.
  * Throws if two threads would get the same id.
  * @param sample the sample threads; a sheet word that means the same keeps the sample's id so learners' cards survive
  */
@@ -123,7 +138,10 @@ export function wordsToThreads(words: Word[], sample: Thread[]): Map<string, Thr
     forms: Object.fromEntries(Object.entries(w.forms).map(([lang, f]) => [lang, f.text])) as Thread['forms'],
   }));
   // tag on the bare English word, then show the clue (which may carry a sense) as `forms.en`
-  const tagged = tagThreads(plain).map((t, i) => ({ ...t, forms: { ...t.forms, en: clues[i]!.clue } }));
+  const tagged = tagThreads(plain).map((t, i) => {
+    const gender = genderOf(words[i]!);
+    return { ...t, forms: { ...t.forms, en: clues[i]!.clue }, ...(gender ? { gender } : {}) };
+  });
   return new Map(words.map((w, i) => [w.id, tagged[i]!]));
 }
 

@@ -20,6 +20,14 @@
       "af": [
         "f-v"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -35,6 +43,14 @@
       "af": "handdoek",
       "nb": "håndkle",
       "is": "handklæði"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -50,6 +66,14 @@
       "af": "laai",
       "nb": "skuff",
       "is": "skúffa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -85,6 +109,14 @@
       "is": [
         "sh-sk"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -100,6 +132,14 @@
       "af": "mandjie",
       "nb": "kurv",
       "is": "karfa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -115,6 +155,14 @@
       "af": "wekker",
       "nb": "vekkerklokke",
       "is": "vekjaraklukka"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -130,6 +178,14 @@
       "af": "emmer",
       "nb": "bøtte",
       "is": "fata"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -150,6 +206,14 @@
       "da": [
         "t-d"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -165,6 +229,14 @@
       "af": "gordyn",
       "nb": "gardin",
       "is": "gluggatjald"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   }
 ]

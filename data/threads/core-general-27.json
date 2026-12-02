@@ -12,6 +12,14 @@
       "af": "gedrag",
       "nb": "oppførsel",
       "is": "hegðun"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -32,6 +40,14 @@
       "nl": [
         "s-z"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -47,6 +63,14 @@
       "af": "geluid",
       "nb": "lyd",
       "is": "hljóð"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -62,6 +86,14 @@
       "af": "tentoonstelling",
       "nb": "utstilling",
       "is": "sýning"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -77,6 +109,14 @@
       "af": "belofte",
       "nb": "løfte",
       "is": "loforð"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -109,6 +149,14 @@
       "is": [
         "ch-k"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -124,6 +172,14 @@
       "af": "monster",
       "nb": "prøve",
       "is": "sýnishorn"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -153,6 +209,14 @@
       "is": [
         "th-eth"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   }
 ]

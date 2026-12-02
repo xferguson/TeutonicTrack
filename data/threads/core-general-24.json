@@ -17,6 +17,14 @@
       "de": [
         "p-f"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -32,6 +40,14 @@
       "af": "geheim",
       "nb": "hemmelighet",
       "is": "leyndarmál"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -47,6 +63,14 @@
       "af": "geskenk",
       "nb": "gave",
       "is": "gjöf"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -62,6 +86,14 @@
       "af": "toeval",
       "nb": "tilfeldighet",
       "is": "tilviljun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -77,6 +109,14 @@
       "af": "toespraak",
       "nb": "tale",
       "is": "ræða"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -92,6 +132,14 @@
       "af": "vertaling",
       "nb": "oversettelse",
       "is": "þýðing"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -107,6 +155,14 @@
       "af": "leuen",
       "nb": "løgn",
       "is": "lygi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -122,6 +178,14 @@
       "af": "misdaad",
       "nb": "forbrytelse",
       "is": "glæpur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

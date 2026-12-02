@@ -12,6 +12,14 @@
       "af": "vertroue",
       "nb": "tillit",
       "is": "traust"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "pers",
       "nb": "presse",
       "is": "fjölmiðlar"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "pl"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "belasting",
       "nb": "skatt",
       "is": "skattur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -57,6 +81,14 @@
       "af": "moed",
       "nb": "mot",
       "is": "hugrekki"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -80,6 +112,14 @@
       "de": [
         "t-ss"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -95,6 +135,14 @@
       "af": "siekte",
       "nb": "sykdom",
       "is": "sjúkdómur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -110,6 +158,14 @@
       "af": "gewig",
       "nb": "vekt",
       "is": "þyngd"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -125,6 +181,14 @@
       "af": "afstand",
       "nb": "avstand",
       "is": "fjarlægð"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   }
 ]

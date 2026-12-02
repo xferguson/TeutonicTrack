@@ -20,6 +20,14 @@
       "af": [
         "f-v"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -35,6 +43,14 @@
       "af": "doel",
       "nb": "formål",
       "is": "tilgangur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -50,6 +66,14 @@
       "af": "maat",
       "nb": "mål",
       "is": "mál"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -65,6 +89,14 @@
       "af": "lied",
       "nb": "sang",
       "is": "söngur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -80,6 +112,14 @@
       "af": "kleur",
       "nb": "farge",
       "is": "litur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -95,6 +135,14 @@
       "af": "hoogte",
       "nb": "høyde",
       "is": "hæð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -110,6 +158,14 @@
       "af": "feit",
       "nb": "faktum",
       "is": "staðreynd"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -125,6 +181,14 @@
       "af": "ondersoek",
       "nb": "undersøkelse",
       "is": "rannsókn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   }
 ]

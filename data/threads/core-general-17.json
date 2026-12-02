@@ -18,6 +18,14 @@
         "f-v",
         "oo-oe"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -41,6 +49,14 @@
       "de": [
         "p-f"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -56,6 +72,14 @@
       "af": "verhouding",
       "nb": "forhold",
       "is": "samband"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -71,6 +95,14 @@
       "af": "skuld",
       "nb": "gjeld",
       "is": "skuld"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -86,6 +118,14 @@
       "af": "toestand",
       "nb": "tilstand",
       "is": "ástand"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -101,6 +141,14 @@
       "af": "wetenskap",
       "nb": "vitenskap",
       "is": "vísindi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "pl"
     }
   },
   {
@@ -116,6 +164,14 @@
       "af": "groei",
       "nb": "vekst",
       "is": "vöxtur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -131,6 +187,14 @@
       "af": "twyfel",
       "nb": "tvil",
       "is": "efi"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

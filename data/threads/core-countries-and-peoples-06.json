@@ -12,6 +12,13 @@
       "af": "Portugees",
       "nb": "portugiser",
       "is": "Portúgali"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -27,6 +34,13 @@
       "af": "Spanjaard",
       "nb": "spanjol",
       "is": "Spánverji"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -42,6 +56,13 @@
       "af": "Belg",
       "nb": "belgier",
       "is": "Belgi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -57,6 +78,13 @@
       "af": "Skot",
       "nb": "skotte",
       "is": "Skoti"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -72,6 +100,13 @@
       "af": "Nederlander",
       "nb": "nederlender",
       "is": "Hollendingur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -87,6 +122,13 @@
       "af": "Japannees",
       "nb": "japaner",
       "is": "Japani"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -107,6 +149,13 @@
       "nl": [
         "sh-sch"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -133,6 +182,13 @@
       "nl": [
         "i-ij"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -148,6 +204,13 @@
       "af": "Ier",
       "nb": "irlender",
       "is": "Íri"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

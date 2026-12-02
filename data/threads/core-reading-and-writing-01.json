@@ -37,6 +37,14 @@
       "is": [
         "oo-o-acute"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -52,6 +60,14 @@
       "af": "bladsy",
       "nb": "side",
       "is": "blaðsíða"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -67,6 +83,14 @@
       "af": "brief",
       "nb": "brev",
       "is": "bréf"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -82,6 +106,14 @@
       "af": "datum",
       "nb": "dato",
       "is": "dagsetning"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -97,6 +129,14 @@
       "af": "papier",
       "nb": "papir",
       "is": "pappír"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -112,6 +152,14 @@
       "af": "koerant",
       "nb": "avis",
       "is": "dagblað"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -127,6 +175,14 @@
       "af": "adres",
       "nb": "adresse",
       "is": "heimilisfang"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -142,6 +198,14 @@
       "af": "roman",
       "nb": "roman",
       "is": "skáldsaga"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -157,6 +221,14 @@
       "af": "uitgawe",
       "nb": "utgave",
       "is": "útgáfa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -172,6 +244,14 @@
       "af": "eksemplaar",
       "nb": "eksemplar",
       "is": "eintak"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   }
 ]

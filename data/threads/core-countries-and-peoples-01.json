@@ -12,6 +12,13 @@
       "af": "Duitsland",
       "nb": "Tyskland",
       "is": "Þýskaland"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -27,6 +34,13 @@
       "af": "Europa",
       "nb": "Europa",
       "is": "Evrópa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -56,6 +70,13 @@
       "is": [
         "ch-k"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -71,6 +92,13 @@
       "af": "Rusland",
       "nb": "Russland",
       "is": "Rússland"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -86,6 +114,13 @@
       "af": "Frankryk",
       "nb": "Frankrike",
       "is": "Frakkland"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -101,6 +136,13 @@
       "af": "Swede",
       "nb": "Sverige",
       "is": "Svíþjóð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -116,6 +158,13 @@
       "af": "Amerika",
       "nb": "Amerika",
       "is": "Ameríka"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -131,6 +180,13 @@
       "af": "Engeland",
       "nb": "England",
       "is": "England"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -146,6 +202,13 @@
       "af": "Afrika",
       "nb": "Afrika",
       "is": "Afríka"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "f"
     }
   }
 ]

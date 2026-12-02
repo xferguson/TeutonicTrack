@@ -12,6 +12,14 @@
       "af": "vorm",
       "nb": "form",
       "is": "lögun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "getal",
       "nb": "tall",
       "is": "tala"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "politiek",
       "nb": "politikk",
       "is": "stjórnmál"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "pl"
     }
   },
   {
@@ -57,6 +81,14 @@
       "af": "top",
       "nb": "topp",
       "is": "toppur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -72,6 +104,14 @@
       "af": "orde",
       "nb": "orden",
       "is": "regla"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -87,6 +127,14 @@
       "af": "plek",
       "nb": "sted",
       "is": "staður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -102,6 +150,14 @@
       "af": "vlak",
       "nb": "nivå",
       "is": "stig"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -117,6 +173,14 @@
       "af": "toekoms",
       "nb": "framtid",
       "is": "framtíð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -132,6 +196,14 @@
       "af": "taal",
       "nb": "språk",
       "is": "tungumál"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
     }
   }
 ]
