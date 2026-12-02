@@ -1,0 +1,204 @@
+[
+  {
+    "id": "tooth",
+    "tier": "core",
+    "gloss": "tooth",
+    "forms": {
+      "en": "tooth",
+      "sv": "tand",
+      "da": "Tand",
+      "nl": "tand",
+      "de": "Zahn",
+      "af": "tand",
+      "nb": "tann",
+      "is": "tönn"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "t-z"
+      ],
+      "af": [
+        "th-d"
+      ]
+    }
+  },
+  {
+    "id": "flesh",
+    "tier": "core",
+    "gloss": "flesh",
+    "forms": {
+      "en": "flesh",
+      "sv": "kött",
+      "da": "Kød",
+      "nl": "vleesch",
+      "de": "Fleisch",
+      "af": "vleis",
+      "nb": "kjøtt",
+      "is": "hold"
+    },
+    "rules": {
+      "nl": [
+        "sh-sch",
+        "f-v"
+      ],
+      "de": [
+        "sh-sch"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "thumb",
+    "tier": "core",
+    "gloss": "thumb",
+    "forms": {
+      "en": "thumb",
+      "sv": "tumme",
+      "da": "Tommelfinger",
+      "nl": "duim",
+      "de": "Daumen",
+      "af": "duim",
+      "nb": "tommel",
+      "is": "þumalfingur"
+    },
+    "rules": {
+      "sv": [
+        "th-t"
+      ],
+      "da": [
+        "th-t"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-t"
+      ],
+      "is": [
+        "th-thorn"
+      ]
+    }
+  },
+  {
+    "id": "forehead",
+    "tier": "core",
+    "gloss": "forehead",
+    "forms": {
+      "en": "forehead",
+      "sv": "panna",
+      "da": "Pande",
+      "nl": "voorhoofd",
+      "de": "Stirn",
+      "af": "voorhoof",
+      "nb": "panne",
+      "is": "enni"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "cheek",
+    "tier": "core",
+    "gloss": "cheek",
+    "forms": {
+      "en": "cheek",
+      "sv": "kind",
+      "da": "Kind",
+      "nl": "wang",
+      "de": "Wange",
+      "af": "wang",
+      "nb": "kinn",
+      "is": "kinn"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "da": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    }
+  },
+  {
+    "id": "throat",
+    "tier": "core",
+    "gloss": "throat",
+    "forms": {
+      "en": "throat",
+      "sv": "strupe",
+      "da": "Strube",
+      "nl": "keel",
+      "de": "Kehle",
+      "af": "keel",
+      "nb": "strupe",
+      "is": "kverk"
+    },
+    "rules": {
+      "nl": [
+        "o-ee"
+      ],
+      "af": [
+        "o-ee"
+      ]
+    }
+  },
+  {
+    "id": "muscle",
+    "tier": "core",
+    "gloss": "muscle",
+    "forms": {
+      "en": "muscle",
+      "sv": "muskel",
+      "da": "Muskel",
+      "nl": "spier",
+      "de": "Muskel",
+      "af": "spier",
+      "nb": "muskel",
+      "is": "vöðvi"
+    }
+  },
+  {
+    "id": "lung",
+    "tier": "core",
+    "gloss": "lung",
+    "forms": {
+      "en": "lung",
+      "sv": "lunga",
+      "da": "Lunge",
+      "nl": "long",
+      "de": "Lunge",
+      "af": "long",
+      "nb": "lunge",
+      "is": "lunga"
+    }
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "painful",
+    "tier": "core",
+    "gloss": "painful",
+    "forms": {
+      "en": "painful",
+      "sv": "smärtful",
+      "da": "smertelig",
+      "nl": "pijnlijk",
+      "de": "schmerzhaft",
+      "af": "pynlik",
+      "nb": "smertefull",
+      "is": "sársaukafullur"
+    }
+  },
+  {
+    "id": "mutual",
+    "tier": "core",
+    "gloss": "mutual",
+    "forms": {
+      "en": "mutual",
+      "sv": "ömsesidig",
+      "da": "gensidig",
+      "nl": "wederzijdsch",
+      "de": "gegenseitig",
+      "af": "wedersyds",
+      "nb": "gjensidig",
+      "is": "gagnkvæmur"
+    }
+  },
+  {
+    "id": "valuable",
+    "tier": "core",
+    "gloss": "valuable",
+    "forms": {
+      "en": "valuable",
+      "sv": "värdefull",
+      "da": "værdifuld",
+      "nl": "kostbaar",
+      "de": "wertvoll",
+      "af": "waardevol",
+      "nb": "verdifull",
+      "is": "verðmætur"
+    }
+  },
+  {
+    "id": "liquid-adj",
+    "tier": "core",
+    "gloss": "liquid (adjective)",
+    "forms": {
+      "en": "liquid (adjective)",
+      "sv": "flytande",
+      "da": "flydende",
+      "nl": "vloeibaar",
+      "de": "flüssig",
+      "af": "vloeibaar",
+      "nb": "flytende",
+      "is": "fljótandi"
+    }
+  },
+  {
+    "id": "daily",
+    "tier": "core",
+    "gloss": "daily",
+    "forms": {
+      "en": "daily",
+      "sv": "daglig",
+      "da": "daglig",
+      "nl": "dagelijksch",
+      "de": "täglich",
+      "af": "daagliks",
+      "nb": "daglig",
+      "is": "daglegur"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "da": [
+        "ay-ag"
+      ],
+      "nl": [
+        "ay-ag"
+      ],
+      "de": [
+        "d-t",
+        "ay-ag"
+      ],
+      "af": [
+        "ay-ag"
+      ],
+      "nb": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
+    }
+  },
+  {
+    "id": "necessary",
+    "tier": "core",
+    "gloss": "necessary",
+    "forms": {
+      "en": "necessary",
+      "sv": "nödvändig",
+      "da": "nødvendig",
+      "nl": "noodig",
+      "de": "nötig",
+      "af": "nodig",
+      "nb": "nødvendig",
+      "is": "nauðsynlegur"
+    }
+  },
+  {
+    "id": "dirty",
+    "tier": "core",
+    "gloss": "dirty",
+    "forms": {
+      "en": "dirty",
+      "sv": "smutsig",
+      "da": "snavset",
+      "nl": "vuil",
+      "de": "schmutzig",
+      "af": "vuil",
+      "nb": "skitten",
+      "is": "óhreinn"
+    }
+  },
+  {
+    "id": "principal",
+    "tier": "core",
+    "gloss": "principal",
+    "forms": {
+      "en": "principal",
+      "sv": "huvudsaklig",
+      "da": "hovedsagelig",
+      "nl": "hoofdzakelijk",
+      "de": "wichtigst",
+      "af": "vernaamste",
+      "nb": "viktigst",
+      "is": "helstur"
+    }
+  }
+]

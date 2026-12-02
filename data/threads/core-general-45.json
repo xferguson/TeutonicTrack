@@ -1,0 +1,133 @@
+[
+  {
+    "id": "reward",
+    "tier": "core",
+    "gloss": "reward",
+    "forms": {
+      "en": "reward",
+      "sv": "belöna",
+      "da": "Belønne",
+      "nl": "belooning",
+      "de": "Belohnung",
+      "af": "beloning",
+      "nb": "belønning",
+      "is": "verðlaun"
+    }
+  },
+  {
+    "id": "cube",
+    "tier": "core",
+    "gloss": "cube",
+    "forms": {
+      "en": "cube",
+      "sv": "tärning",
+      "da": "Terning",
+      "nl": "kubus",
+      "de": "Würfel",
+      "af": "kubus",
+      "nb": "kube",
+      "is": "teningur"
+    }
+  },
+  {
+    "id": "envy",
+    "tier": "core",
+    "gloss": "envy",
+    "forms": {
+      "en": "envy",
+      "sv": "avund",
+      "da": "Misundelse",
+      "nl": "nijd",
+      "de": "Neid",
+      "af": "afguns",
+      "nb": "misunnelse",
+      "is": "öfund"
+    }
+  },
+  {
+    "id": "contempt",
+    "tier": "core",
+    "gloss": "contempt",
+    "forms": {
+      "en": "contempt",
+      "sv": "förakt",
+      "da": "Foragt",
+      "nl": "verachting",
+      "de": "Verachtung",
+      "af": "minagting",
+      "nb": "forakt",
+      "is": "fyrirlitning"
+    }
+  },
+  {
+    "id": "disgust",
+    "tier": "core",
+    "gloss": "disgust",
+    "forms": {
+      "en": "disgust",
+      "sv": "äckel",
+      "da": "Væmmelse",
+      "nl": "walging",
+      "de": "Ekel",
+      "af": "afkeer",
+      "nb": "avsky",
+      "is": "viðbjóður"
+    }
+  },
+  {
+    "id": "prejudice",
+    "tier": "core",
+    "gloss": "prejudice",
+    "forms": {
+      "en": "prejudice",
+      "sv": "fördom",
+      "da": "Fordom",
+      "nl": "vooroordeel",
+      "de": "Vorurteil",
+      "af": "vooroordeel",
+      "nb": "fordom",
+      "is": "fordómur"
+    },
+    "rules": {
+      "de": [
+        "d-t",
+        "i-ei"
+      ]
+    }
+  },
+  {
+    "id": "zeal",
+    "tier": "core",
+    "gloss": "zeal",
+    "forms": {
+      "en": "zeal",
+      "sv": "iver",
+      "da": "Iver",
+      "nl": "ijver",
+      "de": "Eifer",
+      "af": "ywer",
+      "nb": "iver",
+      "is": "ákafi"
+    }
+  },
+  {
+    "id": "vanity",
+    "tier": "core",
+    "gloss": "vanity",
+    "forms": {
+      "en": "vanity",
+      "sv": "fåfänga",
+      "da": "Tomhed",
+      "nl": "ijdelheid",
+      "de": "Eitelkeit",
+      "af": "ydelheid",
+      "nb": "forfengelighet",
+      "is": "hégómi"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ]
+    }
+  }
+]

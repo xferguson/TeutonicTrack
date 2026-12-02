@@ -1,0 +1,3 @@
+# Large downloaded source extracts (kaikki.org, FrequencyWords) stay out of git.
+*
+!.gitignore

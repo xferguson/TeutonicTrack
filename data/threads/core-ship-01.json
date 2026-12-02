@@ -1,0 +1,253 @@
+[
+  {
+    "id": "ship",
+    "tier": "core",
+    "gloss": "ship",
+    "forms": {
+      "en": "ship",
+      "sv": "skepp",
+      "da": "Skib",
+      "nl": "schip",
+      "de": "Schiff",
+      "af": "skip",
+      "nb": "skip",
+      "is": "skip"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk",
+        "p-b"
+      ],
+      "nl": [
+        "sh-sch"
+      ],
+      "de": [
+        "p-f",
+        "sh-sch"
+      ],
+      "af": [
+        "sh-sk"
+      ],
+      "nb": [
+        "sh-sk"
+      ],
+      "is": [
+        "sh-sk"
+      ]
+    }
+  },
+  {
+    "id": "boat",
+    "tier": "core",
+    "gloss": "boat",
+    "forms": {
+      "en": "boat",
+      "sv": "båt",
+      "da": "Båd",
+      "nl": "boot",
+      "de": "Boot",
+      "af": "boot",
+      "nb": "båt",
+      "is": "bátur"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ]
+    }
+  },
+  {
+    "id": "captain",
+    "tier": "core",
+    "gloss": "captain",
+    "forms": {
+      "en": "captain",
+      "sv": "kapten",
+      "da": "Kaptajn",
+      "nl": "kapitein",
+      "de": "Kapitän",
+      "af": "kaptein",
+      "nb": "kaptein",
+      "is": "skipstjóri"
+    }
+  },
+  {
+    "id": "bridge-2",
+    "tier": "core",
+    "gloss": "bridge (2)",
+    "forms": {
+      "en": "bridge (2)",
+      "sv": "brygga",
+      "da": "Bro",
+      "nl": "brug",
+      "de": "Brücke",
+      "af": "brug",
+      "nb": "bro",
+      "is": "brú"
+    },
+    "rules": {
+      "sv": [
+        "dge-gg"
+      ],
+      "nl": [
+        "dge-gg"
+      ],
+      "de": [
+        "dge-ck"
+      ],
+      "af": [
+        "dge-gg"
+      ]
+    }
+  },
+  {
+    "id": "flag",
+    "tier": "core",
+    "gloss": "flag",
+    "forms": {
+      "en": "flag",
+      "sv": "flagga",
+      "da": "Flag",
+      "nl": "vlag",
+      "de": "Flagge",
+      "af": "vlag",
+      "nb": "flagg",
+      "is": "fáni"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "crew",
+    "tier": "core",
+    "gloss": "crew",
+    "forms": {
+      "en": "crew",
+      "sv": "besättning",
+      "da": "Mandskab",
+      "nl": "bemanning",
+      "de": "Mannschaft",
+      "af": "bemanning",
+      "nb": "mannskap",
+      "is": "áhöfn"
+    }
+  },
+  {
+    "id": "deck",
+    "tier": "core",
+    "gloss": "deck",
+    "forms": {
+      "en": "deck",
+      "sv": "däck",
+      "da": "Dæk",
+      "nl": "dek",
+      "de": "Deck",
+      "af": "dek",
+      "nb": "dekk",
+      "is": "þilfar"
+    }
+  },
+  {
+    "id": "rope",
+    "tier": "core",
+    "gloss": "rope",
+    "forms": {
+      "en": "rope",
+      "sv": "rep",
+      "da": "Reb",
+      "nl": "touw",
+      "de": "Tau",
+      "af": "tou",
+      "nb": "tau",
+      "is": "reipi"
+    },
+    "rules": {
+      "sv": [
+        "o-e"
+      ],
+      "da": [
+        "o-e",
+        "p-b"
+      ],
+      "is": [
+        "o-ei"
+      ]
+    }
+  },
+  {
+    "id": "anchor",
+    "tier": "core",
+    "gloss": "anchor",
+    "forms": {
+      "en": "anchor",
+      "sv": "ankare",
+      "da": "Anker",
+      "nl": "anker",
+      "de": "Anker",
+      "af": "anker",
+      "nb": "anker",
+      "is": "akkeri"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "da": [
+        "ch-k"
+      ],
+      "nl": [
+        "ch-k"
+      ],
+      "de": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    }
+  },
+  {
+    "id": "sail",
+    "tier": "core",
+    "gloss": "sail",
+    "forms": {
+      "en": "sail",
+      "sv": "segel",
+      "da": "Sejl",
+      "nl": "zeil",
+      "de": "Segel",
+      "af": "seil",
+      "nb": "seil",
+      "is": "segl"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "nl": [
+        "s-z"
+      ],
+      "de": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
+    }
+  }
+]

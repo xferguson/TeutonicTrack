@@ -1,0 +1,145 @@
+[
+  {
+    "id": "choice",
+    "tier": "core",
+    "gloss": "choice",
+    "forms": {
+      "en": "choice",
+      "sv": "val",
+      "da": "Valg",
+      "nl": "keus",
+      "de": "Wahl",
+      "af": "keuse",
+      "nb": "valg",
+      "is": "val"
+    },
+    "rules": {
+      "nl": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ]
+    }
+  },
+  {
+    "id": "member",
+    "tier": "core",
+    "gloss": "member",
+    "forms": {
+      "en": "member",
+      "sv": "medlem",
+      "da": "Medlem",
+      "nl": "lid",
+      "de": "Mitglied",
+      "af": "lid",
+      "nb": "medlem",
+      "is": "meðlimur"
+    }
+  },
+  {
+    "id": "art",
+    "tier": "core",
+    "gloss": "art",
+    "forms": {
+      "en": "art",
+      "sv": "konst",
+      "da": "Kunst",
+      "nl": "kunst",
+      "de": "Kunst",
+      "af": "kuns",
+      "nb": "kunst",
+      "is": "list"
+    }
+  },
+  {
+    "id": "visit",
+    "tier": "core",
+    "gloss": "visit",
+    "forms": {
+      "en": "visit",
+      "sv": "besök",
+      "da": "Besøg",
+      "nl": "bezoek",
+      "de": "Besuch",
+      "af": "besoek",
+      "nb": "besøk",
+      "is": "heimsókn"
+    }
+  },
+  {
+    "id": "value",
+    "tier": "core",
+    "gloss": "value",
+    "forms": {
+      "en": "value",
+      "sv": "värde",
+      "da": "Værd",
+      "nl": "waarde",
+      "de": "Wert",
+      "af": "waarde",
+      "nb": "verdi",
+      "is": "verðmæti"
+    }
+  },
+  {
+    "id": "success",
+    "tier": "core",
+    "gloss": "success",
+    "forms": {
+      "en": "success",
+      "sv": "framgång",
+      "da": "Succes",
+      "nl": "succes",
+      "de": "Erfolg",
+      "af": "sukses",
+      "nb": "suksess",
+      "is": "árangur"
+    }
+  },
+  {
+    "id": "feeling",
+    "tier": "core",
+    "gloss": "feeling",
+    "forms": {
+      "en": "feeling",
+      "sv": "känsla",
+      "da": "Følelse",
+      "nl": "gevoel",
+      "de": "Gefühl",
+      "af": "gevoel",
+      "nb": "følelse",
+      "is": "tilfinning"
+    }
+  },
+  {
+    "id": "society",
+    "tier": "core",
+    "gloss": "society",
+    "forms": {
+      "en": "society",
+      "sv": "sällskap",
+      "da": "Selskab",
+      "nl": "maatschappij",
+      "de": "Gesellschaft",
+      "af": "samelewing",
+      "nb": "samfunn",
+      "is": "samfélag"
+    }
+  },
+  {
+    "id": "mistake",
+    "tier": "core",
+    "gloss": "mistake",
+    "forms": {
+      "en": "mistake",
+      "sv": "misstag",
+      "da": "Fejl",
+      "nl": "fout",
+      "de": "Fehler",
+      "af": "fout",
+      "nb": "feil",
+      "is": "mistök"
+    }
+  }
+]

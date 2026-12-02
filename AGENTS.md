@@ -3,6 +3,78 @@
 Rules for any AI agent (or human) working in this repository.
 Project context is in `README.md`.
 
+<<<<<<< HEAD
+=======
+## Starting or resuming a session
+
+Don't rely on any earlier conversation; the repo holds the state.
+
+1. Read this file, then `docs/plans/2026-12-01-execution.md` (milestones, dependency graph, claiming, resuming).
+2. Read the briefs in `docs/plans/increments/` to see what is done, in progress and ready.
+3. List open PRs; a draft PR on a `tt/*` branch is an increment someone is working on.
+4. Claim a ready increment as the execution plan describes, or continue an abandoned one.
+5. Give the user a progress update (below) before starting work.
+
+## Keep statuses in the repo as you go
+
+The repo is the only memory shared between sessions, so every status change is committed when it happens, not at the end:
+
+- **Increment claimed:** set its brief's `Status:` to `in progress` in the claim commit.
+- **Increment blocked:** set `blocked: <reason and what would unblock it>`.
+- **Increment finished:** set `done (PR #n)` in the same PR, before it is marked ready.
+- **Retros, research tickets and ADRs:** keep their `Status:` lines current too (`due`, `in progress`, `done`; `open`, `deferred`, `closed`; `accepted`, `superseded by …`).
+- **No PR to carry the change** (e.g. something blocked before any code exists): open a small docs-only PR for it.
+- **The tracker** mirrors these statuses; update it in the same step.
+- **Before stopping,** a session checks that every brief's status matches the open PRs, and fixes any mismatch.
+
+## Progress updates
+
+The user follows progress through these updates and the tracker, so every session gives them the same way.
+
+### When
+
+- When a session starts or resumes.
+- Whenever an increment changes state (claimed, in review, merged, blocked).
+- When the session stops.
+
+### What
+
+Start with one bold line, then a short table by milestone, then one or two sentences on what it means.
+
+```markdown
+**Progress: 5 of 41 done (12%) · in progress: I4, D2 · in review: I5**
+
+| Milestone | Done | Status |
+|---|---|---|
+| Foundations | 1 of 1 ✅ | I0 |
+| Tracer bullet | 1 of 1 ✅ | I1 |
+| A real Loom | 2 of 6 | I2 ✅, I3 ✅, I4 in progress |
+| Word data | 1 of 4 | D1 ✅, D2 in progress |
+| Learning loop | 0 of 5 | ready: I8 |
+```
+
+- Count from the `Status:` lines in `docs/plans/increments/`.
+- Say in plain words what the learner can now do on the live site, and what the next milestone unlocks.
+  The first game is out when its milestone's increments are done.
+- Name anything blocked and what would unblock it.
+
+### The tracker
+
+The progress tracker is a private artifact: https://claude.ai/artifact/WoRD2hrJWPH7SryBkKTuCQ
+
+Keep it in step with the brief statuses using the `ArtifactData` tool:
+
+- Collection `data/progress/increments`.
+- One document per increment, id `I0`…`I13`, `D1`…`D4`, `G0`, `SL0`…`SL4`, `DR1`…`DR3`, `C1`…`C12`.
+- Fields:
+  - `status`: one of `done`, `review`, `progress`, `planned`, `blocked`;
+  - `pr`: a number;
+  - `claimedBy`: optional, a short session note.
+- Read the document first and pass its `version` as `if_version`.
+  A failed write means someone else changed it, so re-read and retry.
+- If the tracker can't be reached from a session, say so in the update; the brief files remain the source of truth.
+
+>>>>>>> origin/main
 ## Red-green TDD, always
 
 Every change to behaviour follows red → green → refactor:
@@ -94,11 +166,21 @@ Lay them out so two unrelated edits never touch the same or adjacent lines:
 ### Increments and roles
 
 - Work is split into small increments, each one PR that leaves the live app working.
+<<<<<<< HEAD
   See `docs/plans/2026-12-01-execution.md`.
 - The **orchestrator** briefs workers, reviews their diffs, merges and updates the execution log.
   It alone edits the shared hotspots: `src/main.tsx`, `package.json` and the lockfile, `src/contracts/**`.
 - A **worker** works only within the files its brief says it owns, on branch `tt/<increment>-<slug>`.
   It asks the orchestrator for new dependencies or contract changes.
+=======
+  See `docs/plans/2026-12-01-execution.md` and the briefs in `docs/plans/increments/`.
+- Any session can be an **orchestrator**.
+  It claims increments (the branch is the claim), briefs workers from the increment's brief, reviews their diffs, merges, and updates the brief status and the tracker.
+  It runs at most two workers (subagents) at a time; more parallelism comes from more sessions.
+- A **worker** works only within the files the brief says it owns, on the increment's branch.
+- **Shared hotspots** change only as the execution plan's conflict rules allow:
+  `src/main.tsx`, `package.json` and the lockfile, existing files in `src/contracts/`, `src/screens/LoomScreen.tsx`.
+>>>>>>> origin/main
 
 ### Review gate (before a PR is marked ready)
 
@@ -111,7 +193,11 @@ The orchestrator reviews the **diff only**, against this checklist:
 - tests cover the new behaviour, including the edges;
 - nothing outside the files the brief assigns is touched;
 - it works offline; it is accessible (tap alternative, labels, reduced motion);
+<<<<<<< HEAD
 - the docs, ADRs and execution log are updated where needed.
+=======
+- the brief's `Status:` line, docs and ADRs are updated where needed.
+>>>>>>> origin/main
 
 ### Decisions, issues, retros
 

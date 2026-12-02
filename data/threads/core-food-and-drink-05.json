@@ -1,0 +1,155 @@
+[
+  {
+    "id": "fried-egg",
+    "tier": "core",
+    "gloss": "fried egg",
+    "forms": {
+      "en": "fried egg",
+      "sv": "stäkta ägg",
+      "da": "Spejlæg",
+      "nl": "gebakken ei",
+      "de": "Spiegelei",
+      "af": "gebakte eier",
+      "nb": "speilegg",
+      "is": "steikt egg"
+    },
+    "rules": {
+      "de": [
+        "ee-ie"
+      ]
+    }
+  },
+  {
+    "id": "boiled-egg",
+    "tier": "core",
+    "gloss": "boiled egg",
+    "forms": {
+      "en": "boiled egg",
+      "sv": "koktaägg",
+      "da": "kogt Æg",
+      "nl": "gekookt ei",
+      "de": "gekochtes Ei",
+      "af": "gekookte eier",
+      "nb": "kokt egg",
+      "is": "soðið egg"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ],
+      "is": [
+        "d-eth"
+      ]
+    }
+  },
+  {
+    "id": "vinegar",
+    "tier": "core",
+    "gloss": "vinegar",
+    "forms": {
+      "en": "vinegar",
+      "sv": "ättika",
+      "da": "Eddike",
+      "nl": "azijn",
+      "de": "Essig",
+      "af": "asyn",
+      "nb": "eddik",
+      "is": "edik"
+    }
+  },
+  {
+    "id": "whipped-cream",
+    "tier": "core",
+    "gloss": "whipped cream",
+    "forms": {
+      "en": "whipped cream",
+      "sv": "vispadgrädde",
+      "da": "Flødeskum",
+      "nl": "slagroom",
+      "de": "Schlagsahne",
+      "af": "slagroom",
+      "nb": "pisket krem",
+      "is": "þeyttur rjómi"
+    }
+  },
+  {
+    "id": "sandwich",
+    "tier": "core",
+    "gloss": "sandwich",
+    "forms": {
+      "en": "sandwich",
+      "sv": "smörgås",
+      "da": "Smørrebrød",
+      "nl": "boterhammetje",
+      "de": "belegte Brötchen",
+      "af": "toebroodjie",
+      "nb": "smørbrød",
+      "is": "samloka"
+    },
+    "rules": {
+      "is": [
+        "ch-k"
+      ]
+    }
+  },
+  {
+    "id": "brandy",
+    "tier": "core",
+    "gloss": "brandy",
+    "forms": {
+      "en": "brandy",
+      "sv": "konjak",
+      "da": "Cognac",
+      "nl": "cognac",
+      "de": "Kognak",
+      "af": "brandewyn",
+      "nb": "konjakk",
+      "is": "koníak"
+    }
+  },
+  {
+    "id": "veal",
+    "tier": "core",
+    "gloss": "veal",
+    "forms": {
+      "en": "veal",
+      "sv": "kalvkött",
+      "da": "Kalvekød",
+      "nl": "kalfsvleesch",
+      "de": "Kalbfleisch",
+      "af": "kalfsvleis",
+      "nb": "kalvekjøtt",
+      "is": "kálfakjöt"
+    }
+  },
+  {
+    "id": "mutton",
+    "tier": "core",
+    "gloss": "mutton",
+    "forms": {
+      "en": "mutton",
+      "sv": "fårkött",
+      "da": "Fårekød",
+      "nl": "schapenvleesch",
+      "de": "Hammelfleisch",
+      "af": "skaapvleis",
+      "nb": "fårekjøtt",
+      "is": "kindakjöt"
+    }
+  },
+  {
+    "id": "cider",
+    "tier": "core",
+    "gloss": "cider",
+    "forms": {
+      "en": "cider",
+      "sv": "äppelvin",
+      "da": "Æblevin",
+      "nl": "appelwijn",
+      "de": "Apfelwein",
+      "af": "appelwyn",
+      "nb": "eplevin",
+      "is": "eplavín"
+    }
+  }
+]

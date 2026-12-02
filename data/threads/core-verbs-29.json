@@ -1,0 +1,136 @@
+[
+  {
+    "id": "to-eat-of-animals",
+    "tier": "core",
+    "gloss": "to eat (of animals)",
+    "forms": {
+      "en": "to eat (of animals)",
+      "sv": "äta",
+      "da": "æde",
+      "nl": "vreten",
+      "de": "fressen",
+      "af": "vreet",
+      "nb": "ete",
+      "is": "éta"
+    }
+  },
+  {
+    "id": "to-be-afraid-of",
+    "tier": "core",
+    "gloss": "to be afraid of",
+    "forms": {
+      "en": "to be afraid of",
+      "sv": "vara rädd för",
+      "da": "være bange for",
+      "nl": "bevreesd zijn voor",
+      "de": "sich fürchten vor",
+      "af": "bang wees vir",
+      "nb": "være redd for",
+      "is": "vera hræddur við"
+    }
+  },
+  {
+    "id": "to-respect",
+    "tier": "core",
+    "gloss": "to respect",
+    "forms": {
+      "en": "to respect",
+      "sv": "akta",
+      "da": "agte",
+      "nl": "achten",
+      "de": "achten",
+      "af": "respekteer",
+      "nb": "respektere",
+      "is": "virða"
+    }
+  },
+  {
+    "id": "to-destroy",
+    "tier": "core",
+    "gloss": "to destroy",
+    "forms": {
+      "en": "to destroy",
+      "sv": "förstöra",
+      "da": "ødelægge",
+      "nl": "vernielen",
+      "de": "zerstören",
+      "af": "vernietig",
+      "nb": "ødelegge",
+      "is": "eyðileggja"
+    },
+    "rules": {
+      "de": [
+        "t-z",
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "to-wash-trans",
+    "tier": "core",
+    "gloss": "to wash (trans.)",
+    "forms": {
+      "en": "to wash (trans.)",
+      "sv": "tvätta",
+      "da": "vaske",
+      "nl": "wasschen",
+      "de": "waschen",
+      "af": "was",
+      "nb": "vaske",
+      "is": "þvo"
+    }
+  },
+  {
+    "id": "to-wash-intrans",
+    "tier": "core",
+    "gloss": "to wash (intrans.)",
+    "forms": {
+      "en": "to wash (intrans.)",
+      "sv": "tvätta sig",
+      "da": "vaske sig",
+      "nl": "zich wasschen",
+      "de": "sich waschen",
+      "af": "jou was",
+      "nb": "vaske seg",
+      "is": "þvo sér"
+    },
+    "rules": {
+      "nl": [
+        "sh-sch"
+      ],
+      "de": [
+        "sh-sch"
+      ]
+    }
+  },
+  {
+    "id": "to-paint",
+    "tier": "core",
+    "gloss": "to paint",
+    "forms": {
+      "en": "to paint",
+      "sv": "måla",
+      "da": "male",
+      "nl": "schilderen",
+      "de": "malen",
+      "af": "verf",
+      "nb": "male",
+      "is": "mála"
+    }
+  },
+  {
+    "id": "to-prepare",
+    "tier": "core",
+    "gloss": "to prepare",
+    "forms": {
+      "en": "to prepare",
+      "sv": "förbereda",
+      "da": "forberede",
+      "nl": "voorbereiden",
+      "de": "vorbereiten",
+      "af": "voorberei",
+      "nb": "forberede",
+      "is": "undirbúa"
+    }
+  }
+]

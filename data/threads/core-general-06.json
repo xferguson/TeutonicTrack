@@ -1,0 +1,137 @@
+[
+  {
+    "id": "shape",
+    "tier": "core",
+    "gloss": "shape",
+    "forms": {
+      "en": "shape",
+      "sv": "form",
+      "da": "Form",
+      "nl": "vorm",
+      "de": "Form",
+      "af": "vorm",
+      "nb": "form",
+      "is": "lögun"
+    }
+  },
+  {
+    "id": "number-numeral",
+    "tier": "core",
+    "gloss": "number (numeral)",
+    "forms": {
+      "en": "number (numeral)",
+      "sv": "tal",
+      "da": "Tal",
+      "nl": "getal",
+      "de": "Zahl",
+      "af": "getal",
+      "nb": "tall",
+      "is": "tala"
+    }
+  },
+  {
+    "id": "politics",
+    "tier": "core",
+    "gloss": "politics",
+    "forms": {
+      "en": "politics",
+      "sv": "politik",
+      "da": "Politik",
+      "nl": "politiek",
+      "de": "Politik",
+      "af": "politiek",
+      "nb": "politikk",
+      "is": "stjórnmál"
+    }
+  },
+  {
+    "id": "top",
+    "tier": "core",
+    "gloss": "top",
+    "forms": {
+      "en": "top",
+      "sv": "topp",
+      "da": "Top",
+      "nl": "top",
+      "de": "Spitze",
+      "af": "top",
+      "nb": "topp",
+      "is": "toppur"
+    }
+  },
+  {
+    "id": "order",
+    "tier": "core",
+    "gloss": "order",
+    "forms": {
+      "en": "order",
+      "sv": "ordning",
+      "da": "Ordning",
+      "nl": "orde",
+      "de": "Ordnung",
+      "af": "orde",
+      "nb": "orden",
+      "is": "regla"
+    }
+  },
+  {
+    "id": "place",
+    "tier": "core",
+    "gloss": "place",
+    "forms": {
+      "en": "place",
+      "sv": "ställe",
+      "da": "Sted",
+      "nl": "oord",
+      "de": "Ort",
+      "af": "plek",
+      "nb": "sted",
+      "is": "staður"
+    }
+  },
+  {
+    "id": "level",
+    "tier": "core",
+    "gloss": "level",
+    "forms": {
+      "en": "level",
+      "sv": "nivå",
+      "da": "Niveau",
+      "nl": "niveau",
+      "de": "Niveau",
+      "af": "vlak",
+      "nb": "nivå",
+      "is": "stig"
+    }
+  },
+  {
+    "id": "future-noun",
+    "tier": "core",
+    "gloss": "future (noun)",
+    "forms": {
+      "en": "future (noun)",
+      "sv": "framtid",
+      "da": "Fremtid",
+      "nl": "toekomst",
+      "de": "Zukunft",
+      "af": "toekoms",
+      "nb": "framtid",
+      "is": "framtíð"
+    }
+  },
+  {
+    "id": "language",
+    "tier": "core",
+    "gloss": "language",
+    "forms": {
+      "en": "language",
+      "sv": "språk",
+      "da": "Sprog",
+      "nl": "taal",
+      "de": "Sprache",
+      "af": "taal",
+      "nb": "språk",
+      "is": "tungumál"
+    }
+  }
+]

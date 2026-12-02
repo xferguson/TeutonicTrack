@@ -1,0 +1,132 @@
+[
+  {
+    "id": "to-decorate",
+    "tier": "core",
+    "gloss": "to decorate",
+    "forms": {
+      "en": "to decorate",
+      "sv": "pryda",
+      "da": "smykke",
+      "nl": "tooien",
+      "de": "schmücken",
+      "af": "versier",
+      "nb": "pynte",
+      "is": "skreyta"
+    }
+  },
+  {
+    "id": "to-sneeze",
+    "tier": "core",
+    "gloss": "to sneeze",
+    "forms": {
+      "en": "to sneeze",
+      "sv": "nysa",
+      "da": "nyse",
+      "nl": "niezen",
+      "de": "niesen",
+      "af": "nies",
+      "nb": "nyse",
+      "is": "hnerra"
+    }
+  },
+  {
+    "id": "to-kneel",
+    "tier": "core",
+    "gloss": "to kneel",
+    "forms": {
+      "en": "to kneel",
+      "sv": "knäböja",
+      "da": "knæle",
+      "nl": "knielen",
+      "de": "knien",
+      "af": "kniel",
+      "nb": "knele",
+      "is": "krjúpa"
+    }
+  },
+  {
+    "id": "to-boast",
+    "tier": "core",
+    "gloss": "to boast",
+    "forms": {
+      "en": "to boast",
+      "sv": "skryta",
+      "da": "prale",
+      "nl": "zich beroemen",
+      "de": "sich rühmen",
+      "af": "spog",
+      "nb": "skryte",
+      "is": "monta sig"
+    },
+    "rules": {
+      "da": [
+        "o-e"
+      ]
+    }
+  },
+  {
+    "id": "to-envy",
+    "tier": "core",
+    "gloss": "to envy",
+    "forms": {
+      "en": "to envy",
+      "sv": "misunna",
+      "da": "misunde",
+      "nl": "benijden",
+      "de": "beneiden",
+      "af": "beny",
+      "nb": "misunne",
+      "is": "öfunda"
+    }
+  },
+  {
+    "id": "to-swell",
+    "tier": "core",
+    "gloss": "to swell",
+    "forms": {
+      "en": "to swell",
+      "sv": "svullna",
+      "da": "svulme",
+      "nl": "opzwellen",
+      "de": "anschwellen",
+      "af": "swel",
+      "nb": "hovne opp",
+      "is": "bólgna"
+    }
+  },
+  {
+    "id": "to-weave",
+    "tier": "core",
+    "gloss": "to weave",
+    "forms": {
+      "en": "to weave",
+      "sv": "väva",
+      "da": "væve",
+      "nl": "weven",
+      "de": "weben",
+      "af": "weef",
+      "nb": "veve",
+      "is": "vefa"
+    }
+  },
+  {
+    "id": "to-despise",
+    "tier": "core",
+    "gloss": "to despise",
+    "forms": {
+      "en": "to despise",
+      "sv": "förakta",
+      "da": "foragte",
+      "nl": "verachten",
+      "de": "verachten",
+      "af": "verag",
+      "nb": "forakte",
+      "is": "fyrirlíta"
+    },
+    "rules": {
+      "is": [
+        "i-i-acute"
+      ]
+    }
+  }
+]

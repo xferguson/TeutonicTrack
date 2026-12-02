@@ -1,0 +1,132 @@
+[
+  {
+    "id": "to-consent",
+    "tier": "core",
+    "gloss": "to consent",
+    "forms": {
+      "en": "to consent",
+      "sv": "samtycke",
+      "da": "samtykke",
+      "nl": "toestemmen",
+      "de": "zustimmen",
+      "af": "toestem",
+      "nb": "samtykke",
+      "is": "fallast á"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    }
+  },
+  {
+    "id": "to-fish",
+    "tier": "core",
+    "gloss": "to fish",
+    "forms": {
+      "en": "to fish",
+      "sv": "fiska",
+      "da": "fiske",
+      "nl": "visschen",
+      "de": "fischen",
+      "af": "visvang",
+      "nb": "fiske",
+      "is": "veiða"
+    }
+  },
+  {
+    "id": "to-criticize",
+    "tier": "core",
+    "gloss": "to criticize",
+    "forms": {
+      "en": "to criticize",
+      "sv": "kritisera",
+      "da": "kritisere",
+      "nl": "critiseeren",
+      "de": "kritisieren",
+      "af": "kritiseer",
+      "nb": "kritisere",
+      "is": "gagnrýna"
+    },
+    "rules": {
+      "de": [
+        "t-ss"
+      ]
+    }
+  },
+  {
+    "id": "to-encourage",
+    "tier": "core",
+    "gloss": "to encourage",
+    "forms": {
+      "en": "to encourage",
+      "sv": "uppmuntra",
+      "da": "opmuntre",
+      "nl": "aanmoedigen",
+      "de": "ermutigen",
+      "af": "aanmoedig",
+      "nb": "oppmuntre",
+      "is": "hvetja"
+    }
+  },
+  {
+    "id": "to-disturb",
+    "tier": "core",
+    "gloss": "to disturb",
+    "forms": {
+      "en": "to disturb",
+      "sv": "oroa",
+      "da": "forstyrre",
+      "nl": "storen",
+      "de": "stören",
+      "af": "steur",
+      "nb": "forstyrre",
+      "is": "trufla"
+    }
+  },
+  {
+    "id": "to-spell",
+    "tier": "core",
+    "gloss": "to spell",
+    "forms": {
+      "en": "to spell",
+      "sv": "stava",
+      "da": "stave",
+      "nl": "spellen",
+      "de": "buchstabieren",
+      "af": "spel",
+      "nb": "stave",
+      "is": "stafa"
+    }
+  },
+  {
+    "id": "to-succeed",
+    "tier": "core",
+    "gloss": "to succeed",
+    "forms": {
+      "en": "to succeed",
+      "sv": "lyckas",
+      "da": "lykkes",
+      "nl": "gelukken",
+      "de": "gelingen",
+      "af": "slaag",
+      "nb": "lykkes",
+      "is": "heppnast"
+    }
+  },
+  {
+    "id": "to-sweat",
+    "tier": "core",
+    "gloss": "to sweat",
+    "forms": {
+      "en": "to sweat",
+      "sv": "svettas",
+      "da": "svede",
+      "nl": "zweeten",
+      "de": "schwitzen",
+      "af": "sweet",
+      "nb": "svette",
+      "is": "svitna"
+    }
+  }
+]

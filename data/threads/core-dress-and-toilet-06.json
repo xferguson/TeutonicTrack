@@ -1,0 +1,164 @@
+[
+  {
+    "id": "handkerchief",
+    "tier": "core",
+    "gloss": "handkerchief",
+    "forms": {
+      "en": "handkerchief",
+      "sv": "näsduk",
+      "da": "Lommetørklæde",
+      "nl": "zakdoek",
+      "de": "Taschentuch",
+      "af": "sakdoek",
+      "nb": "lommetørkle",
+      "is": "vasaklútur"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "nl": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    }
+  },
+  {
+    "id": "braces",
+    "tier": "core",
+    "gloss": "braces",
+    "forms": {
+      "en": "braces",
+      "sv": "hängslen",
+      "da": "Seler",
+      "nl": "bretels",
+      "de": "Hosenträger",
+      "af": "kruisbande",
+      "nb": "bukseseler",
+      "is": "axlabönd"
+    }
+  },
+  {
+    "id": "safety-pin",
+    "tier": "core",
+    "gloss": "safety pin",
+    "forms": {
+      "en": "safety pin",
+      "sv": "säkerhetsnål",
+      "da": "Sikkerhedsnål",
+      "nl": "veiligheidsspeld",
+      "de": "Sicherheitsnadel",
+      "af": "veiligheidspeld",
+      "nb": "sikkerhetsnål",
+      "is": "öryggisnæla"
+    }
+  },
+  {
+    "id": "slipper",
+    "tier": "core",
+    "gloss": "slipper",
+    "forms": {
+      "en": "slipper",
+      "sv": "toffel",
+      "da": "Tøffel",
+      "nl": "pantoffel",
+      "de": "Pantoffel",
+      "af": "pantoffel",
+      "nb": "tøffel",
+      "is": "inniskór"
+    }
+  },
+  {
+    "id": "knickers",
+    "tier": "core",
+    "gloss": "knickers",
+    "forms": {
+      "en": "knickers",
+      "sv": "damkalsonger",
+      "da": "Damebenklæder",
+      "nl": "directoire",
+      "de": "Schlupfhose",
+      "af": "broekie",
+      "nb": "truse",
+      "is": "brækur"
+    }
+  },
+  {
+    "id": "overcoat",
+    "tier": "core",
+    "gloss": "overcoat",
+    "forms": {
+      "en": "overcoat",
+      "sv": "överrock",
+      "da": "Frakke",
+      "nl": "overjas",
+      "de": "Überzieher",
+      "af": "jas",
+      "nb": "overfrakk",
+      "is": "yfirhöfn"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
+    }
+  },
+  {
+    "id": "petticoat",
+    "tier": "core",
+    "gloss": "petticoat",
+    "forms": {
+      "en": "petticoat",
+      "sv": "underkjol",
+      "da": "Underkjole",
+      "nl": "onderjurk",
+      "de": "Unterrock",
+      "af": "onderrok",
+      "nb": "underkjole",
+      "is": "undirpils"
+    }
+  },
+  {
+    "id": "shoelace",
+    "tier": "core",
+    "gloss": "shoelace",
+    "forms": {
+      "en": "shoelace",
+      "sv": "skoband",
+      "da": "Skobånd",
+      "nl": "schoenveter",
+      "de": "Schuhband",
+      "af": "skoenveter",
+      "nb": "skolisse",
+      "is": "skóreim"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "nl": [
+        "sh-sch"
+      ],
+      "de": [
+        "sh-sch"
+      ],
+      "af": [
+        "sh-sk"
+      ],
+      "nb": [
+        "sh-sk"
+      ],
+      "is": [
+        "sh-sk"
+      ]
+    }
+  }
+]

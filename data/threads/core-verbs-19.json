@@ -1,0 +1,127 @@
+[
+  {
+    "id": "to-continue",
+    "tier": "core",
+    "gloss": "to continue",
+    "forms": {
+      "en": "to continue",
+      "sv": "fortsätta",
+      "da": "fortsætte",
+      "nl": "voortzetten",
+      "de": "fortsetzen",
+      "af": "voortgaan",
+      "nb": "fortsette",
+      "is": "halda áfram"
+    }
+  },
+  {
+    "id": "to-count",
+    "tier": "core",
+    "gloss": "to count",
+    "forms": {
+      "en": "to count",
+      "sv": "räkna",
+      "da": "tælle",
+      "nl": "tellen",
+      "de": "zählen",
+      "af": "tel",
+      "nb": "telle",
+      "is": "telja"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    }
+  },
+  {
+    "id": "to-press",
+    "tier": "core",
+    "gloss": "to press",
+    "forms": {
+      "en": "to press",
+      "sv": "trycka",
+      "da": "trykke",
+      "nl": "drukken",
+      "de": "drücken",
+      "af": "druk",
+      "nb": "trykke",
+      "is": "þrýsta"
+    }
+  },
+  {
+    "id": "to-hear",
+    "tier": "core",
+    "gloss": "to hear",
+    "forms": {
+      "en": "to hear",
+      "sv": "höra",
+      "da": "høre",
+      "nl": "hooren",
+      "de": "hören",
+      "af": "hoor",
+      "nb": "høre",
+      "is": "heyra"
+    }
+  },
+  {
+    "id": "to-introduce",
+    "tier": "core",
+    "gloss": "to introduce",
+    "forms": {
+      "en": "to introduce",
+      "sv": "föreställa",
+      "da": "forestille",
+      "nl": "voorstellen",
+      "de": "vorstellen",
+      "af": "voorstel",
+      "nb": "presentere",
+      "is": "kynna"
+    }
+  },
+  {
+    "id": "to-prove",
+    "tier": "core",
+    "gloss": "to prove",
+    "forms": {
+      "en": "to prove",
+      "sv": "bevisa",
+      "da": "bevise",
+      "nl": "bewijzen",
+      "de": "beweisen",
+      "af": "bewys",
+      "nb": "bevise",
+      "is": "sanna"
+    }
+  },
+  {
+    "id": "to-sing",
+    "tier": "core",
+    "gloss": "to sing",
+    "forms": {
+      "en": "to sing",
+      "sv": "sjunga",
+      "da": "synge",
+      "nl": "zingen",
+      "de": "singen",
+      "af": "sing",
+      "nb": "synge",
+      "is": "syngja"
+    }
+  },
+  {
+    "id": "to-shoot",
+    "tier": "core",
+    "gloss": "to shoot",
+    "forms": {
+      "en": "to shoot",
+      "sv": "skjuta",
+      "da": "skyde",
+      "nl": "schieten",
+      "de": "schießen",
+      "af": "skiet",
+      "nb": "skyte",
+      "is": "skjóta"
+    }
+  }
+]

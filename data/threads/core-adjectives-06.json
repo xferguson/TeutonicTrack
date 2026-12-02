@@ -1,0 +1,143 @@
+[
+  {
+    "id": "easy",
+    "tier": "core",
+    "gloss": "easy",
+    "forms": {
+      "en": "easy",
+      "sv": "lätt",
+      "da": "nem",
+      "nl": "gemakkelijk",
+      "de": "leicht",
+      "af": "maklik",
+      "nb": "lett",
+      "is": "auðveldur"
+    },
+    "rules": {
+      "is": [
+        "ea-au"
+      ]
+    }
+  },
+  {
+    "id": "difficult",
+    "tier": "core",
+    "gloss": "difficult",
+    "forms": {
+      "en": "difficult",
+      "sv": "svår",
+      "da": "vanskelig",
+      "nl": "moeilijk",
+      "de": "schwer",
+      "af": "moeilik",
+      "nb": "vanskelig",
+      "is": "erfiður"
+    }
+  },
+  {
+    "id": "left",
+    "tier": "core",
+    "gloss": "left",
+    "forms": {
+      "en": "left",
+      "sv": "vänster",
+      "da": "venstre",
+      "nl": "linker",
+      "de": "link",
+      "af": "linker",
+      "nb": "venstre",
+      "is": "vinstri"
+    }
+  },
+  {
+    "id": "interesting",
+    "tier": "core",
+    "gloss": "interesting",
+    "forms": {
+      "en": "interesting",
+      "sv": "intressant",
+      "da": "interessant",
+      "nl": "interessant",
+      "de": "interessant",
+      "af": "interessant",
+      "nb": "interessant",
+      "is": "áhugaverður"
+    }
+  },
+  {
+    "id": "fast-firm",
+    "tier": "core",
+    "gloss": "fast (firm)",
+    "forms": {
+      "en": "fast (firm)",
+      "sv": "fast",
+      "da": "fast",
+      "nl": "vlug",
+      "de": "fest",
+      "af": "vas",
+      "nb": "fast",
+      "is": "fastur"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "last",
+    "tier": "core",
+    "gloss": "last",
+    "forms": {
+      "en": "last",
+      "sv": "sist",
+      "da": "sidst",
+      "nl": "laatst",
+      "de": "letzt",
+      "af": "laaste",
+      "nb": "siste",
+      "is": "síðastur"
+    }
+  },
+  {
+    "id": "red",
+    "tier": "core",
+    "gloss": "red",
+    "forms": {
+      "en": "red",
+      "sv": "röd",
+      "da": "rød",
+      "nl": "rood",
+      "de": "rot",
+      "af": "rooi",
+      "nb": "rød",
+      "is": "rauður"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ],
+      "is": [
+        "d-eth"
+      ]
+    }
+  },
+  {
+    "id": "happy",
+    "tier": "core",
+    "gloss": "happy",
+    "forms": {
+      "en": "happy",
+      "sv": "lycklig",
+      "da": "lykkelig",
+      "nl": "gelukkig",
+      "de": "glücklich",
+      "af": "gelukkig",
+      "nb": "lykkelig",
+      "is": "hamingjusamur"
+    }
+  }
+]

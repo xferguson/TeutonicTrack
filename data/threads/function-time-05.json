@@ -1,0 +1,157 @@
+[
+  {
+    "id": "it-is-half-past-five",
+    "tier": "function",
+    "gloss": "it is half past five",
+    "forms": {
+      "en": "it is half past five",
+      "sv": "klockan är halv sex",
+      "da": "Klokken er halv seks",
+      "nl": "het is half zes",
+      "de": "es ist halb sechs Uhr",
+      "af": "dit is half ses",
+      "nb": "klokka er halv seks",
+      "is": "klukkan er hálf sex"
+    },
+    "rules": {
+      "de": [
+        "t-ss",
+        "v-b"
+      ]
+    }
+  },
+  {
+    "id": "formerly",
+    "tier": "function",
+    "gloss": "formerly",
+    "forms": {
+      "en": "formerly",
+      "sv": "fordom",
+      "da": "forhen",
+      "nl": "vroeger",
+      "de": "früher",
+      "af": "vroeër",
+      "nb": "tidligere",
+      "is": "áður fyrr"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "thereafter",
+    "tier": "function",
+    "gloss": "thereafter",
+    "forms": {
+      "en": "thereafter",
+      "sv": "därpå",
+      "da": "derpå",
+      "nl": "daarop",
+      "de": "darauf",
+      "af": "daarna",
+      "nb": "deretter",
+      "is": "eftir það"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d",
+        "ea-au"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ]
+    }
+  },
+  {
+    "id": "recently",
+    "tier": "function",
+    "gloss": "recently",
+    "forms": {
+      "en": "recently",
+      "sv": "nyligen",
+      "da": "nylig",
+      "nl": "onlangs",
+      "de": "neulich",
+      "af": "onlangs",
+      "nb": "nylig",
+      "is": "nýlega"
+    }
+  },
+  {
+    "id": "in-the-evening",
+    "tier": "function",
+    "gloss": "in the evening",
+    "forms": {
+      "en": "in the evening",
+      "sv": "i afton",
+      "da": "om Aftenen",
+      "nl": "'s avonds",
+      "de": "abends",
+      "af": "saans",
+      "nb": "om kvelden",
+      "is": "á kvöldin"
+    }
+  },
+  {
+    "id": "this-afternoon",
+    "tier": "function",
+    "gloss": "this afternoon",
+    "forms": {
+      "en": "this afternoon",
+      "sv": "i eftermiddag",
+      "da": "i Eftermiddag",
+      "nl": "vanmiddag",
+      "de": "heute nachmittag",
+      "af": "vanmiddag",
+      "nb": "i ettermiddag",
+      "is": "í dag eftir hádegi"
+    }
+  },
+  {
+    "id": "tomorrow-morning",
+    "tier": "function",
+    "gloss": "tomorrow morning",
+    "forms": {
+      "en": "tomorrow morning",
+      "sv": "i morgon bittida",
+      "da": "i Morgen tidlig",
+      "nl": "morgen ochtend",
+      "de": "morgen früh",
+      "af": "môreoggend",
+      "nb": "i morgen tidlig",
+      "is": "á morgun snemma"
+    }
+  },
+  {
+    "id": "in-the-morning",
+    "tier": "function",
+    "gloss": "in the morning",
+    "forms": {
+      "en": "in the morning",
+      "sv": "i morgen",
+      "da": "om Morgenen",
+      "nl": "'s morgens",
+      "de": "morgens",
+      "af": "soggens",
+      "nb": "om morgenen",
+      "is": "á morgnana"
+    }
+  }
+]

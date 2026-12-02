@@ -1,0 +1,130 @@
+[
+  {
+    "id": "tip",
+    "tier": "core",
+    "gloss": "tip",
+    "forms": {
+      "en": "tip",
+      "sv": "drickspengar",
+      "da": "Drikkepenge",
+      "nl": "fooi",
+      "de": "Trinkgeld",
+      "af": "fooitjie",
+      "nb": "driks",
+      "is": "þjórfé"
+    }
+  },
+  {
+    "id": "receipt",
+    "tier": "core",
+    "gloss": "receipt",
+    "forms": {
+      "en": "receipt",
+      "sv": "kvitto",
+      "da": "Kvittering",
+      "nl": "kwitantie",
+      "de": "Quittung",
+      "af": "kwitansie",
+      "nb": "kvittering",
+      "is": "kvittun"
+    }
+  },
+  {
+    "id": "dining-room",
+    "tier": "core",
+    "gloss": "dining room",
+    "forms": {
+      "en": "dining room",
+      "sv": "matsal",
+      "da": "Spisesal",
+      "nl": "eetzaal",
+      "de": "Speisesaal",
+      "af": "eetkamer",
+      "nb": "spisesal",
+      "is": "borðstofa"
+    }
+  },
+  {
+    "id": "waiter",
+    "tier": "core",
+    "gloss": "waiter",
+    "forms": {
+      "en": "waiter",
+      "sv": "kypare",
+      "da": "Tjener",
+      "nl": "kellner",
+      "de": "Kellner",
+      "af": "kelner",
+      "nb": "kelner",
+      "is": "þjónn"
+    }
+  },
+  {
+    "id": "cloakroom",
+    "tier": "core",
+    "gloss": "cloakroom",
+    "forms": {
+      "en": "cloakroom",
+      "sv": "garderob",
+      "da": "Toilet",
+      "nl": "garderobe",
+      "de": "Garderobe",
+      "af": "garderobe",
+      "nb": "garderobe",
+      "is": "fatahengi"
+    }
+  },
+  {
+    "id": "porter",
+    "tier": "core",
+    "gloss": "porter",
+    "forms": {
+      "en": "porter",
+      "sv": "portier",
+      "da": "Portier",
+      "nl": "portier",
+      "de": "Portier",
+      "af": "portier",
+      "nb": "portner",
+      "is": "dyravörður"
+    }
+  },
+  {
+    "id": "menu",
+    "tier": "core",
+    "gloss": "menu",
+    "forms": {
+      "en": "menu",
+      "sv": "matsedel",
+      "da": "Spiseseddel",
+      "nl": "spijskaart",
+      "de": "Speisekarte",
+      "af": "spyskaart",
+      "nb": "meny",
+      "is": "matseðill"
+    }
+  },
+  {
+    "id": "chambermaid",
+    "tier": "core",
+    "gloss": "chambermaid",
+    "forms": {
+      "en": "chambermaid",
+      "sv": "städerska",
+      "da": "Stuepige",
+      "nl": "kamermeid",
+      "de": "Zimmermädchen",
+      "af": "kamermeisie",
+      "nb": "stuepike",
+      "is": "herbergisþerna"
+    },
+    "rules": {
+      "nl": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ]
+    }
+  }
+]

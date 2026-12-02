@@ -10,12 +10,20 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "data:words": "node scripts/data/build-words.ts",
+    "data:frequency": "python3 scripts/data/frequency.py",
+    "data:branches": "node scripts/data/build-branches.ts",
+    "e2e": "playwright test"
   },
   "dependencies": {
-    "idb": "^8.0.4"
+    "@preact/signals": "^2.11.4",
+    "idb": "^8.0.4",
+    "preact": "^11.2.0",
+    "ts-fsrs": "^6.0.1"
   },
   "devDependencies": {
+    "@playwright/test": "1.63.0",
     "@types/node": "^22.20.7",
     "fake-indexeddb": "^6.2.8",
     "typescript": "^7.0.2",

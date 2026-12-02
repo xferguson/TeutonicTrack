@@ -1,0 +1,127 @@
+[
+  {
+    "id": "to-win",
+    "tier": "core",
+    "gloss": "to win",
+    "forms": {
+      "en": "to win",
+      "sv": "vinna",
+      "da": "vinde",
+      "nl": "winnen",
+      "de": "gewinnen",
+      "af": "wen",
+      "nb": "vinne",
+      "is": "vinna"
+    }
+  },
+  {
+    "id": "to-last",
+    "tier": "core",
+    "gloss": "to last",
+    "forms": {
+      "en": "to last",
+      "sv": "vara",
+      "da": "vare",
+      "nl": "duren",
+      "de": "dauern",
+      "af": "duur",
+      "nb": "vare",
+      "is": "vara"
+    }
+  },
+  {
+    "id": "to-drive",
+    "tier": "core",
+    "gloss": "to drive",
+    "forms": {
+      "en": "to drive",
+      "sv": "köra",
+      "da": "køre",
+      "nl": "rijden",
+      "de": "fahren",
+      "af": "bestuur",
+      "nb": "kjøre",
+      "is": "aka"
+    }
+  },
+  {
+    "id": "to-wear",
+    "tier": "core",
+    "gloss": "to wear",
+    "forms": {
+      "en": "to wear",
+      "sv": "bära",
+      "da": "have på",
+      "nl": "dragen",
+      "de": "tragen",
+      "af": "dra",
+      "nb": "ha på seg",
+      "is": "klæðast"
+    }
+  },
+  {
+    "id": "to-sit-down",
+    "tier": "core",
+    "gloss": "to sit down",
+    "forms": {
+      "en": "to sit down",
+      "sv": "sätta sig",
+      "da": "sætte sig",
+      "nl": "gaan zitten",
+      "de": "sich setzen",
+      "af": "gaan sit",
+      "nb": "sette seg",
+      "is": "setjast"
+    },
+    "rules": {
+      "de": [
+        "t-tz"
+      ]
+    }
+  },
+  {
+    "id": "to-call-name",
+    "tier": "core",
+    "gloss": "to call (name)",
+    "forms": {
+      "en": "to call (name)",
+      "sv": "kalla",
+      "da": "kalde",
+      "nl": "noemen",
+      "de": "nennen",
+      "af": "noem",
+      "nb": "kalle",
+      "is": "kalla"
+    }
+  },
+  {
+    "id": "to-feel",
+    "tier": "core",
+    "gloss": "to feel",
+    "forms": {
+      "en": "to feel",
+      "sv": "känna sig",
+      "da": "føle",
+      "nl": "zich voelen",
+      "de": "sich fühlen",
+      "af": "voel",
+      "nb": "føle seg",
+      "is": "líða"
+    }
+  },
+  {
+    "id": "to-sit",
+    "tier": "core",
+    "gloss": "to sit",
+    "forms": {
+      "en": "to sit",
+      "sv": "sitta",
+      "da": "sidde",
+      "nl": "zitten",
+      "de": "sitzen",
+      "af": "sit",
+      "nb": "sitte",
+      "is": "sitja"
+    }
+  }
+]

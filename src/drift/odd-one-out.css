@@ -1,0 +1,17 @@
+/* The odd-one-out board. Shares the .drift screen's language inks (--dr-xx) and reveal box. */
+.drift .drift-odd-choices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2, 0.5rem); max-width: 28rem; }
+.drift .drift-odd-choices button { font-size: 1.5rem; font-weight: 600; min-height: 4rem; border-width: 2px; border-style: solid; }
+.drift .drift-odd-choices button[aria-disabled='true'] { cursor: default; }
+.drift .drift-odd-choices button.lang-en { color: var(--dr-en); }
+.drift .drift-odd-choices button.lang-de { color: var(--dr-de); }
+.drift .drift-odd-choices button.lang-nl { color: var(--dr-nl); }
+.drift .drift-odd-choices button.lang-af { color: var(--dr-af); }
+.drift .drift-odd-choices button.lang-sv { color: var(--dr-sv); }
+.drift .drift-odd-choices button.lang-nb { color: var(--dr-nb); }
+.drift .drift-odd-choices button.lang-da { color: var(--dr-da); }
+.drift .drift-odd-choices button.lang-is { color: var(--dr-is); }
+.drift .drift-odd-choices button.right { outline: 3px solid currentColor; outline-offset: 2px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .drift .drift-odd-choices button { transition: outline-color 0.2s ease-out; }
+}

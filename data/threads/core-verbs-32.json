@@ -1,0 +1,132 @@
+[
+  {
+    "id": "to-sell",
+    "tier": "core",
+    "gloss": "to sell",
+    "forms": {
+      "en": "to sell",
+      "sv": "sälja",
+      "da": "sælge",
+      "nl": "verkoopen",
+      "de": "verkaufen",
+      "af": "verkoop",
+      "nb": "selge",
+      "is": "selja"
+    }
+  },
+  {
+    "id": "to-repeat",
+    "tier": "core",
+    "gloss": "to repeat",
+    "forms": {
+      "en": "to repeat",
+      "sv": "upprepa",
+      "da": "gentage",
+      "nl": "herhalen",
+      "de": "wiederholen",
+      "af": "herhaal",
+      "nb": "gjenta",
+      "is": "endurtaka"
+    },
+    "rules": {
+      "de": [
+        "ea-o"
+      ]
+    }
+  },
+  {
+    "id": "to-swim",
+    "tier": "core",
+    "gloss": "to swim",
+    "forms": {
+      "en": "to swim",
+      "sv": "simma",
+      "da": "svømme",
+      "nl": "zwemmen",
+      "de": "schwimmen",
+      "af": "swem",
+      "nb": "svømme",
+      "is": "synda"
+    }
+  },
+  {
+    "id": "to-treat",
+    "tier": "core",
+    "gloss": "to treat",
+    "forms": {
+      "en": "to treat",
+      "sv": "traktera",
+      "da": "behandle",
+      "nl": "behandelen",
+      "de": "behandeln",
+      "af": "behandel",
+      "nb": "behandle",
+      "is": "meðhöndla"
+    }
+  },
+  {
+    "id": "to-push",
+    "tier": "core",
+    "gloss": "to push",
+    "forms": {
+      "en": "to push",
+      "sv": "stöta",
+      "da": "støde",
+      "nl": "stooten",
+      "de": "stossen",
+      "af": "stoot",
+      "nb": "skyve",
+      "is": "ýta"
+    }
+  },
+  {
+    "id": "to-wake-intrans",
+    "tier": "core",
+    "gloss": "to wake (intrans.)",
+    "forms": {
+      "en": "to wake (intrans.)",
+      "sv": "vakna",
+      "da": "vågne op",
+      "nl": "ontwaken",
+      "de": "erwachen",
+      "af": "wakker word",
+      "nb": "våkne",
+      "is": "vakna"
+    },
+    "rules": {
+      "de": [
+        "k-ch"
+      ]
+    }
+  },
+  {
+    "id": "to-cover",
+    "tier": "core",
+    "gloss": "to cover",
+    "forms": {
+      "en": "to cover",
+      "sv": "täcka",
+      "da": "dække",
+      "nl": "bedekken",
+      "de": "bedecken",
+      "af": "bedek",
+      "nb": "dekke",
+      "is": "hylja"
+    }
+  },
+  {
+    "id": "to-saw",
+    "tier": "core",
+    "gloss": "to saw",
+    "forms": {
+      "en": "to saw",
+      "sv": "såga",
+      "da": "save",
+      "nl": "zagen",
+      "de": "sägen",
+      "af": "saag",
+      "nb": "sage",
+      "is": "saga"
+    }
+  }
+]

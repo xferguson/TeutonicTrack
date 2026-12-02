@@ -1,0 +1,142 @@
+[
+  {
+    "id": "forest",
+    "tier": "core",
+    "gloss": "forest",
+    "forms": {
+      "en": "forest",
+      "sv": "skog",
+      "da": "Skov",
+      "nl": "bosch",
+      "de": "Wald",
+      "af": "bos",
+      "nb": "skog",
+      "is": "skógur"
+    }
+  },
+  {
+    "id": "current",
+    "tier": "core",
+    "gloss": "current",
+    "forms": {
+      "en": "current",
+      "sv": "ström",
+      "da": "Strøm",
+      "nl": "stroom",
+      "de": "Strömung",
+      "af": "stroom",
+      "nb": "strøm",
+      "is": "straumur"
+    }
+  },
+  {
+    "id": "snow",
+    "tier": "core",
+    "gloss": "snow",
+    "forms": {
+      "en": "snow",
+      "sv": "snö",
+      "da": "Sne",
+      "nl": "sneeuw",
+      "de": "Schnee",
+      "af": "sneeu",
+      "nb": "snø",
+      "is": "snjór"
+    }
+  },
+  {
+    "id": "storm",
+    "tier": "core",
+    "gloss": "storm",
+    "forms": {
+      "en": "storm",
+      "sv": "storm",
+      "da": "Storm",
+      "nl": "storm",
+      "de": "Sturm",
+      "af": "storm",
+      "nb": "storm",
+      "is": "stormur"
+    }
+  },
+  {
+    "id": "coast",
+    "tier": "core",
+    "gloss": "coast",
+    "forms": {
+      "en": "coast",
+      "sv": "kust",
+      "da": "Kyst",
+      "nl": "kust",
+      "de": "Küste",
+      "af": "kus",
+      "nb": "kyst",
+      "is": "strandlengja"
+    }
+  },
+  {
+    "id": "hill",
+    "tier": "core",
+    "gloss": "hill",
+    "forms": {
+      "en": "hill",
+      "sv": "kulle",
+      "da": "Bakke",
+      "nl": "heuvel",
+      "de": "Hügel",
+      "af": "heuwel",
+      "nb": "ås",
+      "is": "hæð"
+    }
+  },
+  {
+    "id": "sand",
+    "tier": "core",
+    "gloss": "sand",
+    "forms": {
+      "en": "sand",
+      "sv": "sand",
+      "da": "Sand",
+      "nl": "zand",
+      "de": "Sand",
+      "af": "sand",
+      "nb": "sand",
+      "is": "sandur"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    }
+  },
+  {
+    "id": "grass",
+    "tier": "core",
+    "gloss": "grass",
+    "forms": {
+      "en": "grass",
+      "sv": "gräs",
+      "da": "Græs",
+      "nl": "gras",
+      "de": "Gras",
+      "af": "gras",
+      "nb": "gress",
+      "is": "gras"
+    }
+  },
+  {
+    "id": "rock",
+    "tier": "core",
+    "gloss": "rock",
+    "forms": {
+      "en": "rock",
+      "sv": "klippa",
+      "da": "Klippe",
+      "nl": "rots",
+      "de": "Felsen",
+      "af": "rots",
+      "nb": "klippe",
+      "is": "klettur"
+    }
+  }
+]

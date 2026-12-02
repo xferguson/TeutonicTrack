@@ -1,0 +1,127 @@
+[
+  {
+    "id": "to-burst",
+    "tier": "core",
+    "gloss": "to burst",
+    "forms": {
+      "en": "to burst",
+      "sv": "brista",
+      "da": "briste",
+      "nl": "barsten",
+      "de": "platzen",
+      "af": "bars",
+      "nb": "sprekke",
+      "is": "springa"
+    }
+  },
+  {
+    "id": "to-harvest",
+    "tier": "core",
+    "gloss": "to harvest",
+    "forms": {
+      "en": "to harvest",
+      "sv": "skörda",
+      "da": "høste",
+      "nl": "oogsten",
+      "de": "ernten",
+      "af": "oes",
+      "nb": "høste",
+      "is": "uppskera"
+    }
+  },
+  {
+    "id": "to-dissolve",
+    "tier": "core",
+    "gloss": "to dissolve",
+    "forms": {
+      "en": "to dissolve",
+      "sv": "upplösa",
+      "da": "opløse",
+      "nl": "oplossen",
+      "de": "auflösen",
+      "af": "oplos",
+      "nb": "oppløse",
+      "is": "leysa upp"
+    }
+  },
+  {
+    "id": "to-bore-drill",
+    "tier": "core",
+    "gloss": "to bore (drill)",
+    "forms": {
+      "en": "to bore (drill)",
+      "sv": "borra",
+      "da": "bore",
+      "nl": "boren",
+      "de": "bohren",
+      "af": "boor",
+      "nb": "bore",
+      "is": "bora"
+    },
+    "rules": {
+      "da": [
+        "o-e"
+      ]
+    }
+  },
+  {
+    "id": "to-persuade",
+    "tier": "core",
+    "gloss": "to persuade",
+    "forms": {
+      "en": "to persuade",
+      "sv": "övertala",
+      "da": "overtale",
+      "nl": "overreden",
+      "de": "überreden",
+      "af": "oorreed",
+      "nb": "overtale",
+      "is": "telja á"
+    }
+  },
+  {
+    "id": "to-wind-around",
+    "tier": "core",
+    "gloss": "to wind around",
+    "forms": {
+      "en": "to wind around",
+      "sv": "vinda",
+      "da": "vinde",
+      "nl": "winden",
+      "de": "winden",
+      "af": "wikkel",
+      "nb": "vikle",
+      "is": "vefja"
+    }
+  },
+  {
+    "id": "to-hinder",
+    "tier": "core",
+    "gloss": "to hinder",
+    "forms": {
+      "en": "to hinder",
+      "sv": "hindra",
+      "da": "hindre",
+      "nl": "hinderen",
+      "de": "hindern",
+      "af": "hinder",
+      "nb": "hindre",
+      "is": "hindra"
+    }
+  },
+  {
+    "id": "to-creep",
+    "tier": "core",
+    "gloss": "to creep",
+    "forms": {
+      "en": "to creep",
+      "sv": "krypa",
+      "da": "krybe",
+      "nl": "kruipen",
+      "de": "kriechen",
+      "af": "kruip",
+      "nb": "krype",
+      "is": "skríða"
+    }
+  }
+]

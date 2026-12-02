@@ -1,0 +1,141 @@
+[
+  {
+    "id": "study",
+    "tier": "core",
+    "gloss": "study",
+    "forms": {
+      "en": "study",
+      "sv": "studium",
+      "da": "Studium",
+      "nl": "studie",
+      "de": "Studium",
+      "af": "studie",
+      "nb": "studium",
+      "is": "nám"
+    }
+  },
+  {
+    "id": "center",
+    "tier": "core",
+    "gloss": "center",
+    "forms": {
+      "en": "center",
+      "sv": "midt",
+      "da": "Midte",
+      "nl": "midden",
+      "de": "Mitte",
+      "af": "middel",
+      "nb": "midte",
+      "is": "miðja"
+    }
+  },
+  {
+    "id": "memory",
+    "tier": "core",
+    "gloss": "memory",
+    "forms": {
+      "en": "memory",
+      "sv": "minne",
+      "da": "Hukommelse",
+      "nl": "geheugen",
+      "de": "Gedächtnis",
+      "af": "geheue",
+      "nb": "hukommelse",
+      "is": "minni"
+    }
+  },
+  {
+    "id": "opening",
+    "tier": "core",
+    "gloss": "opening",
+    "forms": {
+      "en": "opening",
+      "sv": "öppning",
+      "da": "Åbning",
+      "nl": "opening",
+      "de": "Öffnung",
+      "af": "opening",
+      "nb": "åpning",
+      "is": "opnun"
+    },
+    "rules": {
+      "da": [
+        "p-b"
+      ],
+      "de": [
+        "p-f"
+      ]
+    }
+  },
+  {
+    "id": "duty",
+    "tier": "core",
+    "gloss": "duty",
+    "forms": {
+      "en": "duty",
+      "sv": "plikt",
+      "da": "Pligt",
+      "nl": "plicht",
+      "de": "Pflicht",
+      "af": "plig",
+      "nb": "plikt",
+      "is": "skylda"
+    }
+  },
+  {
+    "id": "seat-2",
+    "tier": "core",
+    "gloss": "seat (2)",
+    "forms": {
+      "en": "seat (2)",
+      "sv": "säte",
+      "da": "Sæde",
+      "nl": "zitting",
+      "de": "Sitz",
+      "af": "sitplek",
+      "nb": "sete",
+      "is": "sæti"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "nl": [
+        "s-z"
+      ],
+      "de": [
+        "t-tz"
+      ]
+    }
+  },
+  {
+    "id": "sense-meaning",
+    "tier": "core",
+    "gloss": "sense (meaning)",
+    "forms": {
+      "en": "sense (meaning)",
+      "sv": "betydelse",
+      "da": "Betydning",
+      "nl": "beteekenis",
+      "de": "Bedeutung",
+      "af": "betekenis",
+      "nb": "betydning",
+      "is": "merking"
+    }
+  },
+  {
+    "id": "rent",
+    "tier": "core",
+    "gloss": "rent",
+    "forms": {
+      "en": "rent",
+      "sv": "hyra",
+      "da": "Leje",
+      "nl": "huur",
+      "de": "Miete",
+      "af": "huur",
+      "nb": "leie",
+      "is": "leiga"
+    }
+  }
+]

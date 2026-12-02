@@ -1,0 +1,135 @@
+[
+  {
+    "id": "paw",
+    "tier": "core",
+    "gloss": "paw",
+    "forms": {
+      "en": "paw",
+      "sv": "tass",
+      "da": "Pote",
+      "nl": "poot",
+      "de": "Pfote",
+      "af": "poot",
+      "nb": "pote",
+      "is": "loppa"
+    },
+    "rules": {
+      "de": [
+        "p-pf"
+      ]
+    }
+  },
+  {
+    "id": "oyster",
+    "tier": "core",
+    "gloss": "oyster",
+    "forms": {
+      "en": "oyster",
+      "sv": "ostron",
+      "da": "Østers",
+      "nl": "oester",
+      "de": "Auster",
+      "af": "oester",
+      "nb": "østers",
+      "is": "ostra"
+    }
+  },
+  {
+    "id": "eel",
+    "tier": "core",
+    "gloss": "eel",
+    "forms": {
+      "en": "eel",
+      "sv": "ål",
+      "da": "Ål",
+      "nl": "aal",
+      "de": "Aal",
+      "af": "paling",
+      "nb": "ål",
+      "is": "áll"
+    }
+  },
+  {
+    "id": "claw",
+    "tier": "core",
+    "gloss": "claw",
+    "forms": {
+      "en": "claw",
+      "sv": "klo",
+      "da": "Klo",
+      "nl": "klauw",
+      "de": "Klaue",
+      "af": "klou",
+      "nb": "klo",
+      "is": "kló"
+    }
+  },
+  {
+    "id": "parrot",
+    "tier": "core",
+    "gloss": "parrot",
+    "forms": {
+      "en": "parrot",
+      "sv": "papegoja",
+      "da": "Papegøje",
+      "nl": "papegaai",
+      "de": "Papagei",
+      "af": "papegaai",
+      "nb": "papegøye",
+      "is": "páfagaukur"
+    }
+  },
+  {
+    "id": "moth",
+    "tier": "core",
+    "gloss": "moth",
+    "forms": {
+      "en": "moth",
+      "sv": "nattfjäril",
+      "da": "Møl",
+      "nl": "mot",
+      "de": "Motte",
+      "af": "mot",
+      "nb": "møll",
+      "is": "mölfluga"
+    }
+  },
+  {
+    "id": "flea",
+    "tier": "core",
+    "gloss": "flea",
+    "forms": {
+      "en": "flea",
+      "sv": "loppa",
+      "da": "Loppe",
+      "nl": "vloo",
+      "de": "Floh",
+      "af": "vlooi",
+      "nb": "loppe",
+      "is": "fló"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "wasp",
+    "tier": "core",
+    "gloss": "wasp",
+    "forms": {
+      "en": "wasp",
+      "sv": "geting",
+      "da": "Hveps",
+      "nl": "wesp",
+      "de": "Wespe",
+      "af": "perdeby",
+      "nb": "veps",
+      "is": "geitungur"
+    }
+  }
+]

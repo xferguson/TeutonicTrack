@@ -1,0 +1,127 @@
+[
+  {
+    "id": "to-be-busy-with",
+    "tier": "core",
+    "gloss": "to be busy with",
+    "forms": {
+      "en": "to be busy with",
+      "sv": "sysselsätta sig med",
+      "da": "beskæftige sig med",
+      "nl": "zich bezig houden met",
+      "de": "sich beschäftigen mit",
+      "af": "besig wees met",
+      "nb": "være opptatt med",
+      "is": "vera upptekinn af"
+    },
+    "rules": {
+      "nb": [
+        "th-d"
+      ]
+    }
+  },
+  {
+    "id": "to-solve",
+    "tier": "core",
+    "gloss": "to solve",
+    "forms": {
+      "en": "to solve",
+      "sv": "upplösa",
+      "da": "løse",
+      "nl": "oplossen",
+      "de": "lösen",
+      "af": "oplos",
+      "nb": "løse",
+      "is": "leysa"
+    }
+  },
+  {
+    "id": "to-fill",
+    "tier": "core",
+    "gloss": "to fill",
+    "forms": {
+      "en": "to fill",
+      "sv": "fylla",
+      "da": "fylde",
+      "nl": "vullen",
+      "de": "füllen",
+      "af": "vul",
+      "nb": "fylle",
+      "is": "fylla"
+    }
+  },
+  {
+    "id": "to-need",
+    "tier": "core",
+    "gloss": "to need",
+    "forms": {
+      "en": "to need",
+      "sv": "behöva",
+      "da": "behøve",
+      "nl": "noodig hebben",
+      "de": "brauchen",
+      "af": "nodig hê",
+      "nb": "trenge",
+      "is": "þurfa"
+    }
+  },
+  {
+    "id": "to-recognize",
+    "tier": "core",
+    "gloss": "to recognize",
+    "forms": {
+      "en": "to recognize",
+      "sv": "känna igen",
+      "da": "genkende",
+      "nl": "erkennen",
+      "de": "erkennen",
+      "af": "herken",
+      "nb": "gjenkjenne",
+      "is": "kannast við"
+    }
+  },
+  {
+    "id": "to-compare",
+    "tier": "core",
+    "gloss": "to compare",
+    "forms": {
+      "en": "to compare",
+      "sv": "jämföra",
+      "da": "sammenligne",
+      "nl": "vergelijken",
+      "de": "vergleichen",
+      "af": "vergelyk",
+      "nb": "sammenligne",
+      "is": "bera saman"
+    }
+  },
+  {
+    "id": "to-roll",
+    "tier": "core",
+    "gloss": "to roll",
+    "forms": {
+      "en": "to roll",
+      "sv": "rulla",
+      "da": "rulle",
+      "nl": "rollen",
+      "de": "rollen",
+      "af": "rol",
+      "nb": "rulle",
+      "is": "rúlla"
+    }
+  },
+  {
+    "id": "to-perform",
+    "tier": "core",
+    "gloss": "to perform",
+    "forms": {
+      "en": "to perform",
+      "sv": "utföra",
+      "da": "udføre",
+      "nl": "uitvoeren",
+      "de": "ausführen",
+      "af": "uitvoer",
+      "nb": "utføre",
+      "is": "framkvæma"
+    }
+  }
+]

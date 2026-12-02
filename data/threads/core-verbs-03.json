@@ -1,0 +1,137 @@
+[
+  {
+    "id": "to-go-in-vehicle",
+    "tier": "core",
+    "gloss": "to go (in vehicle)",
+    "forms": {
+      "en": "to go (in vehicle)",
+      "sv": "fara",
+      "da": "køre",
+      "nl": "rijden",
+      "de": "fahren",
+      "af": "ry",
+      "nb": "kjøre",
+      "is": "fara"
+    }
+  },
+  {
+    "id": "give",
+    "tier": "core",
+    "gloss": "to give",
+    "forms": {
+      "en": "to give",
+      "sv": "giva",
+      "da": "give",
+      "nl": "geven",
+      "de": "geben",
+      "af": "gee",
+      "nb": "gi",
+      "is": "gefa"
+    }
+  },
+  {
+    "id": "to-put",
+    "tier": "core",
+    "gloss": "to put",
+    "forms": {
+      "en": "to put",
+      "sv": "sätta",
+      "da": "sætte",
+      "nl": "zetten",
+      "de": "setzen",
+      "af": "sit",
+      "nb": "sette",
+      "is": "setja"
+    }
+  },
+  {
+    "id": "to-be-right",
+    "tier": "core",
+    "gloss": "to be right",
+    "forms": {
+      "en": "to be right",
+      "sv": "hava rätt",
+      "da": "hava Ret",
+      "nl": "gelijk hebben",
+      "de": "Recht haben",
+      "af": "gelyk hê",
+      "nb": "ha rett",
+      "is": "hafa rétt fyrir sér"
+    }
+  },
+  {
+    "id": "to-read",
+    "tier": "core",
+    "gloss": "to read",
+    "forms": {
+      "en": "to read",
+      "sv": "läsa",
+      "da": "læse",
+      "nl": "lezen",
+      "de": "lesen",
+      "af": "lees",
+      "nb": "lese",
+      "is": "lesa"
+    }
+  },
+  {
+    "id": "to-stand",
+    "tier": "core",
+    "gloss": "to stand",
+    "forms": {
+      "en": "to stand",
+      "sv": "stå",
+      "da": "stå",
+      "nl": "staan",
+      "de": "stehen",
+      "af": "staan",
+      "nb": "stå",
+      "is": "standa"
+    }
+  },
+  {
+    "id": "to-ask-put-a-question",
+    "tier": "core",
+    "gloss": "to ask (put a question)",
+    "forms": {
+      "en": "to ask (put a question)",
+      "sv": "fråga",
+      "da": "spørge",
+      "nl": "vragen",
+      "de": "fragen",
+      "af": "vra",
+      "nb": "spørre",
+      "is": "spyrja"
+    }
+  },
+  {
+    "id": "to-look-at",
+    "tier": "core",
+    "gloss": "to look at",
+    "forms": {
+      "en": "to look at",
+      "sv": "se på",
+      "da": "se på",
+      "nl": "aanzien",
+      "de": "ansehen",
+      "af": "kyk na",
+      "nb": "se på",
+      "is": "horfa á"
+    }
+  },
+  {
+    "id": "to-look",
+    "tier": "core",
+    "gloss": "to look",
+    "forms": {
+      "en": "to look",
+      "sv": "se ut",
+      "da": "se ud",
+      "nl": "uitzien",
+      "de": "aussehen",
+      "af": "lyk",
+      "nb": "se ut",
+      "is": "líta út"
+    }
+  }
+]

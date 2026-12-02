@@ -1,0 +1,133 @@
+[
+  {
+    "id": "sound",
+    "tier": "core",
+    "gloss": "sound",
+    "forms": {
+      "en": "sound",
+      "sv": "ljud",
+      "da": "Lyd",
+      "nl": "geluid",
+      "de": "Laut",
+      "af": "klank",
+      "nb": "lyd",
+      "is": "hljóð"
+    }
+  },
+  {
+    "id": "thought",
+    "tier": "core",
+    "gloss": "thought",
+    "forms": {
+      "en": "thought",
+      "sv": "tänkte",
+      "da": "Tanke",
+      "nl": "gedachte",
+      "de": "Gedanke",
+      "af": "gedagte",
+      "nb": "tanke",
+      "is": "hugsun"
+    },
+    "rules": {
+      "sv": [
+        "th-t"
+      ],
+      "da": [
+        "th-t"
+      ],
+      "nb": [
+        "th-t"
+      ]
+    }
+  },
+  {
+    "id": "want",
+    "tier": "core",
+    "gloss": "want",
+    "forms": {
+      "en": "want",
+      "sv": "brist",
+      "da": "Mangel",
+      "nl": "gebrek",
+      "de": "Mangel",
+      "af": "gebrek",
+      "nb": "mangel",
+      "is": "skortur"
+    }
+  },
+  {
+    "id": "journey",
+    "tier": "core",
+    "gloss": "journey",
+    "forms": {
+      "en": "journey",
+      "sv": "resa",
+      "da": "Rejse",
+      "nl": "reis",
+      "de": "Reise",
+      "af": "reis",
+      "nb": "reise",
+      "is": "ferð"
+    }
+  },
+  {
+    "id": "rest",
+    "tier": "core",
+    "gloss": "rest",
+    "forms": {
+      "en": "rest",
+      "sv": "vila",
+      "da": "Ro",
+      "nl": "rust",
+      "de": "Ruhe",
+      "af": "rus",
+      "nb": "hvile",
+      "is": "hvíld"
+    }
+  },
+  {
+    "id": "manager-2",
+    "tier": "core",
+    "gloss": "manager (2)",
+    "forms": {
+      "en": "manager (2)",
+      "sv": "ledare",
+      "da": "Leder",
+      "nl": "leider",
+      "de": "Leiter",
+      "af": "leier",
+      "nb": "leder",
+      "is": "leiðtogi"
+    }
+  },
+  {
+    "id": "piece",
+    "tier": "core",
+    "gloss": "piece",
+    "forms": {
+      "en": "piece",
+      "sv": "stycke",
+      "da": "Stykke",
+      "nl": "stuk",
+      "de": "Stück",
+      "af": "stuk",
+      "nb": "stykke",
+      "is": "stykki"
+    }
+  },
+  {
+    "id": "interest",
+    "tier": "core",
+    "gloss": "interest",
+    "forms": {
+      "en": "interest",
+      "sv": "intresse",
+      "da": "Interesse",
+      "nl": "belangstelling",
+      "de": "Interesse",
+      "af": "belangstelling",
+      "nb": "interesse",
+      "is": "áhugi"
+    }
+  }
+]

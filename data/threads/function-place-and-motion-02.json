@@ -1,0 +1,182 @@
+[
+  {
+    "id": "to-the-left",
+    "tier": "function",
+    "gloss": "to the left",
+    "forms": {
+      "en": "to the left",
+      "sv": "till vänster",
+      "da": "til venstre",
+      "nl": "links",
+      "de": "links",
+      "af": "links",
+      "nb": "til venstre",
+      "is": "til vinstri"
+    }
+  },
+  {
+    "id": "outside",
+    "tier": "function",
+    "gloss": "outside",
+    "forms": {
+      "en": "outside",
+      "sv": "utanför",
+      "da": "udenfor",
+      "nl": "buiten",
+      "de": "draussen",
+      "af": "buite",
+      "nb": "utenfor",
+      "is": "úti"
+    },
+    "rules": {
+      "sv": [
+        "ou-u"
+      ],
+      "da": [
+        "ou-u",
+        "t-d"
+      ],
+      "nl": [
+        "ou-ui"
+      ],
+      "de": [
+        "t-ss",
+        "ou-au"
+      ],
+      "af": [
+        "ou-ui"
+      ],
+      "nb": [
+        "ou-u"
+      ],
+      "is": [
+        "ou-u-acute"
+      ]
+    }
+  },
+  {
+    "id": "behind",
+    "tier": "function",
+    "gloss": "behind",
+    "forms": {
+      "en": "behind",
+      "sv": "bakom",
+      "da": "bagefter",
+      "nl": "achter",
+      "de": "hinten",
+      "af": "agter",
+      "nb": "bak",
+      "is": "aftan"
+    }
+  },
+  {
+    "id": "past-adv",
+    "tier": "function",
+    "gloss": "past (adverb)",
+    "forms": {
+      "en": "past (adverb)",
+      "sv": "förbi",
+      "da": "forbi",
+      "nl": "voorbij",
+      "de": "vorbei",
+      "af": "verby",
+      "nb": "forbi",
+      "is": "framhjá"
+    }
+  },
+  {
+    "id": "hence",
+    "tier": "function",
+    "gloss": "hence",
+    "forms": {
+      "en": "hence",
+      "sv": "härifrån",
+      "da": "herfra",
+      "nl": "van hier",
+      "de": "von hier",
+      "af": "van hier",
+      "nb": "herfra",
+      "is": "héðan"
+    }
+  },
+  {
+    "id": "above",
+    "tier": "function",
+    "gloss": "above",
+    "forms": {
+      "en": "above",
+      "sv": "ovanför",
+      "da": "ovenpå",
+      "nl": "boven",
+      "de": "oben",
+      "af": "bo",
+      "nb": "ovenfor",
+      "is": "uppi"
+    }
+  },
+  {
+    "id": "inside",
+    "tier": "function",
+    "gloss": "inside",
+    "forms": {
+      "en": "inside",
+      "sv": "innanför",
+      "da": "indenfor",
+      "nl": "binnen",
+      "de": "drinnen",
+      "af": "binne",
+      "nb": "innenfor",
+      "is": "inni"
+    }
+  },
+  {
+    "id": "near",
+    "tier": "function",
+    "gloss": "near",
+    "forms": {
+      "en": "near",
+      "sv": "nära",
+      "da": "nær",
+      "nl": "dichtbij",
+      "de": "nah",
+      "af": "naby",
+      "nb": "nær",
+      "is": "nálægt"
+    }
+  },
+  {
+    "id": "everywhere",
+    "tier": "function",
+    "gloss": "everywhere",
+    "forms": {
+      "en": "everywhere",
+      "sv": "överallt",
+      "da": "overalt",
+      "nl": "overal",
+      "de": "überall",
+      "af": "oral",
+      "nb": "overalt",
+      "is": "alls staðar"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
+    }
+  },
+  {
+    "id": "down",
+    "tier": "function",
+    "gloss": "down",
+    "forms": {
+      "en": "down",
+      "sv": "ned",
+      "da": "nedad",
+      "nl": "naar beneden",
+      "de": "hinab",
+      "af": "af",
+      "nb": "nedover",
+      "is": "niður"
+    }
+  }
+]

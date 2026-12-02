@@ -1,0 +1,137 @@
+[
+  {
+    "id": "license-plate",
+    "tier": "core",
+    "gloss": "license plate",
+    "forms": {
+      "en": "license plate",
+      "sv": "nummerplåt",
+      "da": "Nummerplade",
+      "nl": "nummerbord",
+      "de": "Nummernschild",
+      "af": "nommerplaat",
+      "nb": "registreringsskilt",
+      "is": "númeraplata"
+    }
+  },
+  {
+    "id": "piston",
+    "tier": "core",
+    "gloss": "piston",
+    "forms": {
+      "en": "piston",
+      "sv": "pistong",
+      "da": "Stempel",
+      "nl": "piston",
+      "de": "Kolben",
+      "af": "suier",
+      "nb": "stempel",
+      "is": "stimpill"
+    }
+  },
+  {
+    "id": "headlight",
+    "tier": "core",
+    "gloss": "headlight",
+    "forms": {
+      "en": "headlight",
+      "sv": "strålkastare",
+      "da": "Forlygte",
+      "nl": "koplicht",
+      "de": "Scheinwerfer",
+      "af": "koplig",
+      "nb": "frontlykt",
+      "is": "framljós"
+    }
+  },
+  {
+    "id": "crossroad",
+    "tier": "core",
+    "gloss": "crossroad",
+    "forms": {
+      "en": "crossroad",
+      "sv": "korsväg",
+      "da": "Korsvej",
+      "nl": "kruispunt",
+      "de": "Strassenkreuzung",
+      "af": "kruispad",
+      "nb": "veikryss",
+      "is": "gatnamót"
+    },
+    "rules": {
+      "da": [
+        "o-e"
+      ]
+    }
+  },
+  {
+    "id": "bumper",
+    "tier": "core",
+    "gloss": "bumper",
+    "forms": {
+      "en": "bumper",
+      "sv": "koffångare",
+      "da": "Kofanger",
+      "nl": "schokbreker",
+      "de": "Stossfänger",
+      "af": "stootskraper",
+      "nb": "støtfanger",
+      "is": "stuðari"
+    },
+    "rules": {
+      "de": [
+        "umlaut-e-ae"
+      ]
+    }
+  },
+  {
+    "id": "carburetor",
+    "tier": "core",
+    "gloss": "carburetor",
+    "forms": {
+      "en": "carburetor",
+      "sv": "förgasare",
+      "da": "Karburator",
+      "nl": "carburator",
+      "de": "Vergaser",
+      "af": "vergasser",
+      "nb": "forgasser",
+      "is": "blöndungur"
+    }
+  },
+  {
+    "id": "mudguard",
+    "tier": "core",
+    "gloss": "mudguard",
+    "forms": {
+      "en": "mudguard",
+      "sv": "stänkskärm",
+      "da": "Stænkskærm",
+      "nl": "spatbord",
+      "de": "Kotflügel",
+      "af": "modderskerm",
+      "nb": "skjerm",
+      "is": "aurhlíf"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "horsepower",
+    "tier": "core",
+    "gloss": "horsepower",
+    "forms": {
+      "en": "horsepower",
+      "sv": "hästkraft",
+      "da": "Hestekraft",
+      "nl": "paardekracht",
+      "de": "Pferdestärke",
+      "af": "perdekrag",
+      "nb": "hestekraft",
+      "is": "hestafl"
+    }
+  }
+]

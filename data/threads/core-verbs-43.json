@@ -1,0 +1,130 @@
+[
+  {
+    "id": "to-cure",
+    "tier": "core",
+    "gloss": "to cure",
+    "forms": {
+      "en": "to cure",
+      "sv": "bota",
+      "da": "helbrede",
+      "nl": "genezen",
+      "de": "heilen",
+      "af": "genees",
+      "nb": "helbrede",
+      "is": "lækna"
+    }
+  },
+  {
+    "id": "to-interfere",
+    "tier": "core",
+    "gloss": "to interfere",
+    "forms": {
+      "en": "to interfere",
+      "sv": "blanda sig",
+      "da": "blande sig",
+      "nl": "zich bemoeien",
+      "de": "sich einmischen",
+      "af": "inmeng",
+      "nb": "blande seg inn",
+      "is": "blanda sér í"
+    }
+  },
+  {
+    "id": "to-invite",
+    "tier": "core",
+    "gloss": "to invite",
+    "forms": {
+      "en": "to invite",
+      "sv": "inbjuda",
+      "da": "indbyde",
+      "nl": "uitnoodigen",
+      "de": "einladen",
+      "af": "nooi",
+      "nb": "invitere",
+      "is": "bjóða"
+    }
+  },
+  {
+    "id": "to-seize",
+    "tier": "core",
+    "gloss": "to seize",
+    "forms": {
+      "en": "to seize",
+      "sv": "gripa",
+      "da": "gribe",
+      "nl": "grijpen",
+      "de": "ergreifen",
+      "af": "gryp",
+      "nb": "gripe",
+      "is": "grípa"
+    }
+  },
+  {
+    "id": "to-forgive",
+    "tier": "core",
+    "gloss": "to forgive",
+    "forms": {
+      "en": "to forgive",
+      "sv": "förlåta",
+      "da": "tilgive",
+      "nl": "vergeven",
+      "de": "verzeihen",
+      "af": "vergewe",
+      "nb": "tilgi",
+      "is": "fyrirgefa"
+    }
+  },
+  {
+    "id": "to-protest",
+    "tier": "core",
+    "gloss": "to protest",
+    "forms": {
+      "en": "to protest",
+      "sv": "protestera",
+      "da": "protestere",
+      "nl": "protesteeren",
+      "de": "protestieren",
+      "af": "protesteer",
+      "nb": "protestere",
+      "is": "mótmæla"
+    }
+  },
+  {
+    "id": "to-sink-trans",
+    "tier": "core",
+    "gloss": "to sink (trans.)",
+    "forms": {
+      "en": "to sink (trans.)",
+      "sv": "sänka",
+      "da": "sænke",
+      "nl": "doen zinken",
+      "de": "versenken",
+      "af": "laat sink",
+      "nb": "senke",
+      "is": "sökkva"
+    }
+  },
+  {
+    "id": "to-quote",
+    "tier": "core",
+    "gloss": "to quote",
+    "forms": {
+      "en": "to quote",
+      "sv": "citera",
+      "da": "citere",
+      "nl": "citeeren",
+      "de": "zitieren",
+      "af": "aanhaal",
+      "nb": "sitere",
+      "is": "vitna í"
+    },
+    "rules": {
+      "da": [
+        "o-e"
+      ],
+      "de": [
+        "t-z"
+      ]
+    }
+  }
+]

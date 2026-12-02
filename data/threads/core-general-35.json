@@ -1,0 +1,140 @@
+[
+  {
+    "id": "wealth",
+    "tier": "core",
+    "gloss": "wealth",
+    "forms": {
+      "en": "wealth",
+      "sv": "rikedom",
+      "da": "Rigdom",
+      "nl": "rijkdom",
+      "de": "Reichtum",
+      "af": "rykdom",
+      "nb": "rikdom",
+      "is": "auður"
+    },
+    "rules": {
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ],
+      "is": [
+        "th-eth",
+        "ea-au"
+      ]
+    }
+  },
+  {
+    "id": "condition-stipulation",
+    "tier": "core",
+    "gloss": "condition (stipulation)",
+    "forms": {
+      "en": "condition (stipulation)",
+      "sv": "vilkor",
+      "da": "Betingelse",
+      "nl": "voorwaarde",
+      "de": "Bedingung",
+      "af": "voorwaarde",
+      "nb": "betingelse",
+      "is": "skilyrði"
+    }
+  },
+  {
+    "id": "fracture",
+    "tier": "core",
+    "gloss": "fracture",
+    "forms": {
+      "en": "fracture",
+      "sv": "brott",
+      "da": "Brud",
+      "nl": "breuk",
+      "de": "Bruch",
+      "af": "breuk",
+      "nb": "brudd",
+      "is": "brot"
+    }
+  },
+  {
+    "id": "revenge",
+    "tier": "core",
+    "gloss": "revenge",
+    "forms": {
+      "en": "revenge",
+      "sv": "hämnd",
+      "da": "Hævn",
+      "nl": "wraak",
+      "de": "Rache",
+      "af": "wraak",
+      "nb": "hevn",
+      "is": "hefnd"
+    }
+  },
+  {
+    "id": "discovery",
+    "tier": "core",
+    "gloss": "discovery",
+    "forms": {
+      "en": "discovery",
+      "sv": "upptäckt",
+      "da": "Opdagelse",
+      "nl": "ontdekking",
+      "de": "Entdeckung",
+      "af": "ontdekking",
+      "nb": "oppdagelse",
+      "is": "uppgötvun"
+    }
+  },
+  {
+    "id": "intention",
+    "tier": "core",
+    "gloss": "intention",
+    "forms": {
+      "en": "intention",
+      "sv": "avsikt",
+      "da": "Hensigt",
+      "nl": "voornemen",
+      "de": "Absicht",
+      "af": "voorneme",
+      "nb": "hensikt",
+      "is": "ásetningur"
+    }
+  },
+  {
+    "id": "anger",
+    "tier": "core",
+    "gloss": "anger",
+    "forms": {
+      "en": "anger",
+      "sv": "vrede",
+      "da": "Vrede",
+      "nl": "toorn",
+      "de": "Ärger",
+      "af": "woede",
+      "nb": "sinne",
+      "is": "reiði"
+    }
+  },
+  {
+    "id": "lecture",
+    "tier": "core",
+    "gloss": "lecture",
+    "forms": {
+      "en": "lecture",
+      "sv": "föredrag",
+      "da": "Foredrag",
+      "nl": "voordracht",
+      "de": "Der Vortrag",
+      "af": "lesing",
+      "nb": "foredrag",
+      "is": "fyrirlestur"
+    }
+  }
+]

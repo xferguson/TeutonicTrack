@@ -1,0 +1,175 @@
+[
+  {
+    "id": "net",
+    "tier": "core",
+    "gloss": "net",
+    "forms": {
+      "en": "net",
+      "sv": "nät",
+      "da": "Net",
+      "nl": "net",
+      "de": "Netz",
+      "af": "net",
+      "nb": "nett",
+      "is": "net"
+    },
+    "rules": {
+      "de": [
+        "t-tz"
+      ]
+    }
+  },
+  {
+    "id": "board",
+    "tier": "core",
+    "gloss": "board",
+    "forms": {
+      "en": "board",
+      "sv": "bräde",
+      "da": "Bræt",
+      "nl": "plank",
+      "de": "Brett",
+      "af": "plank",
+      "nb": "bord",
+      "is": "borð"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ],
+      "is": [
+        "d-eth"
+      ]
+    }
+  },
+  {
+    "id": "wire",
+    "tier": "core",
+    "gloss": "wire",
+    "forms": {
+      "en": "wire",
+      "sv": "tråd",
+      "da": "Tråd",
+      "nl": "draad",
+      "de": "Draht",
+      "af": "draad",
+      "nb": "tråd",
+      "is": "vír"
+    }
+  },
+  {
+    "id": "saw",
+    "tier": "core",
+    "gloss": "saw",
+    "forms": {
+      "en": "saw",
+      "sv": "såg",
+      "da": "Sav",
+      "nl": "zaag",
+      "de": "Säge",
+      "af": "saag",
+      "nb": "sag",
+      "is": "sög"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    }
+  },
+  {
+    "id": "tools",
+    "tier": "core",
+    "gloss": "tools",
+    "forms": {
+      "en": "tools",
+      "sv": "verktyg",
+      "da": "Værktøj",
+      "nl": "werktuig",
+      "de": "Werkzeug",
+      "af": "gereedskap",
+      "nb": "verktøy",
+      "is": "verkfæri"
+    }
+  },
+  {
+    "id": "ladder",
+    "tier": "core",
+    "gloss": "ladder",
+    "forms": {
+      "en": "ladder",
+      "sv": "stege",
+      "da": "Stige",
+      "nl": "ladder",
+      "de": "Leiter",
+      "af": "leer",
+      "nb": "stige",
+      "is": "stigi"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "gun",
+    "tier": "core",
+    "gloss": "gun",
+    "forms": {
+      "en": "gun",
+      "sv": "gevär",
+      "da": "Gevær",
+      "nl": "geweer",
+      "de": "Gewehr",
+      "af": "geweer",
+      "nb": "gevær",
+      "is": "byssa"
+    }
+  },
+  {
+    "id": "hammer",
+    "tier": "core",
+    "gloss": "hammer",
+    "forms": {
+      "en": "hammer",
+      "sv": "hammare",
+      "da": "Hammer",
+      "nl": "hamer",
+      "de": "Hammer",
+      "af": "hamer",
+      "nb": "hammer",
+      "is": "hamar"
+    }
+  },
+  {
+    "id": "spring",
+    "tier": "core",
+    "gloss": "spring",
+    "forms": {
+      "en": "spring",
+      "sv": "fjäder",
+      "da": "Fjeder",
+      "nl": "veer",
+      "de": "Feder",
+      "af": "veer",
+      "nb": "fjær",
+      "is": "gormur"
+    }
+  },
+  {
+    "id": "nut",
+    "tier": "core",
+    "gloss": "nut",
+    "forms": {
+      "en": "nut",
+      "sv": "mutter",
+      "da": "Møtrik",
+      "nl": "moer",
+      "de": "Mutter",
+      "af": "moer",
+      "nb": "mutter",
+      "is": "skrúfró"
+    }
+  }
+]

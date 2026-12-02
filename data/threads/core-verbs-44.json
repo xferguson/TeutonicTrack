@@ -1,0 +1,127 @@
+[
+  {
+    "id": "to-scream",
+    "tier": "core",
+    "gloss": "to scream",
+    "forms": {
+      "en": "to scream",
+      "sv": "skrika",
+      "da": "skrige",
+      "nl": "gillen",
+      "de": "schreien",
+      "af": "skree",
+      "nb": "skrike",
+      "is": "öskra"
+    }
+  },
+  {
+    "id": "to-bite",
+    "tier": "core",
+    "gloss": "to bite",
+    "forms": {
+      "en": "to bite",
+      "sv": "bita",
+      "da": "bide",
+      "nl": "bijten",
+      "de": "beißen",
+      "af": "byt",
+      "nb": "bite",
+      "is": "bíta"
+    }
+  },
+  {
+    "id": "to-shine",
+    "tier": "core",
+    "gloss": "to shine",
+    "forms": {
+      "en": "to shine",
+      "sv": "skina",
+      "da": "skinne",
+      "nl": "schijnen",
+      "de": "scheinen",
+      "af": "skyn",
+      "nb": "skinne",
+      "is": "skína"
+    }
+  },
+  {
+    "id": "to-smile",
+    "tier": "core",
+    "gloss": "to smile",
+    "forms": {
+      "en": "to smile",
+      "sv": "småle",
+      "da": "smile",
+      "nl": "glimlachen",
+      "de": "lächeln",
+      "af": "glimlag",
+      "nb": "smile",
+      "is": "brosa"
+    }
+  },
+  {
+    "id": "to-include",
+    "tier": "core",
+    "gloss": "to include",
+    "forms": {
+      "en": "to include",
+      "sv": "inneslutta",
+      "da": "indeslutte",
+      "nl": "insluiten",
+      "de": "einschliessen",
+      "af": "insluit",
+      "nb": "inkludere",
+      "is": "innifela"
+    }
+  },
+  {
+    "id": "to-distribute",
+    "tier": "core",
+    "gloss": "to distribute",
+    "forms": {
+      "en": "to distribute",
+      "sv": "fördela",
+      "da": "fordele",
+      "nl": "verdeelen",
+      "de": "verteilen",
+      "af": "versprei",
+      "nb": "fordele",
+      "is": "dreifa"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "to-bother-oneself-about",
+    "tier": "core",
+    "gloss": "to bother oneself about",
+    "forms": {
+      "en": "to bother oneself about",
+      "sv": "bry sig om",
+      "da": "bryde sig om",
+      "nl": "sich bekommeren om",
+      "de": "sich kümmern um",
+      "af": "bekommer hom oor",
+      "nb": "bry seg om",
+      "is": "skipta sér af"
+    }
+  },
+  {
+    "id": "to-deduce",
+    "tier": "core",
+    "gloss": "to deduce",
+    "forms": {
+      "en": "to deduce",
+      "sv": "sluta",
+      "da": "slutte",
+      "nl": "besluiten",
+      "de": "schliessen",
+      "af": "aflei",
+      "nb": "utlede",
+      "is": "álykta"
+    }
+  }
+]

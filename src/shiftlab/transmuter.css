@@ -1,0 +1,17 @@
+/* The Transmuter: rule tiles and the step-by-step change. Colours come from the theme tokens only. */
+.transmuter-home { margin-top: var(--space-4); }
+.transmuter-home .mode-button:disabled { border-style: dashed; border-color: var(--border); color: var(--muted); cursor: default; }
+.branch { margin: var(--space-3) 0; padding: var(--space-2) var(--space-3); border: 1px solid var(--border); border-left: 3px solid var(--lang, var(--accent)); border-radius: var(--radius); background: var(--card); }
+.branch.solved { border-color: var(--lang, var(--accent)); }
+.branch-form { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); margin: 0 0 var(--space-2); }
+.branch-form .target { color: var(--lang, var(--accent)); font-size: 1.25rem; font-weight: 700; }
+.tiles { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: var(--space-2); }
+.tile { min-height: var(--tap); padding: var(--space-2) 0.9rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); transition: background-color 0.2s ease, border-color 0.2s ease; text-align: left; }
+.tile[aria-pressed='true'] { border: 2px solid var(--lang, var(--accent)); font-weight: 700; }
+.tile:disabled { cursor: default; }
+.steps { margin: var(--space-2) 0 0; padding-left: var(--space-4); }
+.steps li { margin: var(--space-1) 0; overflow-wrap: anywhere; }
+.steps mark { background: transparent; color: var(--lang, var(--accent)); font-weight: 700; text-decoration: underline; text-underline-offset: 0.2em; }
+@media (prefers-reduced-motion: reduce) {
+  .tile { transition: none; }
+}

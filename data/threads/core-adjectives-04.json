@@ -1,0 +1,127 @@
+[
+  {
+    "id": "beautiful",
+    "tier": "core",
+    "gloss": "beautiful",
+    "forms": {
+      "en": "beautiful",
+      "sv": "skön",
+      "da": "smuk",
+      "nl": "mooi",
+      "de": "schön",
+      "af": "mooi",
+      "nb": "vakker",
+      "is": "fallegur"
+    }
+  },
+  {
+    "id": "ready",
+    "tier": "core",
+    "gloss": "ready",
+    "forms": {
+      "en": "ready",
+      "sv": "färdig",
+      "da": "færdig",
+      "nl": "klaar",
+      "de": "bereit",
+      "af": "gereed",
+      "nb": "ferdig",
+      "is": "tilbúinn"
+    }
+  },
+  {
+    "id": "next",
+    "tier": "core",
+    "gloss": "next",
+    "forms": {
+      "en": "next",
+      "sv": "näst",
+      "da": "næst",
+      "nl": "naast",
+      "de": "nächste",
+      "af": "volgende",
+      "nb": "neste",
+      "is": "næstur"
+    },
+    "rules": {
+      "de": [
+        "umlaut-e-ae"
+      ]
+    }
+  },
+  {
+    "id": "possible",
+    "tier": "core",
+    "gloss": "possible",
+    "forms": {
+      "en": "possible",
+      "sv": "möjlig",
+      "da": "mulig",
+      "nl": "mogelijk",
+      "de": "möglich",
+      "af": "moontlik",
+      "nb": "mulig",
+      "is": "mögulegur"
+    }
+  },
+  {
+    "id": "solid",
+    "tier": "core",
+    "gloss": "solid",
+    "forms": {
+      "en": "solid",
+      "sv": "fast",
+      "da": "fast",
+      "nl": "vast",
+      "de": "fest",
+      "af": "vas",
+      "nb": "fast",
+      "is": "fastur"
+    }
+  },
+  {
+    "id": "black",
+    "tier": "core",
+    "gloss": "black",
+    "forms": {
+      "en": "black",
+      "sv": "svart",
+      "da": "sort",
+      "nl": "zwart",
+      "de": "schwarz",
+      "af": "swart",
+      "nb": "svart",
+      "is": "svartur"
+    }
+  },
+  {
+    "id": "early-adj",
+    "tier": "core",
+    "gloss": "early (adjective)",
+    "forms": {
+      "en": "early (adjective)",
+      "sv": "tidig",
+      "da": "tidlig",
+      "nl": "vroeg",
+      "de": "früh",
+      "af": "vroeg",
+      "nb": "tidlig",
+      "is": "snemmbúinn"
+    }
+  },
+  {
+    "id": "strong",
+    "tier": "core",
+    "gloss": "strong",
+    "forms": {
+      "en": "strong",
+      "sv": "stark",
+      "da": "stærk",
+      "nl": "sterk",
+      "de": "stark",
+      "af": "sterk",
+      "nb": "sterk",
+      "is": "sterkur"
+    }
+  }
+]

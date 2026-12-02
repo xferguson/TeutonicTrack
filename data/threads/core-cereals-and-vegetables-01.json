@@ -1,0 +1,172 @@
+[
+  {
+    "id": "rice",
+    "tier": "core",
+    "gloss": "rice",
+    "forms": {
+      "en": "rice",
+      "sv": "ris",
+      "da": "Ris",
+      "nl": "rijst",
+      "de": "Reis",
+      "af": "rys",
+      "nb": "ris",
+      "is": "hrísgrjón"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nl": [
+        "i-ij"
+      ],
+      "de": [
+        "i-ei"
+      ],
+      "af": [
+        "i-y"
+      ],
+      "nb": [
+        "i-i"
+      ],
+      "is": [
+        "i-i-acute"
+      ]
+    }
+  },
+  {
+    "id": "onion",
+    "tier": "core",
+    "gloss": "onion",
+    "forms": {
+      "en": "onion",
+      "sv": "lök",
+      "da": "Løg",
+      "nl": "ui",
+      "de": "Zwiebel",
+      "af": "ui",
+      "nb": "løk",
+      "is": "laukur"
+    }
+  },
+  {
+    "id": "potato",
+    "tier": "core",
+    "gloss": "potato",
+    "forms": {
+      "en": "potato",
+      "sv": "potatis",
+      "da": "Kartoffel",
+      "nl": "aardappel",
+      "de": "Kartoffel",
+      "af": "aartappel",
+      "nb": "potet",
+      "is": "kartafla"
+    }
+  },
+  {
+    "id": "garlic",
+    "tier": "core",
+    "gloss": "garlic",
+    "forms": {
+      "en": "garlic",
+      "sv": "vitlök",
+      "da": "Hvidløg",
+      "nl": "knoflook",
+      "de": "Knoblauch",
+      "af": "knoffel",
+      "nb": "hvitløk",
+      "is": "hvítlaukur"
+    }
+  },
+  {
+    "id": "wheat",
+    "tier": "core",
+    "gloss": "wheat",
+    "forms": {
+      "en": "wheat",
+      "sv": "hvete",
+      "da": "Hvede",
+      "nl": "tarwe",
+      "de": "Weizen",
+      "af": "koring",
+      "nb": "hvete",
+      "is": "hveiti"
+    },
+    "rules": {
+      "da": [
+        "wh-hv",
+        "t-d"
+      ],
+      "nb": [
+        "wh-hv"
+      ],
+      "is": [
+        "wh-hv"
+      ]
+    }
+  },
+  {
+    "id": "cabbage",
+    "tier": "core",
+    "gloss": "cabbage",
+    "forms": {
+      "en": "cabbage",
+      "sv": "kål",
+      "da": "Kål",
+      "nl": "kool",
+      "de": "Kohl",
+      "af": "kool",
+      "nb": "kål",
+      "is": "kál"
+    }
+  },
+  {
+    "id": "lettuce",
+    "tier": "core",
+    "gloss": "lettuce",
+    "forms": {
+      "en": "lettuce",
+      "sv": "sallad",
+      "da": "Salat",
+      "nl": "sla",
+      "de": "Kopfsalat",
+      "af": "blaarslaai",
+      "nb": "salat",
+      "is": "salat"
+    }
+  },
+  {
+    "id": "mushroom",
+    "tier": "core",
+    "gloss": "mushroom",
+    "forms": {
+      "en": "mushroom",
+      "sv": "svamp",
+      "da": "Svamp",
+      "nl": "paddestoel",
+      "de": "Pilz",
+      "af": "sampioen",
+      "nb": "sopp",
+      "is": "sveppur"
+    }
+  },
+  {
+    "id": "barley",
+    "tier": "core",
+    "gloss": "barley",
+    "forms": {
+      "en": "barley",
+      "sv": "korn",
+      "da": "Byg",
+      "nl": "gerst",
+      "de": "Gerste",
+      "af": "gars",
+      "nb": "bygg",
+      "is": "bygg"
+    }
+  }
+]

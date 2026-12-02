@@ -1,0 +1,197 @@
+[
+  {
+    "id": "fish",
+    "tier": "core",
+    "gloss": "fish",
+    "forms": {
+      "en": "fish",
+      "sv": "fisk",
+      "da": "Fisk",
+      "nl": "visch",
+      "de": "Fisch",
+      "af": "vis",
+      "nb": "fisk",
+      "is": "fiskur"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "nl": [
+        "sh-sch",
+        "f-v"
+      ],
+      "de": [
+        "sh-sch"
+      ],
+      "af": [
+        "f-v"
+      ],
+      "nb": [
+        "sh-sk"
+      ],
+      "is": [
+        "sh-sk"
+      ]
+    }
+  },
+  {
+    "id": "duck",
+    "tier": "core",
+    "gloss": "duck",
+    "forms": {
+      "en": "duck",
+      "sv": "anka",
+      "da": "And",
+      "nl": "eend",
+      "de": "Ente",
+      "af": "eend",
+      "nb": "and",
+      "is": "önd"
+    }
+  },
+  {
+    "id": "tail",
+    "tier": "core",
+    "gloss": "tail",
+    "forms": {
+      "en": "tail",
+      "sv": "svans",
+      "da": "Hale",
+      "nl": "staart",
+      "de": "Schwanz",
+      "af": "stert",
+      "nb": "hale",
+      "is": "skott"
+    }
+  },
+  {
+    "id": "fox",
+    "tier": "core",
+    "gloss": "fox",
+    "forms": {
+      "en": "fox",
+      "sv": "räv",
+      "da": "Ræv",
+      "nl": "vos",
+      "de": "Fuchs",
+      "af": "vos",
+      "nb": "rev",
+      "is": "refur"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "horn",
+    "tier": "core",
+    "gloss": "horn",
+    "forms": {
+      "en": "horn",
+      "sv": "horn",
+      "da": "Horn",
+      "nl": "hoorn",
+      "de": "Horn",
+      "af": "horing",
+      "nb": "horn",
+      "is": "horn"
+    }
+  },
+  {
+    "id": "mouse",
+    "tier": "core",
+    "gloss": "mouse",
+    "forms": {
+      "en": "mouse",
+      "sv": "råtta",
+      "da": "Mus",
+      "nl": "muis",
+      "de": "Maus",
+      "af": "muis",
+      "nb": "mus",
+      "is": "mús"
+    },
+    "rules": {
+      "da": [
+        "ou-u"
+      ],
+      "nl": [
+        "ou-ui"
+      ],
+      "de": [
+        "ou-au"
+      ],
+      "af": [
+        "ou-ui"
+      ],
+      "nb": [
+        "ou-u"
+      ],
+      "is": [
+        "ou-u-acute"
+      ]
+    }
+  },
+  {
+    "id": "cow",
+    "tier": "core",
+    "gloss": "cow",
+    "forms": {
+      "en": "cow",
+      "sv": "ko",
+      "da": "Ko",
+      "nl": "koe",
+      "de": "Kuh",
+      "af": "koei",
+      "nb": "ku",
+      "is": "kýr"
+    }
+  },
+  {
+    "id": "pig",
+    "tier": "core",
+    "gloss": "pig",
+    "forms": {
+      "en": "pig",
+      "sv": "svin",
+      "da": "Svin",
+      "nl": "varken",
+      "de": "Schwein",
+      "af": "vark",
+      "nb": "gris",
+      "is": "svín"
+    }
+  },
+  {
+    "id": "fly",
+    "tier": "core",
+    "gloss": "fly",
+    "forms": {
+      "en": "fly",
+      "sv": "fluga",
+      "da": "Flue",
+      "nl": "vlieg",
+      "de": "Fliege",
+      "af": "vlieg",
+      "nb": "flue",
+      "is": "fluga"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  }
+]

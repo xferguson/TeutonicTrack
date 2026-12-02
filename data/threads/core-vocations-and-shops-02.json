@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lawyer",
+    "tier": "core",
+    "gloss": "lawyer",
+    "forms": {
+      "en": "lawyer",
+      "sv": "advokat",
+      "da": "Sagfører",
+      "nl": "advocaat",
+      "de": "Rechtsanwalt",
+      "af": "prokureur",
+      "nb": "advokat",
+      "is": "lögfræðingur"
+    }
+  },
+  {
+    "id": "singer",
+    "tier": "core",
+    "gloss": "singer",
+    "forms": {
+      "en": "singer",
+      "sv": "sängare",
+      "da": "Sanger",
+      "nl": "zanger",
+      "de": "Sänger",
+      "af": "sanger",
+      "nb": "sanger",
+      "is": "söngvari"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    }
+  },
+  {
+    "id": "officer",
+    "tier": "core",
+    "gloss": "officer",
+    "forms": {
+      "en": "officer",
+      "sv": "officer",
+      "da": "Officer",
+      "nl": "officier",
+      "de": "Offizier",
+      "af": "offisier",
+      "nb": "offiser",
+      "is": "liðsforingi"
+    }
+  },
+  {
+    "id": "soldier",
+    "tier": "core",
+    "gloss": "soldier",
+    "forms": {
+      "en": "soldier",
+      "sv": "soldat",
+      "da": "Soldat",
+      "nl": "soldaat",
+      "de": "Soldat",
+      "af": "soldaat",
+      "nb": "soldat",
+      "is": "hermaður"
+    }
+  },
+  {
+    "id": "engineer",
+    "tier": "core",
+    "gloss": "engineer",
+    "forms": {
+      "en": "engineer",
+      "sv": "ingenjör",
+      "da": "Ingeniør",
+      "nl": "ingenieur",
+      "de": "Ingenieur",
+      "af": "ingenieur",
+      "nb": "ingeniør",
+      "is": "verkfræðingur"
+    },
+    "rules": {
+      "nl": [
+        "ee-ie"
+      ],
+      "de": [
+        "ee-ie"
+      ],
+      "af": [
+        "ee-ie"
+      ]
+    }
+  },
+  {
+    "id": "nurse",
+    "tier": "core",
+    "gloss": "nurse",
+    "forms": {
+      "en": "nurse",
+      "sv": "sjuksköterska",
+      "da": "Sygeplejerske",
+      "nl": "verpleegster",
+      "de": "Krankenschwester",
+      "af": "verpleegster",
+      "nb": "sykepleier",
+      "is": "hjúkrunarfræðingur"
+    }
+  },
+  {
+    "id": "official",
+    "tier": "core",
+    "gloss": "official",
+    "forms": {
+      "en": "official",
+      "sv": "ämbetsman",
+      "da": "Embedsmand",
+      "nl": "ambtenaar",
+      "de": "Beamte",
+      "af": "amptenaar",
+      "nb": "embetsmann",
+      "is": "embættismaður"
+    }
+  },
+  {
+    "id": "peasant",
+    "tier": "core",
+    "gloss": "peasant",
+    "forms": {
+      "en": "peasant",
+      "sv": "bonde",
+      "da": "Bonde",
+      "nl": "boer",
+      "de": "Bauer",
+      "af": "boer",
+      "nb": "bonde",
+      "is": "bóndi"
+    },
+    "rules": {
+      "de": [
+        "ea-au"
+      ]
+    }
+  },
+  {
+    "id": "caf",
+    "tier": "core",
+    "gloss": "café",
+    "forms": {
+      "en": "café",
+      "sv": "café",
+      "da": "Kafé",
+      "nl": "café",
+      "de": "Café",
+      "af": "kafee",
+      "nb": "kafé",
+      "is": "kaffihús"
+    }
+  }
+]

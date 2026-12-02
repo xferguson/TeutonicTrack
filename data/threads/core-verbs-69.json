@@ -1,0 +1,127 @@
+[
+  {
+    "id": "to-defy",
+    "tier": "core",
+    "gloss": "to defy",
+    "forms": {
+      "en": "to defy",
+      "sv": "utfordra",
+      "da": "udfordre",
+      "nl": "uitdagen",
+      "de": "herausfordern",
+      "af": "uitdaag",
+      "nb": "utfordre",
+      "is": "ögra"
+    }
+  },
+  {
+    "id": "to-plunder",
+    "tier": "core",
+    "gloss": "to plunder",
+    "forms": {
+      "en": "to plunder",
+      "sv": "plundra",
+      "da": "plyndre",
+      "nl": "plunderen",
+      "de": "plündern",
+      "af": "plunder",
+      "nb": "plyndre",
+      "is": "ræna"
+    }
+  },
+  {
+    "id": "to-breed-intrans",
+    "tier": "core",
+    "gloss": "to breed (intrans.)",
+    "forms": {
+      "en": "to breed (intrans.)",
+      "sv": "avla",
+      "da": "yngle",
+      "nl": "voortbrengen",
+      "de": "sich vernehren",
+      "af": "broei",
+      "nb": "yngle",
+      "is": "fjölga sér"
+    }
+  },
+  {
+    "id": "to-undress",
+    "tier": "core",
+    "gloss": "to undress",
+    "forms": {
+      "en": "to undress",
+      "sv": "kläda av sig",
+      "da": "klæde sig af",
+      "nl": "ontkleeden",
+      "de": "sich ausziehen",
+      "af": "uittrek",
+      "nb": "kle av seg",
+      "is": "afklæðast"
+    }
+  },
+  {
+    "id": "to-converge",
+    "tier": "core",
+    "gloss": "to converge",
+    "forms": {
+      "en": "to converge",
+      "sv": "löpa samman",
+      "da": "løbe sammen",
+      "nl": "samenloopen",
+      "de": "zusammenlaufen",
+      "af": "saamloop",
+      "nb": "konvergere",
+      "is": "renna saman"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    }
+  },
+  {
+    "id": "to-lubricate",
+    "tier": "core",
+    "gloss": "to lubricate",
+    "forms": {
+      "en": "to lubricate",
+      "sv": "smörja",
+      "da": "smøre",
+      "nl": "smeren",
+      "de": "schmieren",
+      "af": "smeer",
+      "nb": "smøre",
+      "is": "smyrja"
+    }
+  },
+  {
+    "id": "to-compete",
+    "tier": "core",
+    "gloss": "to compete",
+    "forms": {
+      "en": "to compete",
+      "sv": "konkurera",
+      "da": "konkurrere",
+      "nl": "mededingen",
+      "de": "konkurrieren",
+      "af": "meeding",
+      "nb": "konkurrere",
+      "is": "keppa"
+    }
+  },
+  {
+    "id": "to-contradict",
+    "tier": "core",
+    "gloss": "to contradict",
+    "forms": {
+      "en": "to contradict",
+      "sv": "motsäga",
+      "da": "modsige",
+      "nl": "tegenspreken",
+      "de": "widersprechen",
+      "af": "weerspreek",
+      "nb": "motsi",
+      "is": "andmæla"
+    }
+  }
+]

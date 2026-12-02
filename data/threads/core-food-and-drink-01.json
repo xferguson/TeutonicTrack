@@ -1,0 +1,235 @@
+[
+  {
+    "id": "coffee",
+    "tier": "core",
+    "gloss": "coffee",
+    "forms": {
+      "en": "coffee",
+      "sv": "kaffe",
+      "da": "Kaffe",
+      "nl": "koffie",
+      "de": "Kaffee",
+      "af": "koffie",
+      "nb": "kaffe",
+      "is": "kaffi"
+    },
+    "rules": {
+      "nl": [
+        "ee-ie"
+      ],
+      "af": [
+        "ee-ie"
+      ]
+    }
+  },
+  {
+    "id": "beer",
+    "tier": "core",
+    "gloss": "beer",
+    "forms": {
+      "en": "beer",
+      "sv": "öl",
+      "da": "Øl",
+      "nl": "bier",
+      "de": "Bier",
+      "af": "bier",
+      "nb": "øl",
+      "is": "bjór"
+    },
+    "rules": {
+      "nl": [
+        "ee-ie"
+      ],
+      "de": [
+        "ee-ie"
+      ],
+      "af": [
+        "ee-ie"
+      ]
+    }
+  },
+  {
+    "id": "oil",
+    "tier": "core",
+    "gloss": "oil",
+    "forms": {
+      "en": "oil",
+      "sv": "olja",
+      "da": "Olie",
+      "nl": "olie",
+      "de": "Öl",
+      "af": "olie",
+      "nb": "olje",
+      "is": "olía"
+    }
+  },
+  {
+    "id": "wine",
+    "tier": "core",
+    "gloss": "wine",
+    "forms": {
+      "en": "wine",
+      "sv": "vin",
+      "da": "Vin",
+      "nl": "wijn",
+      "de": "Wein",
+      "af": "wyn",
+      "nb": "vin",
+      "is": "vín"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nl": [
+        "i-ij"
+      ],
+      "de": [
+        "i-ei"
+      ],
+      "af": [
+        "i-y"
+      ],
+      "nb": [
+        "i-i"
+      ],
+      "is": [
+        "i-i-acute"
+      ]
+    }
+  },
+  {
+    "id": "tea",
+    "tier": "core",
+    "gloss": "tea",
+    "forms": {
+      "en": "tea",
+      "sv": "te",
+      "da": "Te",
+      "nl": "thee",
+      "de": "Tee",
+      "af": "tee",
+      "nb": "te",
+      "is": "te"
+    }
+  },
+  {
+    "id": "fat",
+    "tier": "core",
+    "gloss": "fat",
+    "forms": {
+      "en": "fat",
+      "sv": "fett",
+      "da": "Fedt",
+      "nl": "vet",
+      "de": "Fett",
+      "af": "vet",
+      "nb": "fett",
+      "is": "fita"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "breakfast",
+    "tier": "core",
+    "gloss": "breakfast",
+    "forms": {
+      "en": "breakfast",
+      "sv": "frukost",
+      "da": "Morgenmad",
+      "nl": "ontbijt",
+      "de": "Frühstück",
+      "af": "ontbyt",
+      "nb": "frokost",
+      "is": "morgunverður"
+    }
+  },
+  {
+    "id": "bread",
+    "tier": "core",
+    "gloss": "bread",
+    "forms": {
+      "en": "bread",
+      "sv": "bröd",
+      "da": "Brød",
+      "nl": "brood",
+      "de": "Brot",
+      "af": "brood",
+      "nb": "brød",
+      "is": "brauð"
+    },
+    "rules": {
+      "sv": [
+        "ea-o-umlaut"
+      ],
+      "da": [
+        "ea-o-umlaut"
+      ],
+      "nl": [
+        "ea-oo"
+      ],
+      "de": [
+        "d-t",
+        "ea-o"
+      ],
+      "af": [
+        "ea-oo"
+      ],
+      "nb": [
+        "ea-o-umlaut"
+      ],
+      "is": [
+        "d-eth",
+        "ea-au"
+      ]
+    }
+  },
+  {
+    "id": "milk",
+    "tier": "core",
+    "gloss": "milk",
+    "forms": {
+      "en": "milk",
+      "sv": "mjölk",
+      "da": "Mælk",
+      "nl": "melk",
+      "de": "Milch",
+      "af": "melk",
+      "nb": "melk",
+      "is": "mjólk"
+    },
+    "rules": {
+      "de": [
+        "k-ch"
+      ]
+    }
+  },
+  {
+    "id": "egg",
+    "tier": "core",
+    "gloss": "egg",
+    "forms": {
+      "en": "egg",
+      "sv": "ägg",
+      "da": "Æg",
+      "nl": "ei",
+      "de": "Ei",
+      "af": "eier",
+      "nb": "egg",
+      "is": "egg"
+    }
+  }
+]

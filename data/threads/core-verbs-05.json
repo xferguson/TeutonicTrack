@@ -1,0 +1,127 @@
+[
+  {
+    "id": "to-use",
+    "tier": "core",
+    "gloss": "to use",
+    "forms": {
+      "en": "to use",
+      "sv": "bruka",
+      "da": "bruge",
+      "nl": "gebruiken",
+      "de": "gebrauchen",
+      "af": "gebruik",
+      "nb": "bruke",
+      "is": "nota"
+    }
+  },
+  {
+    "id": "to-wait",
+    "tier": "core",
+    "gloss": "to wait",
+    "forms": {
+      "en": "to wait",
+      "sv": "vänta",
+      "da": "vente",
+      "nl": "wachten",
+      "de": "warten",
+      "af": "wag",
+      "nb": "vente",
+      "is": "bíða"
+    }
+  },
+  {
+    "id": "to-side-with",
+    "tier": "core",
+    "gloss": "to side with",
+    "forms": {
+      "en": "to side with",
+      "sv": "hålla med",
+      "da": "holde med",
+      "nl": "partij kiezen voor",
+      "de": "Partei nehmen für",
+      "af": "kant kies met",
+      "nb": "ta parti for",
+      "is": "taka afstöðu með"
+    },
+    "rules": {
+      "is": [
+        "th-eth"
+      ]
+    }
+  },
+  {
+    "id": "to-pay",
+    "tier": "core",
+    "gloss": "to pay",
+    "forms": {
+      "en": "to pay",
+      "sv": "betala",
+      "da": "betale",
+      "nl": "betalen",
+      "de": "bezahlen",
+      "af": "betaal",
+      "nb": "betale",
+      "is": "borga"
+    }
+  },
+  {
+    "id": "to-live-dwell",
+    "tier": "core",
+    "gloss": "to live (dwell)",
+    "forms": {
+      "en": "to live (dwell)",
+      "sv": "bo",
+      "da": "bo",
+      "nl": "wonen",
+      "de": "wohnen",
+      "af": "woon",
+      "nb": "bo",
+      "is": "búa"
+    }
+  },
+  {
+    "id": "to-write",
+    "tier": "core",
+    "gloss": "to write",
+    "forms": {
+      "en": "to write",
+      "sv": "skriva",
+      "da": "skrive",
+      "nl": "schrijven",
+      "de": "schreiben",
+      "af": "skryf",
+      "nb": "skrive",
+      "is": "skrifa"
+    }
+  },
+  {
+    "id": "to-speak",
+    "tier": "core",
+    "gloss": "to speak",
+    "forms": {
+      "en": "to speak",
+      "sv": "tala",
+      "da": "tale",
+      "nl": "spreken",
+      "de": "sprechen",
+      "af": "praat",
+      "nb": "snakke",
+      "is": "tala"
+    }
+  },
+  {
+    "id": "to-bring",
+    "tier": "core",
+    "gloss": "to bring",
+    "forms": {
+      "en": "to bring",
+      "sv": "hämta",
+      "da": "bringe",
+      "nl": "brengen",
+      "de": "bringen",
+      "af": "bring",
+      "nb": "bringe",
+      "is": "koma með"
+    }
+  }
+]

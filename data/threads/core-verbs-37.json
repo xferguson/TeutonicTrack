@@ -1,0 +1,127 @@
+[
+  {
+    "id": "to-behave",
+    "tier": "core",
+    "gloss": "to behave",
+    "forms": {
+      "en": "to behave",
+      "sv": "uppföra sig",
+      "da": "opføre sig",
+      "nl": "zich gedragen",
+      "de": "sich betragen",
+      "af": "gedra",
+      "nb": "oppføre seg",
+      "is": "hegða sér"
+    }
+  },
+  {
+    "id": "to-pick-up",
+    "tier": "core",
+    "gloss": "to pick up",
+    "forms": {
+      "en": "to pick up",
+      "sv": "plocka upp",
+      "da": "tage op",
+      "nl": "oprapen",
+      "de": "auflesen",
+      "af": "optel",
+      "nb": "plukke opp",
+      "is": "taka upp"
+    }
+  },
+  {
+    "id": "to-ring-intrans",
+    "tier": "core",
+    "gloss": "to ring (intrans.)",
+    "forms": {
+      "en": "to ring (intrans.)",
+      "sv": "ringa",
+      "da": "klinge",
+      "nl": "luiden",
+      "de": "läuten",
+      "af": "lui",
+      "nb": "ringe",
+      "is": "hljóma"
+    }
+  },
+  {
+    "id": "to-kiss",
+    "tier": "core",
+    "gloss": "to kiss",
+    "forms": {
+      "en": "to kiss",
+      "sv": "kyssa",
+      "da": "kysse",
+      "nl": "kussen",
+      "de": "küssen",
+      "af": "soen",
+      "nb": "kysse",
+      "is": "kyssa"
+    }
+  },
+  {
+    "id": "to-attract",
+    "tier": "core",
+    "gloss": "to attract",
+    "forms": {
+      "en": "to attract",
+      "sv": "tildraga",
+      "da": "tiltrække",
+      "nl": "aantrekken",
+      "de": "anziehen",
+      "af": "aantrek",
+      "nb": "tiltrekke",
+      "is": "draga að sér"
+    }
+  },
+  {
+    "id": "to-doubt",
+    "tier": "core",
+    "gloss": "to doubt",
+    "forms": {
+      "en": "to doubt",
+      "sv": "tvivla",
+      "da": "tvivle",
+      "nl": "twijfelen",
+      "de": "zweifeln",
+      "af": "twyfel",
+      "nb": "tvile",
+      "is": "efast"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    }
+  },
+  {
+    "id": "to-feed-people",
+    "tier": "core",
+    "gloss": "to feed (people)",
+    "forms": {
+      "en": "to feed (people)",
+      "sv": "nära",
+      "da": "(er) nære",
+      "nl": "voeden",
+      "de": "(er) nähren",
+      "af": "voed",
+      "nb": "made",
+      "is": "næra"
+    }
+  },
+  {
+    "id": "to-fall-in-love-with",
+    "tier": "core",
+    "gloss": "to fall in love with",
+    "forms": {
+      "en": "to fall in love with",
+      "sv": "förälska sig",
+      "da": "forelske sig",
+      "nl": "verliefd worden op",
+      "de": "sich verlieben in",
+      "af": "verlief raak op",
+      "nb": "forelske seg i",
+      "is": "verða ástfanginn af"
+    }
+  }
+]

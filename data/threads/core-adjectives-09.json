@@ -1,0 +1,136 @@
+[
+  {
+    "id": "dear-expensive",
+    "tier": "core",
+    "gloss": "dear (expensive)",
+    "forms": {
+      "en": "dear (expensive)",
+      "sv": "dyr",
+      "da": "dyr",
+      "nl": "duur",
+      "de": "teuer",
+      "af": "duur",
+      "nb": "dyr",
+      "is": "dýr"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "honest",
+    "tier": "core",
+    "gloss": "honest",
+    "forms": {
+      "en": "honest",
+      "sv": "ärlig",
+      "da": "ærlig",
+      "nl": "eerlijk",
+      "de": "ehrlich",
+      "af": "eerlik",
+      "nb": "ærlig",
+      "is": "heiðarlegur"
+    }
+  },
+  {
+    "id": "shut",
+    "tier": "core",
+    "gloss": "shut",
+    "forms": {
+      "en": "shut",
+      "sv": "stängt",
+      "da": "lukket",
+      "nl": "dicht",
+      "de": "geschlossen",
+      "af": "toe",
+      "nb": "lukket",
+      "is": "lokaður"
+    }
+  },
+  {
+    "id": "stupid",
+    "tier": "core",
+    "gloss": "stupid",
+    "forms": {
+      "en": "stupid",
+      "sv": "dum",
+      "da": "dum",
+      "nl": "dom",
+      "de": "dumm",
+      "af": "dom",
+      "nb": "dum",
+      "is": "heimskur"
+    }
+  },
+  {
+    "id": "ordinary",
+    "tier": "core",
+    "gloss": "ordinary",
+    "forms": {
+      "en": "ordinary",
+      "sv": "vanlig",
+      "da": "sædvanlig",
+      "nl": "gewoon",
+      "de": "gewöhnlich",
+      "af": "gewoon",
+      "nb": "vanlig",
+      "is": "venjulegur"
+    }
+  },
+  {
+    "id": "loud-adj",
+    "tier": "core",
+    "gloss": "loud (adjective)",
+    "forms": {
+      "en": "loud (adjective)",
+      "sv": "högjudd",
+      "da": "høj",
+      "nl": "luid",
+      "de": "laut",
+      "af": "hard",
+      "nb": "høy",
+      "is": "hávær"
+    },
+    "rules": {
+      "nl": [
+        "ou-ui"
+      ],
+      "de": [
+        "d-t",
+        "ou-au"
+      ]
+    }
+  },
+  {
+    "id": "distinct",
+    "tier": "core",
+    "gloss": "distinct",
+    "forms": {
+      "en": "distinct",
+      "sv": "tydlig",
+      "da": "tydelig",
+      "nl": "duidelijk",
+      "de": "deutlich",
+      "af": "duidelik",
+      "nb": "tydelig",
+      "is": "greinilegur"
+    }
+  },
+  {
+    "id": "impossible",
+    "tier": "core",
+    "gloss": "impossible",
+    "forms": {
+      "en": "impossible",
+      "sv": "omöjligt",
+      "da": "umulig",
+      "nl": "onmogelijk",
+      "de": "unmöglich",
+      "af": "onmoontlik",
+      "nb": "umulig",
+      "is": "ómögulegur"
+    }
+  }
+]

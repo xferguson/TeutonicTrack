@@ -1,0 +1,165 @@
+[
+  {
+    "id": "parcel",
+    "tier": "core",
+    "gloss": "parcel",
+    "forms": {
+      "en": "parcel",
+      "sv": "paket",
+      "da": "Pakke",
+      "nl": "pakje",
+      "de": "Paket",
+      "af": "pakkie",
+      "nb": "pakke",
+      "is": "pakki"
+    }
+  },
+  {
+    "id": "map",
+    "tier": "core",
+    "gloss": "map",
+    "forms": {
+      "en": "map",
+      "sv": "karta",
+      "da": "Landkort",
+      "nl": "landkaart",
+      "de": "Karte",
+      "af": "kaart",
+      "nb": "kart",
+      "is": "landakort"
+    }
+  },
+  {
+    "id": "pen",
+    "tier": "core",
+    "gloss": "pen",
+    "forms": {
+      "en": "pen",
+      "sv": "penna",
+      "da": "Pen",
+      "nl": "pen",
+      "de": "Feder",
+      "af": "pen",
+      "nb": "penn",
+      "is": "penni"
+    }
+  },
+  {
+    "id": "copy-of-letter-etc",
+    "tier": "core",
+    "gloss": "copy (of letter, etc.)",
+    "forms": {
+      "en": "copy (of letter, etc.)",
+      "sv": "kopia",
+      "da": "Kopi",
+      "nl": "copie",
+      "de": "Kopie",
+      "af": "kopie",
+      "nb": "kopi",
+      "is": "afrit"
+    }
+  },
+  {
+    "id": "signature",
+    "tier": "core",
+    "gloss": "signature",
+    "forms": {
+      "en": "signature",
+      "sv": "underskrift",
+      "da": "Underskrift",
+      "nl": "handteekening",
+      "de": "Unterschrift",
+      "af": "handtekening",
+      "nb": "underskrift",
+      "is": "undirskrift"
+    }
+  },
+  {
+    "id": "dictionary",
+    "tier": "core",
+    "gloss": "dictionary",
+    "forms": {
+      "en": "dictionary",
+      "sv": "ordbok",
+      "da": "Ordbog",
+      "nl": "woordenboek",
+      "de": "Wörterbuch",
+      "af": "woordeboek",
+      "nb": "ordbok",
+      "is": "orðabók"
+    }
+  },
+  {
+    "id": "periodical",
+    "tier": "core",
+    "gloss": "periodical",
+    "forms": {
+      "en": "periodical",
+      "sv": "tidskrift",
+      "da": "Tidsskrift",
+      "nl": "tijdschrift",
+      "de": "Zeitschrift",
+      "af": "tydskrif",
+      "nb": "tidsskrift",
+      "is": "tímarit"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "postage",
+    "tier": "core",
+    "gloss": "postage",
+    "forms": {
+      "en": "postage",
+      "sv": "porto",
+      "da": "Porto",
+      "nl": "porto",
+      "de": "Porto",
+      "af": "posgeld",
+      "nb": "porto",
+      "is": "burðargjald"
+    }
+  },
+  {
+    "id": "ink",
+    "tier": "core",
+    "gloss": "ink",
+    "forms": {
+      "en": "ink",
+      "sv": "bläck",
+      "da": "Blæk",
+      "nl": "inkt",
+      "de": "Tinte",
+      "af": "ink",
+      "nb": "blekk",
+      "is": "blek"
+    },
+    "rules": {
+      "sv": [
+        "nk-kk"
+      ],
+      "nb": [
+        "nk-kk"
+      ]
+    }
+  },
+  {
+    "id": "post-office",
+    "tier": "core",
+    "gloss": "post office",
+    "forms": {
+      "en": "post office",
+      "sv": "postkontor",
+      "da": "Posthus",
+      "nl": "postkantoor",
+      "de": "Postamt",
+      "af": "poskantoor",
+      "nb": "postkontor",
+      "is": "pósthús"
+    }
+  }
+]

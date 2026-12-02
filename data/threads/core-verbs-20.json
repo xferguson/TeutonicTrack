@@ -1,0 +1,122 @@
+[
+  {
+    "id": "to-represent",
+    "tier": "core",
+    "gloss": "to represent",
+    "forms": {
+      "en": "to represent",
+      "sv": "föreställa",
+      "da": "forestille",
+      "nl": "voorstellen",
+      "de": "vorstellen",
+      "af": "verteenwoordig",
+      "nb": "representere",
+      "is": "tákna"
+    }
+  },
+  {
+    "id": "to-throw",
+    "tier": "core",
+    "gloss": "to throw",
+    "forms": {
+      "en": "to throw",
+      "sv": "kasta",
+      "da": "kaste",
+      "nl": "werpen",
+      "de": "werfen",
+      "af": "gooi",
+      "nb": "kaste",
+      "is": "kasta"
+    }
+  },
+  {
+    "id": "to-remind",
+    "tier": "core",
+    "gloss": "to remind",
+    "forms": {
+      "en": "to remind",
+      "sv": "påminna",
+      "da": "erindre",
+      "nl": "herinneren",
+      "de": "erinnern",
+      "af": "herinner",
+      "nb": "minne",
+      "is": "minna"
+    }
+  },
+  {
+    "id": "to-receive",
+    "tier": "core",
+    "gloss": "to receive",
+    "forms": {
+      "en": "to receive",
+      "sv": "mottaga",
+      "da": "modtage",
+      "nl": "ontvangen",
+      "de": "empfangen",
+      "af": "ontvang",
+      "nb": "motta",
+      "is": "fá"
+    }
+  },
+  {
+    "id": "to-turn-over",
+    "tier": "core",
+    "gloss": "to turn over",
+    "forms": {
+      "en": "to turn over",
+      "sv": "vända",
+      "da": "vende",
+      "nl": "wenden",
+      "de": "wenden",
+      "af": "omdraai",
+      "nb": "vende",
+      "is": "snúa"
+    }
+  },
+  {
+    "id": "to-cut",
+    "tier": "core",
+    "gloss": "to cut",
+    "forms": {
+      "en": "to cut",
+      "sv": "skära",
+      "da": "skære",
+      "nl": "snijden",
+      "de": "schneiden",
+      "af": "sny",
+      "nb": "skjære",
+      "is": "skera"
+    }
+  },
+  {
+    "id": "to-buy",
+    "tier": "core",
+    "gloss": "to buy",
+    "forms": {
+      "en": "to buy",
+      "sv": "köpa",
+      "da": "købe",
+      "nl": "koopen",
+      "de": "kaufen",
+      "af": "koop",
+      "nb": "kjøpe",
+      "is": "kaupa"
+    }
+  },
+  {
+    "id": "to-taste",
+    "tier": "core",
+    "gloss": "to taste",
+    "forms": {
+      "en": "to taste",
+      "sv": "smaka",
+      "da": "smage",
+      "nl": "proeven",
+      "de": "versuchen",
+      "af": "proe",
+      "nb": "smake",
+      "is": "bragða"
+    }
+  }
+]

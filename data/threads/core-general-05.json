@@ -1,0 +1,155 @@
+[
+  {
+    "id": "development",
+    "tier": "core",
+    "gloss": "development",
+    "forms": {
+      "en": "development",
+      "sv": "utveckling",
+      "da": "Udvikling",
+      "nl": "ontwikkeling",
+      "de": "Entwicklung",
+      "af": "ontwikkeling",
+      "nb": "utvikling",
+      "is": "þróun"
+    }
+  },
+  {
+    "id": "age",
+    "tier": "core",
+    "gloss": "age",
+    "forms": {
+      "en": "age",
+      "sv": "ålder",
+      "da": "Alder",
+      "nl": "leeftijd",
+      "de": "Alter",
+      "af": "ouderdom",
+      "nb": "alder",
+      "is": "aldur"
+    }
+  },
+  {
+    "id": "answer",
+    "tier": "core",
+    "gloss": "answer",
+    "forms": {
+      "en": "answer",
+      "sv": "svar",
+      "da": "Svar",
+      "nl": "antwoord",
+      "de": "Antwort",
+      "af": "antwoord",
+      "nb": "svar",
+      "is": "svar"
+    }
+  },
+  {
+    "id": "friend",
+    "tier": "core",
+    "gloss": "friend",
+    "forms": {
+      "en": "friend",
+      "sv": "vän",
+      "da": "Ven",
+      "nl": "vriend",
+      "de": "Freund",
+      "af": "vriend",
+      "nb": "venn",
+      "is": "vinur"
+    },
+    "rules": {
+      "nl": [
+        "f-v",
+        "ee-ie"
+      ],
+      "af": [
+        "f-v",
+        "ee-ie"
+      ]
+    }
+  },
+  {
+    "id": "hope",
+    "tier": "core",
+    "gloss": "hope",
+    "forms": {
+      "en": "hope",
+      "sv": "hopp",
+      "da": "Håb",
+      "nl": "hoop",
+      "de": "Hoffnung",
+      "af": "hoop",
+      "nb": "håp",
+      "is": "von"
+    },
+    "rules": {
+      "da": [
+        "p-b"
+      ],
+      "de": [
+        "p-f"
+      ]
+    }
+  },
+  {
+    "id": "plan",
+    "tier": "core",
+    "gloss": "plan",
+    "forms": {
+      "en": "plan",
+      "sv": "plan",
+      "da": "Plan",
+      "nl": "plan",
+      "de": "Plan",
+      "af": "plan",
+      "nb": "plan",
+      "is": "áætlun"
+    }
+  },
+  {
+    "id": "space",
+    "tier": "core",
+    "gloss": "space",
+    "forms": {
+      "en": "space",
+      "sv": "rum",
+      "da": "Rum",
+      "nl": "ruimte",
+      "de": "Raum",
+      "af": "ruimte",
+      "nb": "rom",
+      "is": "rými"
+    }
+  },
+  {
+    "id": "belief",
+    "tier": "core",
+    "gloss": "belief",
+    "forms": {
+      "en": "belief",
+      "sv": "tro",
+      "da": "Tro",
+      "nl": "geloof",
+      "de": "Glaube",
+      "af": "geloof",
+      "nb": "tro",
+      "is": "trú"
+    }
+  },
+  {
+    "id": "point-in-space-or-time",
+    "tier": "core",
+    "gloss": "point (in space or time)",
+    "forms": {
+      "en": "point (in space or time)",
+      "sv": "punkt",
+      "da": "Punkt",
+      "nl": "punt",
+      "de": "Punkt",
+      "af": "punt",
+      "nb": "punkt",
+      "is": "punktur"
+    }
+  }
+]

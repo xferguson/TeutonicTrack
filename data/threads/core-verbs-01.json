@@ -1,0 +1,142 @@
+[
+  {
+    "id": "to-have",
+    "tier": "core",
+    "gloss": "to have",
+    "forms": {
+      "en": "to have",
+      "sv": "hava",
+      "da": "have",
+      "nl": "hebben",
+      "de": "haben",
+      "af": "hê",
+      "nb": "ha",
+      "is": "hafa"
+    }
+  },
+  {
+    "id": "to-do",
+    "tier": "core",
+    "gloss": "to do",
+    "forms": {
+      "en": "to do",
+      "sv": "göra",
+      "da": "gøre",
+      "nl": "doen",
+      "de": "tun",
+      "af": "doen",
+      "nb": "gjøre",
+      "is": "gera"
+    }
+  },
+  {
+    "id": "to-see",
+    "tier": "core",
+    "gloss": "to see",
+    "forms": {
+      "en": "to see",
+      "sv": "se",
+      "da": "se",
+      "nl": "zien",
+      "de": "sehen",
+      "af": "sien",
+      "nb": "se",
+      "is": "sjá"
+    }
+  },
+  {
+    "id": "to-make",
+    "tier": "core",
+    "gloss": "to make",
+    "forms": {
+      "en": "to make",
+      "sv": "göra",
+      "da": "gøre",
+      "nl": "maken",
+      "de": "machen",
+      "af": "maak",
+      "nb": "lage",
+      "is": "búa til"
+    }
+  },
+  {
+    "id": "to-go-on-foot",
+    "tier": "core",
+    "gloss": "to go (on foot)",
+    "forms": {
+      "en": "to go (on foot)",
+      "sv": "gå",
+      "da": "gå",
+      "nl": "gaan",
+      "de": "gehen",
+      "af": "loop",
+      "nb": "gå",
+      "is": "ganga"
+    }
+  },
+  {
+    "id": "to-be-able-to",
+    "tier": "core",
+    "gloss": "to be able to",
+    "forms": {
+      "en": "to be able to",
+      "sv": "kunna",
+      "da": "kunne",
+      "nl": "kunnen",
+      "de": "können",
+      "af": "kan",
+      "nb": "kunne",
+      "is": "geta"
+    }
+  },
+  {
+    "id": "to-want-to",
+    "tier": "core",
+    "gloss": "to want to",
+    "forms": {
+      "en": "to want to",
+      "sv": "vilja",
+      "da": "ville",
+      "nl": "willen",
+      "de": "wollen",
+      "af": "wil",
+      "nb": "ville",
+      "is": "vilja"
+    }
+  },
+  {
+    "id": "come",
+    "tier": "core",
+    "gloss": "to come",
+    "forms": {
+      "en": "to come",
+      "sv": "komma",
+      "da": "komme",
+      "nl": "komen",
+      "de": "kommen",
+      "af": "kom",
+      "nb": "komme",
+      "is": "koma"
+    },
+    "rules": {
+      "da": [
+        "o-e"
+      ]
+    }
+  },
+  {
+    "id": "to-say",
+    "tier": "core",
+    "gloss": "to say",
+    "forms": {
+      "en": "to say",
+      "sv": "säga",
+      "da": "sige",
+      "nl": "zeggen",
+      "de": "sagen",
+      "af": "sê",
+      "nb": "si",
+      "is": "segja"
+    }
+  }
+]

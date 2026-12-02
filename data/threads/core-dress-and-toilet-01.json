@@ -1,0 +1,199 @@
+[
+  {
+    "id": "watch",
+    "tier": "core",
+    "gloss": "watch",
+    "forms": {
+      "en": "watch",
+      "sv": "klocka",
+      "da": "Ur",
+      "nl": "horloge",
+      "de": "Uhr",
+      "af": "horlosie",
+      "nb": "ur",
+      "is": "úr"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ]
+    }
+  },
+  {
+    "id": "clothes",
+    "tier": "core",
+    "gloss": "clothes",
+    "forms": {
+      "en": "clothes",
+      "sv": "kläder",
+      "da": "Klæder",
+      "nl": "kleeren",
+      "de": "Kleider",
+      "af": "klere",
+      "nb": "klær",
+      "is": "föt"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ]
+    }
+  },
+  {
+    "id": "fashion",
+    "tier": "core",
+    "gloss": "fashion",
+    "forms": {
+      "en": "fashion",
+      "sv": "mod",
+      "da": "Mode",
+      "nl": "mode",
+      "de": "Mode",
+      "af": "mode",
+      "nb": "mote",
+      "is": "tíska"
+    },
+    "rules": {
+      "is": [
+        "sh-sk"
+      ]
+    }
+  },
+  {
+    "id": "hat",
+    "tier": "core",
+    "gloss": "hat",
+    "forms": {
+      "en": "hat",
+      "sv": "hatt",
+      "da": "Hat",
+      "nl": "hoed",
+      "de": "Hut",
+      "af": "hoed",
+      "nb": "hatt",
+      "is": "hattur"
+    }
+  },
+  {
+    "id": "coat",
+    "tier": "core",
+    "gloss": "coat",
+    "forms": {
+      "en": "coat",
+      "sv": "jacka",
+      "da": "Jakke",
+      "nl": "jas",
+      "de": "Rock",
+      "af": "jas",
+      "nb": "frakk",
+      "is": "frakki"
+    }
+  },
+  {
+    "id": "pocket",
+    "tier": "core",
+    "gloss": "pocket",
+    "forms": {
+      "en": "pocket",
+      "sv": "ficka",
+      "da": "Lomme",
+      "nl": "zak",
+      "de": "Tasche",
+      "af": "sak",
+      "nb": "lomme",
+      "is": "vasi"
+    }
+  },
+  {
+    "id": "shoe",
+    "tier": "core",
+    "gloss": "shoe",
+    "forms": {
+      "en": "shoe",
+      "sv": "sko",
+      "da": "Sko",
+      "nl": "schoen",
+      "de": "Schuh",
+      "af": "skoen",
+      "nb": "sko",
+      "is": "skór"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "nl": [
+        "sh-sch"
+      ],
+      "de": [
+        "sh-sch"
+      ],
+      "af": [
+        "sh-sk"
+      ],
+      "nb": [
+        "sh-sk"
+      ],
+      "is": [
+        "sh-sk"
+      ]
+    }
+  },
+  {
+    "id": "button",
+    "tier": "core",
+    "gloss": "button",
+    "forms": {
+      "en": "button",
+      "sv": "knapp",
+      "da": "Knap",
+      "nl": "knoop",
+      "de": "Knopf",
+      "af": "knoop",
+      "nb": "knapp",
+      "is": "hnappur"
+    }
+  },
+  {
+    "id": "thread",
+    "tier": "core",
+    "gloss": "thread",
+    "forms": {
+      "en": "thread",
+      "sv": "tråd",
+      "da": "Tråd",
+      "nl": "garen",
+      "de": "Faden",
+      "af": "draad",
+      "nb": "tråd",
+      "is": "þráður"
+    },
+    "rules": {
+      "sv": [
+        "th-t"
+      ],
+      "da": [
+        "th-t"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-t"
+      ],
+      "is": [
+        "th-thorn",
+        "d-eth"
+      ]
+    }
+  }
+]

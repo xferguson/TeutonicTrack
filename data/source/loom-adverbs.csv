@@ -1,0 +1,204 @@
+English,Swedish,Danish,Dutch,German,
+"above, upstairs",ovanför,ovenpå,boven,oben,place_and_motion
+away,bort,bort,weg,"weg
+fort",place_and_motion
+back,tillbaka,tilbage,terug,zurück,place_and_motion
+behind,bakom,bagefter,achter,hinten,place_and_motion
+"below, downstairs",nedanför,nedenunder,beneden,unten,place_and_motion
+down (wards),ned,nedad,naar beneden,"hinab
+nach unten",place_and_motion
+elsewhere,annorstädes,andetstets,elders,anderswo,place_and_motion
+everywhere,överallt,overalt,overal,überall,place_and_motion
+far,långt,langt,ver,weit,place_and_motion
+forward,framåt,fremad,voorwaarts,vorwärts,place_and_motion
+hence,härifrån,herfra,van hier,von hier,place_and_motion
+here,här,her,hier,hier,place_and_motion
+hither,hit,hid,hierheen,hierher,place_and_motion
+home (wards),hem,hjem,naar huis,nach Hause,place_and_motion
+at home,hemma,hjemme,thuis,zu Hause,place_and_motion
+inside,innanför,indenfor,binnen,drinnen,place_and_motion
+near,nära,nær,dichtbij,nah,place_and_motion
+nowhere,ingenstädes,intetsteds,nergens,nirgends,place_and_motion
+out,ut,ud,uit,aus,place_and_motion
+outside,utanför,udenfor,buiten,draussen,place_and_motion
+past,förbi,forbi,voorbij,vorbei,place_and_motion
+somewhere,någonstädes,nogensteds,ergens,irgendwo,place_and_motion
+thence,därifrån,derfra,vandaar,von dort,place_and_motion
+there,där,der,daar,dort,place_and_motion
+thither,dit,derhen,daarheen,dorthin,place_and_motion
+through,igenom,igennem,door,hindurch,place_and_motion
+to the left,till vänster,til venstre,links,links,place_and_motion
+to the right,till höger,til højre,rechts,rechts,place_and_motion
+underneath,inunder,derunder,daaronder,darunter,place_and_motion
+upward,uppät,opad,"op
+naar boven","hinauf
+nach oben",place_and_motion
+afterward,efteråt,derefter,naderhand,nachher,time
+again,igen,igen,weder,wieder,time
+ago,för ... sedan,for ... siden,geleden,vor,time
+already,redan,allerede,reeds,"schon
+bereits",time
+always,alltid,altid,altijd,"immer
+stets",time
+as soon as,så snart som,så snart som,zoodra als,so bald als,time
+at first,först,først,vooreerst,zuerst,time
+at last,äntligen,endelig,eindelijk,endlich,time
+at once,genast,straks,"terstond
+opeens","sofort
+sogleich",time
+at present,närvarande,nu for Tiden,tegenwoordig,gegenwärtig,time
+constantly,beständig,bestandig,voortdurend,"beständig
+fortwährend",time
+early,tidigt,tidligt,vroeg,"früh
+zeitig",time
+ever,någonsin,nogensinde,ooit,je,time
+formerly,fordom,forhen,vroeger,früher,time
+from time to time,tid eften annan,fra Tid til anden,nu en dan,von Zeit zu Zeit,time
+in future,framdeles,i Fremtiden,toekomstig,zukünftig,time
+in the evening,i afton,om Aftenen,'s avonds,"abends
+am Abend",time
+in the morning,i morgen,om Morgenen,'s morgens,"morgens
+am Morgen",time
+in time,i tid,i Tide,op tijd,"rechtzeitig
+beizeiten",time
+last night,i går kvåll,sidste Nat,gisteravond,gestern abend,time
+last week,förra veckan,sidste Uge,verleden week,letzte Woche,time
+late,sent,sent,laat,spät,time
+meanwhile,emellertid,imitlertid,intusschen,"inzwischen
+unterdessen",time
+monthly,månatligen,månedlig,maandelijks,monatlich,time
+never,aldrig,aldrig,nooit,nie,time
+next week,nästa vecka,næste Uge,aanstaande week,nächste Woche,time
+not yet,ännu icke,endnu ikke,nog niet,noch nicht,time
+now,nu,nu,nu,nun,time
+nowadays,nu för tiden,nu til dags,heden ten dage,heutzutage,time
+often,ofta,ofte,dikwijls,oft,time
+once,engång,en Gang,eens,"einst
+einmal",time
+recently,nyligen,nylig,onlangs,"neulich
+kürzlich",time
+repeatedly,gång pa gång,gentagne Gange,herhaaldelijk,wiederholt,time
+seldom,sällan,sjælden,zelden,selten,time
+sometimes,ibland,untertiden,soms,"manchmal
+zuweilen",time
+soon,snart,snart,spoedig,bald,time
+"still, yet",ännu,endnu,nog,noch,time
+the day before yesterday,i förgår,i forgårs,eergisteren,vorgestern,time
+the day after tomorrow,i övermorgon,i overmorgen,overmorgen,übermorgen,time
+then (at that time),då,da,toen,dann,time
+thereafter,därpå,derpå,daarop,darauf,time
+this afternoon,i eftermiddag,i Eftermiddag,vanmiddag,heute nachmittag,time
+this evening,"i afton
+i kväll",iaften,vanavond,heute abend,time
+this morning,i morse,imorges,vanochtend,heute morgen,time
+today,idag,idag,"heden
+vandaag",heute,time
+tomorrow,i morgon,imorgen,morgen,morgen,time
+tomorrow evening,i morgon afton,i Morgen Aften,morgen avond,morgen abend,time
+tomorrow morning,i morgon bittida,i Morgen tidlig,morgen ochtend,morgen früh,time
+tonight,i natt,inat,vannacht,heute nacht,time
+weekly,engång i veckan,ugentlig,wekelijks,wöchentlich,time
+yearly,årligen,årlig,jaarlijks,jährlich,time
+yesterday,igår,igår,gisteren,gestern,time
+what is the time?,vad är klockan?,hvad er Klokken?,hoe laat is het?,"wie spät ist es?
+wieviel Uhr ist es?",time
+it is five o'clock,klockan är fem,Klokken er fem,het is vijf uur,es ies fünf Uhr,time
+it is half past five,klockan är halv sex,Klokken er halv seks,het is half zes,es ist halb sechs Uhr,time
+it is a quarter to five,klockan är en kvart i fem,Klokken er et kvarter i fem,het is kwart voor vijven,"es ist ein Viertel vor fünf Uhr
+(or: drei Viertel aif fünf)",time
+it is a quarter past five,klockan är en kvart över fem,Klokken er et kvarter over fem,het is kwart over vijven,"es ist ein Viertel nach fünf Uhr
+(or: ein Viertel auf sechs)",time
+it is twenty minutes to five,klockan är tjugo minuter i fem,Klokken er tyve minuter i fem,het is twintig minuten voor vijven,es ist zwanzig Minuten vor fünf Uhr,time
+it is twenty minutes past five,klockan är tjugo minuter över fem,Klokken er tyve minuter over fem,het is twintig minuten over vijven,es ist zwanzig Minuten nach fünf Uhr,time
+about,omkring,omtrent,ongeveer,"ungefähr
+etwa",manner_quantity_yes_and_no
+a little,en smula,lidt,een beetje,"ein wenig
+ein bisschen",manner_quantity_yes_and_no
+almost,nästan,næsten,bijna,"fast
+beinah",manner_quantity_yes_and_no
+"also, too",också,også,ook,auch,manner_quantity_yes_and_no
+apparently,synbarligen,tilsyneladende,schijnbaar,"scheinbar
+anscheinend",manner_quantity_yes_and_no
+as a matter of fact,faktiskt,i Virkeligheden,feitelijk,"tatsächlich
+wirklich",manner_quantity_yes_and_no
+as much,så mycket,ligeså meget,zooveel,so viel,manner_quantity_yes_and_no
+at least,åtminstone,i det mindste,ten minste,"wenigstens
+mindestens",manner_quantity_yes_and_no
+at most,på det högsta,i det højeste,hoogstens,höchstens,manner_quantity_yes_and_no
+badly,dåligt,dårligt,slecht,schlecht,manner_quantity_yes_and_no
+besides,dessutom,desuden,bovendien,"überdies
+zudem",manner_quantity_yes_and_no
+by chance,tillfälligtvis,tilfældigvis,toevallig,zufällig,manner_quantity_yes_and_no
+by heart,utantill,udenad,van buiten,auswendig,manner_quantity_yes_and_no
+by no means,ingalunda,ingenlunde,geenszins,keineswegs,manner_quantity_yes_and_no
+by the way,i förbigående,apropos for Resten,à propos,beiläufig gesagt,manner_quantity_yes_and_no
+chiefly,havudsakligen,hovedsagelig,voornamelijk,hauptsächlich,manner_quantity_yes_and_no
+completely,fullständigt,fulstændig,volkomen,"vollkommen
+vollständig",manner_quantity_yes_and_no
+deliberately,avsiktligt,forsætligt,opzettelijk,"absichtlich
+bewusst",manner_quantity_yes_and_no
+directly,direkt,direkte,direct,direkt,manner_quantity_yes_and_no
+easily,lätt,let,licht,leicht,manner_quantity_yes_and_no
+enough,nog,nok,genoeg,genügend,manner_quantity_yes_and_no
+even,även,selv,zelfs,selbst,manner_quantity_yes_and_no
+exactly,precis,akkurat,precies,genau,manner_quantity_yes_and_no
+exclusively,uteslutande,udelukkende,uitsluitend,ausschließlich,manner_quantity_yes_and_no
+extraordinarily,utomordentlig,overordentlig,buitengewoon,ungewöhnlich,manner_quantity_yes_and_no
+extremely,ytterst,yderst,uiterst,"höchst
+äußerst",manner_quantity_yes_and_no
+fortunately,lyckligtvis,lykkeligvis,gelukkig,"glücklicherweise
+zum Glück",manner_quantity_yes_and_no
+gradually,småningom,gradvis,trapsgewijze,"allmählich
+nach und nach",manner_quantity_yes_and_no
+gratis,gratis,gratis,gratis,"gratis
+umsonst",manner_quantity_yes_and_no
+hardly,knappast,næppe,nauwelijks,kaum,manner_quantity_yes_and_no
+indeed,faktisk,faktisk,inderdaad,"tatsächlich
+in der Tat",manner_quantity_yes_and_no
+in vain,förgäves,forgæves,tevergeefs,vergebens,manner_quantity_yes_and_no
+less and less,mindre och mindre,mindre og mindre,minder em minder,immer weniger,manner_quantity_yes_and_no
+loud,högt,højt,hard,laut,manner_quantity_yes_and_no
+more and more,mer och mer,mere og mere,meer en meer,immer mehr,manner_quantity_yes_and_no
+no,nej,nej,neen,nein,manner_quantity_yes_and_no
+not,inte,ikke,niet,nicht,manner_quantity_yes_and_no
+not at all,inte alls,slet ikke,in't geheel niet,durchaus nicht,manner_quantity_yes_and_no
+not even,inte ens,ikke engang,niet eens,nicht einmal,manner_quantity_yes_and_no
+obviously,påtagligen,øjensynlig,blijkbaar,"offensichtlich
+augenscheinlich",manner_quantity_yes_and_no
+of course,naturligtvis,naturligvis,natuurlijk,natürlich,manner_quantity_yes_and_no
+only,bara,kun,slechts,nur,manner_quantity_yes_and_no
+on the contrary,tvärtom,tværtimod,integendeel,im Gegenteil,manner_quantity_yes_and_no
+partly,delvis,delvis,deels,"teilweise
+teils",manner_quantity_yes_and_no
+perhaps,kanske,måske,misschien,vielleicht,manner_quantity_yes_and_no
+preferably,hellre,hellere,liever,lieber,manner_quantity_yes_and_no
+probably,sannolikt,sandsynligvis,waarschijnlijk,wahrscheinlich,manner_quantity_yes_and_no
+quickly,"raskt
+fort",hurtigt,"gauw
+spoedig","schnell
+rasch",manner_quantity_yes_and_no
+quietly,lugnt,rolig,rustig,ruhig,manner_quantity_yes_and_no
+really,verkligen,virkelig,werkelijk,wirklich,manner_quantity_yes_and_no
+slowly,långsamt,langsomt,langzaam,langsam,manner_quantity_yes_and_no
+"so, thus",så,så,zoo,so,manner_quantity_yes_and_no
+so much the better,så mycket bättre,så meget des bedre,des te beter,um so besser,manner_quantity_yes_and_no
+so to speak,så at såga,så at sige,om zoo te zeggen,so zu sagen,manner_quantity_yes_and_no
+specially,särskilt,særskilt,bijzonder,besonders,manner_quantity_yes_and_no
+suddenly,plötsligt,pludseligt,plotseling,plötzlich,manner_quantity_yes_and_no
+together,tillsammans,tilsammen,"samen
+tegelijk",zusammen,manner_quantity_yes_and_no
+"too, too much",för,for,te,zu,manner_quantity_yes_and_no
+undoubtedly,utan tvivel,uden Tvivl,ongetwijfeld,weifel,manner_quantity_yes_and_no
+unfortunately,olyckligen,ulykkeligvis,bij ongeluk,"zum Unglück
+unglücklicherweise",manner_quantity_yes_and_no
+usually,vanligtvis,sædvanligvis,gewoonlijk,gewöhnlich,manner_quantity_yes_and_no
+very,mycket,meget,zeer,sehr,manner_quantity_yes_and_no
+"viz., namely",nämlig,nemlig,"namelijk
+te weten","nämlich
+das heisst",manner_quantity_yes_and_no
+voluntarily,frivilligt,frivillig,vrijwillig,freiwillig,manner_quantity_yes_and_no
+well,bra,godt,goed,gut,manner_quantity_yes_and_no
+willingly,gärna,gerne,gaarne,gern,manner_quantity_yes_and_no
+yes,"ja
+jo","ja
+jo",ja,ja,manner_quantity_yes_and_no

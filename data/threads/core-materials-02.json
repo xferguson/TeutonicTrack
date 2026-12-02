@@ -1,0 +1,143 @@
+[
+  {
+    "id": "coal",
+    "tier": "core",
+    "gloss": "coal",
+    "forms": {
+      "en": "coal",
+      "sv": "kol",
+      "da": "Kul",
+      "nl": "kool",
+      "de": "Kohle",
+      "af": "steenkool",
+      "nb": "kull",
+      "is": "kol"
+    },
+    "rules": {
+      "af": [
+        "o-ee"
+      ]
+    }
+  },
+  {
+    "id": "lead",
+    "tier": "core",
+    "gloss": "lead",
+    "forms": {
+      "en": "lead",
+      "sv": "bly",
+      "da": "Bly",
+      "nl": "lood",
+      "de": "Blei",
+      "af": "lood",
+      "nb": "bly",
+      "is": "blý"
+    },
+    "rules": {
+      "nl": [
+        "ea-oo"
+      ],
+      "af": [
+        "ea-oo"
+      ]
+    }
+  },
+  {
+    "id": "concrete",
+    "tier": "core",
+    "gloss": "concrete",
+    "forms": {
+      "en": "concrete",
+      "sv": "betong",
+      "da": "Beton",
+      "nl": "beton",
+      "de": "Beton",
+      "af": "beton",
+      "nb": "betong",
+      "is": "steinsteypa"
+    }
+  },
+  {
+    "id": "copper",
+    "tier": "core",
+    "gloss": "copper",
+    "forms": {
+      "en": "copper",
+      "sv": "koppar",
+      "da": "Kobber",
+      "nl": "koper",
+      "de": "Kupfer",
+      "af": "koper",
+      "nb": "kobber",
+      "is": "kopar"
+    },
+    "rules": {
+      "da": [
+        "p-b"
+      ],
+      "de": [
+        "p-pf"
+      ]
+    }
+  },
+  {
+    "id": "clay",
+    "tier": "core",
+    "gloss": "clay",
+    "forms": {
+      "en": "clay",
+      "sv": "lera",
+      "da": "Ler",
+      "nl": "klei",
+      "de": "Lehm",
+      "af": "klei",
+      "nb": "leire",
+      "is": "leir"
+    }
+  },
+  {
+    "id": "rubber",
+    "tier": "core",
+    "gloss": "rubber",
+    "forms": {
+      "en": "rubber",
+      "sv": "gummi",
+      "da": "Gummi",
+      "nl": "rubber",
+      "de": "Gummi",
+      "af": "rubber",
+      "nb": "gummi",
+      "is": "gúmmí"
+    }
+  },
+  {
+    "id": "marble",
+    "tier": "core",
+    "gloss": "marble",
+    "forms": {
+      "en": "marble",
+      "sv": "marmor",
+      "da": "Marmor",
+      "nl": "marmer",
+      "de": "Marmor",
+      "af": "marmer",
+      "nb": "marmor",
+      "is": "marmari"
+    }
+  },
+  {
+    "id": "lime",
+    "tier": "core",
+    "gloss": "lime",
+    "forms": {
+      "en": "lime",
+      "sv": "kalk",
+      "da": "Kalk",
+      "nl": "kalk",
+      "de": "Kalk",
+      "af": "kalk",
+      "nb": "kalk",
+      "is": "kalk"
+    }
+  }
+]
