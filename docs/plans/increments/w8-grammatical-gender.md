@@ -1,6 +1,6 @@
 # W8 Grammatical gender in the games
 
-Status: in progress
+Status: in review
 
 Depends on: W1
 
