@@ -1,4 +1,5 @@
 import type { JourneyGraph, JourneyNode } from '../contracts/journey';
+import { attachSoundNodes, buildSoundNodes, type SoundRuleData } from './soundNodes';
 import { nodeTitle } from './themeTitles';
 
 /** `data/journey/branches.json`: branches in priority order, each listing its node files in order. */
@@ -40,9 +41,14 @@ function checkManifest(m: unknown): asserts m is BranchManifest {
  * from the start (or the first branch, when there are none); finishing the first node of a branch
  * also opens the heads of up to two later branches, breadth-first in priority order, so the map
  * fans out as a tree: a higher-ranked branch is never deeper than a lower-ranked one and no node
- * unlocks more than three others. Pure; the result still goes through `validateGraph`.
+ * unlocks more than three others. With `sound` rule data, sound-rule nodes are added (see
+ * `soundNodes.ts`); their threads stay in their theme nodes too. Pure; the result still goes through `validateGraph`.
  */
-export function buildBranchGraph(manifest: unknown, files: Readonly<Record<string, readonly string[]>>): JourneyGraph {
+export function buildBranchGraph(
+  manifest: unknown,
+  files: Readonly<Record<string, readonly string[]>>,
+  sound?: SoundRuleData,
+): JourneyGraph {
   checkManifest(manifest);
   const { branches } = manifest;
   const owner = new Map<string, string>();
@@ -78,5 +84,20 @@ export function buildBranchGraph(manifest: unknown, files: Readonly<Record<strin
       queue.push(cursor);
     }
   }
-  return { nodes: chains.flat() };
+  const nodes = chains.flat();
+  if (!sound) return { nodes };
+  // Sound-rule nodes draw on core threads in manifest order, which is frequency order: the best proxy the graph sees.
+  return {
+    nodes: [
+      ...nodes,
+      ...attachSoundNodes(
+        nodes,
+        buildSoundNodes(
+          nodes.filter((n) => n.kind === 'core'),
+          sound.rules,
+          sound.titles,
+        ),
+      ),
+    ],
+  };
 }
