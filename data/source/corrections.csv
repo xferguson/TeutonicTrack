@@ -1,0 +1,33 @@
+sheet,row,lang,value,note
+nouns,9,da,Strøm,sheet slip: Strøn
+nouns,13,de,die Erde,sheet slip: die Erda
+nouns,16,nl,schuim (n),sheet slip: schium
+nouns,128,de,die Kehle,"sheet slip: two answers in one cell (der Hals die Kehle); throat (internal) is die Kehle"
+nouns,157,de,der Krebs,sheet slip: die Krebs
+nouns,211,de,das Schaf,sheet slip: die Schaf
+nouns,213,de,die Schlange,sheet slip: die Schnecke was given for snake
+nouns,242,de,die Johannisbeere,sheet slip: capitalised Die
+nouns,711,da,Sverige,sheet slip: Sverrig
+nouns,713,da,Schweiz,sheet slip: Svejts
+nouns,786,de,der Schlafwagen,sheet slip: capitalised Die; the noun is masculine
+nouns,855,nl,nummerbord (n),sheet slip: numberbord
+nouns,1169,de,"die Ritze
+die Schramme",sheet slip: dis Ritze
+nouns,1218,da,Tanke,sheet slip: Tankte
+adverbs,50,sv,i går kväll,sheet slip: kvåll
+adverbs,84,de,es ist fünf Uhr,sheet slip: es ies fünf Uhr
+adverbs,86,de,"es ist ein Viertel vor fünf Uhr
+(or: drei Viertel auf fünf)",sheet slip: aif
+adverbs,122,nl,minder en minder,sheet slip: minder em minder
+adverbs,148,de,ohne Zweifel,"sheet slip: weifel; modelled on the sv, da and nl columns (without doubt)"
+adjectives,43,nl,lief,sheet slip: liet
+adjectives,172,nl,werkelijk,sheet slip: wekelijk
+verbs,133,de,"fordern
+verlangen",sheet slip: verlagen
+verbs,150,nl,teleurstellen,sheet slip: teleustellen
+verbs,284,nl,kussen,sheet slip: kussem
+verbs,366,de,"loben
+rühmen",sheet slip: løben (a stray o-slash)
+verbs,377,en,to pronounce,sheet slip: to prnounce
+verbs,382,sv,förlägga,sheet slip: förlågga
+verbs,464,sv,skjuta ihjäl,sheet slip: sjuta ihjäl

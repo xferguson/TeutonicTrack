@@ -1,6 +1,6 @@
 # W7 Corrections overlay and sheet slips
 
-Status: planned
+Status: done (PR #63)
 
 Depends on: D5
 

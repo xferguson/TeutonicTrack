@@ -1,3 +1,6 @@
+import { copyFileSync, mkdtempSync, readdirSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { LANGUAGE_CODES } from './languages';
 import { loadWords } from './loader';
@@ -23,6 +26,20 @@ describe('loadWords (the committed sheets)', () => {
 
   it('has unique ids', () => {
     expect(new Set(words.map((w) => w.id)).size).toBe(words.length);
+  });
+
+  it('applies data/source/corrections.csv', () => {
+    expect(words.find((w) => w.id === 'noun-earth')!.forms.de).toEqual({ text: 'Erde', gender: 'f' });
+    expect(words.find((w) => w.id === 'noun-snake')!.forms.de).toEqual({ text: 'Schlange', gender: 'f' });
+    expect(words.find((w) => w.id === 'verb-to-pronounce')!.forms.en.text).toBe('to pronounce');
+    expect(words.find((w) => w.id === 'verb-to-prnounce')).toBeUndefined();
+  });
+
+  it('fails loudly when a correction does not fit', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'loom-'));
+    for (const f of readdirSync('data/source')) if (f.endsWith('.csv')) copyFileSync(join('data/source', f), join(dir, f));
+    writeFileSync(join(dir, 'corrections.csv'), 'sheet,row,lang,value,note\nnouns,99999,de,x,n\n');
+    expect(() => loadWords(dir)).toThrow(/out of range/i);
   });
 
   it('records the grammatical gender of nouns in languages that have it', () => {
