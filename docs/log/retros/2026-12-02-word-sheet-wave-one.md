@@ -25,6 +25,9 @@ Run because four increments have merged since the last retro: W2, W5, W6 and W7 
 - **Assertions on an exact accessible description:** W5 had to edit `e2e/audio.spec.ts` (outside its files) because adding a second `aria-describedby` id changes the whole description string.
   Any later increment that describes a language toggle will hit the same thing.
 
+- **Auto-merge races between ready PRs:** W2's auto-merge failed with "Base branch was modified" because W5 merged seconds earlier.
+  The orchestrator merged `main` into W2, reran the checks and pushed; the next CI run merged it.
+
 ## Review findings
 
 - W1: node file names hold two digits, so a branch with 100 nodes would produce files the `build.mjs` guard does not recognise.
@@ -38,4 +41,5 @@ Run because four increments have merged since the last retro: W2, W5, W6 and W7 
 - **Freshness test for the review sheets (small increment):** like W1's test, compare the committed `data/review/*.csv` to a fresh export, so a stale sheet fails CI instead of relying on merge order.
 - **"Generated from" edges in plans (process):** when two increments in the same wave write and read the same generated data, the plan names the merge order.
 - **Senses for the 22 numbered twins (data):** add them through `data/source/corrections.csv` once the user confirms each meaning.
+- **Auto-merge retry (small CI increment):** when the merge call fails because the base moved, have the `automerge` job update the branch from `main` (the update-branch API) so CI reruns and merges, instead of failing and waiting for a person.
 - **e2e helper for descriptions (later):** assert that a description *contains* the expected text with a helper, rather than matching the whole string, where more than one source adds to it.
