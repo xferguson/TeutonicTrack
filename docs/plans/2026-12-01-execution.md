@@ -22,6 +22,8 @@ Status lives only in that file, so parallel sessions never edit the same lines.
   Decided in `docs/adr/2026-12-01-second-games.md`.
 - **Cleanup batch:** C1 to C12, refactors and small bugs collected from reviews and retros.
   See `docs/plans/2026-12-01-cleanup-batch.md`.
+- **Rosetta and Forge:** G1, then Rosetta (RO1, RO2, RO3, RO4) and Forge (FO1, FO2, FO3, FO4, FO5) in parallel sessions.
+  See `docs/plans/2026-12-02-rosetta-and-forge.md`; decided in `docs/adr/2026-12-02-rosetta-and-forge.md`.
 
 ## Dependency graph
 
@@ -51,6 +53,16 @@ graph LR
   C3 --> C9
   C1 --> C11
   C4 --> C11
+
+  G1 --> RO2
+  G1 --> RO3
+  RO1 --> RO2 --> RO4
+  RO1 --> RO3
+
+  G1 --> FO2
+  G1 --> FO4
+  FO1 --> FO2
+  FO3 --> FO4 --> FO5
 ```
 
 An increment is **ready** when its status is `planned` and every increment it depends on is `done`.
