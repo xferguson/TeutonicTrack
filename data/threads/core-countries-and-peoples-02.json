@@ -98,14 +98,6 @@
       "af": "Verenigde State",
       "nb": "Forente stater",
       "is": "Bandaríkin"
-    },
-    "rules": {
-      "da": [
-        "t-d"
-      ],
-      "de": [
-        "d-t"
-      ]
     }
   },
   {

@@ -29,10 +29,6 @@
       "is": "saltvatn"
     },
     "rules": {
-      "nl": [
-        "s-z",
-        "al-ou"
-      ],
       "de": [
         "t-z",
         "t-ss"

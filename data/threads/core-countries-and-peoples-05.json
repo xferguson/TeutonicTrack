@@ -102,15 +102,6 @@
       "af": "Griek",
       "nb": "greker",
       "is": "Grikki"
-    },
-    "rules": {
-      "nl": [
-        "ee-ie"
-      ],
-      "de": [
-        "k-ch",
-        "ee-ie"
-      ]
     }
   },
   {
@@ -141,11 +132,6 @@
       "af": "Fransman",
       "nb": "franskmann",
       "is": "Frakki"
-    },
-    "rules": {
-      "da": [
-        "ch-k"
-      ]
     }
   }
 ]

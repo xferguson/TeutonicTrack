@@ -27,6 +27,14 @@
       "af": "krap",
       "nb": "klø",
       "is": "klóra"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "de": [
+        "t-tz"
+      ]
     }
   },
   {
@@ -76,12 +84,6 @@
     "rules": {
       "da": [
         "o-e"
-      ],
-      "de": [
-        "o-ei"
-      ],
-      "af": [
-        "o-ee"
       ]
     }
   },
@@ -113,6 +115,11 @@
       "af": "openbaar",
       "nb": "avsløre",
       "is": "afhjúpa"
+    },
+    "rules": {
+      "nb": [
+        "ea-o-umlaut"
+      ]
     }
   },
   {
@@ -130,8 +137,18 @@
       "is": "strjúka"
     },
     "rules": {
-      "da": [
+      "sv": [
         "o-e"
+      ],
+      "da": [
+        "k-g"
+      ],
+      "de": [
+        "k-ch",
+        "o-ei"
+      ],
+      "af": [
+        "o-ee"
       ]
     }
   }

@@ -42,11 +42,6 @@
       "af": "trek",
       "nb": "trekke",
       "is": "toga"
-    },
-    "rules": {
-      "de": [
-        "t-z"
-      ]
     }
   },
   {
@@ -62,6 +57,11 @@
       "af": "voorstel",
       "nb": "forestille seg",
       "is": "ímynda sér"
+    },
+    "rules": {
+      "da": [
+        "i-i"
+      ]
     }
   },
   {
@@ -122,6 +122,11 @@
       "af": "bemin",
       "nb": "elske",
       "is": "elska"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
     }
   }
 ]

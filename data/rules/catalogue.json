@@ -501,7 +501,7 @@
       "title": "English ch ↔ k",
       "languages": ["de", "nl", "af", "sv", "nb", "da", "is"],
       "normalise": ["case"],
-      "en": { "pattern": "t?ch", "position": "any" },
+      "en": { "pattern": "(?<!s)t?ch(?!r)", "position": "any" },
       "target": { "pattern": "ck|kk|k", "position": "any" },
       "examples": [
         { "lang": "de", "en": "church", "target": "Kirche" },

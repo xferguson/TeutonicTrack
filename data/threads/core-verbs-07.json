@@ -57,6 +57,11 @@
       "af": "lê",
       "nb": "ligge",
       "is": "liggja"
+    },
+    "rules": {
+      "de": [
+        "ee-ie"
+      ]
     }
   },
   {
@@ -110,7 +115,10 @@
     },
     "rules": {
       "da": [
-        "o-e"
+        "p-b"
+      ],
+      "de": [
+        "p-f"
       ]
     }
   },
@@ -127,6 +135,11 @@
       "af": "bly",
       "nb": "bo",
       "is": "gista"
+    },
+    "rules": {
+      "nl": [
+        "ay-ag"
+      ]
     }
   }
 ]

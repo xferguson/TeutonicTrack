@@ -12,11 +12,6 @@
       "af": "dit is kwart oor vyf",
       "nb": "klokka er kvart over fem",
       "is": "klukkan er korter yfir fimm"
-    },
-    "rules": {
-      "de": [
-        "t-ss"
-      ]
     }
   },
   {
@@ -55,12 +50,6 @@
       "af": "dit is twintig voor vyf",
       "nb": "klokka er tjue på fem",
       "is": "klukkan er tuttugu mínútur í fimm"
-    },
-    "rules": {
-      "de": [
-        "t-z",
-        "t-ss"
-      ]
     }
   },
   {
@@ -96,12 +85,6 @@
       "af": "dit is twintig oor vyf",
       "nb": "klokka er tjue over fem",
       "is": "klukkan er tuttugu mínútur yfir fimm"
-    },
-    "rules": {
-      "de": [
-        "t-z",
-        "t-ss"
-      ]
     }
   },
   {
@@ -140,11 +123,6 @@
       "af": "oormôre",
       "nb": "i overmorgen",
       "is": "hinn daginn"
-    },
-    "rules": {
-      "is": [
-        "ay-ag"
-      ]
     }
   },
   {

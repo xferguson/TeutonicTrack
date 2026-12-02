@@ -27,6 +27,11 @@
       "af": "gaan haal",
       "nb": "hente",
       "is": "sækja"
+    },
+    "rules": {
+      "is": [
+        "ch-k"
+      ]
     }
   },
   {
@@ -117,6 +122,11 @@
       "af": "dans",
       "nb": "danse",
       "is": "dansa"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
     }
   }
 ]

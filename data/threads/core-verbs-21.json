@@ -27,6 +27,18 @@
       "af": "kook",
       "nb": "lage mat",
       "is": "elda"
+    },
+    "rules": {
+      "sv": [
+        "oo-o"
+      ],
+      "da": [
+        "oo-o",
+        "k-g"
+      ],
+      "de": [
+        "k-ch"
+      ]
     }
   },
   {
@@ -57,6 +69,11 @@
       "af": "saai",
       "nb": "så",
       "is": "sá"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
     }
   },
   {

@@ -12,6 +12,11 @@
       "af": "word",
       "nb": "bli",
       "is": "verða"
+    },
+    "rules": {
+      "da": [
+        "o-e"
+      ]
     }
   },
   {
@@ -27,6 +32,14 @@
       "af": "vind",
       "nb": "finne",
       "is": "finna"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
     }
   },
   {
@@ -42,6 +55,23 @@
       "af": "dink",
       "nb": "tenke",
       "is": "halda"
+    },
+    "rules": {
+      "sv": [
+        "th-t"
+      ],
+      "da": [
+        "th-t"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-t"
+      ]
     }
   },
   {
@@ -57,6 +87,11 @@
       "af": "leef",
       "nb": "leve",
       "is": "lifa"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
     }
   },
   {
@@ -87,6 +122,11 @@
       "af": "neem",
       "nb": "ta",
       "is": "taka"
+    },
+    "rules": {
+      "da": [
+        "k-g"
+      ]
     }
   },
   {
@@ -102,6 +142,11 @@
       "af": "help",
       "nb": "hjelpe",
       "is": "hjálpa"
+    },
+    "rules": {
+      "de": [
+        "p-f"
+      ]
     }
   },
   {
@@ -117,6 +162,17 @@
       "af": "hou",
       "nb": "holde",
       "is": "halda"
+    },
+    "rules": {
+      "nl": [
+        "al-ou"
+      ],
+      "de": [
+        "d-t"
+      ],
+      "af": [
+        "al-ou"
+      ]
     }
   },
   {

@@ -15,25 +15,18 @@
     },
     "rules": {
       "sv": [
-        "ch-k",
         "oo-o"
       ],
       "da": [
-        "ch-k",
         "oo-o"
       ],
       "de": [
         "oo-u"
       ],
-      "af": [
-        "ch-k"
-      ],
       "nb": [
-        "ch-k",
         "oo-o"
       ],
       "is": [
-        "ch-k",
         "oo-o-acute"
       ]
     }

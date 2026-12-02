@@ -87,11 +87,6 @@
       "af": "voornaam",
       "nb": "fornavn",
       "is": "skírnarnafn"
-    },
-    "rules": {
-      "is": [
-        "ch-k"
-      ]
     }
   },
   {

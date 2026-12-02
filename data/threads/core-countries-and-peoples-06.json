@@ -102,11 +102,6 @@
       "af": "Engelsman",
       "nb": "engelskmann",
       "is": "Englendingur"
-    },
-    "rules": {
-      "nl": [
-        "sh-sch"
-      ]
     }
   },
   {
@@ -122,17 +117,6 @@
       "af": "Argentyner",
       "nb": "argentiner",
       "is": "Argentínumaður"
-    },
-    "rules": {
-      "sv": [
-        "i-i"
-      ],
-      "da": [
-        "i-i"
-      ],
-      "nl": [
-        "i-ij"
-      ]
     }
   },
   {

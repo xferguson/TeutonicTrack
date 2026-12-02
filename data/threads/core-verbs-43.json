@@ -42,6 +42,14 @@
       "af": "nooi",
       "nb": "invitere",
       "is": "bjóða"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "nb": [
+        "i-i"
+      ]
     }
   },
   {
@@ -57,6 +65,11 @@
       "af": "gryp",
       "nb": "gripe",
       "is": "grípa"
+    },
+    "rules": {
+      "de": [
+        "i-ei"
+      ]
     }
   },
   {
@@ -72,6 +85,14 @@
       "af": "vergewe",
       "nb": "tilgi",
       "is": "fyrirgefa"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
     }
   },
   {
@@ -102,6 +123,11 @@
       "af": "laat sink",
       "nb": "senke",
       "is": "sökkva"
+    },
+    "rules": {
+      "is": [
+        "nk-kk"
+      ]
     }
   },
   {
@@ -119,11 +145,14 @@
       "is": "vitna í"
     },
     "rules": {
+      "sv": [
+        "o-e"
+      ],
       "da": [
         "o-e"
       ],
-      "de": [
-        "t-z"
+      "nl": [
+        "o-ee"
       ]
     }
   }

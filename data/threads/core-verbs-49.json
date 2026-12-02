@@ -12,11 +12,6 @@
       "af": "toestem",
       "nb": "samtykke",
       "is": "fallast á"
-    },
-    "rules": {
-      "de": [
-        "t-z"
-      ]
     }
   },
   {
@@ -32,6 +27,26 @@
       "af": "visvang",
       "nb": "fiske",
       "is": "veiða"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "nl": [
+        "f-v"
+      ],
+      "de": [
+        "sh-sch"
+      ],
+      "af": [
+        "f-v"
+      ],
+      "nb": [
+        "sh-sk"
+      ]
     }
   },
   {
@@ -47,11 +62,6 @@
       "af": "kritiseer",
       "nb": "kritisere",
       "is": "gagnrýna"
-    },
-    "rules": {
-      "de": [
-        "t-ss"
-      ]
     }
   },
   {
@@ -67,6 +77,17 @@
       "af": "aanmoedig",
       "nb": "oppmuntre",
       "is": "hvetja"
+    },
+    "rules": {
+      "sv": [
+        "ou-u"
+      ],
+      "da": [
+        "ou-u"
+      ],
+      "nb": [
+        "ou-u"
+      ]
     }
   },
   {
@@ -82,6 +103,11 @@
       "af": "steur",
       "nb": "forstyrre",
       "is": "trufla"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
     }
   },
   {
@@ -127,6 +153,14 @@
       "af": "sweet",
       "nb": "svette",
       "is": "svitna"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "de": [
+        "t-tz"
+      ]
     }
   }
 ]

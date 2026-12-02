@@ -12,12 +12,6 @@
       "af": "dit is half ses",
       "nb": "klokka er halv seks",
       "is": "klukkan er hálf sex"
-    },
-    "rules": {
-      "de": [
-        "t-ss",
-        "v-b"
-      ]
     }
   },
   {

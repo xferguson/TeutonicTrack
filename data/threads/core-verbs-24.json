@@ -27,6 +27,14 @@
       "af": "haat",
       "nb": "hate",
       "is": "hata"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "de": [
+        "t-ss"
+      ]
     }
   },
   {
@@ -42,6 +50,12 @@
       "af": "plant",
       "nb": "plante",
       "is": "planta"
+    },
+    "rules": {
+      "de": [
+        "t-z",
+        "p-pf"
+      ]
     }
   },
   {
@@ -57,11 +71,6 @@
       "af": "beskerm",
       "nb": "beskytte",
       "is": "vernda"
-    },
-    "rules": {
-      "de": [
-        "t-tz"
-      ]
     }
   },
   {
@@ -107,6 +116,11 @@
       "af": "oefen",
       "nb": "øve",
       "is": "æfa"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ]
     }
   },
   {

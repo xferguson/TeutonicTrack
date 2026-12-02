@@ -12,6 +12,14 @@
       "af": "voorsien",
       "nb": "forutse",
       "is": "sjá fyrir"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
     }
   },
   {
@@ -42,11 +50,6 @@
       "af": "uitstel",
       "nb": "utsette",
       "is": "fresta"
-    },
-    "rules": {
-      "da": [
-        "o-e"
-      ]
     }
   },
   {
@@ -64,8 +67,14 @@
       "is": "drukkna"
     },
     "rules": {
-      "de": [
-        "d-t"
+      "sv": [
+        "ou-u"
+      ],
+      "da": [
+        "ou-u"
+      ],
+      "nb": [
+        "ou-u"
       ]
     }
   },
@@ -97,11 +106,6 @@
       "af": "teleurstel",
       "nb": "skuffe",
       "is": "valda vonbrigðum"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
     }
   },
   {
@@ -134,8 +138,14 @@
       "is": "steikja"
     },
     "rules": {
+      "sv": [
+        "o-e"
+      ],
       "da": [
         "o-e"
+      ],
+      "is": [
+        "o-ei"
       ]
     }
   }

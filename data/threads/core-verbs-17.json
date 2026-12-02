@@ -42,6 +42,11 @@
       "af": "stuur",
       "nb": "sende",
       "is": "senda"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
     }
   },
   {

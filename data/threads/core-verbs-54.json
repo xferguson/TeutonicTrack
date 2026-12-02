@@ -27,11 +27,6 @@
       "af": "uitsaai",
       "nb": "kringkaste",
       "is": "útvarpa"
-    },
-    "rules": {
-      "da": [
-        "o-e"
-      ]
     }
   },
   {
@@ -47,6 +42,11 @@
       "af": "smelt",
       "nb": "smelte",
       "is": "bráðna"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
     }
   },
   {

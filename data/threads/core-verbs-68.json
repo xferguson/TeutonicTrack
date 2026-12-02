@@ -12,6 +12,11 @@
       "af": "onderstreep",
       "nb": "understreke",
       "is": "undirstrika"
+    },
+    "rules": {
+      "de": [
+        "i-ei"
+      ]
     }
   },
   {
@@ -57,6 +62,17 @@
       "af": "hersien",
       "nb": "revidere",
       "is": "endurskoða"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nb": [
+        "i-i"
+      ]
     }
   },
   {
@@ -87,6 +103,11 @@
       "af": "sondig",
       "nb": "synde",
       "is": "syndga"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
     }
   },
   {
@@ -117,6 +138,17 @@
       "af": "fluister",
       "nb": "hviske",
       "is": "hvísla"
+    },
+    "rules": {
+      "da": [
+        "wh-hv"
+      ],
+      "nb": [
+        "wh-hv"
+      ],
+      "is": [
+        "wh-hv"
+      ]
     }
   }
 ]

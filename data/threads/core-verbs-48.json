@@ -42,6 +42,17 @@
       "af": "voer",
       "nb": "fôre",
       "is": "gefa"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "de": [
+        "d-t"
+      ],
+      "af": [
+        "f-v"
+      ]
     }
   },
   {
@@ -87,6 +98,17 @@
       "af": "verbied",
       "nb": "forby",
       "is": "banna"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "de": [
+        "d-t"
+      ],
+      "af": [
+        "f-v"
+      ]
     }
   },
   {
