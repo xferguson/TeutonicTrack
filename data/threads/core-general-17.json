@@ -1,0 +1,136 @@
+[
+  {
+    "id": "food",
+    "tier": "core",
+    "gloss": "food",
+    "forms": {
+      "en": "food",
+      "sv": "näring",
+      "da": "Næring",
+      "nl": "voedsel",
+      "de": "Nahrung",
+      "af": "kos",
+      "nb": "mat",
+      "is": "matur"
+    },
+    "rules": {
+      "nl": [
+        "f-v",
+        "oo-oe"
+      ]
+    }
+  },
+  {
+    "id": "weapon",
+    "tier": "core",
+    "gloss": "weapon",
+    "forms": {
+      "en": "weapon",
+      "sv": "vapen",
+      "da": "Våben",
+      "nl": "wapen",
+      "de": "Waffe",
+      "af": "wapen",
+      "nb": "våpen",
+      "is": "vopn"
+    },
+    "rules": {
+      "da": [
+        "p-b"
+      ],
+      "de": [
+        "p-f"
+      ]
+    }
+  },
+  {
+    "id": "relation",
+    "tier": "core",
+    "gloss": "relation",
+    "forms": {
+      "en": "relation",
+      "sv": "förhållande",
+      "da": "Forhold",
+      "nl": "verhouding",
+      "de": "Beziehung",
+      "af": "verhouding",
+      "nb": "forhold",
+      "is": "samband"
+    }
+  },
+  {
+    "id": "debt",
+    "tier": "core",
+    "gloss": "debt",
+    "forms": {
+      "en": "debt",
+      "sv": "skuld",
+      "da": "Gæld",
+      "nl": "schuld",
+      "de": "Schuld",
+      "af": "skuld",
+      "nb": "gjeld",
+      "is": "skuld"
+    }
+  },
+  {
+    "id": "condition-state",
+    "tier": "core",
+    "gloss": "condition (state)",
+    "forms": {
+      "en": "condition (state)",
+      "sv": "tillstånd",
+      "da": "Tilstand",
+      "nl": "toestand",
+      "de": "Zustand",
+      "af": "toestand",
+      "nb": "tilstand",
+      "is": "ástand"
+    }
+  },
+  {
+    "id": "science",
+    "tier": "core",
+    "gloss": "science",
+    "forms": {
+      "en": "science",
+      "sv": "vetenskap",
+      "da": "Videnskab",
+      "nl": "wetenschap",
+      "de": "Wissenschaft",
+      "af": "wetenskap",
+      "nb": "vitenskap",
+      "is": "vísindi"
+    }
+  },
+  {
+    "id": "growth",
+    "tier": "core",
+    "gloss": "growth",
+    "forms": {
+      "en": "growth",
+      "sv": "växt",
+      "da": "Vækst",
+      "nl": "groei",
+      "de": "Wachstum",
+      "af": "groei",
+      "nb": "vekst",
+      "is": "vöxtur"
+    }
+  },
+  {
+    "id": "doubt",
+    "tier": "core",
+    "gloss": "doubt",
+    "forms": {
+      "en": "doubt",
+      "sv": "tvivel",
+      "da": "Tvivl",
+      "nl": "twijfel",
+      "de": "Zweifel",
+      "af": "twyfel",
+      "nb": "tvil",
+      "is": "efi"
+    }
+  }
+]

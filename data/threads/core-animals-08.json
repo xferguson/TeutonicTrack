@@ -1,0 +1,141 @@
+[
+  {
+    "id": "swallow",
+    "tier": "core",
+    "gloss": "swallow",
+    "forms": {
+      "en": "swallow",
+      "sv": "svala",
+      "da": "Svale",
+      "nl": "zwaluw",
+      "de": "Schwalbe",
+      "af": "swaeltjie",
+      "nb": "svale",
+      "is": "svala"
+    }
+  },
+  {
+    "id": "crab",
+    "tier": "core",
+    "gloss": "crab",
+    "forms": {
+      "en": "crab",
+      "sv": "krabba",
+      "da": "Krabbe",
+      "nl": "krab",
+      "de": "Krabbe",
+      "af": "krap",
+      "nb": "krabbe",
+      "is": "krabbi"
+    }
+  },
+  {
+    "id": "snail",
+    "tier": "core",
+    "gloss": "snail",
+    "forms": {
+      "en": "snail",
+      "sv": "snigel",
+      "da": "Snegl",
+      "nl": "slak",
+      "de": "Schnecke",
+      "af": "slak",
+      "nb": "snegle",
+      "is": "snigill"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "da": [
+        "ay-ag"
+      ],
+      "nb": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
+    }
+  },
+  {
+    "id": "crayfish",
+    "tier": "core",
+    "gloss": "crayfish",
+    "forms": {
+      "en": "crayfish",
+      "sv": "kräfta",
+      "da": "Krebs",
+      "nl": "kreeft",
+      "de": "Krebs",
+      "af": "kreef",
+      "nb": "kreps",
+      "is": "vatnahumar"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
+    }
+  },
+  {
+    "id": "crow",
+    "tier": "core",
+    "gloss": "crow",
+    "forms": {
+      "en": "crow",
+      "sv": "kråka",
+      "da": "Krage",
+      "nl": "kraai",
+      "de": "Krähe",
+      "af": "kraai",
+      "nb": "kråke",
+      "is": "kráka"
+    }
+  },
+  {
+    "id": "caterpillar",
+    "tier": "core",
+    "gloss": "caterpillar",
+    "forms": {
+      "en": "caterpillar",
+      "sv": "larv",
+      "da": "Kålorm",
+      "nl": "rups",
+      "de": "Raupe",
+      "af": "ruspe",
+      "nb": "larve",
+      "is": "lirfa"
+    }
+  },
+  {
+    "id": "trout",
+    "tier": "core",
+    "gloss": "trout",
+    "forms": {
+      "en": "trout",
+      "sv": "forell",
+      "da": "Forel",
+      "nl": "forel",
+      "de": "Forelle",
+      "af": "forel",
+      "nb": "ørret",
+      "is": "silungur"
+    }
+  },
+  {
+    "id": "starling",
+    "tier": "core",
+    "gloss": "starling",
+    "forms": {
+      "en": "starling",
+      "sv": "stare",
+      "da": "Stær",
+      "nl": "spreeuw",
+      "de": "Star",
+      "af": "spreeu",
+      "nb": "stær",
+      "is": "starri"
+    }
+  }
+]

@@ -1,0 +1,139 @@
+[
+  {
+    "id": "green",
+    "tier": "core",
+    "gloss": "green",
+    "forms": {
+      "en": "green",
+      "sv": "grön",
+      "da": "grøn",
+      "nl": "groen",
+      "de": "grün",
+      "af": "groen",
+      "nb": "grønn",
+      "is": "grænn"
+    }
+  },
+  {
+    "id": "proud",
+    "tier": "core",
+    "gloss": "proud",
+    "forms": {
+      "en": "proud",
+      "sv": "stolt",
+      "da": "stolt",
+      "nl": "trotsch",
+      "de": "stolz",
+      "af": "trots",
+      "nb": "stolt",
+      "is": "stoltur"
+    }
+  },
+  {
+    "id": "heavy",
+    "tier": "core",
+    "gloss": "heavy",
+    "forms": {
+      "en": "heavy",
+      "sv": "tung",
+      "da": "tung",
+      "nl": "zwaar",
+      "de": "schwer",
+      "af": "swaar",
+      "nb": "tung",
+      "is": "þungur"
+    }
+  },
+  {
+    "id": "ill",
+    "tier": "core",
+    "gloss": "ill",
+    "forms": {
+      "en": "ill",
+      "sv": "sjuk",
+      "da": "syg",
+      "nl": "ziek",
+      "de": "krank",
+      "af": "siek",
+      "nb": "syk",
+      "is": "veikur"
+    }
+  },
+  {
+    "id": "responsible",
+    "tier": "core",
+    "gloss": "responsible",
+    "forms": {
+      "en": "responsible",
+      "sv": "ansvarig",
+      "da": "ansvarlig",
+      "nl": "verantwoordelijk",
+      "de": "verantwortlich",
+      "af": "verantwoordelik",
+      "nb": "ansvarlig",
+      "is": "ábyrgur"
+    }
+  },
+  {
+    "id": "only-adj",
+    "tier": "core",
+    "gloss": "only (adjective)",
+    "forms": {
+      "en": "only (adjective)",
+      "sv": "endast",
+      "da": "eneste",
+      "nl": "eenig",
+      "de": "einzig",
+      "af": "enigste",
+      "nb": "eneste",
+      "is": "eini"
+    }
+  },
+  {
+    "id": "rich",
+    "tier": "core",
+    "gloss": "rich",
+    "forms": {
+      "en": "rich",
+      "sv": "rik",
+      "da": "rig",
+      "nl": "rijk",
+      "de": "reich",
+      "af": "ryk",
+      "nb": "rik",
+      "is": "ríkur"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "nl": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    }
+  },
+  {
+    "id": "quiet",
+    "tier": "core",
+    "gloss": "quiet",
+    "forms": {
+      "en": "quiet",
+      "sv": "lugn",
+      "da": "rolig",
+      "nl": "rustig",
+      "de": "ruhig",
+      "af": "rustig",
+      "nb": "rolig",
+      "is": "rólegur"
+    }
+  }
+]

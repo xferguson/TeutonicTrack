@@ -1,0 +1,144 @@
+[
+  {
+    "id": "late-adj",
+    "tier": "core",
+    "gloss": "late (adjective)",
+    "forms": {
+      "en": "late (adjective)",
+      "sv": "sen",
+      "da": "sen",
+      "nl": "laat",
+      "de": "spät",
+      "af": "laat",
+      "nb": "sen",
+      "is": "seinn"
+    }
+  },
+  {
+    "id": "true",
+    "tier": "core",
+    "gloss": "true",
+    "forms": {
+      "en": "true",
+      "sv": "sann",
+      "da": "sand",
+      "nl": "waar",
+      "de": "wahr",
+      "af": "waar",
+      "nb": "sann",
+      "is": "sannur"
+    }
+  },
+  {
+    "id": "natural",
+    "tier": "core",
+    "gloss": "natural",
+    "forms": {
+      "en": "natural",
+      "sv": "naturlig",
+      "da": "naturlig",
+      "nl": "natuurlijk",
+      "de": "natürlich",
+      "af": "natuurlik",
+      "nb": "naturlig",
+      "is": "náttúrulegur"
+    }
+  },
+  {
+    "id": "young",
+    "tier": "core",
+    "gloss": "young",
+    "forms": {
+      "en": "young",
+      "sv": "ung",
+      "da": "ung",
+      "nl": "jong",
+      "de": "jung",
+      "af": "jonk",
+      "nb": "ung",
+      "is": "ungur"
+    },
+    "rules": {
+      "sv": [
+        "j-loss"
+      ],
+      "da": [
+        "j-loss"
+      ],
+      "nb": [
+        "j-loss"
+      ],
+      "is": [
+        "j-loss"
+      ]
+    }
+  },
+  {
+    "id": "genuine",
+    "tier": "core",
+    "gloss": "genuine",
+    "forms": {
+      "en": "genuine",
+      "sv": "äkta",
+      "da": "ægte",
+      "nl": "echt",
+      "de": "echt",
+      "af": "eg",
+      "nb": "ekte",
+      "is": "ósvikinn"
+    }
+  },
+  {
+    "id": "simple",
+    "tier": "core",
+    "gloss": "simple",
+    "forms": {
+      "en": "simple",
+      "sv": "enkel",
+      "da": "enkelt",
+      "nl": "eenvoudig",
+      "de": "einfach",
+      "af": "eenvoudig",
+      "nb": "enkel",
+      "is": "einfaldur"
+    }
+  },
+  {
+    "id": "hard",
+    "tier": "core",
+    "gloss": "hard",
+    "forms": {
+      "en": "hard",
+      "sv": "hård",
+      "da": "hård",
+      "nl": "hard",
+      "de": "hart",
+      "af": "hard",
+      "nb": "hard",
+      "is": "harður"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ],
+      "is": [
+        "d-eth"
+      ]
+    }
+  },
+  {
+    "id": "public",
+    "tier": "core",
+    "gloss": "public",
+    "forms": {
+      "en": "public",
+      "sv": "offentlig",
+      "da": "offentlig",
+      "nl": "publiek",
+      "de": "öffentlich",
+      "af": "openbaar",
+      "nb": "offentlig",
+      "is": "opinber"
+    }
+  }
+]

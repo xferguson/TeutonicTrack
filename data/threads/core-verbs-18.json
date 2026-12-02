@@ -1,0 +1,122 @@
+[
+  {
+    "id": "to-remain",
+    "tier": "core",
+    "gloss": "to remain",
+    "forms": {
+      "en": "to remain",
+      "sv": "förbliva",
+      "da": "forblive",
+      "nl": "blijven",
+      "de": "bleiben",
+      "af": "bly",
+      "nb": "forbli",
+      "is": "vera kyrr"
+    }
+  },
+  {
+    "id": "to-fetch",
+    "tier": "core",
+    "gloss": "to fetch",
+    "forms": {
+      "en": "to fetch",
+      "sv": "hämta",
+      "da": "hente",
+      "nl": "halen",
+      "de": "holen",
+      "af": "gaan haal",
+      "nb": "hente",
+      "is": "sækja"
+    }
+  },
+  {
+    "id": "to-take-away",
+    "tier": "core",
+    "gloss": "to take away",
+    "forms": {
+      "en": "to take away",
+      "sv": "taga bort",
+      "da": "tage bort",
+      "nl": "wegnemem",
+      "de": "wegnehmen",
+      "af": "wegneem",
+      "nb": "ta bort",
+      "is": "taka burt"
+    }
+  },
+  {
+    "id": "to-catch",
+    "tier": "core",
+    "gloss": "to catch",
+    "forms": {
+      "en": "to catch",
+      "sv": "fånga",
+      "da": "fange",
+      "nl": "vangen",
+      "de": "fangen",
+      "af": "vang",
+      "nb": "fange",
+      "is": "ná"
+    }
+  },
+  {
+    "id": "to-pack",
+    "tier": "core",
+    "gloss": "to pack",
+    "forms": {
+      "en": "to pack",
+      "sv": "packa",
+      "da": "pakke",
+      "nl": "pakken",
+      "de": "packen",
+      "af": "pak",
+      "nb": "pakke",
+      "is": "pakka"
+    }
+  },
+  {
+    "id": "to-celebrate",
+    "tier": "core",
+    "gloss": "to celebrate",
+    "forms": {
+      "en": "to celebrate",
+      "sv": "fira",
+      "da": "fejre",
+      "nl": "vieren",
+      "de": "feiern",
+      "af": "vier",
+      "nb": "feire",
+      "is": "fagna"
+    }
+  },
+  {
+    "id": "to-hang-trans",
+    "tier": "core",
+    "gloss": "to hang (trans.)",
+    "forms": {
+      "en": "to hang (trans.)",
+      "sv": "hänga",
+      "da": "hænge",
+      "nl": "hangen",
+      "de": "hängen",
+      "af": "hang",
+      "nb": "henge",
+      "is": "hengja"
+    }
+  },
+  {
+    "id": "to-dance",
+    "tier": "core",
+    "gloss": "to dance",
+    "forms": {
+      "en": "to dance",
+      "sv": "dansa",
+      "da": "danse",
+      "nl": "dansen",
+      "de": "tanzen",
+      "af": "dans",
+      "nb": "danse",
+      "is": "dansa"
+    }
+  }
+]

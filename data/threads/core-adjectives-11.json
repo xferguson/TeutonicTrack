@@ -1,0 +1,151 @@
+[
+  {
+    "id": "satisfied",
+    "tier": "core",
+    "gloss": "satisfied",
+    "forms": {
+      "en": "satisfied",
+      "sv": "nöjd",
+      "da": "tilfreds",
+      "nl": "tevreden",
+      "de": "zufrieden",
+      "af": "tevrede",
+      "nb": "fornøyd",
+      "is": "ánægður"
+    }
+  },
+  {
+    "id": "bright",
+    "tier": "core",
+    "gloss": "bright",
+    "forms": {
+      "en": "bright",
+      "sv": "ljus",
+      "da": "lys",
+      "nl": "helder",
+      "de": "hell",
+      "af": "helder",
+      "nb": "lys",
+      "is": "bjartur"
+    }
+  },
+  {
+    "id": "serious",
+    "tier": "core",
+    "gloss": "serious",
+    "forms": {
+      "en": "serious",
+      "sv": "allvarsam",
+      "da": "alvorlig",
+      "nl": "ernstig",
+      "de": "ernst",
+      "af": "ernstig",
+      "nb": "alvorlig",
+      "is": "alvarlegur"
+    }
+  },
+  {
+    "id": "poor",
+    "tier": "core",
+    "gloss": "poor",
+    "forms": {
+      "en": "poor",
+      "sv": "fattig",
+      "da": "fattig",
+      "nl": "arm",
+      "de": "arm",
+      "af": "arm",
+      "nb": "fattig",
+      "is": "fátækur"
+    }
+  },
+  {
+    "id": "original",
+    "tier": "core",
+    "gloss": "original",
+    "forms": {
+      "en": "original",
+      "sv": "ursprunglig",
+      "da": "oprindelig",
+      "nl": "oorspronkelijk",
+      "de": "ursprünglich",
+      "af": "oorspronklik",
+      "nb": "opprinnelig",
+      "is": "upprunalegur"
+    }
+  },
+  {
+    "id": "double",
+    "tier": "core",
+    "gloss": "double",
+    "forms": {
+      "en": "double",
+      "sv": "dubbel",
+      "da": "dobbelt",
+      "nl": "dubbel",
+      "de": "doppelt",
+      "af": "dubbel",
+      "nb": "dobbel",
+      "is": "tvöfaldur"
+    },
+    "rules": {
+      "sv": [
+        "ou-u"
+      ]
+    }
+  },
+  {
+    "id": "thick-dense",
+    "tier": "core",
+    "gloss": "thick (dense)",
+    "forms": {
+      "en": "thick (dense)",
+      "sv": "tät",
+      "da": "tæt",
+      "nl": "dicht",
+      "de": "dicht",
+      "af": "dig",
+      "nb": "tett",
+      "is": "þéttur"
+    },
+    "rules": {
+      "sv": [
+        "th-t"
+      ],
+      "da": [
+        "th-t"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "k-ch",
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-t"
+      ],
+      "is": [
+        "th-thorn"
+      ]
+    }
+  },
+  {
+    "id": "just",
+    "tier": "core",
+    "gloss": "just",
+    "forms": {
+      "en": "just",
+      "sv": "rättfärdig",
+      "da": "retfærdig",
+      "nl": "rechtvaardig",
+      "de": "gerecht",
+      "af": "regverdig",
+      "nb": "rettferdig",
+      "is": "réttlátur"
+    }
+  }
+]

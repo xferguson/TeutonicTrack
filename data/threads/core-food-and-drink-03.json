@@ -1,0 +1,174 @@
+[
+  {
+    "id": "beverage",
+    "tier": "core",
+    "gloss": "beverage",
+    "forms": {
+      "en": "beverage",
+      "sv": "dryck",
+      "da": "Drik",
+      "nl": "drank",
+      "de": "Getränk",
+      "af": "drank",
+      "nb": "drikke",
+      "is": "drykkur"
+    }
+  },
+  {
+    "id": "meat",
+    "tier": "core",
+    "gloss": "meat",
+    "forms": {
+      "en": "meat",
+      "sv": "kött",
+      "da": "Kød",
+      "nl": "vleesch",
+      "de": "Fleisch",
+      "af": "vleis",
+      "nb": "kjøtt",
+      "is": "kjöt"
+    },
+    "rules": {
+      "sv": [
+        "ea-o-umlaut"
+      ],
+      "da": [
+        "ea-o-umlaut",
+        "t-d"
+      ]
+    }
+  },
+  {
+    "id": "salad",
+    "tier": "core",
+    "gloss": "salad",
+    "forms": {
+      "en": "salad",
+      "sv": "sallad",
+      "da": "Salat",
+      "nl": "salade",
+      "de": "Salat",
+      "af": "slaai",
+      "nb": "salat",
+      "is": "salat"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "roll",
+    "tier": "core",
+    "gloss": "roll",
+    "forms": {
+      "en": "roll",
+      "sv": "bulle",
+      "da": "Rundstykke",
+      "nl": "broodje",
+      "de": "Brötchen",
+      "af": "broodjie",
+      "nb": "rundstykke",
+      "is": "brauðbolla"
+    }
+  },
+  {
+    "id": "sauce",
+    "tier": "core",
+    "gloss": "sauce",
+    "forms": {
+      "en": "sauce",
+      "sv": "sås",
+      "da": "Sauce",
+      "nl": "saus",
+      "de": "Sosse",
+      "af": "sous",
+      "nb": "saus",
+      "is": "sósa"
+    }
+  },
+  {
+    "id": "bacon",
+    "tier": "core",
+    "gloss": "bacon",
+    "forms": {
+      "en": "bacon",
+      "sv": "fläsk",
+      "da": "Bacon",
+      "nl": "rookspek",
+      "de": "Speck",
+      "af": "spek",
+      "nb": "bacon",
+      "is": "beikon"
+    }
+  },
+  {
+    "id": "cream",
+    "tier": "core",
+    "gloss": "cream",
+    "forms": {
+      "en": "cream",
+      "sv": "grädde",
+      "da": "Fløde",
+      "nl": "room",
+      "de": "Rahm",
+      "af": "room",
+      "nb": "fløte",
+      "is": "rjómi"
+    },
+    "rules": {
+      "da": [
+        "ea-o-umlaut"
+      ],
+      "nl": [
+        "ea-oo"
+      ],
+      "af": [
+        "ea-oo"
+      ],
+      "nb": [
+        "ea-o-umlaut"
+      ]
+    }
+  },
+  {
+    "id": "sausage",
+    "tier": "core",
+    "gloss": "sausage",
+    "forms": {
+      "en": "sausage",
+      "sv": "korv",
+      "da": "Pølse",
+      "nl": "worst",
+      "de": "Wurst",
+      "af": "worsie",
+      "nb": "pølse",
+      "is": "pylsa"
+    }
+  },
+  {
+    "id": "pepper",
+    "tier": "core",
+    "gloss": "pepper",
+    "forms": {
+      "en": "pepper",
+      "sv": "peppar",
+      "da": "Peber",
+      "nl": "peper",
+      "de": "Pfeffer",
+      "af": "peper",
+      "nb": "pepper",
+      "is": "pipar"
+    },
+    "rules": {
+      "da": [
+        "p-b"
+      ],
+      "de": [
+        "p-pf",
+        "p-f"
+      ]
+    }
+  }
+]

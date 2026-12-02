@@ -1,0 +1,130 @@
+[
+  {
+    "id": "freedom",
+    "tier": "core",
+    "gloss": "freedom",
+    "forms": {
+      "en": "freedom",
+      "sv": "frihet",
+      "da": "Frihed",
+      "nl": "vrijheid",
+      "de": "Freiheit",
+      "af": "vryheid",
+      "nb": "frihet",
+      "is": "frelsi"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "purpose",
+    "tier": "core",
+    "gloss": "purpose",
+    "forms": {
+      "en": "purpose",
+      "sv": "mål",
+      "da": "Hensigt",
+      "nl": "doel",
+      "de": "Zweck",
+      "af": "doel",
+      "nb": "formål",
+      "is": "tilgangur"
+    }
+  },
+  {
+    "id": "measure",
+    "tier": "core",
+    "gloss": "measure",
+    "forms": {
+      "en": "measure",
+      "sv": "mått",
+      "da": "Mål",
+      "nl": "maat",
+      "de": "Mass",
+      "af": "maat",
+      "nb": "mål",
+      "is": "mál"
+    }
+  },
+  {
+    "id": "song",
+    "tier": "core",
+    "gloss": "song",
+    "forms": {
+      "en": "song",
+      "sv": "sång",
+      "da": "Sang",
+      "nl": "lied",
+      "de": "Lied",
+      "af": "lied",
+      "nb": "sang",
+      "is": "söngur"
+    }
+  },
+  {
+    "id": "color",
+    "tier": "core",
+    "gloss": "color",
+    "forms": {
+      "en": "color",
+      "sv": "färg",
+      "da": "Farve",
+      "nl": "kleur",
+      "de": "Farbe",
+      "af": "kleur",
+      "nb": "farge",
+      "is": "litur"
+    }
+  },
+  {
+    "id": "height",
+    "tier": "core",
+    "gloss": "height",
+    "forms": {
+      "en": "height",
+      "sv": "höjd",
+      "da": "Højde",
+      "nl": "hoogte",
+      "de": "Höhe",
+      "af": "hoogte",
+      "nb": "høyde",
+      "is": "hæð"
+    }
+  },
+  {
+    "id": "fact",
+    "tier": "core",
+    "gloss": "fact",
+    "forms": {
+      "en": "fact",
+      "sv": "faktum",
+      "da": "Kendsgerning",
+      "nl": "feit",
+      "de": "Tatsache",
+      "af": "feit",
+      "nb": "faktum",
+      "is": "staðreynd"
+    }
+  },
+  {
+    "id": "investigation",
+    "tier": "core",
+    "gloss": "investigation",
+    "forms": {
+      "en": "investigation",
+      "sv": "undersökning",
+      "da": "Undersøgelse",
+      "nl": "onderzoek",
+      "de": "Untersuchung",
+      "af": "ondersoek",
+      "nb": "undersøkelse",
+      "is": "rannsókn"
+    }
+  }
+]

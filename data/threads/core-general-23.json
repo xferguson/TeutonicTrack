@@ -1,0 +1,130 @@
+[
+  {
+    "id": "flight-escape",
+    "tier": "core",
+    "gloss": "flight (escape)",
+    "forms": {
+      "en": "flight (escape)",
+      "sv": "flykt",
+      "da": "Flugt",
+      "nl": "vlucht",
+      "de": "Flucht",
+      "af": "vlug",
+      "nb": "flukt",
+      "is": "flótti"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "environment",
+    "tier": "core",
+    "gloss": "environment",
+    "forms": {
+      "en": "environment",
+      "sv": "omgivning",
+      "da": "Omgivelse",
+      "nl": "omgeving",
+      "de": "Umgebung",
+      "af": "omgewing",
+      "nb": "omgivelse",
+      "is": "umhverfi"
+    }
+  },
+  {
+    "id": "amount",
+    "tier": "core",
+    "gloss": "amount",
+    "forms": {
+      "en": "amount",
+      "sv": "belopp",
+      "da": "Beløb",
+      "nl": "bedrag",
+      "de": "Betrag",
+      "af": "bedrag",
+      "nb": "beløp",
+      "is": "upphæð"
+    }
+  },
+  {
+    "id": "honor",
+    "tier": "core",
+    "gloss": "honor",
+    "forms": {
+      "en": "honor",
+      "sv": "heder",
+      "da": "Ære",
+      "nl": "eer",
+      "de": "Ehre",
+      "af": "eer",
+      "nb": "ære",
+      "is": "heiður"
+    }
+  },
+  {
+    "id": "instruction",
+    "tier": "core",
+    "gloss": "instruction",
+    "forms": {
+      "en": "instruction",
+      "sv": "undervisning",
+      "da": "Undervisning",
+      "nl": "onderwijs",
+      "de": "Unterricht",
+      "af": "onderwys",
+      "nb": "undervisning",
+      "is": "kennsla"
+    }
+  },
+  {
+    "id": "boundary",
+    "tier": "core",
+    "gloss": "boundary",
+    "forms": {
+      "en": "boundary",
+      "sv": "gräns",
+      "da": "Grænse",
+      "nl": "grens",
+      "de": "Grenze",
+      "af": "grens",
+      "nb": "grense",
+      "is": "mörk"
+    }
+  },
+  {
+    "id": "explanation",
+    "tier": "core",
+    "gloss": "explanation",
+    "forms": {
+      "en": "explanation",
+      "sv": "förklaring",
+      "da": "Forklaring",
+      "nl": "verklaring",
+      "de": "Erklärung",
+      "af": "verduideliking",
+      "nb": "forklaring",
+      "is": "útskýring"
+    }
+  },
+  {
+    "id": "man-human-being",
+    "tier": "core",
+    "gloss": "man (human being)",
+    "forms": {
+      "en": "man (human being)",
+      "sv": "menniska",
+      "da": "Menneske",
+      "nl": "mensch",
+      "de": "Mensch",
+      "af": "mens",
+      "nb": "menneske",
+      "is": "manneskja"
+    }
+  }
+]

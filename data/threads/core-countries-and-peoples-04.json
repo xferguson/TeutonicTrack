@@ -1,0 +1,145 @@
+[
+  {
+    "id": "portugal",
+    "tier": "core",
+    "gloss": "Portugal",
+    "forms": {
+      "en": "Portugal",
+      "sv": "Portugal",
+      "da": "Portugal",
+      "nl": "Portugal",
+      "de": "Portugal",
+      "af": "Portugal",
+      "nb": "Portugal",
+      "is": "Portúgal"
+    }
+  },
+  {
+    "id": "scotland",
+    "tier": "core",
+    "gloss": "Scotland",
+    "forms": {
+      "en": "Scotland",
+      "sv": "Skottland",
+      "da": "Skotland",
+      "nl": "Schotland",
+      "de": "Schottland",
+      "af": "Skotland",
+      "nb": "Skottland",
+      "is": "Skotland"
+    }
+  },
+  {
+    "id": "hungary",
+    "tier": "core",
+    "gloss": "Hungary",
+    "forms": {
+      "en": "Hungary",
+      "sv": "Ungern",
+      "da": "Ungarn",
+      "nl": "Hongarije",
+      "de": "Ungarn",
+      "af": "Hongarye",
+      "nb": "Ungarn",
+      "is": "Ungverjaland"
+    }
+  },
+  {
+    "id": "brazil",
+    "tier": "core",
+    "gloss": "Brazil",
+    "forms": {
+      "en": "Brazil",
+      "sv": "Brasilien",
+      "da": "Brasilien",
+      "nl": "Brazilie",
+      "de": "Brasilien",
+      "af": "Brasilië",
+      "nb": "Brasil",
+      "is": "Brasilía"
+    }
+  },
+  {
+    "id": "argentina",
+    "tier": "core",
+    "gloss": "Argentina",
+    "forms": {
+      "en": "Argentina",
+      "sv": "Argentina",
+      "da": "Argentina",
+      "nl": "Argentinië",
+      "de": "Argentinien",
+      "af": "Argentinië",
+      "nb": "Argentina",
+      "is": "Argentína"
+    }
+  },
+  {
+    "id": "a-chinese",
+    "tier": "core",
+    "gloss": "a Chinese",
+    "forms": {
+      "en": "a Chinese",
+      "sv": "en kines",
+      "da": "en Kineser",
+      "nl": "een Chinees",
+      "de": "ein Chinese",
+      "af": "Chinees",
+      "nb": "kineser",
+      "is": "Kínverji"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "da": [
+        "ch-k"
+      ]
+    }
+  },
+  {
+    "id": "a-russian",
+    "tier": "core",
+    "gloss": "a Russian",
+    "forms": {
+      "en": "a Russian",
+      "sv": "en ryss",
+      "da": "en Russer",
+      "nl": "een Rus",
+      "de": "ein Russe",
+      "af": "Rus",
+      "nb": "russer",
+      "is": "Rússi"
+    }
+  },
+  {
+    "id": "an-italian",
+    "tier": "core",
+    "gloss": "an Italian",
+    "forms": {
+      "en": "an Italian",
+      "sv": "en italienare",
+      "da": "en Italiener",
+      "nl": "een Italiaan",
+      "de": "ein Italiener",
+      "af": "Italianer",
+      "nb": "italiener",
+      "is": "Ítali"
+    }
+  },
+  {
+    "id": "a-european",
+    "tier": "core",
+    "gloss": "a European",
+    "forms": {
+      "en": "a European",
+      "sv": "en europé",
+      "da": "en Europæer",
+      "nl": "een Europeaan",
+      "de": "ein Europäer",
+      "af": "Europeër",
+      "nb": "europeer",
+      "is": "Evrópubúi"
+    }
+  }
+]

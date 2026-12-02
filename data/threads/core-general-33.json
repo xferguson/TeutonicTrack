@@ -1,0 +1,122 @@
+[
+  {
+    "id": "gathering",
+    "tier": "core",
+    "gloss": "gathering",
+    "forms": {
+      "en": "gathering",
+      "sv": "församling",
+      "da": "Forsamling",
+      "nl": "vergadering",
+      "de": "Versammlung",
+      "af": "vergadering",
+      "nb": "samling",
+      "is": "samkoma"
+    }
+  },
+  {
+    "id": "cry",
+    "tier": "core",
+    "gloss": "cry",
+    "forms": {
+      "en": "cry",
+      "sv": "rop",
+      "da": "Råb",
+      "nl": "roep",
+      "de": "Ruf",
+      "af": "roep",
+      "nb": "rop",
+      "is": "kall"
+    }
+  },
+  {
+    "id": "mixture",
+    "tier": "core",
+    "gloss": "mixture",
+    "forms": {
+      "en": "mixture",
+      "sv": "blandning",
+      "da": "Blanding",
+      "nl": "mengsel",
+      "de": "Mischung",
+      "af": "mengsel",
+      "nb": "blanding",
+      "is": "blanda"
+    }
+  },
+  {
+    "id": "committee",
+    "tier": "core",
+    "gloss": "committee",
+    "forms": {
+      "en": "committee",
+      "sv": "kommitté",
+      "da": "Komité",
+      "nl": "comité",
+      "de": "Komitee",
+      "af": "komitee",
+      "nb": "komité",
+      "is": "nefnd"
+    }
+  },
+  {
+    "id": "hunger",
+    "tier": "core",
+    "gloss": "hunger",
+    "forms": {
+      "en": "hunger",
+      "sv": "hunger",
+      "da": "Sult",
+      "nl": "honger",
+      "de": "Hunger",
+      "af": "honger",
+      "nb": "sult",
+      "is": "hungur"
+    }
+  },
+  {
+    "id": "luxury",
+    "tier": "core",
+    "gloss": "luxury",
+    "forms": {
+      "en": "luxury",
+      "sv": "lyx",
+      "da": "Luksus",
+      "nl": "luxe",
+      "de": "Luxus",
+      "af": "luukse",
+      "nb": "luksus",
+      "is": "munaður"
+    }
+  },
+  {
+    "id": "existence",
+    "tier": "core",
+    "gloss": "existence",
+    "forms": {
+      "en": "existence",
+      "sv": "tillvaro",
+      "da": "Eksistens",
+      "nl": "bestaan",
+      "de": "Vorhandensein",
+      "af": "bestaan",
+      "nb": "eksistens",
+      "is": "tilvera"
+    }
+  },
+  {
+    "id": "vehicle",
+    "tier": "core",
+    "gloss": "vehicle",
+    "forms": {
+      "en": "vehicle",
+      "sv": "åkdon",
+      "da": "Køretøj",
+      "nl": "voertuig",
+      "de": "Fahrzeug",
+      "af": "voertuig",
+      "nb": "kjøretøy",
+      "is": "farartæki"
+    }
+  }
+]

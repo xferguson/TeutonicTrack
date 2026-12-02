@@ -1,6 +1,6 @@
 # W1 Sheet words as threads
 
-Status: planned
+Status: done (PR #64)
 
 Depends on: D5
 

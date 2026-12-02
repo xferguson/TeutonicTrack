@@ -1,0 +1,133 @@
+[
+  {
+    "id": "agreeable",
+    "tier": "core",
+    "gloss": "agreeable",
+    "forms": {
+      "en": "agreeable",
+      "sv": "behaglig",
+      "da": "behagelig",
+      "nl": "aangenaam",
+      "de": "angenehm",
+      "af": "aangenaam",
+      "nb": "behagelig",
+      "is": "ánægjulegur"
+    }
+  },
+  {
+    "id": "brave",
+    "tier": "core",
+    "gloss": "brave",
+    "forms": {
+      "en": "brave",
+      "sv": "tapper",
+      "da": "tapper",
+      "nl": "dapper",
+      "de": "tapfer",
+      "af": "dapper",
+      "nb": "tapper",
+      "is": "hugrakkur"
+    }
+  },
+  {
+    "id": "steep",
+    "tier": "core",
+    "gloss": "steep",
+    "forms": {
+      "en": "steep",
+      "sv": "brant",
+      "da": "stejl",
+      "nl": "steil",
+      "de": "steil",
+      "af": "steil",
+      "nb": "bratt",
+      "is": "brattur"
+    }
+  },
+  {
+    "id": "polite",
+    "tier": "core",
+    "gloss": "polite",
+    "forms": {
+      "en": "polite",
+      "sv": "hövlig",
+      "da": "høflig",
+      "nl": "beleefd",
+      "de": "höflich",
+      "af": "beleef",
+      "nb": "høflig",
+      "is": "kurteis"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nb": [
+        "i-i"
+      ]
+    }
+  },
+  {
+    "id": "lean",
+    "tier": "core",
+    "gloss": "lean",
+    "forms": {
+      "en": "lean",
+      "sv": "mager",
+      "da": "mager",
+      "nl": "mager",
+      "de": "mager",
+      "af": "maer",
+      "nb": "mager",
+      "is": "magur"
+    }
+  },
+  {
+    "id": "pointed",
+    "tier": "core",
+    "gloss": "pointed",
+    "forms": {
+      "en": "pointed",
+      "sv": "spetsig",
+      "da": "spids",
+      "nl": "puntig",
+      "de": "spitz",
+      "af": "puntig",
+      "nb": "spiss",
+      "is": "oddhvass"
+    }
+  },
+  {
+    "id": "square-adj",
+    "tier": "core",
+    "gloss": "square (adjective)",
+    "forms": {
+      "en": "square (adjective)",
+      "sv": "fyrkantig",
+      "da": "firkantet",
+      "nl": "vierkant",
+      "de": "viereckig",
+      "af": "vierkantig",
+      "nb": "firkantet",
+      "is": "ferkantaður"
+    }
+  },
+  {
+    "id": "slim",
+    "tier": "core",
+    "gloss": "slim",
+    "forms": {
+      "en": "slim",
+      "sv": "smärt",
+      "da": "slank",
+      "nl": "slank",
+      "de": "schlank",
+      "af": "slank",
+      "nb": "slank",
+      "is": "grannur"
+    }
+  }
+]

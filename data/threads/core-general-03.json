@@ -1,0 +1,177 @@
+[
+  {
+    "id": "history",
+    "tier": "core",
+    "gloss": "history",
+    "forms": {
+      "en": "history",
+      "sv": "historia",
+      "da": "Historie",
+      "nl": "geschiedenis",
+      "de": "Geschichte",
+      "af": "geskiedenis",
+      "nb": "historie",
+      "is": "saga"
+    }
+  },
+  {
+    "id": "use",
+    "tier": "core",
+    "gloss": "use",
+    "forms": {
+      "en": "use",
+      "sv": "bruk",
+      "da": "Brug",
+      "nl": "gebruik",
+      "de": "Gebrauch",
+      "af": "gebruik",
+      "nb": "bruk",
+      "is": "notkun"
+    }
+  },
+  {
+    "id": "word",
+    "tier": "core",
+    "gloss": "word",
+    "forms": {
+      "en": "word",
+      "sv": "ord",
+      "da": "Ord",
+      "nl": "woord",
+      "de": "Wort",
+      "af": "woord",
+      "nb": "ord",
+      "is": "orð"
+    },
+    "rules": {
+      "sv": [
+        "w-loss"
+      ],
+      "da": [
+        "w-loss"
+      ],
+      "de": [
+        "d-t"
+      ],
+      "nb": [
+        "w-loss"
+      ],
+      "is": [
+        "d-eth",
+        "w-loss"
+      ]
+    }
+  },
+  {
+    "id": "state",
+    "tier": "core",
+    "gloss": "state",
+    "forms": {
+      "en": "state",
+      "sv": "stat",
+      "da": "Stat",
+      "nl": "staat",
+      "de": "Staat",
+      "af": "staat",
+      "nb": "stat",
+      "is": "ríki"
+    }
+  },
+  {
+    "id": "example",
+    "tier": "core",
+    "gloss": "example",
+    "forms": {
+      "en": "example",
+      "sv": "exempel",
+      "da": "Eksempel",
+      "nl": "voorbeeld",
+      "de": "Beispiel",
+      "af": "voorbeeld",
+      "nb": "eksempel",
+      "is": "dæmi"
+    }
+  },
+  {
+    "id": "law",
+    "tier": "core",
+    "gloss": "law",
+    "forms": {
+      "en": "law",
+      "sv": "lag",
+      "da": "Lov",
+      "nl": "wet",
+      "de": "Gesetz",
+      "af": "wet",
+      "nb": "lov",
+      "is": "lög"
+    }
+  },
+  {
+    "id": "end",
+    "tier": "core",
+    "gloss": "end",
+    "forms": {
+      "en": "end",
+      "sv": "ände",
+      "da": "Ende",
+      "nl": "einde",
+      "de": "Ende",
+      "af": "einde",
+      "nb": "slutt",
+      "is": "endir"
+    }
+  },
+  {
+    "id": "side",
+    "tier": "core",
+    "gloss": "side",
+    "forms": {
+      "en": "side",
+      "sv": "sida",
+      "da": "Side",
+      "nl": "zijde",
+      "de": "Seite",
+      "af": "kant",
+      "nb": "side",
+      "is": "hlið"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nl": [
+        "s-z",
+        "i-ij"
+      ],
+      "de": [
+        "d-t",
+        "i-ei"
+      ],
+      "nb": [
+        "i-i"
+      ],
+      "is": [
+        "d-eth"
+      ]
+    }
+  },
+  {
+    "id": "game",
+    "tier": "core",
+    "gloss": "game",
+    "forms": {
+      "en": "game",
+      "sv": "lek",
+      "da": "Spil",
+      "nl": "spel",
+      "de": "Spiel",
+      "af": "spel",
+      "nb": "lek",
+      "is": "leikur"
+    }
+  }
+]

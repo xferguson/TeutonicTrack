@@ -1,0 +1,148 @@
+[
+  {
+    "id": "invitation",
+    "tier": "core",
+    "gloss": "invitation",
+    "forms": {
+      "en": "invitation",
+      "sv": "bjudning",
+      "da": "Indbydelse",
+      "nl": "uitnodiging",
+      "de": "Einladung",
+      "af": "uitnodiging",
+      "nb": "invitasjon",
+      "is": "boð"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ]
+    }
+  },
+  {
+    "id": "practice",
+    "tier": "core",
+    "gloss": "practice",
+    "forms": {
+      "en": "practice",
+      "sv": "övning",
+      "da": "Øvelse",
+      "nl": "oefening",
+      "de": "Ubung",
+      "af": "oefening",
+      "nb": "øvelse",
+      "is": "æfing"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ]
+    }
+  },
+  {
+    "id": "apology",
+    "tier": "core",
+    "gloss": "apology",
+    "forms": {
+      "en": "apology",
+      "sv": "ursäkt",
+      "da": "Undskyldning",
+      "nl": "verontschuldiging",
+      "de": "Entschuldigung",
+      "af": "verskoning",
+      "nb": "unnskyldning",
+      "is": "afsökun"
+    }
+  },
+  {
+    "id": "vessel",
+    "tier": "core",
+    "gloss": "vessel",
+    "forms": {
+      "en": "vessel",
+      "sv": "behållare",
+      "da": "Beholder",
+      "nl": "vat",
+      "de": "Gefäss",
+      "af": "houer",
+      "nb": "beholder",
+      "is": "ílát"
+    },
+    "rules": {
+      "de": [
+        "umlaut-e-ae"
+      ]
+    }
+  },
+  {
+    "id": "hearing",
+    "tier": "core",
+    "gloss": "hearing",
+    "forms": {
+      "en": "hearing",
+      "sv": "hörsel",
+      "da": "Hørelse",
+      "nl": "gehoor",
+      "de": "Gehör",
+      "af": "gehoor",
+      "nb": "hørsel",
+      "is": "heyrn"
+    },
+    "rules": {
+      "sv": [
+        "ea-o-umlaut"
+      ],
+      "da": [
+        "ea-o-umlaut"
+      ],
+      "nb": [
+        "ea-o-umlaut"
+      ]
+    }
+  },
+  {
+    "id": "juice",
+    "tier": "core",
+    "gloss": "juice",
+    "forms": {
+      "en": "juice",
+      "sv": "saft",
+      "da": "Saft",
+      "nl": "sap",
+      "de": "Saft",
+      "af": "sap",
+      "nb": "saft",
+      "is": "safi"
+    }
+  },
+  {
+    "id": "smell",
+    "tier": "core",
+    "gloss": "smell",
+    "forms": {
+      "en": "smell",
+      "sv": "lukt",
+      "da": "Lugt",
+      "nl": "reuk",
+      "de": "Geruch",
+      "af": "reuk",
+      "nb": "lukt",
+      "is": "lykt"
+    }
+  },
+  {
+    "id": "tendency",
+    "tier": "core",
+    "gloss": "tendency",
+    "forms": {
+      "en": "tendency",
+      "sv": "tendens",
+      "da": "Tendens",
+      "nl": "neiging",
+      "de": "Neigung",
+      "af": "neiging",
+      "nb": "tendens",
+      "is": "tilhneiging"
+    }
+  }
+]

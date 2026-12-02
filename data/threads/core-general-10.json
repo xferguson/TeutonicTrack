@@ -1,0 +1,122 @@
+[
+  {
+    "id": "luck",
+    "tier": "core",
+    "gloss": "luck",
+    "forms": {
+      "en": "luck",
+      "sv": "lycka",
+      "da": "Held",
+      "nl": "geluk",
+      "de": "Glück",
+      "af": "geluk",
+      "nb": "hell",
+      "is": "heppni"
+    }
+  },
+  {
+    "id": "attempt",
+    "tier": "core",
+    "gloss": "attempt",
+    "forms": {
+      "en": "attempt",
+      "sv": "försök",
+      "da": "Forsøg",
+      "nl": "poging",
+      "de": "Versuch",
+      "af": "poging",
+      "nb": "forsøk",
+      "is": "tilraun"
+    }
+  },
+  {
+    "id": "sex",
+    "tier": "core",
+    "gloss": "sex",
+    "forms": {
+      "en": "sex",
+      "sv": "kön",
+      "da": "Køn",
+      "nl": "geslacht",
+      "de": "Geschlecht",
+      "af": "geslag",
+      "nb": "kjønn",
+      "is": "kyn"
+    }
+  },
+  {
+    "id": "bottom",
+    "tier": "core",
+    "gloss": "bottom",
+    "forms": {
+      "en": "bottom",
+      "sv": "botten",
+      "da": "Grund",
+      "nl": "bodem",
+      "de": "Grund",
+      "af": "bodem",
+      "nb": "bunn",
+      "is": "botn"
+    }
+  },
+  {
+    "id": "list",
+    "tier": "core",
+    "gloss": "list",
+    "forms": {
+      "en": "list",
+      "sv": "lista",
+      "da": "Liste",
+      "nl": "lijst",
+      "de": "Verzeichnis",
+      "af": "lys",
+      "nb": "liste",
+      "is": "listi"
+    }
+  },
+  {
+    "id": "damage",
+    "tier": "core",
+    "gloss": "damage",
+    "forms": {
+      "en": "damage",
+      "sv": "skada",
+      "da": "Skade",
+      "nl": "schade",
+      "de": "Schaden",
+      "af": "skade",
+      "nb": "skade",
+      "is": "skaði"
+    }
+  },
+  {
+    "id": "army",
+    "tier": "core",
+    "gloss": "army",
+    "forms": {
+      "en": "army",
+      "sv": "armé",
+      "da": "Hær",
+      "nl": "leger",
+      "de": "Armee",
+      "af": "leër",
+      "nb": "hær",
+      "is": "her"
+    }
+  },
+  {
+    "id": "struggle",
+    "tier": "core",
+    "gloss": "struggle",
+    "forms": {
+      "en": "struggle",
+      "sv": "kamp",
+      "da": "Kamp",
+      "nl": "strijd",
+      "de": "Kampf",
+      "af": "stryd",
+      "nb": "kamp",
+      "is": "barátta"
+    }
+  }
+]

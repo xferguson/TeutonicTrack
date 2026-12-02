@@ -1,0 +1,153 @@
+[
+  {
+    "id": "a-portuguese",
+    "tier": "core",
+    "gloss": "a Portuguese",
+    "forms": {
+      "en": "a Portuguese",
+      "sv": "en portugis",
+      "da": "en Portugiser",
+      "nl": "een Portugees",
+      "de": "ein Portugiese",
+      "af": "Portugees",
+      "nb": "portugiser",
+      "is": "Portúgali"
+    }
+  },
+  {
+    "id": "a-spaniard",
+    "tier": "core",
+    "gloss": "a Spaniard",
+    "forms": {
+      "en": "a Spaniard",
+      "sv": "en spanior",
+      "da": "en Spanier",
+      "nl": "een Spanjaard",
+      "de": "ein Spanier",
+      "af": "Spanjaard",
+      "nb": "spanjol",
+      "is": "Spánverji"
+    }
+  },
+  {
+    "id": "a-belgian",
+    "tier": "core",
+    "gloss": "a Belgian",
+    "forms": {
+      "en": "a Belgian",
+      "sv": "en belgier",
+      "da": "en Belgier",
+      "nl": "een Belg",
+      "de": "ein Belgier",
+      "af": "Belg",
+      "nb": "belgier",
+      "is": "Belgi"
+    }
+  },
+  {
+    "id": "a-scotsman",
+    "tier": "core",
+    "gloss": "a Scotsman",
+    "forms": {
+      "en": "a Scotsman",
+      "sv": "en skotte",
+      "da": "en Skotte",
+      "nl": "een Schot",
+      "de": "ein Schotte",
+      "af": "Skot",
+      "nb": "skotte",
+      "is": "Skoti"
+    }
+  },
+  {
+    "id": "a-dutchman",
+    "tier": "core",
+    "gloss": "a Dutchman",
+    "forms": {
+      "en": "a Dutchman",
+      "sv": "en holländare",
+      "da": "en Hollænder",
+      "nl": "een Hollander",
+      "de": "ein Holländer",
+      "af": "Nederlander",
+      "nb": "nederlender",
+      "is": "Hollendingur"
+    }
+  },
+  {
+    "id": "a-japanese",
+    "tier": "core",
+    "gloss": "a Japanese",
+    "forms": {
+      "en": "a Japanese",
+      "sv": "en japanes",
+      "da": "en Japaner",
+      "nl": "een Japanees",
+      "de": "ein Japaner",
+      "af": "Japannees",
+      "nb": "japaner",
+      "is": "Japani"
+    }
+  },
+  {
+    "id": "an-englishman",
+    "tier": "core",
+    "gloss": "an Englishman",
+    "forms": {
+      "en": "an Englishman",
+      "sv": "en engelsman",
+      "da": "en Englænder",
+      "nl": "een Engelschman",
+      "de": "ein Engländer",
+      "af": "Engelsman",
+      "nb": "engelskmann",
+      "is": "Englendingur"
+    },
+    "rules": {
+      "nl": [
+        "sh-sch"
+      ]
+    }
+  },
+  {
+    "id": "an-argentine",
+    "tier": "core",
+    "gloss": "an Argentine",
+    "forms": {
+      "en": "an Argentine",
+      "sv": "en Argentinare",
+      "da": "En Argentiner",
+      "nl": "een Argentijn",
+      "de": "ein Argentinier",
+      "af": "Argentyner",
+      "nb": "argentiner",
+      "is": "Argentínumaður"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nl": [
+        "i-ij"
+      ]
+    }
+  },
+  {
+    "id": "an-irishman",
+    "tier": "core",
+    "gloss": "an Irishman",
+    "forms": {
+      "en": "an Irishman",
+      "sv": "en irländare",
+      "da": "en Irlænder",
+      "nl": "een Ier",
+      "de": "ein Ire",
+      "af": "Ier",
+      "nb": "irlender",
+      "is": "Íri"
+    }
+  }
+]

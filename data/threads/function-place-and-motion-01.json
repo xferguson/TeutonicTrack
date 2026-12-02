@@ -1,0 +1,232 @@
+[
+  {
+    "id": "out",
+    "tier": "function",
+    "gloss": "out",
+    "forms": {
+      "en": "out",
+      "sv": "ut",
+      "da": "ud",
+      "nl": "uit",
+      "de": "aus",
+      "af": "uit",
+      "nb": "ut",
+      "is": "út"
+    },
+    "rules": {
+      "sv": [
+        "ou-u"
+      ],
+      "da": [
+        "ou-u",
+        "t-d"
+      ],
+      "nl": [
+        "ou-ui"
+      ],
+      "de": [
+        "t-ss",
+        "ou-au"
+      ],
+      "af": [
+        "ou-ui"
+      ],
+      "nb": [
+        "ou-u"
+      ],
+      "is": [
+        "ou-u-acute"
+      ]
+    }
+  },
+  {
+    "id": "there",
+    "tier": "function",
+    "gloss": "there",
+    "forms": {
+      "en": "there",
+      "sv": "där",
+      "da": "der",
+      "nl": "daar",
+      "de": "dort",
+      "af": "daar",
+      "nb": "der",
+      "is": "þar"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ],
+      "is": [
+        "th-thorn"
+      ]
+    }
+  },
+  {
+    "id": "here",
+    "tier": "function",
+    "gloss": "here",
+    "forms": {
+      "en": "here",
+      "sv": "här",
+      "da": "her",
+      "nl": "hier",
+      "de": "hier",
+      "af": "hier",
+      "nb": "her",
+      "is": "hér"
+    }
+  },
+  {
+    "id": "back-adv",
+    "tier": "function",
+    "gloss": "back (adverb)",
+    "forms": {
+      "en": "back (adverb)",
+      "sv": "tillbaka",
+      "da": "tilbage",
+      "nl": "terug",
+      "de": "zurück",
+      "af": "terug",
+      "nb": "tilbake",
+      "is": "til baka"
+    }
+  },
+  {
+    "id": "home",
+    "tier": "function",
+    "gloss": "home",
+    "forms": {
+      "en": "home",
+      "sv": "hem",
+      "da": "hjem",
+      "nl": "naar huis",
+      "de": "nach Hause",
+      "af": "huis toe",
+      "nb": "hjem",
+      "is": "heim"
+    },
+    "rules": {
+      "sv": [
+        "o-e"
+      ],
+      "da": [
+        "o-e"
+      ],
+      "is": [
+        "o-ei"
+      ]
+    }
+  },
+  {
+    "id": "away",
+    "tier": "function",
+    "gloss": "away",
+    "forms": {
+      "en": "away",
+      "sv": "bort",
+      "da": "bort",
+      "nl": "weg",
+      "de": "weg",
+      "af": "weg",
+      "nb": "bort",
+      "is": "burt"
+    }
+  },
+  {
+    "id": "through",
+    "tier": "function",
+    "gloss": "through",
+    "forms": {
+      "en": "through",
+      "sv": "igenom",
+      "da": "igennem",
+      "nl": "door",
+      "de": "hindurch",
+      "af": "deur",
+      "nb": "gjennom",
+      "is": "í gegnum"
+    },
+    "rules": {
+      "nl": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ]
+    }
+  },
+  {
+    "id": "at-home",
+    "tier": "function",
+    "gloss": "at home",
+    "forms": {
+      "en": "at home",
+      "sv": "hemma",
+      "da": "hjemme",
+      "nl": "thuis",
+      "de": "zu Hause",
+      "af": "tuis",
+      "nb": "hjemme",
+      "is": "heima"
+    },
+    "rules": {
+      "da": [
+        "o-e"
+      ]
+    }
+  },
+  {
+    "id": "far",
+    "tier": "function",
+    "gloss": "far",
+    "forms": {
+      "en": "far",
+      "sv": "långt",
+      "da": "langt",
+      "nl": "ver",
+      "de": "weit",
+      "af": "ver",
+      "nb": "langt",
+      "is": "langt"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "to-the-right",
+    "tier": "function",
+    "gloss": "to the right",
+    "forms": {
+      "en": "to the right",
+      "sv": "till höger",
+      "da": "til højre",
+      "nl": "rechts",
+      "de": "rechts",
+      "af": "regs",
+      "nb": "til høyre",
+      "is": "til hægri"
+    }
+  }
+]

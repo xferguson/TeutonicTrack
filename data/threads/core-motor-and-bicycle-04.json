@@ -1,0 +1,122 @@
+[
+  {
+    "id": "tube",
+    "tier": "core",
+    "gloss": "tube",
+    "forms": {
+      "en": "tube",
+      "sv": "inerring",
+      "da": "Slange",
+      "nl": "binnenband",
+      "de": "Schlauch",
+      "af": "binnebuis",
+      "nb": "slange",
+      "is": "slanga"
+    }
+  },
+  {
+    "id": "spark",
+    "tier": "core",
+    "gloss": "spark",
+    "forms": {
+      "en": "spark",
+      "sv": "gnista",
+      "da": "Gnist",
+      "nl": "vonk",
+      "de": "Funke",
+      "af": "vonk",
+      "nb": "gnist",
+      "is": "neisti"
+    }
+  },
+  {
+    "id": "truck",
+    "tier": "core",
+    "gloss": "truck",
+    "forms": {
+      "en": "truck",
+      "sv": "lastbil",
+      "da": "Lastvogn",
+      "nl": "vrachtauto",
+      "de": "Lastauto",
+      "af": "vragmotor",
+      "nb": "lastebil",
+      "is": "vörubíll"
+    }
+  },
+  {
+    "id": "starting-handle",
+    "tier": "core",
+    "gloss": "starting handle",
+    "forms": {
+      "en": "starting handle",
+      "sv": "startväv",
+      "da": "Startsving",
+      "nl": "slinger",
+      "de": "Handkurbel",
+      "af": "slinger",
+      "nb": "startsveiv",
+      "is": "sveif"
+    }
+  },
+  {
+    "id": "ignition",
+    "tier": "core",
+    "gloss": "ignition",
+    "forms": {
+      "en": "ignition",
+      "sv": "tändning",
+      "da": "Tænding",
+      "nl": "ontsteking",
+      "de": "Zündung",
+      "af": "ontsteking",
+      "nb": "tenning",
+      "is": "kveikja"
+    }
+  },
+  {
+    "id": "valve",
+    "tier": "core",
+    "gloss": "valve",
+    "forms": {
+      "en": "valve",
+      "sv": "ventil",
+      "da": "Ventil",
+      "nl": "ventiel",
+      "de": "Ventil",
+      "af": "klep",
+      "nb": "ventil",
+      "is": "loki"
+    }
+  },
+  {
+    "id": "hood",
+    "tier": "core",
+    "gloss": "hood",
+    "forms": {
+      "en": "hood",
+      "sv": "sufflett",
+      "da": "Kaleche",
+      "nl": "kap",
+      "de": "Verdeck",
+      "af": "kap",
+      "nb": "kalesje",
+      "is": "blæja"
+    }
+  },
+  {
+    "id": "jack",
+    "tier": "core",
+    "gloss": "jack",
+    "forms": {
+      "en": "jack",
+      "sv": "domkraft",
+      "da": "Donkraft",
+      "nl": "krik",
+      "de": "Heber",
+      "af": "domkrag",
+      "nb": "jekk",
+      "is": "tjakkur"
+    }
+  }
+]

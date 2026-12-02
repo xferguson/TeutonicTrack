@@ -1,0 +1,132 @@
+[
+  {
+    "id": "to-defend",
+    "tier": "core",
+    "gloss": "to defend",
+    "forms": {
+      "en": "to defend",
+      "sv": "försvara",
+      "da": "forsvare",
+      "nl": "verdedigen",
+      "de": "verteidigen",
+      "af": "verdedig",
+      "nb": "forsvare",
+      "is": "verja"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "to-earn",
+    "tier": "core",
+    "gloss": "to earn",
+    "forms": {
+      "en": "to earn",
+      "sv": "förtjäna",
+      "da": "fortjene",
+      "nl": "verdienen",
+      "de": "verdienen",
+      "af": "verdien",
+      "nb": "tjene",
+      "is": "vinna sér inn"
+    }
+  },
+  {
+    "id": "to-lie-tell-lie",
+    "tier": "core",
+    "gloss": "to lie (tell lie)",
+    "forms": {
+      "en": "to lie (tell lie)",
+      "sv": "ljuga",
+      "da": "lyve",
+      "nl": "liegen",
+      "de": "lügen",
+      "af": "lieg",
+      "nb": "lyve",
+      "is": "ljúga"
+    }
+  },
+  {
+    "id": "to-rest",
+    "tier": "core",
+    "gloss": "to rest",
+    "forms": {
+      "en": "to rest",
+      "sv": "vila",
+      "da": "hvile",
+      "nl": "rusten",
+      "de": "ruhen",
+      "af": "rus",
+      "nb": "hvile",
+      "is": "hvílast"
+    }
+  },
+  {
+    "id": "to-hurt",
+    "tier": "core",
+    "gloss": "to hurt",
+    "forms": {
+      "en": "to hurt",
+      "sv": "skada",
+      "da": "såre",
+      "nl": "bezeeren",
+      "de": "verletzen",
+      "af": "seermaak",
+      "nb": "skade",
+      "is": "meiða"
+    }
+  },
+  {
+    "id": "to-type",
+    "tier": "core",
+    "gloss": "to type",
+    "forms": {
+      "en": "to type",
+      "sv": "maskinskriva",
+      "da": "maskinskrive",
+      "nl": "typen",
+      "de": "tippen",
+      "af": "tik",
+      "nb": "skrive på maskin",
+      "is": "vélrita"
+    }
+  },
+  {
+    "id": "to-fit",
+    "tier": "core",
+    "gloss": "to fit",
+    "forms": {
+      "en": "to fit",
+      "sv": "passa",
+      "da": "tilpasse",
+      "nl": "aanpassen",
+      "de": "anpassen",
+      "af": "aanpas",
+      "nb": "tilpasse",
+      "is": "laga"
+    },
+    "rules": {
+      "de": [
+        "t-ss"
+      ]
+    }
+  },
+  {
+    "id": "to-jump",
+    "tier": "core",
+    "gloss": "to jump",
+    "forms": {
+      "en": "to jump",
+      "sv": "hoppa",
+      "da": "springe",
+      "nl": "springen",
+      "de": "springen",
+      "af": "spring",
+      "nb": "hoppe",
+      "is": "stökkva"
+    }
+  }
+]

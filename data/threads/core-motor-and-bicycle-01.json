@@ -1,0 +1,127 @@
+[
+  {
+    "id": "car",
+    "tier": "core",
+    "gloss": "car",
+    "forms": {
+      "en": "car",
+      "sv": "bil",
+      "da": "Bil",
+      "nl": "auto",
+      "de": "Auto",
+      "af": "motorkar",
+      "nb": "bil",
+      "is": "bíll"
+    }
+  },
+  {
+    "id": "pressure",
+    "tier": "core",
+    "gloss": "pressure",
+    "forms": {
+      "en": "pressure",
+      "sv": "tryck",
+      "da": "Tryk",
+      "nl": "druk",
+      "de": "Druck",
+      "af": "druk",
+      "nb": "trykk",
+      "is": "þrýstingur"
+    }
+  },
+  {
+    "id": "speed",
+    "tier": "core",
+    "gloss": "speed",
+    "forms": {
+      "en": "speed",
+      "sv": "fart",
+      "da": "Fart",
+      "nl": "snelheid",
+      "de": "Geschwindigkeit",
+      "af": "spoed",
+      "nb": "fart",
+      "is": "hraði"
+    },
+    "rules": {
+      "is": [
+        "d-eth"
+      ]
+    }
+  },
+  {
+    "id": "fine",
+    "tier": "core",
+    "gloss": "fine",
+    "forms": {
+      "en": "fine",
+      "sv": "böter",
+      "da": "Bøde",
+      "nl": "boete",
+      "de": "Busse",
+      "af": "boete",
+      "nb": "bot",
+      "is": "sekt"
+    }
+  },
+  {
+    "id": "tire",
+    "tier": "core",
+    "gloss": "tire",
+    "forms": {
+      "en": "tire",
+      "sv": "ring",
+      "da": "Dæk",
+      "nl": "band",
+      "de": "Reifen",
+      "af": "band",
+      "nb": "dekk",
+      "is": "hjólbarði"
+    }
+  },
+  {
+    "id": "insurance",
+    "tier": "core",
+    "gloss": "insurance",
+    "forms": {
+      "en": "insurance",
+      "sv": "försäkring",
+      "da": "Forsikring",
+      "nl": "verzekering",
+      "de": "Versicherung",
+      "af": "versekering",
+      "nb": "forsikring",
+      "is": "trygging"
+    }
+  },
+  {
+    "id": "bicycle",
+    "tier": "core",
+    "gloss": "bicycle",
+    "forms": {
+      "en": "bicycle",
+      "sv": "cykel",
+      "da": "Cykel",
+      "nl": "fiets",
+      "de": "Fahrrad",
+      "af": "fiets",
+      "nb": "sykkel",
+      "is": "reiðhjól"
+    }
+  },
+  {
+    "id": "driving-license",
+    "tier": "core",
+    "gloss": "driving license",
+    "forms": {
+      "en": "driving license",
+      "sv": "körkort",
+      "da": "Koretilladelse",
+      "nl": "rijbewijs",
+      "de": "Führerschein",
+      "af": "bestuurslisensie",
+      "nb": "førerkort",
+      "is": "ökuskírteini"
+    }
+  }
+]

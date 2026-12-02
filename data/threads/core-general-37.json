@@ -1,0 +1,127 @@
+[
+  {
+    "id": "sentence",
+    "tier": "core",
+    "gloss": "sentence",
+    "forms": {
+      "en": "sentence",
+      "sv": "sats",
+      "da": "Sætning",
+      "nl": "volzin",
+      "de": "Satz",
+      "af": "sin",
+      "nb": "setning",
+      "is": "setning"
+    }
+  },
+  {
+    "id": "strike",
+    "tier": "core",
+    "gloss": "strike",
+    "forms": {
+      "en": "strike",
+      "sv": "strejk",
+      "da": "Strejke",
+      "nl": "staking",
+      "de": "Streik",
+      "af": "staking",
+      "nb": "streik",
+      "is": "verkfall"
+    },
+    "rules": {
+      "de": [
+        "i-ei"
+      ]
+    }
+  },
+  {
+    "id": "liquid-noun",
+    "tier": "core",
+    "gloss": "liquid (noun)",
+    "forms": {
+      "en": "liquid (noun)",
+      "sv": "vätska",
+      "da": "Væske",
+      "nl": "vloeistof",
+      "de": "Flüssigkeit",
+      "af": "vloeistof",
+      "nb": "væske",
+      "is": "vökvi"
+    }
+  },
+  {
+    "id": "touch",
+    "tier": "core",
+    "gloss": "touch",
+    "forms": {
+      "en": "touch",
+      "sv": "beröring",
+      "da": "Berøring",
+      "nl": "aanraking",
+      "de": "Berührung",
+      "af": "aanraking",
+      "nb": "berøring",
+      "is": "snerting"
+    }
+  },
+  {
+    "id": "respect",
+    "tier": "core",
+    "gloss": "respect",
+    "forms": {
+      "en": "respect",
+      "sv": "aktning",
+      "da": "Agtelse",
+      "nl": "achting",
+      "de": "Achtung",
+      "af": "respek",
+      "nb": "respekt",
+      "is": "virðing"
+    }
+  },
+  {
+    "id": "haste",
+    "tier": "core",
+    "gloss": "haste",
+    "forms": {
+      "en": "haste",
+      "sv": "hast",
+      "da": "Hast",
+      "nl": "haast",
+      "de": "Hast",
+      "af": "haas",
+      "nb": "hast",
+      "is": "flýtir"
+    }
+  },
+  {
+    "id": "bow-arc",
+    "tier": "core",
+    "gloss": "bow (arc)",
+    "forms": {
+      "en": "bow (arc)",
+      "sv": "båge",
+      "da": "Bue",
+      "nl": "boog",
+      "de": "Bogen",
+      "af": "boog",
+      "nb": "bue",
+      "is": "bogi"
+    }
+  },
+  {
+    "id": "push",
+    "tier": "core",
+    "gloss": "push",
+    "forms": {
+      "en": "push",
+      "sv": "stöt",
+      "da": "Stød",
+      "nl": "stoot",
+      "de": "Stoss",
+      "af": "stoot",
+      "nb": "støt",
+      "is": "ýting"
+    }
+  }
+]

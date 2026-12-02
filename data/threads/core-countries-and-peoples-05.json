@@ -1,0 +1,151 @@
+[
+  {
+    "id": "a-pole",
+    "tier": "core",
+    "gloss": "a Pole",
+    "forms": {
+      "en": "a Pole",
+      "sv": "en polak",
+      "da": "en Polak",
+      "nl": "een Pool",
+      "de": "ein Pole",
+      "af": "Pool",
+      "nb": "polakk",
+      "is": "Pólverji"
+    }
+  },
+  {
+    "id": "a-german",
+    "tier": "core",
+    "gloss": "a German",
+    "forms": {
+      "en": "a German",
+      "sv": "en tysk",
+      "da": "en Tysker",
+      "nl": "een Duitscher",
+      "de": "ein Deutscher",
+      "af": "Duitser",
+      "nb": "tysker",
+      "is": "Þjóðverji"
+    }
+  },
+  {
+    "id": "a-swiss",
+    "tier": "core",
+    "gloss": "a Swiss",
+    "forms": {
+      "en": "a Swiss",
+      "sv": "en schweizare",
+      "da": "en Svejtser",
+      "nl": "een Zwitser",
+      "de": "ein Schweizer",
+      "af": "Switser",
+      "nb": "sveitser",
+      "is": "Svisslendingur"
+    }
+  },
+  {
+    "id": "a-norwegian",
+    "tier": "core",
+    "gloss": "a Norwegian",
+    "forms": {
+      "en": "a Norwegian",
+      "sv": "en norrman",
+      "da": "en Nordmand",
+      "nl": "een Noor",
+      "de": "ein Norweger",
+      "af": "Noor",
+      "nb": "nordmann",
+      "is": "Norðmaður"
+    }
+  },
+  {
+    "id": "a-dane",
+    "tier": "core",
+    "gloss": "a Dane",
+    "forms": {
+      "en": "a Dane",
+      "sv": "en dansk",
+      "da": "en Dansker",
+      "nl": "een Deen",
+      "de": "ein Däne",
+      "af": "Deen",
+      "nb": "dansk",
+      "is": "Dani"
+    }
+  },
+  {
+    "id": "a-swede",
+    "tier": "core",
+    "gloss": "a Swede",
+    "forms": {
+      "en": "a Swede",
+      "sv": "en svensk",
+      "da": "en Svensker",
+      "nl": "een Zweed",
+      "de": "ein Schwede",
+      "af": "Sweed",
+      "nb": "svenske",
+      "is": "Svíi"
+    }
+  },
+  {
+    "id": "a-greek",
+    "tier": "core",
+    "gloss": "a Greek",
+    "forms": {
+      "en": "a Greek",
+      "sv": "en grek",
+      "da": "en Græker",
+      "nl": "een Griek",
+      "de": "ein Grieche",
+      "af": "Griek",
+      "nb": "greker",
+      "is": "Grikki"
+    },
+    "rules": {
+      "nl": [
+        "ee-ie"
+      ],
+      "de": [
+        "k-ch",
+        "ee-ie"
+      ]
+    }
+  },
+  {
+    "id": "a-brazilian",
+    "tier": "core",
+    "gloss": "a Brazilian",
+    "forms": {
+      "en": "a Brazilian",
+      "sv": "en Brasilianare",
+      "da": "en Brasilianer",
+      "nl": "een Braziliaan",
+      "de": "ein Brasilianer",
+      "af": "Brasilianer",
+      "nb": "brasilianer",
+      "is": "Brasilíumaður"
+    }
+  },
+  {
+    "id": "a-frenchman",
+    "tier": "core",
+    "gloss": "a Frenchman",
+    "forms": {
+      "en": "a Frenchman",
+      "sv": "en fransman",
+      "da": "En Franskmand",
+      "nl": "een Franschman",
+      "de": "ein Franzose",
+      "af": "Fransman",
+      "nb": "franskmann",
+      "is": "Frakki"
+    },
+    "rules": {
+      "da": [
+        "ch-k"
+      ]
+    }
+  }
+]

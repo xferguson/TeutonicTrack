@@ -1,0 +1,127 @@
+[
+  {
+    "id": "sober",
+    "tier": "core",
+    "gloss": "sober",
+    "forms": {
+      "en": "sober",
+      "sv": "nykter",
+      "da": "ædru",
+      "nl": "nuchter",
+      "de": "nüchtern",
+      "af": "nugter",
+      "nb": "edru",
+      "is": "allsgáður"
+    }
+  },
+  {
+    "id": "cruel",
+    "tier": "core",
+    "gloss": "cruel",
+    "forms": {
+      "en": "cruel",
+      "sv": "grym",
+      "da": "grusom",
+      "nl": "wreed",
+      "de": "grausam",
+      "af": "wreed",
+      "nb": "grusom",
+      "is": "grimmur"
+    }
+  },
+  {
+    "id": "favorable",
+    "tier": "core",
+    "gloss": "favorable",
+    "forms": {
+      "en": "favorable",
+      "sv": "gynnsam",
+      "da": "gunstig",
+      "nl": "gunstig",
+      "de": "günstig",
+      "af": "gunstig",
+      "nb": "gunstig",
+      "is": "hagstæður"
+    }
+  },
+  {
+    "id": "inquisitive",
+    "tier": "core",
+    "gloss": "inquisitive",
+    "forms": {
+      "en": "inquisitive",
+      "sv": "nyfiken",
+      "da": "nysgerrig",
+      "nl": "nieuwsgierig",
+      "de": "neugierig",
+      "af": "nuuskierig",
+      "nb": "nysgjerrig",
+      "is": "forvitinn"
+    }
+  },
+  {
+    "id": "pale",
+    "tier": "core",
+    "gloss": "pale",
+    "forms": {
+      "en": "pale",
+      "sv": "blek",
+      "da": "bleg",
+      "nl": "bleek",
+      "de": "bleich",
+      "af": "bleek",
+      "nb": "blek",
+      "is": "fölur"
+    }
+  },
+  {
+    "id": "tough",
+    "tier": "core",
+    "gloss": "tough",
+    "forms": {
+      "en": "tough",
+      "sv": "seg",
+      "da": "sejg",
+      "nl": "taai",
+      "de": "zäh",
+      "af": "taai",
+      "nb": "seig",
+      "is": "seigur"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    }
+  },
+  {
+    "id": "angry",
+    "tier": "core",
+    "gloss": "angry",
+    "forms": {
+      "en": "angry",
+      "sv": "vred",
+      "da": "vred",
+      "nl": "toornig",
+      "de": "böse",
+      "af": "kwaad",
+      "nb": "sint",
+      "is": "reiður"
+    }
+  },
+  {
+    "id": "amusing",
+    "tier": "core",
+    "gloss": "amusing",
+    "forms": {
+      "en": "amusing",
+      "sv": "rolig",
+      "da": "morsom",
+      "nl": "vermakelijk",
+      "de": "amüsant",
+      "af": "vermaaklik",
+      "nb": "morsom",
+      "is": "skemmtilegur"
+    }
+  }
+]

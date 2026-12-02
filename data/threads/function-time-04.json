@@ -1,0 +1,137 @@
+[
+  {
+    "id": "tonight",
+    "tier": "function",
+    "gloss": "tonight",
+    "forms": {
+      "en": "tonight",
+      "sv": "i natt",
+      "da": "inat",
+      "nl": "vannacht",
+      "de": "heute nacht",
+      "af": "vanaand",
+      "nb": "i natt",
+      "is": "í nótt"
+    }
+  },
+  {
+    "id": "next-week",
+    "tier": "function",
+    "gloss": "next week",
+    "forms": {
+      "en": "next week",
+      "sv": "nästa vecka",
+      "da": "næste Uge",
+      "nl": "aanstaande week",
+      "de": "nächste Woche",
+      "af": "volgende week",
+      "nb": "neste uke",
+      "is": "í næstu viku"
+    },
+    "rules": {
+      "de": [
+        "umlaut-e-ae"
+      ]
+    }
+  },
+  {
+    "id": "at-present",
+    "tier": "function",
+    "gloss": "at present",
+    "forms": {
+      "en": "at present",
+      "sv": "närvarande",
+      "da": "nu for Tiden",
+      "nl": "tegenwoordig",
+      "de": "gegenwärtig",
+      "af": "tans",
+      "nb": "for tiden",
+      "is": "núna"
+    },
+    "rules": {
+      "de": [
+        "umlaut-e-ae"
+      ]
+    }
+  },
+  {
+    "id": "this-morning",
+    "tier": "function",
+    "gloss": "this morning",
+    "forms": {
+      "en": "this morning",
+      "sv": "i morse",
+      "da": "imorges",
+      "nl": "vanochtend",
+      "de": "heute morgen",
+      "af": "vanoggend",
+      "nb": "i morges",
+      "is": "í morgun"
+    }
+  },
+  {
+    "id": "tomorrow-evening",
+    "tier": "function",
+    "gloss": "tomorrow evening",
+    "forms": {
+      "en": "tomorrow evening",
+      "sv": "i morgon afton",
+      "da": "i Morgen Aften",
+      "nl": "morgen avond",
+      "de": "morgen abend",
+      "af": "môreaand",
+      "nb": "i morgen kveld",
+      "is": "annað kvöld"
+    }
+  },
+  {
+    "id": "this-evening",
+    "tier": "function",
+    "gloss": "this evening",
+    "forms": {
+      "en": "this evening",
+      "sv": "i afton",
+      "da": "iaften",
+      "nl": "vanavond",
+      "de": "heute abend",
+      "af": "vanaand",
+      "nb": "i kveld",
+      "is": "í kvöld"
+    }
+  },
+  {
+    "id": "at-once",
+    "tier": "function",
+    "gloss": "at once",
+    "forms": {
+      "en": "at once",
+      "sv": "genast",
+      "da": "straks",
+      "nl": "terstond",
+      "de": "sofort",
+      "af": "dadelik",
+      "nb": "med en gang",
+      "is": "strax"
+    }
+  },
+  {
+    "id": "it-is-five-o-clock",
+    "tier": "function",
+    "gloss": "it is five o'clock",
+    "forms": {
+      "en": "it is five o'clock",
+      "sv": "klockan är fem",
+      "da": "Klokken er fem",
+      "nl": "het is vijf uur",
+      "de": "es ist fünf Uhr",
+      "af": "dit is vyf uur",
+      "nb": "klokka er fem",
+      "is": "klukkan er fimm"
+    },
+    "rules": {
+      "de": [
+        "t-ss"
+      ]
+    }
+  }
+]

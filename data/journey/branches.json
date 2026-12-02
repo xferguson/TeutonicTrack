@@ -1,0 +1,483 @@
+{
+  "branches": [
+    {
+      "id": "function-manner-quantity-yes-and-no",
+      "tier": "little",
+      "theme": "manner-quantity-yes-and-no",
+      "score": 6.233619047619047,
+      "files": [
+        "function-manner-quantity-yes-and-no-01.json",
+        "function-manner-quantity-yes-and-no-02.json",
+        "function-manner-quantity-yes-and-no-03.json",
+        "function-manner-quantity-yes-and-no-04.json",
+        "function-manner-quantity-yes-and-no-05.json",
+        "function-manner-quantity-yes-and-no-06.json",
+        "function-manner-quantity-yes-and-no-07.json",
+        "function-manner-quantity-yes-and-no-08.json"
+      ]
+    },
+    {
+      "id": "function-time",
+      "tier": "little",
+      "theme": "time",
+      "score": 5.8652305764411015,
+      "files": [
+        "function-time-01.json",
+        "function-time-02.json",
+        "function-time-03.json",
+        "function-time-04.json",
+        "function-time-05.json",
+        "function-time-06.json",
+        "function-time-07.json"
+      ]
+    },
+    {
+      "id": "function-place-and-motion",
+      "tier": "little",
+      "theme": "place-and-motion",
+      "score": 5.756190476190477,
+      "files": [
+        "function-place-and-motion-01.json",
+        "function-place-and-motion-02.json",
+        "function-place-and-motion-03.json"
+      ]
+    },
+    {
+      "id": "core-verbs",
+      "tier": "core",
+      "theme": "verbs",
+      "score": 5.927190476190477,
+      "files": [
+        "core-verbs-01.json",
+        "core-verbs-02.json",
+        "core-verbs-03.json",
+        "core-verbs-04.json",
+        "core-verbs-05.json",
+        "core-verbs-06.json",
+        "core-verbs-07.json",
+        "core-verbs-08.json",
+        "core-verbs-09.json",
+        "core-verbs-10.json",
+        "core-verbs-11.json",
+        "core-verbs-12.json",
+        "core-verbs-13.json",
+        "core-verbs-14.json",
+        "core-verbs-15.json",
+        "core-verbs-16.json",
+        "core-verbs-17.json",
+        "core-verbs-18.json",
+        "core-verbs-19.json",
+        "core-verbs-20.json",
+        "core-verbs-21.json",
+        "core-verbs-22.json",
+        "core-verbs-23.json",
+        "core-verbs-24.json",
+        "core-verbs-25.json",
+        "core-verbs-26.json",
+        "core-verbs-27.json",
+        "core-verbs-28.json",
+        "core-verbs-29.json",
+        "core-verbs-30.json",
+        "core-verbs-31.json",
+        "core-verbs-32.json",
+        "core-verbs-33.json",
+        "core-verbs-34.json",
+        "core-verbs-35.json",
+        "core-verbs-36.json",
+        "core-verbs-37.json",
+        "core-verbs-38.json",
+        "core-verbs-39.json",
+        "core-verbs-40.json",
+        "core-verbs-41.json",
+        "core-verbs-42.json",
+        "core-verbs-43.json",
+        "core-verbs-44.json",
+        "core-verbs-45.json",
+        "core-verbs-46.json",
+        "core-verbs-47.json",
+        "core-verbs-48.json",
+        "core-verbs-49.json",
+        "core-verbs-50.json",
+        "core-verbs-51.json",
+        "core-verbs-52.json",
+        "core-verbs-53.json",
+        "core-verbs-54.json",
+        "core-verbs-55.json",
+        "core-verbs-56.json",
+        "core-verbs-57.json",
+        "core-verbs-58.json",
+        "core-verbs-59.json",
+        "core-verbs-60.json",
+        "core-verbs-61.json",
+        "core-verbs-62.json",
+        "core-verbs-63.json",
+        "core-verbs-64.json",
+        "core-verbs-65.json",
+        "core-verbs-66.json",
+        "core-verbs-67.json",
+        "core-verbs-68.json",
+        "core-verbs-69.json",
+        "core-verbs-70.json",
+        "core-verbs-71.json",
+        "core-verbs-72.json",
+        "core-verbs-73.json",
+        "core-verbs-74.json",
+        "core-verbs-75.json"
+      ]
+    },
+    {
+      "id": "core-general",
+      "tier": "core",
+      "theme": "general",
+      "score": 5.67167418546366,
+      "files": [
+        "core-general-01.json",
+        "core-general-02.json",
+        "core-general-03.json",
+        "core-general-04.json",
+        "core-general-05.json",
+        "core-general-06.json",
+        "core-general-07.json",
+        "core-general-08.json",
+        "core-general-09.json",
+        "core-general-10.json",
+        "core-general-11.json",
+        "core-general-12.json",
+        "core-general-13.json",
+        "core-general-14.json",
+        "core-general-15.json",
+        "core-general-16.json",
+        "core-general-17.json",
+        "core-general-18.json",
+        "core-general-19.json",
+        "core-general-20.json",
+        "core-general-21.json",
+        "core-general-22.json",
+        "core-general-23.json",
+        "core-general-24.json",
+        "core-general-25.json",
+        "core-general-26.json",
+        "core-general-27.json",
+        "core-general-28.json",
+        "core-general-29.json",
+        "core-general-30.json",
+        "core-general-31.json",
+        "core-general-32.json",
+        "core-general-33.json",
+        "core-general-34.json",
+        "core-general-35.json",
+        "core-general-36.json",
+        "core-general-37.json",
+        "core-general-38.json",
+        "core-general-39.json",
+        "core-general-40.json",
+        "core-general-41.json",
+        "core-general-42.json",
+        "core-general-43.json",
+        "core-general-44.json",
+        "core-general-45.json",
+        "core-general-46.json",
+        "core-general-47.json"
+      ]
+    },
+    {
+      "id": "core-adjectives",
+      "tier": "core",
+      "theme": "adjectives",
+      "score": 5.533619047619047,
+      "files": [
+        "core-adjectives-01.json",
+        "core-adjectives-02.json",
+        "core-adjectives-03.json",
+        "core-adjectives-04.json",
+        "core-adjectives-05.json",
+        "core-adjectives-06.json",
+        "core-adjectives-07.json",
+        "core-adjectives-08.json",
+        "core-adjectives-09.json",
+        "core-adjectives-10.json",
+        "core-adjectives-11.json",
+        "core-adjectives-12.json",
+        "core-adjectives-13.json",
+        "core-adjectives-14.json",
+        "core-adjectives-15.json",
+        "core-adjectives-16.json",
+        "core-adjectives-17.json",
+        "core-adjectives-18.json",
+        "core-adjectives-19.json",
+        "core-adjectives-20.json",
+        "core-adjectives-21.json",
+        "core-adjectives-22.json",
+        "core-adjectives-23.json",
+        "core-adjectives-24.json",
+        "core-adjectives-25.json",
+        "core-adjectives-26.json",
+        "core-adjectives-27.json",
+        "core-adjectives-28.json",
+        "core-adjectives-29.json",
+        "core-adjectives-30.json",
+        "core-adjectives-31.json",
+        "core-adjectives-32.json"
+      ]
+    },
+    {
+      "id": "core-family",
+      "tier": "core",
+      "theme": "family",
+      "score": 5.373142857142858,
+      "files": [
+        "core-family-01.json",
+        "core-family-02.json",
+        "core-family-03.json"
+      ]
+    },
+    {
+      "id": "core-climate-scenery",
+      "tier": "core",
+      "theme": "climate-scenery",
+      "score": 5.096333333333333,
+      "files": [
+        "core-climate-scenery-01.json",
+        "core-climate-scenery-02.json",
+        "core-climate-scenery-03.json",
+        "core-climate-scenery-04.json",
+        "core-climate-scenery-05.json",
+        "core-climate-scenery-06.json",
+        "core-climate-scenery-07.json",
+        "core-climate-scenery-08.json"
+      ]
+    },
+    {
+      "id": "core-human-body",
+      "tier": "core",
+      "theme": "human-body",
+      "score": 4.984476190476191,
+      "files": [
+        "core-human-body-01.json",
+        "core-human-body-02.json",
+        "core-human-body-03.json",
+        "core-human-body-04.json",
+        "core-human-body-05.json",
+        "core-human-body-06.json",
+        "core-human-body-07.json",
+        "core-human-body-08.json"
+      ]
+    },
+    {
+      "id": "core-buildings",
+      "tier": "core",
+      "theme": "buildings",
+      "score": 4.949809523809524,
+      "files": [
+        "core-buildings-01.json",
+        "core-buildings-02.json",
+        "core-buildings-03.json",
+        "core-buildings-04.json"
+      ]
+    },
+    {
+      "id": "core-home",
+      "tier": "core",
+      "theme": "home",
+      "score": 4.914761904761904,
+      "files": [
+        "core-home-01.json",
+        "core-home-02.json",
+        "core-home-03.json",
+        "core-home-04.json",
+        "core-home-05.json",
+        "core-home-06.json",
+        "core-home-07.json",
+        "core-home-08.json"
+      ]
+    },
+    {
+      "id": "core-countries-and-peoples",
+      "tier": "core",
+      "theme": "countries-and-peoples",
+      "score": 4.884142857142857,
+      "files": [
+        "core-countries-and-peoples-01.json",
+        "core-countries-and-peoples-02.json",
+        "core-countries-and-peoples-03.json",
+        "core-countries-and-peoples-04.json",
+        "core-countries-and-peoples-05.json",
+        "core-countries-and-peoples-06.json"
+      ]
+    },
+    {
+      "id": "core-reading-and-writing",
+      "tier": "core",
+      "theme": "reading-and-writing",
+      "score": 4.684478696741855,
+      "files": [
+        "core-reading-and-writing-01.json",
+        "core-reading-and-writing-02.json",
+        "core-reading-and-writing-03.json"
+      ]
+    },
+    {
+      "id": "core-food-and-drink",
+      "tier": "core",
+      "theme": "food-and-drink",
+      "score": 4.64742380952381,
+      "files": [
+        "core-food-and-drink-01.json",
+        "core-food-and-drink-02.json",
+        "core-food-and-drink-03.json",
+        "core-food-and-drink-04.json",
+        "core-food-and-drink-05.json"
+      ]
+    },
+    {
+      "id": "core-vocations-and-shops",
+      "tier": "core",
+      "theme": "vocations-and-shops",
+      "score": 4.646257703081232,
+      "files": [
+        "core-vocations-and-shops-01.json",
+        "core-vocations-and-shops-02.json",
+        "core-vocations-and-shops-03.json",
+        "core-vocations-and-shops-04.json",
+        "core-vocations-and-shops-05.json",
+        "core-vocations-and-shops-06.json"
+      ]
+    },
+    {
+      "id": "core-train",
+      "tier": "core",
+      "theme": "train",
+      "score": 4.563461988304093,
+      "files": [
+        "core-train-01.json",
+        "core-train-02.json",
+        "core-train-03.json",
+        "core-train-04.json"
+      ]
+    },
+    {
+      "id": "core-motor-and-bicycle",
+      "tier": "core",
+      "theme": "motor-and-bicycle",
+      "score": 4.5361521303258145,
+      "files": [
+        "core-motor-and-bicycle-01.json",
+        "core-motor-and-bicycle-02.json",
+        "core-motor-and-bicycle-03.json",
+        "core-motor-and-bicycle-04.json",
+        "core-motor-and-bicycle-05.json",
+        "core-motor-and-bicycle-06.json"
+      ]
+    },
+    {
+      "id": "core-animals",
+      "tier": "core",
+      "theme": "animals",
+      "score": 4.51405238095238,
+      "files": [
+        "core-animals-01.json",
+        "core-animals-02.json",
+        "core-animals-03.json",
+        "core-animals-04.json",
+        "core-animals-05.json",
+        "core-animals-06.json",
+        "core-animals-07.json",
+        "core-animals-08.json",
+        "core-animals-09.json",
+        "core-animals-10.json",
+        "core-animals-11.json"
+      ]
+    },
+    {
+      "id": "core-materials",
+      "tier": "core",
+      "theme": "materials",
+      "score": 4.495380952380953,
+      "files": [
+        "core-materials-01.json",
+        "core-materials-02.json",
+        "core-materials-03.json"
+      ]
+    },
+    {
+      "id": "core-dress-and-toilet",
+      "tier": "core",
+      "theme": "dress-and-toilet",
+      "score": 4.350270028011205,
+      "files": [
+        "core-dress-and-toilet-01.json",
+        "core-dress-and-toilet-02.json",
+        "core-dress-and-toilet-03.json",
+        "core-dress-and-toilet-04.json",
+        "core-dress-and-toilet-05.json",
+        "core-dress-and-toilet-06.json"
+      ]
+    },
+    {
+      "id": "core-hotel-and-restaurant",
+      "tier": "core",
+      "theme": "hotel-and-restaurant",
+      "score": 4.285619047619048,
+      "files": [
+        "core-hotel-and-restaurant-01.json",
+        "core-hotel-and-restaurant-02.json"
+      ]
+    },
+    {
+      "id": "core-ship",
+      "tier": "core",
+      "theme": "ship",
+      "score": 4.282380952380952,
+      "files": [
+        "core-ship-01.json",
+        "core-ship-02.json",
+        "core-ship-03.json"
+      ]
+    },
+    {
+      "id": "core-tools",
+      "tier": "core",
+      "theme": "tools",
+      "score": 4.197101587301587,
+      "files": [
+        "core-tools-01.json",
+        "core-tools-02.json",
+        "core-tools-03.json"
+      ]
+    },
+    {
+      "id": "core-fruit-and-trees",
+      "tier": "core",
+      "theme": "fruit-and-trees",
+      "score": 4.152862155388472,
+      "files": [
+        "core-fruit-and-trees-01.json",
+        "core-fruit-and-trees-02.json",
+        "core-fruit-and-trees-03.json",
+        "core-fruit-and-trees-04.json",
+        "core-fruit-and-trees-05.json"
+      ]
+    },
+    {
+      "id": "core-eating-and-cooking",
+      "tier": "core",
+      "theme": "eating-and-cooking",
+      "score": 4.090160401002506,
+      "files": [
+        "core-eating-and-cooking-01.json",
+        "core-eating-and-cooking-02.json"
+      ]
+    },
+    {
+      "id": "core-cereals-and-vegetables",
+      "tier": "core",
+      "theme": "cereals-and-vegetables",
+      "score": 3.7267092731829576,
+      "files": [
+        "core-cereals-and-vegetables-01.json",
+        "core-cereals-and-vegetables-02.json",
+        "core-cereals-and-vegetables-03.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+[
+  {
+    "id": "rigid",
+    "tier": "core",
+    "gloss": "rigid",
+    "forms": {
+      "en": "rigid",
+      "sv": "styv",
+      "da": "stiv",
+      "nl": "stijf",
+      "de": "steif",
+      "af": "styf",
+      "nb": "stiv",
+      "is": "stífur"
+    }
+  },
+  {
+    "id": "poisonous",
+    "tier": "core",
+    "gloss": "poisonous",
+    "forms": {
+      "en": "poisonous",
+      "sv": "giftig",
+      "da": "giftig",
+      "nl": "giftig",
+      "de": "giftig",
+      "af": "giftig",
+      "nb": "giftig",
+      "is": "eitraður"
+    }
+  },
+  {
+    "id": "strange",
+    "tier": "core",
+    "gloss": "strange",
+    "forms": {
+      "en": "strange",
+      "sv": "egendomlig",
+      "da": "ejendommelig",
+      "nl": "eigenaardig",
+      "de": "eigentümlich",
+      "af": "vreemd",
+      "nb": "merkelig",
+      "is": "undarlegur"
+    }
+  },
+  {
+    "id": "bent",
+    "tier": "core",
+    "gloss": "bent",
+    "forms": {
+      "en": "bent",
+      "sv": "böjd",
+      "da": "bøjet",
+      "nl": "gebogen",
+      "de": "gebogen",
+      "af": "krom",
+      "nb": "bøyd",
+      "is": "boginn"
+    }
+  },
+  {
+    "id": "unconscious",
+    "tier": "core",
+    "gloss": "unconscious",
+    "forms": {
+      "en": "unconscious",
+      "sv": "medvetslös",
+      "da": "bevidstløs",
+      "nl": "bewusteloos",
+      "de": "bewusstlos",
+      "af": "bewusteloos",
+      "nb": "bevisstløs",
+      "is": "meðvitundarlaus"
+    }
+  },
+  {
+    "id": "deaf",
+    "tier": "core",
+    "gloss": "deaf",
+    "forms": {
+      "en": "deaf",
+      "sv": "döv",
+      "da": "døv",
+      "nl": "doof",
+      "de": "taub",
+      "af": "doof",
+      "nb": "døv",
+      "is": "heyrnarlaus"
+    },
+    "rules": {
+      "sv": [
+        "ea-o-umlaut"
+      ],
+      "da": [
+        "ea-o-umlaut"
+      ],
+      "nl": [
+        "ea-oo"
+      ],
+      "de": [
+        "d-t",
+        "v-b",
+        "ea-au"
+      ],
+      "af": [
+        "ea-oo"
+      ],
+      "nb": [
+        "ea-o-umlaut"
+      ]
+    }
+  },
+  {
+    "id": "mobile",
+    "tier": "core",
+    "gloss": "mobile",
+    "forms": {
+      "en": "mobile",
+      "sv": "rörlig",
+      "da": "bevægelig",
+      "nl": "beweegbaar",
+      "de": "beweglich",
+      "af": "beweeglik",
+      "nb": "bevegelig",
+      "is": "hreyfanlegur"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ]
+    }
+  },
+  {
+    "id": "topmost",
+    "tier": "core",
+    "gloss": "topmost",
+    "forms": {
+      "en": "topmost",
+      "sv": "överst",
+      "da": "øverst",
+      "nl": "bovenste",
+      "de": "oberst",
+      "af": "boonste",
+      "nb": "øverst",
+      "is": "efstur"
+    }
+  }
+]

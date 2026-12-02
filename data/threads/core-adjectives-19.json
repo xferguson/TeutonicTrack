@@ -1,0 +1,163 @@
+[
+  {
+    "id": "empty",
+    "tier": "core",
+    "gloss": "empty",
+    "forms": {
+      "en": "empty",
+      "sv": "tom",
+      "da": "tom",
+      "nl": "ledig",
+      "de": "leer",
+      "af": "leeg",
+      "nb": "tom",
+      "is": "tómur"
+    }
+  },
+  {
+    "id": "sad",
+    "tier": "core",
+    "gloss": "sad",
+    "forms": {
+      "en": "sad",
+      "sv": "bedrövad",
+      "da": "bedrøvet",
+      "nl": "treurig",
+      "de": "traurig",
+      "af": "hartseer",
+      "nb": "trist",
+      "is": "sorgmæddur"
+    }
+  },
+  {
+    "id": "suitable",
+    "tier": "core",
+    "gloss": "suitable",
+    "forms": {
+      "en": "suitable",
+      "sv": "passande",
+      "da": "passende",
+      "nl": "passend",
+      "de": "passend",
+      "af": "geskik",
+      "nb": "passende",
+      "is": "hentugur"
+    },
+    "rules": {
+      "de": [
+        "t-ss"
+      ]
+    }
+  },
+  {
+    "id": "faithful",
+    "tier": "core",
+    "gloss": "faithful",
+    "forms": {
+      "en": "faithful",
+      "sv": "trogen",
+      "da": "tro",
+      "nl": "trouw",
+      "de": "treu",
+      "af": "getrou",
+      "nb": "trofast",
+      "is": "trúr"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ]
+    }
+  },
+  {
+    "id": "pregnant",
+    "tier": "core",
+    "gloss": "pregnant",
+    "forms": {
+      "en": "pregnant",
+      "sv": "havande",
+      "da": "svanger",
+      "nl": "zwanger",
+      "de": "schwanger",
+      "af": "swanger",
+      "nb": "gravid",
+      "is": "þunguð"
+    }
+  },
+  {
+    "id": "drunk",
+    "tier": "core",
+    "gloss": "drunk",
+    "forms": {
+      "en": "drunk",
+      "sv": "drucken",
+      "da": "drukken",
+      "nl": "dronken",
+      "de": "betrunken",
+      "af": "dronk",
+      "nb": "full",
+      "is": "drukkinn"
+    },
+    "rules": {
+      "sv": [
+        "nk-kk"
+      ],
+      "da": [
+        "nk-kk"
+      ],
+      "is": [
+        "nk-kk"
+      ]
+    }
+  },
+  {
+    "id": "accidental",
+    "tier": "core",
+    "gloss": "accidental",
+    "forms": {
+      "en": "accidental",
+      "sv": "tillfällig",
+      "da": "tilfældig",
+      "nl": "toevallig",
+      "de": "zufällig",
+      "af": "toevallig",
+      "nb": "tilfeldig",
+      "is": "tilviljunarkenndur"
+    }
+  },
+  {
+    "id": "sour",
+    "tier": "core",
+    "gloss": "sour",
+    "forms": {
+      "en": "sour",
+      "sv": "sur",
+      "da": "sur",
+      "nl": "zuur",
+      "de": "sauer",
+      "af": "suur",
+      "nb": "sur",
+      "is": "súr"
+    },
+    "rules": {
+      "sv": [
+        "ou-u"
+      ],
+      "da": [
+        "ou-u"
+      ],
+      "nl": [
+        "s-z"
+      ],
+      "de": [
+        "ou-au"
+      ],
+      "nb": [
+        "ou-u"
+      ],
+      "is": [
+        "ou-u-acute"
+      ]
+    }
+  }
+]

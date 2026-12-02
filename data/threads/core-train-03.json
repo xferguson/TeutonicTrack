@@ -1,0 +1,161 @@
+[
+  {
+    "id": "customs",
+    "tier": "core",
+    "gloss": "customs",
+    "forms": {
+      "en": "customs",
+      "sv": "tull",
+      "da": "Told",
+      "nl": "douane",
+      "de": "Zollamt",
+      "af": "doeane",
+      "nb": "toll",
+      "is": "tollur"
+    }
+  },
+  {
+    "id": "engine",
+    "tier": "core",
+    "gloss": "engine",
+    "forms": {
+      "en": "engine",
+      "sv": "lokomotiv",
+      "da": "Lokomotiv",
+      "nl": "locomotief",
+      "de": "Lokomotive",
+      "af": "lokomotief",
+      "nb": "lokomotiv",
+      "is": "eimreið"
+    }
+  },
+  {
+    "id": "guard",
+    "tier": "core",
+    "gloss": "guard",
+    "forms": {
+      "en": "guard",
+      "sv": "konduktör",
+      "da": "Konduktør",
+      "nl": "conducteur",
+      "de": "Schaffner",
+      "af": "kondukteur",
+      "nb": "konduktør",
+      "is": "lestarvörður"
+    }
+  },
+  {
+    "id": "time-table",
+    "tier": "core",
+    "gloss": "time table",
+    "forms": {
+      "en": "time table",
+      "sv": "tidtabell",
+      "da": "Køreplan",
+      "nl": "spoorboekje",
+      "de": "Fahrplan",
+      "af": "rooster",
+      "nb": "rutetabell",
+      "is": "áætlun"
+    }
+  },
+  {
+    "id": "waiting-room",
+    "tier": "core",
+    "gloss": "waiting room",
+    "forms": {
+      "en": "waiting room",
+      "sv": "väntsal",
+      "da": "Ventesal",
+      "nl": "wachtkamer",
+      "de": "Wartesaal",
+      "af": "wagkamer",
+      "nb": "venterom",
+      "is": "biðstofa"
+    },
+    "rules": {
+      "af": [
+        "ay-ag"
+      ],
+      "nb": [
+        "oo-o"
+      ]
+    }
+  },
+  {
+    "id": "porter-2",
+    "tier": "core",
+    "gloss": "porter (2)",
+    "forms": {
+      "en": "porter (2)",
+      "sv": "bärare",
+      "da": "Drager",
+      "nl": "kruier",
+      "de": "Gepäckträger",
+      "af": "kruier",
+      "nb": "bærer",
+      "is": "burðarmaður"
+    },
+    "rules": {
+      "de": [
+        "umlaut-e-ae"
+      ]
+    }
+  },
+  {
+    "id": "compartment",
+    "tier": "core",
+    "gloss": "compartment",
+    "forms": {
+      "en": "compartment",
+      "sv": "kupé",
+      "da": "Kupé",
+      "nl": "coupé",
+      "de": "Kupé",
+      "af": "kompartement",
+      "nb": "kupé",
+      "is": "lestarklefi"
+    }
+  },
+  {
+    "id": "fast-train",
+    "tier": "core",
+    "gloss": "fast train",
+    "forms": {
+      "en": "fast train",
+      "sv": "snelltåg",
+      "da": "Iltog Eksprestog",
+      "nl": "sneltrein",
+      "de": "Eilzug",
+      "af": "sneltrein",
+      "nb": "ekspresstog",
+      "is": "hraðlest"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "da": [
+        "ay-ag"
+      ],
+      "de": [
+        "ay-ag"
+      ]
+    }
+  },
+  {
+    "id": "station-master",
+    "tier": "core",
+    "gloss": "station master",
+    "forms": {
+      "en": "station master",
+      "sv": "stationsinspektor",
+      "da": "Stationforstander",
+      "nl": "stationschef",
+      "de": "Bahnhofsvorsteher",
+      "af": "stasiemeester",
+      "nb": "stasjonssjef",
+      "is": "stöðvarstjóri"
+    }
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "id": "ripe",
+    "tier": "core",
+    "gloss": "ripe",
+    "forms": {
+      "en": "ripe",
+      "sv": "mogen",
+      "da": "moden",
+      "nl": "rijp",
+      "de": "reif",
+      "af": "ryp",
+      "nb": "moden",
+      "is": "þroskaður"
+    },
+    "rules": {
+      "nl": [
+        "i-ij"
+      ],
+      "de": [
+        "p-f",
+        "i-ei"
+      ],
+      "af": [
+        "i-y"
+      ]
+    }
+  },
+  {
+    "id": "harmful",
+    "tier": "core",
+    "gloss": "harmful",
+    "forms": {
+      "en": "harmful",
+      "sv": "skadlig",
+      "da": "skadelig",
+      "nl": "schadelijk",
+      "de": "schädlich",
+      "af": "skadelik",
+      "nb": "skadelig",
+      "is": "skaðlegur"
+    }
+  },
+  {
+    "id": "attentive",
+    "tier": "core",
+    "gloss": "attentive",
+    "forms": {
+      "en": "attentive",
+      "sv": "uppmärksam",
+      "da": "opmærksom",
+      "nl": "aandachtig",
+      "de": "aufmerksam",
+      "af": "oplettend",
+      "nb": "oppmerksom",
+      "is": "athugull"
+    }
+  },
+  {
+    "id": "artificial",
+    "tier": "core",
+    "gloss": "artificial",
+    "forms": {
+      "en": "artificial",
+      "sv": "konstlad",
+      "da": "kunstig",
+      "nl": "kunstmatig",
+      "de": "künstlich",
+      "af": "kunsmatig",
+      "nb": "kunstig",
+      "is": "tilbúinn"
+    }
+  },
+  {
+    "id": "moist",
+    "tier": "core",
+    "gloss": "moist",
+    "forms": {
+      "en": "moist",
+      "sv": "fuktig",
+      "da": "fugtig",
+      "nl": "vochtig",
+      "de": "feucht",
+      "af": "vogtig",
+      "nb": "fuktig",
+      "is": "rakur"
+    }
+  },
+  {
+    "id": "absent",
+    "tier": "core",
+    "gloss": "absent",
+    "forms": {
+      "en": "absent",
+      "sv": "frånvarande",
+      "da": "fraværende",
+      "nl": "afwezig",
+      "de": "abwesend",
+      "af": "afwesig",
+      "nb": "fraværende",
+      "is": "fjarverandi"
+    }
+  },
+  {
+    "id": "hollow",
+    "tier": "core",
+    "gloss": "hollow",
+    "forms": {
+      "en": "hollow",
+      "sv": "ihåligt",
+      "da": "hul",
+      "nl": "hol",
+      "de": "hohl",
+      "af": "hol",
+      "nb": "hul",
+      "is": "holur"
+    }
+  },
+  {
+    "id": "unemployed",
+    "tier": "core",
+    "gloss": "unemployed",
+    "forms": {
+      "en": "unemployed",
+      "sv": "arbetslös",
+      "da": "arbejdsløs",
+      "nl": "werkloos",
+      "de": "arbeitslos",
+      "af": "werkloos",
+      "nb": "arbeidsløs",
+      "is": "atvinnulaus"
+    }
+  }
+]

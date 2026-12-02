@@ -1,0 +1,178 @@
+[
+  {
+    "id": "trousers",
+    "tier": "core",
+    "gloss": "trousers",
+    "forms": {
+      "en": "trousers",
+      "sv": "byxor",
+      "da": "Bukser",
+      "nl": "broek",
+      "de": "Hosen",
+      "af": "broek",
+      "nb": "bukse",
+      "is": "buxur"
+    },
+    "rules": {
+      "da": [
+        "ou-u"
+      ],
+      "nb": [
+        "ou-u"
+      ]
+    }
+  },
+  {
+    "id": "dress",
+    "tier": "core",
+    "gloss": "dress",
+    "forms": {
+      "en": "dress",
+      "sv": "klädning",
+      "da": "Kjole",
+      "nl": "jurk",
+      "de": "Kleid",
+      "af": "rok",
+      "nb": "kjole",
+      "is": "kjóll"
+    }
+  },
+  {
+    "id": "shirt",
+    "tier": "core",
+    "gloss": "shirt",
+    "forms": {
+      "en": "shirt",
+      "sv": "skjorta",
+      "da": "Skjorte",
+      "nl": "overhemd",
+      "de": "Hemd",
+      "af": "hemp",
+      "nb": "skjorte",
+      "is": "skyrta"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "nb": [
+        "sh-sk"
+      ],
+      "is": [
+        "sh-sk"
+      ]
+    }
+  },
+  {
+    "id": "stick",
+    "tier": "core",
+    "gloss": "stick",
+    "forms": {
+      "en": "stick",
+      "sv": "käpp",
+      "da": "Stok",
+      "nl": "stok",
+      "de": "Stock",
+      "af": "stok",
+      "nb": "stokk",
+      "is": "stafur"
+    }
+  },
+  {
+    "id": "cap",
+    "tier": "core",
+    "gloss": "cap",
+    "forms": {
+      "en": "cap",
+      "sv": "mössa",
+      "da": "Kasket",
+      "nl": "pet",
+      "de": "Mütze",
+      "af": "pet",
+      "nb": "lue",
+      "is": "húfa"
+    }
+  },
+  {
+    "id": "skirt",
+    "tier": "core",
+    "gloss": "skirt",
+    "forms": {
+      "en": "skirt",
+      "sv": "kjol",
+      "da": "Nederdel",
+      "nl": "rok",
+      "de": "Rock",
+      "af": "romp",
+      "nb": "skjørt",
+      "is": "pils"
+    }
+  },
+  {
+    "id": "wool",
+    "tier": "core",
+    "gloss": "wool",
+    "forms": {
+      "en": "wool",
+      "sv": "ull",
+      "da": "Uld",
+      "nl": "wol",
+      "de": "Wolle",
+      "af": "wol",
+      "nb": "ull",
+      "is": "ull"
+    },
+    "rules": {
+      "sv": [
+        "w-loss"
+      ],
+      "da": [
+        "w-loss"
+      ],
+      "nb": [
+        "w-loss"
+      ],
+      "is": [
+        "w-loss"
+      ]
+    }
+  },
+  {
+    "id": "tie",
+    "tier": "core",
+    "gloss": "tie",
+    "forms": {
+      "en": "tie",
+      "sv": "halsduk",
+      "da": "Slips",
+      "nl": "das",
+      "de": "Schlips",
+      "af": "das",
+      "nb": "slips",
+      "is": "bindi"
+    }
+  },
+  {
+    "id": "silk",
+    "tier": "core",
+    "gloss": "silk",
+    "forms": {
+      "en": "silk",
+      "sv": "silke",
+      "da": "Silke",
+      "nl": "zijde",
+      "de": "Seide",
+      "af": "sy",
+      "nb": "silke",
+      "is": "silki"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    }
+  }
+]

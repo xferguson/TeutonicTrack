@@ -1,0 +1,127 @@
+[
+  {
+    "id": "to-correct",
+    "tier": "core",
+    "gloss": "to correct",
+    "forms": {
+      "en": "to correct",
+      "sv": "rätta",
+      "da": "rette",
+      "nl": "verbeteren",
+      "de": "verbessern",
+      "af": "verbeter",
+      "nb": "rette",
+      "is": "leiðrétta"
+    }
+  },
+  {
+    "id": "to-shut",
+    "tier": "core",
+    "gloss": "to shut",
+    "forms": {
+      "en": "to shut",
+      "sv": "stänga",
+      "da": "lukke",
+      "nl": "sluiten",
+      "de": "schliessen",
+      "af": "sluit",
+      "nb": "lukke",
+      "is": "loka"
+    }
+  },
+  {
+    "id": "to-open",
+    "tier": "core",
+    "gloss": "to open",
+    "forms": {
+      "en": "to open",
+      "sv": "öppna",
+      "da": "åbne",
+      "nl": "opendoen",
+      "de": "öffnen",
+      "af": "oopmaak",
+      "nb": "åpne",
+      "is": "opna"
+    }
+  },
+  {
+    "id": "to-call-shout-for",
+    "tier": "core",
+    "gloss": "to call (shout for)",
+    "forms": {
+      "en": "to call (shout for)",
+      "sv": "ropa",
+      "da": "råbe",
+      "nl": "roepen",
+      "de": "rufen",
+      "af": "roep",
+      "nb": "rope",
+      "is": "kalla"
+    }
+  },
+  {
+    "id": "to-serve",
+    "tier": "core",
+    "gloss": "to serve",
+    "forms": {
+      "en": "to serve",
+      "sv": "tjäna",
+      "da": "tjene",
+      "nl": "dienen",
+      "de": "dienen",
+      "af": "dien",
+      "nb": "tjene",
+      "is": "þjóna"
+    }
+  },
+  {
+    "id": "to-report",
+    "tier": "core",
+    "gloss": "to report",
+    "forms": {
+      "en": "to report",
+      "sv": "meddela",
+      "da": "meddele",
+      "nl": "berichten",
+      "de": "berichten",
+      "af": "berig",
+      "nb": "rapportere",
+      "is": "tilkynna"
+    }
+  },
+  {
+    "id": "to-listen-to",
+    "tier": "core",
+    "gloss": "to listen to",
+    "forms": {
+      "en": "to listen to",
+      "sv": "lyssna till",
+      "da": "lytte til",
+      "nl": "toehooren",
+      "de": "zuhören",
+      "af": "luister",
+      "nb": "lytte",
+      "is": "hlusta"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    }
+  },
+  {
+    "id": "to-spend-money",
+    "tier": "core",
+    "gloss": "to spend (money)",
+    "forms": {
+      "en": "to spend (money)",
+      "sv": "kasta ut",
+      "da": "give ud",
+      "nl": "uitgeven",
+      "de": "ausgeben",
+      "af": "bestee",
+      "nb": "bruke",
+      "is": "eyða"
+    }
+  }
+]

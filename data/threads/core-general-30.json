@@ -1,0 +1,161 @@
+[
+  {
+    "id": "angle",
+    "tier": "core",
+    "gloss": "angle",
+    "forms": {
+      "en": "angle",
+      "sv": "vinkel",
+      "da": "Vinkel",
+      "nl": "hoek",
+      "de": "Winkel",
+      "af": "hoek",
+      "nb": "vinkel",
+      "is": "vinkill"
+    }
+  },
+  {
+    "id": "walk",
+    "tier": "core",
+    "gloss": "walk",
+    "forms": {
+      "en": "walk",
+      "sv": "spatsergång",
+      "da": "Spadseretur",
+      "nl": "wandeling",
+      "de": "Spaziergang",
+      "af": "wandeling",
+      "nb": "spasertur",
+      "is": "gönguferð"
+    }
+  },
+  {
+    "id": "friendship",
+    "tier": "core",
+    "gloss": "friendship",
+    "forms": {
+      "en": "friendship",
+      "sv": "vänskap",
+      "da": "Venskab",
+      "nl": "vriendschap",
+      "de": "Freundschaft",
+      "af": "vriendskap",
+      "nb": "vennskap",
+      "is": "vinátta"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk",
+        "p-b"
+      ],
+      "nl": [
+        "sh-sch",
+        "f-v",
+        "ee-ie"
+      ],
+      "de": [
+        "p-f",
+        "sh-sch"
+      ],
+      "af": [
+        "sh-sk",
+        "f-v",
+        "ee-ie"
+      ],
+      "nb": [
+        "sh-sk"
+      ]
+    }
+  },
+  {
+    "id": "crowd",
+    "tier": "core",
+    "gloss": "crowd",
+    "forms": {
+      "en": "crowd",
+      "sv": "mängd",
+      "da": "Mængde",
+      "nl": "menigte",
+      "de": "Menge",
+      "af": "menigte",
+      "nb": "menneskemengde",
+      "is": "mannfjöldi"
+    }
+  },
+  {
+    "id": "entertainment",
+    "tier": "core",
+    "gloss": "entertainment",
+    "forms": {
+      "en": "entertainment",
+      "sv": "underhållning",
+      "da": "Underholdning",
+      "nl": "vermaak",
+      "de": "Unterhaltung",
+      "af": "vermaak",
+      "nb": "underholdning",
+      "is": "skemmtun"
+    }
+  },
+  {
+    "id": "increase",
+    "tier": "core",
+    "gloss": "increase",
+    "forms": {
+      "en": "increase",
+      "sv": "tilltagande",
+      "da": "Tiltagen",
+      "nl": "toename",
+      "de": "Zunahme",
+      "af": "toename",
+      "nb": "økning",
+      "is": "aukning"
+    }
+  },
+  {
+    "id": "depth",
+    "tier": "core",
+    "gloss": "depth",
+    "forms": {
+      "en": "depth",
+      "sv": "djup",
+      "da": "Dybde",
+      "nl": "diepte",
+      "de": "Tiefe",
+      "af": "diepte",
+      "nb": "dybde",
+      "is": "dýpt"
+    },
+    "rules": {
+      "da": [
+        "th-d",
+        "p-b"
+      ],
+      "de": [
+        "p-f",
+        "d-t"
+      ],
+      "nb": [
+        "th-d"
+      ]
+    }
+  },
+  {
+    "id": "leisure",
+    "tier": "core",
+    "gloss": "leisure",
+    "forms": {
+      "en": "leisure",
+      "sv": "ledighet",
+      "da": "Fritid",
+      "nl": "vrije tijd",
+      "de": "freie Zeit",
+      "af": "vrye tyd",
+      "nb": "fritid",
+      "is": "frítími"
+    }
+  }
+]

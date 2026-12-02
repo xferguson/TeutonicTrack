@@ -1,0 +1,170 @@
+[
+  {
+    "id": "pencil",
+    "tier": "core",
+    "gloss": "pencil",
+    "forms": {
+      "en": "pencil",
+      "sv": "blyertspenna",
+      "da": "Blyant",
+      "nl": "potlood",
+      "de": "Bleistift",
+      "af": "potlood",
+      "nb": "blyant",
+      "is": "blýantur"
+    }
+  },
+  {
+    "id": "mailbox",
+    "tier": "core",
+    "gloss": "mailbox",
+    "forms": {
+      "en": "mailbox",
+      "sv": "brevlåda",
+      "da": "Brevkasse",
+      "nl": "brievenbus",
+      "de": "Briefkasten",
+      "af": "posbus",
+      "nb": "postkasse",
+      "is": "bréfakassi"
+    }
+  },
+  {
+    "id": "stamp",
+    "tier": "core",
+    "gloss": "stamp",
+    "forms": {
+      "en": "stamp",
+      "sv": "frimärke",
+      "da": "Frimærke",
+      "nl": "postzegel",
+      "de": "Briefmarke",
+      "af": "seël",
+      "nb": "frimerke",
+      "is": "frímerki"
+    }
+  },
+  {
+    "id": "envelope",
+    "tier": "core",
+    "gloss": "envelope",
+    "forms": {
+      "en": "envelope",
+      "sv": "kuvert",
+      "da": "Konvolut",
+      "nl": "enveloppe",
+      "de": "Kuvert",
+      "af": "koevert",
+      "nb": "konvolutt",
+      "is": "umslag"
+    }
+  },
+  {
+    "id": "postcard",
+    "tier": "core",
+    "gloss": "postcard",
+    "forms": {
+      "en": "postcard",
+      "sv": "brevkort",
+      "da": "Brevkort",
+      "nl": "briefkaart",
+      "de": "Postkarte",
+      "af": "poskaart",
+      "nb": "postkort",
+      "is": "póstkort"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "typewriter",
+    "tier": "core",
+    "gloss": "typewriter",
+    "forms": {
+      "en": "typewriter",
+      "sv": "skrivmaskin",
+      "da": "Skrivemaskine",
+      "nl": "schrijfmachine",
+      "de": "Schreibmaschine",
+      "af": "tikmasjien",
+      "nb": "skrivemaskin",
+      "is": "ritvél"
+    }
+  },
+  {
+    "id": "eraser",
+    "tier": "core",
+    "gloss": "eraser",
+    "forms": {
+      "en": "eraser",
+      "sv": "gummi",
+      "da": "Viskelæder",
+      "nl": "gummi",
+      "de": "Radiergummi",
+      "af": "uitveër",
+      "nb": "viskelær",
+      "is": "strokleður"
+    }
+  },
+  {
+    "id": "fountain-pen",
+    "tier": "core",
+    "gloss": "fountain pen",
+    "forms": {
+      "en": "fountain pen",
+      "sv": "reservoirpenna",
+      "da": "Fyldepen",
+      "nl": "vulpenhouder",
+      "de": "Füllfeder",
+      "af": "vulpen",
+      "nb": "fyllepenn",
+      "is": "sjálfblekungur"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "shorthand",
+    "tier": "core",
+    "gloss": "shorthand",
+    "forms": {
+      "en": "shorthand",
+      "sv": "stenografi",
+      "da": "Stenografi",
+      "nl": "snelscrift",
+      "de": "Kurzschrift",
+      "af": "snelskrif",
+      "nb": "stenografi",
+      "is": "hraðritun"
+    },
+    "rules": {
+      "is": [
+        "th-eth"
+      ]
+    }
+  },
+  {
+    "id": "blotting-paper",
+    "tier": "core",
+    "gloss": "blotting paper",
+    "forms": {
+      "en": "blotting paper",
+      "sv": "läskpapper",
+      "da": "Trækpapier",
+      "nl": "vloeipapier",
+      "de": "Löschpapier",
+      "af": "vloeipapier",
+      "nb": "trekkpapir",
+      "is": "þerripappír"
+    }
+  }
+]

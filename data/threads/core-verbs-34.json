@@ -1,0 +1,127 @@
+[
+  {
+    "id": "to-sign",
+    "tier": "core",
+    "gloss": "to sign",
+    "forms": {
+      "en": "to sign",
+      "sv": "underteckna",
+      "da": "underskrive",
+      "nl": "onderteekenen",
+      "de": "unterschreiben",
+      "af": "onderteken",
+      "nb": "underskrive",
+      "is": "undirrita"
+    }
+  },
+  {
+    "id": "to-surprise",
+    "tier": "core",
+    "gloss": "to surprise",
+    "forms": {
+      "en": "to surprise",
+      "sv": "överraska",
+      "da": "overraske",
+      "nl": "verrassen",
+      "de": "überraschen",
+      "af": "verras",
+      "nb": "overraske",
+      "is": "koma á óvart"
+    }
+  },
+  {
+    "id": "to-hunt",
+    "tier": "core",
+    "gloss": "to hunt",
+    "forms": {
+      "en": "to hunt",
+      "sv": "jaga",
+      "da": "jage",
+      "nl": "jagen",
+      "de": "jagen",
+      "af": "jag",
+      "nb": "jakte",
+      "is": "veiða"
+    }
+  },
+  {
+    "id": "to-suppose",
+    "tier": "core",
+    "gloss": "to suppose",
+    "forms": {
+      "en": "to suppose",
+      "sv": "antaga",
+      "da": "antage",
+      "nl": "aannemen",
+      "de": "annehmen",
+      "af": "aanneem",
+      "nb": "anta",
+      "is": "gera ráð fyrir"
+    },
+    "rules": {
+      "da": [
+        "o-e"
+      ]
+    }
+  },
+  {
+    "id": "to-flee",
+    "tier": "core",
+    "gloss": "to flee",
+    "forms": {
+      "en": "to flee",
+      "sv": "fly",
+      "da": "flygte",
+      "nl": "vluchten",
+      "de": "fliehen",
+      "af": "vlug",
+      "nb": "flykte",
+      "is": "flýja"
+    }
+  },
+  {
+    "id": "to-propose",
+    "tier": "core",
+    "gloss": "to propose",
+    "forms": {
+      "en": "to propose",
+      "sv": "föreslå",
+      "da": "foreslå",
+      "nl": "voorstellen",
+      "de": "vorschlagen",
+      "af": "voorstel",
+      "nb": "foreslå",
+      "is": "leggja til"
+    }
+  },
+  {
+    "id": "to-please",
+    "tier": "core",
+    "gloss": "to please",
+    "forms": {
+      "en": "to please",
+      "sv": "behaga",
+      "da": "behage",
+      "nl": "behagen",
+      "de": "gefallen",
+      "af": "behaag",
+      "nb": "behage",
+      "is": "gleðja"
+    }
+  },
+  {
+    "id": "to-dry",
+    "tier": "core",
+    "gloss": "to dry",
+    "forms": {
+      "en": "to dry",
+      "sv": "torka",
+      "da": "tørre",
+      "nl": "drogen",
+      "de": "trocknen",
+      "af": "droog",
+      "nb": "tørke",
+      "is": "þurrka"
+    }
+  }
+]

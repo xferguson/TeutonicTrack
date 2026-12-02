@@ -293,6 +293,14 @@ describe('writeThreadFiles', () => {
     expect(readdirSync(dir).sort()).toEqual(['README.md', 'core-001.json', 'notes.json']);
   });
 
+  it("leaves the word sheet's node files alone (W1 writes those, not this pipeline)", () => {
+    const dir = tmp();
+    const sheet = ['core-people-01.json', 'core-climate-scenery-12.json', 'function-time-01.json'];
+    for (const n of [...sheet, 'core-009.json', 'function-pronouns.json']) writeFileSync(join(dir, n), 'x');
+    writeThreadFiles({ 'core-001.json': [t('a')] }, dir);
+    expect(readdirSync(dir).sort()).toEqual([...sheet, 'core-001.json'].sort());
+  });
+
   it('creates the directory', () => {
     const dir = join(tmp(), 'nested', 'threads');
     writeThreadFiles({ 'core-001.json': [t('a')] }, dir);

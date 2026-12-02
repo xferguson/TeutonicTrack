@@ -1,0 +1,146 @@
+[
+  {
+    "id": "task",
+    "tier": "core",
+    "gloss": "task",
+    "forms": {
+      "en": "task",
+      "sv": "syssla",
+      "da": "Opgave",
+      "nl": "taak",
+      "de": "Aufgabe",
+      "af": "taak",
+      "nb": "oppgave",
+      "is": "verkefni"
+    }
+  },
+  {
+    "id": "load",
+    "tier": "core",
+    "gloss": "load",
+    "forms": {
+      "en": "load",
+      "sv": "last",
+      "da": "Læs",
+      "nl": "last",
+      "de": "Last",
+      "af": "las",
+      "nb": "last",
+      "is": "farmur"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "pain-2",
+    "tier": "core",
+    "gloss": "pain (2)",
+    "forms": {
+      "en": "pain (2)",
+      "sv": "smärta",
+      "da": "Smerte",
+      "nl": "pijn",
+      "de": "Schmerz",
+      "af": "pyn",
+      "nb": "smerte",
+      "is": "verkur"
+    }
+  },
+  {
+    "id": "attack",
+    "tier": "core",
+    "gloss": "attack",
+    "forms": {
+      "en": "attack",
+      "sv": "anfall",
+      "da": "Angreb",
+      "nl": "aanval",
+      "de": "Anfall",
+      "af": "aanval",
+      "nb": "angrep",
+      "is": "árás"
+    }
+  },
+  {
+    "id": "unit",
+    "tier": "core",
+    "gloss": "unit",
+    "forms": {
+      "en": "unit",
+      "sv": "enhet",
+      "da": "Enhed",
+      "nl": "eenheid",
+      "de": "Einheit",
+      "af": "eenheid",
+      "nb": "enhet",
+      "is": "eining"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ]
+    }
+  },
+  {
+    "id": "occasion",
+    "tier": "core",
+    "gloss": "occasion",
+    "forms": {
+      "en": "occasion",
+      "sv": "tillfälle",
+      "da": "Lejlighed",
+      "nl": "gelegenheid",
+      "de": "Gelegenheit",
+      "af": "geleentheid",
+      "nb": "anledning",
+      "is": "tækifæri"
+    }
+  },
+  {
+    "id": "guilt",
+    "tier": "core",
+    "gloss": "guilt",
+    "forms": {
+      "en": "guilt",
+      "sv": "skuld",
+      "da": "Skyld",
+      "nl": "schuld",
+      "de": "Schuld",
+      "af": "skuld",
+      "nb": "skyld",
+      "is": "sekt"
+    }
+  },
+  {
+    "id": "length",
+    "tier": "core",
+    "gloss": "length",
+    "forms": {
+      "en": "length",
+      "sv": "längd",
+      "da": "Længde",
+      "nl": "lengte",
+      "de": "Länge",
+      "af": "lengte",
+      "nb": "lengde",
+      "is": "lengd"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "de": [
+        "umlaut-e-ae"
+      ],
+      "nb": [
+        "th-d"
+      ]
+    }
+  }
+]

@@ -1,0 +1,135 @@
+[
+  {
+    "id": "sufficient",
+    "tier": "core",
+    "gloss": "sufficient",
+    "forms": {
+      "en": "sufficient",
+      "sv": "tillräcklig",
+      "da": "tilstrækkelig",
+      "nl": "voldoende",
+      "de": "genügend",
+      "af": "voldoende",
+      "nb": "tilstrekkelig",
+      "is": "nægilegur"
+    }
+  },
+  {
+    "id": "flat-adj",
+    "tier": "core",
+    "gloss": "flat (adjective)",
+    "forms": {
+      "en": "flat (adjective)",
+      "sv": "flat",
+      "da": "flad",
+      "nl": "vlak",
+      "de": "flach",
+      "af": "plat",
+      "nb": "flat",
+      "is": "flatur"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "nl": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "able",
+    "tier": "core",
+    "gloss": "able",
+    "forms": {
+      "en": "able",
+      "sv": "duglig",
+      "da": "dygtig",
+      "nl": "bekwaam",
+      "de": "fähig",
+      "af": "bekwaam",
+      "nb": "dyktig",
+      "is": "fær"
+    }
+  },
+  {
+    "id": "secret-adj",
+    "tier": "core",
+    "gloss": "secret (adjective)",
+    "forms": {
+      "en": "secret (adjective)",
+      "sv": "hemlig",
+      "da": "hemmelig",
+      "nl": "geheim",
+      "de": "geheim",
+      "af": "geheim",
+      "nb": "hemmelig",
+      "is": "leynilegur"
+    }
+  },
+  {
+    "id": "ridiculous",
+    "tier": "core",
+    "gloss": "ridiculous",
+    "forms": {
+      "en": "ridiculous",
+      "sv": "löjlig",
+      "da": "latterlig",
+      "nl": "belachelijk",
+      "de": "lächerlich",
+      "af": "belaglik",
+      "nb": "latterlig",
+      "is": "hlægilegur"
+    }
+  },
+  {
+    "id": "naked",
+    "tier": "core",
+    "gloss": "naked",
+    "forms": {
+      "en": "naked",
+      "sv": "naken",
+      "da": "nøgen",
+      "nl": "naakt",
+      "de": "nackt",
+      "af": "kaal",
+      "nb": "naken",
+      "is": "nakinn"
+    },
+    "rules": {
+      "da": [
+        "k-g"
+      ]
+    }
+  },
+  {
+    "id": "occupied",
+    "tier": "core",
+    "gloss": "occupied",
+    "forms": {
+      "en": "occupied",
+      "sv": "upptaget",
+      "da": "optaget",
+      "nl": "bezet",
+      "de": "besetzt",
+      "af": "beset",
+      "nb": "opptatt",
+      "is": "upptekinn"
+    }
+  },
+  {
+    "id": "scientific",
+    "tier": "core",
+    "gloss": "scientific",
+    "forms": {
+      "en": "scientific",
+      "sv": "vetenskaplig",
+      "da": "videnskabelig",
+      "nl": "wetenschappelijk",
+      "de": "wissenschaftlich",
+      "af": "wetenskaplik",
+      "nb": "vitenskapelig",
+      "is": "vísindalegur"
+    }
+  }
+]

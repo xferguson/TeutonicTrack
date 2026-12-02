@@ -1,0 +1,122 @@
+[
+  {
+    "id": "to-bury",
+    "tier": "core",
+    "gloss": "to bury",
+    "forms": {
+      "en": "to bury",
+      "sv": "begrava",
+      "da": "begrave",
+      "nl": "begraven",
+      "de": "begraben",
+      "af": "begrawe",
+      "nb": "begrave",
+      "is": "jarða"
+    }
+  },
+  {
+    "id": "to-bend",
+    "tier": "core",
+    "gloss": "to bend",
+    "forms": {
+      "en": "to bend",
+      "sv": "böja",
+      "da": "bøje",
+      "nl": "buigen",
+      "de": "biegen",
+      "af": "buig",
+      "nb": "bøye",
+      "is": "beygja"
+    }
+  },
+  {
+    "id": "to-feed-animals",
+    "tier": "core",
+    "gloss": "to feed (animals)",
+    "forms": {
+      "en": "to feed (animals)",
+      "sv": "fodra",
+      "da": "fodre",
+      "nl": "voeden",
+      "de": "füttern",
+      "af": "voer",
+      "nb": "fôre",
+      "is": "gefa"
+    }
+  },
+  {
+    "id": "to-arrest",
+    "tier": "core",
+    "gloss": "to arrest",
+    "forms": {
+      "en": "to arrest",
+      "sv": "arrestera",
+      "da": "arrestere",
+      "nl": "arresteeren",
+      "de": "festnehmen",
+      "af": "arresteer",
+      "nb": "arrestere",
+      "is": "handtaka"
+    }
+  },
+  {
+    "id": "to-amuse",
+    "tier": "core",
+    "gloss": "to amuse",
+    "forms": {
+      "en": "to amuse",
+      "sv": "roa",
+      "da": "more",
+      "nl": "(zich) vermaken",
+      "de": "(sich) unterhalten",
+      "af": "vermaak",
+      "nb": "more",
+      "is": "skemmta"
+    }
+  },
+  {
+    "id": "to-forbid",
+    "tier": "core",
+    "gloss": "to forbid",
+    "forms": {
+      "en": "to forbid",
+      "sv": "förbjude",
+      "da": "forbyde",
+      "nl": "verbieden",
+      "de": "verbieten",
+      "af": "verbied",
+      "nb": "forby",
+      "is": "banna"
+    }
+  },
+  {
+    "id": "to-conquer",
+    "tier": "core",
+    "gloss": "to conquer",
+    "forms": {
+      "en": "to conquer",
+      "sv": "erövra",
+      "da": "erobre",
+      "nl": "veroveren",
+      "de": "erobern",
+      "af": "verower",
+      "nb": "erobre",
+      "is": "leggja undir sig"
+    }
+  },
+  {
+    "id": "to-correspond-to",
+    "tier": "core",
+    "gloss": "to correspond to",
+    "forms": {
+      "en": "to correspond to",
+      "sv": "motsvara",
+      "da": "svare til",
+      "nl": "beantwoorden aan",
+      "de": "entsprechen",
+      "af": "ooreenstem met",
+      "nb": "tilsvare",
+      "is": "samsvara"
+    }
+  }
+]

@@ -1,0 +1,169 @@
+[
+  {
+    "id": "spider",
+    "tier": "core",
+    "gloss": "spider",
+    "forms": {
+      "en": "spider",
+      "sv": "spindel",
+      "da": "Edderkop",
+      "nl": "spin",
+      "de": "Spinne",
+      "af": "spinnekop",
+      "nb": "edderkopp",
+      "is": "könguló"
+    }
+  },
+  {
+    "id": "bull",
+    "tier": "core",
+    "gloss": "bull",
+    "forms": {
+      "en": "bull",
+      "sv": "tjur",
+      "da": "Tyr",
+      "nl": "stier",
+      "de": "Stier",
+      "af": "bul",
+      "nb": "okse",
+      "is": "tarfur"
+    }
+  },
+  {
+    "id": "shark",
+    "tier": "core",
+    "gloss": "shark",
+    "forms": {
+      "en": "shark",
+      "sv": "haj",
+      "da": "Haj",
+      "nl": "haai",
+      "de": "Hai",
+      "af": "haai",
+      "nb": "hai",
+      "is": "hákarl"
+    }
+  },
+  {
+    "id": "feather",
+    "tier": "core",
+    "gloss": "feather",
+    "forms": {
+      "en": "feather",
+      "sv": "fjäder",
+      "da": "Fjer",
+      "nl": "veer",
+      "de": "Feder",
+      "af": "veer",
+      "nb": "fjær",
+      "is": "fjöður"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "nl": [
+        "f-v"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "f-v"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    }
+  },
+  {
+    "id": "goat",
+    "tier": "core",
+    "gloss": "goat",
+    "forms": {
+      "en": "goat",
+      "sv": "get",
+      "da": "Ged",
+      "nl": "geit",
+      "de": "Ziege",
+      "af": "bok",
+      "nb": "geit",
+      "is": "geit"
+    },
+    "rules": {
+      "sv": [
+        "o-e"
+      ],
+      "da": [
+        "o-e",
+        "t-d"
+      ],
+      "nb": [
+        "o-ei"
+      ],
+      "is": [
+        "o-ei"
+      ]
+    }
+  },
+  {
+    "id": "frog",
+    "tier": "core",
+    "gloss": "frog",
+    "forms": {
+      "en": "frog",
+      "sv": "groda",
+      "da": "Frø",
+      "nl": "kikvorsch",
+      "de": "Frosch",
+      "af": "padda",
+      "nb": "frosk",
+      "is": "froskur"
+    }
+  },
+  {
+    "id": "butterfly",
+    "tier": "core",
+    "gloss": "butterfly",
+    "forms": {
+      "en": "butterfly",
+      "sv": "fjäril",
+      "da": "Sommerfugl",
+      "nl": "vlinder",
+      "de": "Schmetterling",
+      "af": "skoenlapper",
+      "nb": "sommerfugl",
+      "is": "fiðrildi"
+    }
+  },
+  {
+    "id": "hen",
+    "tier": "core",
+    "gloss": "hen",
+    "forms": {
+      "en": "hen",
+      "sv": "höna",
+      "da": "Høne",
+      "nl": "kip",
+      "de": "Huhn",
+      "af": "hen",
+      "nb": "høne",
+      "is": "hæna"
+    }
+  },
+  {
+    "id": "rat",
+    "tier": "core",
+    "gloss": "rat",
+    "forms": {
+      "en": "rat",
+      "sv": "råtta",
+      "da": "Rotte",
+      "nl": "rat",
+      "de": "Ratte",
+      "af": "rot",
+      "nb": "rotte",
+      "is": "rotta"
+    }
+  }
+]

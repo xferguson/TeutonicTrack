@@ -1,0 +1,127 @@
+[
+  {
+    "id": "decision",
+    "tier": "core",
+    "gloss": "decision",
+    "forms": {
+      "en": "decision",
+      "sv": "beslut",
+      "da": "Beslutning",
+      "nl": "besluit",
+      "de": "Beschluss",
+      "af": "besluit",
+      "nb": "beslutning",
+      "is": "ákvörðun"
+    }
+  },
+  {
+    "id": "danger",
+    "tier": "core",
+    "gloss": "danger",
+    "forms": {
+      "en": "danger",
+      "sv": "fara",
+      "da": "Fare",
+      "nl": "gevaar",
+      "de": "Gefahr",
+      "af": "gevaar",
+      "nb": "fare",
+      "is": "hætta"
+    }
+  },
+  {
+    "id": "account",
+    "tier": "core",
+    "gloss": "account",
+    "forms": {
+      "en": "account",
+      "sv": "berättelse",
+      "da": "Beretning",
+      "nl": "bericht",
+      "de": "Bericht",
+      "af": "verslag",
+      "nb": "beretning",
+      "is": "frásögn"
+    }
+  },
+  {
+    "id": "trade",
+    "tier": "core",
+    "gloss": "trade",
+    "forms": {
+      "en": "trade",
+      "sv": "handel",
+      "da": "Handel",
+      "nl": "handel",
+      "de": "Handel",
+      "af": "handel",
+      "nb": "handel",
+      "is": "verslun"
+    }
+  },
+  {
+    "id": "cause",
+    "tier": "core",
+    "gloss": "cause",
+    "forms": {
+      "en": "cause",
+      "sv": "orsak",
+      "da": "Årsag",
+      "nl": "oorzaak",
+      "de": "Ursache",
+      "af": "oorsaak",
+      "nb": "årsak",
+      "is": "orsök"
+    }
+  },
+  {
+    "id": "sale",
+    "tier": "core",
+    "gloss": "sale",
+    "forms": {
+      "en": "sale",
+      "sv": "försäljning",
+      "da": "Salg",
+      "nl": "verkoop",
+      "de": "Verkauf",
+      "af": "verkoop",
+      "nb": "salg",
+      "is": "sala"
+    }
+  },
+  {
+    "id": "protection",
+    "tier": "core",
+    "gloss": "protection",
+    "forms": {
+      "en": "protection",
+      "sv": "beskyld",
+      "da": "Beskyttelse",
+      "nl": "bescherming",
+      "de": "Schutz",
+      "af": "beskerming",
+      "nb": "beskyttelse",
+      "is": "vernd"
+    },
+    "rules": {
+      "de": [
+        "t-tz"
+      ]
+    }
+  },
+  {
+    "id": "criticism",
+    "tier": "core",
+    "gloss": "criticism",
+    "forms": {
+      "en": "criticism",
+      "sv": "kritik",
+      "da": "Kritik",
+      "nl": "kritiek",
+      "de": "Kritik",
+      "af": "kritiek",
+      "nb": "kritikk",
+      "is": "gagnrýni"
+    }
+  }
+]

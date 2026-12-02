@@ -1,0 +1,179 @@
+[
+  {
+    "id": "soap",
+    "tier": "core",
+    "gloss": "soap",
+    "forms": {
+      "en": "soap",
+      "sv": "tvål",
+      "da": "Sæbe",
+      "nl": "zeep",
+      "de": "Seife",
+      "af": "seep",
+      "nb": "såpe",
+      "is": "sápa"
+    },
+    "rules": {
+      "da": [
+        "p-b"
+      ],
+      "nl": [
+        "s-z",
+        "o-ee"
+      ],
+      "de": [
+        "p-f",
+        "o-ei"
+      ],
+      "af": [
+        "o-ee"
+      ]
+    }
+  },
+  {
+    "id": "cotton",
+    "tier": "core",
+    "gloss": "cotton",
+    "forms": {
+      "en": "cotton",
+      "sv": "bomull",
+      "da": "Bomuld",
+      "nl": "katoen",
+      "de": "Baumwolle",
+      "af": "katoen",
+      "nb": "bomull",
+      "is": "bómull"
+    }
+  },
+  {
+    "id": "collar",
+    "tier": "core",
+    "gloss": "collar",
+    "forms": {
+      "en": "collar",
+      "sv": "krage",
+      "da": "Flip",
+      "nl": "boord",
+      "de": "Kragen",
+      "af": "kraag",
+      "nb": "krage",
+      "is": "kragi"
+    }
+  },
+  {
+    "id": "pipe",
+    "tier": "core",
+    "gloss": "pipe",
+    "forms": {
+      "en": "pipe",
+      "sv": "pipa",
+      "da": "Pibe",
+      "nl": "pijp",
+      "de": "Pfeife",
+      "af": "pyp",
+      "nb": "pipe",
+      "is": "pípa"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i",
+        "p-b"
+      ],
+      "nl": [
+        "i-ij"
+      ],
+      "de": [
+        "p-pf",
+        "p-f",
+        "i-ei"
+      ],
+      "af": [
+        "i-y"
+      ],
+      "nb": [
+        "i-i"
+      ],
+      "is": [
+        "i-i-acute"
+      ]
+    }
+  },
+  {
+    "id": "spectacles",
+    "tier": "core",
+    "gloss": "spectacles",
+    "forms": {
+      "en": "spectacles",
+      "sv": "glasögonen",
+      "da": "Briller",
+      "nl": "bril",
+      "de": "Brille",
+      "af": "bril",
+      "nb": "briller",
+      "is": "gleraugu"
+    }
+  },
+  {
+    "id": "cigarette",
+    "tier": "core",
+    "gloss": "cigarette",
+    "forms": {
+      "en": "cigarette",
+      "sv": "cigarett",
+      "da": "Cigaret",
+      "nl": "sigaret",
+      "de": "Zigarette",
+      "af": "sigaret",
+      "nb": "sigarett",
+      "is": "sígaretta"
+    }
+  },
+  {
+    "id": "needle",
+    "tier": "core",
+    "gloss": "needle",
+    "forms": {
+      "en": "needle",
+      "sv": "nål",
+      "da": "Nål",
+      "nl": "naald",
+      "de": "Nadel",
+      "af": "naald",
+      "nb": "nål",
+      "is": "nál"
+    }
+  },
+  {
+    "id": "waistcoat",
+    "tier": "core",
+    "gloss": "waistcoat",
+    "forms": {
+      "en": "waistcoat",
+      "sv": "väst",
+      "da": "Vest",
+      "nl": "vest",
+      "de": "Weste",
+      "af": "onderbaadjie",
+      "nb": "vest",
+      "is": "vesti"
+    }
+  },
+  {
+    "id": "belt",
+    "tier": "core",
+    "gloss": "belt",
+    "forms": {
+      "en": "belt",
+      "sv": "bälte",
+      "da": "Bælte",
+      "nl": "ceintuur",
+      "de": "Gürtel",
+      "af": "gordel",
+      "nb": "belte",
+      "is": "belti"
+    }
+  }
+]

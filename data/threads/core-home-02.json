@@ -1,0 +1,164 @@
+[
+  {
+    "id": "roof",
+    "tier": "core",
+    "gloss": "roof",
+    "forms": {
+      "en": "roof",
+      "sv": "tak",
+      "da": "Tag",
+      "nl": "dak",
+      "de": "Dach",
+      "af": "dak",
+      "nb": "tak",
+      "is": "þak"
+    }
+  },
+  {
+    "id": "story",
+    "tier": "core",
+    "gloss": "story",
+    "forms": {
+      "en": "story",
+      "sv": "våning",
+      "da": "Etage",
+      "nl": "verdieping",
+      "de": "Stock",
+      "af": "verdieping",
+      "nb": "etasje",
+      "is": "hæð"
+    }
+  },
+  {
+    "id": "window",
+    "tier": "core",
+    "gloss": "window",
+    "forms": {
+      "en": "window",
+      "sv": "fönster",
+      "da": "Vindue",
+      "nl": "raam",
+      "de": "Fenster",
+      "af": "venster",
+      "nb": "vindu",
+      "is": "gluggi"
+    }
+  },
+  {
+    "id": "corner",
+    "tier": "core",
+    "gloss": "corner",
+    "forms": {
+      "en": "corner",
+      "sv": "hörn",
+      "da": "Hjørne",
+      "nl": "hoek",
+      "de": "Ecke",
+      "af": "hoek",
+      "nb": "hjørne",
+      "is": "horn"
+    }
+  },
+  {
+    "id": "wall-structure",
+    "tier": "core",
+    "gloss": "wall (structure)",
+    "forms": {
+      "en": "wall (structure)",
+      "sv": "mur",
+      "da": "Mur",
+      "nl": "muur",
+      "de": "Mauer",
+      "af": "muur",
+      "nb": "mur",
+      "is": "múr"
+    }
+  },
+  {
+    "id": "kitchen",
+    "tier": "core",
+    "gloss": "kitchen",
+    "forms": {
+      "en": "kitchen",
+      "sv": "kök",
+      "da": "Køkken",
+      "nl": "keuken",
+      "de": "Küche",
+      "af": "kombuis",
+      "nb": "kjøkken",
+      "is": "eldhús"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "da": [
+        "ch-k"
+      ],
+      "nl": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ]
+    }
+  },
+  {
+    "id": "key",
+    "tier": "core",
+    "gloss": "key",
+    "forms": {
+      "en": "key",
+      "sv": "nyckel",
+      "da": "Nøgle",
+      "nl": "sleutel",
+      "de": "Schlüssel",
+      "af": "sleutel",
+      "nb": "nøkkel",
+      "is": "lykill"
+    },
+    "rules": {
+      "da": [
+        "ay-ag"
+      ]
+    }
+  },
+  {
+    "id": "smoke",
+    "tier": "core",
+    "gloss": "smoke",
+    "forms": {
+      "en": "smoke",
+      "sv": "rök",
+      "da": "Røg",
+      "nl": "rook",
+      "de": "Rauch",
+      "af": "rook",
+      "nb": "røyk",
+      "is": "reykur"
+    },
+    "rules": {
+      "da": [
+        "k-g"
+      ],
+      "de": [
+        "k-ch"
+      ]
+    }
+  },
+  {
+    "id": "wall-partition",
+    "tier": "core",
+    "gloss": "wall (partition)",
+    "forms": {
+      "en": "wall (partition)",
+      "sv": "vägg",
+      "da": "Væg",
+      "nl": "wand",
+      "de": "Wand",
+      "af": "wand",
+      "nb": "vegg",
+      "is": "veggur"
+    }
+  }
+]

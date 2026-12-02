@@ -1,0 +1,193 @@
+[
+  {
+    "id": "raw",
+    "tier": "core",
+    "gloss": "raw",
+    "forms": {
+      "en": "raw",
+      "sv": "rå",
+      "da": "rå",
+      "nl": "rauw",
+      "de": "roh",
+      "af": "rou",
+      "nb": "rå",
+      "is": "hrár"
+    }
+  },
+  {
+    "id": "bitter",
+    "tier": "core",
+    "gloss": "bitter",
+    "forms": {
+      "en": "bitter",
+      "sv": "bitter",
+      "da": "bitter",
+      "nl": "bitter",
+      "de": "bitter",
+      "af": "bitter",
+      "nb": "bitter",
+      "is": "bitur"
+    }
+  },
+  {
+    "id": "eastern",
+    "tier": "core",
+    "gloss": "eastern",
+    "forms": {
+      "en": "eastern",
+      "sv": "östlig",
+      "da": "østlig",
+      "nl": "oostersch",
+      "de": "östlich",
+      "af": "oostelik",
+      "nb": "østlig",
+      "is": "austlægur"
+    },
+    "rules": {
+      "sv": [
+        "ea-o-umlaut"
+      ],
+      "da": [
+        "ea-o-umlaut"
+      ],
+      "nl": [
+        "ea-oo"
+      ],
+      "af": [
+        "ea-oo"
+      ],
+      "nb": [
+        "ea-o-umlaut"
+      ],
+      "is": [
+        "ea-au"
+      ]
+    }
+  },
+  {
+    "id": "southern",
+    "tier": "core",
+    "gloss": "southern",
+    "forms": {
+      "en": "southern",
+      "sv": "sydlig",
+      "da": "sydlig",
+      "nl": "zuidelijk",
+      "de": "südlich",
+      "af": "suidelik",
+      "nb": "sørlig",
+      "is": "suðlægur"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d",
+        "s-z",
+        "ou-ui"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d",
+        "ou-ui"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    }
+  },
+  {
+    "id": "lazy",
+    "tier": "core",
+    "gloss": "lazy",
+    "forms": {
+      "en": "lazy",
+      "sv": "lat",
+      "da": "doven",
+      "nl": "lui",
+      "de": "träge",
+      "af": "lui",
+      "nb": "lat",
+      "is": "latur"
+    }
+  },
+  {
+    "id": "northern",
+    "tier": "core",
+    "gloss": "northern",
+    "forms": {
+      "en": "northern",
+      "sv": "nordlig",
+      "da": "nordlig",
+      "nl": "noordelijk",
+      "de": "nördlich",
+      "af": "noordelik",
+      "nb": "nordlig",
+      "is": "norðlægur"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    }
+  },
+  {
+    "id": "dumb",
+    "tier": "core",
+    "gloss": "dumb",
+    "forms": {
+      "en": "dumb",
+      "sv": "stum",
+      "da": "stum",
+      "nl": "stom",
+      "de": "stumm",
+      "af": "stom",
+      "nb": "stum",
+      "is": "mállaus"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "modest",
+    "tier": "core",
+    "gloss": "modest",
+    "forms": {
+      "en": "modest",
+      "sv": "blygsam",
+      "da": "beskeden",
+      "nl": "bescheiden",
+      "de": "bescheiden",
+      "af": "beskeie",
+      "nb": "beskjeden",
+      "is": "hógvær"
+    }
+  }
+]

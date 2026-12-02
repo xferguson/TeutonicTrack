@@ -1,0 +1,172 @@
+[
+  {
+    "id": "chair",
+    "tier": "core",
+    "gloss": "chair",
+    "forms": {
+      "en": "chair",
+      "sv": "stol",
+      "da": "Stol",
+      "nl": "stoel",
+      "de": "Stuhl",
+      "af": "stoel",
+      "nb": "stol",
+      "is": "stóll"
+    }
+  },
+  {
+    "id": "lock",
+    "tier": "core",
+    "gloss": "lock",
+    "forms": {
+      "en": "lock",
+      "sv": "lås",
+      "da": "Lås",
+      "nl": "slot",
+      "de": "Schloss",
+      "af": "slot",
+      "nb": "lås",
+      "is": "lás"
+    }
+  },
+  {
+    "id": "ceiling",
+    "tier": "core",
+    "gloss": "ceiling",
+    "forms": {
+      "en": "ceiling",
+      "sv": "tak",
+      "da": "Loft",
+      "nl": "plafond",
+      "de": "Decke",
+      "af": "plafon",
+      "nb": "tak",
+      "is": "loft"
+    }
+  },
+  {
+    "id": "mirror",
+    "tier": "core",
+    "gloss": "mirror",
+    "forms": {
+      "en": "mirror",
+      "sv": "spegel",
+      "da": "Spejl",
+      "nl": "spiegel",
+      "de": "Spiegel",
+      "af": "spieël",
+      "nb": "speil",
+      "is": "spegill"
+    }
+  },
+  {
+    "id": "bedroom",
+    "tier": "core",
+    "gloss": "bedroom",
+    "forms": {
+      "en": "bedroom",
+      "sv": "sovrum",
+      "da": "Sovekammer",
+      "nl": "slaapkamer",
+      "de": "Schlafzimmer",
+      "af": "slaapkamer",
+      "nb": "soverom",
+      "is": "svefnherbergi"
+    }
+  },
+  {
+    "id": "floor",
+    "tier": "core",
+    "gloss": "floor",
+    "forms": {
+      "en": "floor",
+      "sv": "golv",
+      "da": "Gulv",
+      "nl": "vloer",
+      "de": "Fussboden",
+      "af": "vloer",
+      "nb": "gulv",
+      "is": "gólf"
+    },
+    "rules": {
+      "sv": [
+        "oo-o"
+      ],
+      "nl": [
+        "f-v",
+        "oo-oe"
+      ],
+      "de": [
+        "oo-u"
+      ],
+      "af": [
+        "f-v",
+        "oo-oe"
+      ],
+      "is": [
+        "oo-o-acute"
+      ]
+    }
+  },
+  {
+    "id": "box",
+    "tier": "core",
+    "gloss": "box",
+    "forms": {
+      "en": "box",
+      "sv": "kista",
+      "da": "Kiste",
+      "nl": "kist",
+      "de": "Kiste",
+      "af": "kis",
+      "nb": "kiste",
+      "is": "kista"
+    }
+  },
+  {
+    "id": "pipe-water-etc",
+    "tier": "core",
+    "gloss": "pipe (water, etc.)",
+    "forms": {
+      "en": "pipe (water, etc.)",
+      "sv": "rör",
+      "da": "Rør",
+      "nl": "buis",
+      "de": "Röhre",
+      "af": "pyp",
+      "nb": "rør",
+      "is": "rör"
+    },
+    "rules": {
+      "af": [
+        "i-y"
+      ]
+    }
+  },
+  {
+    "id": "yard",
+    "tier": "core",
+    "gloss": "yard",
+    "forms": {
+      "en": "yard",
+      "sv": "gård",
+      "da": "Gård",
+      "nl": "binnenplaats",
+      "de": "Hof",
+      "af": "erf",
+      "nb": "gårdsplass",
+      "is": "húsagarður"
+    },
+    "rules": {
+      "sv": [
+        "y-g"
+      ],
+      "da": [
+        "y-g"
+      ],
+      "nb": [
+        "y-g"
+      ]
+    }
+  }
+]

@@ -96,9 +96,11 @@ export async function regenerate({ cacheDir, outDir, overridesFile, validate }) 
 }
 
 const GENERATED =/^(function|core)-.+\.json$/;
+/** Node files written by the word-sheet build (`scripts/data/build-sheet-threads.ts`): `<tier>-<theme>-<NN>.json`. */
+export const SHEET_FILE =/^(function|core)-[a-z]+(?:-[a-z]+)*-\d{2}\.json$/;
 
 /**
- * Write the files into `dir`, first removing generated files (`function-*.json`, `core-*.json`) from an
+ * Write the files into `dir`, first removing generated files (`function-*.json`, `core-*.json`, but not the word sheet's node files) from an
  * earlier run so the folder always matches the latest build. Other files are left alone.
  * @param {Record<string, Thread[]>} files
  * @param {string} dir
@@ -106,7 +108,7 @@ const GENERATED =/^(function|core)-.+\.json$/;
  */
 export function writeThreadFiles(files, dir) {
   mkdirSync(dir, { recursive: true });
-  for (const name of readdirSync(dir)) if (GENERATED.test(name)) rmSync(join(dir, name));
+  for (const name of readdirSync(dir)) if (GENERATED.test(name) && !SHEET_FILE.test(name)) rmSync(join(dir, name));
   for (const [name, threads] of Object.entries(files)) writeFileSync(join(dir, name), `${JSON.stringify(threads, null, 2)}\n`);
   return Object.keys(files);
 }
@@ -317,7 +319,7 @@ export function applyOverrides(threads, overrides, catalogue) {
  * share one source of truth. Node strips the types itself; the hook only lets its extensionless imports resolve to `.ts`.
  * @returns {Promise<(threads: unknown) => Thread[]>}
  */
-async function loadAppValidator() {
+export async function loadAppValidator() {
   const hook = `export async function resolve(s, c, next) {
     try { return await next(s, c); }
     catch (e) { if (e.code === 'ERR_MODULE_NOT_FOUND' && s.startsWith('.') && !/\\.[a-z]+$/.test(s)) return next(s + '.ts', c); throw e; }

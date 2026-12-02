@@ -1,0 +1,150 @@
+[
+  {
+    "id": "disagreeable",
+    "tier": "core",
+    "gloss": "disagreeable",
+    "forms": {
+      "en": "disagreeable",
+      "sv": "obehaglig",
+      "da": "ubehagelig",
+      "nl": "onaangenaam",
+      "de": "unangenehm",
+      "af": "onaangenaam",
+      "nb": "ubehagelig",
+      "is": "óþægilegur"
+    }
+  },
+  {
+    "id": "domestic",
+    "tier": "core",
+    "gloss": "domestic",
+    "forms": {
+      "en": "domestic",
+      "sv": "huslig",
+      "da": "huslig",
+      "nl": "huiselijk",
+      "de": "häuslich",
+      "af": "huislik",
+      "nb": "huslig",
+      "is": "heimilislegur"
+    }
+  },
+  {
+    "id": "rude",
+    "tier": "core",
+    "gloss": "rude",
+    "forms": {
+      "en": "rude",
+      "sv": "ohövlig",
+      "da": "uhøflig",
+      "nl": "onbeleefd",
+      "de": "unhöflich",
+      "af": "onbeleef",
+      "nb": "uhøflig",
+      "is": "ókurteis"
+    }
+  },
+  {
+    "id": "vulgar",
+    "tier": "core",
+    "gloss": "vulgar",
+    "forms": {
+      "en": "vulgar",
+      "sv": "gemen",
+      "da": "gemen",
+      "nl": "ordinair",
+      "de": "gemein",
+      "af": "ordinêr",
+      "nb": "vulgær",
+      "is": "dónalegur"
+    }
+  },
+  {
+    "id": "fragile",
+    "tier": "core",
+    "gloss": "fragile",
+    "forms": {
+      "en": "fragile",
+      "sv": "skör",
+      "da": "skør",
+      "nl": "broos",
+      "de": "zerbrechlich",
+      "af": "broos",
+      "nb": "skjør",
+      "is": "brothættur"
+    }
+  },
+  {
+    "id": "charming",
+    "tier": "core",
+    "gloss": "charming",
+    "forms": {
+      "en": "charming",
+      "sv": "förtjusande",
+      "da": "fortryllende",
+      "nl": "bekoorlijk",
+      "de": "reizend",
+      "af": "bekoorlik",
+      "nb": "sjarmerende",
+      "is": "heillandi"
+    }
+  },
+  {
+    "id": "tame",
+    "tier": "core",
+    "gloss": "tame",
+    "forms": {
+      "en": "tame",
+      "sv": "tam",
+      "da": "tam",
+      "nl": "tam",
+      "de": "zahm",
+      "af": "mak",
+      "nb": "tam",
+      "is": "taminn"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    }
+  },
+  {
+    "id": "thirsty",
+    "tier": "core",
+    "gloss": "thirsty",
+    "forms": {
+      "en": "thirsty",
+      "sv": "törstig",
+      "da": "tørstig",
+      "nl": "dorstig",
+      "de": "durstig",
+      "af": "dorstig",
+      "nb": "tørst",
+      "is": "þyrstur"
+    },
+    "rules": {
+      "sv": [
+        "th-t"
+      ],
+      "da": [
+        "th-t"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-t"
+      ],
+      "is": [
+        "th-thorn"
+      ]
+    }
+  }
+]

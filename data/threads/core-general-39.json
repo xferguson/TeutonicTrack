@@ -1,0 +1,127 @@
+[
+  {
+    "id": "greeting",
+    "tier": "core",
+    "gloss": "greeting",
+    "forms": {
+      "en": "greeting",
+      "sv": "hälsning",
+      "da": "Hilsen",
+      "nl": "groet",
+      "de": "Gruss",
+      "af": "groet",
+      "nb": "hilsen",
+      "is": "kveðja"
+    },
+    "rules": {
+      "de": [
+        "t-ss"
+      ]
+    }
+  },
+  {
+    "id": "observation",
+    "tier": "core",
+    "gloss": "observation",
+    "forms": {
+      "en": "observation",
+      "sv": "iakttagelse",
+      "da": "Iagttagelse",
+      "nl": "opmerking",
+      "de": "Beobachtung",
+      "af": "waarneming",
+      "nb": "observasjon",
+      "is": "athugun"
+    }
+  },
+  {
+    "id": "effort",
+    "tier": "core",
+    "gloss": "effort",
+    "forms": {
+      "en": "effort",
+      "sv": "ansträngning",
+      "da": "Anstrengelse",
+      "nl": "inspanning",
+      "de": "Anstrengung",
+      "af": "inspanning",
+      "nb": "anstrengelse",
+      "is": "áreynsla"
+    }
+  },
+  {
+    "id": "rumor",
+    "tier": "core",
+    "gloss": "rumor",
+    "forms": {
+      "en": "rumor",
+      "sv": "rykte",
+      "da": "Rygte",
+      "nl": "gerucht",
+      "de": "Gerücht",
+      "af": "gerug",
+      "nb": "rykte",
+      "is": "orðrómur"
+    }
+  },
+  {
+    "id": "destruction",
+    "tier": "core",
+    "gloss": "destruction",
+    "forms": {
+      "en": "destruction",
+      "sv": "förödelse",
+      "da": "Ødelæggelse",
+      "nl": "vernieling",
+      "de": "Zerstörung",
+      "af": "vernietiging",
+      "nb": "ødeleggelse",
+      "is": "eyðilegging"
+    }
+  },
+  {
+    "id": "unemployment",
+    "tier": "core",
+    "gloss": "unemployment",
+    "forms": {
+      "en": "unemployment",
+      "sv": "arbetslöshet",
+      "da": "Arbejdsløshed",
+      "nl": "werkloosheid",
+      "de": "Arbeitslosenquote",
+      "af": "werkloosheid",
+      "nb": "arbeidsløshet",
+      "is": "atvinnuleysi"
+    }
+  },
+  {
+    "id": "dozen",
+    "tier": "core",
+    "gloss": "dozen",
+    "forms": {
+      "en": "dozen",
+      "sv": "dussin",
+      "da": "Dusin",
+      "nl": "dozijn",
+      "de": "Dutzend",
+      "af": "dosyn",
+      "nb": "dusin",
+      "is": "tylft"
+    }
+  },
+  {
+    "id": "fuel",
+    "tier": "core",
+    "gloss": "fuel",
+    "forms": {
+      "en": "fuel",
+      "sv": "bränsle",
+      "da": "Brændsel",
+      "nl": "brandstof",
+      "de": "Brennmaterial",
+      "af": "brandstof",
+      "nb": "brensel",
+      "is": "eldsneyti"
+    }
+  }
+]
