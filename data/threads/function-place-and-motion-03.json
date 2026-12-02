@@ -1,0 +1,205 @@
+[
+  {
+    "id": "upward",
+    "tier": "function",
+    "gloss": "upward",
+    "forms": {
+      "en": "upward",
+      "sv": "uppät",
+      "da": "opad",
+      "nl": "op",
+      "de": "hinauf",
+      "af": "opwaarts",
+      "nb": "oppover",
+      "is": "upp"
+    }
+  },
+  {
+    "id": "below",
+    "tier": "function",
+    "gloss": "below",
+    "forms": {
+      "en": "below",
+      "sv": "nedanför",
+      "da": "nedenunder",
+      "nl": "beneden",
+      "de": "unten",
+      "af": "onder",
+      "nb": "nedenfor",
+      "is": "niðri"
+    }
+  },
+  {
+    "id": "forward",
+    "tier": "function",
+    "gloss": "forward",
+    "forms": {
+      "en": "forward",
+      "sv": "framåt",
+      "da": "fremad",
+      "nl": "voorwaarts",
+      "de": "vorwärts",
+      "af": "vorentoe",
+      "nb": "fremover",
+      "is": "áfram"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "de": [
+        "d-t"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "somewhere",
+    "tier": "function",
+    "gloss": "somewhere",
+    "forms": {
+      "en": "somewhere",
+      "sv": "någonstädes",
+      "da": "nogensteds",
+      "nl": "ergens",
+      "de": "irgendwo",
+      "af": "êrens",
+      "nb": "et sted",
+      "is": "einhvers staðar"
+    }
+  },
+  {
+    "id": "thence",
+    "tier": "function",
+    "gloss": "thence",
+    "forms": {
+      "en": "thence",
+      "sv": "därifrån",
+      "da": "derfra",
+      "nl": "vandaar",
+      "de": "von dort",
+      "af": "van daar",
+      "nb": "derfra",
+      "is": "þaðan"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ],
+      "is": [
+        "th-thorn"
+      ]
+    }
+  },
+  {
+    "id": "elsewhere",
+    "tier": "function",
+    "gloss": "elsewhere",
+    "forms": {
+      "en": "elsewhere",
+      "sv": "annorstädes",
+      "da": "andetstets",
+      "nl": "elders",
+      "de": "anderswo",
+      "af": "elders",
+      "nb": "andre steder",
+      "is": "annars staðar"
+    }
+  },
+  {
+    "id": "underneath",
+    "tier": "function",
+    "gloss": "underneath",
+    "forms": {
+      "en": "underneath",
+      "sv": "inunder",
+      "da": "derunder",
+      "nl": "daaronder",
+      "de": "darunter",
+      "af": "daaronder",
+      "nb": "under",
+      "is": "undir"
+    }
+  },
+  {
+    "id": "nowhere",
+    "tier": "function",
+    "gloss": "nowhere",
+    "forms": {
+      "en": "nowhere",
+      "sv": "ingenstädes",
+      "da": "intetsteds",
+      "nl": "nergens",
+      "de": "nirgends",
+      "af": "nêrens",
+      "nb": "ingensteds",
+      "is": "hvergi"
+    }
+  },
+  {
+    "id": "hither",
+    "tier": "function",
+    "gloss": "hither",
+    "forms": {
+      "en": "hither",
+      "sv": "hit",
+      "da": "hid",
+      "nl": "hierheen",
+      "de": "hierher",
+      "af": "hierheen",
+      "nb": "hit",
+      "is": "hingað"
+    },
+    "rules": {
+      "da": [
+        "th-d"
+      ]
+    }
+  },
+  {
+    "id": "thither",
+    "tier": "function",
+    "gloss": "thither",
+    "forms": {
+      "en": "thither",
+      "sv": "dit",
+      "da": "derhen",
+      "nl": "daarheen",
+      "de": "dorthin",
+      "af": "daarheen",
+      "nb": "dit",
+      "is": "þangað"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ],
+      "is": [
+        "th-thorn"
+      ]
+    }
+  }
+]

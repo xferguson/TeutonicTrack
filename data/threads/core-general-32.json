@@ -1,0 +1,147 @@
+[
+  {
+    "id": "ball",
+    "tier": "core",
+    "gloss": "ball",
+    "forms": {
+      "en": "ball",
+      "sv": "bol",
+      "da": "Kugle",
+      "nl": "kogel",
+      "de": "Kugel",
+      "af": "bal",
+      "nb": "kule",
+      "is": "kúla"
+    }
+  },
+  {
+    "id": "laughter",
+    "tier": "core",
+    "gloss": "laughter",
+    "forms": {
+      "en": "laughter",
+      "sv": "skratt",
+      "da": "Latter",
+      "nl": "lach",
+      "de": "Lachen",
+      "af": "gelag",
+      "nb": "latter",
+      "is": "hlátur"
+    }
+  },
+  {
+    "id": "opinion",
+    "tier": "core",
+    "gloss": "opinion",
+    "forms": {
+      "en": "opinion",
+      "sv": "mening",
+      "da": "Mening",
+      "nl": "meening",
+      "de": "Meinung",
+      "af": "mening",
+      "nb": "mening",
+      "is": "skoðun"
+    }
+  },
+  {
+    "id": "wish",
+    "tier": "core",
+    "gloss": "wish",
+    "forms": {
+      "en": "wish",
+      "sv": "önskan",
+      "da": "Ønske",
+      "nl": "wensch",
+      "de": "Wunsch",
+      "af": "wens",
+      "nb": "ønske",
+      "is": "ósk"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "nl": [
+        "sh-sch"
+      ],
+      "de": [
+        "sh-sch"
+      ],
+      "nb": [
+        "sh-sk"
+      ],
+      "is": [
+        "sh-sk"
+      ]
+    }
+  },
+  {
+    "id": "pleasure",
+    "tier": "core",
+    "gloss": "pleasure",
+    "forms": {
+      "en": "pleasure",
+      "sv": "nöje",
+      "da": "Fornøjelse",
+      "nl": "vermaak",
+      "de": "Vergnügen",
+      "af": "genot",
+      "nb": "fornøyelse",
+      "is": "ánægja"
+    },
+    "rules": {
+      "sv": [
+        "ea-o-umlaut"
+      ]
+    }
+  },
+  {
+    "id": "payment",
+    "tier": "core",
+    "gloss": "payment",
+    "forms": {
+      "en": "payment",
+      "sv": "betalning",
+      "da": "Betaling",
+      "nl": "betaling",
+      "de": "Bezahlung",
+      "af": "betaling",
+      "nb": "betaling",
+      "is": "greiðsla"
+    }
+  },
+  {
+    "id": "mood",
+    "tier": "core",
+    "gloss": "mood",
+    "forms": {
+      "en": "mood",
+      "sv": "lynne",
+      "da": "Stemning",
+      "nl": "stemming",
+      "de": "Stimmung",
+      "af": "gemoed",
+      "nb": "humør",
+      "is": "skap"
+    }
+  },
+  {
+    "id": "effect",
+    "tier": "core",
+    "gloss": "effect",
+    "forms": {
+      "en": "effect",
+      "sv": "verkning",
+      "da": "Virkning",
+      "nl": "uitwerking",
+      "de": "Wirkung",
+      "af": "uitwerking",
+      "nb": "virkning",
+      "is": "áhrif"
+    }
+  }
+]

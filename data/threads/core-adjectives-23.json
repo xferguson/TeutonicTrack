@@ -1,0 +1,130 @@
+[
+  {
+    "id": "furious",
+    "tier": "core",
+    "gloss": "furious",
+    "forms": {
+      "en": "furious",
+      "sv": "rasande",
+      "da": "rasende",
+      "nl": "woedend",
+      "de": "wütend",
+      "af": "woedend",
+      "nb": "rasende",
+      "is": "æfur"
+    }
+  },
+  {
+    "id": "hungry",
+    "tier": "core",
+    "gloss": "hungry",
+    "forms": {
+      "en": "hungry",
+      "sv": "hungrig",
+      "da": "sulten",
+      "nl": "hongerig",
+      "de": "hungrig",
+      "af": "honger",
+      "nb": "sulten",
+      "is": "svangur"
+    }
+  },
+  {
+    "id": "patient",
+    "tier": "core",
+    "gloss": "patient",
+    "forms": {
+      "en": "patient",
+      "sv": "talig",
+      "da": "tålmodig",
+      "nl": "geduldig",
+      "de": "geduldig",
+      "af": "geduldig",
+      "nb": "tålmodig",
+      "is": "þolinmóður"
+    }
+  },
+  {
+    "id": "comfortable",
+    "tier": "core",
+    "gloss": "comfortable",
+    "forms": {
+      "en": "comfortable",
+      "sv": "bekväm",
+      "da": "bekvem",
+      "nl": "behaagelijk",
+      "de": "bequem",
+      "af": "gemaklik",
+      "nb": "bekvem",
+      "is": "þægilegur"
+    }
+  },
+  {
+    "id": "narrow",
+    "tier": "core",
+    "gloss": "narrow",
+    "forms": {
+      "en": "narrow",
+      "sv": "smal",
+      "da": "smal",
+      "nl": "nauw",
+      "de": "schmal",
+      "af": "smal",
+      "nb": "smal",
+      "is": "mjór"
+    }
+  },
+  {
+    "id": "false",
+    "tier": "core",
+    "gloss": "false",
+    "forms": {
+      "en": "false",
+      "sv": "falsk",
+      "da": "falsk",
+      "nl": "valsch",
+      "de": "falsch",
+      "af": "vals",
+      "nb": "falsk",
+      "is": "falskur"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "separate",
+    "tier": "core",
+    "gloss": "separate",
+    "forms": {
+      "en": "separate",
+      "sv": "skiljd",
+      "da": "særskilt",
+      "nl": "afzonderlijk",
+      "de": "getrennt",
+      "af": "afsonderlik",
+      "nb": "separat",
+      "is": "aðskilinn"
+    }
+  },
+  {
+    "id": "urgent",
+    "tier": "core",
+    "gloss": "urgent",
+    "forms": {
+      "en": "urgent",
+      "sv": "brådskande",
+      "da": "indtrængende",
+      "nl": "dringend",
+      "de": "dringend",
+      "af": "dringend",
+      "nb": "presserende",
+      "is": "brýnn"
+    }
+  }
+]

@@ -1,0 +1,151 @@
+[
+  {
+    "id": "hold",
+    "tier": "core",
+    "gloss": "hold",
+    "forms": {
+      "en": "hold",
+      "sv": "lastrum",
+      "da": "Lastrum",
+      "nl": "scheepsruim",
+      "de": "Laderaum",
+      "af": "ruim",
+      "nb": "lasterom",
+      "is": "lestarrúm"
+    }
+  },
+  {
+    "id": "stern",
+    "tier": "core",
+    "gloss": "stern",
+    "forms": {
+      "en": "stern",
+      "sv": "akter",
+      "da": "Agterende",
+      "nl": "achtersteven",
+      "de": "Hintersteven",
+      "af": "agterstewe",
+      "nb": "akterende",
+      "is": "skutur"
+    }
+  },
+  {
+    "id": "tug",
+    "tier": "core",
+    "gloss": "tug",
+    "forms": {
+      "en": "tug",
+      "sv": "bogserbåt",
+      "da": "Bugserbåd",
+      "nl": "sleepboot",
+      "de": "Schlepper",
+      "af": "sleepboot",
+      "nb": "slepebåt",
+      "is": "dráttarbátur"
+    }
+  },
+  {
+    "id": "oar",
+    "tier": "core",
+    "gloss": "oar",
+    "forms": {
+      "en": "oar",
+      "sv": "åra",
+      "da": "Åre",
+      "nl": "roeiriem",
+      "de": "Ruder",
+      "af": "roeispaan",
+      "nb": "åre",
+      "is": "ár"
+    }
+  },
+  {
+    "id": "lifeboat",
+    "tier": "core",
+    "gloss": "lifeboat",
+    "forms": {
+      "en": "lifeboat",
+      "sv": "räddningsbåt",
+      "da": "Redningsbåd",
+      "nl": "reddingsboot",
+      "de": "Rettungsboot",
+      "af": "reddingsboot",
+      "nb": "redningsbåt",
+      "is": "björgunarbátur"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ]
+    }
+  },
+  {
+    "id": "purser",
+    "tier": "core",
+    "gloss": "purser",
+    "forms": {
+      "en": "purser",
+      "sv": "intendent",
+      "da": "Hovmester",
+      "nl": "hofmeester",
+      "de": "Zahlmeister",
+      "af": "purser",
+      "nb": "purser",
+      "is": "bryti"
+    }
+  },
+  {
+    "id": "seasickness",
+    "tier": "core",
+    "gloss": "seasickness",
+    "forms": {
+      "en": "seasickness",
+      "sv": "sjösjuka",
+      "da": "Søsyge",
+      "nl": "zeeziekte",
+      "de": "Seekrankheit",
+      "af": "seesiekte",
+      "nb": "sjøsyke",
+      "is": "sjóveiki"
+    },
+    "rules": {
+      "da": [
+        "ea-o-umlaut",
+        "k-g"
+      ],
+      "nl": [
+        "s-z"
+      ]
+    }
+  },
+  {
+    "id": "gangway",
+    "tier": "core",
+    "gloss": "gangway",
+    "forms": {
+      "en": "gangway",
+      "sv": "landgång",
+      "da": "Landgang",
+      "nl": "loopplank",
+      "de": "Laufplanke",
+      "af": "loopplank",
+      "nb": "landgang",
+      "is": "landgangur"
+    }
+  },
+  {
+    "id": "lifebelt",
+    "tier": "core",
+    "gloss": "lifebelt",
+    "forms": {
+      "en": "lifebelt",
+      "sv": "räddningsbälte",
+      "da": "Redningsbælte",
+      "nl": "reddingsgordel",
+      "de": "Rettungsgürtel",
+      "af": "reddingsgordel",
+      "nb": "redningsbelte",
+      "is": "bjargbelti"
+    }
+  }
+]

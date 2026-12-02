@@ -1,0 +1,153 @@
+[
+  {
+    "id": "discussion",
+    "tier": "core",
+    "gloss": "discussion",
+    "forms": {
+      "en": "discussion",
+      "sv": "diskussion",
+      "da": "Drøftelse",
+      "nl": "bespreking",
+      "de": "Erörterung",
+      "af": "bespreking",
+      "nb": "diskusjon",
+      "is": "umræða"
+    }
+  },
+  {
+    "id": "trade-union",
+    "tier": "core",
+    "gloss": "trade union",
+    "forms": {
+      "en": "trade union",
+      "sv": "fackförening",
+      "da": "Fagforening",
+      "nl": "vakvereeniging",
+      "de": "Gewerkschaft",
+      "af": "vakbond",
+      "nb": "fagforening",
+      "is": "verkalýðsfélag"
+    }
+  },
+  {
+    "id": "turn",
+    "tier": "core",
+    "gloss": "turn",
+    "forms": {
+      "en": "turn",
+      "sv": "vändning",
+      "da": "Vending",
+      "nl": "wending",
+      "de": "Wendung",
+      "af": "draai",
+      "nb": "sving",
+      "is": "snúningur"
+    }
+  },
+  {
+    "id": "theft",
+    "tier": "core",
+    "gloss": "theft",
+    "forms": {
+      "en": "theft",
+      "sv": "stöld",
+      "da": "Tyveri",
+      "nl": "diefstal",
+      "de": "Diebstahl",
+      "af": "diefstal",
+      "nb": "tyveri",
+      "is": "þjófnaður"
+    },
+    "rules": {
+      "da": [
+        "th-t"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-t"
+      ],
+      "is": [
+        "th-thorn"
+      ]
+    }
+  },
+  {
+    "id": "desire",
+    "tier": "core",
+    "gloss": "desire",
+    "forms": {
+      "en": "desire",
+      "sv": "önskan",
+      "da": "Ønske",
+      "nl": "wensch",
+      "de": "Wunsch",
+      "af": "begeerte",
+      "nb": "ønske",
+      "is": "ósk"
+    }
+  },
+  {
+    "id": "publicity",
+    "tier": "core",
+    "gloss": "publicity",
+    "forms": {
+      "en": "publicity",
+      "sv": "reklam",
+      "da": "Reklame",
+      "nl": "reclame",
+      "de": "Reklame",
+      "af": "reklame",
+      "nb": "reklame",
+      "is": "auglýsingar"
+    }
+  },
+  {
+    "id": "fleet",
+    "tier": "core",
+    "gloss": "fleet",
+    "forms": {
+      "en": "fleet",
+      "sv": "flotta",
+      "da": "Flåde",
+      "nl": "vloot",
+      "de": "Flotte",
+      "af": "vloot",
+      "nb": "flåte",
+      "is": "floti"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "disk",
+    "tier": "core",
+    "gloss": "disk",
+    "forms": {
+      "en": "disk",
+      "sv": "skiva",
+      "da": "Skive",
+      "nl": "schijf",
+      "de": "Scheibe",
+      "af": "skyf",
+      "nb": "skive",
+      "is": "skífa"
+    }
+  }
+]

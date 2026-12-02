@@ -1,0 +1,207 @@
+[
+  {
+    "id": "school",
+    "tier": "core",
+    "gloss": "school",
+    "forms": {
+      "en": "school",
+      "sv": "skola",
+      "da": "Skole",
+      "nl": "school",
+      "de": "Schule",
+      "af": "skool",
+      "nb": "skole",
+      "is": "skóli"
+    },
+    "rules": {
+      "sv": [
+        "ch-k",
+        "oo-o"
+      ],
+      "da": [
+        "ch-k",
+        "oo-o"
+      ],
+      "de": [
+        "oo-u"
+      ],
+      "af": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k",
+        "oo-o"
+      ],
+      "is": [
+        "ch-k",
+        "oo-o-acute"
+      ]
+    }
+  },
+  {
+    "id": "town",
+    "tier": "core",
+    "gloss": "town",
+    "forms": {
+      "en": "town",
+      "sv": "stad",
+      "da": "By",
+      "nl": "stad",
+      "de": "Stadt",
+      "af": "stad",
+      "nb": "by",
+      "is": "bær"
+    }
+  },
+  {
+    "id": "church",
+    "tier": "core",
+    "gloss": "church",
+    "forms": {
+      "en": "church",
+      "sv": "kyrka",
+      "da": "Kirke",
+      "nl": "kerk",
+      "de": "Kirche",
+      "af": "kerk",
+      "nb": "kirke",
+      "is": "kirkja"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "da": [
+        "ch-k"
+      ],
+      "nl": [
+        "ch-k"
+      ],
+      "de": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    }
+  },
+  {
+    "id": "university",
+    "tier": "core",
+    "gloss": "university",
+    "forms": {
+      "en": "university",
+      "sv": "universitet",
+      "da": "Universitet",
+      "nl": "universiteit",
+      "de": "Universität",
+      "af": "universiteit",
+      "nb": "universitet",
+      "is": "háskóli"
+    }
+  },
+  {
+    "id": "street",
+    "tier": "core",
+    "gloss": "street",
+    "forms": {
+      "en": "street",
+      "sv": "gata",
+      "da": "Gade",
+      "nl": "straat",
+      "de": "Strasse",
+      "af": "straat",
+      "nb": "gate",
+      "is": "gata"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "de": [
+        "t-ss"
+      ]
+    }
+  },
+  {
+    "id": "building",
+    "tier": "core",
+    "gloss": "building",
+    "forms": {
+      "en": "building",
+      "sv": "byggnad",
+      "da": "Bygning",
+      "nl": "gebouw",
+      "de": "Gebäude",
+      "af": "gebou",
+      "nb": "bygning",
+      "is": "bygging"
+    }
+  },
+  {
+    "id": "market",
+    "tier": "core",
+    "gloss": "market",
+    "forms": {
+      "en": "market",
+      "sv": "marknad",
+      "da": "Torv",
+      "nl": "markt",
+      "de": "Markt",
+      "af": "mark",
+      "nb": "marked",
+      "is": "markaður"
+    }
+  },
+  {
+    "id": "prison",
+    "tier": "core",
+    "gloss": "prison",
+    "forms": {
+      "en": "prison",
+      "sv": "fängelse",
+      "da": "Fængsel",
+      "nl": "gevangenis",
+      "de": "Gefängnis",
+      "af": "gevangenis",
+      "nb": "fengsel",
+      "is": "fangelsi"
+    }
+  },
+  {
+    "id": "square-noun",
+    "tier": "core",
+    "gloss": "square (noun)",
+    "forms": {
+      "en": "square (noun)",
+      "sv": "torg",
+      "da": "Plads",
+      "nl": "plein",
+      "de": "Platz",
+      "af": "plein",
+      "nb": "torg",
+      "is": "torg"
+    }
+  },
+  {
+    "id": "village",
+    "tier": "core",
+    "gloss": "village",
+    "forms": {
+      "en": "village",
+      "sv": "by",
+      "da": "Landsby",
+      "nl": "dorp",
+      "de": "Dorf",
+      "af": "dorp",
+      "nb": "landsby",
+      "is": "þorp"
+    }
+  }
+]

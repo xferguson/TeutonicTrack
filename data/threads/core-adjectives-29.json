@@ -1,0 +1,139 @@
+[
+  {
+    "id": "blunt",
+    "tier": "core",
+    "gloss": "blunt",
+    "forms": {
+      "en": "blunt",
+      "sv": "slö",
+      "da": "sløv",
+      "nl": "stomp",
+      "de": "stumpf",
+      "af": "stomp",
+      "nb": "sløv",
+      "is": "sljór"
+    }
+  },
+  {
+    "id": "kind",
+    "tier": "core",
+    "gloss": "kind",
+    "forms": {
+      "en": "kind",
+      "sv": "godhjärtad",
+      "da": "godhjertet",
+      "nl": "goedig",
+      "de": "gütig",
+      "af": "vriendelik",
+      "nb": "snill",
+      "is": "góðhjartaður"
+    }
+  },
+  {
+    "id": "rough",
+    "tier": "core",
+    "gloss": "rough",
+    "forms": {
+      "en": "rough",
+      "sv": "skrovlig",
+      "da": "ru",
+      "nl": "ruw",
+      "de": "rauh",
+      "af": "grof",
+      "nb": "ru",
+      "is": "grófur"
+    }
+  },
+  {
+    "id": "shy",
+    "tier": "core",
+    "gloss": "shy",
+    "forms": {
+      "en": "shy",
+      "sv": "skygg",
+      "da": "vige",
+      "nl": "schuw",
+      "de": "scheu",
+      "af": "skaam",
+      "nb": "sky",
+      "is": "feiminn"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "nl": [
+        "sh-sch"
+      ],
+      "de": [
+        "sh-sch"
+      ],
+      "af": [
+        "sh-sk"
+      ],
+      "nb": [
+        "sh-sk"
+      ]
+    }
+  },
+  {
+    "id": "transparent",
+    "tier": "core",
+    "gloss": "transparent",
+    "forms": {
+      "en": "transparent",
+      "sv": "genomskinlig",
+      "da": "gennemsigtig",
+      "nl": "doorzichtig",
+      "de": "durchsichtig",
+      "af": "deursigtig",
+      "nb": "gjennomsiktig",
+      "is": "gagnsær"
+    }
+  },
+  {
+    "id": "contrary",
+    "tier": "core",
+    "gloss": "contrary",
+    "forms": {
+      "en": "contrary",
+      "sv": "motsatt",
+      "da": "modsat",
+      "nl": "tegengesteld",
+      "de": "gegenteilig",
+      "af": "teenoorgestelde",
+      "nb": "motsatt",
+      "is": "gagnstæður"
+    }
+  },
+  {
+    "id": "continuous",
+    "tier": "core",
+    "gloss": "continuous",
+    "forms": {
+      "en": "continuous",
+      "sv": "oavbruten",
+      "da": "uafbrudt",
+      "nl": "onafgebroken",
+      "de": "ununterbrochen",
+      "af": "ononderbroke",
+      "nb": "ubrutt",
+      "is": "samfelldur"
+    }
+  },
+  {
+    "id": "insane",
+    "tier": "core",
+    "gloss": "insane",
+    "forms": {
+      "en": "insane",
+      "sv": "vansinnig",
+      "da": "sindssyg",
+      "nl": "krankzinnig",
+      "de": "geistesgestört",
+      "af": "kranksinnig",
+      "nb": "sinnssyk",
+      "is": "geðveikur"
+    }
+  }
+]

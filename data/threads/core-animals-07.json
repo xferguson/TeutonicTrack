@@ -1,0 +1,137 @@
+[
+  {
+    "id": "seal",
+    "tier": "core",
+    "gloss": "seal",
+    "forms": {
+      "en": "seal",
+      "sv": "säl",
+      "da": "Sæl",
+      "nl": "zeehond",
+      "de": "Seehund",
+      "af": "rob",
+      "nb": "sel",
+      "is": "selur"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    }
+  },
+  {
+    "id": "pike",
+    "tier": "core",
+    "gloss": "pike",
+    "forms": {
+      "en": "pike",
+      "sv": "gädda",
+      "da": "Gedde",
+      "nl": "snoek",
+      "de": "Hecht",
+      "af": "snoek",
+      "nb": "gjedde",
+      "is": "gedda"
+    },
+    "rules": {
+      "de": [
+        "k-ch"
+      ]
+    }
+  },
+  {
+    "id": "toad",
+    "tier": "core",
+    "gloss": "toad",
+    "forms": {
+      "en": "toad",
+      "sv": "padda",
+      "da": "Tudse",
+      "nl": "pad",
+      "de": "Kröte",
+      "af": "padda",
+      "nb": "padde",
+      "is": "padda"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "mole",
+    "tier": "core",
+    "gloss": "mole",
+    "forms": {
+      "en": "mole",
+      "sv": "mullvad",
+      "da": "Muldvarp",
+      "nl": "mol",
+      "de": "Maulwurf",
+      "af": "mol",
+      "nb": "muldvarp",
+      "is": "moldvarpa"
+    }
+  },
+  {
+    "id": "ox",
+    "tier": "core",
+    "gloss": "ox",
+    "forms": {
+      "en": "ox",
+      "sv": "oxe",
+      "da": "Okse",
+      "nl": "os",
+      "de": "Ochs",
+      "af": "os",
+      "nb": "okse",
+      "is": "uxi"
+    }
+  },
+  {
+    "id": "scale",
+    "tier": "core",
+    "gloss": "scale",
+    "forms": {
+      "en": "scale",
+      "sv": "fjäll",
+      "da": "Skæl",
+      "nl": "schub",
+      "de": "Schuppe",
+      "af": "skub",
+      "nb": "skjell",
+      "is": "hreistur"
+    }
+  },
+  {
+    "id": "cod",
+    "tier": "core",
+    "gloss": "cod",
+    "forms": {
+      "en": "cod",
+      "sv": "torsk",
+      "da": "Torsk",
+      "nl": "kabeljauw",
+      "de": "Kabeljau",
+      "af": "kabeljou",
+      "nb": "torsk",
+      "is": "þorskur"
+    }
+  },
+  {
+    "id": "ant",
+    "tier": "core",
+    "gloss": "ant",
+    "forms": {
+      "en": "ant",
+      "sv": "myra",
+      "da": "Myre",
+      "nl": "mier",
+      "de": "Ameise",
+      "af": "mier",
+      "nb": "maur",
+      "is": "maur"
+    }
+  }
+]

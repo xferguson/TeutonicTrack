@@ -1,0 +1,179 @@
+[
+  {
+    "id": "seat",
+    "tier": "core",
+    "gloss": "seat",
+    "forms": {
+      "en": "seat",
+      "sv": "plats",
+      "da": "Plads",
+      "nl": "plaats",
+      "de": "Platz",
+      "af": "sitplek",
+      "nb": "sete",
+      "is": "sæti"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "de": [
+        "t-tz"
+      ]
+    }
+  },
+  {
+    "id": "train",
+    "tier": "core",
+    "gloss": "train",
+    "forms": {
+      "en": "train",
+      "sv": "tåg",
+      "da": "Tog",
+      "nl": "trein",
+      "de": "Zug",
+      "af": "trein",
+      "nb": "tog",
+      "is": "lest"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "da": [
+        "ay-ag"
+      ],
+      "de": [
+        "ay-ag"
+      ],
+      "nb": [
+        "ay-ag"
+      ]
+    }
+  },
+  {
+    "id": "station",
+    "tier": "core",
+    "gloss": "station",
+    "forms": {
+      "en": "station",
+      "sv": "station",
+      "da": "Station",
+      "nl": "station",
+      "de": "Bahnhof",
+      "af": "stasie",
+      "nb": "stasjon",
+      "is": "stöð"
+    }
+  },
+  {
+    "id": "connection",
+    "tier": "core",
+    "gloss": "connection",
+    "forms": {
+      "en": "connection",
+      "sv": "förbindelse",
+      "da": "Forbindelse",
+      "nl": "aansluiting",
+      "de": "Verbindung",
+      "af": "aansluiting",
+      "nb": "forbindelse",
+      "is": "tenging"
+    }
+  },
+  {
+    "id": "frontier",
+    "tier": "core",
+    "gloss": "frontier",
+    "forms": {
+      "en": "frontier",
+      "sv": "gräns",
+      "da": "Grænse",
+      "nl": "grens",
+      "de": "Grenze",
+      "af": "grens",
+      "nb": "grense",
+      "is": "landamæri"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    }
+  },
+  {
+    "id": "passport",
+    "tier": "core",
+    "gloss": "passport",
+    "forms": {
+      "en": "passport",
+      "sv": "pass",
+      "da": "Pas",
+      "nl": "paspoort",
+      "de": "Pass",
+      "af": "paspoort",
+      "nb": "pass",
+      "is": "vegabréf"
+    }
+  },
+  {
+    "id": "stop",
+    "tier": "core",
+    "gloss": "stop",
+    "forms": {
+      "en": "stop",
+      "sv": "halt",
+      "da": "Holdeplads",
+      "nl": "halte",
+      "de": "Haltestelle",
+      "af": "halte",
+      "nb": "holdeplass",
+      "is": "stoppistöð"
+    }
+  },
+  {
+    "id": "coach",
+    "tier": "core",
+    "gloss": "coach",
+    "forms": {
+      "en": "coach",
+      "sv": "vagn",
+      "da": "Waggon",
+      "nl": "wagon",
+      "de": "Wagen",
+      "af": "wa",
+      "nb": "vogn",
+      "is": "vagn"
+    }
+  },
+  {
+    "id": "arrival",
+    "tier": "core",
+    "gloss": "arrival",
+    "forms": {
+      "en": "arrival",
+      "sv": "ankomst",
+      "da": "Ankomst",
+      "nl": "aankomst",
+      "de": "Ankunft",
+      "af": "aankoms",
+      "nb": "ankomst",
+      "is": "koma"
+    }
+  },
+  {
+    "id": "entrance",
+    "tier": "core",
+    "gloss": "entrance",
+    "forms": {
+      "en": "entrance",
+      "sv": "ingång",
+      "da": "Indgang",
+      "nl": "ingang",
+      "de": "Eingang",
+      "af": "ingang",
+      "nb": "inngang",
+      "is": "inngangur"
+    }
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "horn-2",
+    "tier": "core",
+    "gloss": "horn (2)",
+    "forms": {
+      "en": "horn (2)",
+      "sv": "signalhorn",
+      "da": "Signalhorn",
+      "nl": "claxon",
+      "de": "Hupe",
+      "af": "toeter",
+      "nb": "horn",
+      "is": "flauta"
+    }
+  },
+  {
+    "id": "distributor",
+    "tier": "core",
+    "gloss": "distributor",
+    "forms": {
+      "en": "distributor",
+      "sv": "fördelare",
+      "da": "Fordeler",
+      "nl": "verdeeler",
+      "de": "Verteiler",
+      "af": "verdeler",
+      "nb": "fordeler",
+      "is": "kveikjulok"
+    }
+  },
+  {
+    "id": "plug",
+    "tier": "core",
+    "gloss": "plug",
+    "forms": {
+      "en": "plug",
+      "sv": "tändstift",
+      "da": "Tændrør",
+      "nl": "bougie",
+      "de": "Kerze",
+      "af": "vonkprop",
+      "nb": "tennplugg",
+      "is": "kerti"
+    }
+  },
+  {
+    "id": "grade-crossing",
+    "tier": "core",
+    "gloss": "grade crossing",
+    "forms": {
+      "en": "grade crossing",
+      "sv": "järnvägsövergång",
+      "da": "Togoverskæring",
+      "nl": "overweg",
+      "de": "Bahnübergang",
+      "af": "spooroorgang",
+      "nb": "planovergang",
+      "is": "járnbrautarvegamót"
+    }
+  },
+  {
+    "id": "pedal",
+    "tier": "core",
+    "gloss": "pedal",
+    "forms": {
+      "en": "pedal",
+      "sv": "pedal",
+      "da": "Pedal",
+      "nl": "pedaal",
+      "de": "Pedal",
+      "af": "pedaal",
+      "nb": "pedal",
+      "is": "pedali"
+    }
+  },
+  {
+    "id": "steering-wheel",
+    "tier": "core",
+    "gloss": "steering wheel",
+    "forms": {
+      "en": "steering wheel",
+      "sv": "ratt",
+      "da": "Rat",
+      "nl": "stuurrad",
+      "de": "Steuerrad",
+      "af": "stuurwiel",
+      "nb": "ratt",
+      "is": "stýri"
+    }
+  },
+  {
+    "id": "radiator",
+    "tier": "core",
+    "gloss": "radiator",
+    "forms": {
+      "en": "radiator",
+      "sv": "kylare",
+      "da": "Køler",
+      "nl": "koeler",
+      "de": "Kühler",
+      "af": "verkoeler",
+      "nb": "radiator",
+      "is": "vatnskassi"
+    }
+  },
+  {
+    "id": "bonnet",
+    "tier": "core",
+    "gloss": "bonnet",
+    "forms": {
+      "en": "bonnet",
+      "sv": "motorhuv",
+      "da": "Motorhjælm",
+      "nl": "motorkap",
+      "de": "Haube",
+      "af": "enjinkap",
+      "nb": "panser",
+      "is": "vélarhlíf"
+    }
+  }
+]

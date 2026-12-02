@@ -1,0 +1,159 @@
+[
+  {
+    "id": "office",
+    "tier": "core",
+    "gloss": "office",
+    "forms": {
+      "en": "office",
+      "sv": "kontor",
+      "da": "Kontor",
+      "nl": "Kantoor",
+      "de": "Büro",
+      "af": "kantoor",
+      "nb": "kontor",
+      "is": "skrifstofa"
+    }
+  },
+  {
+    "id": "hotel",
+    "tier": "core",
+    "gloss": "hotel",
+    "forms": {
+      "en": "hotel",
+      "sv": "hotel",
+      "da": "Hotel",
+      "nl": "hotel",
+      "de": "Hotel",
+      "af": "hotel",
+      "nb": "hotell",
+      "is": "hótel"
+    }
+  },
+  {
+    "id": "bath-2",
+    "tier": "core",
+    "gloss": "bath (2)",
+    "forms": {
+      "en": "bath (2)",
+      "sv": "bad",
+      "da": "Bad",
+      "nl": "bad",
+      "de": "Bad",
+      "af": "bad",
+      "nb": "bad",
+      "is": "bað"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    }
+  },
+  {
+    "id": "bill",
+    "tier": "core",
+    "gloss": "bill",
+    "forms": {
+      "en": "bill",
+      "sv": "räkning",
+      "da": "Regning",
+      "nl": "rekening",
+      "de": "Rechnung",
+      "af": "rekening",
+      "nb": "regning",
+      "is": "reikningur"
+    }
+  },
+  {
+    "id": "manager",
+    "tier": "core",
+    "gloss": "manager",
+    "forms": {
+      "en": "manager",
+      "sv": "direktör",
+      "da": "Bestyrer",
+      "nl": "directeur",
+      "de": "Direktor",
+      "af": "bestuurder",
+      "nb": "direktør",
+      "is": "forstjóri"
+    }
+  },
+  {
+    "id": "restaurant",
+    "tier": "core",
+    "gloss": "restaurant",
+    "forms": {
+      "en": "restaurant",
+      "sv": "restaurant",
+      "da": "Restaurant",
+      "nl": "restaurant",
+      "de": "Restaurant",
+      "af": "restaurant",
+      "nb": "restaurant",
+      "is": "veitingahús"
+    }
+  },
+  {
+    "id": "lift",
+    "tier": "core",
+    "gloss": "lift",
+    "forms": {
+      "en": "lift",
+      "sv": "hiss",
+      "da": "Elevator",
+      "nl": "lift",
+      "de": "Lift",
+      "af": "hysbak",
+      "nb": "heis",
+      "is": "lyfta"
+    }
+  },
+  {
+    "id": "change",
+    "tier": "core",
+    "gloss": "change",
+    "forms": {
+      "en": "change",
+      "sv": "småpengar",
+      "da": "Småpenge",
+      "nl": "kleingeld",
+      "de": "Kleingeld",
+      "af": "kleingeld",
+      "nb": "vekslepenger",
+      "is": "skiptimynt"
+    },
+    "rules": {
+      "nl": [
+        "ch-k"
+      ],
+      "de": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    }
+  }
+]

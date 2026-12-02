@@ -1,0 +1,135 @@
+[
+  {
+    "id": "to-freeze-intrans",
+    "tier": "core",
+    "gloss": "to freeze (intrans.)",
+    "forms": {
+      "en": "to freeze (intrans.)",
+      "sv": "frysa",
+      "da": "fryse",
+      "nl": "bevriezen",
+      "de": "gefrieren",
+      "af": "vries",
+      "nb": "fryse",
+      "is": "frjósa"
+    },
+    "rules": {
+      "nl": [
+        "ee-ie"
+      ],
+      "de": [
+        "ee-ie"
+      ]
+    }
+  },
+  {
+    "id": "to-sweep",
+    "tier": "core",
+    "gloss": "to sweep",
+    "forms": {
+      "en": "to sweep",
+      "sv": "sopa",
+      "da": "feje",
+      "nl": "vegen",
+      "de": "fegen",
+      "af": "vee",
+      "nb": "feie",
+      "is": "sópa"
+    }
+  },
+  {
+    "id": "to-smear",
+    "tier": "core",
+    "gloss": "to smear",
+    "forms": {
+      "en": "to smear",
+      "sv": "smörja",
+      "da": "smøre",
+      "nl": "smeren",
+      "de": "schmieren",
+      "af": "smeer",
+      "nb": "smøre",
+      "is": "maka"
+    }
+  },
+  {
+    "id": "to-obey",
+    "tier": "core",
+    "gloss": "to obey",
+    "forms": {
+      "en": "to obey",
+      "sv": "lyda",
+      "da": "adlyde",
+      "nl": "gehoorzamen",
+      "de": "gehorchen",
+      "af": "gehoorsaam",
+      "nb": "adlyde",
+      "is": "hlýða"
+    }
+  },
+  {
+    "id": "to-ruin",
+    "tier": "core",
+    "gloss": "to ruin",
+    "forms": {
+      "en": "to ruin",
+      "sv": "ruinera",
+      "da": "ruinere",
+      "nl": "ruineeren",
+      "de": "ruinieren",
+      "af": "ruïneer",
+      "nb": "ruinere",
+      "is": "rústa"
+    }
+  },
+  {
+    "id": "to-mourn",
+    "tier": "core",
+    "gloss": "to mourn",
+    "forms": {
+      "en": "to mourn",
+      "sv": "beklaga",
+      "da": "beklage",
+      "nl": "betreuren",
+      "de": "beklagen",
+      "af": "beween",
+      "nb": "sørge",
+      "is": "syrgja"
+    }
+  },
+  {
+    "id": "to-add-up",
+    "tier": "core",
+    "gloss": "to add up",
+    "forms": {
+      "en": "to add up",
+      "sv": "addera",
+      "da": "addere",
+      "nl": "optellen",
+      "de": "addieren zusammenzählen",
+      "af": "optel",
+      "nb": "addere",
+      "is": "leggja saman"
+    }
+  },
+  {
+    "id": "to-reject",
+    "tier": "core",
+    "gloss": "to reject",
+    "forms": {
+      "en": "to reject",
+      "sv": "förkasta",
+      "da": "afvise",
+      "nl": "verwerpen",
+      "de": "zurückweisen",
+      "af": "verwerp",
+      "nb": "avvise",
+      "is": "hafna"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    }
+  }
+]

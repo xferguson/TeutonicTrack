@@ -1,0 +1,122 @@
+[
+  {
+    "id": "to-sting",
+    "tier": "core",
+    "gloss": "to sting",
+    "forms": {
+      "en": "to sting",
+      "sv": "sticka",
+      "da": "stikke",
+      "nl": "steken",
+      "de": "stechen",
+      "af": "steek",
+      "nb": "stikke",
+      "is": "stinga"
+    }
+  },
+  {
+    "id": "to-breathe",
+    "tier": "core",
+    "gloss": "to breathe",
+    "forms": {
+      "en": "to breathe",
+      "sv": "andas",
+      "da": "ånde",
+      "nl": "ademen",
+      "de": "atmen",
+      "af": "asem",
+      "nb": "puste",
+      "is": "anda"
+    }
+  },
+  {
+    "id": "to-boil",
+    "tier": "core",
+    "gloss": "to boil",
+    "forms": {
+      "en": "to boil",
+      "sv": "koka",
+      "da": "koge",
+      "nl": "koken",
+      "de": "kochen",
+      "af": "kook",
+      "nb": "koke",
+      "is": "sjóða"
+    }
+  },
+  {
+    "id": "to-steal",
+    "tier": "core",
+    "gloss": "to steal",
+    "forms": {
+      "en": "to steal",
+      "sv": "stjäla",
+      "da": "stjæle",
+      "nl": "stelen",
+      "de": "stehlen",
+      "af": "steel",
+      "nb": "stjele",
+      "is": "stela"
+    }
+  },
+  {
+    "id": "to-undertake",
+    "tier": "core",
+    "gloss": "to undertake",
+    "forms": {
+      "en": "to undertake",
+      "sv": "företaga",
+      "da": "foretage",
+      "nl": "ondernemen",
+      "de": "unternehmen",
+      "af": "onderneem",
+      "nb": "foreta",
+      "is": "taka að sér"
+    }
+  },
+  {
+    "id": "to-guess",
+    "tier": "core",
+    "gloss": "to guess",
+    "forms": {
+      "en": "to guess",
+      "sv": "gissa",
+      "da": "gætte",
+      "nl": "gissen",
+      "de": "erraten",
+      "af": "raai",
+      "nb": "gjette",
+      "is": "giska"
+    }
+  },
+  {
+    "id": "to-defeat",
+    "tier": "core",
+    "gloss": "to defeat",
+    "forms": {
+      "en": "to defeat",
+      "sv": "besegra",
+      "da": "besejre",
+      "nl": "verslaan",
+      "de": "besiegen",
+      "af": "verslaan",
+      "nb": "beseire",
+      "is": "sigra"
+    }
+  },
+  {
+    "id": "to-copy",
+    "tier": "core",
+    "gloss": "to copy",
+    "forms": {
+      "en": "to copy",
+      "sv": "kopiera",
+      "da": "kopiere",
+      "nl": "copieeren",
+      "de": "kopieren",
+      "af": "kopieer",
+      "nb": "kopiere",
+      "is": "afrita"
+    }
+  }
+]

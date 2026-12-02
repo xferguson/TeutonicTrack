@@ -1,0 +1,152 @@
+[
+  {
+    "id": "vain",
+    "tier": "core",
+    "gloss": "vain",
+    "forms": {
+      "en": "vain",
+      "sv": "fåfäng",
+      "da": "forfængelig",
+      "nl": "verwaand",
+      "de": "eitel",
+      "af": "ydel",
+      "nb": "forfengelig",
+      "is": "hégómlegur"
+    },
+    "rules": {
+      "is": [
+        "ay-ag"
+      ]
+    }
+  },
+  {
+    "id": "generous",
+    "tier": "core",
+    "gloss": "generous",
+    "forms": {
+      "en": "generous",
+      "sv": "frikostig",
+      "da": "gavmild",
+      "nl": "vrijgevig",
+      "de": "freigebig",
+      "af": "vrygewig",
+      "nb": "sjenerøs",
+      "is": "gjafmildur"
+    }
+  },
+  {
+    "id": "rusty",
+    "tier": "core",
+    "gloss": "rusty",
+    "forms": {
+      "en": "rusty",
+      "sv": "rostig",
+      "da": "rusten",
+      "nl": "roestig",
+      "de": "rostig",
+      "af": "verroes",
+      "nb": "rusten",
+      "is": "ryðgaður"
+    }
+  },
+  {
+    "id": "ambiguous",
+    "tier": "core",
+    "gloss": "ambiguous",
+    "forms": {
+      "en": "ambiguous",
+      "sv": "tvetydig",
+      "da": "tvetydig",
+      "nl": "dubbelzinnig",
+      "de": "zweideutig",
+      "af": "dubbelsinnig",
+      "nb": "tvetydig",
+      "is": "tvíræður"
+    }
+  },
+  {
+    "id": "lukewarm",
+    "tier": "core",
+    "gloss": "lukewarm",
+    "forms": {
+      "en": "lukewarm",
+      "sv": "ljum",
+      "da": "lunken",
+      "nl": "lauw",
+      "de": "lauwarm",
+      "af": "louwarm",
+      "nb": "lunken",
+      "is": "volgur"
+    }
+  },
+  {
+    "id": "avaricious",
+    "tier": "core",
+    "gloss": "avaricious",
+    "forms": {
+      "en": "avaricious",
+      "sv": "girig",
+      "da": "gerrig",
+      "nl": "gierig",
+      "de": "geizig",
+      "af": "gierig",
+      "nb": "gjerrig",
+      "is": "nískur"
+    }
+  },
+  {
+    "id": "deaf-and-dumb",
+    "tier": "core",
+    "gloss": "deaf and dumb",
+    "forms": {
+      "en": "deaf and dumb",
+      "sv": "dövstum",
+      "da": "døvstum",
+      "nl": "doofstom",
+      "de": "taubstumm",
+      "af": "doofstom",
+      "nb": "døvstum",
+      "is": "daufdumbur"
+    },
+    "rules": {
+      "sv": [
+        "ea-o-umlaut"
+      ],
+      "da": [
+        "ea-o-umlaut"
+      ],
+      "nl": [
+        "ea-oo"
+      ],
+      "de": [
+        "d-t",
+        "v-b",
+        "ea-au"
+      ],
+      "af": [
+        "ea-oo"
+      ],
+      "nb": [
+        "ea-o-umlaut"
+      ],
+      "is": [
+        "ea-au"
+      ]
+    }
+  },
+  {
+    "id": "talkative",
+    "tier": "core",
+    "gloss": "talkative",
+    "forms": {
+      "en": "talkative",
+      "sv": "pratsam",
+      "da": "snaksom",
+      "nl": "spraakzaam",
+      "de": "gesprächig",
+      "af": "spraaksaam",
+      "nb": "pratsom",
+      "is": "málglaður"
+    }
+  }
+]

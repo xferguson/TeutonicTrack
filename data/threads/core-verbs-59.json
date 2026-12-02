@@ -1,0 +1,142 @@
+[
+  {
+    "id": "to-foresee",
+    "tier": "core",
+    "gloss": "to foresee",
+    "forms": {
+      "en": "to foresee",
+      "sv": "förutse",
+      "da": "forudse",
+      "nl": "voorzien",
+      "de": "voraussehen",
+      "af": "voorsien",
+      "nb": "forutse",
+      "is": "sjá fyrir"
+    }
+  },
+  {
+    "id": "to-disappoint",
+    "tier": "core",
+    "gloss": "to disappoint",
+    "forms": {
+      "en": "to disappoint",
+      "sv": "svika",
+      "da": "skuffe",
+      "nl": "teleustellen",
+      "de": "enttäuschen",
+      "af": "teleurstel",
+      "nb": "skuffe",
+      "is": "valda vonbrigðum"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "to-exclude",
+    "tier": "core",
+    "gloss": "to exclude",
+    "forms": {
+      "en": "to exclude",
+      "sv": "utestänga",
+      "da": "udelukke",
+      "nl": "uitsluiten",
+      "de": "ausschließen",
+      "af": "uitsluit",
+      "nb": "utelukke",
+      "is": "útiloka"
+    }
+  },
+  {
+    "id": "to-postpone",
+    "tier": "core",
+    "gloss": "to postpone",
+    "forms": {
+      "en": "to postpone",
+      "sv": "uppskjuta",
+      "da": "udsætte",
+      "nl": "uitstellen",
+      "de": "verschieben",
+      "af": "uitstel",
+      "nb": "utsette",
+      "is": "fresta"
+    },
+    "rules": {
+      "da": [
+        "o-e"
+      ]
+    }
+  },
+  {
+    "id": "to-drown",
+    "tier": "core",
+    "gloss": "to drown",
+    "forms": {
+      "en": "to drown",
+      "sv": "drunkna",
+      "da": "drukne",
+      "nl": "verdrinken",
+      "de": "ertrinken",
+      "af": "verdrink",
+      "nb": "drukne",
+      "is": "drukkna"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "to-split",
+    "tier": "core",
+    "gloss": "to split",
+    "forms": {
+      "en": "to split",
+      "sv": "klyva",
+      "da": "spalte",
+      "nl": "splijten",
+      "de": "spalten",
+      "af": "kloof",
+      "nb": "splitte",
+      "is": "kljúfa"
+    }
+  },
+  {
+    "id": "to-alight-from",
+    "tier": "core",
+    "gloss": "to alight from",
+    "forms": {
+      "en": "to alight from",
+      "sv": "stiga ur",
+      "da": "stige ud",
+      "nl": "uitstijgen",
+      "de": "aussteigen",
+      "af": "uitklim",
+      "nb": "gå av",
+      "is": "stíga út"
+    }
+  },
+  {
+    "id": "to-roast",
+    "tier": "core",
+    "gloss": "to roast",
+    "forms": {
+      "en": "to roast",
+      "sv": "steka",
+      "da": "stege",
+      "nl": "braden",
+      "de": "braten",
+      "af": "braai",
+      "nb": "steke",
+      "is": "steikja"
+    },
+    "rules": {
+      "da": [
+        "o-e"
+      ]
+    }
+  }
+]

@@ -1,0 +1,165 @@
+[
+  {
+    "id": "of-course",
+    "tier": "function",
+    "gloss": "of course",
+    "forms": {
+      "en": "of course",
+      "sv": "naturligtvis",
+      "da": "naturligvis",
+      "nl": "natuurlijk",
+      "de": "natürlich",
+      "af": "natuurlik",
+      "nb": "selvfølgelig",
+      "is": "auðvitað"
+    },
+    "rules": {
+      "sv": [
+        "ou-u"
+      ],
+      "da": [
+        "ou-u"
+      ]
+    }
+  },
+  {
+    "id": "about",
+    "tier": "function",
+    "gloss": "about",
+    "forms": {
+      "en": "about",
+      "sv": "omkring",
+      "da": "omtrent",
+      "nl": "ongeveer",
+      "de": "ungefähr",
+      "af": "ongeveer",
+      "nb": "omtrent",
+      "is": "um það bil"
+    }
+  },
+  {
+    "id": "so-much-the-better",
+    "tier": "function",
+    "gloss": "so much the better",
+    "forms": {
+      "en": "so much the better",
+      "sv": "så mycket bättre",
+      "da": "så meget des bedre",
+      "nl": "des te beter",
+      "de": "um so besser",
+      "af": "soveel te beter",
+      "nb": "så mye bedre",
+      "is": "þeim mun betra"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ]
+    }
+  },
+  {
+    "id": "directly",
+    "tier": "function",
+    "gloss": "directly",
+    "forms": {
+      "en": "directly",
+      "sv": "direkt",
+      "da": "direkte",
+      "nl": "direct",
+      "de": "direkt",
+      "af": "direk",
+      "nb": "direkte",
+      "is": "beint"
+    }
+  },
+  {
+    "id": "exactly",
+    "tier": "function",
+    "gloss": "exactly",
+    "forms": {
+      "en": "exactly",
+      "sv": "precis",
+      "da": "akkurat",
+      "nl": "precies",
+      "de": "genau",
+      "af": "presies",
+      "nb": "nøyaktig",
+      "is": "nákvæmlega"
+    }
+  },
+  {
+    "id": "easily",
+    "tier": "function",
+    "gloss": "easily",
+    "forms": {
+      "en": "easily",
+      "sv": "lätt",
+      "da": "let",
+      "nl": "licht",
+      "de": "leicht",
+      "af": "maklik",
+      "nb": "lett",
+      "is": "auðveldlega"
+    },
+    "rules": {
+      "is": [
+        "ea-au"
+      ]
+    }
+  },
+  {
+    "id": "probably",
+    "tier": "function",
+    "gloss": "probably",
+    "forms": {
+      "en": "probably",
+      "sv": "sannolikt",
+      "da": "sandsynligvis",
+      "nl": "waarschijnlijk",
+      "de": "wahrscheinlich",
+      "af": "waarskynlik",
+      "nb": "sannsynligvis",
+      "is": "líklega"
+    }
+  },
+  {
+    "id": "so-to-speak",
+    "tier": "function",
+    "gloss": "so to speak",
+    "forms": {
+      "en": "so to speak",
+      "sv": "så at såga",
+      "da": "så at sige",
+      "nl": "om zoo te zeggen",
+      "de": "so zu sagen",
+      "af": "so te sê",
+      "nb": "så å si",
+      "is": "svo að segja"
+    },
+    "rules": {
+      "da": [
+        "k-g"
+      ]
+    }
+  },
+  {
+    "id": "not-at-all",
+    "tier": "function",
+    "gloss": "not at all",
+    "forms": {
+      "en": "not at all",
+      "sv": "inte alls",
+      "da": "slet ikke",
+      "nl": "in't geheel niet",
+      "de": "durchaus nicht",
+      "af": "glad nie",
+      "nb": "slett ikke",
+      "is": "alls ekki"
+    },
+    "rules": {
+      "de": [
+        "t-ss"
+      ]
+    }
+  }
+]

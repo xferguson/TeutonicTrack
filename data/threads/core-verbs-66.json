@@ -1,0 +1,122 @@
+[
+  {
+    "id": "to-confuse",
+    "tier": "core",
+    "gloss": "to confuse",
+    "forms": {
+      "en": "to confuse",
+      "sv": "förvirra",
+      "da": "forvirre",
+      "nl": "verwarren",
+      "de": "verwirren",
+      "af": "verwar",
+      "nb": "forvirre",
+      "is": "rugla"
+    }
+  },
+  {
+    "id": "to-exaggerate",
+    "tier": "core",
+    "gloss": "to exaggerate",
+    "forms": {
+      "en": "to exaggerate",
+      "sv": "överdriva",
+      "da": "overdrive",
+      "nl": "overdrijven",
+      "de": "übertreiben",
+      "af": "oordryf",
+      "nb": "overdrive",
+      "is": "ýkja"
+    }
+  },
+  {
+    "id": "to-stimulate",
+    "tier": "core",
+    "gloss": "to stimulate",
+    "forms": {
+      "en": "to stimulate",
+      "sv": "stimulera",
+      "da": "stimulere",
+      "nl": "aansporen",
+      "de": "anregen",
+      "af": "stimuleer",
+      "nb": "stimulere",
+      "is": "örva"
+    }
+  },
+  {
+    "id": "to-revenge-oneself",
+    "tier": "core",
+    "gloss": "to revenge oneself",
+    "forms": {
+      "en": "to revenge oneself",
+      "sv": "hämnas",
+      "da": "hævne sig",
+      "nl": "zich wreken",
+      "de": "sich rächen",
+      "af": "wreek",
+      "nb": "hevne seg",
+      "is": "hefna sín"
+    }
+  },
+  {
+    "id": "to-incline",
+    "tier": "core",
+    "gloss": "to incline",
+    "forms": {
+      "en": "to incline",
+      "sv": "böja",
+      "da": "bøje",
+      "nl": "neigen",
+      "de": "neigen",
+      "af": "neig",
+      "nb": "helle",
+      "is": "hallast"
+    }
+  },
+  {
+    "id": "to-infect",
+    "tier": "core",
+    "gloss": "to infect",
+    "forms": {
+      "en": "to infect",
+      "sv": "smitta",
+      "da": "smitte",
+      "nl": "besmetten",
+      "de": "anstecken",
+      "af": "besmet",
+      "nb": "smitte",
+      "is": "smita"
+    }
+  },
+  {
+    "id": "to-poison",
+    "tier": "core",
+    "gloss": "to poison",
+    "forms": {
+      "en": "to poison",
+      "sv": "förgifta",
+      "da": "forgifte",
+      "nl": "vergiftigen",
+      "de": "vergiften",
+      "af": "vergiftig",
+      "nb": "forgifte",
+      "is": "eitra"
+    }
+  },
+  {
+    "id": "to-squeeze-out",
+    "tier": "core",
+    "gloss": "to squeeze out",
+    "forms": {
+      "en": "to squeeze out",
+      "sv": "pressa",
+      "da": "trykke ud",
+      "nl": "uitpersen",
+      "de": "auspressen",
+      "af": "uitpers",
+      "nb": "presse ut",
+      "is": "kreista"
+    }
+  }
+]

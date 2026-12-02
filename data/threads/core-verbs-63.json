@@ -1,0 +1,122 @@
+[
+  {
+    "id": "to-deny",
+    "tier": "core",
+    "gloss": "to deny",
+    "forms": {
+      "en": "to deny",
+      "sv": "förneka",
+      "da": "benægte",
+      "nl": "loochenen",
+      "de": "leugnen",
+      "af": "ontken",
+      "nb": "benekte",
+      "is": "neita"
+    }
+  },
+  {
+    "id": "to-regret",
+    "tier": "core",
+    "gloss": "to regret",
+    "forms": {
+      "en": "to regret",
+      "sv": "beklaga",
+      "da": "beklage",
+      "nl": "spijten",
+      "de": "bedauern",
+      "af": "spyt wees",
+      "nb": "angre",
+      "is": "sjá eftir"
+    }
+  },
+  {
+    "id": "to-wave",
+    "tier": "core",
+    "gloss": "to wave",
+    "forms": {
+      "en": "to wave",
+      "sv": "vinka",
+      "da": "vinke",
+      "nl": "wenken",
+      "de": "winken",
+      "af": "waai",
+      "nb": "vinke",
+      "is": "veifa"
+    }
+  },
+  {
+    "id": "to-exhibit",
+    "tier": "core",
+    "gloss": "to exhibit",
+    "forms": {
+      "en": "to exhibit",
+      "sv": "utställa",
+      "da": "udstille",
+      "nl": "tentoonstellen",
+      "de": "ausstellen",
+      "af": "uitstal",
+      "nb": "stille ut",
+      "is": "hafa til sýnis"
+    }
+  },
+  {
+    "id": "to-swear-take-oath",
+    "tier": "core",
+    "gloss": "to swear (take oath)",
+    "forms": {
+      "en": "to swear (take oath)",
+      "sv": "svärja",
+      "da": "sværge",
+      "nl": "zweren",
+      "de": "schwören",
+      "af": "sweer",
+      "nb": "sverge",
+      "is": "sverja"
+    }
+  },
+  {
+    "id": "to-offend",
+    "tier": "core",
+    "gloss": "to offend",
+    "forms": {
+      "en": "to offend",
+      "sv": "förolämpa",
+      "da": "fornærme",
+      "nl": "beleedigen",
+      "de": "beleidigen",
+      "af": "aanstoot gee",
+      "nb": "fornærme",
+      "is": "særa"
+    }
+  },
+  {
+    "id": "to-waste",
+    "tier": "core",
+    "gloss": "to waste",
+    "forms": {
+      "en": "to waste",
+      "sv": "slösa",
+      "da": "spilde",
+      "nl": "verkwisten",
+      "de": "vergeuden",
+      "af": "mors",
+      "nb": "sløse",
+      "is": "sóa"
+    }
+  },
+  {
+    "id": "to-surpass",
+    "tier": "core",
+    "gloss": "to surpass",
+    "forms": {
+      "en": "to surpass",
+      "sv": "överträffa",
+      "da": "overgå",
+      "nl": "overtreffen",
+      "de": "übertreffen",
+      "af": "oortref",
+      "nb": "overgå",
+      "is": "fara fram úr"
+    }
+  }
+]

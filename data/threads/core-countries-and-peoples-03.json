@@ -1,0 +1,148 @@
+[
+  {
+    "id": "switzerland",
+    "tier": "core",
+    "gloss": "Switzerland",
+    "forms": {
+      "en": "Switzerland",
+      "sv": "Schweiz",
+      "da": "Svejts",
+      "nl": "Zwitserland",
+      "de": "Schweiz",
+      "af": "Switserland",
+      "nb": "Sveits",
+      "is": "Sviss"
+    }
+  },
+  {
+    "id": "an-american",
+    "tier": "core",
+    "gloss": "an American",
+    "forms": {
+      "en": "an American",
+      "sv": "en amerikan",
+      "da": "en Amerikaner",
+      "nl": "een Amerikaan",
+      "de": "ein Amerikaner",
+      "af": "Amerikaner",
+      "nb": "amerikaner",
+      "is": "Bandaríkjamaður"
+    }
+  },
+  {
+    "id": "poland",
+    "tier": "core",
+    "gloss": "Poland",
+    "forms": {
+      "en": "Poland",
+      "sv": "Polen",
+      "da": "Polen",
+      "nl": "Polen",
+      "de": "Polen",
+      "af": "Pole",
+      "nb": "Polen",
+      "is": "Pólland"
+    }
+  },
+  {
+    "id": "greece",
+    "tier": "core",
+    "gloss": "Greece",
+    "forms": {
+      "en": "Greece",
+      "sv": "Grekland",
+      "da": "Grækenland",
+      "nl": "Griekenland",
+      "de": "Griechenland",
+      "af": "Griekeland",
+      "nb": "Hellas",
+      "is": "Grikkland"
+    },
+    "rules": {
+      "nl": [
+        "ee-ie"
+      ],
+      "de": [
+        "ee-ie"
+      ],
+      "af": [
+        "ee-ie"
+      ]
+    }
+  },
+  {
+    "id": "austria",
+    "tier": "core",
+    "gloss": "Austria",
+    "forms": {
+      "en": "Austria",
+      "sv": "Österrike",
+      "da": "Østrig",
+      "nl": "Oostenrijk",
+      "de": "Österreich",
+      "af": "Oostenryk",
+      "nb": "Østerrike",
+      "is": "Austurríki"
+    }
+  },
+  {
+    "id": "asia",
+    "tier": "core",
+    "gloss": "Asia",
+    "forms": {
+      "en": "Asia",
+      "sv": "Asien",
+      "da": "Asien",
+      "nl": "Azië",
+      "de": "Asien",
+      "af": "Asië",
+      "nb": "Asia",
+      "is": "Asía"
+    }
+  },
+  {
+    "id": "belgium",
+    "tier": "core",
+    "gloss": "Belgium",
+    "forms": {
+      "en": "Belgium",
+      "sv": "Belgien",
+      "da": "Belgien",
+      "nl": "België",
+      "de": "Belgien",
+      "af": "België",
+      "nb": "Belgia",
+      "is": "Belgía"
+    }
+  },
+  {
+    "id": "ireland",
+    "tier": "core",
+    "gloss": "Ireland",
+    "forms": {
+      "en": "Ireland",
+      "sv": "Irland",
+      "da": "Irland",
+      "nl": "Ierland",
+      "de": "Irland",
+      "af": "Ierland",
+      "nb": "Irland",
+      "is": "Írland"
+    }
+  },
+  {
+    "id": "holland",
+    "tier": "core",
+    "gloss": "Holland",
+    "forms": {
+      "en": "Holland",
+      "sv": "Holland",
+      "da": "Holland",
+      "nl": "Holland",
+      "de": "Holland",
+      "af": "Holland",
+      "nb": "Holland",
+      "is": "Holland"
+    }
+  }
+]

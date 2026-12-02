@@ -1,0 +1,195 @@
+[
+  {
+    "id": "good",
+    "tier": "core",
+    "gloss": "good",
+    "forms": {
+      "en": "good",
+      "sv": "god",
+      "da": "god",
+      "nl": "goed",
+      "de": "gut",
+      "af": "goed",
+      "nb": "god",
+      "is": "góður"
+    },
+    "rules": {
+      "sv": [
+        "oo-o"
+      ],
+      "da": [
+        "oo-o"
+      ],
+      "nl": [
+        "oo-oe"
+      ],
+      "de": [
+        "d-t",
+        "oo-u"
+      ],
+      "af": [
+        "oo-oe"
+      ],
+      "nb": [
+        "oo-o"
+      ],
+      "is": [
+        "d-eth",
+        "oo-o-acute"
+      ]
+    }
+  },
+  {
+    "id": "new",
+    "tier": "core",
+    "gloss": "new",
+    "forms": {
+      "en": "new",
+      "sv": "ny",
+      "da": "ny",
+      "nl": "nieuw",
+      "de": "neu",
+      "af": "nuut",
+      "nb": "ny",
+      "is": "nýr"
+    }
+  },
+  {
+    "id": "great",
+    "tier": "core",
+    "gloss": "great",
+    "forms": {
+      "en": "great",
+      "sv": "stor",
+      "da": "stor",
+      "nl": "groot",
+      "de": "gross",
+      "af": "groot",
+      "nb": "stor",
+      "is": "stór"
+    },
+    "rules": {
+      "nl": [
+        "ea-oo"
+      ],
+      "de": [
+        "t-ss",
+        "ea-o"
+      ],
+      "af": [
+        "ea-oo"
+      ]
+    }
+  },
+  {
+    "id": "right-correct",
+    "tier": "core",
+    "gloss": "right (correct)",
+    "forms": {
+      "en": "right (correct)",
+      "sv": "riktig",
+      "da": "rigtig",
+      "nl": "juist",
+      "de": "richtig",
+      "af": "korrek",
+      "nb": "riktig",
+      "is": "réttur"
+    }
+  },
+  {
+    "id": "long",
+    "tier": "core",
+    "gloss": "long",
+    "forms": {
+      "en": "long",
+      "sv": "lång",
+      "da": "lang",
+      "nl": "lang",
+      "de": "lang",
+      "af": "lank",
+      "nb": "lang",
+      "is": "langur"
+    }
+  },
+  {
+    "id": "sure",
+    "tier": "core",
+    "gloss": "sure",
+    "forms": {
+      "en": "sure",
+      "sv": "säker",
+      "da": "sikker",
+      "nl": "zeker",
+      "de": "sicher",
+      "af": "seker",
+      "nb": "sikker",
+      "is": "viss"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    }
+  },
+  {
+    "id": "right-hand",
+    "tier": "core",
+    "gloss": "right (hand)",
+    "forms": {
+      "en": "right (hand)",
+      "sv": "höger",
+      "da": "højre",
+      "nl": "rechter",
+      "de": "recht",
+      "af": "regter",
+      "nb": "høyre",
+      "is": "hægri"
+    }
+  },
+  {
+    "id": "real",
+    "tier": "core",
+    "gloss": "real",
+    "forms": {
+      "en": "real",
+      "sv": "verklig",
+      "da": "virkelig",
+      "nl": "wekelijk",
+      "de": "wirklich",
+      "af": "werklik",
+      "nb": "virkelig",
+      "is": "raunverulegur"
+    },
+    "rules": {
+      "is": [
+        "ea-au"
+      ]
+    }
+  },
+  {
+    "id": "old",
+    "tier": "core",
+    "gloss": "old",
+    "forms": {
+      "en": "old",
+      "sv": "gammal",
+      "da": "gammel",
+      "nl": "oud",
+      "de": "alt",
+      "af": "oud",
+      "nb": "gammel",
+      "is": "gamall"
+    },
+    "rules": {
+      "nl": [
+        "al-ou"
+      ],
+      "de": [
+        "d-t"
+      ],
+      "af": [
+        "al-ou"
+      ]
+    }
+  }
+]

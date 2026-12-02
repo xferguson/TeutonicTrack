@@ -1,0 +1,185 @@
+[
+  {
+    "id": "picture-2",
+    "tier": "core",
+    "gloss": "picture (2)",
+    "forms": {
+      "en": "picture (2)",
+      "sv": "bild",
+      "da": "Billede",
+      "nl": "beeld",
+      "de": "Bild",
+      "af": "beeld",
+      "nb": "bilde",
+      "is": "mynd"
+    }
+  },
+  {
+    "id": "fall",
+    "tier": "core",
+    "gloss": "fall",
+    "forms": {
+      "en": "fall",
+      "sv": "fall",
+      "da": "Fald",
+      "nl": "val",
+      "de": "Fall",
+      "af": "val",
+      "nb": "fall",
+      "is": "fall"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "number-no",
+    "tier": "core",
+    "gloss": "number (No.)",
+    "forms": {
+      "en": "number (No.)",
+      "sv": "nummer",
+      "da": "Nummer",
+      "nl": "nummer",
+      "de": "Nummer",
+      "af": "nommer",
+      "nb": "nummer",
+      "is": "númer"
+    }
+  },
+  {
+    "id": "thing",
+    "tier": "core",
+    "gloss": "thing",
+    "forms": {
+      "en": "thing",
+      "sv": "ting",
+      "da": "Ting",
+      "nl": "ding",
+      "de": "Ding",
+      "af": "ding",
+      "nb": "ting",
+      "is": "hlutur"
+    },
+    "rules": {
+      "sv": [
+        "th-t"
+      ],
+      "da": [
+        "th-t"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-t"
+      ]
+    }
+  },
+  {
+    "id": "war",
+    "tier": "core",
+    "gloss": "war",
+    "forms": {
+      "en": "war",
+      "sv": "krig",
+      "da": "Krig",
+      "nl": "oorlog",
+      "de": "Krieg",
+      "af": "oorlog",
+      "nb": "krig",
+      "is": "stríð"
+    }
+  },
+  {
+    "id": "kind-sort",
+    "tier": "core",
+    "gloss": "kind (sort)",
+    "forms": {
+      "en": "kind (sort)",
+      "sv": "art",
+      "da": "Art",
+      "nl": "soort",
+      "de": "Art",
+      "af": "soort",
+      "nb": "slag",
+      "is": "tegund"
+    }
+  },
+  {
+    "id": "party",
+    "tier": "core",
+    "gloss": "party",
+    "forms": {
+      "en": "party",
+      "sv": "parti",
+      "da": "Parti",
+      "nl": "partij",
+      "de": "Partei",
+      "af": "party",
+      "nb": "parti",
+      "is": "flokkur"
+    }
+  },
+  {
+    "id": "idea",
+    "tier": "core",
+    "gloss": "idea",
+    "forms": {
+      "en": "idea",
+      "sv": "idé",
+      "da": "Ide",
+      "nl": "idee",
+      "de": "Idee",
+      "af": "idee",
+      "nb": "idé",
+      "is": "hugmynd"
+    }
+  },
+  {
+    "id": "price",
+    "tier": "core",
+    "gloss": "price",
+    "forms": {
+      "en": "price",
+      "sv": "pris",
+      "da": "Pris",
+      "nl": "prijs",
+      "de": "Preis",
+      "af": "prys",
+      "nb": "pris",
+      "is": "verð"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nl": [
+        "i-ij"
+      ],
+      "de": [
+        "i-ei"
+      ],
+      "af": [
+        "i-y"
+      ],
+      "nb": [
+        "i-i"
+      ]
+    }
+  }
+]

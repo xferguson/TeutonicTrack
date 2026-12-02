@@ -1,0 +1,127 @@
+[
+  {
+    "id": "share",
+    "tier": "core",
+    "gloss": "share",
+    "forms": {
+      "en": "share",
+      "sv": "andel",
+      "da": "Andel",
+      "nl": "aandeel",
+      "de": "Anteil",
+      "af": "aandeel",
+      "nb": "andel",
+      "is": "hlutur"
+    }
+  },
+  {
+    "id": "trouble",
+    "tier": "core",
+    "gloss": "trouble",
+    "forms": {
+      "en": "trouble",
+      "sv": "sorg",
+      "da": "Sorg",
+      "nl": "zorg",
+      "de": "Sorge",
+      "af": "sorg",
+      "nb": "bekymring",
+      "is": "áhyggja"
+    }
+  },
+  {
+    "id": "health",
+    "tier": "core",
+    "gloss": "health",
+    "forms": {
+      "en": "health",
+      "sv": "sundhet",
+      "da": "Sundhed",
+      "nl": "gezondheid",
+      "de": "Gesundheit",
+      "af": "gesondheid",
+      "nb": "helse",
+      "is": "heilsa"
+    }
+  },
+  {
+    "id": "sleep",
+    "tier": "core",
+    "gloss": "sleep",
+    "forms": {
+      "en": "sleep",
+      "sv": "sömn",
+      "da": "Søvn",
+      "nl": "slaap",
+      "de": "Schlaf",
+      "af": "slaap",
+      "nb": "søvn",
+      "is": "svefn"
+    },
+    "rules": {
+      "de": [
+        "p-f"
+      ]
+    }
+  },
+  {
+    "id": "rule",
+    "tier": "core",
+    "gloss": "rule",
+    "forms": {
+      "en": "rule",
+      "sv": "regel",
+      "da": "Regel",
+      "nl": "regeling",
+      "de": "Regel",
+      "af": "reël",
+      "nb": "regel",
+      "is": "regla"
+    }
+  },
+  {
+    "id": "tie-bond",
+    "tier": "core",
+    "gloss": "tie (bond)",
+    "forms": {
+      "en": "tie (bond)",
+      "sv": "band",
+      "da": "Bånd",
+      "nl": "band",
+      "de": "Band",
+      "af": "band",
+      "nb": "bånd",
+      "is": "band"
+    }
+  },
+  {
+    "id": "beginning",
+    "tier": "core",
+    "gloss": "beginning",
+    "forms": {
+      "en": "beginning",
+      "sv": "begynnelse",
+      "da": "Begyndelse",
+      "nl": "begin",
+      "de": "Beginn",
+      "af": "begin",
+      "nb": "begynnelse",
+      "is": "upphaf"
+    }
+  },
+  {
+    "id": "owner",
+    "tier": "core",
+    "gloss": "owner",
+    "forms": {
+      "en": "owner",
+      "sv": "egare",
+      "da": "Ejer",
+      "nl": "eigenaar",
+      "de": "Eigentümer",
+      "af": "eienaar",
+      "nb": "eier",
+      "is": "eigandi"
+    }
+  }
+]

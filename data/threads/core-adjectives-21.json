@@ -1,0 +1,166 @@
+[
+  {
+    "id": "medical",
+    "tier": "core",
+    "gloss": "medical",
+    "forms": {
+      "en": "medical",
+      "sv": "medicinsk",
+      "da": "medicinsk",
+      "nl": "geneeskundig",
+      "de": "medizinisch",
+      "af": "mediese",
+      "nb": "medisinsk",
+      "is": "læknisfræðilegur"
+    }
+  },
+  {
+    "id": "yearly-adj",
+    "tier": "core",
+    "gloss": "yearly (adjective)",
+    "forms": {
+      "en": "yearly (adjective)",
+      "sv": "årlig",
+      "da": "årlig",
+      "nl": "jaarlijksch",
+      "de": "jährlich",
+      "af": "jaarliks",
+      "nb": "årlig",
+      "is": "árlegur"
+    },
+    "rules": {
+      "sv": [
+        "j-loss"
+      ],
+      "da": [
+        "j-loss"
+      ],
+      "nb": [
+        "j-loss"
+      ],
+      "is": [
+        "j-loss"
+      ]
+    }
+  },
+  {
+    "id": "outer",
+    "tier": "core",
+    "gloss": "outer",
+    "forms": {
+      "en": "outer",
+      "sv": "yttre",
+      "da": "ydre",
+      "nl": "buiten",
+      "de": "äusser",
+      "af": "buitenste",
+      "nb": "ytre",
+      "is": "ytri"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "nl": [
+        "ou-ui"
+      ],
+      "de": [
+        "t-ss"
+      ],
+      "af": [
+        "ou-ui"
+      ]
+    }
+  },
+  {
+    "id": "sensitive",
+    "tier": "core",
+    "gloss": "sensitive",
+    "forms": {
+      "en": "sensitive",
+      "sv": "känslig",
+      "da": "følsom",
+      "nl": "gevoelig",
+      "de": "empfindlich",
+      "af": "gevoelig",
+      "nb": "følsom",
+      "is": "viðkvæmur"
+    }
+  },
+  {
+    "id": "valid",
+    "tier": "core",
+    "gloss": "valid",
+    "forms": {
+      "en": "valid",
+      "sv": "giltig",
+      "da": "gyldig",
+      "nl": "geldig",
+      "de": "gültig",
+      "af": "geldig",
+      "nb": "gyldig",
+      "is": "gildur"
+    }
+  },
+  {
+    "id": "smooth",
+    "tier": "core",
+    "gloss": "smooth",
+    "forms": {
+      "en": "smooth",
+      "sv": "slät",
+      "da": "glat",
+      "nl": "glad",
+      "de": "glatt",
+      "af": "glad",
+      "nb": "glatt",
+      "is": "sléttur"
+    },
+    "rules": {
+      "nl": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ]
+    }
+  },
+  {
+    "id": "foreign",
+    "tier": "core",
+    "gloss": "foreign",
+    "forms": {
+      "en": "foreign",
+      "sv": "utländsk",
+      "da": "udenlandsk",
+      "nl": "buitenlandsch",
+      "de": "ausländisch",
+      "af": "buitelands",
+      "nb": "utenlandsk",
+      "is": "erlendur"
+    }
+  },
+  {
+    "id": "female",
+    "tier": "core",
+    "gloss": "female",
+    "forms": {
+      "en": "female",
+      "sv": "kvinlig",
+      "da": "kvindelig",
+      "nl": "vrouwelijk",
+      "de": "weiblich",
+      "af": "vroulik",
+      "nb": "kvinnelig",
+      "is": "kvenkyns"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  }
+]

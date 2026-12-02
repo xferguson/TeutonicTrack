@@ -1,0 +1,130 @@
+[
+  {
+    "id": "to-sail",
+    "tier": "core",
+    "gloss": "to sail",
+    "forms": {
+      "en": "to sail",
+      "sv": "segla",
+      "da": "sejle",
+      "nl": "zeilen",
+      "de": "segeln",
+      "af": "seil",
+      "nb": "seile",
+      "is": "sigla"
+    }
+  },
+  {
+    "id": "to-dive",
+    "tier": "core",
+    "gloss": "to dive",
+    "forms": {
+      "en": "to dive",
+      "sv": "dyka",
+      "da": "dykke",
+      "nl": "duiken",
+      "de": "tauchen",
+      "af": "duik",
+      "nb": "dykke",
+      "is": "kafa"
+    }
+  },
+  {
+    "id": "to-spread-out",
+    "tier": "core",
+    "gloss": "to spread out",
+    "forms": {
+      "en": "to spread out",
+      "sv": "utbreda",
+      "da": "sprede",
+      "nl": "uitbreiden",
+      "de": "ausbreiten",
+      "af": "uitsprei",
+      "nb": "spre",
+      "is": "breiða út"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ],
+      "is": [
+        "ou-u-acute"
+      ]
+    }
+  },
+  {
+    "id": "to-rejoice",
+    "tier": "core",
+    "gloss": "to rejoice",
+    "forms": {
+      "en": "to rejoice",
+      "sv": "glädja sig",
+      "da": "glæde sig",
+      "nl": "zich verheugen",
+      "de": "sich freuen",
+      "af": "bly wees",
+      "nb": "glede seg",
+      "is": "gleðjast"
+    }
+  },
+  {
+    "id": "to-climb",
+    "tier": "core",
+    "gloss": "to climb",
+    "forms": {
+      "en": "to climb",
+      "sv": "klättra",
+      "da": "klatre",
+      "nl": "klimmen",
+      "de": "klettern",
+      "af": "klim",
+      "nb": "klatre",
+      "is": "klifra"
+    }
+  },
+  {
+    "id": "to-suck",
+    "tier": "core",
+    "gloss": "to suck",
+    "forms": {
+      "en": "to suck",
+      "sv": "suga",
+      "da": "suge",
+      "nl": "zuigen",
+      "de": "saugen",
+      "af": "suig",
+      "nb": "suge",
+      "is": "sjúga"
+    }
+  },
+  {
+    "id": "to-arrive",
+    "tier": "core",
+    "gloss": "to arrive",
+    "forms": {
+      "en": "to arrive",
+      "sv": "ankomma",
+      "da": "ankomme",
+      "nl": "aankomen",
+      "de": "ankommen",
+      "af": "aankom",
+      "nb": "ankomme",
+      "is": "koma"
+    }
+  },
+  {
+    "id": "to-cure",
+    "tier": "core",
+    "gloss": "to cure",
+    "forms": {
+      "en": "to cure",
+      "sv": "bota",
+      "da": "helbrede",
+      "nl": "genezen",
+      "de": "heilen",
+      "af": "genees",
+      "nb": "helbrede",
+      "is": "lækna"
+    }
+  }
+]

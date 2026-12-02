@@ -1,0 +1,201 @@
+[
+  {
+    "id": "east",
+    "tier": "core",
+    "gloss": "east",
+    "forms": {
+      "en": "east",
+      "sv": "öster",
+      "da": "Øst",
+      "nl": "oosten",
+      "de": "Osten",
+      "af": "ooste",
+      "nb": "øst",
+      "is": "austur"
+    },
+    "rules": {
+      "sv": [
+        "ea-o-umlaut"
+      ],
+      "da": [
+        "ea-o-umlaut"
+      ],
+      "nl": [
+        "ea-oo"
+      ],
+      "de": [
+        "ea-o"
+      ],
+      "af": [
+        "ea-oo"
+      ],
+      "nb": [
+        "ea-o-umlaut"
+      ],
+      "is": [
+        "ea-au"
+      ]
+    }
+  },
+  {
+    "id": "west",
+    "tier": "core",
+    "gloss": "west",
+    "forms": {
+      "en": "west",
+      "sv": "väster",
+      "da": "Vest",
+      "nl": "westen",
+      "de": "Westen",
+      "af": "weste",
+      "nb": "vest",
+      "is": "vestur"
+    }
+  },
+  {
+    "id": "island",
+    "tier": "core",
+    "gloss": "island",
+    "forms": {
+      "en": "island",
+      "sv": "ö",
+      "da": "Ø",
+      "nl": "eiland",
+      "de": "Insel",
+      "af": "eiland",
+      "nb": "øy",
+      "is": "eyja"
+    }
+  },
+  {
+    "id": "ice",
+    "tier": "core",
+    "gloss": "ice",
+    "forms": {
+      "en": "ice",
+      "sv": "is",
+      "da": "Is",
+      "nl": "ijs",
+      "de": "Eis",
+      "af": "ys",
+      "nb": "is",
+      "is": "ís"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nl": [
+        "i-ij"
+      ],
+      "de": [
+        "i-ei"
+      ],
+      "af": [
+        "i-y"
+      ],
+      "nb": [
+        "i-i"
+      ],
+      "is": [
+        "i-i-acute"
+      ]
+    }
+  },
+  {
+    "id": "spring-water",
+    "tier": "core",
+    "gloss": "spring (water)",
+    "forms": {
+      "en": "spring (water)",
+      "sv": "källa",
+      "da": "Kilde",
+      "nl": "bron",
+      "de": "Quelle",
+      "af": "bron",
+      "nb": "kilde",
+      "is": "uppspretta"
+    }
+  },
+  {
+    "id": "nature",
+    "tier": "core",
+    "gloss": "nature",
+    "forms": {
+      "en": "nature",
+      "sv": "natur",
+      "da": "Natur",
+      "nl": "natuur",
+      "de": "Natur",
+      "af": "natuur",
+      "nb": "natur",
+      "is": "náttúra"
+    }
+  },
+  {
+    "id": "sea",
+    "tier": "core",
+    "gloss": "sea",
+    "forms": {
+      "en": "sea",
+      "sv": "hav",
+      "da": "Hav",
+      "nl": "zee",
+      "de": "See",
+      "af": "see",
+      "nb": "hav",
+      "is": "haf"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    }
+  },
+  {
+    "id": "sun",
+    "tier": "core",
+    "gloss": "sun",
+    "forms": {
+      "en": "sun",
+      "sv": "sol",
+      "da": "Sol",
+      "nl": "zon",
+      "de": "Sonne",
+      "af": "son",
+      "nb": "sol",
+      "is": "sól"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    }
+  },
+  {
+    "id": "field",
+    "tier": "core",
+    "gloss": "field",
+    "forms": {
+      "en": "field",
+      "sv": "fält",
+      "da": "mark",
+      "nl": "veld",
+      "de": "Feld",
+      "af": "veld",
+      "nb": "mark",
+      "is": "völlur"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  }
+]

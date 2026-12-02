@@ -1,0 +1,148 @@
+[
+  {
+    "id": "shallow",
+    "tier": "core",
+    "gloss": "shallow",
+    "forms": {
+      "en": "shallow",
+      "sv": "grund",
+      "da": "lav",
+      "nl": "ondiep",
+      "de": "untief",
+      "af": "vlak",
+      "nb": "grunn",
+      "is": "grunnur"
+    }
+  },
+  {
+    "id": "tight",
+    "tier": "core",
+    "gloss": "tight",
+    "forms": {
+      "en": "tight",
+      "sv": "trång",
+      "da": "tæt",
+      "nl": "nauw",
+      "de": "eng",
+      "af": "nou",
+      "nb": "trang",
+      "is": "þröngur"
+    }
+  },
+  {
+    "id": "gray",
+    "tier": "core",
+    "gloss": "gray",
+    "forms": {
+      "en": "gray",
+      "sv": "grå",
+      "da": "grå",
+      "nl": "grijs",
+      "de": "grau",
+      "af": "grys",
+      "nb": "grå",
+      "is": "grár"
+    }
+  },
+  {
+    "id": "future-adj",
+    "tier": "core",
+    "gloss": "future (adjective)",
+    "forms": {
+      "en": "future (adjective)",
+      "sv": "framtida",
+      "da": "fremtidig",
+      "nl": "toekomstig",
+      "de": "zukünftig",
+      "af": "toekomstig",
+      "nb": "fremtidig",
+      "is": "komandi"
+    }
+  },
+  {
+    "id": "soft",
+    "tier": "core",
+    "gloss": "soft",
+    "forms": {
+      "en": "soft",
+      "sv": "mjuk",
+      "da": "blød",
+      "nl": "zacht",
+      "de": "weich",
+      "af": "sag",
+      "nb": "myk",
+      "is": "mjúkur"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    }
+  },
+  {
+    "id": "sharp",
+    "tier": "core",
+    "gloss": "sharp",
+    "forms": {
+      "en": "sharp",
+      "sv": "skarp",
+      "da": "skarp",
+      "nl": "scherp",
+      "de": "scharf",
+      "af": "skerp",
+      "nb": "skarp",
+      "is": "beittur"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "nl": [
+        "sh-sch"
+      ],
+      "de": [
+        "p-f",
+        "sh-sch"
+      ],
+      "af": [
+        "sh-sk"
+      ],
+      "nb": [
+        "sh-sk"
+      ]
+    }
+  },
+  {
+    "id": "blind",
+    "tier": "core",
+    "gloss": "blind",
+    "forms": {
+      "en": "blind",
+      "sv": "blinda",
+      "da": "blind",
+      "nl": "blind",
+      "de": "blind",
+      "af": "blind",
+      "nb": "blind",
+      "is": "blindur"
+    }
+  },
+  {
+    "id": "famous",
+    "tier": "core",
+    "gloss": "famous",
+    "forms": {
+      "en": "famous",
+      "sv": "berömd",
+      "da": "berømt",
+      "nl": "beroemd",
+      "de": "berühmt",
+      "af": "beroemd",
+      "nb": "berømt",
+      "is": "frægur"
+    }
+  }
+]

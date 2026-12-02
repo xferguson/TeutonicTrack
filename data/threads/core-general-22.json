@@ -1,0 +1,122 @@
+[
+  {
+    "id": "cross",
+    "tier": "core",
+    "gloss": "cross",
+    "forms": {
+      "en": "cross",
+      "sv": "kors",
+      "da": "Kors",
+      "nl": "kruis",
+      "de": "Kreuz",
+      "af": "kruis",
+      "nb": "kors",
+      "is": "kross"
+    }
+  },
+  {
+    "id": "joy",
+    "tier": "core",
+    "gloss": "joy",
+    "forms": {
+      "en": "joy",
+      "sv": "glädje",
+      "da": "Glæde",
+      "nl": "vreugde",
+      "de": "Freude",
+      "af": "vreugde",
+      "nb": "glede",
+      "is": "gleði"
+    }
+  },
+  {
+    "id": "action",
+    "tier": "core",
+    "gloss": "action",
+    "forms": {
+      "en": "action",
+      "sv": "handling",
+      "da": "Handling",
+      "nl": "handeling",
+      "de": "Handlung",
+      "af": "aksie",
+      "nb": "handling",
+      "is": "handling"
+    }
+  },
+  {
+    "id": "encounter",
+    "tier": "core",
+    "gloss": "encounter",
+    "forms": {
+      "en": "encounter",
+      "sv": "möte",
+      "da": "Møde",
+      "nl": "ontmoeting",
+      "de": "Begegnung",
+      "af": "ontmoeting",
+      "nb": "møte",
+      "is": "fundur"
+    }
+  },
+  {
+    "id": "contents",
+    "tier": "core",
+    "gloss": "contents",
+    "forms": {
+      "en": "contents",
+      "sv": "innehåll",
+      "da": "Indhold",
+      "nl": "inhoud",
+      "de": "Inhalt",
+      "af": "inhoud",
+      "nb": "innhold",
+      "is": "innihald"
+    }
+  },
+  {
+    "id": "comparison",
+    "tier": "core",
+    "gloss": "comparison",
+    "forms": {
+      "en": "comparison",
+      "sv": "jämförelse",
+      "da": "Sammenligning",
+      "nl": "vergelijking",
+      "de": "Vergleich",
+      "af": "vergelyking",
+      "nb": "sammenligning",
+      "is": "samanburður"
+    }
+  },
+  {
+    "id": "event",
+    "tier": "core",
+    "gloss": "event",
+    "forms": {
+      "en": "event",
+      "sv": "händelse",
+      "da": "Tildragelse",
+      "nl": "gebeurtenis",
+      "de": "Ereignis",
+      "af": "gebeurtenis",
+      "nb": "hendelse",
+      "is": "atburður"
+    }
+  },
+  {
+    "id": "income",
+    "tier": "core",
+    "gloss": "income",
+    "forms": {
+      "en": "income",
+      "sv": "inkomst",
+      "da": "Indkomst",
+      "nl": "inkomen",
+      "de": "Einkommen",
+      "af": "inkomste",
+      "nb": "inntekt",
+      "is": "tekjur"
+    }
+  }
+]

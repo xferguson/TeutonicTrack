@@ -1,0 +1,140 @@
+[
+  {
+    "id": "fertile",
+    "tier": "core",
+    "gloss": "fertile",
+    "forms": {
+      "en": "fertile",
+      "sv": "fruktbar",
+      "da": "frugtbar",
+      "nl": "vruchtbaar",
+      "de": "fruchtbar",
+      "af": "vrugbaar",
+      "nb": "fruktbar",
+      "is": "frjósamur"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "continual",
+    "tier": "core",
+    "gloss": "continual",
+    "forms": {
+      "en": "continual",
+      "sv": "ständig",
+      "da": "bestandig",
+      "nl": "gestadig",
+      "de": "fortwährend",
+      "af": "voortdurend",
+      "nb": "stadig",
+      "is": "sífelldur"
+    }
+  },
+  {
+    "id": "obedient",
+    "tier": "core",
+    "gloss": "obedient",
+    "forms": {
+      "en": "obedient",
+      "sv": "lydig",
+      "da": "lydig",
+      "nl": "gehoorzaam",
+      "de": "gehorsam",
+      "af": "gehoorsaam",
+      "nb": "lydig",
+      "is": "hlýðinn"
+    }
+  },
+  {
+    "id": "edible",
+    "tier": "core",
+    "gloss": "edible",
+    "forms": {
+      "en": "edible",
+      "sv": "ätbar",
+      "da": "spiselig",
+      "nl": "eetbaar",
+      "de": "essbar",
+      "af": "eetbaar",
+      "nb": "spiselig",
+      "is": "ætur"
+    }
+  },
+  {
+    "id": "dusty",
+    "tier": "core",
+    "gloss": "dusty",
+    "forms": {
+      "en": "dusty",
+      "sv": "dammig",
+      "da": "støvet",
+      "nl": "stoffig",
+      "de": "staubig",
+      "af": "stowwerig",
+      "nb": "støvete",
+      "is": "rykugur"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "industrious",
+    "tier": "core",
+    "gloss": "industrious",
+    "forms": {
+      "en": "industrious",
+      "sv": "flitig",
+      "da": "flittig",
+      "nl": "vlijtig",
+      "de": "fleissig",
+      "af": "vlytig",
+      "nb": "flittig",
+      "is": "duglegur"
+    }
+  },
+  {
+    "id": "sleepy",
+    "tier": "core",
+    "gloss": "sleepy",
+    "forms": {
+      "en": "sleepy",
+      "sv": "sömnig",
+      "da": "søvnig",
+      "nl": "slaperig",
+      "de": "schläfrig",
+      "af": "slaperig",
+      "nb": "søvnig",
+      "is": "syfjaður"
+    },
+    "rules": {
+      "de": [
+        "p-f"
+      ]
+    }
+  },
+  {
+    "id": "sticky",
+    "tier": "core",
+    "gloss": "sticky",
+    "forms": {
+      "en": "sticky",
+      "sv": "klibbig",
+      "da": "klæbrig",
+      "nl": "kleverig",
+      "de": "klebrig",
+      "af": "klewerig",
+      "nb": "klissete",
+      "is": "klístraður"
+    }
+  }
+]

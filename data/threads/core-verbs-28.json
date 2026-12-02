@@ -1,0 +1,132 @@
+[
+  {
+    "id": "to-discover",
+    "tier": "core",
+    "gloss": "to discover",
+    "forms": {
+      "en": "to discover",
+      "sv": "upptäcka",
+      "da": "opdager",
+      "nl": "ontdekken",
+      "de": "entdecken",
+      "af": "ontdek",
+      "nb": "oppdage",
+      "is": "uppgötva"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "to-owe",
+    "tier": "core",
+    "gloss": "to owe",
+    "forms": {
+      "en": "to owe",
+      "sv": "vara skyldig",
+      "da": "skylde",
+      "nl": "schuldig zijn",
+      "de": "schulden",
+      "af": "skuld",
+      "nb": "skylde",
+      "is": "skulda"
+    },
+    "rules": {
+      "da": [
+        "o-e"
+      ]
+    }
+  },
+  {
+    "id": "to-recommend",
+    "tier": "core",
+    "gloss": "to recommend",
+    "forms": {
+      "en": "to recommend",
+      "sv": "rekommendera",
+      "da": "anbefale",
+      "nl": "aanbevelen",
+      "de": "empfehlen",
+      "af": "aanbeveel",
+      "nb": "anbefale",
+      "is": "mæla með"
+    }
+  },
+  {
+    "id": "to-hide-trans",
+    "tier": "core",
+    "gloss": "to hide (trans.)",
+    "forms": {
+      "en": "to hide (trans.)",
+      "sv": "dölja",
+      "da": "skjule",
+      "nl": "verbergen",
+      "de": "verbergen",
+      "af": "wegsteek",
+      "nb": "skjule",
+      "is": "fela"
+    }
+  },
+  {
+    "id": "to-recover",
+    "tier": "core",
+    "gloss": "to recover",
+    "forms": {
+      "en": "to recover",
+      "sv": "tillfriskna",
+      "da": "komme sig",
+      "nl": "herstellen",
+      "de": "sich erholen",
+      "af": "herstel",
+      "nb": "komme seg",
+      "is": "jafna sig"
+    }
+  },
+  {
+    "id": "to-review",
+    "tier": "core",
+    "gloss": "to review",
+    "forms": {
+      "en": "to review",
+      "sv": "recensera",
+      "da": "anmelde",
+      "nl": "bespreken",
+      "de": "besprechen",
+      "af": "resenseer",
+      "nb": "anmelde",
+      "is": "ritdæma"
+    }
+  },
+  {
+    "id": "to-print",
+    "tier": "core",
+    "gloss": "to print",
+    "forms": {
+      "en": "to print",
+      "sv": "trycka",
+      "da": "trykke",
+      "nl": "drukken",
+      "de": "drucken",
+      "af": "druk",
+      "nb": "trykke",
+      "is": "prenta"
+    }
+  },
+  {
+    "id": "to-arrange",
+    "tier": "core",
+    "gloss": "to arrange",
+    "forms": {
+      "en": "to arrange",
+      "sv": "ordna",
+      "da": "ordne",
+      "nl": "regelen",
+      "de": "regeln",
+      "af": "reël",
+      "nb": "ordne",
+      "is": "skipuleggja"
+    }
+  }
+]

@@ -1,0 +1,135 @@
+[
+  {
+    "id": "smile",
+    "tier": "core",
+    "gloss": "smile",
+    "forms": {
+      "en": "smile",
+      "sv": "smålöje",
+      "da": "Smil",
+      "nl": "glimlach",
+      "de": "Lächeln",
+      "af": "glimlag",
+      "nb": "smil",
+      "is": "bros"
+    },
+    "rules": {
+      "da": [
+        "i-i"
+      ],
+      "nb": [
+        "i-i"
+      ]
+    }
+  },
+  {
+    "id": "surprise",
+    "tier": "core",
+    "gloss": "surprise",
+    "forms": {
+      "en": "surprise",
+      "sv": "överraskning",
+      "da": "Overraskelse",
+      "nl": "verrassing",
+      "de": "Überraschung",
+      "af": "verrassing",
+      "nb": "overraskelse",
+      "is": "undrun"
+    }
+  },
+  {
+    "id": "heat",
+    "tier": "core",
+    "gloss": "heat",
+    "forms": {
+      "en": "heat",
+      "sv": "värme",
+      "da": "Varme",
+      "nl": "warmte",
+      "de": "Wärme",
+      "af": "hitte",
+      "nb": "varme",
+      "is": "varmi"
+    }
+  },
+  {
+    "id": "exception",
+    "tier": "core",
+    "gloss": "exception",
+    "forms": {
+      "en": "exception",
+      "sv": "undantag",
+      "da": "Undtagelse",
+      "nl": "uitzondering",
+      "de": "Ausnahme",
+      "af": "uitsondering",
+      "nb": "unntak",
+      "is": "undantekning"
+    }
+  },
+  {
+    "id": "punishment",
+    "tier": "core",
+    "gloss": "punishment",
+    "forms": {
+      "en": "punishment",
+      "sv": "straff",
+      "da": "Straf",
+      "nl": "straf",
+      "de": "Strafe",
+      "af": "straf",
+      "nb": "straff",
+      "is": "refsing"
+    }
+  },
+  {
+    "id": "wages",
+    "tier": "core",
+    "gloss": "wages",
+    "forms": {
+      "en": "wages",
+      "sv": "lön",
+      "da": "Løn",
+      "nl": "loon",
+      "de": "Lohn",
+      "af": "loon",
+      "nb": "lønn",
+      "is": "laun"
+    }
+  },
+  {
+    "id": "beauty",
+    "tier": "core",
+    "gloss": "beauty",
+    "forms": {
+      "en": "beauty",
+      "sv": "skönhet",
+      "da": "Skønhed",
+      "nl": "schoonheid",
+      "de": "Schönheit",
+      "af": "skoonheid",
+      "nb": "skjønnhet",
+      "is": "fegurð"
+    }
+  },
+  {
+    "id": "surface",
+    "tier": "core",
+    "gloss": "surface",
+    "forms": {
+      "en": "surface",
+      "sv": "yta",
+      "da": "Overflade",
+      "nl": "oppervlakte",
+      "de": "Oberfläche",
+      "af": "oppervlak",
+      "nb": "overflate",
+      "is": "yfirborð"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
+    }
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "small",
+    "tier": "core",
+    "gloss": "small",
+    "forms": {
+      "en": "small",
+      "sv": "liten",
+      "da": "lille",
+      "nl": "klein",
+      "de": "klein",
+      "af": "klein",
+      "nb": "liten",
+      "is": "lítill"
+    }
+  },
+  {
+    "id": "high",
+    "tier": "core",
+    "gloss": "high",
+    "forms": {
+      "en": "high",
+      "sv": "hög",
+      "da": "høj",
+      "nl": "hoog",
+      "de": "hoch",
+      "af": "hoog",
+      "nb": "høy",
+      "is": "hár"
+    }
+  },
+  {
+    "id": "clear",
+    "tier": "core",
+    "gloss": "clear",
+    "forms": {
+      "en": "clear",
+      "sv": "klar",
+      "da": "klar",
+      "nl": "klaar",
+      "de": "klar",
+      "af": "helder",
+      "nb": "klar",
+      "is": "skýr"
+    }
+  },
+  {
+    "id": "free",
+    "tier": "core",
+    "gloss": "free",
+    "forms": {
+      "en": "free",
+      "sv": "fri",
+      "da": "fri",
+      "nl": "vrij",
+      "de": "frei",
+      "af": "vry",
+      "nb": "fri",
+      "is": "frjáls"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "own",
+    "tier": "core",
+    "gloss": "own",
+    "forms": {
+      "en": "own",
+      "sv": "egen",
+      "da": "egen",
+      "nl": "eigen",
+      "de": "eigen",
+      "af": "eie",
+      "nb": "egen",
+      "is": "eigin"
+    }
+  },
+  {
+    "id": "important",
+    "tier": "core",
+    "gloss": "important",
+    "forms": {
+      "en": "important",
+      "sv": "viktig",
+      "da": "vigtig",
+      "nl": "belangrijk",
+      "de": "wichtig",
+      "af": "belangrik",
+      "nb": "viktig",
+      "is": "mikilvægur"
+    }
+  },
+  {
+    "id": "full",
+    "tier": "core",
+    "gloss": "full",
+    "forms": {
+      "en": "full",
+      "sv": "full",
+      "da": "fuld",
+      "nl": "vol",
+      "de": "voll",
+      "af": "vol",
+      "nb": "full",
+      "is": "fullur"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "straight",
+    "tier": "core",
+    "gloss": "straight",
+    "forms": {
+      "en": "straight",
+      "sv": "rak",
+      "da": "lige",
+      "nl": "recht",
+      "de": "gerade",
+      "af": "reguit",
+      "nb": "rett",
+      "is": "beinn"
+    },
+    "rules": {
+      "da": [
+        "ay-ag"
+      ],
+      "af": [
+        "ay-ag"
+      ]
+    }
+  }
+]

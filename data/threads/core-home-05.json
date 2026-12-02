@@ -1,0 +1,145 @@
+[
+  {
+    "id": "furniture",
+    "tier": "core",
+    "gloss": "furniture",
+    "forms": {
+      "en": "furniture",
+      "sv": "möbler",
+      "da": "Møbler",
+      "nl": "meubelen",
+      "de": "Möbel",
+      "af": "meubels",
+      "nb": "møbler",
+      "is": "húsgögn"
+    }
+  },
+  {
+    "id": "candle",
+    "tier": "core",
+    "gloss": "candle",
+    "forms": {
+      "en": "candle",
+      "sv": "ljus",
+      "da": "Lys",
+      "nl": "kaars",
+      "de": "Kerze",
+      "af": "kers",
+      "nb": "stearinlys",
+      "is": "kerti"
+    }
+  },
+  {
+    "id": "steam",
+    "tier": "core",
+    "gloss": "steam",
+    "forms": {
+      "en": "steam",
+      "sv": "ånga",
+      "da": "Damp",
+      "nl": "stoom",
+      "de": "Dampf",
+      "af": "stoom",
+      "nb": "damp",
+      "is": "gufa"
+    },
+    "rules": {
+      "nl": [
+        "ea-oo"
+      ],
+      "af": [
+        "ea-oo"
+      ]
+    }
+  },
+  {
+    "id": "tap",
+    "tier": "core",
+    "gloss": "tap",
+    "forms": {
+      "en": "tap",
+      "sv": "kran",
+      "da": "Hane",
+      "nl": "kraan",
+      "de": "Hahn",
+      "af": "kraan",
+      "nb": "kran",
+      "is": "krani"
+    }
+  },
+  {
+    "id": "oven",
+    "tier": "core",
+    "gloss": "oven",
+    "forms": {
+      "en": "oven",
+      "sv": "ugn",
+      "da": "Ovn",
+      "nl": "oven",
+      "de": "Ofen",
+      "af": "oond",
+      "nb": "ovn",
+      "is": "ofn"
+    }
+  },
+  {
+    "id": "lamp",
+    "tier": "core",
+    "gloss": "lamp",
+    "forms": {
+      "en": "lamp",
+      "sv": "lampa",
+      "da": "Lampe",
+      "nl": "lamp",
+      "de": "Lampe",
+      "af": "lamp",
+      "nb": "lampe",
+      "is": "lampi"
+    }
+  },
+  {
+    "id": "balcony",
+    "tier": "core",
+    "gloss": "balcony",
+    "forms": {
+      "en": "balcony",
+      "sv": "balkong",
+      "da": "Balkon",
+      "nl": "balkon",
+      "de": "Balkon",
+      "af": "balkon",
+      "nb": "balkong",
+      "is": "svalir"
+    }
+  },
+  {
+    "id": "bell",
+    "tier": "core",
+    "gloss": "bell",
+    "forms": {
+      "en": "bell",
+      "sv": "ringklocka",
+      "da": "Klokke",
+      "nl": "bel",
+      "de": "Klingel",
+      "af": "deurklokkie",
+      "nb": "dørklokke",
+      "is": "dyrabjalla"
+    }
+  },
+  {
+    "id": "cushion",
+    "tier": "core",
+    "gloss": "cushion",
+    "forms": {
+      "en": "cushion",
+      "sv": "kudde",
+      "da": "Pude",
+      "nl": "kussen",
+      "de": "Kissen",
+      "af": "kussing",
+      "nb": "pute",
+      "is": "púði"
+    }
+  }
+]

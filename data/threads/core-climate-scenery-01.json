@@ -1,0 +1,203 @@
+[
+  {
+    "id": "world",
+    "tier": "core",
+    "gloss": "world",
+    "forms": {
+      "en": "world",
+      "sv": "värld",
+      "da": "Verden",
+      "nl": "wereld",
+      "de": "Welt",
+      "af": "wêreld",
+      "nb": "verden",
+      "is": "heimur"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "water",
+    "tier": "core",
+    "gloss": "water",
+    "forms": {
+      "en": "water",
+      "sv": "vatten",
+      "da": "Vand",
+      "nl": "water",
+      "de": "Wasser",
+      "af": "water",
+      "nb": "vann",
+      "is": "vatn"
+    },
+    "rules": {
+      "de": [
+        "t-ss"
+      ]
+    }
+  },
+  {
+    "id": "country-not-town",
+    "tier": "core",
+    "gloss": "country (not town)",
+    "forms": {
+      "en": "country (not town)",
+      "sv": "land",
+      "da": "Land",
+      "nl": "platteland",
+      "de": "Land",
+      "af": "platteland",
+      "nb": "land",
+      "is": "sveit"
+    }
+  },
+  {
+    "id": "light",
+    "tier": "core",
+    "gloss": "light",
+    "forms": {
+      "en": "light",
+      "sv": "ljus",
+      "da": "Lys",
+      "nl": "licht",
+      "de": "Licht",
+      "af": "lig",
+      "nb": "lys",
+      "is": "ljós"
+    }
+  },
+  {
+    "id": "weather",
+    "tier": "core",
+    "gloss": "weather",
+    "forms": {
+      "en": "weather",
+      "sv": "väder",
+      "da": "Vejr",
+      "nl": "weer",
+      "de": "Wetter",
+      "af": "weer",
+      "nb": "vær",
+      "is": "veður"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    }
+  },
+  {
+    "id": "air",
+    "tier": "core",
+    "gloss": "air",
+    "forms": {
+      "en": "air",
+      "sv": "luft",
+      "da": "Luft",
+      "nl": "lucht",
+      "de": "Luft",
+      "af": "lug",
+      "nb": "luft",
+      "is": "loft"
+    },
+    "rules": {
+      "af": [
+        "ay-ag"
+      ]
+    }
+  },
+  {
+    "id": "south",
+    "tier": "core",
+    "gloss": "south",
+    "forms": {
+      "en": "south",
+      "sv": "söder",
+      "da": "Syd",
+      "nl": "zuiden",
+      "de": "Süden",
+      "af": "suide",
+      "nb": "sør",
+      "is": "suður"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d",
+        "s-z",
+        "ou-ui"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d",
+        "ou-ui"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    }
+  },
+  {
+    "id": "north",
+    "tier": "core",
+    "gloss": "north",
+    "forms": {
+      "en": "north",
+      "sv": "norr",
+      "da": "Nord",
+      "nl": "noorden",
+      "de": "Norden",
+      "af": "noorde",
+      "nb": "nord",
+      "is": "norður"
+    },
+    "rules": {
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    }
+  },
+  {
+    "id": "lake",
+    "tier": "core",
+    "gloss": "lake",
+    "forms": {
+      "en": "lake",
+      "sv": "sjö",
+      "da": "Sø",
+      "nl": "meer",
+      "de": "See",
+      "af": "meer",
+      "nb": "innsjø",
+      "is": "vatn"
+    }
+  }
+]

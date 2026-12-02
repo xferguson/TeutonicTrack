@@ -1,0 +1,141 @@
+[
+  {
+    "id": "badly",
+    "tier": "function",
+    "gloss": "badly",
+    "forms": {
+      "en": "badly",
+      "sv": "dåligt",
+      "da": "dårligt",
+      "nl": "slecht",
+      "de": "schlecht",
+      "af": "sleg",
+      "nb": "dårlig",
+      "is": "illa"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "loud-adv",
+    "tier": "function",
+    "gloss": "loud (adverb)",
+    "forms": {
+      "en": "loud (adverb)",
+      "sv": "högt",
+      "da": "højt",
+      "nl": "hard",
+      "de": "laut",
+      "af": "hard",
+      "nb": "høyt",
+      "is": "hátt"
+    },
+    "rules": {
+      "de": [
+        "d-t",
+        "ou-au"
+      ]
+    }
+  },
+  {
+    "id": "indeed",
+    "tier": "function",
+    "gloss": "indeed",
+    "forms": {
+      "en": "indeed",
+      "sv": "faktisk",
+      "da": "faktisk",
+      "nl": "inderdaad",
+      "de": "tatsächlich",
+      "af": "inderdaad",
+      "nb": "faktisk",
+      "is": "vissulega"
+    }
+  },
+  {
+    "id": "less-and-less",
+    "tier": "function",
+    "gloss": "less and less",
+    "forms": {
+      "en": "less and less",
+      "sv": "mindre och mindre",
+      "da": "mindre og mindre",
+      "nl": "minder em minder",
+      "de": "immer weniger",
+      "af": "al hoe minder",
+      "nb": "stadig mindre",
+      "is": "sífellt minna"
+    }
+  },
+  {
+    "id": "as-much",
+    "tier": "function",
+    "gloss": "as much",
+    "forms": {
+      "en": "as much",
+      "sv": "så mycket",
+      "da": "ligeså meget",
+      "nl": "zooveel",
+      "de": "so viel",
+      "af": "soveel",
+      "nb": "like mye",
+      "is": "jafnmikið"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    }
+  },
+  {
+    "id": "as-a-matter-of-fact",
+    "tier": "function",
+    "gloss": "as a matter of fact",
+    "forms": {
+      "en": "as a matter of fact",
+      "sv": "faktiskt",
+      "da": "i Virkeligheden",
+      "nl": "feitelijk",
+      "de": "tatsächlich",
+      "af": "eintlik",
+      "nb": "faktisk",
+      "is": "í rauninni"
+    }
+  },
+  {
+    "id": "at-least",
+    "tier": "function",
+    "gloss": "at least",
+    "forms": {
+      "en": "at least",
+      "sv": "åtminstone",
+      "da": "i det mindste",
+      "nl": "ten minste",
+      "de": "wenigstens",
+      "af": "ten minste",
+      "nb": "i det minste",
+      "is": "að minnsta kosti"
+    }
+  },
+  {
+    "id": "quickly",
+    "tier": "function",
+    "gloss": "quickly",
+    "forms": {
+      "en": "quickly",
+      "sv": "raskt",
+      "da": "hurtigt",
+      "nl": "gauw",
+      "de": "schnell",
+      "af": "vinnig",
+      "nb": "raskt",
+      "is": "fljótt"
+    }
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "to-be-in-agreement-with",
+    "tier": "core",
+    "gloss": "to be in agreement with",
+    "forms": {
+      "en": "to be in agreement with",
+      "sv": "hålla med",
+      "da": "stemme overeens med",
+      "nl": "overeenstemming met",
+      "de": "übereinstimmen mit",
+      "af": "saamstem met",
+      "nb": "være enig med",
+      "is": "vera sammála"
+    }
+  },
+  {
+    "id": "to-cook",
+    "tier": "core",
+    "gloss": "to cook",
+    "forms": {
+      "en": "to cook",
+      "sv": "koka",
+      "da": "koge",
+      "nl": "koken",
+      "de": "kochen",
+      "af": "kook",
+      "nb": "lage mat",
+      "is": "elda"
+    }
+  },
+  {
+    "id": "to-suffer",
+    "tier": "core",
+    "gloss": "to suffer",
+    "forms": {
+      "en": "to suffer",
+      "sv": "lida",
+      "da": "lide",
+      "nl": "lijden",
+      "de": "leiden",
+      "af": "ly",
+      "nb": "lide",
+      "is": "þjást"
+    }
+  },
+  {
+    "id": "to-sow",
+    "tier": "core",
+    "gloss": "to sow",
+    "forms": {
+      "en": "to sow",
+      "sv": "så",
+      "da": "så",
+      "nl": "zaaien",
+      "de": "säen",
+      "af": "saai",
+      "nb": "så",
+      "is": "sá"
+    }
+  },
+  {
+    "id": "to-attempt",
+    "tier": "core",
+    "gloss": "to attempt",
+    "forms": {
+      "en": "to attempt",
+      "sv": "försöka",
+      "da": "forsøge",
+      "nl": "beproeven",
+      "de": "versuchen",
+      "af": "probeer",
+      "nb": "forsøke",
+      "is": "reyna"
+    }
+  },
+  {
+    "id": "to-release",
+    "tier": "core",
+    "gloss": "to release",
+    "forms": {
+      "en": "to release",
+      "sv": "släppa",
+      "da": "løslade",
+      "nl": "loslaten",
+      "de": "loslassen",
+      "af": "loslaat",
+      "nb": "slippe",
+      "is": "sleppa"
+    }
+  },
+  {
+    "id": "to-prevent",
+    "tier": "core",
+    "gloss": "to prevent",
+    "forms": {
+      "en": "to prevent",
+      "sv": "hindre",
+      "da": "forhindre",
+      "nl": "verhinderen",
+      "de": "verhindern",
+      "af": "verhinder",
+      "nb": "forhindre",
+      "is": "koma í veg fyrir"
+    }
+  },
+  {
+    "id": "to-go-for-a-walk",
+    "tier": "core",
+    "gloss": "to go for a walk",
+    "forms": {
+      "en": "to go for a walk",
+      "sv": "promenera",
+      "da": "spadsere",
+      "nl": "wandelen",
+      "de": "spazieren gehen",
+      "af": "gaan stap",
+      "nb": "gå tur",
+      "is": "fara í göngutúr"
+    }
+  }
+]

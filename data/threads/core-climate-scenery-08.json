@@ -1,0 +1,192 @@
+[
+  {
+    "id": "peninsula",
+    "tier": "core",
+    "gloss": "peninsula",
+    "forms": {
+      "en": "peninsula",
+      "sv": "halvö",
+      "da": "Halvø",
+      "nl": "schiereiland",
+      "de": "Halbinsel",
+      "af": "skiereiland",
+      "nb": "halvøy",
+      "is": "skagi"
+    }
+  },
+  {
+    "id": "foam",
+    "tier": "core",
+    "gloss": "foam",
+    "forms": {
+      "en": "foam",
+      "sv": "skum",
+      "da": "Skum",
+      "nl": "schium",
+      "de": "Schaum",
+      "af": "skuim",
+      "nb": "skum",
+      "is": "froða"
+    }
+  },
+  {
+    "id": "rainbow",
+    "tier": "core",
+    "gloss": "rainbow",
+    "forms": {
+      "en": "rainbow",
+      "sv": "regnbåge",
+      "da": "Regnbue",
+      "nl": "regenboog",
+      "de": "Regenbogen",
+      "af": "reënboog",
+      "nb": "regnbue",
+      "is": "regnbogi"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "da": [
+        "ay-ag"
+      ],
+      "nl": [
+        "ay-ag"
+      ],
+      "de": [
+        "ay-ag"
+      ],
+      "nb": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
+    }
+  },
+  {
+    "id": "hail",
+    "tier": "core",
+    "gloss": "hail",
+    "forms": {
+      "en": "hail",
+      "sv": "hagel",
+      "da": "Hagl",
+      "nl": "hagel",
+      "de": "Hagel",
+      "af": "hael",
+      "nb": "hagl",
+      "is": "hagl"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "da": [
+        "ay-ag"
+      ],
+      "nl": [
+        "ay-ag"
+      ],
+      "de": [
+        "ay-ag"
+      ],
+      "nb": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
+    }
+  },
+  {
+    "id": "low-tide",
+    "tier": "core",
+    "gloss": "low tide",
+    "forms": {
+      "en": "low tide",
+      "sv": "ebb",
+      "da": "Ebbe",
+      "nl": "eb",
+      "de": "Ebbe",
+      "af": "eb",
+      "nb": "fjære",
+      "is": "fjara"
+    }
+  },
+  {
+    "id": "mud",
+    "tier": "core",
+    "gloss": "mud",
+    "forms": {
+      "en": "mud",
+      "sv": "mudder",
+      "da": "Dynd",
+      "nl": "slijk",
+      "de": "Schlamm",
+      "af": "modder",
+      "nb": "gjørme",
+      "is": "leðja"
+    },
+    "rules": {
+      "is": [
+        "d-eth"
+      ]
+    }
+  },
+  {
+    "id": "dew",
+    "tier": "core",
+    "gloss": "dew",
+    "forms": {
+      "en": "dew",
+      "sv": "dagg",
+      "da": "Dug",
+      "nl": "dauw",
+      "de": "Tau",
+      "af": "dou",
+      "nb": "dugg",
+      "is": "dögg"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "thaw",
+    "tier": "core",
+    "gloss": "thaw",
+    "forms": {
+      "en": "thaw",
+      "sv": "töväder",
+      "da": "Tøvejr",
+      "nl": "dooi",
+      "de": "Tauwetter",
+      "af": "dooi",
+      "nb": "tøvær",
+      "is": "þíða"
+    },
+    "rules": {
+      "sv": [
+        "th-t"
+      ],
+      "da": [
+        "th-t"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-t"
+      ],
+      "is": [
+        "th-thorn"
+      ]
+    }
+  }
+]

@@ -1,0 +1,214 @@
+[
+  {
+    "id": "house",
+    "tier": "core",
+    "gloss": "house",
+    "forms": {
+      "en": "house",
+      "sv": "hus",
+      "da": "Hus",
+      "nl": "huis",
+      "de": "Haus",
+      "af": "huis",
+      "nb": "hus",
+      "is": "hús"
+    },
+    "rules": {
+      "sv": [
+        "ou-u"
+      ],
+      "da": [
+        "ou-u"
+      ],
+      "nl": [
+        "ou-ui"
+      ],
+      "de": [
+        "ou-au"
+      ],
+      "af": [
+        "ou-ui"
+      ],
+      "nb": [
+        "ou-u"
+      ],
+      "is": [
+        "ou-u-acute"
+      ]
+    }
+  },
+  {
+    "id": "room",
+    "tier": "core",
+    "gloss": "room",
+    "forms": {
+      "en": "room",
+      "sv": "rum",
+      "da": "Værelse",
+      "nl": "kamer",
+      "de": "Zimmer",
+      "af": "kamer",
+      "nb": "rom",
+      "is": "herbergi"
+    },
+    "rules": {
+      "nb": [
+        "oo-o"
+      ]
+    }
+  },
+  {
+    "id": "picture",
+    "tier": "core",
+    "gloss": "picture",
+    "forms": {
+      "en": "picture",
+      "sv": "tavla",
+      "da": "Billede",
+      "nl": "schilderij",
+      "de": "Bild",
+      "af": "prent",
+      "nb": "bilde",
+      "is": "mynd"
+    }
+  },
+  {
+    "id": "bed",
+    "tier": "core",
+    "gloss": "bed",
+    "forms": {
+      "en": "bed",
+      "sv": "säng",
+      "da": "Seng",
+      "nl": "bed",
+      "de": "Bett",
+      "af": "bed",
+      "nb": "seng",
+      "is": "rúm"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "door",
+    "tier": "core",
+    "gloss": "door",
+    "forms": {
+      "en": "door",
+      "sv": "dörr",
+      "da": "Dør",
+      "nl": "deur",
+      "de": "Tür",
+      "af": "deur",
+      "nb": "dør",
+      "is": "hurð"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "table",
+    "tier": "core",
+    "gloss": "table",
+    "forms": {
+      "en": "table",
+      "sv": "bord",
+      "da": "Bord",
+      "nl": "tafel",
+      "de": "Tisch",
+      "af": "tafel",
+      "nb": "bord",
+      "is": "borð"
+    }
+  },
+  {
+    "id": "fire",
+    "tier": "core",
+    "gloss": "fire",
+    "forms": {
+      "en": "fire",
+      "sv": "eld",
+      "da": "Ild",
+      "nl": "vuur",
+      "de": "Feuer",
+      "af": "vuur",
+      "nb": "ild",
+      "is": "eldur"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "bath",
+    "tier": "core",
+    "gloss": "bath",
+    "forms": {
+      "en": "bath",
+      "sv": "bad",
+      "da": "Bad",
+      "nl": "bad",
+      "de": "Bad",
+      "af": "bad",
+      "nb": "bad",
+      "is": "bað"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    }
+  },
+  {
+    "id": "garden",
+    "tier": "core",
+    "gloss": "garden",
+    "forms": {
+      "en": "garden",
+      "sv": "trädgård",
+      "da": "Have",
+      "nl": "tuin",
+      "de": "Garten",
+      "af": "tuin",
+      "nb": "hage",
+      "is": "garður"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ],
+      "is": [
+        "d-eth"
+      ]
+    }
+  }
+]

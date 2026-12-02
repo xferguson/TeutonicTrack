@@ -1,0 +1,141 @@
+[
+  {
+    "id": "advice",
+    "tier": "core",
+    "gloss": "advice",
+    "forms": {
+      "en": "advice",
+      "sv": "råd",
+      "da": "Råd",
+      "nl": "raad",
+      "de": "Rat",
+      "af": "raad",
+      "nb": "råd",
+      "is": "ráð"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ],
+      "is": [
+        "d-eth"
+      ]
+    }
+  },
+  {
+    "id": "direction",
+    "tier": "core",
+    "gloss": "direction",
+    "forms": {
+      "en": "direction",
+      "sv": "riktning",
+      "da": "Retning",
+      "nl": "richting",
+      "de": "Richtung",
+      "af": "rigting",
+      "nb": "retning",
+      "is": "stefna"
+    }
+  },
+  {
+    "id": "force",
+    "tier": "core",
+    "gloss": "force",
+    "forms": {
+      "en": "force",
+      "sv": "kraft",
+      "da": "Kraft",
+      "nl": "kracht",
+      "de": "Kraft",
+      "af": "krag",
+      "nb": "kraft",
+      "is": "kraftur"
+    }
+  },
+  {
+    "id": "look",
+    "tier": "core",
+    "gloss": "look",
+    "forms": {
+      "en": "look",
+      "sv": "blick",
+      "da": "Blik",
+      "nl": "blik",
+      "de": "Blick",
+      "af": "blik",
+      "nb": "blikk",
+      "is": "augnaráð"
+    }
+  },
+  {
+    "id": "voice",
+    "tier": "core",
+    "gloss": "voice",
+    "forms": {
+      "en": "voice",
+      "sv": "stämma",
+      "da": "Stemme",
+      "nl": "stem",
+      "de": "Stimme",
+      "af": "stem",
+      "nb": "stemme",
+      "is": "rödd"
+    }
+  },
+  {
+    "id": "safety",
+    "tier": "core",
+    "gloss": "safety",
+    "forms": {
+      "en": "safety",
+      "sv": "säkerhet",
+      "da": "Sikkerhed",
+      "nl": "veiligheid",
+      "de": "Sicherheit",
+      "af": "veiligheid",
+      "nb": "sikkerhet",
+      "is": "öryggi"
+    }
+  },
+  {
+    "id": "step",
+    "tier": "core",
+    "gloss": "step",
+    "forms": {
+      "en": "step",
+      "sv": "steg",
+      "da": "Skridt",
+      "nl": "stap",
+      "de": "Schritt",
+      "af": "tree",
+      "nb": "skritt",
+      "is": "skref"
+    }
+  },
+  {
+    "id": "thought",
+    "tier": "core",
+    "gloss": "thought",
+    "forms": {
+      "en": "thought",
+      "sv": "tänkte",
+      "da": "Tankte",
+      "nl": "gedachte",
+      "de": "Gedanke",
+      "af": "gedagte",
+      "nb": "tanke",
+      "is": "hugsun"
+    },
+    "rules": {
+      "sv": [
+        "th-t"
+      ],
+      "da": [
+        "th-t"
+      ],
+      "nb": [
+        "th-t"
+      ]
+    }
+  }
+]

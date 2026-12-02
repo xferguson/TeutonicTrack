@@ -1,0 +1,132 @@
+[
+  {
+    "id": "to-stock",
+    "tier": "core",
+    "gloss": "to stock",
+    "forms": {
+      "en": "to stock",
+      "sv": "klibba",
+      "da": "klæbe",
+      "nl": "kleven",
+      "de": "kleben",
+      "af": "kleef",
+      "nb": "klistre",
+      "is": "festast"
+    }
+  },
+  {
+    "id": "to-sew",
+    "tier": "core",
+    "gloss": "to sew",
+    "forms": {
+      "en": "to sew",
+      "sv": "sy",
+      "da": "sy",
+      "nl": "naaien",
+      "de": "nähen",
+      "af": "naai",
+      "nb": "sy",
+      "is": "sauma"
+    }
+  },
+  {
+    "id": "to-tear",
+    "tier": "core",
+    "gloss": "to tear",
+    "forms": {
+      "en": "to tear",
+      "sv": "riva sönder",
+      "da": "rive itu",
+      "nl": "verscheuren",
+      "de": "zerreißen",
+      "af": "skeur",
+      "nb": "rive i stykker",
+      "is": "rífa"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    }
+  },
+  {
+    "id": "to-detain",
+    "tier": "core",
+    "gloss": "to detain",
+    "forms": {
+      "en": "to detain",
+      "sv": "uppehålla",
+      "da": "opholde",
+      "nl": "ophouden",
+      "de": "aufhalten",
+      "af": "ophou",
+      "nb": "oppholde",
+      "is": "tefja"
+    }
+  },
+  {
+    "id": "to-distinguish-between",
+    "tier": "core",
+    "gloss": "to distinguish between",
+    "forms": {
+      "en": "to distinguish between",
+      "sv": "åtskilja mellan",
+      "da": "skelne mellem",
+      "nl": "onderscheiden tusschen",
+      "de": "unterscheiden zwischen",
+      "af": "onderskei",
+      "nb": "skille mellom",
+      "is": "greina á milli"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "to-console",
+    "tier": "core",
+    "gloss": "to console",
+    "forms": {
+      "en": "to console",
+      "sv": "trösta",
+      "da": "trøste",
+      "nl": "troosten",
+      "de": "trösten",
+      "af": "troos",
+      "nb": "trøste",
+      "is": "hugga"
+    }
+  },
+  {
+    "id": "to-forecast",
+    "tier": "core",
+    "gloss": "to forecast",
+    "forms": {
+      "en": "to forecast",
+      "sv": "förutsäga",
+      "da": "forudsige",
+      "nl": "voorspellen",
+      "de": "voraussagen",
+      "af": "voorspel",
+      "nb": "forutsi",
+      "is": "spá"
+    }
+  },
+  {
+    "id": "to-lend",
+    "tier": "core",
+    "gloss": "to lend",
+    "forms": {
+      "en": "to lend",
+      "sv": "låna",
+      "da": "låne",
+      "nl": "leenen",
+      "de": "leihen",
+      "af": "leen uit",
+      "nb": "låne ut",
+      "is": "lána"
+    }
+  }
+]

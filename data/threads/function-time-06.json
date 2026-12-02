@@ -1,0 +1,166 @@
+[
+  {
+    "id": "nowadays",
+    "tier": "function",
+    "gloss": "nowadays",
+    "forms": {
+      "en": "nowadays",
+      "sv": "nu för tiden",
+      "da": "nu til dags",
+      "nl": "heden ten dage",
+      "de": "heutzutage",
+      "af": "deesdae",
+      "nb": "nå for tiden",
+      "is": "nú til dags"
+    },
+    "rules": {
+      "da": [
+        "ay-ag"
+      ],
+      "de": [
+        "d-t",
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
+    }
+  },
+  {
+    "id": "yearly-adv",
+    "tier": "function",
+    "gloss": "yearly (adverb)",
+    "forms": {
+      "en": "yearly (adverb)",
+      "sv": "årligen",
+      "da": "årlig",
+      "nl": "jaarlijks",
+      "de": "jährlich",
+      "af": "jaarliks",
+      "nb": "årlig",
+      "is": "árlega"
+    },
+    "rules": {
+      "sv": [
+        "j-loss"
+      ],
+      "da": [
+        "j-loss"
+      ],
+      "nb": [
+        "j-loss"
+      ],
+      "is": [
+        "j-loss"
+      ]
+    }
+  },
+  {
+    "id": "afterward",
+    "tier": "function",
+    "gloss": "afterward",
+    "forms": {
+      "en": "afterward",
+      "sv": "efteråt",
+      "da": "derefter",
+      "nl": "naderhand",
+      "de": "nachher",
+      "af": "daarna",
+      "nb": "etterpå",
+      "is": "á eftir"
+    }
+  },
+  {
+    "id": "in-future",
+    "tier": "function",
+    "gloss": "in future",
+    "forms": {
+      "en": "in future",
+      "sv": "framdeles",
+      "da": "i Fremtiden",
+      "nl": "toekomstig",
+      "de": "zukünftig",
+      "af": "in die toekoms",
+      "nb": "i fremtiden",
+      "is": "í framtíðinni"
+    }
+  },
+  {
+    "id": "repeatedly",
+    "tier": "function",
+    "gloss": "repeatedly",
+    "forms": {
+      "en": "repeatedly",
+      "sv": "gång pa gång",
+      "da": "gentagne Gange",
+      "nl": "herhaaldelijk",
+      "de": "wiederholt",
+      "af": "herhaaldelik",
+      "nb": "gjentatte ganger",
+      "is": "ítrekað"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ],
+      "is": [
+        "d-eth"
+      ]
+    }
+  },
+  {
+    "id": "it-is-five-o-clock",
+    "tier": "function",
+    "gloss": "it is five o'clock",
+    "forms": {
+      "en": "it is five o'clock",
+      "sv": "klockan är fem",
+      "da": "Klokken er fem",
+      "nl": "het is vijf uur",
+      "de": "es ies fünf Uhr",
+      "af": "dit is vyf uur",
+      "nb": "klokka er fem",
+      "is": "klukkan er fimm"
+    },
+    "rules": {
+      "de": [
+        "t-ss"
+      ]
+    }
+  },
+  {
+    "id": "constantly",
+    "tier": "function",
+    "gloss": "constantly",
+    "forms": {
+      "en": "constantly",
+      "sv": "beständig",
+      "da": "bestandig",
+      "nl": "voortdurend",
+      "de": "beständig",
+      "af": "voortdurend",
+      "nb": "stadig",
+      "is": "stöðugt"
+    }
+  },
+  {
+    "id": "it-is-a-quarter-to-five",
+    "tier": "function",
+    "gloss": "it is a quarter to five",
+    "forms": {
+      "en": "it is a quarter to five",
+      "sv": "klockan är en kvart i fem",
+      "da": "Klokken er et kvarter i fem",
+      "nl": "het is kwart voor vijven",
+      "de": "es ist ein Viertel vor fünf Uhr",
+      "af": "dit is kwart voor vyf",
+      "nb": "klokka er kvart på fem",
+      "is": "klukkan er korter í fimm"
+    },
+    "rules": {
+      "de": [
+        "t-ss"
+      ]
+    }
+  }
+]

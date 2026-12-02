@@ -1,0 +1,132 @@
+[
+  {
+    "id": "to-happen",
+    "tier": "core",
+    "gloss": "to happen",
+    "forms": {
+      "en": "to happen",
+      "sv": "hända",
+      "da": "ske",
+      "nl": "gebeuren",
+      "de": "geschehen",
+      "af": "gebeur",
+      "nb": "skje",
+      "is": "gerast"
+    }
+  },
+  {
+    "id": "to-understand",
+    "tier": "core",
+    "gloss": "to understand",
+    "forms": {
+      "en": "to understand",
+      "sv": "förstå",
+      "da": "forstå",
+      "nl": "verstaan",
+      "de": "verstehen",
+      "af": "verstaan",
+      "nb": "forstå",
+      "is": "skilja"
+    }
+  },
+  {
+    "id": "to-look-after",
+    "tier": "core",
+    "gloss": "to look after",
+    "forms": {
+      "en": "to look after",
+      "sv": "se efter",
+      "da": "se efter",
+      "nl": "oppassen",
+      "de": "achten auf",
+      "af": "oppas",
+      "nb": "passe på",
+      "is": "gæta"
+    }
+  },
+  {
+    "id": "to-lie-position",
+    "tier": "core",
+    "gloss": "to lie (position)",
+    "forms": {
+      "en": "to lie (position)",
+      "sv": "ligga",
+      "da": "ligge",
+      "nl": "liggen",
+      "de": "liegen",
+      "af": "lê",
+      "nb": "ligge",
+      "is": "liggja"
+    }
+  },
+  {
+    "id": "to-begin",
+    "tier": "core",
+    "gloss": "to begin",
+    "forms": {
+      "en": "to begin",
+      "sv": "börja",
+      "da": "begynde",
+      "nl": "beginnen",
+      "de": "beginnen",
+      "af": "begin",
+      "nb": "begynne",
+      "is": "byrja"
+    }
+  },
+  {
+    "id": "to-vote",
+    "tier": "core",
+    "gloss": "to vote",
+    "forms": {
+      "en": "to vote",
+      "sv": "rösta",
+      "da": "stemme",
+      "nl": "stemmen",
+      "de": "stimmen",
+      "af": "stem",
+      "nb": "stemme",
+      "is": "kjósa"
+    },
+    "rules": {
+      "da": [
+        "o-e"
+      ]
+    }
+  },
+  {
+    "id": "to-hope",
+    "tier": "core",
+    "gloss": "to hope",
+    "forms": {
+      "en": "to hope",
+      "sv": "hoppas",
+      "da": "håbe",
+      "nl": "hopen",
+      "de": "hoffen",
+      "af": "hoop",
+      "nb": "håpe",
+      "is": "vona"
+    },
+    "rules": {
+      "da": [
+        "o-e"
+      ]
+    }
+  },
+  {
+    "id": "to-stay",
+    "tier": "core",
+    "gloss": "to stay",
+    "forms": {
+      "en": "to stay",
+      "sv": "stanna hos",
+      "da": "bo",
+      "nl": "logeeren",
+      "de": "wohnen bei",
+      "af": "bly",
+      "nb": "bo",
+      "is": "gista"
+    }
+  }
+]

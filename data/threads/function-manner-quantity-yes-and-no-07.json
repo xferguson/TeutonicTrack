@@ -1,0 +1,122 @@
+[
+  {
+    "id": "fortunately",
+    "tier": "function",
+    "gloss": "fortunately",
+    "forms": {
+      "en": "fortunately",
+      "sv": "lyckligtvis",
+      "da": "lykkeligvis",
+      "nl": "gelukkig",
+      "de": "glücklicherweise",
+      "af": "gelukkig",
+      "nb": "heldigvis",
+      "is": "sem betur fer"
+    }
+  },
+  {
+    "id": "gratis",
+    "tier": "function",
+    "gloss": "gratis",
+    "forms": {
+      "en": "gratis",
+      "sv": "gratis",
+      "da": "gratis",
+      "nl": "gratis",
+      "de": "gratis",
+      "af": "gratis",
+      "nb": "gratis",
+      "is": "ókeypis"
+    }
+  },
+  {
+    "id": "willingly",
+    "tier": "function",
+    "gloss": "willingly",
+    "forms": {
+      "en": "willingly",
+      "sv": "gärna",
+      "da": "gerne",
+      "nl": "gaarne",
+      "de": "gern",
+      "af": "graag",
+      "nb": "gjerne",
+      "is": "fúslega"
+    }
+  },
+  {
+    "id": "by-heart",
+    "tier": "function",
+    "gloss": "by heart",
+    "forms": {
+      "en": "by heart",
+      "sv": "utantill",
+      "da": "udenad",
+      "nl": "van buiten",
+      "de": "auswendig",
+      "af": "uit die kop",
+      "nb": "utenat",
+      "is": "utanbókar"
+    }
+  },
+  {
+    "id": "viz",
+    "tier": "function",
+    "gloss": "viz.",
+    "forms": {
+      "en": "viz.",
+      "sv": "nämlig",
+      "da": "nemlig",
+      "nl": "namelijk",
+      "de": "nämlich",
+      "af": "naamlik",
+      "nb": "nemlig",
+      "is": "nefnilega"
+    }
+  },
+  {
+    "id": "undoubtedly",
+    "tier": "function",
+    "gloss": "undoubtedly",
+    "forms": {
+      "en": "undoubtedly",
+      "sv": "utan tvivel",
+      "da": "uden Tvivl",
+      "nl": "ongetwijfeld",
+      "de": "weifel",
+      "af": "ongetwyfeld",
+      "nb": "uten tvil",
+      "is": "án efa"
+    }
+  },
+  {
+    "id": "by-no-means",
+    "tier": "function",
+    "gloss": "by no means",
+    "forms": {
+      "en": "by no means",
+      "sv": "ingalunda",
+      "da": "ingenlunde",
+      "nl": "geenszins",
+      "de": "keineswegs",
+      "af": "geensins",
+      "nb": "på ingen måte",
+      "is": "á engan hátt"
+    }
+  },
+  {
+    "id": "apparently",
+    "tier": "function",
+    "gloss": "apparently",
+    "forms": {
+      "en": "apparently",
+      "sv": "synbarligen",
+      "da": "tilsyneladende",
+      "nl": "schijnbaar",
+      "de": "scheinbar",
+      "af": "blykbaar",
+      "nb": "tilsynelatende",
+      "is": "að því er virðist"
+    }
+  }
+]

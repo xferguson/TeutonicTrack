@@ -1,0 +1,153 @@
+[
+  {
+    "id": "thick-not-thin",
+    "tier": "core",
+    "gloss": "thick (not thin)",
+    "forms": {
+      "en": "thick (not thin)",
+      "sv": "tjockt",
+      "da": "tyk",
+      "nl": "dik",
+      "de": "dick",
+      "af": "dik",
+      "nb": "tykk",
+      "is": "þykkur"
+    },
+    "rules": {
+      "sv": [
+        "th-t"
+      ],
+      "da": [
+        "th-t"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-t"
+      ],
+      "is": [
+        "th-thorn"
+      ]
+    }
+  },
+  {
+    "id": "military",
+    "tier": "core",
+    "gloss": "military",
+    "forms": {
+      "en": "military",
+      "sv": "militärisk",
+      "da": "militær",
+      "nl": "militair",
+      "de": "militärisch",
+      "af": "militêr",
+      "nb": "militær",
+      "is": "hernaðarlegur"
+    }
+  },
+  {
+    "id": "useful",
+    "tier": "core",
+    "gloss": "useful",
+    "forms": {
+      "en": "useful",
+      "sv": "nyttig",
+      "da": "nyttig",
+      "nl": "nuttig",
+      "de": "nützlich",
+      "af": "nuttig",
+      "nb": "nyttig",
+      "is": "gagnlegur"
+    }
+  },
+  {
+    "id": "visible",
+    "tier": "core",
+    "gloss": "visible",
+    "forms": {
+      "en": "visible",
+      "sv": "synlig",
+      "da": "synlig",
+      "nl": "zichtbaar",
+      "de": "sichtbar",
+      "af": "sigbaar",
+      "nb": "synlig",
+      "is": "sýnilegur"
+    }
+  },
+  {
+    "id": "wet",
+    "tier": "core",
+    "gloss": "wet",
+    "forms": {
+      "en": "wet",
+      "sv": "våt",
+      "da": "våd",
+      "nl": "nat",
+      "de": "nass",
+      "af": "nat",
+      "nb": "våt",
+      "is": "blautur"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "de": [
+        "t-ss"
+      ]
+    }
+  },
+  {
+    "id": "male",
+    "tier": "core",
+    "gloss": "male",
+    "forms": {
+      "en": "male",
+      "sv": "manlig",
+      "da": "mandlig",
+      "nl": "mannelijk",
+      "de": "männlich",
+      "af": "manlik",
+      "nb": "mannlig",
+      "is": "karlkyns"
+    }
+  },
+  {
+    "id": "ugly",
+    "tier": "core",
+    "gloss": "ugly",
+    "forms": {
+      "en": "ugly",
+      "sv": "ful",
+      "da": "grim",
+      "nl": "leelijk",
+      "de": "hässlich",
+      "af": "lelik",
+      "nb": "stygg",
+      "is": "ljótur"
+    }
+  },
+  {
+    "id": "intelligent",
+    "tier": "core",
+    "gloss": "intelligent",
+    "forms": {
+      "en": "intelligent",
+      "sv": "klok",
+      "da": "klog",
+      "nl": "knap",
+      "de": "klug",
+      "af": "intelligent",
+      "nb": "intelligent",
+      "is": "greindur"
+    }
+  }
+]

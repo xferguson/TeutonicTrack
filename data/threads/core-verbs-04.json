@@ -1,0 +1,138 @@
+[
+  {
+    "id": "to-know",
+    "tier": "core",
+    "gloss": "to know",
+    "forms": {
+      "en": "to know",
+      "sv": "känna",
+      "da": "kende",
+      "nl": "kennen",
+      "de": "kennen",
+      "af": "ken",
+      "nb": "kjenne",
+      "is": "þekkja"
+    }
+  },
+  {
+    "id": "to-play-game",
+    "tier": "core",
+    "gloss": "to play (game)",
+    "forms": {
+      "en": "to play (game)",
+      "sv": "leka",
+      "da": "lege",
+      "nl": "spelen",
+      "de": "spielen",
+      "af": "speel",
+      "nb": "leke",
+      "is": "leika"
+    }
+  },
+  {
+    "id": "to-believe",
+    "tier": "core",
+    "gloss": "to believe",
+    "forms": {
+      "en": "to believe",
+      "sv": "tro",
+      "da": "tro",
+      "nl": "geloven",
+      "de": "glauben",
+      "af": "glo",
+      "nb": "tro",
+      "is": "trúa"
+    }
+  },
+  {
+    "id": "to-eat-of-man",
+    "tier": "core",
+    "gloss": "to eat (of man)",
+    "forms": {
+      "en": "to eat (of man)",
+      "sv": "äta",
+      "da": "spise",
+      "nl": "eten",
+      "de": "essen",
+      "af": "eet",
+      "nb": "spise",
+      "is": "borða"
+    }
+  },
+  {
+    "id": "to-like",
+    "tier": "core",
+    "gloss": "to like",
+    "forms": {
+      "en": "to like",
+      "sv": "tycka om",
+      "da": "synes om",
+      "nl": "gaarne hebben",
+      "de": "gern haben",
+      "af": "hou van",
+      "nb": "like",
+      "is": "líka"
+    }
+  },
+  {
+    "id": "to-follow",
+    "tier": "core",
+    "gloss": "to follow",
+    "forms": {
+      "en": "to follow",
+      "sv": "följa",
+      "da": "følge",
+      "nl": "volgen",
+      "de": "folgen",
+      "af": "volg",
+      "nb": "følge",
+      "is": "fylgja"
+    }
+  },
+  {
+    "id": "to-think-ponder",
+    "tier": "core",
+    "gloss": "to think (ponder)",
+    "forms": {
+      "en": "to think (ponder)",
+      "sv": "tänka efter",
+      "da": "tænke efter",
+      "nl": "nadenken",
+      "de": "nachdenken",
+      "af": "nadink",
+      "nb": "tenke etter",
+      "is": "hugsa"
+    },
+    "rules": {
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ]
+    }
+  },
+  {
+    "id": "to-tell",
+    "tier": "core",
+    "gloss": "to tell",
+    "forms": {
+      "en": "to tell",
+      "sv": "berätta",
+      "da": "fortælle",
+      "nl": "vertellen",
+      "de": "erzählen",
+      "af": "vertel",
+      "nb": "fortelle",
+      "is": "segja frá"
+    },
+    "rules": {
+      "de": [
+        "umlaut-e-ae"
+      ]
+    }
+  }
+]

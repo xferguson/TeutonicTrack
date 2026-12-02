@@ -1,0 +1,164 @@
+[
+  {
+    "id": "not",
+    "tier": "function",
+    "gloss": "not",
+    "forms": {
+      "en": "not",
+      "sv": "inte",
+      "da": "ikke",
+      "nl": "niet",
+      "de": "nicht",
+      "af": "nie",
+      "nb": "ikke",
+      "is": "ekki"
+    }
+  },
+  {
+    "id": "too",
+    "tier": "function",
+    "gloss": "too",
+    "forms": {
+      "en": "too",
+      "sv": "för",
+      "da": "for",
+      "nl": "te",
+      "de": "zu",
+      "af": "te",
+      "nb": "for",
+      "is": "of"
+    },
+    "rules": {
+      "da": [
+        "oo-o"
+      ],
+      "de": [
+        "t-z",
+        "oo-u"
+      ],
+      "nb": [
+        "oo-o"
+      ]
+    }
+  },
+  {
+    "id": "also",
+    "tier": "function",
+    "gloss": "also",
+    "forms": {
+      "en": "also",
+      "sv": "också",
+      "da": "også",
+      "nl": "ook",
+      "de": "auch",
+      "af": "ook",
+      "nb": "også",
+      "is": "líka"
+    }
+  },
+  {
+    "id": "so",
+    "tier": "function",
+    "gloss": "so",
+    "forms": {
+      "en": "so",
+      "sv": "så",
+      "da": "så",
+      "nl": "zoo",
+      "de": "so",
+      "af": "so",
+      "nb": "så",
+      "is": "svo"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    }
+  },
+  {
+    "id": "well",
+    "tier": "function",
+    "gloss": "well",
+    "forms": {
+      "en": "well",
+      "sv": "bra",
+      "da": "godt",
+      "nl": "goed",
+      "de": "gut",
+      "af": "goed",
+      "nb": "godt",
+      "is": "vel"
+    }
+  },
+  {
+    "id": "only-adv",
+    "tier": "function",
+    "gloss": "only (adverb)",
+    "forms": {
+      "en": "only (adverb)",
+      "sv": "bara",
+      "da": "kun",
+      "nl": "slechts",
+      "de": "nur",
+      "af": "slegs",
+      "nb": "bare",
+      "is": "aðeins"
+    }
+  },
+  {
+    "id": "very",
+    "tier": "function",
+    "gloss": "very",
+    "forms": {
+      "en": "very",
+      "sv": "mycket",
+      "da": "meget",
+      "nl": "zeer",
+      "de": "sehr",
+      "af": "baie",
+      "nb": "veldig",
+      "is": "mjög"
+    }
+  },
+  {
+    "id": "more-and-more",
+    "tier": "function",
+    "gloss": "more and more",
+    "forms": {
+      "en": "more and more",
+      "sv": "mer och mer",
+      "da": "mere og mere",
+      "nl": "meer en meer",
+      "de": "immer mehr",
+      "af": "al hoe meer",
+      "nb": "mer og mer",
+      "is": "sífellt meira"
+    },
+    "rules": {
+      "da": [
+        "o-e"
+      ]
+    }
+  },
+  {
+    "id": "even",
+    "tier": "function",
+    "gloss": "even",
+    "forms": {
+      "en": "even",
+      "sv": "även",
+      "da": "selv",
+      "nl": "zelfs",
+      "de": "selbst",
+      "af": "selfs",
+      "nb": "selv",
+      "is": "jafnvel"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
+    }
+  }
+]

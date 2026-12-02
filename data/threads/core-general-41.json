@@ -1,0 +1,127 @@
+[
+  {
+    "id": "continuation",
+    "tier": "core",
+    "gloss": "continuation",
+    "forms": {
+      "en": "continuation",
+      "sv": "fortsättning",
+      "da": "Fortsættelse",
+      "nl": "voortzetting",
+      "de": "Fortsetzung",
+      "af": "voortsetting",
+      "nb": "fortsettelse",
+      "is": "framhald"
+    }
+  },
+  {
+    "id": "square-noun-2",
+    "tier": "core",
+    "gloss": "square (noun) (2)",
+    "forms": {
+      "en": "square (noun) (2)",
+      "sv": "fyrkant",
+      "da": "Firkant",
+      "nl": "vierkant",
+      "de": "Rechteck",
+      "af": "vierkant",
+      "nb": "firkant",
+      "is": "ferhyrningur"
+    }
+  },
+  {
+    "id": "caution",
+    "tier": "core",
+    "gloss": "caution",
+    "forms": {
+      "en": "caution",
+      "sv": "omsorg",
+      "da": "Forsigtighed",
+      "nl": "voorzichtigheid",
+      "de": "Vorsicht",
+      "af": "versigtigheid",
+      "nb": "forsiktighet",
+      "is": "varúð"
+    }
+  },
+  {
+    "id": "vacation",
+    "tier": "core",
+    "gloss": "vacation",
+    "forms": {
+      "en": "vacation",
+      "sv": "ferier",
+      "da": "Ferie",
+      "nl": "vacantie",
+      "de": "Ferien",
+      "af": "vakansie",
+      "nb": "ferie",
+      "is": "frí"
+    }
+  },
+  {
+    "id": "gratitude",
+    "tier": "core",
+    "gloss": "gratitude",
+    "forms": {
+      "en": "gratitude",
+      "sv": "tacksamhet",
+      "da": "Taknemmelighed",
+      "nl": "dankbaarheid",
+      "de": "Dankbarkeit",
+      "af": "dankbaarheid",
+      "nb": "takknemlighet",
+      "is": "þakklæti"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "consolation",
+    "tier": "core",
+    "gloss": "consolation",
+    "forms": {
+      "en": "consolation",
+      "sv": "tröst",
+      "da": "Trøst",
+      "nl": "troost",
+      "de": "Trost",
+      "af": "troos",
+      "nb": "trøst",
+      "is": "huggun"
+    }
+  },
+  {
+    "id": "kick",
+    "tier": "core",
+    "gloss": "kick",
+    "forms": {
+      "en": "kick",
+      "sv": "spark",
+      "da": "Spark",
+      "nl": "schop",
+      "de": "Fusstritt",
+      "af": "skop",
+      "nb": "spark",
+      "is": "spark"
+    }
+  },
+  {
+    "id": "industry",
+    "tier": "core",
+    "gloss": "industry",
+    "forms": {
+      "en": "industry",
+      "sv": "flit",
+      "da": "Flid",
+      "nl": "vlijt",
+      "de": "Fleiss",
+      "af": "vlyt",
+      "nb": "flid",
+      "is": "iðni"
+    }
+  }
+]

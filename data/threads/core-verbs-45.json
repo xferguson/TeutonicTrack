@@ -1,0 +1,127 @@
+[
+  {
+    "id": "to-screw",
+    "tier": "core",
+    "gloss": "to screw",
+    "forms": {
+      "en": "to screw",
+      "sv": "skruva",
+      "da": "skrue",
+      "nl": "schroeven",
+      "de": "schrauben",
+      "af": "skroef",
+      "nb": "skru",
+      "is": "skrúfa"
+    }
+  },
+  {
+    "id": "to-laugh-at",
+    "tier": "core",
+    "gloss": "to laugh at",
+    "forms": {
+      "en": "to laugh at",
+      "sv": "utskratta",
+      "da": "udle",
+      "nl": "uitlachen",
+      "de": "auslachen",
+      "af": "uitlag",
+      "nb": "le av",
+      "is": "hlæja að"
+    }
+  },
+  {
+    "id": "to-compel",
+    "tier": "core",
+    "gloss": "to compel",
+    "forms": {
+      "en": "to compel",
+      "sv": "tvinga",
+      "da": "tvinge",
+      "nl": "dwingen",
+      "de": "zwingen",
+      "af": "dwing",
+      "nb": "tvinge",
+      "is": "neyða"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    }
+  },
+  {
+    "id": "to-wind-up",
+    "tier": "core",
+    "gloss": "to wind up",
+    "forms": {
+      "en": "to wind up",
+      "sv": "draga upp",
+      "da": "trække op",
+      "nl": "opwinden",
+      "de": "aufziehen",
+      "af": "opwen",
+      "nb": "trekke opp",
+      "is": "trekkja upp"
+    }
+  },
+  {
+    "id": "to-emphasize",
+    "tier": "core",
+    "gloss": "to emphasize",
+    "forms": {
+      "en": "to emphasize",
+      "sv": "betona",
+      "da": "lægge Vægt på",
+      "nl": "nadruk leggen op",
+      "de": "betonen",
+      "af": "beklemtoon",
+      "nb": "understreke",
+      "is": "leggja áherslu á"
+    }
+  },
+  {
+    "id": "to-dye",
+    "tier": "core",
+    "gloss": "to dye",
+    "forms": {
+      "en": "to dye",
+      "sv": "färga",
+      "da": "farve",
+      "nl": "verven",
+      "de": "färben",
+      "af": "verf",
+      "nb": "farge",
+      "is": "lita"
+    }
+  },
+  {
+    "id": "to-resemble",
+    "tier": "core",
+    "gloss": "to resemble",
+    "forms": {
+      "en": "to resemble",
+      "sv": "likna",
+      "da": "ligne",
+      "nl": "gelijken",
+      "de": "gleichen",
+      "af": "lyk op",
+      "nb": "ligne",
+      "is": "líkjast"
+    }
+  },
+  {
+    "id": "to-apologize",
+    "tier": "core",
+    "gloss": "to apologize",
+    "forms": {
+      "en": "to apologize",
+      "sv": "ursäkta sig",
+      "da": "undskylde sig",
+      "nl": "zich verontschuldigen",
+      "de": "sich entschuldigen",
+      "af": "verskoning vra",
+      "nb": "beklage",
+      "is": "afsaka sig"
+    }
+  }
+]

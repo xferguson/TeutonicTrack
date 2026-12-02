@@ -1,0 +1,229 @@
+[
+  {
+    "id": "father",
+    "tier": "core",
+    "gloss": "father",
+    "forms": {
+      "en": "father",
+      "sv": "fader",
+      "da": "Fader",
+      "nl": "vader",
+      "de": "Vater",
+      "af": "vader",
+      "nb": "far",
+      "is": "faðir"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d",
+        "f-v"
+      ],
+      "af": [
+        "th-d",
+        "f-v"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    }
+  },
+  {
+    "id": "daughter",
+    "tier": "core",
+    "gloss": "daughter",
+    "forms": {
+      "en": "daughter",
+      "sv": "dotter",
+      "da": "Datter",
+      "nl": "dochter",
+      "de": "Tochter",
+      "af": "dogter",
+      "nb": "datter",
+      "is": "dóttir"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "mother",
+    "tier": "core",
+    "gloss": "mother",
+    "forms": {
+      "en": "mother",
+      "sv": "moder",
+      "da": "Moder",
+      "nl": "moeder",
+      "de": "Mutter",
+      "af": "moeder",
+      "nb": "mor",
+      "is": "móðir"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    }
+  },
+  {
+    "id": "boy",
+    "tier": "core",
+    "gloss": "boy",
+    "forms": {
+      "en": "boy",
+      "sv": "gosse",
+      "da": "Dreng",
+      "nl": "jongen",
+      "de": "Junge",
+      "af": "seun",
+      "nb": "gutt",
+      "is": "drengur"
+    }
+  },
+  {
+    "id": "marriage",
+    "tier": "core",
+    "gloss": "marriage",
+    "forms": {
+      "en": "marriage",
+      "sv": "äktenskap",
+      "da": "Ægteskab",
+      "nl": "huwelijk",
+      "de": "Ehe",
+      "af": "huwelik",
+      "nb": "ekteskap",
+      "is": "hjónaband"
+    }
+  },
+  {
+    "id": "lady",
+    "tier": "core",
+    "gloss": "lady",
+    "forms": {
+      "en": "lady",
+      "sv": "dam",
+      "da": "Dame",
+      "nl": "dame",
+      "de": "Dame",
+      "af": "dame",
+      "nb": "dame",
+      "is": "frú"
+    }
+  },
+  {
+    "id": "sister",
+    "tier": "core",
+    "gloss": "sister",
+    "forms": {
+      "en": "sister",
+      "sv": "syster",
+      "da": "Søster",
+      "nl": "zuster",
+      "de": "Schwester",
+      "af": "suster",
+      "nb": "søster",
+      "is": "systir"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    }
+  },
+  {
+    "id": "gentleman",
+    "tier": "core",
+    "gloss": "gentleman",
+    "forms": {
+      "en": "gentleman",
+      "sv": "herre",
+      "da": "Herre",
+      "nl": "heer",
+      "de": "Herr",
+      "af": "heer",
+      "nb": "herre",
+      "is": "herra"
+    }
+  },
+  {
+    "id": "brother",
+    "tier": "core",
+    "gloss": "brother",
+    "forms": {
+      "en": "brother",
+      "sv": "broder",
+      "da": "Broder",
+      "nl": "broeder",
+      "de": "Bruder",
+      "af": "broer",
+      "nb": "bror",
+      "is": "bróðir"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    }
+  },
+  {
+    "id": "birth",
+    "tier": "core",
+    "gloss": "birth",
+    "forms": {
+      "en": "birth",
+      "sv": "födelse",
+      "da": "Fødsel",
+      "nl": "geboorte",
+      "de": "Geburt",
+      "af": "geboorte",
+      "nb": "fødsel",
+      "is": "fæðing"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    }
+  }
+]

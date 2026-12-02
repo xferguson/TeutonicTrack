@@ -1,0 +1,195 @@
+[
+  {
+    "id": "time",
+    "tier": "core",
+    "gloss": "time",
+    "forms": {
+      "en": "time",
+      "sv": "tid",
+      "da": "Tid",
+      "nl": "tijd",
+      "de": "Zeit",
+      "af": "tyd",
+      "nb": "tid",
+      "is": "tími"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nl": [
+        "i-ij"
+      ],
+      "de": [
+        "t-z",
+        "i-ei"
+      ],
+      "af": [
+        "i-y"
+      ],
+      "nb": [
+        "i-i"
+      ],
+      "is": [
+        "i-i-acute"
+      ]
+    }
+  },
+  {
+    "id": "life",
+    "tier": "core",
+    "gloss": "life",
+    "forms": {
+      "en": "life",
+      "sv": "liv",
+      "da": "Liv",
+      "nl": "leven",
+      "de": "Leben",
+      "af": "lewe",
+      "nb": "liv",
+      "is": "líf"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "de": [
+        "v-b"
+      ],
+      "nb": [
+        "i-i"
+      ],
+      "is": [
+        "i-i-acute"
+      ]
+    }
+  },
+  {
+    "id": "part-of-whole",
+    "tier": "core",
+    "gloss": "part (of whole)",
+    "forms": {
+      "en": "part (of whole)",
+      "sv": "del",
+      "da": "Del",
+      "nl": "deel",
+      "de": "Teil",
+      "af": "deel",
+      "nb": "del",
+      "is": "hluti"
+    }
+  },
+  {
+    "id": "way",
+    "tier": "core",
+    "gloss": "way",
+    "forms": {
+      "en": "way",
+      "sv": "väg",
+      "da": "Vej",
+      "nl": "weg",
+      "de": "Weg",
+      "af": "weg",
+      "nb": "vei",
+      "is": "vegur"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "nl": [
+        "ay-ag"
+      ],
+      "de": [
+        "ay-ag"
+      ],
+      "af": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
+    }
+  },
+  {
+    "id": "work",
+    "tier": "core",
+    "gloss": "work",
+    "forms": {
+      "en": "work",
+      "sv": "arbete",
+      "da": "Arbejde",
+      "nl": "werk",
+      "de": "Arbeit",
+      "af": "werk",
+      "nb": "arbeid",
+      "is": "vinna"
+    }
+  },
+  {
+    "id": "right-just-claim",
+    "tier": "core",
+    "gloss": "right (just claim)",
+    "forms": {
+      "en": "right (just claim)",
+      "sv": "rätt",
+      "da": "Ret",
+      "nl": "recht",
+      "de": "Recht",
+      "af": "reg",
+      "nb": "rett",
+      "is": "réttur"
+    }
+  },
+  {
+    "id": "money",
+    "tier": "core",
+    "gloss": "money",
+    "forms": {
+      "en": "money",
+      "sv": "pengar",
+      "da": "Penge",
+      "nl": "geld",
+      "de": "Geld",
+      "af": "geld",
+      "nb": "penger",
+      "is": "peningar"
+    }
+  },
+  {
+    "id": "people",
+    "tier": "core",
+    "gloss": "people",
+    "forms": {
+      "en": "people",
+      "sv": "folk",
+      "da": "Folk",
+      "nl": "volk",
+      "de": "Volk",
+      "af": "volk",
+      "nb": "folk",
+      "is": "þjóð"
+    }
+  },
+  {
+    "id": "will",
+    "tier": "core",
+    "gloss": "will",
+    "forms": {
+      "en": "will",
+      "sv": "vilja",
+      "da": "Villie",
+      "nl": "wil",
+      "de": "Wille",
+      "af": "wil",
+      "nb": "vilje",
+      "is": "vilji"
+    }
+  }
+]

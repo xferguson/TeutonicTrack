@@ -1,0 +1,132 @@
+[
+  {
+    "id": "friendly",
+    "tier": "core",
+    "gloss": "friendly",
+    "forms": {
+      "en": "friendly",
+      "sv": "vänlig",
+      "da": "venlig",
+      "nl": "vriendelijk",
+      "de": "freundlich",
+      "af": "vriendelik",
+      "nb": "vennlig",
+      "is": "vingjarnlegur"
+    },
+    "rules": {
+      "nl": [
+        "f-v",
+        "ee-ie"
+      ],
+      "af": [
+        "f-v",
+        "ee-ie"
+      ]
+    }
+  },
+  {
+    "id": "guilty",
+    "tier": "core",
+    "gloss": "guilty",
+    "forms": {
+      "en": "guilty",
+      "sv": "skyldig",
+      "da": "skyldig",
+      "nl": "schuldig",
+      "de": "schuldig",
+      "af": "skuldig",
+      "nb": "skyldig",
+      "is": "sekur"
+    }
+  },
+  {
+    "id": "mean",
+    "tier": "core",
+    "gloss": "mean",
+    "forms": {
+      "en": "mean",
+      "sv": "medel",
+      "da": "gennemsnitlig",
+      "nl": "gemiddeld",
+      "de": "mittler",
+      "af": "gemiddeld",
+      "nb": "gjennomsnittlig",
+      "is": "miðlungs"
+    }
+  },
+  {
+    "id": "probable",
+    "tier": "core",
+    "gloss": "probable",
+    "forms": {
+      "en": "probable",
+      "sv": "sannolikt",
+      "da": "sandsynlig",
+      "nl": "waarschijnlijk",
+      "de": "wahrscheinlich",
+      "af": "waarskynlik",
+      "nb": "sannsynlig",
+      "is": "líklegur"
+    }
+  },
+  {
+    "id": "awake",
+    "tier": "core",
+    "gloss": "awake",
+    "forms": {
+      "en": "awake",
+      "sv": "vaken",
+      "da": "vågen",
+      "nl": "wakker",
+      "de": "wach",
+      "af": "wakker",
+      "nb": "våken",
+      "is": "vakandi"
+    }
+  },
+  {
+    "id": "careful",
+    "tier": "core",
+    "gloss": "careful",
+    "forms": {
+      "en": "careful",
+      "sv": "försiktig",
+      "da": "forsigtig",
+      "nl": "voorzichtig",
+      "de": "vorsichtig",
+      "af": "versigtig",
+      "nb": "forsiktig",
+      "is": "varkár"
+    }
+  },
+  {
+    "id": "sudden",
+    "tier": "core",
+    "gloss": "sudden",
+    "forms": {
+      "en": "sudden",
+      "sv": "plötslig",
+      "da": "pludselige",
+      "nl": "plotseling",
+      "de": "plötzlich",
+      "af": "skielik",
+      "nb": "plutselig",
+      "is": "skyndilegur"
+    }
+  },
+  {
+    "id": "practical",
+    "tier": "core",
+    "gloss": "practical",
+    "forms": {
+      "en": "practical",
+      "sv": "praktisk",
+      "da": "praktisk",
+      "nl": "praktisch",
+      "de": "praktisch",
+      "af": "prakties",
+      "nb": "praktisk",
+      "is": "hagnýtur"
+    }
+  }
+]

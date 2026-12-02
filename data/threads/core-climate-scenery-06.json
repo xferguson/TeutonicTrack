@@ -1,0 +1,147 @@
+[
+  {
+    "id": "plain",
+    "tier": "core",
+    "gloss": "plain",
+    "forms": {
+      "en": "plain",
+      "sv": "slät",
+      "da": "Slette",
+      "nl": "vlakte",
+      "de": "Ebene",
+      "af": "vlakte",
+      "nb": "slette",
+      "is": "slétta"
+    }
+  },
+  {
+    "id": "cloud",
+    "tier": "core",
+    "gloss": "cloud",
+    "forms": {
+      "en": "cloud",
+      "sv": "moln",
+      "da": "Sky",
+      "nl": "wolk",
+      "de": "Wolke",
+      "af": "wolk",
+      "nb": "sky",
+      "is": "ský"
+    }
+  },
+  {
+    "id": "stream",
+    "tier": "core",
+    "gloss": "stream",
+    "forms": {
+      "en": "stream",
+      "sv": "bäck",
+      "da": "Bæk",
+      "nl": "beek",
+      "de": "Bach",
+      "af": "spruit",
+      "nb": "bekk",
+      "is": "lækur"
+    }
+  },
+  {
+    "id": "fog",
+    "tier": "core",
+    "gloss": "fog",
+    "forms": {
+      "en": "fog",
+      "sv": "dimma",
+      "da": "Tåge",
+      "nl": "mist",
+      "de": "Nebel",
+      "af": "mis",
+      "nb": "tåke",
+      "is": "þoka"
+    }
+  },
+  {
+    "id": "lightning",
+    "tier": "core",
+    "gloss": "lightning",
+    "forms": {
+      "en": "lightning",
+      "sv": "blixt",
+      "da": "Lyn",
+      "nl": "bliksem",
+      "de": "Blitz",
+      "af": "weerlig",
+      "nb": "lyn",
+      "is": "elding"
+    }
+  },
+  {
+    "id": "frost",
+    "tier": "core",
+    "gloss": "frost",
+    "forms": {
+      "en": "frost",
+      "sv": "frost",
+      "da": "Frost",
+      "nl": "vorst",
+      "de": "Frost",
+      "af": "ryp",
+      "nb": "frost",
+      "is": "frost"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "heath",
+    "tier": "core",
+    "gloss": "heath",
+    "forms": {
+      "en": "heath",
+      "sv": "hed",
+      "da": "Hede",
+      "nl": "heide",
+      "de": "Heide",
+      "af": "heide",
+      "nb": "hei",
+      "is": "heiði"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    }
+  },
+  {
+    "id": "pond",
+    "tier": "core",
+    "gloss": "pond",
+    "forms": {
+      "en": "pond",
+      "sv": "damm",
+      "da": "Dam",
+      "nl": "vijver",
+      "de": "Teich",
+      "af": "dam",
+      "nb": "dam",
+      "is": "tjörn"
+    }
+  }
+]

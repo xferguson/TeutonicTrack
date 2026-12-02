@@ -1,0 +1,150 @@
+[
+  {
+    "id": "cement",
+    "tier": "core",
+    "gloss": "cement",
+    "forms": {
+      "en": "cement",
+      "sv": "cement",
+      "da": "Cement",
+      "nl": "cement",
+      "de": "Zement",
+      "af": "sement",
+      "nb": "sement",
+      "is": "sement"
+    }
+  },
+  {
+    "id": "chalk",
+    "tier": "core",
+    "gloss": "chalk",
+    "forms": {
+      "en": "chalk",
+      "sv": "krita",
+      "da": "Kridt",
+      "nl": "krijt",
+      "de": "Kreide",
+      "af": "kryt",
+      "nb": "kritt",
+      "is": "krít"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "da": [
+        "ch-k"
+      ],
+      "nl": [
+        "ch-k"
+      ],
+      "de": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    }
+  },
+  {
+    "id": "tin",
+    "tier": "core",
+    "gloss": "tin",
+    "forms": {
+      "en": "tin",
+      "sv": "tenn",
+      "da": "Tin",
+      "nl": "tin",
+      "de": "Zinn",
+      "af": "tin",
+      "nb": "tinn",
+      "is": "tin"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    }
+  },
+  {
+    "id": "brick",
+    "tier": "core",
+    "gloss": "brick",
+    "forms": {
+      "en": "brick",
+      "sv": "mursten",
+      "da": "Mursten",
+      "nl": "baksteen",
+      "de": "Backstein",
+      "af": "baksteen",
+      "nb": "murstein",
+      "is": "múrsteinn"
+    }
+  },
+  {
+    "id": "tar",
+    "tier": "core",
+    "gloss": "tar",
+    "forms": {
+      "en": "tar",
+      "sv": "tjära",
+      "da": "Tjære",
+      "nl": "teer",
+      "de": "Teer",
+      "af": "teer",
+      "nb": "tjære",
+      "is": "tjara"
+    }
+  },
+  {
+    "id": "mercury",
+    "tier": "core",
+    "gloss": "mercury",
+    "forms": {
+      "en": "mercury",
+      "sv": "kvicksilver",
+      "da": "Kviksølv",
+      "nl": "kwikzilver",
+      "de": "Quecksilber",
+      "af": "kwik",
+      "nb": "kvikksølv",
+      "is": "kvikasilfur"
+    }
+  },
+  {
+    "id": "brass",
+    "tier": "core",
+    "gloss": "brass",
+    "forms": {
+      "en": "brass",
+      "sv": "mässing",
+      "da": "Messing",
+      "nl": "geelkoper",
+      "de": "Messing",
+      "af": "geelkoper",
+      "nb": "messing",
+      "is": "messing"
+    }
+  },
+  {
+    "id": "alloy",
+    "tier": "core",
+    "gloss": "alloy",
+    "forms": {
+      "en": "alloy",
+      "sv": "legering",
+      "da": "Legering",
+      "nl": "allooi",
+      "de": "Legierung",
+      "af": "legering",
+      "nb": "legering",
+      "is": "málmblanda"
+    }
+  }
+]

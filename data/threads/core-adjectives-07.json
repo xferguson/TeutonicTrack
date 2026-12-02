@@ -1,0 +1,143 @@
+[
+  {
+    "id": "round",
+    "tier": "core",
+    "gloss": "round",
+    "forms": {
+      "en": "round",
+      "sv": "runda",
+      "da": "rund",
+      "nl": "rond",
+      "de": "rund",
+      "af": "rond",
+      "nb": "rund",
+      "is": "kringlóttur"
+    }
+  },
+  {
+    "id": "clean",
+    "tier": "core",
+    "gloss": "clean",
+    "forms": {
+      "en": "clean",
+      "sv": "ren",
+      "da": "ren",
+      "nl": "schoon",
+      "de": "rein",
+      "af": "skoon",
+      "nb": "ren",
+      "is": "hreinn"
+    },
+    "rules": {
+      "nl": [
+        "ea-oo"
+      ],
+      "af": [
+        "ea-oo"
+      ]
+    }
+  },
+  {
+    "id": "blue",
+    "tier": "core",
+    "gloss": "blue",
+    "forms": {
+      "en": "blue",
+      "sv": "blå",
+      "da": "blå",
+      "nl": "blauw",
+      "de": "blau",
+      "af": "blou",
+      "nb": "blå",
+      "is": "blár"
+    }
+  },
+  {
+    "id": "fast-speedy",
+    "tier": "core",
+    "gloss": "fast (speedy)",
+    "forms": {
+      "en": "fast (speedy)",
+      "sv": "snabb",
+      "da": "hurtig",
+      "nl": "spoedig",
+      "de": "schnell",
+      "af": "vinnig",
+      "nb": "rask",
+      "is": "fljótur"
+    },
+    "rules": {
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "pretty",
+    "tier": "core",
+    "gloss": "pretty",
+    "forms": {
+      "en": "pretty",
+      "sv": "vacker",
+      "da": "køn",
+      "nl": "aardig",
+      "de": "hübsch",
+      "af": "mooi",
+      "nb": "pen",
+      "is": "snotur"
+    }
+  },
+  {
+    "id": "personal",
+    "tier": "core",
+    "gloss": "personal",
+    "forms": {
+      "en": "personal",
+      "sv": "personlig",
+      "da": "personlig",
+      "nl": "persoonlijk",
+      "de": "persönlich",
+      "af": "persoonlik",
+      "nb": "personlig",
+      "is": "persónulegur"
+    }
+  },
+  {
+    "id": "low",
+    "tier": "core",
+    "gloss": "low",
+    "forms": {
+      "en": "low",
+      "sv": "låg",
+      "da": "lav",
+      "nl": "laag",
+      "de": "niedrig",
+      "af": "laag",
+      "nb": "lav",
+      "is": "lágur"
+    }
+  },
+  {
+    "id": "hot",
+    "tier": "core",
+    "gloss": "hot",
+    "forms": {
+      "en": "hot",
+      "sv": "het",
+      "da": "hed",
+      "nl": "heet",
+      "de": "heiss",
+      "af": "heet",
+      "nb": "het",
+      "is": "heitur"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "de": [
+        "t-ss"
+      ]
+    }
+  }
+]

@@ -1,0 +1,189 @@
+[
+  {
+    "id": "today",
+    "tier": "function",
+    "gloss": "today",
+    "forms": {
+      "en": "today",
+      "sv": "idag",
+      "da": "idag",
+      "nl": "heden",
+      "de": "heute",
+      "af": "vandag",
+      "nb": "i dag",
+      "is": "í dag"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "da": [
+        "ay-ag"
+      ],
+      "de": [
+        "d-t"
+      ],
+      "af": [
+        "ay-ag"
+      ],
+      "nb": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
+    }
+  },
+  {
+    "id": "in-time",
+    "tier": "function",
+    "gloss": "in time",
+    "forms": {
+      "en": "in time",
+      "sv": "i tid",
+      "da": "i Tide",
+      "nl": "op tijd",
+      "de": "rechtzeitig",
+      "af": "betyds",
+      "nb": "i tide",
+      "is": "í tæka tíð"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nl": [
+        "i-ij"
+      ],
+      "de": [
+        "i-ei"
+      ],
+      "af": [
+        "i-y"
+      ],
+      "nb": [
+        "i-i"
+      ]
+    }
+  },
+  {
+    "id": "sometimes",
+    "tier": "function",
+    "gloss": "sometimes",
+    "forms": {
+      "en": "sometimes",
+      "sv": "ibland",
+      "da": "untertiden",
+      "nl": "soms",
+      "de": "manchmal",
+      "af": "soms",
+      "nb": "noen ganger",
+      "is": "stundum"
+    }
+  },
+  {
+    "id": "as-soon-as",
+    "tier": "function",
+    "gloss": "as soon as",
+    "forms": {
+      "en": "as soon as",
+      "sv": "så snart som",
+      "da": "så snart som",
+      "nl": "zoodra als",
+      "de": "so bald als",
+      "af": "sodra",
+      "nb": "så snart som",
+      "is": "um leið og"
+    }
+  },
+  {
+    "id": "what-is-the-time",
+    "tier": "function",
+    "gloss": "what is the time?",
+    "forms": {
+      "en": "what is the time?",
+      "sv": "vad är klockan?",
+      "da": "hvad er Klokken?",
+      "nl": "hoe laat is het?",
+      "de": "wie spät ist es?",
+      "af": "hoe laat is dit?",
+      "nb": "hva er klokka?",
+      "is": "hvað er klukkan?"
+    },
+    "rules": {
+      "da": [
+        "wh-hv",
+        "t-d"
+      ],
+      "nb": [
+        "wh-hv"
+      ],
+      "is": [
+        "wh-hv"
+      ]
+    }
+  },
+  {
+    "id": "ever",
+    "tier": "function",
+    "gloss": "ever",
+    "forms": {
+      "en": "ever",
+      "sv": "någonsin",
+      "da": "nogensinde",
+      "nl": "ooit",
+      "de": "je",
+      "af": "ooit",
+      "nb": "noensinne",
+      "is": "nokkurn tíma"
+    }
+  },
+  {
+    "id": "again",
+    "tier": "function",
+    "gloss": "again",
+    "forms": {
+      "en": "again",
+      "sv": "igen",
+      "da": "igen",
+      "nl": "weder",
+      "de": "wieder",
+      "af": "weer",
+      "nb": "igjen",
+      "is": "aftur"
+    }
+  },
+  {
+    "id": "at-last",
+    "tier": "function",
+    "gloss": "at last",
+    "forms": {
+      "en": "at last",
+      "sv": "äntligen",
+      "da": "endelig",
+      "nl": "eindelijk",
+      "de": "endlich",
+      "af": "eindelik",
+      "nb": "endelig",
+      "is": "loksins"
+    }
+  },
+  {
+    "id": "once",
+    "tier": "function",
+    "gloss": "once",
+    "forms": {
+      "en": "once",
+      "sv": "engång",
+      "da": "en Gang",
+      "nl": "eens",
+      "de": "einst",
+      "af": "eenkeer",
+      "nb": "en gang",
+      "is": "einu sinni"
+    }
+  }
+]

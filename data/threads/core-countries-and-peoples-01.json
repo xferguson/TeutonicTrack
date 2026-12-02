@@ -1,0 +1,151 @@
+[
+  {
+    "id": "germany",
+    "tier": "core",
+    "gloss": "Germany",
+    "forms": {
+      "en": "Germany",
+      "sv": "Tyskland",
+      "da": "Tyskland",
+      "nl": "Duitsland",
+      "de": "Deutschland",
+      "af": "Duitsland",
+      "nb": "Tyskland",
+      "is": "Þýskaland"
+    }
+  },
+  {
+    "id": "europe",
+    "tier": "core",
+    "gloss": "Europe",
+    "forms": {
+      "en": "Europe",
+      "sv": "Europa",
+      "da": "Europa",
+      "nl": "Europa",
+      "de": "Europa",
+      "af": "Europa",
+      "nb": "Europa",
+      "is": "Evrópa"
+    }
+  },
+  {
+    "id": "china",
+    "tier": "core",
+    "gloss": "China",
+    "forms": {
+      "en": "China",
+      "sv": "Kina",
+      "da": "Kina",
+      "nl": "China",
+      "de": "China",
+      "af": "China",
+      "nb": "Kina",
+      "is": "Kína"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "da": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    }
+  },
+  {
+    "id": "russia",
+    "tier": "core",
+    "gloss": "Russia",
+    "forms": {
+      "en": "Russia",
+      "sv": "Ryssland",
+      "da": "Rusland",
+      "nl": "Rusland",
+      "de": "Russland",
+      "af": "Rusland",
+      "nb": "Russland",
+      "is": "Rússland"
+    }
+  },
+  {
+    "id": "france",
+    "tier": "core",
+    "gloss": "France",
+    "forms": {
+      "en": "France",
+      "sv": "Frankrike",
+      "da": "Frankrig",
+      "nl": "Frankrijk",
+      "de": "Frankreich",
+      "af": "Frankryk",
+      "nb": "Frankrike",
+      "is": "Frakkland"
+    }
+  },
+  {
+    "id": "america",
+    "tier": "core",
+    "gloss": "America",
+    "forms": {
+      "en": "America",
+      "sv": "Amerika",
+      "da": "Amerika",
+      "nl": "Amerika",
+      "de": "Amerika",
+      "af": "Amerika",
+      "nb": "Amerika",
+      "is": "Ameríka"
+    }
+  },
+  {
+    "id": "sweden",
+    "tier": "core",
+    "gloss": "Sweden",
+    "forms": {
+      "en": "Sweden",
+      "sv": "Sverige",
+      "da": "Sverrig",
+      "nl": "Zweden",
+      "de": "Schweden",
+      "af": "Swede",
+      "nb": "Sverige",
+      "is": "Svíþjóð"
+    }
+  },
+  {
+    "id": "england",
+    "tier": "core",
+    "gloss": "England",
+    "forms": {
+      "en": "England",
+      "sv": "England",
+      "da": "England",
+      "nl": "Engeland",
+      "de": "England",
+      "af": "Engeland",
+      "nb": "England",
+      "is": "England"
+    }
+  },
+  {
+    "id": "africa",
+    "tier": "core",
+    "gloss": "Africa",
+    "forms": {
+      "en": "Africa",
+      "sv": "Afrika",
+      "da": "Afrika",
+      "nl": "Afrika",
+      "de": "Afrika",
+      "af": "Afrika",
+      "nb": "Afrika",
+      "is": "Afríka"
+    }
+  }
+]

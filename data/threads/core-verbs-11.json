@@ -1,0 +1,127 @@
+[
+  {
+    "id": "to-save-from",
+    "tier": "core",
+    "gloss": "to save (from)",
+    "forms": {
+      "en": "to save (from)",
+      "sv": "rädda",
+      "da": "redde",
+      "nl": "redden",
+      "de": "retten",
+      "af": "red",
+      "nb": "redde",
+      "is": "bjarga"
+    }
+  },
+  {
+    "id": "to-ask-beg",
+    "tier": "core",
+    "gloss": "to ask (beg)",
+    "forms": {
+      "en": "to ask (beg)",
+      "sv": "bedja",
+      "da": "bede",
+      "nl": "vragen",
+      "de": "bitten",
+      "af": "vra",
+      "nb": "be",
+      "is": "biðja"
+    }
+  },
+  {
+    "id": "to-die",
+    "tier": "core",
+    "gloss": "to die",
+    "forms": {
+      "en": "to die",
+      "sv": "dö",
+      "da": "dø",
+      "nl": "sterven",
+      "de": "sterben",
+      "af": "sterf",
+      "nb": "dø",
+      "is": "deyja"
+    }
+  },
+  {
+    "id": "to-stop-make-a-halt",
+    "tier": "core",
+    "gloss": "to stop (make a halt)",
+    "forms": {
+      "en": "to stop (make a halt)",
+      "sv": "stanna",
+      "da": "standse",
+      "nl": "stoppen",
+      "de": "anhalten",
+      "af": "stilhou",
+      "nb": "stoppe",
+      "is": "stansa"
+    }
+  },
+  {
+    "id": "to-talk",
+    "tier": "core",
+    "gloss": "to talk",
+    "forms": {
+      "en": "to talk",
+      "sv": "prata",
+      "da": "snakke",
+      "nl": "praten",
+      "de": "plaudern",
+      "af": "gesels",
+      "nb": "prate",
+      "is": "spjalla"
+    }
+  },
+  {
+    "id": "to-lose",
+    "tier": "core",
+    "gloss": "to lose",
+    "forms": {
+      "en": "to lose",
+      "sv": "tappa",
+      "da": "tabe",
+      "nl": "verliezen",
+      "de": "verlieren",
+      "af": "verloor",
+      "nb": "miste",
+      "is": "tapa"
+    },
+    "rules": {
+      "da": [
+        "o-e"
+      ]
+    }
+  },
+  {
+    "id": "to-expect",
+    "tier": "core",
+    "gloss": "to expect",
+    "forms": {
+      "en": "to expect",
+      "sv": "vänta",
+      "da": "forvente",
+      "nl": "verwachten",
+      "de": "erwarten",
+      "af": "verwag",
+      "nb": "forvente",
+      "is": "búast við"
+    }
+  },
+  {
+    "id": "to-land",
+    "tier": "core",
+    "gloss": "to land",
+    "forms": {
+      "en": "to land",
+      "sv": "landa",
+      "da": "lande",
+      "nl": "landen",
+      "de": "landen",
+      "af": "land",
+      "nb": "lande",
+      "is": "lenda"
+    }
+  }
+]
