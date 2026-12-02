@@ -1,0 +1,32 @@
+/* Journey map: an illuminated interlace grid. Done nodes are inked, unlocked outlined, locked faint. */
+.journey { display: flex; flex-direction: column; gap: 0.75rem; }
+.journey h2, .journey p { margin: 0; }
+.map { display: flex; flex-direction: column; align-items: stretch; }
+.row { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; margin: 0; padding: 0; list-style: none; }
+.row li { flex: 1 1 8rem; max-width: 14rem; display: flex; }
+
+/* the plait between rows: two crossing diagonals, like knotwork */
+.plait {
+  height: 1.75rem; margin: 0.25rem 0;
+  background:
+    repeating-linear-gradient(45deg, transparent 0 0.5rem, var(--border) 0.5rem 0.6rem),
+    repeating-linear-gradient(-45deg, transparent 0 0.5rem, var(--border) 0.5rem 0.6rem);
+  border-block: 1px solid var(--border);
+}
+
+.node {
+  display: flex; flex-direction: column; gap: 0.125rem; align-items: center; width: 100%; min-height: 5rem;
+  padding: 0.75rem 0.5rem; border-radius: 0.5rem; background: var(--card); color: var(--fg); font: inherit; text-align: center;
+}
+.node .kind { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.node .title { font-size: 1.1rem; }
+.node .state, .node .count { font-size: 0.8rem; color: var(--muted); }
+.node.done { border: 2px solid var(--accent); background: var(--accent); color: var(--bg); }
+.node.done .kind, .node.done .state, .node.done .count { color: var(--bg); }
+.node.unlocked { border: 2px solid var(--accent); }
+.node.locked { border: 1px dashed var(--border); opacity: 0.55; }
+.node[aria-current='true'] { outline: 3px double var(--fg); outline-offset: 3px; }
+.node:not(:disabled) { cursor: pointer; }
+@media (prefers-reduced-motion: no-preference) {
+  .node { transition: background-color 0.2s, border-color 0.2s; }
+}

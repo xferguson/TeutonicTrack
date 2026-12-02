@@ -1,0 +1,5 @@
+/* The Settings screen. */
+.toggle { display: flex; gap: var(--space-2); align-items: center; min-height: var(--tap); }
+.languages { border: 1px solid var(--border); border-radius: var(--radius); margin: var(--space-4) 0; padding: var(--space-2) var(--space-4); }
+.languages p { margin: 0 0 var(--space-1); font-size: var(--text-small); }
+.languages .code { min-width: 1.75rem; font-size: 0.8rem; letter-spacing: 0.1em; color: var(--muted); }
