@@ -171,7 +171,7 @@ test('each form carries its language, for screen readers and styling', async ({ 
 });
 
 test('with sound on, all four forms are spoken', async ({ page }) => {
-  await fakeSpeech(page, ['de-DE', 'nl-NL', 'en-GB', 'sv-SE', 'is-IS']);
+  await fakeSpeech(page, ['de-DE', 'nl-NL', 'en-GB', 'sv-SE', 'da-DK', 'is-IS']);
   await page.goto('#/settings');
   await page.getByRole('checkbox', { name: /Speak words/ }).check();
   await seedPairs(page, 5);
