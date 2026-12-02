@@ -1,6 +1,6 @@
 # W2 Themed Journey graph
 
-Status: in review
+Status: done (PR #60)
 
 Depends on: none (built against fixtures in the W1 formats)
 
