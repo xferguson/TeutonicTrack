@@ -13,7 +13,7 @@ The decision behind it is `docs/adr/2026-12-02-word-sheet-is-first-content.md`.
 
 - **Wave 1, start at once, in parallel:** W1, W2, W5, W6, W7.
   None of them shares a file with another.
-- **Wave 2:** W3 (needs W1 and W2), W4 (needs W1), W8 (needs W1 and a decision from the user).
+- **Wave 2:** W3 (needs W1 and W2), W4 (needs W1), W8 (needs W1; colour tiles by gender, as the user chose).
 - **Wave 3:** W9 (needs W1 and W4), W10 (needs W2 and W4).
 
 One session can orchestrate two workers at a time, so three sessions can clear wave 1 together.
