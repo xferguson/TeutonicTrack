@@ -14,4 +14,7 @@ describe('parseRoute', () => {
     expect(parseRoute('')).toBe('loom');
     expect(parseRoute('#/nope')).toBe('loom');
   });
+  it('sends an old #/tapestry bookmark to the Loom', () => {
+    expect(parseRoute('#/tapestry')).toBe('loom');
+  });
 });

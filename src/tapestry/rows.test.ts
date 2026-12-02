@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { addWeave, parseTapestry, summarise } from './rows';
+import { addWeave, parseTapestry } from './rows';
 
 describe('addWeave', () => {
   it('adds a first row', () => {
@@ -55,28 +55,5 @@ describe('parseTapestry', () => {
       { threadId: 'a', langs: ['de'], weaves: 1 },
       { threadId: 'f', langs: ['de', 'nl'], weaves: 1 },
     ]);
-  });
-});
-
-describe('summarise', () => {
-  const gloss = (id: string) => (id === 'water' ? 'water' : undefined);
-  it('says none woven for zero rows', () => {
-    expect(summarise([], gloss)).toBe('No rows woven yet.');
-  });
-  it('uses singular for one row', () => {
-    expect(summarise([{ threadId: 'water', langs: ['de', 'nl'], weaves: 1 }], gloss)).toBe(
-      '1 row woven. water: German, Dutch.',
-    );
-  });
-  it('lists many rows and falls back to the id for unknown threads', () => {
-    expect(
-      summarise(
-        [
-          { threadId: 'water', langs: ['de'], weaves: 1 },
-          { threadId: 'gone', langs: ['sv'], weaves: 2 },
-        ],
-        gloss,
-      ),
-    ).toBe('2 rows woven. water: German. gone: Swedish.');
   });
 });

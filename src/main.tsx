@@ -19,7 +19,6 @@ import { DriftScreen } from './screens/DriftScreen';
 import { LoomScreen } from './screens/LoomScreen';
 import { SettingsScreen } from './screens/SettingsScreen';
 import { ShiftLabScreen } from './screens/ShiftLabScreen';
-import { TapestryScreen } from './screens/TapestryScreen';
 import { activeLangs, loadSettings, settingsLoaded } from './settings/store';
 import { requestPersistentStorage } from './storage';
 
@@ -46,7 +45,6 @@ const updateSW = registerSW({
 const NAV: [Route, string][] = [
   ['loom', 'Loom'],
   ['journey', 'Journey'],
-  ['tapestry', 'Tapestry'],
   ['shift-lab', 'Shift Lab'],
   ['drift', 'Drift'],
   ['settings', 'Settings'],
@@ -76,8 +74,6 @@ function Screen() {
       if (loadError.value) return <p role="alert">Could not load the journey map: {loadError.value}</p>;
       if (!graph.value) return <p class="muted">Loading…</p>;
       return <JourneyScreen graph={graph.value} />;
-    case 'tapestry':
-      return <TapestryScreen threads={threads.value ?? []} />;
     case 'shift-lab':
       return <ShiftLabScreen speaker={speaker} threads={threads.value} />;
     case 'drift':
