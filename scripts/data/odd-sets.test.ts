@@ -103,7 +103,7 @@ describe('buildOddSets', () => {
     expect(s.odd).toBe('da');
     expect(s.items.find((i) => i.lang === 'da')?.form).toBe('Sky');
     expect(s.reviewed).toBe(false);
-    expect(s.source).toBe('Wiktionary: Wolke, wolk, moln, Sky (found by spelling; roots not checked)');
+    expect(s.source).toBe('Word sheet, found by spelling (roots not checked); check against Wiktionary: Wolke, wolk, moln, Sky');
     expect(s.reason).toContain('Danish');
     expect(s.reason).toContain('Sky');
     expect(() => validateDrift({ pairs: [], oddSets: [s] })).not.toThrow();

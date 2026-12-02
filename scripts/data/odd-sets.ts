@@ -119,7 +119,7 @@ function toOddSet(c: Candidate): OddSet {
     items: order.map((lang) => ({ lang, form: f(lang) })),
     odd: c.odd,
     reason: `${names(c.alike)} use forms that look alike (${c.alike.map(f).join(', ')}). ${language(c.odd).name} ${f(c.odd)} looks like a different word.`,
-    source: `Wiktionary: ${order.map(f).join(', ')} (found by spelling; roots not checked)`,
+    source: `Word sheet, found by spelling (roots not checked); check against Wiktionary: ${order.map(f).join(', ')}`,
     reviewed: false,
   };
 }
