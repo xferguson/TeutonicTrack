@@ -1,6 +1,6 @@
 # W10 Sound-rule Journey nodes
 
-Status: planned
+Status: in progress
 
 Depends on: W2, W4
 
