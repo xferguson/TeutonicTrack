@@ -19,6 +19,18 @@ const placement = (threadId = 'water', lang: 'de' | 'nl' = 'de', result: 'correc
   events.emit('placement', { threadId, lang, result, priorMisses: 0 });
 const storedCount = async () => (await getDB()).count('cards');
 
+describe('card store with cards from older content', () => {
+  it('loads cards for thread ids the content no longer has, without throwing', async () => {
+    const stop = startScheduling(() => NOW);
+    placement('gone-from-the-sheet', 'nl');
+    await vi.waitFor(async () => expect(await storedCount()).toBe(1));
+    stop();
+    resetCardsForTests();
+    await loadCards();
+    expect(cards.value.get(cardId('gone-from-the-sheet', 'nl'))?.reps).toBe(1);
+  });
+});
+
 describe('card store', () => {
   it('records placement events as cards and persists them', async () => {
     const stop = startScheduling(() => NOW);
