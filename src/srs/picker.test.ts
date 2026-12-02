@@ -14,6 +14,13 @@ const withDue = (id: string, daysFromNow: number, lang: 'de' | 'nl' = 'de'): Car
 });
 const base = { active: ['de', 'nl'] as ('de' | 'nl')[], now: NOW };
 
+describe('pickNext with cards from older content', () => {
+  it('ignores cards whose thread is no longer in the list', () => {
+    const threads = [t('a'), t('b')];
+    expect(pickNext({ ...base, threads, cards: cardsOf(withDue('gone', -9)) }).id).toBe('a');
+  });
+});
+
 describe('pickNext', () => {
   it('serves the most overdue due thread first', () => {
     const threads = [t('a'), t('b'), t('c')];

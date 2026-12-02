@@ -1,65 +1,68 @@
 import { expect, test, type Page } from '@playwright/test';
-import { currentClue, currentThread, solveRound } from './loom';
-import { storedSetting } from './support/idb';
+import type { LangCode, Thread } from '../src/contracts/content';
+import { GENDER_INFO } from '../src/lang/genderColours';
+import { currentClue, currentThread, solveRound, threadsOfFile } from './loom';
+import { seedStore, storedSetting } from './support/idb';
 import { seedStrongCards } from './support/strongCards';
 
-// the sample threads carry no gender, so give every bundled thread one: German feminine, Dutch common
-test.use({ serviceWorkers: 'block' });
+// The sheet's nouns carry their genders. The animals node holds only nouns, each with a German and a Dutch gender.
+const NOUN_NODE = 'core-animals-01';
+const nouns: Thread[] = threadsOfFile(`${NOUN_NODE}.json`);
 
-const THREAD_START = /id:`[a-z-]+`,tier:`(?:function|core)`,/g;
-
-async function withGenders(page: Page) {
-  let applied = 0;
-  await page.route('**/assets/*.js', async (route) => {
-    const res = await route.fetch();
-    const source = await res.text();
-    const body = source.replace(THREAD_START, (m) => {
-      applied++;
-      return `${m}gender:{de:\`f\`,nl:\`c\`},`;
-    });
-    await route.fulfill({ response: res, body });
-  });
-  return () => expect(applied, 'no bundled thread was given a gender: the bundle format changed').toBeGreaterThan(0);
-}
-
+const loom = (page: Page) => page.getByRole('region', { name: 'The Loom' });
 const fray = (page: Page) => page.locator('.fray');
 const word = (page: Page) => fray(page).getByRole('group', { name: /word to rebuild$/ });
 
-async function reachFray(page: Page) {
-  const assertApplied = await withGenders(page);
+/** What the learner should be shown for `thread`'s form in `lang`. */
+function expected(thread: Thread, lang: LangCode) {
+  const g = thread.gender?.[lang];
+  if (!g) throw new Error(`${thread.id} has no ${lang} gender; the ${NOUN_NODE} fixture assumption broke`);
+  return GENDER_INFO[g];
+}
+
+/** Choose the all-noun Journey node, so the Loom plays only nouns. */
+async function openNounNode(page: Page) {
   await page.goto('#/loom');
   await currentClue(page);
+  await seedStore(page, 'journey', 'chosen', NOUN_NODE);
+  await page.reload();
+}
+
+/** On the noun node, with strong cards, weave the first (plain) round and go on to a frayed noun. */
+async function reachFray(page: Page) {
+  await openNounNode(page);
   await seedStrongCards(page);
   await page.reload();
   await solveRound(page);
   await page.getByRole('button', { name: 'Next ▸' }).click();
   await expect(fray(page)).toBeVisible();
-  assertApplied();
+  const lang = (await fray(page).getAttribute('data-lang')) as LangCode;
+  const shown = (await fray(page).getAttribute('data-word'))!;
+  const thread = nouns.find((t) => t.forms[lang] === shown);
+  if (!thread) throw new Error(`the frayed word "${shown}" is not in ${NOUN_NODE}`);
+  return expected(thread, lang);
 }
 
 test('a frayed noun is tinted by gender with a text mark, a name and a legend', async ({ page }) => {
-  await reachFray(page);
-  const lang = (await fray(page).getAttribute('data-lang'))!;
-  const [mark, name] = lang === 'de' ? ['f', 'feminine'] : ['c', 'common'];
+  const g = await reachFray(page);
   await expect(word(page)).toHaveClass(/gendered/);
-  await expect(fray(page).locator('.gender-mark [aria-hidden]')).toHaveText(mark);
-  await expect(word(page)).toHaveAccessibleDescription(name);
+  await expect(fray(page).locator('.gender-mark [aria-hidden]')).toHaveText(g.mark);
+  await expect(word(page)).toHaveAccessibleDescription(g.name);
   // the existing name is untouched
   await expect(word(page)).toHaveAccessibleName(/word to rebuild$/);
-  await expect(page.locator('.gender-legend')).toContainText(name);
+  await expect(page.locator('.gender-legend')).toContainText(g.name);
 });
 
 test('Loom tray tiles are tinted by gender, keep their names, and are described by the gender', async ({ page }) => {
-  const assertApplied = await withGenders(page);
-  await page.goto('#/loom');
+  await openNounNode(page);
   const thread = await currentThread(page);
-  assertApplied();
-  const tile = page.getByRole('region', { name: 'The Loom' }).getByRole('button', { name: thread.forms.de!, exact: true }).first();
-  await expect(tile).toHaveClass(/gendered/);
-  await expect(tile.locator('.gender-mark')).toHaveText('f');
-  await expect(tile).toHaveAccessibleDescription('feminine');
-  const nl = page.getByRole('region', { name: 'The Loom' }).getByRole('button', { name: thread.forms.nl!, exact: true }).first();
-  if (thread.forms.nl !== thread.forms.de) await expect(nl).toHaveAccessibleDescription('common');
+  for (const lang of ['de', 'nl'] as const) {
+    const g = expected(thread, lang);
+    const tile = loom(page).getByRole('button', { name: thread.forms[lang]!, exact: true }).first();
+    await expect(tile).toHaveClass(/gendered/);
+    await expect(tile.locator('.gender-mark')).toHaveText(g.mark);
+    await expect(tile).toHaveAccessibleDescription(g.name);
+  }
 });
 
 test('the Settings toggle turns the tint off and keeps the marks, and the choice survives a reload', async ({ page }) => {
@@ -76,14 +79,11 @@ test('the Settings toggle turns the tint off and keeps the marks, and the choice
   await expect(fray(page).locator('.gender-mark')).toBeVisible();
 });
 
-test('nothing is tinted when the data has no gender', async ({ page }) => {
+test('nothing is tinted when the words have no gender (the opening little words)', async ({ page }) => {
   await page.goto('#/loom');
-  await currentClue(page);
-  await seedStrongCards(page);
-  await page.reload();
-  await solveRound(page);
-  await page.getByRole('button', { name: 'Next ▸' }).click();
-  await expect(fray(page)).toBeVisible();
+  const thread = await currentThread(page);
+  expect(thread.gender, `the opening thread "${thread.id}" was expected to be an ungendered little word`).toBeUndefined();
+  await expect(loom(page).locator('.tile').first()).toBeVisible();
   await expect(page.locator('.gendered')).toHaveCount(0);
   await expect(page.locator('.gender-mark')).toHaveCount(0);
 });

@@ -1,5 +1,5 @@
 import { expect, type Page } from '@playwright/test';
-import threads from '../data/sample/threads.json' with { type: 'json' };
+import { readdirSync, readFileSync } from 'node:fs';
 import type { LangCode, Thread } from '../src/contracts/content';
 import { LANGUAGES } from '../src/lang/languages';
 
@@ -9,6 +9,16 @@ import { LANGUAGES } from '../src/lang/languages';
  */
 
 const CLUE = /^English corner: (.+)$/;
+
+const THREAD_DIR = new URL('../data/threads/', import.meta.url);
+
+/** The threads in one generated node file, e.g. `function-time-01.json`. */
+export const threadsOfFile = (name: string): Thread[] => JSON.parse(readFileSync(new URL(name, THREAD_DIR), 'utf8')) as Thread[];
+
+/** Every thread the app serves (the sheet content), read from the generated files. */
+export const allThreads: Thread[] = readdirSync(THREAD_DIR)
+  .filter((f) => f.endsWith('.json'))
+  .flatMap(threadsOfFile);
 
 /** The English clue currently shown on the Loom. */
 export async function currentClue(page: Page): Promise<string> {
@@ -21,8 +31,8 @@ export async function currentClue(page: Page): Promise<string> {
 /** The thread whose English form is on the board (English forms are unique; a unit test checks it). */
 export async function currentThread(page: Page): Promise<Thread> {
   const clue = await currentClue(page);
-  const thread = (threads as Thread[]).find((t) => t.forms.en === clue);
-  if (!thread) throw new Error(`no sample thread has the English form "${clue}"`);
+  const thread = allThreads.find((t) => t.forms.en === clue);
+  if (!thread) throw new Error(`no thread has the English form "${clue}"`);
   return thread;
 }
 
