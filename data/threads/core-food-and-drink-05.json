@@ -17,6 +17,13 @@
       "de": [
         "ee-ie"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -40,6 +47,13 @@
       "is": [
         "d-eth"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -55,6 +69,14 @@
       "af": "asyn",
       "nb": "eddik",
       "is": "edik"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -70,6 +92,14 @@
       "af": "slagroom",
       "nb": "pisket krem",
       "is": "þeyttur rjómi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -90,6 +120,14 @@
       "is": [
         "ch-k"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -105,6 +143,14 @@
       "af": "brandewyn",
       "nb": "konjakk",
       "is": "koníak"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -120,6 +166,14 @@
       "af": "kalfsvleis",
       "nb": "kalvekjøtt",
       "is": "kálfakjöt"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -135,6 +189,14 @@
       "af": "skaapvleis",
       "nb": "fårekjøtt",
       "is": "kindakjöt"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -150,6 +212,14 @@
       "af": "appelwyn",
       "nb": "eplevin",
       "is": "eplavín"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   }
 ]

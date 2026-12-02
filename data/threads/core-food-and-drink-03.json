@@ -12,6 +12,14 @@
       "af": "drank",
       "nb": "drikke",
       "is": "drykkur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -36,6 +44,14 @@
         "ea-o-umlaut",
         "t-d"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -56,6 +72,14 @@
       "de": [
         "d-t"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -71,6 +95,14 @@
       "af": "broodjie",
       "nb": "rundstykke",
       "is": "brauðbolla"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -86,6 +118,14 @@
       "af": "sous",
       "nb": "saus",
       "is": "sósa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -101,6 +141,14 @@
       "af": "spek",
       "nb": "bacon",
       "is": "beikon"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -130,6 +178,14 @@
       "nb": [
         "ea-o-umlaut"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -145,6 +201,14 @@
       "af": "worsie",
       "nb": "pølse",
       "is": "pylsa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -169,6 +233,14 @@
         "p-pf",
         "p-f"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

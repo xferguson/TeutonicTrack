@@ -12,6 +12,14 @@
       "af": "vlakte",
       "nb": "slette",
       "is": "slétta"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "wolk",
       "nb": "sky",
       "is": "ský"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "spruit",
       "nb": "bekk",
       "is": "lækur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -57,6 +81,14 @@
       "af": "mis",
       "nb": "tåke",
       "is": "þoka"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -72,6 +104,14 @@
       "af": "weerlig",
       "nb": "lyn",
       "is": "elding"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -92,6 +132,14 @@
       "nl": [
         "f-v"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -127,6 +175,14 @@
       "is": [
         "th-eth"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -142,6 +198,14 @@
       "af": "dam",
       "nb": "dam",
       "is": "tjörn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   }
 ]

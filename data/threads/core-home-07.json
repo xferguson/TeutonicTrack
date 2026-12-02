@@ -20,6 +20,14 @@
       "nb": [
         "oo-o"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -35,6 +43,14 @@
       "af": "strykyster",
       "nb": "strykejern",
       "is": "straujárn"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -70,6 +86,14 @@
       "is": [
         "sh-sk"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -99,6 +123,14 @@
       "nb": [
         "ch-k"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -114,6 +146,14 @@
       "af": "snippermandjie",
       "nb": "papirkurv",
       "is": "ruslakarfa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -146,6 +186,14 @@
       "nb": [
         "th-d"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -161,6 +209,14 @@
       "af": "laken",
       "nb": "laken",
       "is": "lak"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -176,6 +232,14 @@
       "af": "rolgordyn",
       "nb": "rullegardin",
       "is": "rúllugardína"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   }
 ]

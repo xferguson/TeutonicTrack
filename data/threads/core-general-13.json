@@ -12,6 +12,14 @@
       "af": "risiko",
       "nb": "risiko",
       "is": "áhætta"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "verbinding",
       "nb": "forbindelse",
       "is": "samband"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "koop",
       "nb": "kjøp",
       "is": "kaup"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -57,6 +81,14 @@
       "af": "gevolg",
       "nb": "følge",
       "is": "afleiðing"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -72,6 +104,14 @@
       "af": "beweging",
       "nb": "bevegelse",
       "is": "hreyfing"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -87,6 +127,14 @@
       "af": "massa",
       "nb": "masse",
       "is": "massi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -102,6 +150,14 @@
       "af": "verlies",
       "nb": "tap",
       "is": "tap"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -117,6 +173,14 @@
       "af": "verlede",
       "nb": "fortid",
       "is": "fortíð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   }
 ]

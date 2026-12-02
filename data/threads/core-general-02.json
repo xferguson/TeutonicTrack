@@ -12,6 +12,14 @@
       "af": "naam",
       "nb": "navn",
       "is": "nafn"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "land",
       "nb": "land",
       "is": "land"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "vraag",
       "nb": "spørsmål",
       "is": "spurning"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -62,6 +86,14 @@
       "de": [
         "p-f"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -103,6 +135,14 @@
         "th-thorn",
         "nk-kk"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -123,6 +163,14 @@
       "de": [
         "v-b"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -138,6 +186,14 @@
       "af": "aantal",
       "nb": "antall",
       "is": "fjöldi"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "f",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -184,6 +240,14 @@
         "th-eth",
         "ea-au"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -199,6 +263,14 @@
       "af": "rol",
       "nb": "rolle",
       "is": "hlutverk"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   }
 ]

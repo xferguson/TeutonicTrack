@@ -36,6 +36,14 @@
       "is": [
         "sh-sk"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -51,6 +59,14 @@
       "af": "eend",
       "nb": "and",
       "is": "önd"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -66,6 +82,14 @@
       "af": "stert",
       "nb": "hale",
       "is": "skott"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -89,6 +113,14 @@
       "af": [
         "f-v"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -104,6 +136,14 @@
       "af": "horing",
       "nb": "horn",
       "is": "horn"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -139,6 +179,14 @@
       "is": [
         "ou-u-acute"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -154,6 +202,14 @@
       "af": "koei",
       "nb": "ku",
       "is": "kýr"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -169,6 +225,14 @@
       "af": "vark",
       "nb": "gris",
       "is": "svín"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -192,6 +256,14 @@
       "af": [
         "f-v"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   }
 ]

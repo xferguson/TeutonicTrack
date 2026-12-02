@@ -12,6 +12,14 @@
       "af": "stewel",
       "nb": "støvel",
       "is": "stígvél"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "onderbroek",
       "nb": "underbukse",
       "is": "nærbuxur"
+    },
+    "gender": {
+      "sv": "pl",
+      "da": "pl",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "pl"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "kam",
       "nb": "kam",
       "is": "kambur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -57,6 +81,14 @@
       "af": "vuurhoutjie",
       "nb": "fyrstikk",
       "is": "eldspýta"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -72,6 +104,14 @@
       "af": "sambreel",
       "nb": "paraply",
       "is": "regnhlíf"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -87,6 +127,14 @@
       "af": "borsel",
       "nb": "børste",
       "is": "bursti"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -102,6 +150,14 @@
       "af": "spons",
       "nb": "svamp",
       "is": "svampur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -117,6 +173,14 @@
       "af": "mou",
       "nb": "erme",
       "is": "ermi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -149,6 +213,14 @@
       "af": [
         "th-d"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

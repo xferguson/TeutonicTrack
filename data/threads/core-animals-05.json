@@ -12,6 +12,14 @@
       "af": "vlermuis",
       "nb": "flaggermus",
       "is": "leðurblaka"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "pels",
       "nb": "pels",
       "is": "feldur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "haas",
       "nb": "hare",
       "is": "héri"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -57,6 +81,14 @@
       "af": "donkie",
       "nb": "esel",
       "is": "asni"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -83,6 +115,14 @@
       "is": [
         "w-loss"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -98,6 +138,14 @@
       "af": "tongvis",
       "nb": "tunge",
       "is": "sólflúra"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -113,6 +161,14 @@
       "af": "gans",
       "nb": "gås",
       "is": "gæs"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -128,6 +184,14 @@
       "af": "duif",
       "nb": "due",
       "is": "dúfa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -143,6 +207,14 @@
       "af": "uil",
       "nb": "ugle",
       "is": "ugla"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   }
 ]

@@ -12,6 +12,14 @@
       "af": "wanhoop",
       "nb": "fortvilelse",
       "is": "örvænting"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -35,6 +43,14 @@
       "nb": [
         "ou-u"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -50,6 +66,14 @@
       "af": "lawaai",
       "nb": "larm",
       "is": "hávaði"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -65,6 +89,14 @@
       "af": "opmerking",
       "nb": "bemerkning",
       "is": "athugasemd"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -80,6 +112,14 @@
       "af": "verspreiding",
       "nb": "fordeling",
       "is": "dreifing"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -95,6 +135,14 @@
       "af": "onskuld",
       "nb": "uskyld",
       "is": "sakleysi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -110,6 +158,14 @@
       "af": "ewewig",
       "nb": "likevekt",
       "is": "jafnvægi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -125,6 +181,14 @@
       "af": "sensasie",
       "nb": "sensasjon",
       "is": "uppnám"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
     }
   }
 ]

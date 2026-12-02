@@ -12,6 +12,14 @@
       "af": "verandering",
       "nb": "endring",
       "is": "breyting"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "graad",
       "nb": "grad",
       "is": "stig"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "verhaal",
       "nb": "fortelling",
       "is": "saga"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -57,6 +81,14 @@
       "af": "helfte",
       "nb": "halvdel",
       "is": "helmingur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -72,6 +104,14 @@
       "af": "oorwinning",
       "nb": "seier",
       "is": "sigur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -87,6 +127,14 @@
       "af": "punt",
       "nb": "spiss",
       "is": "oddur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -102,6 +150,14 @@
       "af": "grootte",
       "nb": "størrelse",
       "is": "stærð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -117,6 +173,14 @@
       "af": "waarheid",
       "nb": "sannhet",
       "is": "sannleikur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

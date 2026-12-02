@@ -12,6 +12,14 @@
       "af": "doeane",
       "nb": "toll",
       "is": "tollur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -27,6 +35,14 @@
       "af": "lokomotief",
       "nb": "lokomotiv",
       "is": "eimreið"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -42,6 +58,14 @@
       "af": "kondukteur",
       "nb": "konduktør",
       "is": "lestarvörður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -57,6 +81,14 @@
       "af": "rooster",
       "nb": "rutetabell",
       "is": "áætlun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -80,6 +112,14 @@
       "nb": [
         "oo-o"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -100,6 +140,14 @@
       "de": [
         "umlaut-e-ae"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -115,6 +163,14 @@
       "af": "kompartement",
       "nb": "kupé",
       "is": "lestarklefi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -141,6 +197,14 @@
       "de": [
         "ay-ag"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -156,6 +220,14 @@
       "af": "stasiemeester",
       "nb": "stasjonssjef",
       "is": "stöðvarstjóri"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]

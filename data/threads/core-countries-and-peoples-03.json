@@ -12,6 +12,13 @@
       "af": "Amerikaner",
       "nb": "amerikaner",
       "is": "Bandaríkjamaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -27,6 +34,14 @@
       "af": "Switserland",
       "nb": "Sveits",
       "is": "Sviss"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -42,6 +57,13 @@
       "af": "Pole",
       "nb": "Polen",
       "is": "Pólland"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -68,6 +90,13 @@
       "af": [
         "ee-ie"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -83,6 +112,13 @@
       "af": "Oostenryk",
       "nb": "Østerrike",
       "is": "Austurríki"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -98,6 +134,13 @@
       "af": "Asië",
       "nb": "Asia",
       "is": "Asía"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -113,6 +156,13 @@
       "af": "België",
       "nb": "Belgia",
       "is": "Belgía"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -128,6 +178,13 @@
       "af": "Ierland",
       "nb": "Irland",
       "is": "Írland"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -143,6 +200,13 @@
       "af": "Holland",
       "nb": "Holland",
       "is": "Holland"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
     }
   }
 ]

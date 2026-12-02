@@ -30,6 +30,14 @@
         "th-eth",
         "ea-au"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -45,6 +53,14 @@
       "af": "voorwaarde",
       "nb": "betingelse",
       "is": "skilyrði"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -60,6 +76,14 @@
       "af": "breuk",
       "nb": "brudd",
       "is": "brot"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -75,6 +99,14 @@
       "af": "wraak",
       "nb": "hevn",
       "is": "hefnd"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -90,6 +122,14 @@
       "af": "ontdekking",
       "nb": "oppdagelse",
       "is": "uppgötvun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -105,6 +145,14 @@
       "af": "voorneme",
       "nb": "hensikt",
       "is": "ásetningur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -120,6 +168,14 @@
       "af": "woede",
       "nb": "sinne",
       "is": "reiði"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -135,6 +191,13 @@
       "af": "lesing",
       "nb": "foredrag",
       "is": "fyrirlestur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "nb": "n",
+      "is": "m"
     }
   }
 ]

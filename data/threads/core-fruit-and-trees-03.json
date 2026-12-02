@@ -12,6 +12,14 @@
       "af": "peer",
       "nb": "pære",
       "is": "pera"
+    },
+    "gender": {
+      "sv": "pl",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -35,6 +43,14 @@
       "af": [
         "ow-g"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -73,6 +89,14 @@
       "is": [
         "ch-k"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -88,6 +112,14 @@
       "af": "pynappel",
       "nb": "ananas",
       "is": "ananas"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -103,6 +135,14 @@
       "af": "bas",
       "nb": "bark",
       "is": "börkur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -118,6 +158,14 @@
       "af": "druiwe",
       "nb": "druer",
       "is": "vínber"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "pl",
+      "is": "pl"
     }
   },
   {
@@ -156,6 +204,14 @@
       "is": [
         "ch-k"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -171,6 +227,14 @@
       "af": "aarbei",
       "nb": "jordbær",
       "is": "jarðarber"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
     }
   }
 ]

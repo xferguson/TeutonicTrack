@@ -17,6 +17,14 @@
       "sv": [
         "ou-u"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -37,6 +45,14 @@
       "nl": [
         "th-d"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -57,6 +73,14 @@
       "nl": [
         "th-d"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -72,6 +96,14 @@
       "af": "broers en susters",
       "nb": "søsken",
       "is": "systkini"
+    },
+    "gender": {
+      "sv": "pl",
+      "da": "pl",
+      "nl": "c",
+      "de": "pl",
+      "nb": "pl",
+      "is": "pl"
     }
   },
   {
@@ -92,6 +124,14 @@
       "is": [
         "ch-k"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -107,6 +147,14 @@
       "af": "egskeiding",
       "nb": "skilsmisse",
       "is": "skilnaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -122,6 +170,14 @@
       "af": "familielid",
       "nb": "slektning",
       "is": "ættingi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -142,6 +198,14 @@
       "de": [
         "t-z"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -157,6 +221,14 @@
       "af": "van",
       "nb": "etternavn",
       "is": "eftirnafn"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   }
 ]

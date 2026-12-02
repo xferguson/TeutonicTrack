@@ -23,6 +23,14 @@
       "af": [
         "dge-gg"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -38,6 +46,14 @@
       "af": "hospitaal",
       "nb": "sykehus",
       "is": "sjúkrahús"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -53,6 +69,14 @@
       "af": "biblioteek",
       "nb": "bibliotek",
       "is": "bókasafn"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -68,6 +92,14 @@
       "af": "hawe",
       "nb": "havn",
       "is": "höfn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -83,6 +115,14 @@
       "af": "kasteel",
       "nb": "slott",
       "is": "kastali"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -110,6 +150,14 @@
       "af": [
         "th-d"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -136,6 +184,14 @@
       "nb": [
         "th-t"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -151,6 +207,14 @@
       "af": "stadsaal",
       "nb": "rådhus",
       "is": "ráðhús"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -166,6 +230,14 @@
       "af": "fabriek",
       "nb": "fabrikk",
       "is": "verksmiðja"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -181,6 +253,14 @@
       "af": "toring",
       "nb": "tårn",
       "is": "turn"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
     }
   }
 ]

@@ -17,6 +17,14 @@
       "sv": [
         "ea-o-umlaut"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -32,6 +40,14 @@
       "af": "snit",
       "nb": "snitt",
       "is": "skurður"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -47,6 +63,14 @@
       "af": "ras",
       "nb": "rase",
       "is": "kyn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -62,6 +86,14 @@
       "af": "som",
       "nb": "sum",
       "is": "summa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -77,6 +109,14 @@
       "af": "vooruitgang",
       "nb": "fremgang",
       "is": "framfarir"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "pl"
     }
   },
   {
@@ -112,6 +152,14 @@
       "nb": [
         "th-d"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -127,6 +175,14 @@
       "af": "bevel",
       "nb": "befaling",
       "is": "skipun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -142,6 +198,14 @@
       "af": "gif",
       "nb": "gift",
       "is": "eitur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   }
 ]

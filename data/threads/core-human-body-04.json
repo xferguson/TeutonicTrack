@@ -17,6 +17,14 @@
       "de": [
         "v-b"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -53,6 +61,14 @@
       "nb": [
         "sh-sk"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -68,6 +84,14 @@
       "af": "wond",
       "nb": "sår",
       "is": "sár"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -88,6 +112,14 @@
       "de": [
         "d-t"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -114,6 +146,14 @@
       "af": [
         "ea-oo"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "pl",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -129,6 +169,14 @@
       "af": "buik",
       "nb": "mage",
       "is": "kviður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -144,6 +192,14 @@
       "af": "verkoue",
       "nb": "forkjølelse",
       "is": "kvef"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -159,6 +215,14 @@
       "af": "kuit",
       "nb": "legg",
       "is": "kálfi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   }
 ]
