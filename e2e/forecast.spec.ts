@@ -43,6 +43,7 @@ const status = (page: Page) => board(page).getByRole('status');
 
 /** A choice of the language that is not the answer. */
 async function aWrongOne(page: Page, lang: string, answer: string) {
+  await expect(group(page, lang).getByRole('button')).toHaveCount(4);
   const names = await group(page, lang).getByRole('button').evaluateAll((els) => els.map((e) => e.getAttribute('aria-label')!));
   return names.find((n) => n !== `${lang}: ${answer}`)!;
 }
