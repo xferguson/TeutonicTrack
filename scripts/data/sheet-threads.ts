@@ -41,6 +41,7 @@ const tierPrefix = (tier: Tier) => (tier === 'little' ? 'function' : 'core');
 
 /** `<tier>-<theme>-<NN>.json` for the node at `index` (0-based) of a branch. */
 export function nodeFileName(tier: Tier, category: string, index: number): string {
+  if (index >= 99) throw new Error(`Branch "${category}" has more than 99 nodes; <NN> in node file names is two digits`);
   return `${tierPrefix(tier)}-${theme(category)}-${String(index + 1).padStart(2, '0')}.json`;
 }
 

@@ -130,6 +130,11 @@ describe('nodeFileName', () => {
     expect(nodeFileName('little', 'time', 0)).toBe('function-time-01.json');
     expect(nodeFileName('core', 'climate_scenery', 11)).toBe('core-climate-scenery-12.json');
   });
+
+  it('fails loudly past 99 nodes, which the two-digit name (and the build.mjs guard) cannot hold', () => {
+    expect(nodeFileName('core', 'verbs', 98)).toBe('core-verbs-99.json');
+    expect(() => nodeFileName('core', 'verbs', 99)).toThrow(/99 nodes/);
+  });
 });
 
 describe('buildSheetThreads', () => {
