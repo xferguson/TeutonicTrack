@@ -1,6 +1,6 @@
 # D5 Word-sheet import and Journey order
 
-Status: in review (PR #57)
+Status: done (PR #57)
 
 Depends on: none
 
