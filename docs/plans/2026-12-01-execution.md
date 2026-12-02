@@ -57,6 +57,13 @@ Status: planned
 
 ## Data lane
 
+### D0 Word-sheet import and Journey order
+
+Status: in review
+
+Imports the user's four word sheets (2,276 words), drafts the missing Afrikaans, Norwegian and Icelandic, and orders the words into Journey branches and nodes by weighted frequency.
+See `data/README.md` and `docs/adr/2026-12-02-frequency-weighted-journey-order.md`.
+
 ### D1 Sound-rule engine
 
 Status: planned
