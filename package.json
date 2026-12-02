@@ -11,6 +11,9 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
+    "data:words": "node scripts/data/build-words.ts",
+    "data:frequency": "python3 scripts/data/frequency.py",
+    "data:branches": "node scripts/data/build-branches.ts",
     "e2e": "playwright test"
   },
   "dependencies": {

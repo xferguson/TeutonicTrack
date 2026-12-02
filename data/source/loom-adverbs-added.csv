@@ -1,0 +1,157 @@
+row,English,Afrikaans,Norwegian,Icelandic
+1,above,bo,ovenfor,uppi
+2,away,weg,bort,burt
+3,back,terug,tilbake,til baka
+4,behind,agter,bak,aftan
+5,below,onder,nedenfor,niðri
+6,down,af,nedover,niður
+7,elsewhere,elders,andre steder,annars staðar
+8,everywhere,oral,overalt,alls staðar
+9,far,ver,langt,langt
+10,forward,vorentoe,fremover,áfram
+11,hence,van hier,herfra,héðan
+12,here,hier,her,hér
+13,hither,hierheen,hit,hingað
+14,home,huis toe,hjem,heim
+15,at home,tuis,hjemme,heima
+16,inside,binne,innenfor,inni
+17,near,naby,nær,nálægt
+18,nowhere,nêrens,ingensteds,hvergi
+19,out,uit,ut,út
+20,outside,buite,utenfor,úti
+21,past,verby,forbi,framhjá
+22,somewhere,êrens,et sted,einhvers staðar
+23,thence,van daar,derfra,þaðan
+24,there,daar,der,þar
+25,thither,daarheen,dit,þangað
+26,through,deur,gjennom,í gegnum
+27,to the left,links,til venstre,til vinstri
+28,to the right,regs,til høyre,til hægri
+29,underneath,daaronder,under,undir
+30,upward,opwaarts,oppover,upp
+31,afterward,daarna,etterpå,á eftir
+32,again,weer,igjen,aftur
+33,ago,gelede,siden,síðan
+34,already,reeds,allerede,þegar
+35,always,altyd,alltid,alltaf
+36,as soon as,sodra,så snart som,um leið og
+37,at first,eers,først,fyrst
+38,at last,eindelik,endelig,loksins
+39,at once,dadelik,med en gang,strax
+40,at present,tans,for tiden,núna
+41,constantly,voortdurend,stadig,stöðugt
+42,early,vroeg,tidlig,snemma
+43,ever,ooit,noensinne,nokkurn tíma
+44,formerly,vroeër,tidligere,áður fyrr
+45,from time to time,van tyd tot tyd,fra tid til annen,af og til
+46,in future,in die toekoms,i fremtiden,í framtíðinni
+47,in the evening,saans,om kvelden,á kvöldin
+48,in the morning,soggens,om morgenen,á morgnana
+49,in time,betyds,i tide,í tæka tíð
+50,last night,gisteraand,i går kveld,í gærkvöldi
+51,last week,verlede week,forrige uke,í síðustu viku
+52,late,laat,sent,seint
+53,meanwhile,intussen,i mellomtiden,á meðan
+54,monthly,maandeliks,månedlig,mánaðarlega
+55,never,nooit,aldri,aldrei
+56,next week,volgende week,neste uke,í næstu viku
+57,not yet,nog nie,ikke ennå,ekki enn
+58,now,nou,nå,núna
+59,nowadays,deesdae,nå for tiden,nú til dags
+60,often,dikwels,ofte,oft
+61,once,eenkeer,en gang,einu sinni
+62,recently,onlangs,nylig,nýlega
+63,repeatedly,herhaaldelik,gjentatte ganger,ítrekað
+64,seldom,selde,sjelden,sjaldan
+65,sometimes,soms,noen ganger,stundum
+66,soon,gou,snart,bráðum
+67,still,nog,ennå,enn
+68,the day before yesterday,eergister,i forgårs,í fyrradag
+69,the day after tomorrow,oormôre,i overmorgen,hinn daginn
+70,then,toe,da,þá
+71,thereafter,daarna,deretter,eftir það
+72,this afternoon,vanmiddag,i ettermiddag,í dag eftir hádegi
+73,this evening,vanaand,i kveld,í kvöld
+74,this morning,vanoggend,i morges,í morgun
+75,today,vandag,i dag,í dag
+76,tomorrow,môre,i morgen,á morgun
+77,tomorrow evening,môreaand,i morgen kveld,annað kvöld
+78,tomorrow morning,môreoggend,i morgen tidlig,á morgun snemma
+79,tonight,vanaand,i natt,í nótt
+80,weekly,weekliks,ukentlig,vikulega
+81,yearly,jaarliks,årlig,árlega
+82,yesterday,gister,i går,í gær
+83,what is the time?,hoe laat is dit?,hva er klokka?,hvað er klukkan?
+84,it is five o'clock,dit is vyf uur,klokka er fem,klukkan er fimm
+85,it is half past five,dit is half ses,klokka er halv seks,klukkan er hálf sex
+86,it is a quarter to five,dit is kwart voor vyf,klokka er kvart på fem,klukkan er korter í fimm
+87,it is a quarter past five,dit is kwart oor vyf,klokka er kvart over fem,klukkan er korter yfir fimm
+88,it is twenty minutes to five,dit is twintig voor vyf,klokka er tjue på fem,klukkan er tuttugu mínútur í fimm
+89,it is twenty minutes past five,dit is twintig oor vyf,klokka er tjue over fem,klukkan er tuttugu mínútur yfir fimm
+90,about,ongeveer,omtrent,um það bil
+91,a little,'n bietjie,litt,dálítið
+92,almost,amper,nesten,næstum
+93,also,ook,også,líka
+94,apparently,blykbaar,tilsynelatende,að því er virðist
+95,as a matter of fact,eintlik,faktisk,í rauninni
+96,as much,soveel,like mye,jafnmikið
+97,at least,ten minste,i det minste,að minnsta kosti
+98,at most,hoogstens,høyst,í mesta lagi
+99,badly,sleg,dårlig,illa
+100,besides,boonop,dessuten,þar að auki
+101,by chance,toevallig,tilfeldigvis,fyrir tilviljun
+102,by heart,uit die kop,utenat,utanbókar
+103,by no means,geensins,på ingen måte,á engan hátt
+104,by the way,terloops,forresten,í framhjáhlaupi
+105,chiefly,hoofsaaklik,hovedsakelig,aðallega
+106,completely,heeltemal,fullstendig,alveg
+107,deliberately,opsetlik,med vilje,viljandi
+108,directly,direk,direkte,beint
+109,easily,maklik,lett,auðveldlega
+110,enough,genoeg,nok,nóg
+111,even,selfs,selv,jafnvel
+112,exactly,presies,nøyaktig,nákvæmlega
+113,exclusively,uitsluitlik,utelukkende,eingöngu
+114,extraordinarily,buitengewoon,usedvanlig,óvenjulega
+115,extremely,uiters,ytterst,afar
+116,fortunately,gelukkig,heldigvis,sem betur fer
+117,gradually,geleidelik,gradvis,smám saman
+118,gratis,gratis,gratis,ókeypis
+119,hardly,skaars,knapt,varla
+120,indeed,inderdaad,faktisk,vissulega
+121,in vain,tevergeefs,forgjeves,árangurslaust
+122,less and less,al hoe minder,stadig mindre,sífellt minna
+123,loud,hard,høyt,hátt
+124,more and more,al hoe meer,mer og mer,sífellt meira
+125,no,nee,nei,nei
+126,not,nie,ikke,ekki
+127,not at all,glad nie,slett ikke,alls ekki
+128,not even,nie eens nie,ikke engang,ekki einu sinni
+129,obviously,klaarblyklik,åpenbart,augljóslega
+130,of course,natuurlik,selvfølgelig,auðvitað
+131,only,slegs,bare,aðeins
+132,on the contrary,inteendeel,tvert imot,þvert á móti
+133,partly,gedeeltelik,delvis,að hluta
+134,perhaps,miskien,kanskje,kannski
+135,preferably,liewer,helst,helst
+136,probably,waarskynlik,sannsynligvis,líklega
+137,quickly,vinnig,raskt,fljótt
+138,quietly,rustig,rolig,rólega
+139,really,werklik,virkelig,í alvöru
+140,slowly,stadig,sakte,hægt
+141,so,so,så,svo
+142,so much the better,soveel te beter,så mye bedre,þeim mun betra
+143,so to speak,so te sê,så å si,svo að segja
+144,specially,spesiaal,spesielt,sérstaklega
+145,suddenly,skielik,plutselig,skyndilega
+146,together,saam,sammen,saman
+147,too,te,for,of
+148,undoubtedly,ongetwyfeld,uten tvil,án efa
+149,unfortunately,ongelukkig,dessverre,því miður
+150,usually,gewoonlik,vanligvis,venjulega
+151,very,baie,veldig,mjög
+152,viz.,naamlik,nemlig,nefnilega
+153,voluntarily,vrywillig,frivillig,sjálfviljugt
+154,well,goed,godt,vel
+155,willingly,graag,gjerne,fúslega
+156,yes,ja,ja,já

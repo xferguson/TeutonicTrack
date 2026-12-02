@@ -1,0 +1,27 @@
+# Sources of the word lists
+
+## The user's sheet
+
+Files: `loom-nouns.csv`, `loom-adverbs.csv`, `loom-adjectives.csv`, `loom-verbs.csv`.
+These are the user's Google Sheet "Loom of Language - Teutonic Word List", exported as CSV on 2026-12-02 and committed unchanged.
+They hold English, Swedish, Danish, Dutch and German.
+Nouns and adverbs have a category column that follows Bodmer's thematic groups.
+Adjectives and verbs have none.
+Where a cell lists several alternatives (separate lines or commas), the first is the one the app shows.
+Known slips in the sheet are recorded in `docs/log/issues/2026-12-02-word-sheet-slips.md`.
+They are not corrected in these files.
+
+## Drafted translations
+
+Files: `loom-nouns-added.csv`, `loom-adverbs-added.csv`, `loom-adjectives-added.csv`, `loom-verbs-added.csv`.
+The sheet has no Afrikaans, Norwegian (Bokmål) or Icelandic.
+These columns were drafted by Claude, one row per sheet row, keyed by row number and checked against the English word.
+They have **not** been checked by a native speaker.
+Nouns carry a marker: `(n)` for neuter in Norwegian, `(m)`, `(f)` or `(n)` in Icelandic, and `(pl)` for plurals.
+Afrikaans has no grammatical gender.
+Icelandic adjectives are in the masculine nominative singular, and verbs are infinitives without "að".
+
+## Frequencies
+
+`data/words/frequency.json` comes from the `wordfreq` Python package, whose data is licensed CC BY-SA 4.0.
+It has no Afrikaans data.

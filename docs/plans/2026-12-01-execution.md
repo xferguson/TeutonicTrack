@@ -13,7 +13,7 @@ Status lives only in that file, so parallel sessions never edit the same lines.
 - **Tracer bullet:** I1.
 - **A real Loom:** I2, I3, I4, I5, I6, I7.
   When it is done, the Loom is a real game played with sample words.
-- **Word data:** D1, D2, D3, D4.
+- **Word data:** D1, D2, D3, D4, and D5 (the user's word sheets).
   This runs alongside the other milestones.
 - **Learning loop:** I8, I9, I10, I11, I12.
   When it is done, the first game is out.
