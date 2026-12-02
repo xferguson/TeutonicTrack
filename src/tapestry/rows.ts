@@ -1,7 +1,7 @@
 import type { LangCode } from '../contracts/content';
-import { LANGUAGES, language } from '../lang/languages';
+import { LANGUAGES } from '../lang/languages';
 
-/** One woven row: a mastered thread, drawn with one band of colour per language it was woven in. */
+/** One woven row: a mastered thread, recorded with the languages it was woven in. */
 export interface TapestryRow {
   threadId: string;
   /** Languages in display order, never empty. */
@@ -48,12 +48,4 @@ export function parseTapestry(raw: unknown): TapestryRow[] | null {
     out.push(row);
   }
   return out;
-}
-
-/** Plain-text description of the cloth, for screen readers. */
-export function summarise(rows: readonly TapestryRow[], gloss: (threadId: string) => string | undefined): string {
-  if (rows.length === 0) return 'No rows woven yet.';
-  const head = `${rows.length} ${rows.length === 1 ? 'row' : 'rows'} woven.`;
-  const lines = rows.map((r) => `${gloss(r.threadId) ?? r.threadId}: ${r.langs.map((c) => language(c).name).join(', ')}.`);
-  return [head, ...lines].join(' ');
 }

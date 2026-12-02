@@ -1,6 +1,6 @@
 # I10 Tapestry view
 
-Status: done (PR #17)
+Status: done (PR #17); the screen was removed on 2026-12-02, see docs/adr/2026-12-02-remove-tapestry-tab.md
 
 Depends on: I8
 

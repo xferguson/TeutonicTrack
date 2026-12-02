@@ -28,9 +28,17 @@ test('the game links are reachable by keyboard', async ({ page }) => {
 
 test('existing nav links keep their names', async ({ page }) => {
   await page.goto('#/loom');
-  for (const name of ['Loom', 'Journey', 'Tapestry', 'Settings']) {
+  for (const name of ['Loom', 'Journey', 'Settings']) {
     await expect(page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name, exact: true })).toBeVisible();
   }
+});
+
+test('there is no Tapestry tab', async ({ page }) => {
+  await page.goto('#/loom');
+  await expect(page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name: 'Tapestry' })).toHaveCount(0);
+  await page.goto('#/tapestry');
+  await expect(page).toHaveURL(/#\/tapestry$/);
+  await expect(page.getByRole('heading', { name: 'Tapestry' })).toHaveCount(0);
 });
 
 test('the nav fits on one line at 360 px', async ({ page }) => {
