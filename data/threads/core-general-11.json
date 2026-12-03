@@ -6,7 +6,7 @@
     "forms": {
       "en": "thought",
       "sv": "tanke",
-      "da": "Tanke",
+      "da": "tanke",
       "nl": "gedachte",
       "de": "Gedanke",
       "af": "gedagte",
@@ -43,7 +43,7 @@
     "forms": {
       "en": "interest",
       "sv": "intresse",
-      "da": "Interesse",
+      "da": "interesse",
       "nl": "belangstelling",
       "de": "Interesse",
       "af": "belangstelling",
@@ -77,7 +77,7 @@
     "forms": {
       "en": "wish",
       "sv": "önskan",
-      "da": "Ønske",
+      "da": "ønske",
       "nl": "wens",
       "de": "Wunsch",
       "af": "wens",
@@ -126,7 +126,7 @@
     "forms": {
       "en": "mark",
       "sv": "tecken",
-      "da": "Tegn",
+      "da": "tegn",
       "nl": "teken",
       "de": "Zeichen",
       "af": "teken",
@@ -149,7 +149,7 @@
     "forms": {
       "en": "fact",
       "sv": "faktum",
-      "da": "Faktum",
+      "da": "faktum",
       "nl": "feit",
       "de": "Tatsache",
       "af": "feit",
@@ -183,7 +183,7 @@
     "forms": {
       "en": "luck",
       "sv": "lycka",
-      "da": "Held",
+      "da": "held",
       "nl": "geluk",
       "de": "Glück",
       "af": "geluk",
@@ -212,7 +212,7 @@
     "forms": {
       "en": "attempt",
       "sv": "försök",
-      "da": "Forsøg",
+      "da": "forsøg",
       "nl": "poging",
       "de": "Versuch",
       "af": "poging",
@@ -235,7 +235,7 @@
     "forms": {
       "en": "attack",
       "sv": "anfall",
-      "da": "Angreb",
+      "da": "angreb",
       "nl": "aanval",
       "de": "Angriff",
       "af": "aanval",

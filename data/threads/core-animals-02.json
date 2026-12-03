@@ -6,7 +6,7 @@
     "forms": {
       "en": "wolf",
       "sv": "varg",
-      "da": "Ulv",
+      "da": "ulv",
       "nl": "wolf",
       "de": "Wolf",
       "af": "wolf",
@@ -41,7 +41,7 @@
     "forms": {
       "en": "duck",
       "sv": "anka",
-      "da": "And",
+      "da": "and",
       "nl": "eend",
       "de": "Ente",
       "af": "eend",
@@ -70,7 +70,7 @@
     "forms": {
       "en": "tail",
       "sv": "svans",
-      "da": "Hale",
+      "da": "hale",
       "nl": "staart",
       "de": "Schwanz",
       "af": "stert",
@@ -101,7 +101,7 @@
     "forms": {
       "en": "fox",
       "sv": "räv",
-      "da": "Ræv",
+      "da": "ræv",
       "nl": "vos",
       "de": "Fuchs",
       "af": "vos",
@@ -132,7 +132,7 @@
     "forms": {
       "en": "horn",
       "sv": "horn",
-      "da": "Horn",
+      "da": "horn",
       "nl": "hoorn",
       "de": "Horn",
       "af": "horing",
@@ -155,7 +155,7 @@
     "forms": {
       "en": "mouse",
       "sv": "mus",
-      "da": "Mus",
+      "da": "mus",
       "nl": "muis",
       "de": "Maus",
       "af": "muis",
@@ -201,7 +201,7 @@
     "forms": {
       "en": "cow",
       "sv": "ko",
-      "da": "Ko",
+      "da": "ko",
       "nl": "koe",
       "de": "Kuh",
       "af": "koei",
@@ -247,7 +247,7 @@
     "forms": {
       "en": "pig",
       "sv": "svin",
-      "da": "Svin",
+      "da": "svin",
       "nl": "varken",
       "de": "Schwein",
       "af": "vark",
@@ -275,7 +275,7 @@
     "forms": {
       "en": "fly",
       "sv": "fluga",
-      "da": "Flue",
+      "da": "flue",
       "nl": "vlieg",
       "de": "Fliege",
       "af": "vlieg",

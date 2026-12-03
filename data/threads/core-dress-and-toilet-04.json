@@ -6,7 +6,7 @@
     "forms": {
       "en": "comb",
       "sv": "kam",
-      "da": "Kam",
+      "da": "kam",
       "nl": "kam",
       "de": "Kamm",
       "af": "kam",
@@ -59,7 +59,7 @@
     "forms": {
       "en": "match",
       "sv": "tändsticka",
-      "da": "Tændstik",
+      "da": "tændstik",
       "nl": "lucifer",
       "de": "Streichholz",
       "af": "vuurhoutjie",
@@ -82,7 +82,7 @@
     "forms": {
       "en": "boot",
       "sv": "stövel",
-      "da": "Støvle",
+      "da": "støvle",
       "nl": "laars",
       "de": "Stiefel",
       "af": "stewel",
@@ -105,7 +105,7 @@
     "forms": {
       "en": "collar",
       "sv": "krage",
-      "da": "Krave",
+      "da": "krave",
       "nl": "kraag",
       "de": "Kragen",
       "af": "kraag",
@@ -151,7 +151,7 @@
     "forms": {
       "en": "umbrella",
       "sv": "paraply",
-      "da": "Paraply",
+      "da": "paraply",
       "nl": "paraplu",
       "de": "Regenschirm",
       "af": "sambreel",
@@ -174,7 +174,7 @@
     "forms": {
       "en": "brush",
       "sv": "borste",
-      "da": "Børste",
+      "da": "børste",
       "nl": "borstel",
       "de": "Bürste",
       "af": "borsel",
@@ -220,7 +220,7 @@
     "forms": {
       "en": "sponge",
       "sv": "svamp",
-      "da": "Svamp",
+      "da": "svamp",
       "nl": "spons",
       "de": "Schwamm",
       "af": "spons",
@@ -248,7 +248,7 @@
     "forms": {
       "en": "sleeve",
       "sv": "ärm",
-      "da": "Ærme",
+      "da": "ærme",
       "nl": "mouw",
       "de": "Ärmel",
       "af": "mou",
@@ -271,7 +271,7 @@
     "forms": {
       "en": "toothbrush",
       "sv": "tandborste",
-      "da": "Tandbørste",
+      "da": "tandbørste",
       "nl": "tandenborstel",
       "de": "Zahnbürste",
       "af": "tandeborsel",

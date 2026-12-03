@@ -6,7 +6,7 @@
     "forms": {
       "en": "force",
       "sv": "kraft",
-      "da": "Kraft",
+      "da": "kraft",
       "nl": "kracht",
       "de": "Kraft",
       "af": "krag",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "look",
       "sv": "blick",
-      "da": "Blik",
+      "da": "blik",
       "nl": "blik",
       "de": "Blick",
       "af": "blik",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "value",
       "sv": "värde",
-      "da": "Værdi",
+      "da": "værdi",
       "nl": "waarde",
       "de": "Wert",
       "af": "waarde",
@@ -75,7 +75,7 @@
     "forms": {
       "en": "opinion",
       "sv": "mening",
-      "da": "Mening",
+      "da": "mening",
       "nl": "mening",
       "de": "Meinung",
       "af": "mening",
@@ -98,7 +98,7 @@
     "forms": {
       "en": "safety",
       "sv": "säkerhet",
-      "da": "Sikkerhed",
+      "da": "sikkerhed",
       "nl": "veiligheid",
       "de": "Sicherheit",
       "af": "veiligheid",
@@ -121,7 +121,7 @@
     "forms": {
       "en": "step",
       "sv": "steg",
-      "da": "Skridt",
+      "da": "skridt",
       "nl": "stap",
       "de": "Schritt",
       "af": "tree",
@@ -144,7 +144,7 @@
     "forms": {
       "en": "pressure (2)",
       "sv": "tryck",
-      "da": "Tryk",
+      "da": "tryk",
       "nl": "druk",
       "de": "Druck",
       "af": "druk",
@@ -167,7 +167,7 @@
     "forms": {
       "en": "sound",
       "sv": "ljud",
-      "da": "Lyd",
+      "da": "lyd",
       "nl": "geluid",
       "de": "Laut",
       "af": "klank",

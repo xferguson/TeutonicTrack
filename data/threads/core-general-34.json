@@ -6,7 +6,7 @@
     "forms": {
       "en": "approval",
       "sv": "godkännande",
-      "da": "Godkendelse",
+      "da": "godkendelse",
       "nl": "goedkeuring",
       "de": "Zustimmung",
       "af": "goedkeuring",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "laughter",
       "sv": "skratt",
-      "da": "Latter",
+      "da": "latter",
       "nl": "lach",
       "de": "Lachen",
       "af": "gelag",
@@ -70,7 +70,7 @@
     "forms": {
       "en": "leisure",
       "sv": "fritid",
-      "da": "Fritid",
+      "da": "fritid",
       "nl": "vrije tijd",
       "de": "Freizeit",
       "af": "vrye tyd",
@@ -93,7 +93,7 @@
     "forms": {
       "en": "detail",
       "sv": "detalj",
-      "da": "Detalje",
+      "da": "detalje",
       "nl": "detail",
       "de": "Detail",
       "af": "detail",
@@ -121,7 +121,7 @@
     "forms": {
       "en": "payment",
       "sv": "betalning",
-      "da": "Betaling",
+      "da": "betaling",
       "nl": "betaling",
       "de": "Bezahlung",
       "af": "betaling",
@@ -144,7 +144,7 @@
     "forms": {
       "en": "mood",
       "sv": "lynne",
-      "da": "Stemning",
+      "da": "stemning",
       "nl": "stemming",
       "de": "Stimmung",
       "af": "gemoed",
@@ -167,7 +167,7 @@
     "forms": {
       "en": "effect",
       "sv": "verkning",
-      "da": "Virkning",
+      "da": "virkning",
       "nl": "uitwerking",
       "de": "Wirkung",
       "af": "uitwerking",
@@ -190,7 +190,7 @@
     "forms": {
       "en": "gathering",
       "sv": "församling",
-      "da": "Forsamling",
+      "da": "forsamling",
       "nl": "vergadering",
       "de": "Versammlung",
       "af": "vergadering",

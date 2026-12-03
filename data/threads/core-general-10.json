@@ -6,7 +6,7 @@
     "forms": {
       "en": "want",
       "sv": "brist",
-      "da": "Mangel",
+      "da": "mangel",
       "nl": "gebrek",
       "de": "Mangel",
       "af": "gebrek",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "journey",
       "sv": "resa",
-      "da": "Rejse",
+      "da": "rejse",
       "nl": "reis",
       "de": "Reise",
       "af": "reis",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "rest",
       "sv": "vila",
-      "da": "Ro",
+      "da": "ro",
       "nl": "rust",
       "de": "Ruhe",
       "af": "rus",
@@ -83,7 +83,7 @@
     "forms": {
       "en": "line",
       "sv": "linje",
-      "da": "Linie",
+      "da": "linie",
       "nl": "lijn",
       "de": "Linie",
       "af": "lyn",
@@ -129,7 +129,7 @@
     "forms": {
       "en": "manager (2)",
       "sv": "ledare",
-      "da": "Leder",
+      "da": "leder",
       "nl": "leider",
       "de": "Leiter",
       "af": "leier",
@@ -152,7 +152,7 @@
     "forms": {
       "en": "sense (meaning)",
       "sv": "betydelse",
-      "da": "Betydning",
+      "da": "betydning",
       "nl": "betekenis",
       "de": "Bedeutung",
       "af": "betekenis",
@@ -175,7 +175,7 @@
     "forms": {
       "en": "purpose",
       "sv": "mål",
-      "da": "Formål",
+      "da": "formål",
       "nl": "doel",
       "de": "Zweck",
       "af": "doel",
@@ -198,7 +198,7 @@
     "forms": {
       "en": "piece",
       "sv": "stycke",
-      "da": "Stykke",
+      "da": "stykke",
       "nl": "stuk",
       "de": "Stück",
       "af": "stuk",

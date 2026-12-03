@@ -6,7 +6,7 @@
     "forms": {
       "en": "fleet",
       "sv": "flotta",
-      "da": "Flåde",
+      "da": "flåde",
       "nl": "vloot",
       "de": "Flotte",
       "af": "vloot",
@@ -55,7 +55,7 @@
     "forms": {
       "en": "trade union",
       "sv": "fackförening",
-      "da": "Fagforening",
+      "da": "fagforening",
       "nl": "vakbond",
       "de": "Gewerkschaft",
       "af": "vakbond",
@@ -78,7 +78,7 @@
     "forms": {
       "en": "disk",
       "sv": "skiva",
-      "da": "Skive",
+      "da": "skive",
       "nl": "schijf",
       "de": "Scheibe",
       "af": "skyf",
@@ -118,7 +118,7 @@
     "forms": {
       "en": "fuel",
       "sv": "bränsle",
-      "da": "Brændsel",
+      "da": "brændsel",
       "nl": "brandstof",
       "de": "Brennstoff",
       "af": "brandstof",
@@ -146,7 +146,7 @@
     "forms": {
       "en": "strike",
       "sv": "strejk",
-      "da": "Strejke",
+      "da": "strejke",
       "nl": "staking",
       "de": "Streik",
       "af": "staking",
@@ -178,7 +178,7 @@
     "forms": {
       "en": "liquid (noun)",
       "sv": "vätska",
-      "da": "Væske",
+      "da": "væske",
       "nl": "vloeistof",
       "de": "Flüssigkeit",
       "af": "vloeistof",
@@ -201,7 +201,7 @@
     "forms": {
       "en": "advertisement",
       "sv": "annons",
-      "da": "Annonce",
+      "da": "annonce",
       "nl": "advertentie",
       "de": "Anzeige",
       "af": "advertensie",
@@ -224,7 +224,7 @@
     "forms": {
       "en": "unemployment",
       "sv": "arbetslöshet",
-      "da": "Arbejdsløshed",
+      "da": "arbejdsløshed",
       "nl": "werkloosheid",
       "de": "Arbeitslosigkeit",
       "af": "werkloosheid",

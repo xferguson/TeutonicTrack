@@ -6,7 +6,7 @@
     "forms": {
       "en": "rock",
       "sv": "klippa",
-      "da": "Klippe",
+      "da": "klippe",
       "nl": "rots",
       "de": "Felsen",
       "af": "rots",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "moon",
       "sv": "måne",
-      "da": "Måne",
+      "da": "måne",
       "nl": "maan",
       "de": "Mond",
       "af": "maan",
@@ -63,7 +63,7 @@
     "forms": {
       "en": "shadow",
       "sv": "skugga",
-      "da": "Skygge",
+      "da": "skygge",
       "nl": "schaduw",
       "de": "Schatten",
       "af": "skaduwee",
@@ -110,7 +110,7 @@
     "forms": {
       "en": "dust",
       "sv": "damm",
-      "da": "Støv",
+      "da": "støv",
       "nl": "stof",
       "de": "Staub",
       "af": "stof",
@@ -144,7 +144,7 @@
     "forms": {
       "en": "valley",
       "sv": "dal",
-      "da": "Dal",
+      "da": "dal",
       "nl": "vallei",
       "de": "Tal",
       "af": "vallei",
@@ -167,7 +167,7 @@
     "forms": {
       "en": "bank (of river)",
       "sv": "strand",
-      "da": "Bred",
+      "da": "bred",
       "nl": "oever",
       "de": "Ufer",
       "af": "oewer",
@@ -196,7 +196,7 @@
     "forms": {
       "en": "darkness",
       "sv": "mörker",
-      "da": "Mørke",
+      "da": "mørke",
       "nl": "duisternis",
       "de": "Dunkelheit",
       "af": "duisternis",
@@ -219,7 +219,7 @@
     "forms": {
       "en": "bay",
       "sv": "vik",
-      "da": "Bugt",
+      "da": "bugt",
       "nl": "baai",
       "de": "Bucht",
       "af": "baai",

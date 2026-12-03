@@ -6,7 +6,7 @@
     "forms": {
       "en": "criticism",
       "sv": "kritik",
-      "da": "Kritik",
+      "da": "kritik",
       "nl": "kritiek",
       "de": "Kritik",
       "af": "kritiek",
@@ -49,7 +49,7 @@
     "forms": {
       "en": "confidence",
       "sv": "förtroende",
-      "da": "Tillid",
+      "da": "tillid",
       "nl": "vertrouwen",
       "de": "Vertrauen",
       "af": "vertroue",
@@ -72,7 +72,7 @@
     "forms": {
       "en": "press",
       "sv": "press",
-      "da": "Presse",
+      "da": "presse",
       "nl": "pers",
       "de": "Presse",
       "af": "pers",
@@ -106,7 +106,7 @@
     "forms": {
       "en": "tax",
       "sv": "skatt",
-      "da": "Skat",
+      "da": "skat",
       "nl": "belasting",
       "de": "Steuer",
       "af": "belasting",
@@ -129,7 +129,7 @@
     "forms": {
       "en": "protection",
       "sv": "skydd",
-      "da": "Beskyttelse",
+      "da": "beskyttelse",
       "nl": "bescherming",
       "de": "Schutz",
       "af": "beskerming",
@@ -152,7 +152,7 @@
     "forms": {
       "en": "courage",
       "sv": "mod",
-      "da": "Mod",
+      "da": "mod",
       "nl": "moed",
       "de": "Mut",
       "af": "moed",
@@ -180,7 +180,7 @@
     "forms": {
       "en": "hate",
       "sv": "hat",
-      "da": "Had",
+      "da": "had",
       "nl": "haat",
       "de": "Hass",
       "af": "haat",
@@ -214,7 +214,7 @@
     "forms": {
       "en": "disease",
       "sv": "sjukdom",
-      "da": "Sygdom",
+      "da": "sygdom",
       "nl": "ziekte",
       "de": "Krankheit",
       "af": "siekte",

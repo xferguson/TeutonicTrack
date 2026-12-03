@@ -6,7 +6,7 @@
     "forms": {
       "en": "departure",
       "sv": "avgång",
-      "da": "Afgang",
+      "da": "afgang",
       "nl": "vertrek",
       "de": "Abfahrt",
       "af": "vertrek",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "ticket",
       "sv": "biljett",
-      "da": "Billet",
+      "da": "billet",
       "nl": "kaartje",
       "de": "Fahrkarte",
       "af": "kaartjie",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "exit",
       "sv": "utgång",
-      "da": "Udgang",
+      "da": "udgang",
       "nl": "uitgang",
       "de": "Ausgang",
       "af": "uitgang",
@@ -75,7 +75,7 @@
     "forms": {
       "en": "customs",
       "sv": "tull",
-      "da": "Told",
+      "da": "told",
       "nl": "douane",
       "de": "Zoll",
       "af": "doeane",
@@ -98,7 +98,7 @@
     "forms": {
       "en": "railway",
       "sv": "järnväg",
-      "da": "Jernbane",
+      "da": "jernbane",
       "nl": "spoorweg",
       "de": "Eisenbahn",
       "af": "spoorweg",
@@ -126,7 +126,7 @@
     "forms": {
       "en": "visa",
       "sv": "visa",
-      "da": "Visum",
+      "da": "visum",
       "nl": "visum",
       "de": "Visum",
       "af": "visum",
@@ -149,7 +149,7 @@
     "forms": {
       "en": "passenger",
       "sv": "passagerare",
-      "da": "Passager",
+      "da": "passager",
       "nl": "passagier",
       "de": "Passagier",
       "af": "passasier",
@@ -172,7 +172,7 @@
     "forms": {
       "en": "baggage",
       "sv": "bagage",
-      "da": "Bagage",
+      "da": "bagage",
       "nl": "bagage",
       "de": "Gepäck",
       "af": "bagasie",
@@ -212,7 +212,7 @@
     "forms": {
       "en": "platform",
       "sv": "perrong",
-      "da": "Perron",
+      "da": "perron",
       "nl": "perron",
       "de": "Bahnsteig",
       "af": "perron",
@@ -235,7 +235,7 @@
     "forms": {
       "en": "trunk",
       "sv": "koffert",
-      "da": "Kuffert",
+      "da": "kuffert",
       "nl": "koffer",
       "de": "Koffer",
       "af": "koffer",

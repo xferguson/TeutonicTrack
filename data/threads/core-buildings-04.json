@@ -6,7 +6,7 @@
     "forms": {
       "en": "hut",
       "sv": "hydda",
-      "da": "Hytte",
+      "da": "hytte",
       "nl": "hut",
       "de": "Hütte",
       "af": "hut",
@@ -46,7 +46,7 @@
     "forms": {
       "en": "inn",
       "sv": "värdshus",
-      "da": "Kro",
+      "da": "kro",
       "nl": "herberg",
       "de": "Wirtshaus",
       "af": "herberg",
@@ -69,7 +69,7 @@
     "forms": {
       "en": "cathedral",
       "sv": "katedral",
-      "da": "Katedral",
+      "da": "katedral",
       "nl": "kathedraal",
       "de": "Kathedrale",
       "af": "katedraal",
@@ -113,7 +113,7 @@
     "forms": {
       "en": "fountain",
       "sv": "fontän",
-      "da": "Springvand",
+      "da": "springvand",
       "nl": "fontein",
       "de": "Springbrunnen",
       "af": "fontein",
@@ -144,7 +144,7 @@
     "forms": {
       "en": "barracks",
       "sv": "kasern",
-      "da": "Kaserne",
+      "da": "kaserne",
       "nl": "kazerne",
       "de": "Kaserne",
       "af": "kaserne",
@@ -167,7 +167,7 @@
     "forms": {
       "en": "consulate",
       "sv": "konsulat",
-      "da": "Konsulat",
+      "da": "konsulat",
       "nl": "consulaat",
       "de": "Konsulat",
       "af": "konsulaat",
@@ -207,7 +207,7 @@
     "forms": {
       "en": "pavement",
       "sv": "trottoar",
-      "da": "Fortov",
+      "da": "fortov",
       "nl": "trottoir",
       "de": "Bürgersteig",
       "af": "sypaadjie",
@@ -230,7 +230,7 @@
     "forms": {
       "en": "suburb",
       "sv": "förstad",
-      "da": "Forstad",
+      "da": "forstad",
       "nl": "voorstad",
       "de": "Vorstadt",
       "af": "voorstad",
@@ -258,7 +258,7 @@
     "forms": {
       "en": "legation",
       "sv": "legation",
-      "da": "Legation",
+      "da": "legation",
       "nl": "legatie",
       "de": "Gesandtschaft",
       "af": "gesantskap",

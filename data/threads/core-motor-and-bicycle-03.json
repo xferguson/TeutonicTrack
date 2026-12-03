@@ -6,7 +6,7 @@
     "forms": {
       "en": "axle",
       "sv": "axel",
-      "da": "Aksel",
+      "da": "aksel",
       "nl": "as",
       "de": "Achse",
       "af": "as",
@@ -40,7 +40,7 @@
     "forms": {
       "en": "motorcycle",
       "sv": "motorcykel",
-      "da": "Motorcykel",
+      "da": "motorcykel",
       "nl": "motorfiets",
       "de": "Motorrad",
       "af": "motorfiets",
@@ -74,7 +74,7 @@
     "forms": {
       "en": "pump",
       "sv": "pump",
-      "da": "Pumpe",
+      "da": "pumpe",
       "nl": "pomp",
       "de": "Pumpe",
       "af": "pomp",
@@ -114,7 +114,7 @@
     "forms": {
       "en": "speed limit",
       "sv": "hastighetsbegränsning",
-      "da": "Hastighedsbegrænsning",
+      "da": "hastighedsbegrænsning",
       "nl": "snelheidsgrens",
       "de": "Höchstgeschwindigkeit",
       "af": "spoedgrens",
@@ -146,7 +146,7 @@
     "forms": {
       "en": "clutch",
       "sv": "koppling",
-      "da": "Kobling",
+      "da": "kobling",
       "nl": "koppeling",
       "de": "Kupplung",
       "af": "koppelaar",
@@ -194,7 +194,7 @@
     "forms": {
       "en": "saddle",
       "sv": "sadel",
-      "da": "Sadel",
+      "da": "sadel",
       "nl": "zadel",
       "de": "Sattel",
       "af": "saal",
@@ -225,7 +225,7 @@
     "forms": {
       "en": "brake",
       "sv": "broms",
-      "da": "Bremse",
+      "da": "bremse",
       "nl": "rem",
       "de": "Bremse",
       "af": "rem",
@@ -259,7 +259,7 @@
     "forms": {
       "en": "spark",
       "sv": "gnista",
-      "da": "Gnist",
+      "da": "gnist",
       "nl": "vonk",
       "de": "Funke",
       "af": "vonk",

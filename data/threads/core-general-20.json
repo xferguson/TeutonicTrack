@@ -6,7 +6,7 @@
     "forms": {
       "en": "sentence",
       "sv": "mening",
-      "da": "Sætning",
+      "da": "sætning",
       "nl": "zin",
       "de": "Satz",
       "af": "sin",
@@ -34,7 +34,7 @@
     "forms": {
       "en": "youth",
       "sv": "ungdom",
-      "da": "Ungdom",
+      "da": "ungdom",
       "nl": "jeugd",
       "de": "Jugend",
       "af": "jeug",
@@ -81,7 +81,7 @@
     "forms": {
       "en": "advantage",
       "sv": "fördel",
-      "da": "Fordel",
+      "da": "fordel",
       "nl": "voordeel",
       "de": "Vorteil",
       "af": "voordeel",
@@ -104,7 +104,7 @@
     "forms": {
       "en": "product",
       "sv": "produkt",
-      "da": "Produkt",
+      "da": "produkt",
       "nl": "product",
       "de": "Produkt",
       "af": "produk",
@@ -144,7 +144,7 @@
     "forms": {
       "en": "knowledge",
       "sv": "kunskap",
-      "da": "Kundskab",
+      "da": "kundskab",
       "nl": "kennis",
       "de": "Kenntnis",
       "af": "kennis",
@@ -167,7 +167,7 @@
     "forms": {
       "en": "blow",
       "sv": "slag",
-      "da": "Slag",
+      "da": "slag",
       "nl": "slag",
       "de": "Schlag",
       "af": "slag",
@@ -190,7 +190,7 @@
     "forms": {
       "en": "bottom",
       "sv": "botten",
-      "da": "Bund",
+      "da": "bund",
       "nl": "bodem",
       "de": "Boden",
       "af": "bodem",
@@ -213,7 +213,7 @@
     "forms": {
       "en": "discussion",
       "sv": "diskussion",
-      "da": "Diskussion",
+      "da": "diskussion",
       "nl": "discussie",
       "de": "Diskussion",
       "af": "bespreking",

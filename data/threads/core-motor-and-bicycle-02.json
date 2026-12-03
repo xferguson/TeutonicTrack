@@ -6,7 +6,7 @@
     "forms": {
       "en": "gear",
       "sv": "växel",
-      "da": "Gear",
+      "da": "gear",
       "nl": "versnelling",
       "de": "Gang",
       "af": "rat",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "driving license",
       "sv": "körkort",
-      "da": "Kørekort",
+      "da": "kørekort",
       "nl": "rijbewijs",
       "de": "Führerschein",
       "af": "bestuurslisensie",
@@ -57,7 +57,7 @@
     "forms": {
       "en": "wheel",
       "sv": "hjul",
-      "da": "Hjul",
+      "da": "hjul",
       "nl": "wiel",
       "de": "Rad",
       "af": "wiel",
@@ -102,7 +102,7 @@
     "forms": {
       "en": "chain",
       "sv": "kedja",
-      "da": "Kæde",
+      "da": "kæde",
       "nl": "ketting",
       "de": "Kette",
       "af": "ketting",
@@ -145,7 +145,7 @@
     "forms": {
       "en": "tank",
       "sv": "tank",
-      "da": "Tank",
+      "da": "tank",
       "nl": "tank",
       "de": "Tank",
       "af": "tenk",
@@ -173,7 +173,7 @@
     "forms": {
       "en": "petrol",
       "sv": "bensin",
-      "da": "Benzin",
+      "da": "benzin",
       "nl": "benzine",
       "de": "Benzin",
       "af": "petrol",
@@ -196,7 +196,7 @@
     "forms": {
       "en": "bend",
       "sv": "kurva",
-      "da": "Sving",
+      "da": "sving",
       "nl": "bocht",
       "de": "Kurve",
       "af": "draai",
@@ -219,7 +219,7 @@
     "forms": {
       "en": "truck",
       "sv": "lastbil",
-      "da": "Lastvogn",
+      "da": "lastvogn",
       "nl": "vrachtauto",
       "de": "Lastwagen",
       "af": "vragmotor",

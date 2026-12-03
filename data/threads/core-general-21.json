@@ -6,7 +6,7 @@
     "forms": {
       "en": "property (things owned)",
       "sv": "egendom",
-      "da": "Ejendom",
+      "da": "ejendom",
       "nl": "eigendom",
       "de": "Eigentum",
       "af": "eiendom",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "load",
       "sv": "last",
-      "da": "Læs",
+      "da": "læs",
       "nl": "last",
       "de": "Last",
       "af": "las",
@@ -57,7 +57,7 @@
     "forms": {
       "en": "pain (2)",
       "sv": "smärta",
-      "da": "Smerte",
+      "da": "smerte",
       "nl": "pijn",
       "de": "Schmerz",
       "af": "pyn",
@@ -80,7 +80,7 @@
     "forms": {
       "en": "unit",
       "sv": "enhet",
-      "da": "Enhed",
+      "da": "enhed",
       "nl": "eenheid",
       "de": "Einheit",
       "af": "eenheid",
@@ -108,7 +108,7 @@
     "forms": {
       "en": "occasion",
       "sv": "tillfälle",
-      "da": "Lejlighed",
+      "da": "lejlighed",
       "nl": "gelegenheid",
       "de": "Gelegenheit",
       "af": "geleentheid",
@@ -131,7 +131,7 @@
     "forms": {
       "en": "guilt",
       "sv": "skuld",
-      "da": "Skyld",
+      "da": "skyld",
       "nl": "schuld",
       "de": "Schuld",
       "af": "skuld",
@@ -154,7 +154,7 @@
     "forms": {
       "en": "length",
       "sv": "längd",
-      "da": "Længde",
+      "da": "længde",
       "nl": "lengte",
       "de": "Länge",
       "af": "lengte",
@@ -198,7 +198,7 @@
     "forms": {
       "en": "collection",
       "sv": "samling",
-      "da": "Samling",
+      "da": "samling",
       "nl": "verzameling",
       "de": "Sammlung",
       "af": "versameling",

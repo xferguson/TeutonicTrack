@@ -6,7 +6,7 @@
     "forms": {
       "en": "vest",
       "sv": "undertröja",
-      "da": "Undertrøje",
+      "da": "undertrøje",
       "nl": "hemd",
       "de": "Unterhemd",
       "af": "onderhemp",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "handkerchief",
       "sv": "näsduk",
-      "da": "Lommetørklæde",
+      "da": "lommetørklæde",
       "nl": "zakdoek",
       "de": "Taschentuch",
       "af": "sakdoek",
@@ -66,7 +66,7 @@
     "forms": {
       "en": "overcoat",
       "sv": "överrock",
-      "da": "Frakke",
+      "da": "frakke",
       "nl": "overjas",
       "de": "Mantel",
       "af": "jas",
@@ -89,7 +89,7 @@
     "forms": {
       "en": "braces",
       "sv": "hängslen",
-      "da": "Seler",
+      "da": "seler",
       "nl": "bretels",
       "de": "Hosenträger",
       "af": "kruisbande",
@@ -117,7 +117,7 @@
     "forms": {
       "en": "safety pin",
       "sv": "säkerhetsnål",
-      "da": "Sikkerhedsnål",
+      "da": "sikkerhedsnål",
       "nl": "veiligheidsspeld",
       "de": "Sicherheitsnadel",
       "af": "veiligheidspeld",
@@ -140,7 +140,7 @@
     "forms": {
       "en": "slipper",
       "sv": "toffel",
-      "da": "Tøffel",
+      "da": "tøffel",
       "nl": "pantoffel",
       "de": "Pantoffel",
       "af": "pantoffel",
@@ -163,7 +163,7 @@
     "forms": {
       "en": "petticoat",
       "sv": "underkjol",
-      "da": "Underkjole",
+      "da": "underkjole",
       "nl": "onderjurk",
       "de": "Unterrock",
       "af": "onderrok",
@@ -186,7 +186,7 @@
     "forms": {
       "en": "shoelace",
       "sv": "skoband",
-      "da": "Skobånd",
+      "da": "skobånd",
       "nl": "schoenveter",
       "de": "Schnürsenkel",
       "af": "skoenveter",

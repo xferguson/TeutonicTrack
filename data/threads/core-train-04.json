@@ -6,7 +6,7 @@
     "forms": {
       "en": "fast train",
       "sv": "snälltåg",
-      "da": "Iltog",
+      "da": "iltog",
       "nl": "sneltrein",
       "de": "Eilzug",
       "af": "sneltrein",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "signal cord",
       "sv": "nödbroms",
-      "da": "Nødbremse",
+      "da": "nødbremse",
       "nl": "noodrem",
       "de": "Notbremse",
       "af": "noodrem",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "slow train",
       "sv": "persontåg",
-      "da": "Persontog",
+      "da": "persontog",
       "nl": "boemeltrein",
       "de": "Personenzug",
       "af": "stoptrein",
@@ -75,7 +75,7 @@
     "forms": {
       "en": "sleeping car",
       "sv": "sovvagn",
-      "da": "Sovevogn",
+      "da": "sovevogn",
       "nl": "slaapwagen",
       "de": "Schlafwagen",
       "af": "slaapwa",
@@ -110,7 +110,7 @@
     "forms": {
       "en": "suitcase",
       "sv": "resväska",
-      "da": "Håndkuffert",
+      "da": "håndkuffert",
       "nl": "valies",
       "de": "Handkoffer",
       "af": "handkoffer",
@@ -144,7 +144,7 @@
     "forms": {
       "en": "smokers",
       "sv": "rökare",
-      "da": "Rygere",
+      "da": "rygere",
       "nl": "rookcoupé",
       "de": "Raucherabteil",
       "af": "rookcoupé",
@@ -167,7 +167,7 @@
     "forms": {
       "en": "booking office",
       "sv": "biljettkontor",
-      "da": "Billetkontor",
+      "da": "billetkontor",
       "nl": "plaatsbureau",
       "de": "Fahrkartenschalter",
       "af": "kaartjieskantoor",
@@ -190,7 +190,7 @@
     "forms": {
       "en": "information bureau",
       "sv": "upplysningskontor",
-      "da": "Oplysningskontor",
+      "da": "oplysningskontor",
       "nl": "informatiebureau",
       "de": "Auskunftsstelle",
       "af": "inligtingskantoor",
@@ -213,7 +213,7 @@
     "forms": {
       "en": "baggage car",
       "sv": "bagagevagn",
-      "da": "Bagagevogn",
+      "da": "bagagevogn",
       "nl": "bagagewagen",
       "de": "Gepäckwagen",
       "af": "bagasiewa",

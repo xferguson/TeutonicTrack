@@ -6,7 +6,7 @@
     "forms": {
       "en": "pencil",
       "sv": "blyertspenna",
-      "da": "Blyant",
+      "da": "blyant",
       "nl": "potlood",
       "de": "Bleistift",
       "af": "potlood",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "mailbox",
       "sv": "brevlåda",
-      "da": "Brevkasse",
+      "da": "brevkasse",
       "nl": "brievenbus",
       "de": "Briefkasten",
       "af": "posbus",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "stamp",
       "sv": "frimärke",
-      "da": "Frimærke",
+      "da": "frimærke",
       "nl": "postzegel",
       "de": "Briefmarke",
       "af": "seël",
@@ -75,7 +75,7 @@
     "forms": {
       "en": "envelope",
       "sv": "kuvert",
-      "da": "Konvolut",
+      "da": "konvolut",
       "nl": "enveloppe",
       "de": "Briefumschlag",
       "af": "koevert",
@@ -103,7 +103,7 @@
     "forms": {
       "en": "postcard",
       "sv": "brevkort",
-      "da": "Brevkort",
+      "da": "brevkort",
       "nl": "briefkaart",
       "de": "Postkarte",
       "af": "poskaart",
@@ -151,7 +151,7 @@
     "forms": {
       "en": "fountain pen",
       "sv": "reservoarpenna",
-      "da": "Fyldepen",
+      "da": "fyldepen",
       "nl": "vulpen",
       "de": "Füller",
       "af": "vulpen",
@@ -182,7 +182,7 @@
     "forms": {
       "en": "typewriter",
       "sv": "skrivmaskin",
-      "da": "Skrivemaskine",
+      "da": "skrivemaskine",
       "nl": "schrijfmachine",
       "de": "Schreibmaschine",
       "af": "tikmasjien",
@@ -205,7 +205,7 @@
     "forms": {
       "en": "eraser",
       "sv": "suddgummi",
-      "da": "Viskelæder",
+      "da": "viskelæder",
       "nl": "gum",
       "de": "Radiergummi",
       "af": "uitveër",
@@ -233,7 +233,7 @@
     "forms": {
       "en": "shorthand",
       "sv": "stenografi",
-      "da": "Stenografi",
+      "da": "stenografi",
       "nl": "snelschrift",
       "de": "Kurzschrift",
       "af": "snelskrif",
@@ -261,7 +261,7 @@
     "forms": {
       "en": "blotting paper",
       "sv": "läskpapper",
-      "da": "Trækpapier",
+      "da": "trækpapier",
       "nl": "vloeipapier",
       "de": "Löschpapier",
       "af": "vloeipapier",

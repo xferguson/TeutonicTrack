@@ -6,7 +6,7 @@
     "forms": {
       "en": "foot",
       "sv": "fot",
-      "da": "Fod",
+      "da": "fod",
       "nl": "voet",
       "de": "Fuß",
       "af": "voet",
@@ -57,7 +57,7 @@
     "forms": {
       "en": "pain",
       "sv": "smärta",
-      "da": "Smerte",
+      "da": "smerte",
       "nl": "pijn",
       "de": "Schmerz",
       "af": "pyn",
@@ -80,7 +80,7 @@
     "forms": {
       "en": "mouth",
       "sv": "mun",
-      "da": "Mund",
+      "da": "mund",
       "nl": "mond",
       "de": "Mund",
       "af": "mond",
@@ -134,7 +134,7 @@
     "forms": {
       "en": "skin",
       "sv": "hud",
-      "da": "Hud",
+      "da": "hud",
       "nl": "huid",
       "de": "Haut",
       "af": "vel",
@@ -157,7 +157,7 @@
     "forms": {
       "en": "leg",
       "sv": "ben",
-      "da": "Ben",
+      "da": "ben",
       "nl": "been",
       "de": "Bein",
       "af": "been",
@@ -180,7 +180,7 @@
     "forms": {
       "en": "flesh",
       "sv": "kött",
-      "da": "Kød",
+      "da": "kød",
       "nl": "vlees",
       "de": "Fleisch",
       "af": "vleis",
@@ -214,7 +214,7 @@
     "forms": {
       "en": "arm",
       "sv": "arm",
-      "da": "Arm",
+      "da": "arm",
       "nl": "arm",
       "de": "Arm",
       "af": "arm",
@@ -237,7 +237,7 @@
     "forms": {
       "en": "brain",
       "sv": "hjärna",
-      "da": "Hjerne",
+      "da": "hjerne",
       "nl": "hersenen",
       "de": "Gehirn",
       "af": "brein",
@@ -271,7 +271,7 @@
     "forms": {
       "en": "nose",
       "sv": "näsa",
-      "da": "Næse",
+      "da": "næse",
       "nl": "neus",
       "de": "Nase",
       "af": "neus",

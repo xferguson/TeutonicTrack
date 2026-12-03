@@ -6,7 +6,7 @@
     "forms": {
       "en": "lion",
       "sv": "lejon",
-      "da": "Løve",
+      "da": "løve",
       "nl": "leeuw",
       "de": "Löwe",
       "af": "leeu",
@@ -40,7 +40,7 @@
     "forms": {
       "en": "wing",
       "sv": "vinge",
-      "da": "Vinge",
+      "da": "vinge",
       "nl": "vleugel",
       "de": "Flügel",
       "af": "vleuel",
@@ -84,7 +84,7 @@
     "forms": {
       "en": "snake",
       "sv": "orm",
-      "da": "Slange",
+      "da": "slange",
       "nl": "slang",
       "de": "Schlange",
       "af": "slang",
@@ -122,7 +122,7 @@
     "forms": {
       "en": "eagle",
       "sv": "örn",
-      "da": "Ørn",
+      "da": "ørn",
       "nl": "arend",
       "de": "Adler",
       "af": "arend",
@@ -145,7 +145,7 @@
     "forms": {
       "en": "rabbit",
       "sv": "kanin",
-      "da": "Kanin",
+      "da": "kanin",
       "nl": "konijn",
       "de": "Kaninchen",
       "af": "konyn",
@@ -168,7 +168,7 @@
     "forms": {
       "en": "lamb",
       "sv": "lamm",
-      "da": "Lam",
+      "da": "lam",
       "nl": "lam",
       "de": "Lamm",
       "af": "lam",
@@ -211,7 +211,7 @@
     "forms": {
       "en": "salmon",
       "sv": "lax",
-      "da": "Laks",
+      "da": "laks",
       "nl": "zalm",
       "de": "Lachs",
       "af": "salm",
@@ -239,7 +239,7 @@
     "forms": {
       "en": "cock",
       "sv": "tupp",
-      "da": "Hane",
+      "da": "hane",
       "nl": "haan",
       "de": "Hahn",
       "af": "haan",
@@ -273,7 +273,7 @@
     "forms": {
       "en": "monkey",
       "sv": "apa",
-      "da": "Abe",
+      "da": "abe",
       "nl": "aap",
       "de": "Affe",
       "af": "aap",

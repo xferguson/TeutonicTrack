@@ -6,7 +6,7 @@
     "forms": {
       "en": "part (in play, etc.)",
       "sv": "roll",
-      "da": "Rolle",
+      "da": "rolle",
       "nl": "rol",
       "de": "Rolle",
       "af": "rol",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "history",
       "sv": "historia",
-      "da": "Historie",
+      "da": "historie",
       "nl": "geschiedenis",
       "de": "Geschichte",
       "af": "geskiedenis",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "use",
       "sv": "bruk",
-      "da": "Brug",
+      "da": "brug",
       "nl": "gebruik",
       "de": "Gebrauch",
       "af": "gebruik",
@@ -75,7 +75,7 @@
     "forms": {
       "en": "word",
       "sv": "ord",
-      "da": "Ord",
+      "da": "ord",
       "nl": "woord",
       "de": "Wort",
       "af": "woord",
@@ -116,7 +116,7 @@
     "forms": {
       "en": "state",
       "sv": "stat",
-      "da": "Stat",
+      "da": "stat",
       "nl": "staat",
       "de": "Staat",
       "af": "staat",
@@ -144,7 +144,7 @@
     "forms": {
       "en": "man (human being)",
       "sv": "människa",
-      "da": "Menneske",
+      "da": "menneske",
       "nl": "mens",
       "de": "Mensch",
       "af": "mens",
@@ -167,7 +167,7 @@
     "forms": {
       "en": "example",
       "sv": "exempel",
-      "da": "Eksempel",
+      "da": "eksempel",
       "nl": "voorbeeld",
       "de": "Beispiel",
       "af": "voorbeeld",
@@ -198,7 +198,7 @@
     "forms": {
       "en": "law",
       "sv": "lag",
-      "da": "Lov",
+      "da": "lov",
       "nl": "wet",
       "de": "Gesetz",
       "af": "wet",
@@ -235,7 +235,7 @@
     "forms": {
       "en": "side",
       "sv": "sida",
-      "da": "Side",
+      "da": "side",
       "nl": "zijde",
       "de": "Seite",
       "af": "kant",

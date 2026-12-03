@@ -6,7 +6,7 @@
     "forms": {
       "en": "starting handle",
       "sv": "startvev",
-      "da": "Startsving",
+      "da": "startsving",
       "nl": "slinger",
       "de": "Handkurbel",
       "af": "slinger",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "starter",
       "sv": "startmotor",
-      "da": "Selvstarter",
+      "da": "selvstarter",
       "nl": "starter",
       "de": "Anlasser",
       "af": "aansitter",
@@ -58,7 +58,7 @@
     "forms": {
       "en": "ignition",
       "sv": "tändning",
-      "da": "Tænding",
+      "da": "tænding",
       "nl": "ontsteking",
       "de": "Zündung",
       "af": "ontsteking",
@@ -81,7 +81,7 @@
     "forms": {
       "en": "valve",
       "sv": "ventil",
-      "da": "Ventil",
+      "da": "ventil",
       "nl": "ventiel",
       "de": "Ventil",
       "af": "klep",
@@ -104,7 +104,7 @@
     "forms": {
       "en": "tube",
       "sv": "innerslang",
-      "da": "Slange",
+      "da": "slange",
       "nl": "binnenband",
       "de": "Schlauch",
       "af": "binnebuis",
@@ -127,7 +127,7 @@
     "forms": {
       "en": "hood",
       "sv": "sufflett",
-      "da": "Kaleche",
+      "da": "kaleche",
       "nl": "kap",
       "de": "Verdeck",
       "af": "kap",
@@ -150,7 +150,7 @@
     "forms": {
       "en": "bulb",
       "sv": "glödlampa",
-      "da": "Pære",
+      "da": "pære",
       "nl": "gloeilamp",
       "de": "Birne",
       "af": "gloeilamp",
@@ -173,7 +173,7 @@
     "forms": {
       "en": "horn (2)",
       "sv": "signalhorn",
-      "da": "Signalhorn",
+      "da": "signalhorn",
       "nl": "claxon",
       "de": "Hupe",
       "af": "toeter",

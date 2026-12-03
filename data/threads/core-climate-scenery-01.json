@@ -6,7 +6,7 @@
     "forms": {
       "en": "world",
       "sv": "värld",
-      "da": "Verden",
+      "da": "verden",
       "nl": "wereld",
       "de": "Welt",
       "af": "wêreld",
@@ -43,7 +43,7 @@
     "forms": {
       "en": "water",
       "sv": "vatten",
-      "da": "Vand",
+      "da": "vand",
       "nl": "water",
       "de": "Wasser",
       "af": "water",
@@ -80,7 +80,7 @@
     "forms": {
       "en": "country (not town)",
       "sv": "land",
-      "da": "Land",
+      "da": "land",
       "nl": "platteland",
       "de": "Land",
       "af": "platteland",
@@ -103,7 +103,7 @@
     "forms": {
       "en": "light",
       "sv": "ljus",
-      "da": "Lys",
+      "da": "lys",
       "nl": "licht",
       "de": "Licht",
       "af": "lig",
@@ -149,7 +149,7 @@
     "forms": {
       "en": "weather",
       "sv": "väder",
-      "da": "Vejr",
+      "da": "vejr",
       "nl": "weer",
       "de": "Wetter",
       "af": "weer",
@@ -188,7 +188,7 @@
     "forms": {
       "en": "air",
       "sv": "luft",
-      "da": "Luft",
+      "da": "luft",
       "nl": "lucht",
       "de": "Luft",
       "af": "lug",
@@ -211,7 +211,7 @@
     "forms": {
       "en": "south",
       "sv": "söder",
-      "da": "Syd",
+      "da": "syd",
       "nl": "zuiden",
       "de": "Süden",
       "af": "suide",
@@ -260,7 +260,7 @@
     "forms": {
       "en": "north",
       "sv": "norr",
-      "da": "Nord",
+      "da": "nord",
       "nl": "noorden",
       "de": "Norden",
       "af": "noorde",
@@ -306,7 +306,7 @@
     "forms": {
       "en": "lake",
       "sv": "sjö",
-      "da": "Sø",
+      "da": "sø",
       "nl": "meer",
       "de": "See",
       "af": "meer",

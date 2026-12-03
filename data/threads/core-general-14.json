@@ -6,7 +6,7 @@
     "forms": {
       "en": "degree",
       "sv": "grad",
-      "da": "Grad",
+      "da": "grad",
       "nl": "graad",
       "de": "Grad",
       "af": "graad",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "story (2)",
       "sv": "berättelse",
-      "da": "Fortælling",
+      "da": "fortælling",
       "nl": "verhaal",
       "de": "Erzählung",
       "af": "verhaal",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "half",
       "sv": "hälft",
-      "da": "Halvdel",
+      "da": "halvdel",
       "nl": "helft",
       "de": "Hälfte",
       "af": "helfte",
@@ -80,7 +80,7 @@
     "forms": {
       "en": "victory",
       "sv": "seger",
-      "da": "Sejr",
+      "da": "sejr",
       "nl": "overwinning",
       "de": "Sieg",
       "af": "oorwinning",
@@ -103,7 +103,7 @@
     "forms": {
       "en": "size",
       "sv": "storlek",
-      "da": "Størrelse",
+      "da": "størrelse",
       "nl": "grootte",
       "de": "Größe",
       "af": "grootte",
@@ -126,7 +126,7 @@
     "forms": {
       "en": "peace",
       "sv": "fred",
-      "da": "Fred",
+      "da": "fred",
       "nl": "vrede",
       "de": "Frieden",
       "af": "vrede",
@@ -160,7 +160,7 @@
     "forms": {
       "en": "truth",
       "sv": "sanning",
-      "da": "Sandhed",
+      "da": "sandhed",
       "nl": "waarheid",
       "de": "Wahrheit",
       "af": "waarheid",
@@ -183,7 +183,7 @@
     "forms": {
       "en": "rule",
       "sv": "regel",
-      "da": "Regel",
+      "da": "regel",
       "nl": "regel",
       "de": "Regel",
       "af": "reël",

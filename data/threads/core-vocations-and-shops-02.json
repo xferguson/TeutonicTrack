@@ -6,7 +6,7 @@
     "forms": {
       "en": "journalist",
       "sv": "journalist",
-      "da": "Journalist",
+      "da": "journalist",
       "nl": "journalist",
       "de": "Journalist",
       "af": "joernalis",
@@ -34,7 +34,7 @@
     "forms": {
       "en": "officer",
       "sv": "officer",
-      "da": "Officer",
+      "da": "officer",
       "nl": "officier",
       "de": "Offizier",
       "af": "offisier",
@@ -57,7 +57,7 @@
     "forms": {
       "en": "singer",
       "sv": "sångare",
-      "da": "Sanger",
+      "da": "sanger",
       "nl": "zanger",
       "de": "Sänger",
       "af": "sanger",
@@ -93,7 +93,7 @@
     "forms": {
       "en": "soldier",
       "sv": "soldat",
-      "da": "Soldat",
+      "da": "soldat",
       "nl": "soldaat",
       "de": "Soldat",
       "af": "soldaat",
@@ -116,7 +116,7 @@
     "forms": {
       "en": "photographer",
       "sv": "fotograf",
-      "da": "Fotograf",
+      "da": "fotograf",
       "nl": "fotograaf",
       "de": "Fotograf",
       "af": "fotograaf",
@@ -139,7 +139,7 @@
     "forms": {
       "en": "engineer",
       "sv": "ingenjör",
-      "da": "Ingeniør",
+      "da": "ingeniør",
       "nl": "ingenieur",
       "de": "Ingenieur",
       "af": "ingenieur",
@@ -173,7 +173,7 @@
     "forms": {
       "en": "nurse",
       "sv": "sjuksköterska",
-      "da": "Sygeplejerske",
+      "da": "sygeplejerske",
       "nl": "verpleegster",
       "de": "Krankenschwester",
       "af": "verpleegster",
@@ -196,7 +196,7 @@
     "forms": {
       "en": "official",
       "sv": "ämbetsman",
-      "da": "Embedsmand",
+      "da": "embedsmand",
       "nl": "ambtenaar",
       "de": "Beamte",
       "af": "amptenaar",
@@ -219,7 +219,7 @@
     "forms": {
       "en": "peasant",
       "sv": "bonde",
-      "da": "Bonde",
+      "da": "bonde",
       "nl": "boer",
       "de": "Bauer",
       "af": "boer",

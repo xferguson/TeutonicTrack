@@ -6,7 +6,7 @@
     "forms": {
       "en": "watch",
       "sv": "klocka",
-      "da": "Ur",
+      "da": "ur",
       "nl": "horloge",
       "de": "Uhr",
       "af": "horlosie",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "clothes",
       "sv": "kläder",
-      "da": "Tøj",
+      "da": "tøj",
       "nl": "kleren",
       "de": "Kleider",
       "af": "klere",
@@ -71,7 +71,7 @@
     "forms": {
       "en": "fashion",
       "sv": "mod",
-      "da": "Mode",
+      "da": "mode",
       "nl": "mode",
       "de": "Mode",
       "af": "mode",
@@ -94,7 +94,7 @@
     "forms": {
       "en": "hat",
       "sv": "hatt",
-      "da": "Hat",
+      "da": "hat",
       "nl": "hoed",
       "de": "Hut",
       "af": "hoed",
@@ -122,7 +122,7 @@
     "forms": {
       "en": "coat",
       "sv": "jacka",
-      "da": "Jakke",
+      "da": "jakke",
       "nl": "jas",
       "de": "Jacke",
       "af": "jas",
@@ -156,7 +156,7 @@
     "forms": {
       "en": "pocket",
       "sv": "ficka",
-      "da": "Lomme",
+      "da": "lomme",
       "nl": "zak",
       "de": "Tasche",
       "af": "sak",
@@ -184,7 +184,7 @@
     "forms": {
       "en": "thread",
       "sv": "tråd",
-      "da": "Tråd",
+      "da": "tråd",
       "nl": "draad",
       "de": "Faden",
       "af": "draad",
@@ -235,7 +235,7 @@
     "forms": {
       "en": "shoe",
       "sv": "sko",
-      "da": "Sko",
+      "da": "sko",
       "nl": "schoen",
       "de": "Schuh",
       "af": "skoen",
@@ -281,7 +281,7 @@
     "forms": {
       "en": "button",
       "sv": "knapp",
-      "da": "Knap",
+      "da": "knap",
       "nl": "knoop",
       "de": "Knopf",
       "af": "knoop",

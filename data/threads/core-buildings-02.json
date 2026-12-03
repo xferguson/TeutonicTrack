@@ -6,7 +6,7 @@
     "forms": {
       "en": "village",
       "sv": "by",
-      "da": "Landsby",
+      "da": "landsby",
       "nl": "dorp",
       "de": "Dorf",
       "af": "dorp",
@@ -34,7 +34,7 @@
     "forms": {
       "en": "bridge",
       "sv": "bro",
-      "da": "Bro",
+      "da": "bro",
       "nl": "brug",
       "de": "Brücke",
       "af": "brug",
@@ -71,7 +71,7 @@
     "forms": {
       "en": "library",
       "sv": "bibliotek",
-      "da": "Bibliotek",
+      "da": "bibliotek",
       "nl": "bibliotheek",
       "de": "Bibliothek",
       "af": "biblioteek",
@@ -94,7 +94,7 @@
     "forms": {
       "en": "port",
       "sv": "hamn",
-      "da": "Havn",
+      "da": "havn",
       "nl": "haven",
       "de": "Hafen",
       "af": "hawe",
@@ -117,7 +117,7 @@
     "forms": {
       "en": "castle",
       "sv": "slott",
-      "da": "Slot",
+      "da": "slot",
       "nl": "slot",
       "de": "Schloss",
       "af": "kasteel",
@@ -148,7 +148,7 @@
     "forms": {
       "en": "path",
       "sv": "stig",
-      "da": "Sti",
+      "da": "sti",
       "nl": "pad",
       "de": "Pfad",
       "af": "pad",
@@ -183,7 +183,7 @@
     "forms": {
       "en": "theater",
       "sv": "teater",
-      "da": "Teater",
+      "da": "teater",
       "nl": "schouwburg",
       "de": "Theater",
       "af": "teater",
@@ -217,7 +217,7 @@
     "forms": {
       "en": "factory",
       "sv": "fabrik",
-      "da": "Fabrik",
+      "da": "fabrik",
       "nl": "fabriek",
       "de": "Fabrik",
       "af": "fabriek",
@@ -245,7 +245,7 @@
     "forms": {
       "en": "tower",
       "sv": "torn",
-      "da": "Tårn",
+      "da": "tårn",
       "nl": "toren",
       "de": "Turm",
       "af": "toring",
@@ -268,7 +268,7 @@
     "forms": {
       "en": "farm",
       "sv": "bondgård",
-      "da": "Bondegård",
+      "da": "bondegård",
       "nl": "boerderij",
       "de": "Bauernhof",
       "af": "plaas",

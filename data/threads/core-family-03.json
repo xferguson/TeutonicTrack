@@ -6,7 +6,7 @@
     "forms": {
       "en": "cousin",
       "sv": "kusin",
-      "da": "Fætter",
+      "da": "fætter",
       "nl": "neef",
       "de": "Vetter",
       "af": "neef",
@@ -35,7 +35,7 @@
     "forms": {
       "en": "grandfather",
       "sv": "farfar",
-      "da": "Bedstefar",
+      "da": "bedstefar",
       "nl": "grootvader",
       "de": "Großvater",
       "af": "oupa",
@@ -63,7 +63,7 @@
     "forms": {
       "en": "grandmother",
       "sv": "mormor",
-      "da": "Bedstemor",
+      "da": "bedstemor",
       "nl": "grootmoeder",
       "de": "Großmutter",
       "af": "ouma",
@@ -91,7 +91,7 @@
     "forms": {
       "en": "Christian name",
       "sv": "förnamn",
-      "da": "Fornavn",
+      "da": "fornavn",
       "nl": "voornaam",
       "de": "Vorname",
       "af": "voornaam",
@@ -114,7 +114,7 @@
     "forms": {
       "en": "brothers and sisters",
       "sv": "syskon",
-      "da": "Søskende",
+      "da": "søskende",
       "nl": "broers en zussen",
       "de": "Geschwister",
       "af": "broers en susters",
@@ -137,7 +137,7 @@
     "forms": {
       "en": "divorce",
       "sv": "skilsmässa",
-      "da": "Skilsmisse",
+      "da": "skilsmisse",
       "nl": "echtscheiding",
       "de": "Scheidung",
       "af": "egskeiding",
@@ -160,7 +160,7 @@
     "forms": {
       "en": "surname",
       "sv": "efternamn",
-      "da": "Efternavn",
+      "da": "efternavn",
       "nl": "achternaam",
       "de": "Nachname",
       "af": "van",
@@ -183,7 +183,7 @@
     "forms": {
       "en": "relative",
       "sv": "slägting",
-      "da": "Slægtning",
+      "da": "slægtning",
       "nl": "bloedverwant",
       "de": "Verwandte",
       "af": "familielid",
@@ -206,7 +206,7 @@
     "forms": {
       "en": "twin",
       "sv": "tvilling",
-      "da": "Tvilling",
+      "da": "tvilling",
       "nl": "tweeling",
       "de": "Zwilling",
       "af": "tweeling",

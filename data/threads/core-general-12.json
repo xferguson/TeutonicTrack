@@ -6,7 +6,7 @@
     "forms": {
       "en": "sex",
       "sv": "kön",
-      "da": "Køn",
+      "da": "køn",
       "nl": "geslacht",
       "de": "Geschlecht",
       "af": "geslag",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "damage",
       "sv": "skada",
-      "da": "Skade",
+      "da": "skade",
       "nl": "schade",
       "de": "Schaden",
       "af": "skade",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "army",
       "sv": "armé",
-      "da": "Hær",
+      "da": "hær",
       "nl": "leger",
       "de": "Armee",
       "af": "leër",
@@ -75,7 +75,7 @@
     "forms": {
       "en": "struggle",
       "sv": "kamp",
-      "da": "Kamp",
+      "da": "kamp",
       "nl": "strijd",
       "de": "Kampf",
       "af": "stryd",
@@ -98,7 +98,7 @@
     "forms": {
       "en": "freedom",
       "sv": "frihet",
-      "da": "Frihed",
+      "da": "frihed",
       "nl": "vrijheid",
       "de": "Freiheit",
       "af": "vryheid",
@@ -129,7 +129,7 @@
     "forms": {
       "en": "test",
       "sv": "prov",
-      "da": "Prøve",
+      "da": "prøve",
       "nl": "toets",
       "de": "Prüfung",
       "af": "toets",
@@ -152,7 +152,7 @@
     "forms": {
       "en": "measure",
       "sv": "mått",
-      "da": "Mål",
+      "da": "mål",
       "nl": "maat",
       "de": "Maß",
       "af": "maat",
@@ -175,7 +175,7 @@
     "forms": {
       "en": "song",
       "sv": "sång",
-      "da": "Sang",
+      "da": "sang",
       "nl": "lied",
       "de": "Lied",
       "af": "lied",

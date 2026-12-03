@@ -6,7 +6,7 @@
     "forms": {
       "en": "mother",
       "sv": "mor",
-      "da": "Mor",
+      "da": "mor",
       "nl": "moeder",
       "de": "Mutter",
       "af": "moeder",
@@ -40,7 +40,7 @@
     "forms": {
       "en": "girl",
       "sv": "flicka",
-      "da": "Pige",
+      "da": "pige",
       "nl": "meisje",
       "de": "Mädchen",
       "af": "meisie",
@@ -63,7 +63,7 @@
     "forms": {
       "en": "daughter",
       "sv": "dotter",
-      "da": "Datter",
+      "da": "datter",
       "nl": "dochter",
       "de": "Tochter",
       "af": "dogter",
@@ -110,7 +110,7 @@
     "forms": {
       "en": "boy",
       "sv": "pojke",
-      "da": "Dreng",
+      "da": "dreng",
       "nl": "jongen",
       "de": "Junge",
       "af": "seun",
@@ -133,7 +133,7 @@
     "forms": {
       "en": "brother",
       "sv": "bror",
-      "da": "Bror",
+      "da": "bror",
       "nl": "broer",
       "de": "Bruder",
       "af": "broer",
@@ -164,7 +164,7 @@
     "forms": {
       "en": "sister",
       "sv": "syster",
-      "da": "Søster",
+      "da": "søster",
       "nl": "zus",
       "de": "Schwester",
       "af": "suster",
@@ -199,7 +199,7 @@
     "forms": {
       "en": "marriage",
       "sv": "äktenskap",
-      "da": "Ægteskab",
+      "da": "ægteskab",
       "nl": "huwelijk",
       "de": "Ehe",
       "af": "huwelik",
@@ -222,7 +222,7 @@
     "forms": {
       "en": "lady",
       "sv": "dam",
-      "da": "Dame",
+      "da": "dame",
       "nl": "dame",
       "de": "Dame",
       "af": "dame",
@@ -245,7 +245,7 @@
     "forms": {
       "en": "gentleman",
       "sv": "herre",
-      "da": "Herre",
+      "da": "herre",
       "nl": "heer",
       "de": "Herr",
       "af": "heer",
@@ -268,7 +268,7 @@
     "forms": {
       "en": "birth",
       "sv": "födelse",
-      "da": "Fødsel",
+      "da": "fødsel",
       "nl": "geboorte",
       "de": "Geburt",
       "af": "geboorte",

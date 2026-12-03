@@ -6,7 +6,7 @@
     "forms": {
       "en": "policeman",
       "sv": "polis",
-      "da": "Politibetjent",
+      "da": "politibetjent",
       "nl": "politieagent",
       "de": "Polizist",
       "af": "polisieman",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "café",
       "sv": "café",
-      "da": "Kafé",
+      "da": "kafé",
       "nl": "café",
       "de": "Café",
       "af": "kafee",
@@ -66,7 +66,7 @@
     "forms": {
       "en": "clergyman",
       "sv": "präst",
-      "da": "Præst",
+      "da": "præst",
       "nl": "geestelijke",
       "de": "Pfarrer",
       "af": "predikant",
@@ -94,7 +94,7 @@
     "forms": {
       "en": "musician",
       "sv": "musiker",
-      "da": "Musiker",
+      "da": "musiker",
       "nl": "muzikant",
       "de": "Musiker",
       "af": "musikant",
@@ -117,7 +117,7 @@
     "forms": {
       "en": "painter",
       "sv": "målare",
-      "da": "Maler",
+      "da": "maler",
       "nl": "schilder",
       "de": "Maler",
       "af": "skilder",
@@ -140,7 +140,7 @@
     "forms": {
       "en": "baker",
       "sv": "bagare",
-      "da": "Bager",
+      "da": "bager",
       "nl": "bakker",
       "de": "Bäcker",
       "af": "bakker",
@@ -176,7 +176,7 @@
     "forms": {
       "en": "smith",
       "sv": "smed",
-      "da": "Smed",
+      "da": "smed",
       "nl": "smid",
       "de": "Schmied",
       "af": "smid",
@@ -224,7 +224,7 @@
     "forms": {
       "en": "workman",
       "sv": "arbetare",
-      "da": "Arbejder",
+      "da": "arbejder",
       "nl": "arbeider",
       "de": "Arbeiter",
       "af": "werker",
@@ -252,7 +252,7 @@
     "forms": {
       "en": "dentist",
       "sv": "tandläkare",
-      "da": "Tandlæge",
+      "da": "tandlæge",
       "nl": "tandarts",
       "de": "Zahnarzt",
       "af": "tandarts",

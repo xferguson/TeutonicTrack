@@ -21,7 +21,7 @@
     "forms": {
       "en": "it is a quarter to five",
       "sv": "klockan är en kvart i fem",
-      "da": "Klokken er et kvarter i fem",
+      "da": "klokken er et kvarter i fem",
       "nl": "het is kwart voor vijven",
       "de": "es ist ein Viertel vor fünf Uhr",
       "af": "dit is kwart voor vyf",
@@ -36,7 +36,7 @@
     "forms": {
       "en": "it is a quarter past five",
       "sv": "klockan är en kvart över fem",
-      "da": "Klokken er et kvarter over fem",
+      "da": "klokken er et kvarter over fem",
       "nl": "het is kwart over vijven",
       "de": "es ist ein Viertel nach fünf Uhr",
       "af": "dit is kwart oor vyf",
@@ -51,7 +51,7 @@
     "forms": {
       "en": "it is twenty minutes to five",
       "sv": "klockan är tjugo minuter i fem",
-      "da": "Klokken er tyve minuter i fem",
+      "da": "klokken er tyve minuter i fem",
       "nl": "het is twintig minuten voor vijven",
       "de": "es ist zwanzig Minuten vor fünf Uhr",
       "af": "dit is twintig voor vyf",
@@ -66,7 +66,7 @@
     "forms": {
       "en": "it is twenty minutes past five",
       "sv": "klockan är tjugo minuter över fem",
-      "da": "Klokken er tyve minuter over fem",
+      "da": "klokken er tyve minuter over fem",
       "nl": "het is twintig minuten over vijven",
       "de": "es ist zwanzig Minuten nach fünf Uhr",
       "af": "dit is twintig oor vyf",

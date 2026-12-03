@@ -6,7 +6,7 @@
     "forms": {
       "en": "cut",
       "sv": "snitt",
-      "da": "Snit",
+      "da": "snit",
       "nl": "snit",
       "de": "Schnitt",
       "af": "snit",
@@ -35,7 +35,7 @@
     "forms": {
       "en": "breed",
       "sv": "ras",
-      "da": "Race",
+      "da": "race",
       "nl": "ras",
       "de": "Rasse",
       "af": "ras",
@@ -58,7 +58,7 @@
     "forms": {
       "en": "sum",
       "sv": "summa",
-      "da": "Sum",
+      "da": "sum",
       "nl": "som",
       "de": "Summe",
       "af": "som",
@@ -98,7 +98,7 @@
     "forms": {
       "en": "width",
       "sv": "bredd",
-      "da": "Bredde",
+      "da": "bredde",
       "nl": "breedte",
       "de": "Breite",
       "af": "breedte",
@@ -145,7 +145,7 @@
     "forms": {
       "en": "command",
       "sv": "befallning",
-      "da": "Befaling",
+      "da": "befaling",
       "nl": "bevel",
       "de": "Befehl",
       "af": "bevel",
@@ -173,7 +173,7 @@
     "forms": {
       "en": "wealth",
       "sv": "rikedom",
-      "da": "Rigdom",
+      "da": "rigdom",
       "nl": "rijkdom",
       "de": "Reichtum",
       "af": "rykdom",
@@ -196,7 +196,7 @@
     "forms": {
       "en": "fracture",
       "sv": "brott",
-      "da": "Brud",
+      "da": "brud",
       "nl": "breuk",
       "de": "Bruch",
       "af": "breuk",
@@ -227,7 +227,7 @@
     "forms": {
       "en": "revenge",
       "sv": "hämnd",
-      "da": "Hævn",
+      "da": "hævn",
       "nl": "wraak",
       "de": "Rache",
       "af": "wraak",

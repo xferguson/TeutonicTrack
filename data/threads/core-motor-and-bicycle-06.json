@@ -6,7 +6,7 @@
     "forms": {
       "en": "distributor",
       "sv": "fördelare",
-      "da": "Fordeler",
+      "da": "fordeler",
       "nl": "verdeler",
       "de": "Verteiler",
       "af": "verdeler",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "crossroad",
       "sv": "korsväg",
-      "da": "Korsvej",
+      "da": "korsvej",
       "nl": "kruispunt",
       "de": "Kreuzung",
       "af": "kruispad",
@@ -70,7 +70,7 @@
     "forms": {
       "en": "license plate",
       "sv": "nummerplåt",
-      "da": "Nummerplade",
+      "da": "nummerplade",
       "nl": "nummerbord",
       "de": "Nummernschild",
       "af": "nommerplaat",
@@ -93,7 +93,7 @@
     "forms": {
       "en": "plug",
       "sv": "tändstift",
-      "da": "Tændrør",
+      "da": "tændrør",
       "nl": "bougie",
       "de": "Zündkerze",
       "af": "vonkprop",
@@ -116,7 +116,7 @@
     "forms": {
       "en": "headlight",
       "sv": "strålkastare",
-      "da": "Forlygte",
+      "da": "forlygte",
       "nl": "koplicht",
       "de": "Scheinwerfer",
       "af": "koplig",
@@ -150,7 +150,7 @@
     "forms": {
       "en": "carburetor",
       "sv": "förgasare",
-      "da": "Karburator",
+      "da": "karburator",
       "nl": "carburator",
       "de": "Vergaser",
       "af": "vergasser",
@@ -178,7 +178,7 @@
     "forms": {
       "en": "horsepower",
       "sv": "hästkraft",
-      "da": "Hestekraft",
+      "da": "hestekraft",
       "nl": "paardenkracht",
       "de": "Pferdestärke",
       "af": "perdekrag",
@@ -201,7 +201,7 @@
     "forms": {
       "en": "mudguard",
       "sv": "stänkskärm",
-      "da": "Stænkskærm",
+      "da": "stænkskærm",
       "nl": "spatbord",
       "de": "Kotflügel",
       "af": "modderskerm",

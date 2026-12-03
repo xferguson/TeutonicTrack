@@ -6,7 +6,7 @@
     "forms": {
       "en": "bone",
       "sv": "ben",
-      "da": "Knogle",
+      "da": "knogle",
       "nl": "been",
       "de": "Knochen",
       "af": "been",
@@ -46,7 +46,7 @@
     "forms": {
       "en": "liver",
       "sv": "lever",
-      "da": "Lever",
+      "da": "lever",
       "nl": "lever",
       "de": "Leber",
       "af": "lewer",
@@ -74,7 +74,7 @@
     "forms": {
       "en": "finger",
       "sv": "finger",
-      "da": "Finger",
+      "da": "finger",
       "nl": "vinger",
       "de": "Finger",
       "af": "vinger",
@@ -105,7 +105,7 @@
     "forms": {
       "en": "chest",
       "sv": "bröst",
-      "da": "Bryst",
+      "da": "bryst",
       "nl": "borst",
       "de": "Brust",
       "af": "bors",
@@ -128,7 +128,7 @@
     "forms": {
       "en": "neck",
       "sv": "hals",
-      "da": "Hals",
+      "da": "hals",
       "nl": "nek",
       "de": "Hals",
       "af": "nek",
@@ -163,7 +163,7 @@
     "forms": {
       "en": "tongue",
       "sv": "tunga",
-      "da": "Tunge",
+      "da": "tunge",
       "nl": "tong",
       "de": "Zunge",
       "af": "tong",
@@ -191,7 +191,7 @@
     "forms": {
       "en": "ear",
       "sv": "öra",
-      "da": "Øre",
+      "da": "øre",
       "nl": "oor",
       "de": "Ohr",
       "af": "oor",
@@ -241,7 +241,7 @@
     "forms": {
       "en": "stomach",
       "sv": "mage",
-      "da": "Mave",
+      "da": "mave",
       "nl": "maag",
       "de": "Magen",
       "af": "maag",
@@ -264,7 +264,7 @@
     "forms": {
       "en": "knee",
       "sv": "knä",
-      "da": "Knæ",
+      "da": "knæ",
       "nl": "knie",
       "de": "Knie",
       "af": "knie",

@@ -6,7 +6,7 @@
     "forms": {
       "en": "book",
       "sv": "bok",
-      "da": "Bog",
+      "da": "bog",
       "nl": "boek",
       "de": "Buch",
       "af": "boek",
@@ -54,7 +54,7 @@
     "forms": {
       "en": "page",
       "sv": "sida",
-      "da": "Side",
+      "da": "side",
       "nl": "bladzijde",
       "de": "Seite",
       "af": "bladsy",
@@ -77,7 +77,7 @@
     "forms": {
       "en": "letter",
       "sv": "brev",
-      "da": "Brev",
+      "da": "brev",
       "nl": "brief",
       "de": "Brief",
       "af": "brief",
@@ -100,7 +100,7 @@
     "forms": {
       "en": "date",
       "sv": "datum",
-      "da": "Dato",
+      "da": "dato",
       "nl": "datum",
       "de": "Datum",
       "af": "datum",
@@ -123,7 +123,7 @@
     "forms": {
       "en": "paper",
       "sv": "papper",
-      "da": "Papir",
+      "da": "papir",
       "nl": "papier",
       "de": "Papier",
       "af": "papier",
@@ -146,7 +146,7 @@
     "forms": {
       "en": "newspaper",
       "sv": "tidning",
-      "da": "Avis",
+      "da": "avis",
       "nl": "krant",
       "de": "Zeitung",
       "af": "koerant",
@@ -169,7 +169,7 @@
     "forms": {
       "en": "address",
       "sv": "adress",
-      "da": "Adresse",
+      "da": "adresse",
       "nl": "adres",
       "de": "Adresse",
       "af": "adres",
@@ -203,7 +203,7 @@
     "forms": {
       "en": "novel",
       "sv": "roman",
-      "da": "Roman",
+      "da": "roman",
       "nl": "roman",
       "de": "Roman",
       "af": "roman",
@@ -226,7 +226,7 @@
     "forms": {
       "en": "edition",
       "sv": "upplaga",
-      "da": "Oplag",
+      "da": "oplag",
       "nl": "uitgave",
       "de": "Auflage",
       "af": "uitgawe",
@@ -249,7 +249,7 @@
     "forms": {
       "en": "copy (of letter, etc.)",
       "sv": "kopia",
-      "da": "Kopi",
+      "da": "kopi",
       "nl": "kopie",
       "de": "Kopie",
       "af": "kopie",

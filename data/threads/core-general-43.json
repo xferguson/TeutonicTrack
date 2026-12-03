@@ -6,7 +6,7 @@
     "forms": {
       "en": "caution",
       "sv": "försiktighet",
-      "da": "Forsigtighed",
+      "da": "forsigtighed",
       "nl": "voorzichtigheid",
       "de": "Vorsicht",
       "af": "versigtigheid",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "decay",
       "sv": "förfall",
-      "da": "Forfald",
+      "da": "forfald",
       "nl": "verval",
       "de": "Verfall",
       "af": "verval",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "knot",
       "sv": "knut",
-      "da": "Knude",
+      "da": "knude",
       "nl": "knoop",
       "de": "Knoten",
       "af": "knoop",
@@ -103,7 +103,7 @@
     "forms": {
       "en": "custom",
       "sv": "sedvana",
-      "da": "Sædvane",
+      "da": "sædvane",
       "nl": "gewoonte",
       "de": "Sitte",
       "af": "gewoonte",
@@ -131,7 +131,7 @@
     "forms": {
       "en": "despair",
       "sv": "förtvivlan",
-      "da": "Fortvivlelse",
+      "da": "fortvivlelse",
       "nl": "wanhoop",
       "de": "Verzweiflung",
       "af": "wanhoop",
@@ -154,7 +154,7 @@
     "forms": {
       "en": "jealousy",
       "sv": "svartsjuka",
-      "da": "Skinsyge",
+      "da": "skinsyge",
       "nl": "jaloezie",
       "de": "Eifersucht",
       "af": "jaloesie",
@@ -182,7 +182,7 @@
     "forms": {
       "en": "remark",
       "sv": "anmärkning",
-      "da": "Bemærkning",
+      "da": "bemærkning",
       "nl": "opmerking",
       "de": "Bemerkung",
       "af": "opmerking",
@@ -205,7 +205,7 @@
     "forms": {
       "en": "innocence",
       "sv": "oskuld",
-      "da": "Uskyld",
+      "da": "uskyld",
       "nl": "onschuld",
       "de": "Unschuld",
       "af": "onskuld",

@@ -6,7 +6,7 @@
     "forms": {
       "en": "cinema",
       "sv": "biograf",
-      "da": "Biograf",
+      "da": "biograf",
       "nl": "bioscoop",
       "de": "Kino",
       "af": "bioskoop",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "town hall",
       "sv": "rådhus",
-      "da": "Rådhus",
+      "da": "rådhus",
       "nl": "stadhuis",
       "de": "Rathaus",
       "af": "stadsaal",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "public toilets",
       "sv": "offentlig toalett",
-      "da": "Toilet",
+      "da": "toilet",
       "nl": "toilet",
       "de": "öffentliche Toilette",
       "af": "openbare toilet",
@@ -75,7 +75,7 @@
     "forms": {
       "en": "cemetery",
       "sv": "kyrkogård",
-      "da": "Kirkegård",
+      "da": "kirkegård",
       "nl": "kerkhof",
       "de": "Friedhof",
       "af": "begraafplaas",
@@ -98,7 +98,7 @@
     "forms": {
       "en": "barn",
       "sv": "lada",
-      "da": "Lade",
+      "da": "lade",
       "nl": "schuur",
       "de": "Scheune",
       "af": "skuur",
@@ -121,7 +121,7 @@
     "forms": {
       "en": "lane",
       "sv": "gränd",
-      "da": "Stræde",
+      "da": "stræde",
       "nl": "steeg",
       "de": "Gasse",
       "af": "steeg",
@@ -144,7 +144,7 @@
     "forms": {
       "en": "monument",
       "sv": "monument",
-      "da": "Monument",
+      "da": "monument",
       "nl": "monument",
       "de": "Denkmal",
       "af": "gedenkteken",
@@ -172,7 +172,7 @@
     "forms": {
       "en": "road",
       "sv": "landsväg",
-      "da": "Landevej",
+      "da": "landevej",
       "nl": "landweg",
       "de": "Landstraße",
       "af": "grootpad",
@@ -195,7 +195,7 @@
     "forms": {
       "en": "police station",
       "sv": "polisstation",
-      "da": "Politistation",
+      "da": "politistation",
       "nl": "politiebureau",
       "de": "Polizeiwache",
       "af": "polisiekantoor",

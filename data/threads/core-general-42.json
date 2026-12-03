@@ -6,7 +6,7 @@
     "forms": {
       "en": "recollection",
       "sv": "erinring",
-      "da": "Erindring",
+      "da": "erindring",
       "nl": "herinnering",
       "de": "Erinnerung",
       "af": "herinnering",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "continuation",
       "sv": "fortsättning",
-      "da": "Fortsættelse",
+      "da": "fortsættelse",
       "nl": "voortzetting",
       "de": "Fortsetzung",
       "af": "voortsetting",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "gratitude",
       "sv": "tacksamhet",
-      "da": "Taknemmelighed",
+      "da": "taknemmelighed",
       "nl": "dankbaarheid",
       "de": "Dankbarkeit",
       "af": "dankbaarheid",
@@ -75,7 +75,7 @@
     "forms": {
       "en": "consolation",
       "sv": "tröst",
-      "da": "Trøst",
+      "da": "trøst",
       "nl": "troost",
       "de": "Trost",
       "af": "troos",
@@ -98,7 +98,7 @@
     "forms": {
       "en": "industry",
       "sv": "flit",
-      "da": "Flid",
+      "da": "flid",
       "nl": "vlijt",
       "de": "Fleiß",
       "af": "vlyt",
@@ -121,7 +121,7 @@
     "forms": {
       "en": "waste",
       "sv": "slöseri",
-      "da": "Spild",
+      "da": "spild",
       "nl": "verkwisting",
       "de": "Verschwendung",
       "af": "vermorsing",
@@ -144,7 +144,7 @@
     "forms": {
       "en": "triangle",
       "sv": "trekant",
-      "da": "Trekant",
+      "da": "trekant",
       "nl": "driehoek",
       "de": "Dreieck",
       "af": "driehoek",
@@ -167,7 +167,7 @@
     "forms": {
       "en": "trick",
       "sv": "knep",
-      "da": "Kneb",
+      "da": "kneb",
       "nl": "truc",
       "de": "Kniff",
       "af": "kuns",

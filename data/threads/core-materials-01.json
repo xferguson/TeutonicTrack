@@ -6,7 +6,7 @@
     "forms": {
       "en": "gold",
       "sv": "guld",
-      "da": "Guld",
+      "da": "guld",
       "nl": "goud",
       "de": "Gold",
       "af": "goud",
@@ -37,7 +37,7 @@
     "forms": {
       "en": "wood",
       "sv": "trä",
-      "da": "Træ",
+      "da": "træ",
       "nl": "hout",
       "de": "Holz",
       "af": "hout",
@@ -67,7 +67,7 @@
     "forms": {
       "en": "stone",
       "sv": "sten",
-      "da": "Sten",
+      "da": "sten",
       "nl": "steen",
       "de": "Stein",
       "af": "klip",
@@ -111,7 +111,7 @@
     "forms": {
       "en": "glass",
       "sv": "glas",
-      "da": "Glas",
+      "da": "glas",
       "nl": "glas",
       "de": "Glas",
       "af": "glas",
@@ -134,7 +134,7 @@
     "forms": {
       "en": "silver",
       "sv": "silver",
-      "da": "Sølv",
+      "da": "sølv",
       "nl": "zilver",
       "de": "Silber",
       "af": "silwer",
@@ -165,7 +165,7 @@
     "forms": {
       "en": "steel",
       "sv": "stål",
-      "da": "Stål",
+      "da": "stål",
       "nl": "staal",
       "de": "Stahl",
       "af": "staal",
@@ -212,7 +212,7 @@
     "forms": {
       "en": "metal",
       "sv": "metall",
-      "da": "Metal",
+      "da": "metal",
       "nl": "metaal",
       "de": "Metall",
       "af": "metaal",
@@ -235,7 +235,7 @@
     "forms": {
       "en": "iron",
       "sv": "järn",
-      "da": "Jern",
+      "da": "jern",
       "nl": "ijzer",
       "de": "Eisen",
       "af": "yster",
@@ -258,7 +258,7 @@
     "forms": {
       "en": "leather",
       "sv": "läder",
-      "da": "Læder",
+      "da": "læder",
       "nl": "leer",
       "de": "Leder",
       "af": "leer",

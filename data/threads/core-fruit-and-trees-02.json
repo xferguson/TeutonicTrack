@@ -6,7 +6,7 @@
     "forms": {
       "en": "kernel",
       "sv": "kärna",
-      "da": "Kærne",
+      "da": "kærne",
       "nl": "pit",
       "de": "Kern",
       "af": "pit",
@@ -34,7 +34,7 @@
     "forms": {
       "en": "ash",
       "sv": "ask",
-      "da": "Ask",
+      "da": "ask",
       "nl": "es",
       "de": "Esche",
       "af": "es",
@@ -76,7 +76,7 @@
     "forms": {
       "en": "orange",
       "sv": "apelsin",
-      "da": "Appelsin",
+      "da": "appelsin",
       "nl": "sinaasappel",
       "de": "Orange",
       "af": "lemoen",
@@ -104,7 +104,7 @@
     "forms": {
       "en": "berry",
       "sv": "bär",
-      "da": "Bær",
+      "da": "bær",
       "nl": "bes",
       "de": "Beere",
       "af": "bessie",
@@ -132,7 +132,7 @@
     "forms": {
       "en": "lemon",
       "sv": "citron",
-      "da": "Citron",
+      "da": "citron",
       "nl": "citroen",
       "de": "Zitrone",
       "af": "suurlemoen",
@@ -155,7 +155,7 @@
     "forms": {
       "en": "lime tree",
       "sv": "lind",
-      "da": "Lind",
+      "da": "lind",
       "nl": "linde",
       "de": "Linde",
       "af": "linde",
@@ -178,7 +178,7 @@
     "forms": {
       "en": "pine",
       "sv": "tall",
-      "da": "Fyr",
+      "da": "fyr",
       "nl": "pijnboom",
       "de": "Kiefer",
       "af": "den",
@@ -209,7 +209,7 @@
     "forms": {
       "en": "beech",
       "sv": "bok",
-      "da": "Bøg",
+      "da": "bøg",
       "nl": "beuk",
       "de": "Buche",
       "af": "beuk",

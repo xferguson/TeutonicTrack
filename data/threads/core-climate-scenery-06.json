@@ -6,7 +6,7 @@
     "forms": {
       "en": "plain",
       "sv": "slätt",
-      "da": "Slette",
+      "da": "slette",
       "nl": "vlakte",
       "de": "Ebene",
       "af": "vlakte",
@@ -34,7 +34,7 @@
     "forms": {
       "en": "cloud",
       "sv": "moln",
-      "da": "Sky",
+      "da": "sky",
       "nl": "wolk",
       "de": "Wolke",
       "af": "wolk",
@@ -57,7 +57,7 @@
     "forms": {
       "en": "stream",
       "sv": "bäck",
-      "da": "Bæk",
+      "da": "bæk",
       "nl": "beek",
       "de": "Bach",
       "af": "spruit",
@@ -80,7 +80,7 @@
     "forms": {
       "en": "fog",
       "sv": "dimma",
-      "da": "Tåge",
+      "da": "tåge",
       "nl": "mist",
       "de": "Nebel",
       "af": "mis",
@@ -103,7 +103,7 @@
     "forms": {
       "en": "lightning",
       "sv": "blixt",
-      "da": "Lyn",
+      "da": "lyn",
       "nl": "bliksem",
       "de": "Blitz",
       "af": "weerlig",
@@ -134,7 +134,7 @@
     "forms": {
       "en": "frost",
       "sv": "frost",
-      "da": "Frost",
+      "da": "frost",
       "nl": "vorst",
       "de": "Frost",
       "af": "ryp",
@@ -162,7 +162,7 @@
     "forms": {
       "en": "heath",
       "sv": "hed",
-      "da": "Hede",
+      "da": "hede",
       "nl": "heide",
       "de": "Heide",
       "af": "heide",
@@ -209,7 +209,7 @@
     "forms": {
       "en": "bush",
       "sv": "buske",
-      "da": "Busk",
+      "da": "busk",
       "nl": "struik",
       "de": "Busch",
       "af": "bos",

@@ -6,7 +6,7 @@
     "forms": {
       "en": "this afternoon",
       "sv": "i eftermiddag",
-      "da": "i Eftermiddag",
+      "da": "i eftermiddag",
       "nl": "vanmiddag",
       "de": "heute nachmittag",
       "af": "vanmiddag",
@@ -21,7 +21,7 @@
     "forms": {
       "en": "tomorrow morning",
       "sv": "i morgon bittida",
-      "da": "i Morgen tidlig",
+      "da": "i morgen tidlig",
       "nl": "morgen ochtend",
       "de": "morgen früh",
       "af": "môreoggend",
@@ -137,7 +137,7 @@
     "forms": {
       "en": "repeatedly",
       "sv": "gång på gång",
-      "da": "gentagne Gange",
+      "da": "gentagne gange",
       "nl": "herhaaldelijk",
       "de": "wiederholt",
       "af": "herhaaldelik",

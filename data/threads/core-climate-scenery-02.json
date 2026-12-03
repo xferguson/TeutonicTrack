@@ -6,7 +6,7 @@
     "forms": {
       "en": "earth",
       "sv": "jord",
-      "da": "Jord",
+      "da": "jord",
       "nl": "aarde",
       "de": "Erde",
       "af": "aarde",
@@ -60,7 +60,7 @@
     "forms": {
       "en": "east",
       "sv": "öster",
-      "da": "Øst",
+      "da": "øst",
       "nl": "oosten",
       "de": "Osten",
       "af": "ooste",
@@ -109,7 +109,7 @@
     "forms": {
       "en": "west",
       "sv": "väster",
-      "da": "Vest",
+      "da": "vest",
       "nl": "westen",
       "de": "Westen",
       "af": "weste",
@@ -154,7 +154,7 @@
     "forms": {
       "en": "island",
       "sv": "ö",
-      "da": "Ø",
+      "da": "ø",
       "nl": "eiland",
       "de": "Insel",
       "af": "eiland",
@@ -177,7 +177,7 @@
     "forms": {
       "en": "ice",
       "sv": "is",
-      "da": "Is",
+      "da": "is",
       "nl": "ijs",
       "de": "Eis",
       "af": "ys",
@@ -230,7 +230,7 @@
     "forms": {
       "en": "spring (water)",
       "sv": "källa",
-      "da": "Kilde",
+      "da": "kilde",
       "nl": "bron",
       "de": "Quelle",
       "af": "bron",
@@ -253,7 +253,7 @@
     "forms": {
       "en": "nature",
       "sv": "natur",
-      "da": "Natur",
+      "da": "natur",
       "nl": "natuur",
       "de": "Natur",
       "af": "natuur",
@@ -281,7 +281,7 @@
     "forms": {
       "en": "sea",
       "sv": "hav",
-      "da": "Hav",
+      "da": "hav",
       "nl": "zee",
       "de": "See",
       "af": "see",
@@ -309,7 +309,7 @@
     "forms": {
       "en": "sun",
       "sv": "sol",
-      "da": "Sol",
+      "da": "sol",
       "nl": "zon",
       "de": "Sonne",
       "af": "son",

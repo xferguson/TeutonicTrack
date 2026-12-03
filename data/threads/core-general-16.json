@@ -6,7 +6,7 @@
     "forms": {
       "en": "past (noun)",
       "sv": "det förflutna",
-      "da": "Fortid",
+      "da": "fortid",
       "nl": "verleden",
       "de": "Vergangenheit",
       "af": "verlede",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "decision",
       "sv": "beslut",
-      "da": "Beslutning",
+      "da": "beslutning",
       "nl": "besluit",
       "de": "Beschluss",
       "af": "besluit",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "danger",
       "sv": "fara",
-      "da": "Fare",
+      "da": "fare",
       "nl": "gevaar",
       "de": "Gefahr",
       "af": "gevaar",
@@ -75,7 +75,7 @@
     "forms": {
       "en": "account",
       "sv": "berättelse",
-      "da": "Beretning",
+      "da": "beretning",
       "nl": "bericht",
       "de": "Bericht",
       "af": "verslag",
@@ -98,7 +98,7 @@
     "forms": {
       "en": "trade",
       "sv": "handel",
-      "da": "Handel",
+      "da": "handel",
       "nl": "handel",
       "de": "Handel",
       "af": "handel",
@@ -121,7 +121,7 @@
     "forms": {
       "en": "cause",
       "sv": "orsak",
-      "da": "Årsag",
+      "da": "årsag",
       "nl": "oorzaak",
       "de": "Ursache",
       "af": "oorsaak",
@@ -144,7 +144,7 @@
     "forms": {
       "en": "sale",
       "sv": "försäljning",
-      "da": "Salg",
+      "da": "salg",
       "nl": "verkoop",
       "de": "Verkauf",
       "af": "verkoop",
@@ -172,7 +172,7 @@
     "forms": {
       "en": "task",
       "sv": "uppgift",
-      "da": "Opgave",
+      "da": "opgave",
       "nl": "taak",
       "de": "Aufgabe",
       "af": "taak",

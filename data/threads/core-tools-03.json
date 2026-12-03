@@ -6,7 +6,7 @@
     "forms": {
       "en": "spade",
       "sv": "spade",
-      "da": "Spade",
+      "da": "spade",
       "nl": "spade",
       "de": "Spaten",
       "af": "graaf",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "screw driver",
       "sv": "skruvmejsel",
-      "da": "Skruetrækker",
+      "da": "skruetrækker",
       "nl": "schroevendraaier",
       "de": "Schraubenzieher",
       "af": "skroewedraaier",
@@ -92,7 +92,7 @@
     "forms": {
       "en": "hoe",
       "sv": "hacka",
-      "da": "Hakke",
+      "da": "hakke",
       "nl": "schoffel",
       "de": "Hacke",
       "af": "skoffel",
@@ -115,7 +115,7 @@
     "forms": {
       "en": "scythe",
       "sv": "lie",
-      "da": "Le",
+      "da": "le",
       "nl": "zeis",
       "de": "Sense",
       "af": "sekel",
@@ -143,7 +143,7 @@
     "forms": {
       "en": "rod",
       "sv": "metspö",
-      "da": "Medestang",
+      "da": "medestang",
       "nl": "hengel",
       "de": "Angelrute",
       "af": "hengel",
@@ -166,7 +166,7 @@
     "forms": {
       "en": "line (fishing)",
       "sv": "metrev",
-      "da": "Medesnøre",
+      "da": "medesnøre",
       "nl": "vislijn",
       "de": "Angelleine",
       "af": "vislyn",
@@ -189,7 +189,7 @@
     "forms": {
       "en": "pincers",
       "sv": "tång",
-      "da": "Tang",
+      "da": "tang",
       "nl": "nijptang",
       "de": "Zange",
       "af": "tang",
@@ -212,7 +212,7 @@
     "forms": {
       "en": "hook",
       "sv": "metkrok",
-      "da": "Medekrog",
+      "da": "medekrog",
       "nl": "vishaak",
       "de": "Angelhaken",
       "af": "vishoek",
@@ -235,7 +235,7 @@
     "forms": {
       "en": "chisel",
       "sv": "mejsel",
-      "da": "Mejsel",
+      "da": "mejsel",
       "nl": "beitel",
       "de": "Meißel",
       "af": "beitel",
@@ -258,7 +258,7 @@
     "forms": {
       "en": "spanner",
       "sv": "skruvnyckel",
-      "da": "Skruenøgle",
+      "da": "skruenøgle",
       "nl": "moersleutel",
       "de": "Schraubenschlüssel",
       "af": "moersleutel",

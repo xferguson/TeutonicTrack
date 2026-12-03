@@ -6,7 +6,7 @@
     "forms": {
       "en": "car",
       "sv": "bil",
-      "da": "Bil",
+      "da": "bil",
       "nl": "auto",
       "de": "Auto",
       "af": "motor",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "pressure",
       "sv": "tryck",
-      "da": "Tryk",
+      "da": "tryk",
       "nl": "druk",
       "de": "Druck",
       "af": "druk",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "speed",
       "sv": "fart",
-      "da": "Fart",
+      "da": "fart",
       "nl": "snelheid",
       "de": "Geschwindigkeit",
       "af": "spoed",
@@ -80,7 +80,7 @@
     "forms": {
       "en": "bearing",
       "sv": "lager",
-      "da": "Leje",
+      "da": "leje",
       "nl": "lager",
       "de": "Lager",
       "af": "laer",
@@ -103,7 +103,7 @@
     "forms": {
       "en": "fine",
       "sv": "böter",
-      "da": "Bøde",
+      "da": "bøde",
       "nl": "boete",
       "de": "Bußgeld",
       "af": "boete",
@@ -134,7 +134,7 @@
     "forms": {
       "en": "insurance",
       "sv": "försäkring",
-      "da": "Forsikring",
+      "da": "forsikring",
       "nl": "verzekering",
       "de": "Versicherung",
       "af": "versekering",
@@ -157,7 +157,7 @@
     "forms": {
       "en": "bicycle",
       "sv": "cykel",
-      "da": "Cykel",
+      "da": "cykel",
       "nl": "fiets",
       "de": "Fahrrad",
       "af": "fiets",
@@ -188,7 +188,7 @@
     "forms": {
       "en": "tire",
       "sv": "däck",
-      "da": "Dæk",
+      "da": "dæk",
       "nl": "band",
       "de": "Reifen",
       "af": "band",

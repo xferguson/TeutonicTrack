@@ -6,7 +6,7 @@
     "forms": {
       "en": "dog",
       "sv": "hund",
-      "da": "Hund",
+      "da": "hund",
       "nl": "hond",
       "de": "Hund",
       "af": "hond",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "animal",
       "sv": "djur",
-      "da": "Dyr",
+      "da": "dyr",
       "nl": "dier",
       "de": "Tier",
       "af": "dier",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "fish",
       "sv": "fisk",
-      "da": "Fisk",
+      "da": "fisk",
       "nl": "vis",
       "de": "Fisch",
       "af": "vis",
@@ -99,7 +99,7 @@
     "forms": {
       "en": "horse",
       "sv": "häst",
-      "da": "Hest",
+      "da": "hest",
       "nl": "paard",
       "de": "Pferd",
       "af": "perd",
@@ -127,7 +127,7 @@
     "forms": {
       "en": "cat",
       "sv": "katt",
-      "da": "Kat",
+      "da": "kat",
       "nl": "kat",
       "de": "Katze",
       "af": "kat",
@@ -176,7 +176,7 @@
     "forms": {
       "en": "bear",
       "sv": "björn",
-      "da": "Bjørn",
+      "da": "bjørn",
       "nl": "beer",
       "de": "Bär",
       "af": "beer",
@@ -213,7 +213,7 @@
     "forms": {
       "en": "bird",
       "sv": "fågel",
-      "da": "Fugl",
+      "da": "fugl",
       "nl": "vogel",
       "de": "Vogel",
       "af": "voël",
@@ -236,7 +236,7 @@
     "forms": {
       "en": "sheep",
       "sv": "får",
-      "da": "Får",
+      "da": "får",
       "nl": "schaap",
       "de": "Schaf",
       "af": "skaap",
@@ -273,7 +273,7 @@
     "forms": {
       "en": "bee",
       "sv": "bi",
-      "da": "Bi",
+      "da": "bi",
       "nl": "bij",
       "de": "Biene",
       "af": "by",

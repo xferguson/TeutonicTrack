@@ -6,7 +6,7 @@
     "forms": {
       "en": "honor",
       "sv": "heder",
-      "da": "Ære",
+      "da": "ære",
       "nl": "eer",
       "de": "Ehre",
       "af": "eer",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "instruction",
       "sv": "undervisning",
-      "da": "Undervisning",
+      "da": "undervisning",
       "nl": "onderwijs",
       "de": "Unterricht",
       "af": "onderwys",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "boundary",
       "sv": "gräns",
-      "da": "Grænse",
+      "da": "grænse",
       "nl": "grens",
       "de": "Grenze",
       "af": "grens",
@@ -75,7 +75,7 @@
     "forms": {
       "en": "explanation",
       "sv": "förklaring",
-      "da": "Forklaring",
+      "da": "forklaring",
       "nl": "verklaring",
       "de": "Erklärung",
       "af": "verduideliking",
@@ -98,7 +98,7 @@
     "forms": {
       "en": "noise (sound)",
       "sv": "ljud",
-      "da": "Lyd",
+      "da": "lyd",
       "nl": "geluid",
       "de": "Geräusch",
       "af": "geluid",
@@ -121,7 +121,7 @@
     "forms": {
       "en": "event",
       "sv": "händelse",
-      "da": "Begivenhed",
+      "da": "begivenhed",
       "nl": "gebeurtenis",
       "de": "Ereignis",
       "af": "gebeurtenis",
@@ -156,7 +156,7 @@
     "forms": {
       "en": "occupation",
       "sv": "yrke",
-      "da": "Stilling",
+      "da": "stilling",
       "nl": "beroep",
       "de": "Beruf",
       "af": "beroep",
@@ -179,7 +179,7 @@
     "forms": {
       "en": "accident (mishap)",
       "sv": "olycka",
-      "da": "Ulykke",
+      "da": "ulykke",
       "nl": "ongeval",
       "de": "Unfall",
       "af": "ongeluk",

@@ -6,7 +6,7 @@
     "forms": {
       "en": "school",
       "sv": "skola",
-      "da": "Skole",
+      "da": "skole",
       "nl": "school",
       "de": "Schule",
       "af": "skool",
@@ -51,7 +51,7 @@
     "forms": {
       "en": "town",
       "sv": "stad",
-      "da": "By",
+      "da": "by",
       "nl": "stad",
       "de": "Stadt",
       "af": "stad",
@@ -74,7 +74,7 @@
     "forms": {
       "en": "church",
       "sv": "kyrka",
-      "da": "Kirke",
+      "da": "kirke",
       "nl": "kerk",
       "de": "Kirche",
       "af": "kerk",
@@ -125,7 +125,7 @@
     "forms": {
       "en": "university",
       "sv": "universitet",
-      "da": "Universitet",
+      "da": "universitet",
       "nl": "universiteit",
       "de": "Universität",
       "af": "universiteit",
@@ -148,7 +148,7 @@
     "forms": {
       "en": "street",
       "sv": "gata",
-      "da": "Gade",
+      "da": "gade",
       "nl": "straat",
       "de": "Straße",
       "af": "straat",
@@ -184,7 +184,7 @@
     "forms": {
       "en": "market",
       "sv": "marknad",
-      "da": "Marked",
+      "da": "marked",
       "nl": "markt",
       "de": "Markt",
       "af": "mark",
@@ -215,7 +215,7 @@
     "forms": {
       "en": "building",
       "sv": "byggnad",
-      "da": "Bygning",
+      "da": "bygning",
       "nl": "gebouw",
       "de": "Gebäude",
       "af": "gebou",
@@ -238,7 +238,7 @@
     "forms": {
       "en": "hospital",
       "sv": "sjukhus",
-      "da": "Hospital",
+      "da": "hospital",
       "nl": "ziekenhuis",
       "de": "Krankenhaus",
       "af": "hospitaal",
@@ -261,7 +261,7 @@
     "forms": {
       "en": "prison",
       "sv": "fängelse",
-      "da": "Fængsel",
+      "da": "fængsel",
       "nl": "gevangenis",
       "de": "Gefängnis",
       "af": "gevangenis",
@@ -284,7 +284,7 @@
     "forms": {
       "en": "square (noun)",
       "sv": "torg",
-      "da": "Plads",
+      "da": "plads",
       "nl": "plein",
       "de": "Platz",
       "af": "plein",

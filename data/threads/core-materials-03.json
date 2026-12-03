@@ -6,7 +6,7 @@
     "forms": {
       "en": "cement",
       "sv": "cement",
-      "da": "Cement",
+      "da": "cement",
       "nl": "cement",
       "de": "Zement",
       "af": "sement",
@@ -43,7 +43,7 @@
     "forms": {
       "en": "chalk",
       "sv": "krita",
-      "da": "Kridt",
+      "da": "kridt",
       "nl": "krijt",
       "de": "Kreide",
       "af": "kryt",
@@ -71,7 +71,7 @@
     "forms": {
       "en": "tin",
       "sv": "tenn",
-      "da": "Tin",
+      "da": "tin",
       "nl": "tin",
       "de": "Zinn",
       "af": "tin",
@@ -99,7 +99,7 @@
     "forms": {
       "en": "brick",
       "sv": "mursten",
-      "da": "Mursten",
+      "da": "mursten",
       "nl": "baksteen",
       "de": "Backstein",
       "af": "baksteen",
@@ -133,7 +133,7 @@
     "forms": {
       "en": "tar",
       "sv": "tjära",
-      "da": "Tjære",
+      "da": "tjære",
       "nl": "teer",
       "de": "Teer",
       "af": "teer",
@@ -172,7 +172,7 @@
     "forms": {
       "en": "mercury",
       "sv": "kvicksilver",
-      "da": "Kviksølv",
+      "da": "kviksølv",
       "nl": "kwikzilver",
       "de": "Quecksilber",
       "af": "kwik",
@@ -195,7 +195,7 @@
     "forms": {
       "en": "alloy",
       "sv": "legering",
-      "da": "Legering",
+      "da": "legering",
       "nl": "legering",
       "de": "Legierung",
       "af": "legering",
@@ -218,7 +218,7 @@
     "forms": {
       "en": "brass",
       "sv": "mässing",
-      "da": "Messing",
+      "da": "messing",
       "nl": "geelkoper",
       "de": "Messing",
       "af": "geelkoper",

@@ -6,7 +6,7 @@
     "forms": {
       "en": "trout",
       "sv": "forell",
-      "da": "Forel",
+      "da": "forel",
       "nl": "forel",
       "de": "Forelle",
       "af": "forel",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "starling",
       "sv": "stare",
-      "da": "Stær",
+      "da": "stær",
       "nl": "spreeuw",
       "de": "Star",
       "af": "spreeu",
@@ -57,7 +57,7 @@
     "forms": {
       "en": "paw",
       "sv": "tass",
-      "da": "Pote",
+      "da": "pote",
       "nl": "poot",
       "de": "Pfote",
       "af": "poot",
@@ -85,7 +85,7 @@
     "forms": {
       "en": "oyster",
       "sv": "ostron",
-      "da": "Østers",
+      "da": "østers",
       "nl": "oester",
       "de": "Auster",
       "af": "oester",
@@ -108,7 +108,7 @@
     "forms": {
       "en": "eel",
       "sv": "ål",
-      "da": "Ål",
+      "da": "ål",
       "nl": "aal",
       "de": "Aal",
       "af": "paling",
@@ -151,7 +151,7 @@
     "forms": {
       "en": "claw",
       "sv": "klo",
-      "da": "Klo",
+      "da": "klo",
       "nl": "klauw",
       "de": "Klaue",
       "af": "klou",
@@ -197,7 +197,7 @@
     "forms": {
       "en": "parrot",
       "sv": "papegoja",
-      "da": "Papegøje",
+      "da": "papegøje",
       "nl": "papegaai",
       "de": "Papagei",
       "af": "papegaai",
@@ -220,7 +220,7 @@
     "forms": {
       "en": "wasp",
       "sv": "geting",
-      "da": "Hveps",
+      "da": "hveps",
       "nl": "wesp",
       "de": "Wespe",
       "af": "perdeby",

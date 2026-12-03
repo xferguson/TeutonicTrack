@@ -6,7 +6,7 @@
     "forms": {
       "en": "risk",
       "sv": "risk",
-      "da": "Risiko",
+      "da": "risiko",
       "nl": "risico",
       "de": "Risiko",
       "af": "risiko",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "connection (2)",
       "sv": "förbindelse",
-      "da": "Forbindelse",
+      "da": "forbindelse",
       "nl": "verbinding",
       "de": "Verbindung",
       "af": "verbinding",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "point (sharp end)",
       "sv": "spets",
-      "da": "Spids",
+      "da": "spids",
       "nl": "punt",
       "de": "Spitze",
       "af": "punt",
@@ -80,7 +80,7 @@
     "forms": {
       "en": "purchase",
       "sv": "köp",
-      "da": "Køb",
+      "da": "køb",
       "nl": "koop",
       "de": "Kauf",
       "af": "koop",
@@ -103,7 +103,7 @@
     "forms": {
       "en": "consequence",
       "sv": "följd",
-      "da": "Følge",
+      "da": "følge",
       "nl": "gevolg",
       "de": "Folge",
       "af": "gevolg",
@@ -126,7 +126,7 @@
     "forms": {
       "en": "movement",
       "sv": "rörelse",
-      "da": "Bevægelse",
+      "da": "bevægelse",
       "nl": "beweging",
       "de": "Bewegung",
       "af": "beweging",
@@ -149,7 +149,7 @@
     "forms": {
       "en": "mass",
       "sv": "massa",
-      "da": "Masse",
+      "da": "masse",
       "nl": "massa",
       "de": "Masse",
       "af": "massa",
@@ -192,7 +192,7 @@
     "forms": {
       "en": "loss",
       "sv": "förlust",
-      "da": "Tab",
+      "da": "tab",
       "nl": "verlies",
       "de": "Verlust",
       "af": "verlies",

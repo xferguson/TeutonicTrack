@@ -6,7 +6,7 @@
     "forms": {
       "en": "rice",
       "sv": "ris",
-      "da": "Ris",
+      "da": "ris",
       "nl": "rijst",
       "de": "Reis",
       "af": "rys",
@@ -55,7 +55,7 @@
     "forms": {
       "en": "onion",
       "sv": "lök",
-      "da": "Løg",
+      "da": "løg",
       "nl": "ui",
       "de": "Zwiebel",
       "af": "ui",
@@ -78,7 +78,7 @@
     "forms": {
       "en": "potato",
       "sv": "potatis",
-      "da": "Kartoffel",
+      "da": "kartoffel",
       "nl": "aardappel",
       "de": "Kartoffel",
       "af": "aartappel",
@@ -101,7 +101,7 @@
     "forms": {
       "en": "garlic",
       "sv": "vitlök",
-      "da": "Hvidløg",
+      "da": "hvidløg",
       "nl": "knoflook",
       "de": "Knoblauch",
       "af": "knoffel",
@@ -136,7 +136,7 @@
     "forms": {
       "en": "wheat",
       "sv": "vete",
-      "da": "Hvede",
+      "da": "hvede",
       "nl": "tarwe",
       "de": "Weizen",
       "af": "koring",
@@ -181,7 +181,7 @@
     "forms": {
       "en": "cabbage",
       "sv": "kål",
-      "da": "Kål",
+      "da": "kål",
       "nl": "kool",
       "de": "Kohl",
       "af": "kool",
@@ -204,7 +204,7 @@
     "forms": {
       "en": "lettuce",
       "sv": "sallad",
-      "da": "Salat",
+      "da": "salat",
       "nl": "sla",
       "de": "Kopfsalat",
       "af": "blaarslaai",
@@ -227,7 +227,7 @@
     "forms": {
       "en": "mushroom",
       "sv": "svamp",
-      "da": "Svamp",
+      "da": "svamp",
       "nl": "paddestoel",
       "de": "Pilz",
       "af": "sampioen",
@@ -250,7 +250,7 @@
     "forms": {
       "en": "barley",
       "sv": "korn",
-      "da": "Byg",
+      "da": "byg",
       "nl": "gerst",
       "de": "Gerste",
       "af": "gars",

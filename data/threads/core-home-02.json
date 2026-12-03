@@ -6,7 +6,7 @@
     "forms": {
       "en": "flat (noun)",
       "sv": "lägenhet",
-      "da": "Lejlighed",
+      "da": "lejlighed",
       "nl": "flat",
       "de": "Wohnung",
       "af": "woonstel",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "roof",
       "sv": "tak",
-      "da": "Tag",
+      "da": "tag",
       "nl": "dak",
       "de": "Dach",
       "af": "dak",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "story",
       "sv": "våning",
-      "da": "Etage",
+      "da": "etage",
       "nl": "verdieping",
       "de": "Stock",
       "af": "verdieping",
@@ -80,7 +80,7 @@
     "forms": {
       "en": "window",
       "sv": "fönster",
-      "da": "Vindue",
+      "da": "vindue",
       "nl": "raam",
       "de": "Fenster",
       "af": "venster",
@@ -111,7 +111,7 @@
     "forms": {
       "en": "corner",
       "sv": "hörn",
-      "da": "Hjørne",
+      "da": "hjørne",
       "nl": "hoek",
       "de": "Ecke",
       "af": "hoek",
@@ -134,7 +134,7 @@
     "forms": {
       "en": "wall (structure)",
       "sv": "mur",
-      "da": "Mur",
+      "da": "mur",
       "nl": "muur",
       "de": "Mauer",
       "af": "muur",
@@ -157,7 +157,7 @@
     "forms": {
       "en": "kitchen",
       "sv": "kök",
-      "da": "Køkken",
+      "da": "køkken",
       "nl": "keuken",
       "de": "Küche",
       "af": "kombuis",
@@ -191,7 +191,7 @@
     "forms": {
       "en": "key",
       "sv": "nyckel",
-      "da": "Nøgle",
+      "da": "nøgle",
       "nl": "sleutel",
       "de": "Schlüssel",
       "af": "sleutel",
@@ -214,7 +214,7 @@
     "forms": {
       "en": "floor",
       "sv": "golv",
-      "da": "Gulv",
+      "da": "gulv",
       "nl": "vloer",
       "de": "Boden",
       "af": "vloer",

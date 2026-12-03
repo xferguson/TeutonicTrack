@@ -6,7 +6,7 @@
     "forms": {
       "en": "louse",
       "sv": "lus",
-      "da": "Lus",
+      "da": "lus",
       "nl": "luis",
       "de": "Laus",
       "af": "luis",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "carp",
       "sv": "karp",
-      "da": "Karpe",
+      "da": "karpe",
       "nl": "karper",
       "de": "Karpfen",
       "af": "karp",
@@ -102,7 +102,7 @@
     "forms": {
       "en": "sparrow",
       "sv": "sparv",
-      "da": "Spurv",
+      "da": "spurv",
       "nl": "mus",
       "de": "Sperling",
       "af": "mossie",
@@ -130,7 +130,7 @@
     "forms": {
       "en": "stork",
       "sv": "stork",
-      "da": "Stork",
+      "da": "stork",
       "nl": "ooievaar",
       "de": "Storch",
       "af": "ooievaar",
@@ -162,7 +162,7 @@
     "forms": {
       "en": "sea gull",
       "sv": "mås",
-      "da": "Måge",
+      "da": "måge",
       "nl": "meeuw",
       "de": "Möwe",
       "af": "seemeeu",
@@ -185,7 +185,7 @@
     "forms": {
       "en": "flea",
       "sv": "loppa",
-      "da": "Loppe",
+      "da": "loppe",
       "nl": "vlo",
       "de": "Floh",
       "af": "vlooi",
@@ -216,7 +216,7 @@
     "forms": {
       "en": "gnat",
       "sv": "mygga",
-      "da": "Myg",
+      "da": "myg",
       "nl": "mug",
       "de": "Mücke",
       "af": "muggie",
@@ -239,7 +239,7 @@
     "forms": {
       "en": "cuckoo",
       "sv": "gök",
-      "da": "Gøg",
+      "da": "gøg",
       "nl": "koekoek",
       "de": "Kuckuck",
       "af": "koekoek",

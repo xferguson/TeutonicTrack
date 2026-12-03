@@ -6,7 +6,7 @@
     "forms": {
       "en": "level",
       "sv": "nivå",
-      "da": "Niveau",
+      "da": "niveau",
       "nl": "niveau",
       "de": "Niveau",
       "af": "vlak",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "future (noun)",
       "sv": "framtid",
-      "da": "Fremtid",
+      "da": "fremtid",
       "nl": "toekomst",
       "de": "Zukunft",
       "af": "toekoms",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "list",
       "sv": "lista",
-      "da": "Liste",
+      "da": "liste",
       "nl": "lijst",
       "de": "Liste",
       "af": "lys",
@@ -95,7 +95,7 @@
     "forms": {
       "en": "language",
       "sv": "språk",
-      "da": "Sprog",
+      "da": "sprog",
       "nl": "taal",
       "de": "Sprache",
       "af": "taal",
@@ -118,7 +118,7 @@
     "forms": {
       "en": "choice",
       "sv": "val",
-      "da": "Valg",
+      "da": "valg",
       "nl": "keus",
       "de": "Wahl",
       "af": "keuse",
@@ -151,7 +151,7 @@
     "forms": {
       "en": "voice",
       "sv": "röst",
-      "da": "Stemme",
+      "da": "stemme",
       "nl": "stem",
       "de": "Stimme",
       "af": "stem",
@@ -174,7 +174,7 @@
     "forms": {
       "en": "food",
       "sv": "mat",
-      "da": "Mad",
+      "da": "mad",
       "nl": "voedsel",
       "de": "Nahrung",
       "af": "kos",
@@ -203,7 +203,7 @@
     "forms": {
       "en": "member",
       "sv": "medlem",
-      "da": "Medlem",
+      "da": "medlem",
       "nl": "lid",
       "de": "Mitglied",
       "af": "lid",
@@ -231,7 +231,7 @@
     "forms": {
       "en": "art",
       "sv": "konst",
-      "da": "Kunst",
+      "da": "kunst",
       "nl": "kunst",
       "de": "Kunst",
       "af": "kuns",

@@ -6,7 +6,7 @@
     "forms": {
       "en": "secret (noun)",
       "sv": "hemlighet",
-      "da": "Hemmelighed",
+      "da": "hemmelighed",
       "nl": "geheim",
       "de": "Geheimnis",
       "af": "geheim",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "gift",
       "sv": "gåva",
-      "da": "Gave",
+      "da": "gave",
       "nl": "geschenk",
       "de": "Geschenk",
       "af": "geskenk",
@@ -63,7 +63,7 @@
     "forms": {
       "en": "permission",
       "sv": "tillåtelse",
-      "da": "Tilladelse",
+      "da": "tilladelse",
       "nl": "toestemming",
       "de": "Erlaubnis",
       "af": "toestemming",
@@ -86,7 +86,7 @@
     "forms": {
       "en": "translation",
       "sv": "översättning",
-      "da": "Oversættelse",
+      "da": "oversættelse",
       "nl": "vertaling",
       "de": "Übersetzung",
       "af": "vertaling",
@@ -109,7 +109,7 @@
     "forms": {
       "en": "lie",
       "sv": "lögn",
-      "da": "Løgn",
+      "da": "løgn",
       "nl": "leugen",
       "de": "Lüge",
       "af": "leuen",
@@ -137,7 +137,7 @@
     "forms": {
       "en": "crime",
       "sv": "brott",
-      "da": "Forbrydelse",
+      "da": "forbrydelse",
       "nl": "misdaad",
       "de": "Verbrechen",
       "af": "misdaad",
@@ -165,7 +165,7 @@
     "forms": {
       "en": "pleasure",
       "sv": "nöje",
-      "da": "Fornøjelse",
+      "da": "fornøjelse",
       "nl": "plezier",
       "de": "Vergnügen",
       "af": "genot",
@@ -188,7 +188,7 @@
     "forms": {
       "en": "surprise",
       "sv": "överraskning",
-      "da": "Overraskelse",
+      "da": "overraskelse",
       "nl": "verrassing",
       "de": "Überraschung",
       "af": "verrassing",

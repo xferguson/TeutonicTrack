@@ -6,7 +6,7 @@
     "forms": {
       "en": "fig",
       "sv": "fikon",
-      "da": "Figen",
+      "da": "figen",
       "nl": "vijg",
       "de": "Feige",
       "af": "vyg",
@@ -49,7 +49,7 @@
     "forms": {
       "en": "peach",
       "sv": "persika",
-      "da": "Fersken",
+      "da": "fersken",
       "nl": "perzik",
       "de": "Pfirsich",
       "af": "perske",
@@ -92,7 +92,7 @@
     "forms": {
       "en": "apple tree",
       "sv": "äppelträd",
-      "da": "Æbletræ",
+      "da": "æbletræ",
       "nl": "appelboom",
       "de": "Apfelbaum",
       "af": "appelboom",
@@ -123,7 +123,7 @@
     "forms": {
       "en": "raspberry",
       "sv": "hallon",
-      "da": "Hindbær",
+      "da": "hindbær",
       "nl": "framboos",
       "de": "Himbeere",
       "af": "framboos",
@@ -146,7 +146,7 @@
     "forms": {
       "en": "plum",
       "sv": "plommon",
-      "da": "Blomme",
+      "da": "blomme",
       "nl": "pruim",
       "de": "Pflaume",
       "af": "pruim",
@@ -184,7 +184,7 @@
     "forms": {
       "en": "walnut",
       "sv": "valnöt",
-      "da": "Valnød",
+      "da": "valnød",
       "nl": "walnoot",
       "de": "Walnuss",
       "af": "okkerneut",
@@ -226,7 +226,7 @@
     "forms": {
       "en": "blackberry",
       "sv": "björnbär",
-      "da": "Brombær",
+      "da": "brombær",
       "nl": "braam",
       "de": "Brombeere",
       "af": "braambessie",
@@ -258,7 +258,7 @@
     "forms": {
       "en": "elm",
       "sv": "alm",
-      "da": "Elm",
+      "da": "elm",
       "nl": "olm",
       "de": "Ulme",
       "af": "olm",

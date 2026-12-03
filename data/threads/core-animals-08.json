@@ -6,7 +6,7 @@
     "forms": {
       "en": "ant",
       "sv": "myra",
-      "da": "Myre",
+      "da": "myre",
       "nl": "mier",
       "de": "Ameise",
       "af": "mier",
@@ -40,7 +40,7 @@
     "forms": {
       "en": "moth",
       "sv": "mal",
-      "da": "Møl",
+      "da": "møl",
       "nl": "mot",
       "de": "Motte",
       "af": "mot",
@@ -68,7 +68,7 @@
     "forms": {
       "en": "swallow",
       "sv": "svala",
-      "da": "Svale",
+      "da": "svale",
       "nl": "zwaluw",
       "de": "Schwalbe",
       "af": "swaeltjie",
@@ -108,7 +108,7 @@
     "forms": {
       "en": "crab",
       "sv": "krabba",
-      "da": "Krabbe",
+      "da": "krabbe",
       "nl": "krab",
       "de": "Krabbe",
       "af": "krap",
@@ -159,7 +159,7 @@
     "forms": {
       "en": "snail",
       "sv": "snigel",
-      "da": "Snegl",
+      "da": "snegl",
       "nl": "slak",
       "de": "Schnecke",
       "af": "slak",
@@ -201,7 +201,7 @@
     "forms": {
       "en": "crayfish",
       "sv": "kräfta",
-      "da": "Krebs",
+      "da": "krebs",
       "nl": "kreeft",
       "de": "Krebs",
       "af": "kreef",
@@ -245,7 +245,7 @@
     "forms": {
       "en": "crow",
       "sv": "kråka",
-      "da": "Krage",
+      "da": "krage",
       "nl": "kraai",
       "de": "Krähe",
       "af": "kraai",
@@ -291,7 +291,7 @@
     "forms": {
       "en": "caterpillar",
       "sv": "larv",
-      "da": "Kålorm",
+      "da": "kålorm",
       "nl": "rups",
       "de": "Raupe",
       "af": "ruspe",

@@ -32,4 +32,4 @@ No native speaker is available to check the changes.
 - About 850 cells change (see `git log data/source/alignment.csv`); the user's sheet stays as exported.
 - Sound-rule tags follow the new words: the tagger reruns on the generated data, and the hand check in `scripts/data/rules/hand-check.json` follows forms that changed.
 - The choices are a linguist's judgement without a native speaker's check; a review sheet answer can override any of them in `alignment.csv`.
-- Danish nouns still have capital letters, as in the sheet; changing that is a separate decision.
+- Danish nouns still had capital letters, as in the sheet; `docs/adr/2026-12-03-modern-danish-case.md` lowercases them.

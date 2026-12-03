@@ -6,7 +6,7 @@
     "forms": {
       "en": "reward",
       "sv": "belöning",
-      "da": "Belønning",
+      "da": "belønning",
       "nl": "beloning",
       "de": "Belohnung",
       "af": "beloning",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "discovery",
       "sv": "upptäckt",
-      "da": "Opdagelse",
+      "da": "opdagelse",
       "nl": "ontdekking",
       "de": "Entdeckung",
       "af": "ontdekking",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "intention",
       "sv": "avsikt",
-      "da": "Hensigt",
+      "da": "hensigt",
       "nl": "voornemen",
       "de": "Absicht",
       "af": "voorneme",
@@ -75,7 +75,7 @@
     "forms": {
       "en": "lecture",
       "sv": "föredrag",
-      "da": "Foredrag",
+      "da": "foredrag",
       "nl": "voordracht",
       "de": "Vortrag",
       "af": "lesing",
@@ -98,7 +98,7 @@
     "forms": {
       "en": "turn",
       "sv": "vändning",
-      "da": "Vending",
+      "da": "vending",
       "nl": "wending",
       "de": "Wendung",
       "af": "draai",
@@ -121,7 +121,7 @@
     "forms": {
       "en": "lesson",
       "sv": "lektion",
-      "da": "Lektie",
+      "da": "lektie",
       "nl": "les",
       "de": "Lektion",
       "af": "les",
@@ -144,7 +144,7 @@
     "forms": {
       "en": "theft",
       "sv": "stöld",
-      "da": "Tyveri",
+      "da": "tyveri",
       "nl": "diefstal",
       "de": "Diebstahl",
       "af": "diefstal",
@@ -187,7 +187,7 @@
     "forms": {
       "en": "publicity",
       "sv": "reklam",
-      "da": "Reklame",
+      "da": "reklame",
       "nl": "reclame",
       "de": "Reklame",
       "af": "reklame",

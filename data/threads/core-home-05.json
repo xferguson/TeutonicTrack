@@ -6,7 +6,7 @@
     "forms": {
       "en": "scales",
       "sv": "våg",
-      "da": "Vægt",
+      "da": "vægt",
       "nl": "weegschaal",
       "de": "Waage",
       "af": "weegskaal",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "cupboard",
       "sv": "skåp",
-      "da": "Skab",
+      "da": "skab",
       "nl": "kast",
       "de": "Schrank",
       "af": "kas",
@@ -73,7 +73,7 @@
     "forms": {
       "en": "candle",
       "sv": "ljus",
-      "da": "Lys",
+      "da": "lys",
       "nl": "kaars",
       "de": "Kerze",
       "af": "kers",
@@ -112,7 +112,7 @@
     "forms": {
       "en": "steam",
       "sv": "ånga",
-      "da": "Damp",
+      "da": "damp",
       "nl": "stoom",
       "de": "Dampf",
       "af": "stoom",
@@ -146,7 +146,7 @@
     "forms": {
       "en": "tap",
       "sv": "kran",
-      "da": "Hane",
+      "da": "hane",
       "nl": "kraan",
       "de": "Hahn",
       "af": "kraan",
@@ -169,7 +169,7 @@
     "forms": {
       "en": "oven",
       "sv": "ugn",
-      "da": "Ovn",
+      "da": "ovn",
       "nl": "oven",
       "de": "Ofen",
       "af": "oond",
@@ -192,7 +192,7 @@
     "forms": {
       "en": "lamp",
       "sv": "lampa",
-      "da": "Lampe",
+      "da": "lampe",
       "nl": "lamp",
       "de": "Lampe",
       "af": "lamp",
@@ -232,7 +232,7 @@
     "forms": {
       "en": "balcony",
       "sv": "balkong",
-      "da": "Balkon",
+      "da": "balkon",
       "nl": "balkon",
       "de": "Balkon",
       "af": "balkon",
@@ -275,7 +275,7 @@
     "forms": {
       "en": "bell",
       "sv": "ringklocka",
-      "da": "Klokke",
+      "da": "klokke",
       "nl": "bel",
       "de": "Klingel",
       "af": "deurklokkie",

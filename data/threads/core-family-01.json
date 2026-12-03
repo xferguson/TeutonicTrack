@@ -6,7 +6,7 @@
     "forms": {
       "en": "man",
       "sv": "man",
-      "da": "Mand",
+      "da": "mand",
       "nl": "man",
       "de": "Mann",
       "af": "man",
@@ -34,7 +34,7 @@
     "forms": {
       "en": "woman",
       "sv": "kvinna",
-      "da": "Kvinde",
+      "da": "kvinde",
       "nl": "vrouw",
       "de": "Frau",
       "af": "vrou",
@@ -57,7 +57,7 @@
     "forms": {
       "en": "family",
       "sv": "familj",
-      "da": "Familie",
+      "da": "familie",
       "nl": "familie",
       "de": "Familie",
       "af": "familie",
@@ -80,7 +80,7 @@
     "forms": {
       "en": "husband",
       "sv": "man",
-      "da": "Mand",
+      "da": "mand",
       "nl": "man",
       "de": "Mann",
       "af": "man",
@@ -103,7 +103,7 @@
     "forms": {
       "en": "child",
       "sv": "barn",
-      "da": "Barn",
+      "da": "barn",
       "nl": "kind",
       "de": "Kind",
       "af": "kind",
@@ -137,7 +137,7 @@
     "forms": {
       "en": "death",
       "sv": "död",
-      "da": "Død",
+      "da": "død",
       "nl": "dood",
       "de": "Tod",
       "af": "dood",
@@ -192,7 +192,7 @@
     "forms": {
       "en": "son",
       "sv": "son",
-      "da": "Søn",
+      "da": "søn",
       "nl": "zoon",
       "de": "Sohn",
       "af": "seun",
@@ -223,7 +223,7 @@
     "forms": {
       "en": "wife",
       "sv": "fru",
-      "da": "Kone",
+      "da": "kone",
       "nl": "vrouw",
       "de": "Frau",
       "af": "vrou",
@@ -246,7 +246,7 @@
     "forms": {
       "en": "father",
       "sv": "far",
-      "da": "Far",
+      "da": "far",
       "nl": "vader",
       "de": "Vater",
       "af": "vader",
@@ -282,7 +282,7 @@
     "forms": {
       "en": "parents",
       "sv": "föräldrar",
-      "da": "Forældre",
+      "da": "forældre",
       "nl": "ouders",
       "de": "Eltern",
       "af": "ouers",

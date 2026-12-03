@@ -6,7 +6,7 @@
     "forms": {
       "en": "bank",
       "sv": "bank",
-      "da": "Bank",
+      "da": "bank",
       "nl": "bank",
       "de": "Bank",
       "af": "bank",
@@ -34,7 +34,7 @@
     "forms": {
       "en": "teacher",
       "sv": "lärare",
-      "da": "Lærer",
+      "da": "lærer",
       "nl": "leraar",
       "de": "Lehrer",
       "af": "onderwyser",
@@ -57,7 +57,7 @@
     "forms": {
       "en": "doctor",
       "sv": "läkare",
-      "da": "Læge",
+      "da": "læge",
       "nl": "dokter",
       "de": "Arzt",
       "af": "dokter",
@@ -88,7 +88,7 @@
     "forms": {
       "en": "judge",
       "sv": "domare",
-      "da": "Dommer",
+      "da": "dommer",
       "nl": "rechter",
       "de": "Richter",
       "af": "regter",
@@ -119,7 +119,7 @@
     "forms": {
       "en": "shop",
       "sv": "butik",
-      "da": "Butik",
+      "da": "butik",
       "nl": "winkel",
       "de": "Laden",
       "af": "winkel",
@@ -142,7 +142,7 @@
     "forms": {
       "en": "author",
       "sv": "författare",
-      "da": "Forfatter",
+      "da": "forfatter",
       "nl": "schrijver",
       "de": "Schriftsteller",
       "af": "skrywer",
@@ -165,7 +165,7 @@
     "forms": {
       "en": "lawyer",
       "sv": "advokat",
-      "da": "Advokat",
+      "da": "advokat",
       "nl": "advocaat",
       "de": "Rechtsanwalt",
       "af": "prokureur",
@@ -188,7 +188,7 @@
     "forms": {
       "en": "customer",
       "sv": "kund",
-      "da": "Kunde",
+      "da": "kunde",
       "nl": "klant",
       "de": "Kunde",
       "af": "klant",
@@ -231,7 +231,7 @@
     "forms": {
       "en": "actor",
       "sv": "skådespelare",
-      "da": "Skuespiller",
+      "da": "skuespiller",
       "nl": "acteur",
       "de": "Schauspieler",
       "af": "akteur",

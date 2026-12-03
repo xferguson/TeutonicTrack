@@ -6,7 +6,7 @@
     "forms": {
       "en": "lead",
       "sv": "bly",
-      "da": "Bly",
+      "da": "bly",
       "nl": "lood",
       "de": "Blei",
       "af": "lood",
@@ -37,7 +37,7 @@
     "forms": {
       "en": "coal",
       "sv": "kol",
-      "da": "Kul",
+      "da": "kul",
       "nl": "steenkool",
       "de": "Kohle",
       "af": "steenkool",
@@ -78,7 +78,7 @@
     "forms": {
       "en": "concrete",
       "sv": "betong",
-      "da": "Beton",
+      "da": "beton",
       "nl": "beton",
       "de": "Beton",
       "af": "beton",
@@ -101,7 +101,7 @@
     "forms": {
       "en": "copper",
       "sv": "koppar",
-      "da": "Kobber",
+      "da": "kobber",
       "nl": "koper",
       "de": "Kupfer",
       "af": "koper",
@@ -149,7 +149,7 @@
     "forms": {
       "en": "clay",
       "sv": "lera",
-      "da": "Ler",
+      "da": "ler",
       "nl": "klei",
       "de": "Lehm",
       "af": "klei",
@@ -180,7 +180,7 @@
     "forms": {
       "en": "rubber",
       "sv": "gummi",
-      "da": "Gummi",
+      "da": "gummi",
       "nl": "rubber",
       "de": "Gummi",
       "af": "rubber",
@@ -203,7 +203,7 @@
     "forms": {
       "en": "marble",
       "sv": "marmor",
-      "da": "Marmor",
+      "da": "marmor",
       "nl": "marmer",
       "de": "Marmor",
       "af": "marmer",
@@ -226,7 +226,7 @@
     "forms": {
       "en": "lime",
       "sv": "kalk",
-      "da": "Kalk",
+      "da": "kalk",
       "nl": "kalk",
       "de": "Kalk",
       "af": "kalk",

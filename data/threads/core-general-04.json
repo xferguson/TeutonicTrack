@@ -6,7 +6,7 @@
     "forms": {
       "en": "game",
       "sv": "lek",
-      "da": "Spil",
+      "da": "spil",
       "nl": "spel",
       "de": "Spiel",
       "af": "spel",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "picture (2)",
       "sv": "bild",
-      "da": "Billede",
+      "da": "billede",
       "nl": "beeld",
       "de": "Bild",
       "af": "beeld",
@@ -57,7 +57,7 @@
     "forms": {
       "en": "fall",
       "sv": "fall",
-      "da": "Fald",
+      "da": "fald",
       "nl": "val",
       "de": "Fall",
       "af": "val",
@@ -88,7 +88,7 @@
     "forms": {
       "en": "number (No.)",
       "sv": "nummer",
-      "da": "Nummer",
+      "da": "nummer",
       "nl": "nummer",
       "de": "Nummer",
       "af": "nommer",
@@ -132,7 +132,7 @@
     "forms": {
       "en": "thing",
       "sv": "ting",
-      "da": "Ting",
+      "da": "ting",
       "nl": "ding",
       "de": "Ding",
       "af": "ding",
@@ -175,7 +175,7 @@
     "forms": {
       "en": "government",
       "sv": "regering",
-      "da": "Regering",
+      "da": "regering",
       "nl": "regering",
       "de": "Regierung",
       "af": "regering",
@@ -198,7 +198,7 @@
     "forms": {
       "en": "war",
       "sv": "krig",
-      "da": "Krig",
+      "da": "krig",
       "nl": "oorlog",
       "de": "Krieg",
       "af": "oorlog",
@@ -221,7 +221,7 @@
     "forms": {
       "en": "kind (sort)",
       "sv": "art",
-      "da": "Art",
+      "da": "art",
       "nl": "soort",
       "de": "Art",
       "af": "soort",
@@ -244,7 +244,7 @@
     "forms": {
       "en": "party",
       "sv": "parti",
-      "da": "Parti",
+      "da": "parti",
       "nl": "partij",
       "de": "Partei",
       "af": "party",

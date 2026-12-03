@@ -6,7 +6,7 @@
     "forms": {
       "en": "visit",
       "sv": "besök",
-      "da": "Besøg",
+      "da": "besøg",
       "nl": "bezoek",
       "de": "Besuch",
       "af": "besoek",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "success",
       "sv": "framgång",
-      "da": "Succes",
+      "da": "succes",
       "nl": "succes",
       "de": "Erfolg",
       "af": "sukses",
@@ -60,7 +60,7 @@
     "forms": {
       "en": "feeling",
       "sv": "känsla",
-      "da": "Følelse",
+      "da": "følelse",
       "nl": "gevoel",
       "de": "Gefühl",
       "af": "gevoel",
@@ -93,7 +93,7 @@
     "forms": {
       "en": "health",
       "sv": "hälsa",
-      "da": "Sundhed",
+      "da": "sundhed",
       "nl": "gezondheid",
       "de": "Gesundheit",
       "af": "gesondheid",
@@ -127,7 +127,7 @@
     "forms": {
       "en": "news",
       "sv": "nyhet",
-      "da": "Nyhed",
+      "da": "nyhed",
       "nl": "nieuws",
       "de": "Nachricht",
       "af": "nuus",
@@ -150,7 +150,7 @@
     "forms": {
       "en": "mistake",
       "sv": "misstag",
-      "da": "Fejl",
+      "da": "fejl",
       "nl": "fout",
       "de": "Fehler",
       "af": "fout",
@@ -173,7 +173,7 @@
     "forms": {
       "en": "advice",
       "sv": "råd",
-      "da": "Råd",
+      "da": "råd",
       "nl": "raad",
       "de": "Rat",
       "af": "raad",
@@ -196,7 +196,7 @@
     "forms": {
       "en": "direction",
       "sv": "riktning",
-      "da": "Retning",
+      "da": "retning",
       "nl": "richting",
       "de": "Richtung",
       "af": "rigting",

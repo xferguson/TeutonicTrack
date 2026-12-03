@@ -6,7 +6,7 @@
     "forms": {
       "en": "coffee",
       "sv": "kaffe",
-      "da": "Kaffe",
+      "da": "kaffe",
       "nl": "koffie",
       "de": "Kaffee",
       "af": "koffie",
@@ -54,7 +54,7 @@
     "forms": {
       "en": "beer",
       "sv": "öl",
-      "da": "Øl",
+      "da": "øl",
       "nl": "bier",
       "de": "Bier",
       "af": "bier",
@@ -91,7 +91,7 @@
     "forms": {
       "en": "oil",
       "sv": "olja",
-      "da": "Olie",
+      "da": "olie",
       "nl": "olie",
       "de": "Öl",
       "af": "olie",
@@ -122,7 +122,7 @@
     "forms": {
       "en": "wine",
       "sv": "vin",
-      "da": "Vin",
+      "da": "vin",
       "nl": "wijn",
       "de": "Wein",
       "af": "wyn",
@@ -172,7 +172,7 @@
     "forms": {
       "en": "meat",
       "sv": "kött",
-      "da": "Kød",
+      "da": "kød",
       "nl": "vlees",
       "de": "Fleisch",
       "af": "vleis",
@@ -195,7 +195,7 @@
     "forms": {
       "en": "tea",
       "sv": "te",
-      "da": "Te",
+      "da": "te",
       "nl": "thee",
       "de": "Tee",
       "af": "tee",
@@ -218,7 +218,7 @@
     "forms": {
       "en": "fat",
       "sv": "fett",
-      "da": "Fedt",
+      "da": "fedt",
       "nl": "vet",
       "de": "Fett",
       "af": "vet",
@@ -255,7 +255,7 @@
     "forms": {
       "en": "breakfast",
       "sv": "frukost",
-      "da": "Morgenmad",
+      "da": "morgenmad",
       "nl": "ontbijt",
       "de": "Frühstück",
       "af": "ontbyt",
@@ -278,7 +278,7 @@
     "forms": {
       "en": "bread",
       "sv": "bröd",
-      "da": "Brød",
+      "da": "brød",
       "nl": "brood",
       "de": "Brot",
       "af": "brood",
@@ -326,7 +326,7 @@
     "forms": {
       "en": "milk",
       "sv": "mjölk",
-      "da": "Mælk",
+      "da": "mælk",
       "nl": "melk",
       "de": "Milch",
       "af": "melk",

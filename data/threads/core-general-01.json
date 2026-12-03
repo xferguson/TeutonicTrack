@@ -6,7 +6,7 @@
     "forms": {
       "en": "time",
       "sv": "tid",
-      "da": "Tid",
+      "da": "tid",
       "nl": "tijd",
       "de": "Zeit",
       "af": "tyd",
@@ -51,7 +51,7 @@
     "forms": {
       "en": "life",
       "sv": "liv",
-      "da": "Liv",
+      "da": "liv",
       "nl": "leven",
       "de": "Leben",
       "af": "lewe",
@@ -95,7 +95,7 @@
     "forms": {
       "en": "part (of whole)",
       "sv": "del",
-      "da": "Del",
+      "da": "del",
       "nl": "deel",
       "de": "Teil",
       "af": "deel",
@@ -118,7 +118,7 @@
     "forms": {
       "en": "way",
       "sv": "väg",
-      "da": "Vej",
+      "da": "vej",
       "nl": "weg",
       "de": "Weg",
       "af": "weg",
@@ -166,7 +166,7 @@
     "forms": {
       "en": "work",
       "sv": "arbete",
-      "da": "Arbejde",
+      "da": "arbejde",
       "nl": "werk",
       "de": "Arbeit",
       "af": "werk",
@@ -189,7 +189,7 @@
     "forms": {
       "en": "right (just claim)",
       "sv": "rätt",
-      "da": "Ret",
+      "da": "ret",
       "nl": "recht",
       "de": "Recht",
       "af": "reg",
@@ -236,7 +236,7 @@
     "forms": {
       "en": "money",
       "sv": "pengar",
-      "da": "Penge",
+      "da": "penge",
       "nl": "geld",
       "de": "Geld",
       "af": "geld",
@@ -259,7 +259,7 @@
     "forms": {
       "en": "people",
       "sv": "folk",
-      "da": "Folk",
+      "da": "folk",
       "nl": "volk",
       "de": "Volk",
       "af": "volk",
@@ -282,7 +282,7 @@
     "forms": {
       "en": "name",
       "sv": "namn",
-      "da": "Navn",
+      "da": "navn",
       "nl": "naam",
       "de": "Name",
       "af": "naam",

@@ -6,7 +6,7 @@
     "forms": {
       "en": "house",
       "sv": "hus",
-      "da": "Hus",
+      "da": "hus",
       "nl": "huis",
       "de": "Haus",
       "af": "huis",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "room",
       "sv": "rum",
-      "da": "Værelse",
+      "da": "værelse",
       "nl": "kamer",
       "de": "Zimmer",
       "af": "kamer",
@@ -80,7 +80,7 @@
     "forms": {
       "en": "picture",
       "sv": "tavla",
-      "da": "Billede",
+      "da": "billede",
       "nl": "schilderij",
       "de": "Bild",
       "af": "prent",
@@ -108,7 +108,7 @@
     "forms": {
       "en": "bed",
       "sv": "säng",
-      "da": "Seng",
+      "da": "seng",
       "nl": "bed",
       "de": "Bett",
       "af": "bed",
@@ -136,7 +136,7 @@
     "forms": {
       "en": "door",
       "sv": "dörr",
-      "da": "Dør",
+      "da": "dør",
       "nl": "deur",
       "de": "Tür",
       "af": "deur",
@@ -164,7 +164,7 @@
     "forms": {
       "en": "table",
       "sv": "bord",
-      "da": "Bord",
+      "da": "bord",
       "nl": "tafel",
       "de": "Tisch",
       "af": "tafel",
@@ -187,7 +187,7 @@
     "forms": {
       "en": "fire",
       "sv": "eld",
-      "da": "Ild",
+      "da": "ild",
       "nl": "vuur",
       "de": "Feuer",
       "af": "vuur",
@@ -218,7 +218,7 @@
     "forms": {
       "en": "bath",
       "sv": "bad",
-      "da": "Bad",
+      "da": "bad",
       "nl": "bad",
       "de": "Bad",
       "af": "bad",
@@ -264,7 +264,7 @@
     "forms": {
       "en": "garden",
       "sv": "trädgård",
-      "da": "Have",
+      "da": "have",
       "nl": "tuin",
       "de": "Garten",
       "af": "tuin",
