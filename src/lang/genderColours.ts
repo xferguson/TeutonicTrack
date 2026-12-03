@@ -1,4 +1,5 @@
 import type { Gender, LangCode, Thread } from '../contracts/content';
+import { language } from './languages';
 
 /**
  * Grammatical gender as the learner sees it: a tint, a one-letter mark and a spoken name.
@@ -38,6 +39,15 @@ export const GENDER_LANGS: Partial<Record<LangCode, readonly Gender[]>> = {
   nb: ['c', 'n', 'pl'],
   da: ['c', 'n', 'pl'],
 };
+
+/** Why `value` cannot be the gender of a noun in `lang`, or null when it can. Shared by every content validator. */
+export function genderProblem(lang: LangCode, value: unknown): string | null {
+  const allowed = GENDER_LANGS[lang];
+  if (allowed === undefined) return `${language(lang).name} has no grammatical gender`;
+  if (typeof value !== 'string' || !(allowed as readonly string[]).includes(value))
+    return `${JSON.stringify(value)} is not one of ${allowed.join(', ')}`;
+  return null;
+}
 
 /** The gender of a thread's form in a language, or null when it has none to show (untinted). */
 export function genderOf(thread: Thread, lang: LangCode): (GenderInfo & { gender: Gender }) | null {

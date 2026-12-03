@@ -1,5 +1,6 @@
-import type { LangCode } from '../contracts/content';
+import type { Gender, LangCode } from '../contracts/content';
 import type { DriftData, DriftForm, DriftPair, OddItem, OddSet } from '../contracts/drift';
+import { genderProblem } from '../lang/genderColours';
 import { LANGUAGES } from '../lang/languages';
 
 const LANG_CODES = new Set<string>(LANGUAGES.map((l) => l.code));
@@ -12,8 +13,8 @@ const ODD_KEY_SET: Record<keyof OddSet, true> = {
   id: true, gloss: true, items: true, odd: true, reason: true, source: true, reviewed: true,
 };
 const DATA_KEY_SET: Record<keyof DriftData, true> = { pairs: true, oddSets: true };
-const FORM_KEYS = new Set(['form', 'meaning']);
-const ITEM_KEYS = new Set(['lang', 'form']);
+const FORM_KEYS = new Set(['form', 'meaning', 'gender']);
+const ITEM_KEYS = new Set(['lang', 'form', 'gender']);
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const ANCESTOR = /^Proto-(?:West-)?Germanic \*\S+/;
 const CHOICE_COUNT = 3;
@@ -38,10 +39,22 @@ function langIn(v: unknown, allowed: ReadonlySet<string>, field: string, fail: F
   return v as LangCode;
 }
 
-function form(v: unknown, field: string, fail: Fail): DriftForm {
+/** `{ gender }` when the entry gives one that `lang` has, `{}` when it gives none; fails on any other value. */
+function gender(v: unknown, lang: LangCode, field: string, fail: Fail): Pick<DriftForm, 'gender'> {
+  if (v === undefined) return {};
+  const problem = genderProblem(lang, v);
+  if (problem !== null) fail(`${field}: ${problem}`);
+  return { gender: v as Gender };
+}
+
+function form(v: unknown, lang: LangCode, field: string, fail: Fail): DriftForm {
   if (!isRecord(v)) return fail(`${field} must be an object with form and meaning`);
   checkKeys(v, FORM_KEYS, (m) => fail(`${field}: ${m}`));
-  return { form: str(v.form, `${field}.form`, fail), meaning: str(v.meaning, `${field}.meaning`, fail) };
+  return {
+    form: str(v.form, `${field}.form`, fail),
+    meaning: str(v.meaning, `${field}.meaning`, fail),
+    ...gender(v.gender, lang, `${field}.gender`, fail),
+  };
 }
 
 function provenance(raw: Record<string, unknown>, fail: Fail): { source: string; reviewed: boolean } {
@@ -60,8 +73,8 @@ function validatePair(raw: unknown, label: string): DriftPair {
   const id = str(raw.id, 'id', fail);
   if (!SLUG.test(id)) fail('id must be a kebab-case slug (lowercase letters, digits and hyphens)');
   const lang = langIn(raw.lang, new Set(TARGET_CODES), 'lang', fail) as DriftPair['lang'];
-  const english = form(raw.english, 'english', fail);
-  const foreign = form(raw.foreign, 'foreign', fail);
+  const english = form(raw.english, 'en', 'english', fail);
+  const foreign = form(raw.foreign, lang, 'foreign', fail);
   const ancestor = str(raw.ancestor, 'ancestor', fail);
   if (!ANCESTOR.test(ancestor)) fail('ancestor must start with "Proto-Germanic *" or "Proto-West-Germanic *", as in Wiktionary');
 
@@ -97,7 +110,8 @@ function validateOddSet(raw: unknown, label: string): OddSet {
     const f: Fail = (m) => fail(`items[${i}]: ${m}`);
     if (!isRecord(item)) return f('expected an object');
     checkKeys(item, ITEM_KEYS, f);
-    return { lang: langIn(item.lang, LANG_CODES, 'lang', (m) => fail(`items[${i}].${m}`)), form: str(item.form, 'form', (m) => fail(`items[${i}].${m}`)) };
+    const lang = langIn(item.lang, LANG_CODES, 'lang', (m) => fail(`items[${i}].${m}`));
+    return { lang, form: str(item.form, 'form', (m) => fail(`items[${i}].${m}`)), ...gender(item.gender, lang, `items[${i}].gender`, fail) };
   });
   const langs = new Set<string>();
   for (const { lang } of items) {

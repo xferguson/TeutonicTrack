@@ -16,6 +16,9 @@ Entries I was less sure of are the Proto-West-Germanic ancestor for *knight* / *
 
 - `pairs`: an English form and a form in one other language (never English), with the shared ancestor as Wiktionary writes it, the current meaning of each, three meaning choices, and a short history in our own words.
   The question is "what does the foreign form mean today?"; the answer is `foreign.meaning`, which `choices` must contain exactly once.
+- `gender` (optional, on `foreign` and on odd-set items): the noun's grammatical gender (`m`, `f`, `n`, `c` or `pl`), only in languages that have one.
+  Drift tints the word by it, as the Loom does.
+  The odd-set generator copies it from the word sheet; the pairs' genders were added by hand and are unreviewed like the rest.
 - `oddSets`: four forms of one meaning, each language once, with `odd` naming the language of the one that has a different root or has drifted, and a `reason`.
 - `source`: the Wiktionary entries the entry should be checked against.
 - `reviewed`: `false` until a person has checked the entry.

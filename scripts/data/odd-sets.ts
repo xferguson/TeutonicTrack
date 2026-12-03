@@ -116,7 +116,11 @@ function toOddSet(c: Candidate): OddSet {
   return {
     id: `sheet-${c.thread.id}`,
     gloss: c.thread.gloss,
-    items: order.map((lang) => ({ lang, form: f(lang) })),
+    items: order.map((lang) => {
+      // thread genders are validated per language (src/content/validate.ts), so English never has one
+      const gender = c.thread.gender?.[lang];
+      return { lang, form: f(lang), ...(gender ? { gender } : {}) };
+    }),
     odd: c.odd,
     reason: `${names(c.alike)} use forms that look alike (${c.alike.map(f).join(', ')}). ${language(c.odd).name} ${f(c.odd)} looks like a different word.`,
     source: `Word sheet, found by spelling (roots not checked); check against Wiktionary: ${order.map(f).join(', ')}`,
@@ -134,7 +138,9 @@ const GENERATED_START = ',\n    {\n      "id": "sheet-';
 
 function formatSet(s: OddSet): string {
   const j = JSON.stringify;
-  const items = s.items.map((i) => `        { "lang": ${j(i.lang)}, "form": ${j(i.form)} }`).join(',\n');
+  const items = s.items
+    .map((i) => `        { "lang": ${j(i.lang)}, "form": ${j(i.form)}${i.gender ? `, "gender": ${j(i.gender)}` : ''} }`)
+    .join(',\n');
   return [
     '    {',
     `      "id": ${j(s.id)},`,

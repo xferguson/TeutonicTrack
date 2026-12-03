@@ -210,6 +210,45 @@ describe('validateDrift: odd sets', () => {
   });
 });
 
+describe('validateDrift: gender', () => {
+  const withGender = (gender: unknown, lang = 'de') => pair({ lang, foreign: { form: 'Tier', meaning: 'animal', gender } });
+
+  it('accepts a gender on the foreign form that its language has', () => {
+    expect(validateDrift(data([withGender('n')], [])).pairs[0].foreign.gender).toBe('n');
+    expect(validateDrift(data([withGender('c', 'sv')], [])).pairs[0].foreign.gender).toBe('c');
+  });
+
+  it('leaves the gender out when the data has none (verbs, adjectives)', () => {
+    expect(validateDrift(data([pair()], [])).pairs[0].foreign).not.toHaveProperty('gender');
+  });
+
+  it('rejects a gender the language does not have, naming the field', () => {
+    expect(() => validateDrift(data([withGender('c')], []))).toThrow(/pair "deer-tier": foreign\.gender: "c" is not one of m, f, n, pl/);
+    expect(() => validateDrift(data([withGender('x')], []))).toThrow(/foreign\.gender/);
+  });
+
+  it('rejects a gender in a language without grammatical gender on nouns', () => {
+    expect(() => validateDrift(data([withGender('n', 'af')], []))).toThrow(/foreign\.gender: Afrikaans has no grammatical gender/);
+  });
+
+  it('rejects a gender on the English form', () => {
+    expect(() => validateDrift(data([pair({ english: { form: 'deer', meaning: 'a deer', gender: 'n' } })], []))).toThrow(
+      /english\.gender: English has no grammatical gender/,
+    );
+  });
+
+  it('accepts and checks genders on odd-one-out items', () => {
+    const items = (gender: unknown) => [
+      { lang: 'en', form: 'cloud' },
+      { lang: 'de', form: 'Wolke', gender },
+      { lang: 'nl', form: 'wolk' },
+      { lang: 'da', form: 'Sky' },
+    ];
+    expect(validateDrift(data([], [odd({ items: items('f'), odd: 'da' })])).oddSets[0].items[1]).toEqual({ lang: 'de', form: 'Wolke', gender: 'f' });
+    expect(() => validateDrift(data([], [odd({ items: items('c'), odd: 'da' })]))).toThrow(/items\[1\]\.gender: "c" is not one of m, f, n, pl/);
+  });
+});
+
 describe('data/drift/drift.json', () => {
   const parsed = validateDrift(raw);
 
@@ -228,6 +267,15 @@ describe('data/drift/drift.json', () => {
       expect(e.reviewed, e.id).toBe(false);
       expect(e.source, e.id).toMatch(/Wiktionary/);
     }
+  });
+
+  it('gives the foreign nouns their genders, so Drift can tint them', () => {
+    const genderOf = (id: string) => parsed.pairs.find((p) => p.id === id)?.foreign.gender;
+    expect(genderOf('deer-tier')).toBe('n');
+    expect(genderOf('town-zaun')).toBe('m');
+    expect(genderOf('tide-zeit')).toBe('f');
+    expect(genderOf('knight-knaegt')).toBe('c');
+    expect(genderOf('starve-sterben')).toBeUndefined();
   });
 
   it('includes the pairs the brief names', () => {

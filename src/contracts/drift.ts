@@ -1,9 +1,11 @@
-import type { LangCode } from './content';
+import type { Gender, LangCode } from './content';
 
 /** One side of a drift pair: the form and what it means today. */
 export interface DriftForm {
   form: string;
   meaning: string;
+  /** The noun's grammatical gender; absent for English, verbs and adjectives. */
+  gender?: Gender;
 }
 
 /**
@@ -31,6 +33,8 @@ export interface DriftPair {
 export interface OddItem {
   lang: LangCode;
   form: string;
+  /** The noun's grammatical gender, when its language has one and the word sheet gives it. */
+  gender?: Gender;
 }
 
 /** Four forms for one meaning; one has drifted or comes from another root. */
