@@ -12,11 +12,6 @@
       "af": "verbaas",
       "nb": "forbause",
       "is": "undra"
-    },
-    "rules": {
-      "de": [
-        "sh-sch"
-      ]
     }
   },
   {
@@ -107,11 +102,6 @@
       "af": "weglaat",
       "nb": "utelate",
       "is": "fella niður"
-    },
-    "rules": {
-      "de": [
-        "t-ss"
-      ]
     }
   },
   {

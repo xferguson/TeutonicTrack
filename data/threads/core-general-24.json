@@ -13,11 +13,6 @@
       "nb": "yrke",
       "is": "starf"
     },
-    "rules": {
-      "de": [
-        "p-f"
-      ]
-    },
     "gender": {
       "sv": "n",
       "da": "c",

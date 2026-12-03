@@ -29,25 +29,11 @@
       "is": "úti"
     },
     "rules": {
-      "sv": [
-        "ou-u"
-      ],
-      "da": [
-        "ou-u",
-        "t-d"
-      ],
       "nl": [
         "ou-ui"
       ],
-      "de": [
-        "t-ss",
-        "ou-au"
-      ],
       "af": [
         "ou-ui"
-      ],
-      "nb": [
-        "ou-u"
       ],
       "is": [
         "ou-u-acute"

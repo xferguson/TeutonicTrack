@@ -44,20 +44,6 @@
       "nb": "tog",
       "is": "lest"
     },
-    "rules": {
-      "sv": [
-        "ay-ag"
-      ],
-      "da": [
-        "ay-ag"
-      ],
-      "de": [
-        "ay-ag"
-      ],
-      "nb": [
-        "ay-ag"
-      ]
-    },
     "gender": {
       "sv": "n",
       "da": "n",

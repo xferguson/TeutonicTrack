@@ -13,14 +13,6 @@
       "nb": "bukse",
       "is": "buxur"
     },
-    "rules": {
-      "da": [
-        "ou-u"
-      ],
-      "nb": [
-        "ou-u"
-      ]
-    },
     "gender": {
       "sv": "pl",
       "da": "pl",

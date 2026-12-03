@@ -82,17 +82,6 @@
       "nb": "ørn",
       "is": "örn"
     },
-    "rules": {
-      "sv": [
-        "ea-o-umlaut"
-      ],
-      "da": [
-        "ea-o-umlaut"
-      ],
-      "nb": [
-        "ea-o-umlaut"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",

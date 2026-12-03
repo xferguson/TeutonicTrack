@@ -46,6 +46,13 @@ describe('tagRules on the shipped catalogue', () => {
     expect(tagRules('arm', 'arm', 'sv')).toEqual([]);
   });
 
+  it('tags nothing for words that are not related, even where letters line up', () => {
+    expect(tagRules('write', 'skriva', 'sv')).toEqual([]);
+    expect(tagRules('chalk', 'Kreide', 'de')).toEqual([]);
+    expect(tagRules('smoke', 'Rauch', 'de')).toEqual([]);
+    expect(tagRules('outside', 'draussen', 'de')).toEqual([]);
+  });
+
   it('only applies rules to their own languages', () => {
     expect(tagRules('ten', 'zehn', 'nl')).toEqual([]);
     expect(tagRules('ten', 'zehn', 'en')).toEqual([]);

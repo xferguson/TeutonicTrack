@@ -166,3 +166,68 @@ export function locateRule(rule, en, target) {
   const m = firstMatch(rule, en, target);
   return m && { en: toWritten(m.e, m.enSpan), target: toWritten(m.t, m.targetSpan) };
 }
+
+/**
+ * Consonant classes by where in the mouth the sound is made. Regular sound shifts mostly move a
+ * consonant within its class (t → z → s, p → f, k → ch, w → v), so cognates keep the same classes
+ * in the same order while unrelated words usually do not.
+ * @type {Record<string, string>}
+ */
+const CONSONANT_CLASS = {
+  ...Object.fromEntries([...'pbfvw'].map((c) => [c, 'P'])),
+  ...Object.fromEntries([...'tdszßþðx'].map((c) => [c, 'T'])),
+  ...Object.fromEntries([...'kcgqhjy'].map((c) => [c, 'K'])),
+  l: 'L',
+  r: 'R',
+  m: 'N',
+  n: 'N',
+};
+
+/**
+ * The word's consonants as a string of class letters, one per run of the same class.
+ * Spellings read as sounds first: English wh as its older hw, soft c as s, and th, ph, gh as one sound.
+ * A y before a vowel is a consonant; anywhere else it is a vowel and is dropped.
+ * @param {string} word
+ */
+export function skeleton(word) {
+  const f = normalise(word, ['case', 'diacritics'])
+    .replace(/[æø]/g, 'e')
+    .replace(/^wh/, 'hw')
+    .replace(/c(?=[eiy])/g, 's')
+    .replace(/([tpg])h/g, '$1');
+  let out = '';
+  for (let i = 0; i < f.length; i++) {
+    if (f[i] === 'y' && !/[aeiouy]/.test(f[i + 1] ?? '')) continue;
+    const c = CONSONANT_CLASS[f[i]];
+    if (c && !out.endsWith(c)) out += c;
+  }
+  return out;
+}
+
+/** @param {string} a @param {string} b length of the longest common subsequence */
+function commonLength(a, b) {
+  let prev = new Array(b.length + 1).fill(0);
+  for (let i = 1; i <= a.length; i++) {
+    const row = [0];
+    for (let j = 1; j <= b.length; j++) row[j] = a[i - 1] === b[j - 1] ? prev[j - 1] + 1 : Math.max(prev[j], row[j - 1]);
+    prev = row;
+  }
+  return prev[b.length];
+}
+
+/** How alike two skeletons must be (shared classes over their mean length) for the words to count as related. */
+export const COGNATE_THRESHOLD = 0.5;
+
+/**
+ * Could these two words be cognates? Compares their consonant skeletons, so that a sound rule is
+ * only tagged on related words and not on any pair whose letters happen to line up.
+ * A word with no consonants is not judged.
+ * @param {string} en
+ * @param {string} target
+ */
+export function looksCognate(en, target) {
+  const a = skeleton(en);
+  const b = skeleton(target);
+  if (!a || !b) return true;
+  return (2 * commonLength(a, b)) / (a.length + b.length) >= COGNATE_THRESHOLD;
+}

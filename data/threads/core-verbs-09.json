@@ -29,12 +29,6 @@
       "is": "leiða"
     },
     "rules": {
-      "sv": [
-        "ea-o-umlaut"
-      ],
-      "da": [
-        "ea-o-umlaut"
-      ],
       "is": [
         "d-eth"
       ]

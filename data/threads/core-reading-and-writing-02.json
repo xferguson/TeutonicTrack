@@ -151,11 +151,6 @@
       "nb": "tidsskrift",
       "is": "tímarit"
     },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "n",
@@ -201,14 +196,6 @@
       "af": "ink",
       "nb": "blekk",
       "is": "blek"
-    },
-    "rules": {
-      "sv": [
-        "nk-kk"
-      ],
-      "nb": [
-        "nk-kk"
-      ]
     },
     "gender": {
       "sv": "n",

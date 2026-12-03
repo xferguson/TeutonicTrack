@@ -105,11 +105,6 @@
       "nb": "redningsbåt",
       "is": "björgunarbátur"
     },
-    "rules": {
-      "da": [
-        "t-d"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",

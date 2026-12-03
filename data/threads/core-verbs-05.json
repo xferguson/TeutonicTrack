@@ -92,26 +92,6 @@
       "af": "skryf",
       "nb": "skrive",
       "is": "skrifa"
-    },
-    "rules": {
-      "sv": [
-        "i-i"
-      ],
-      "da": [
-        "i-i"
-      ],
-      "nl": [
-        "i-ij"
-      ],
-      "de": [
-        "i-ei"
-      ],
-      "af": [
-        "i-y"
-      ],
-      "nb": [
-        "i-i"
-      ]
     }
   },
   {

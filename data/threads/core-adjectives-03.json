@@ -47,11 +47,6 @@
       "af": "werklik",
       "nb": "virkelig",
       "is": "raunverulegur"
-    },
-    "rules": {
-      "is": [
-        "ea-au"
-      ]
     }
   },
   {
@@ -67,11 +62,6 @@
       "af": "sleg",
       "nb": "dårlig",
       "is": "slæmur"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
     }
   },
   {

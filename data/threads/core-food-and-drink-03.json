@@ -166,17 +166,11 @@
       "is": "rjómi"
     },
     "rules": {
-      "da": [
-        "ea-o-umlaut"
-      ],
       "nl": [
         "ea-oo"
       ],
       "af": [
         "ea-oo"
-      ],
-      "nb": [
-        "ea-o-umlaut"
       ]
     },
     "gender": {

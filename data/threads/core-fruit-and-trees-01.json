@@ -126,14 +126,6 @@
       "nb": "gren",
       "is": "grein"
     },
-    "rules": {
-      "nl": [
-        "ch-k"
-      ],
-      "af": [
-        "ch-k"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",

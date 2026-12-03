@@ -122,11 +122,6 @@
       "nb": "fornøyelse",
       "is": "ánægja"
     },
-    "rules": {
-      "sv": [
-        "ea-o-umlaut"
-      ]
-    },
     "gender": {
       "sv": "n",
       "da": "c",

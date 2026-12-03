@@ -46,8 +46,8 @@
     "lang": "is",
     "en": "mud",
     "form": "leðja",
-    "verdict": "false-positive",
-    "note": "not cognate (mud, leðja)"
+    "verdict": "fixed",
+    "note": "not cognate (mud, leðja); dropped by the cognate check"
   },
   {
     "rule": "d-eth",
@@ -111,8 +111,8 @@
     "lang": "is",
     "en": "wealth",
     "form": "auður",
-    "verdict": "false-positive",
-    "note": "not cognate"
+    "verdict": "fixed",
+    "note": "not cognate; dropped by the cognate check"
   },
   {
     "rule": "ea-o",
@@ -133,8 +133,8 @@
     "lang": "da",
     "en": "eagle",
     "form": "Ørn",
-    "verdict": "false-positive",
-    "note": "not cognate (Latin aquila, Ørn)"
+    "verdict": "fixed",
+    "note": "not cognate (Latin aquila, Ørn); dropped by the cognate check"
   },
   {
     "rule": "ea-o-umlaut",
@@ -255,7 +255,8 @@
     "lang": "af",
     "en": "to write",
     "form": "skryf",
-    "verdict": "ok"
+    "verdict": "fixed",
+    "note": "not cognate (skryf is from Latin scribere); dropped by the cognate check"
   },
   {
     "rule": "j-loss",
@@ -341,8 +342,8 @@
     "lang": "af",
     "en": "to suppose",
     "form": "aanneem",
-    "verdict": "false-positive",
-    "note": "not cognate"
+    "verdict": "fixed",
+    "note": "not cognate; dropped by the cognate check"
   },
   {
     "rule": "o-ei",
@@ -463,7 +464,8 @@
     "lang": "af",
     "en": "outer",
     "form": "buitenste",
-    "verdict": "ok"
+    "verdict": "missed",
+    "note": "cognate behind the prefix b- (be-outen), which the cognate check cannot see past"
   },
   {
     "rule": "ou-ui",
@@ -641,8 +643,8 @@
     "lang": "sv",
     "en": "breath",
     "form": "ande",
-    "verdict": "false-positive",
-    "note": "not cognate"
+    "verdict": "fixed",
+    "note": "not cognate; dropped by the cognate check"
   },
   {
     "rule": "th-eth",
@@ -656,8 +658,8 @@
     "lang": "is",
     "en": "wealth",
     "form": "auður",
-    "verdict": "false-positive",
-    "note": "not cognate"
+    "verdict": "fixed",
+    "note": "not cognate; dropped by the cognate check"
   },
   {
     "rule": "th-t",
@@ -699,8 +701,8 @@
     "lang": "de",
     "en": "to sew",
     "form": "nähen",
-    "verdict": "false-positive",
-    "note": "not cognate"
+    "verdict": "fixed",
+    "note": "not cognate; dropped by the cognate check"
   },
   {
     "rule": "v-b",

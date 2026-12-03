@@ -42,11 +42,6 @@
       "af": "geskik",
       "nb": "passende",
       "is": "hentugur"
-    },
-    "rules": {
-      "de": [
-        "t-ss"
-      ]
     }
   },
   {
@@ -62,11 +57,6 @@
       "af": "getrou",
       "nb": "trofast",
       "is": "trúr"
-    },
-    "rules": {
-      "sv": [
-        "ay-ag"
-      ]
     }
   },
   {

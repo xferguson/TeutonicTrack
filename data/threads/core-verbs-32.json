@@ -117,11 +117,6 @@
       "af": "saag",
       "nb": "sage",
       "is": "saga"
-    },
-    "rules": {
-      "nl": [
-        "s-z"
-      ]
     }
   }
 ]

@@ -182,11 +182,6 @@
       "nb": "dom",
       "is": "dómur"
     },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",

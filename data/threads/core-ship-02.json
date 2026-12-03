@@ -59,11 +59,6 @@
       "nb": "sjømann",
       "is": "sjómaður"
     },
-    "rules": {
-      "nl": [
-        "s-z"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",

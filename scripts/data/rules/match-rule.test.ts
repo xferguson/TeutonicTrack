@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { foldWithMap, locateRule, matchRule, normalise, vowelGroupsBefore } from './match-rule.mjs';
+import { foldWithMap, locateRule, looksCognate, matchRule, normalise, skeleton, vowelGroupsBefore } from './match-rule.mjs';
 import type { Rule } from './schema.mjs';
 
 const rule = (over: Partial<Rule> = {}): Rule =>
@@ -40,6 +40,63 @@ describe('vowelGroupsBefore', () => {
   it('counts vowel groups, treating y before a vowel as a consonant', () => {
     expect(vowelGroupsBefore('water', 3)).toBe(1);
     expect(vowelGroupsBefore('yes', 1)).toBe(0);
+  });
+});
+
+describe('skeleton', () => {
+  it('keeps one class letter per run of consonants of the same kind', () => {
+    // P lips, T tongue tip, K back of the mouth, L, R, N nasals; vowels are dropped
+    expect(skeleton('water')).toBe('PTR');
+    expect(skeleton('Wasser')).toBe('PTR');
+    expect(skeleton('Schnee')).toBe('TKN');
+    expect(skeleton('pepper')).toBe('PR');
+  });
+  it('reads th, ph and gh as one sound', () => {
+    expect(skeleton('tooth')).toBe('T');
+    expect(skeleton('night')).toBe('NKT');
+  });
+  it('reads soft c as s and English wh as the older hw', () => {
+    expect(skeleton('ice')).toBe('T');
+    expect(skeleton('cat')).toBe('KT');
+    expect(skeleton('what')).toBe('KPT');
+  });
+  it('reads y as a consonant only before a vowel', () => {
+    expect(skeleton('yes')).toBe('KT');
+    expect(skeleton('thirsty')).toBe('TRT');
+  });
+});
+
+describe('looksCognate', () => {
+  it.each([
+    ['tooth', 'Zahn'],
+    ['tooth', 'tand'],
+    ['ice', 'Eis'],
+    ['what', 'hva'],
+    ['sit', 'sitzen'],
+    ['day', 'Tag'],
+    ['borrow', 'borgen'],
+    ['hedge', 'Hecke'],
+    ['night', 'natt'],
+    ['ship', 'skip'],
+    ['find', 'finna'],
+  ])('accepts %s ↔ %s', (en, target) => {
+    expect(looksCognate(en, target)).toBe(true);
+  });
+
+  // pairs the vowel-group alignment alone used to tag, though the words are not related
+  it.each([
+    ['write', 'skriva'],
+    ['chalk', 'Kreide'],
+    ['smoke', 'Rauch'],
+    ['spine', 'Rückgrat'],
+    ['wealth', 'rijkdom'],
+    ['outside', 'draussen'],
+  ])('rejects %s ↔ %s', (en, target) => {
+    expect(looksCognate(en, target)).toBe(false);
+  });
+
+  it('does not judge a word with no consonants', () => {
+    expect(looksCognate('eye', 'Auge')).toBe(true);
   });
 });
 

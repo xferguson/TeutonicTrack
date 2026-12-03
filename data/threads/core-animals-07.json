@@ -13,11 +13,6 @@
       "nb": "sel",
       "is": "selur"
     },
-    "rules": {
-      "nl": [
-        "s-z"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",

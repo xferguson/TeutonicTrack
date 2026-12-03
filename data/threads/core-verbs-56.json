@@ -27,11 +27,6 @@
       "af": "naai",
       "nb": "sy",
       "is": "sauma"
-    },
-    "rules": {
-      "de": [
-        "umlaut-e-ae"
-      ]
     }
   },
   {
@@ -97,11 +92,6 @@
       "af": "troos",
       "nb": "trøste",
       "is": "hugga"
-    },
-    "rules": {
-      "da": [
-        "o-e"
-      ]
     }
   },
   {

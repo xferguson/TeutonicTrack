@@ -12,11 +12,6 @@
       "af": "beoordeel",
       "nb": "dømme",
       "is": "dæma"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
     }
   },
   {
@@ -72,11 +67,6 @@
       "af": "wissel",
       "nb": "veksle",
       "is": "skipta"
-    },
-    "rules": {
-      "is": [
-        "ch-k"
-      ]
     }
   },
   {

@@ -44,20 +44,8 @@
       "is": "austlægur"
     },
     "rules": {
-      "sv": [
-        "ea-o-umlaut"
-      ],
-      "da": [
-        "ea-o-umlaut"
-      ],
       "nl": [
         "ea-oo"
-      ],
-      "af": [
-        "ea-oo"
-      ],
-      "nb": [
-        "ea-o-umlaut"
       ],
       "is": [
         "ea-au"
@@ -79,24 +67,6 @@
       "is": "suðlægur"
     },
     "rules": {
-      "sv": [
-        "th-d"
-      ],
-      "da": [
-        "th-d"
-      ],
-      "nl": [
-        "th-d",
-        "s-z",
-        "ou-ui"
-      ],
-      "de": [
-        "th-d"
-      ],
-      "af": [
-        "th-d",
-        "ou-ui"
-      ],
       "is": [
         "th-eth"
       ]

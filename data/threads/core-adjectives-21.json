@@ -61,14 +61,8 @@
       "da": [
         "t-d"
       ],
-      "nl": [
-        "ou-ui"
-      ],
       "de": [
         "t-ss"
-      ],
-      "af": [
-        "ou-ui"
       ]
     }
   },
@@ -115,14 +109,6 @@
       "af": "glad",
       "nb": "glatt",
       "is": "sléttur"
-    },
-    "rules": {
-      "nl": [
-        "th-d"
-      ],
-      "af": [
-        "th-d"
-      ]
     }
   },
   {

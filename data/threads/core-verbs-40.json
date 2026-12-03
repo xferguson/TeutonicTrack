@@ -12,14 +12,6 @@
       "af": "raai",
       "nb": "råde",
       "is": "ráðleggja"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ],
-      "is": [
-        "d-eth"
-      ]
     }
   },
   {
@@ -76,11 +68,6 @@
       "af": "verhuur",
       "nb": "leie ut",
       "is": "leigja út"
-    },
-    "rules": {
-      "da": [
-        "t-d"
-      ]
     }
   },
   {

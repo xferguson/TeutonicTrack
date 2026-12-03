@@ -14,10 +14,6 @@
       "is": "brjóta saman"
     },
     "rules": {
-      "nl": [
-        "f-v",
-        "al-ou"
-      ],
       "de": [
         "d-t"
       ],
@@ -55,11 +51,6 @@
       "af": "omverwerp",
       "nb": "velte",
       "is": "velta um koll"
-    },
-    "rules": {
-      "de": [
-        "t-ss"
-      ]
     }
   },
   {

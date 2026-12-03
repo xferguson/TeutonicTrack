@@ -129,9 +129,6 @@
       "is": "eldhús"
     },
     "rules": {
-      "sv": [
-        "ch-k"
-      ],
       "da": [
         "ch-k"
       ],
@@ -192,14 +189,6 @@
       "af": "rook",
       "nb": "røyk",
       "is": "reykur"
-    },
-    "rules": {
-      "da": [
-        "k-g"
-      ],
-      "de": [
-        "k-ch"
-      ]
     },
     "gender": {
       "sv": "c",

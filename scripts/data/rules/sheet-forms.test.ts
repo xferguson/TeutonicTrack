@@ -19,6 +19,21 @@ describe('the English infinitive marker is not part of the word', () => {
   });
 });
 
+describe('a sense note in brackets is not part of the word', () => {
+  it.each([
+    ['dear (expensive)', 'teuer', 'de'],
+    ['dear (expensive)', 'dyr', 'sv'],
+    ['light (not heavy)', 'leicht', 'de'],
+  ])('%s ↔ %s (%s) is read as the bare word', (en, target, lang) => {
+    const bare = en.replace(/\s*\(.*\)$/, '');
+    expect(tagRules(en, target, lang)).toEqual(tagRules(bare, target, lang));
+  });
+
+  it('still tags the word itself', () => {
+    expect(tagRules('dear (expensive)', 'teuer', 'de')).toContain('d-t');
+  });
+});
+
 describe('phrases are not aligned letter by letter', () => {
   it.each([
     ['it is five o\'clock', 'es ist fünf Uhr', 'de'],

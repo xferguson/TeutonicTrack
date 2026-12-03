@@ -171,11 +171,6 @@
       "nb": "fordel",
       "is": "kostur"
     },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",

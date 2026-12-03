@@ -29,15 +29,9 @@
       "is": "of"
     },
     "rules": {
-      "da": [
-        "oo-o"
-      ],
       "de": [
         "t-z",
         "oo-u"
-      ],
-      "nb": [
-        "oo-o"
       ]
     }
   },
@@ -149,11 +143,6 @@
       "af": "selfs",
       "nb": "selv",
       "is": "jafnvel"
-    },
-    "rules": {
-      "de": [
-        "v-b"
-      ]
     }
   }
 ]

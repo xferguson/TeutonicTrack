@@ -90,11 +90,6 @@
       "nb": "fiskesnøre",
       "is": "veiðilína"
     },
-    "rules": {
-      "nb": [
-        "i-i"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "n",
@@ -140,11 +135,6 @@
       "af": "hengel",
       "nb": "fiskestang",
       "is": "veiðistöng"
-    },
-    "rules": {
-      "is": [
-        "d-eth"
-      ]
     },
     "gender": {
       "sv": "n",

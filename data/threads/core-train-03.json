@@ -187,14 +187,6 @@
       "nb": "ekspresstog",
       "is": "hraðlest"
     },
-    "rules": {
-      "sv": [
-        "ay-ag"
-      ],
-      "de": [
-        "ay-ag"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",

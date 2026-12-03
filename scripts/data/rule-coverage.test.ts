@@ -68,6 +68,14 @@ describe('renderReport', () => {
     expect(out).toContain('Hand check');
     expect(out).toContain('1 forms checked, 0 false positives');
   });
+
+  it('lists real instances the tagger misses on their own', () => {
+    const missed = [...hand, { rule: 'ou-ui', lang: 'af', en: 'outer', form: 'buitenste', verdict: 'missed' as const, note: 'prefix b-' }];
+    const report = renderReport(coverage(threads), { minThreads: 2, hand: missed, rulesInCatalogue: ['t-ss'] });
+    expect(report).toContain('2 forms checked, 0 false positives (0 still tagged, 0 fixed in the tagger), 1 missed.');
+    expect(report).toMatch(/### Missed\n\n- `ou-ui` af: outer ↔ buitenste: missed, prefix b-/);
+    expect(report).not.toMatch(/Judged correct[\s\S]*buitenste/);
+  });
 });
 
 describe('the committed data', () => {
@@ -96,7 +104,7 @@ describe('the committed data', () => {
       const th = all.find((x) => x.forms.en === h.en || x.id === h.en);
       expect(th?.forms[h.lang as 'de'], `${h.en} ${h.lang}`).toBe(h.form);
       const tags = th?.rules?.[h.lang as 'de'] ?? [];
-      if (h.verdict === 'fixed') expect(tags, `${h.en} ${h.lang}`).not.toContain(h.rule);
+      if (h.verdict === 'fixed' || h.verdict === 'missed') expect(tags, `${h.en} ${h.lang}`).not.toContain(h.rule);
       else expect(tags, `${h.en} ${h.lang}`).toContain(h.rule);
     }
   });

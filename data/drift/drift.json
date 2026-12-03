@@ -360,6 +360,20 @@
       "reviewed": false
     },
     {
+      "id": "sheet-fast-firm",
+      "gloss": "fast (firm)",
+      "items": [
+        { "lang": "en", "form": "fast (firm)" },
+        { "lang": "nl", "form": "vlug" },
+        { "lang": "sv", "form": "fast" },
+        { "lang": "da", "form": "fast" }
+      ],
+      "odd": "nl",
+      "reason": "English, Swedish and Danish use forms that look alike (fast (firm), fast, fast). Dutch vlug looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: fast (firm), vlug, fast, fast",
+      "reviewed": false
+    },
+    {
       "id": "sheet-lobster",
       "gloss": "lobster",
       "items": [
@@ -1169,20 +1183,6 @@
       "odd": "de",
       "reason": "Dutch, Swedish and Danish use forms that look alike (laken, lakan, Lagen). German Bettuch looks like a different word.",
       "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Bettuch, laken, lakan, Lagen",
-      "reviewed": false
-    },
-    {
-      "id": "sheet-to-cycle",
-      "gloss": "to cycle",
-      "items": [
-        { "lang": "en", "form": "to cycle" },
-        { "lang": "nl", "form": "fietsen" },
-        { "lang": "sv", "form": "cykla" },
-        { "lang": "da", "form": "cykle" }
-      ],
-      "odd": "nl",
-      "reason": "English, Swedish and Danish use forms that look alike (to cycle, cykla, cykle). Dutch fietsen looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: to cycle, fietsen, cykla, cykle",
       "reviewed": false
     }
   ]
