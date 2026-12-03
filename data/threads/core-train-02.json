@@ -85,12 +85,6 @@
     "rules": {
       "sv": [
         "ay-ag"
-      ],
-      "nl": [
-        "ay-ag"
-      ],
-      "af": [
-        "ay-ag"
       ]
     },
     "gender": {
@@ -161,6 +155,23 @@
       "af": "bagasie",
       "nb": "bagasje",
       "is": "farangur"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "n",

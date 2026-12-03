@@ -12,6 +12,11 @@
       "af": "vanaand",
       "nb": "i natt",
       "is": "í nótt"
+    },
+    "rules": {
+      "da": [
+        "ght-tt"
+      ]
     }
   },
   {
@@ -44,6 +49,9 @@
       "is": "núna"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "de": [
         "umlaut-e-ae"
       ]

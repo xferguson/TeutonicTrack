@@ -35,6 +35,23 @@
       "nb": "Skottland",
       "is": "Skotland"
     },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -56,6 +73,14 @@
       "af": "Hongarye",
       "nb": "Ungarn",
       "is": "Ungverjaland"
+    },
+    "rules": {
+      "nl": [
+        "u-o"
+      ],
+      "af": [
+        "u-o"
+      ]
     },
     "gender": {
       "sv": "c",

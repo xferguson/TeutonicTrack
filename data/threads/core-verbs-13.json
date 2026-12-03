@@ -42,11 +42,6 @@
       "af": "bestel",
       "nb": "bestille",
       "is": "panta"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
     }
   },
   {
@@ -77,6 +72,11 @@
       "af": "studeer",
       "nb": "studere",
       "is": "nema"
+    },
+    "rules": {
+      "de": [
+        "st-sht"
+      ]
     }
   },
   {
@@ -92,6 +92,20 @@
       "af": "beplan",
       "nb": "planlegge",
       "is": "áætla"
+    },
+    "rules": {
+      "sv": [
+        "latin-verbs"
+      ],
+      "da": [
+        "latin-verbs"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -122,11 +136,6 @@
       "af": "pas",
       "nb": "passe",
       "is": "passa"
-    },
-    "rules": {
-      "de": [
-        "t-ss"
-      ]
     }
   }
 ]

@@ -27,6 +27,11 @@
       "af": "helder",
       "nb": "lys",
       "is": "bjartur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     }
   },
   {
@@ -72,6 +77,11 @@
       "af": "oorspronklik",
       "nb": "opprinnelig",
       "is": "upprunalegur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     }
   },
   {
@@ -129,7 +139,8 @@
         "th-t"
       ],
       "is": [
-        "th-thorn"
+        "th-thorn",
+        "is-ur"
       ]
     }
   },

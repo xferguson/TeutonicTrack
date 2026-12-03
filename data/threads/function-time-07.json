@@ -33,7 +33,11 @@
         "k-g"
       ],
       "de": [
-        "k-ch"
+        "k-ch",
+        "ee-umlaut"
+      ],
+      "is": [
+        "w-v"
       ]
     }
   },
@@ -67,8 +71,8 @@
       "is": "á meðan"
     },
     "rules": {
-      "da": [
-        "i-i"
+      "de": [
+        "lost-endings"
       ]
     }
   },

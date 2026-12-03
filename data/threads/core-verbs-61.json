@@ -14,9 +14,25 @@
       "is": "frjósa"
     },
     "rules": {
+      "sv": [
+        "ee-ju",
+        "lost-endings"
+      ],
+      "da": [
+        "ee-ju",
+        "lost-endings"
+      ],
       "af": [
         "f-v",
         "ee-ie"
+      ],
+      "nb": [
+        "ee-ju",
+        "lost-endings"
+      ],
+      "is": [
+        "ee-ju",
+        "lost-endings"
       ]
     }
   },
@@ -33,6 +49,14 @@
       "af": "vee",
       "nb": "feie",
       "is": "sópa"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -51,13 +75,23 @@
     },
     "rules": {
       "sv": [
-        "ea-o-umlaut"
+        "ea-o-umlaut",
+        "lost-endings"
       ],
       "da": [
-        "ea-o-umlaut"
+        "ea-o-umlaut",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "s-sch",
+        "lost-endings"
       ],
       "nb": [
-        "ea-o-umlaut"
+        "ea-o-umlaut",
+        "lost-endings"
       ]
     }
   },
@@ -89,6 +123,29 @@
       "af": "ruïneer",
       "nb": "ruinere",
       "is": "rústa"
+    },
+    "rules": {
+      "sv": [
+        "latin-verbs"
+      ],
+      "da": [
+        "latin-verbs"
+      ],
+      "nl": [
+        "latin-verbs"
+      ],
+      "de": [
+        "latin-verbs"
+      ],
+      "af": [
+        "latin-verbs"
+      ],
+      "nb": [
+        "latin-verbs"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -119,6 +176,17 @@
       "af": "optel",
       "nb": "addere",
       "is": "leggja saman"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     }
   },
   {

@@ -29,8 +29,21 @@
       "is": "gefa"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
       "de": [
-        "v-b"
+        "v-b",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },
@@ -47,11 +60,6 @@
       "af": "sit",
       "nb": "sette",
       "is": "setja"
-    },
-    "rules": {
-      "de": [
-        "t-tz"
-      ]
     }
   },
   {
@@ -97,6 +105,15 @@
       "af": "staan",
       "nb": "stå",
       "is": "standa"
+    },
+    "rules": {
+      "de": [
+        "st-sht",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -112,6 +129,14 @@
       "af": "vra",
       "nb": "spørre",
       "is": "spyrja"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {

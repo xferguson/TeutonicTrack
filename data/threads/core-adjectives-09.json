@@ -116,6 +116,17 @@
       "af": "duidelik",
       "nb": "tydelig",
       "is": "greinilegur"
+    },
+    "rules": {
+      "sv": [
+        "short-i-y"
+      ],
+      "da": [
+        "short-i-y"
+      ],
+      "nb": [
+        "short-i-y"
+      ]
     }
   },
   {

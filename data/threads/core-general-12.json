@@ -82,6 +82,11 @@
       "nb": "halvdel",
       "is": "helmingur"
     },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -127,6 +132,11 @@
       "af": "punt",
       "nb": "spiss",
       "is": "oddur"
+    },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

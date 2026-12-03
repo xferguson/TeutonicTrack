@@ -13,6 +13,11 @@
       "nb": "polakk",
       "is": "Pólverji"
     },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -166,6 +171,11 @@
       "af": "Brasilianer",
       "nb": "brasilianer",
       "is": "Brasilíumaður"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "c",

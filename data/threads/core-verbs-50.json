@@ -72,6 +72,11 @@
       "af": "toesluit",
       "nb": "stenge inne",
       "is": "loka inni"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -87,6 +92,11 @@
       "af": "aanbid",
       "nb": "dyrke",
       "is": "tilbiðja"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {

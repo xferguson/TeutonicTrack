@@ -30,14 +30,27 @@
     },
     "rules": {
       "sv": [
-        "oo-o"
+        "c-k",
+        "oo-o",
+        "lost-endings"
       ],
       "da": [
+        "c-k",
         "oo-o",
-        "k-g"
+        "k-g",
+        "lost-endings"
+      ],
+      "nl": [
+        "c-k",
+        "lost-endings"
       ],
       "de": [
-        "k-ch"
+        "k-ch",
+        "c-k",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
       ]
     }
   },
@@ -89,6 +102,11 @@
       "af": "probeer",
       "nb": "forsøke",
       "is": "reyna"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {

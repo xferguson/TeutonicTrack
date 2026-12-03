@@ -13,6 +13,29 @@
       "nb": "kors",
       "is": "kross"
     },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",
@@ -58,6 +81,12 @@
       "af": "aksie",
       "nb": "handling",
       "is": "handling"
+    },
+    "rules": {
+      "af": [
+        "c-k",
+        "tion-sjon"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -151,6 +180,18 @@
       "nb": "hendelse",
       "is": "atburður"
     },
+    "rules": {
+      "sv": [
+        "e-ae",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -173,6 +214,24 @@
       "af": "inkomste",
       "nb": "inntekt",
       "is": "tekjur"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k",
+        "lost-endings"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",

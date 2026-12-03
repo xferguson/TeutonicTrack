@@ -55,7 +55,8 @@
     },
     "rules": {
       "sv": [
-        "th-d"
+        "th-d",
+        "e-ae"
       ],
       "da": [
         "th-d"
@@ -90,6 +91,11 @@
       "af": "hier",
       "nb": "her",
       "is": "hér"
+    },
+    "rules": {
+      "sv": [
+        "e-ae"
+      ]
     }
   },
   {

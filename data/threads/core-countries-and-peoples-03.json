@@ -13,6 +13,11 @@
       "nb": "amerikaner",
       "is": "Bandaríkjamaður"
     },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -34,6 +39,17 @@
       "af": "Switserland",
       "nb": "Sveits",
       "is": "Sviss"
+    },
+    "rules": {
+      "de": [
+        "s-sch"
+      ],
+      "nb": [
+        "w-v"
+      ],
+      "is": [
+        "w-v"
+      ]
     },
     "gender": {
       "sv": "c",

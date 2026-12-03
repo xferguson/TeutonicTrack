@@ -39,6 +39,9 @@
     "rules": {
       "nl": [
         "ee-ie"
+      ],
+      "is": [
+        "ee-ae"
       ]
     },
     "gender": {
@@ -210,16 +213,8 @@
     "rules": {
       "sv": [
         "th-d",
-        "ch-k"
-      ],
-      "da": [
-        "th-d"
-      ],
-      "de": [
-        "t-z"
-      ],
-      "af": [
-        "th-d"
+        "ch-k",
+        "nasal-loss"
       ]
     },
     "gender": {

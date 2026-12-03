@@ -12,6 +12,11 @@
       "af": "uitvind",
       "nb": "oppfinne",
       "is": "finna upp"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -68,6 +73,20 @@
       "af": "vergruis",
       "nb": "knuse",
       "is": "mylja"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ],
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -83,6 +102,29 @@
       "af": "borsel",
       "nb": "børste",
       "is": "bursta"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "u-o"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "u-o"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -113,6 +155,11 @@
       "af": "skaats",
       "nb": "gå på skøyter",
       "is": "skauta"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {

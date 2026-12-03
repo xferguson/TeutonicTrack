@@ -13,6 +13,23 @@
       "nb": "svale",
       "is": "svala"
     },
+    "rules": {
+      "sv": [
+        "w-v"
+      ],
+      "da": [
+        "w-v"
+      ],
+      "de": [
+        "s-sch"
+      ],
+      "nb": [
+        "w-v"
+      ],
+      "is": [
+        "w-v"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -35,6 +52,34 @@
       "af": "krap",
       "nb": "krabbe",
       "is": "krabbi"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ],
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -66,8 +111,13 @@
       "da": [
         "ay-ag"
       ],
+      "de": [
+        "s-sch",
+        "lost-endings"
+      ],
       "nb": [
-        "ay-ag"
+        "ay-ag",
+        "lost-endings"
       ],
       "is": [
         "ay-ag"
@@ -97,8 +147,24 @@
       "is": "vatnahumar"
     },
     "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
       "de": [
+        "c-k",
         "v-b"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
       ]
     },
     "gender": {
@@ -124,6 +190,29 @@
       "nb": "kråke",
       "is": "kráka"
     },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -146,6 +235,11 @@
       "af": "ruspe",
       "nb": "larve",
       "is": "lirfa"
+    },
+    "rules": {
+      "da": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -192,6 +286,11 @@
       "af": "spreeu",
       "nb": "stær",
       "is": "starri"
+    },
+    "rules": {
+      "de": [
+        "st-sht"
+      ]
     },
     "gender": {
       "sv": "c",

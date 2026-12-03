@@ -42,6 +42,14 @@
       "af": "lui",
       "nb": "ringe",
       "is": "hljóma"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -57,6 +65,32 @@
       "af": "soen",
       "nb": "kysse",
       "is": "kyssa"
+    },
+    "rules": {
+      "sv": [
+        "short-i-y",
+        "lost-endings"
+      ],
+      "da": [
+        "short-i-y",
+        "lost-endings"
+      ],
+      "nl": [
+        "short-i-u",
+        "lost-endings"
+      ],
+      "de": [
+        "short-i-ue",
+        "lost-endings"
+      ],
+      "nb": [
+        "short-i-y",
+        "lost-endings"
+      ],
+      "is": [
+        "short-i-y",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -72,6 +106,29 @@
       "af": "aantrek",
       "nb": "tiltrekke",
       "is": "draga að sér"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "nl": [
+        "c-k",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -87,6 +144,17 @@
       "af": "twyfel",
       "nb": "tvile",
       "is": "efast"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -105,10 +173,13 @@
     },
     "rules": {
       "nl": [
-        "f-v"
+        "f-v",
+        "ee-umlaut",
+        "lost-endings"
       ],
       "af": [
-        "f-v"
+        "f-v",
+        "ee-umlaut"
       ]
     }
   },

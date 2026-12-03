@@ -13,6 +13,11 @@
       "nb": "spenning",
       "is": "spenna"
     },
+    "rules": {
+      "sv": [
+        "e-ae"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -35,6 +40,20 @@
       "af": "produk",
       "nb": "produkt",
       "is": "vara"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -104,6 +123,23 @@
       "af": "skerm",
       "nb": "skjerm",
       "is": "skjár"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",

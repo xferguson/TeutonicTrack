@@ -27,6 +27,22 @@
       "af": "lig",
       "nb": "løfte",
       "is": "lyfta"
+    },
+    "rules": {
+      "sv": [
+        "short-i-y",
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "short-i-y",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -60,7 +76,20 @@
     },
     "rules": {
       "da": [
-        "t-d"
+        "t-d",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },
@@ -107,6 +136,23 @@
       "af": "bedien",
       "nb": "servere",
       "is": "framreiða"
+    },
+    "rules": {
+      "sv": [
+        "latin-verbs"
+      ],
+      "da": [
+        "latin-verbs"
+      ],
+      "nl": [
+        "latin-verbs"
+      ],
+      "de": [
+        "latin-verbs"
+      ],
+      "nb": [
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -122,6 +168,24 @@
       "af": "fietsry",
       "nb": "sykle",
       "is": "hjóla"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ],
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "nb": [
+        "c-k",
+        "c-s",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   }
 ]

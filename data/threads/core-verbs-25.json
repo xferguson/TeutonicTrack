@@ -44,11 +44,33 @@
       "is": "fylla"
     },
     "rules": {
+      "sv": [
+        "short-i-y",
+        "lost-endings"
+      ],
+      "da": [
+        "short-i-y",
+        "lost-endings"
+      ],
       "nl": [
-        "f-v"
+        "f-v",
+        "short-i-u",
+        "lost-endings"
+      ],
+      "de": [
+        "short-i-ue",
+        "lost-endings"
       ],
       "af": [
         "f-v"
+      ],
+      "nb": [
+        "short-i-y",
+        "lost-endings"
+      ],
+      "is": [
+        "short-i-y",
+        "lost-endings"
       ]
     }
   },
@@ -80,6 +102,17 @@
       "af": "herken",
       "nb": "gjenkjenne",
       "is": "kannast við"
+    },
+    "rules": {
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ]
     }
   },
   {
@@ -95,6 +128,11 @@
       "af": "vergelyk",
       "nb": "sammenligne",
       "is": "bera saman"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -110,6 +148,26 @@
       "af": "rol",
       "nb": "rulle",
       "is": "rúlla"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -125,6 +183,20 @@
       "af": "uitvoer",
       "nb": "utføre",
       "is": "framkvæma"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   }
 ]

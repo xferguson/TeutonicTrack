@@ -14,8 +14,21 @@
       "is": "hafa"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
       "de": [
-        "v-b"
+        "v-b",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },
@@ -78,8 +91,12 @@
       "is": "búa til"
     },
     "rules": {
+      "nl": [
+        "lost-endings"
+      ],
       "de": [
-        "k-ch"
+        "k-ch",
+        "lost-endings"
       ]
     }
   },
@@ -141,6 +158,35 @@
       "af": "kom",
       "nb": "komme",
       "is": "koma"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ],
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "nl": [
+        "c-k",
+        "lost-endings"
+      ],
+      "de": [
+        "c-k",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
+      ]
     }
   },
   {

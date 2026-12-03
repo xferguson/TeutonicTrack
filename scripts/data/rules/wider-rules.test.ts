@@ -1,0 +1,111 @@
+// The wider rule catalogue on real forms from the word sheet (data/words/words.json):
+// each rule tags the pairs it explains, and leaves alone the look-alikes that tuning it ruled out.
+import { describe, expect, it } from 'vitest';
+import { tagRules } from './tag-rules.mjs';
+
+describe('each new rule tags real sheet pairs', () => {
+  it.each([
+    // consonants
+    ['cat', 'Katze', 'de', 'c-k'],
+    ['cow', 'ko', 'sv', 'c-k'],
+    ['coal', 'kol', 'is', 'c-k'],
+    ['ice', 'Eis', 'de', 'c-s'],
+    ['price', 'prijs', 'nl', 'c-s'],
+    ['warm', 'varm', 'sv', 'w-v'],
+    ['west', 'vestur', 'is', 'w-v'],
+    ['to swear', 'sverge', 'nb', 'w-v'],
+    ['snow', 'Schnee', 'de', 's-sch'],
+    ['to swim', 'schwimmen', 'de', 's-sch'],
+    ['stone', 'Stein', 'de', 'st-sht'],
+    ['daughter', 'Tochter', 'de', 'gh-ch'],
+    ['to laugh', 'lachen', 'nl', 'gh-ch'],
+    ['daughter', 'dogter', 'af', 'gh-ch'],
+    ['right', 'rätt', 'sv', 'ght-tt'],
+    ['daughter', 'dóttir', 'is', 'ght-tt'],
+    ['saw', 'Säge', 'de', 'aw-g'],
+    ['law', 'lov', 'da', 'aw-g'],
+    ['own', 'eigen', 'nl', 'aw-g'],
+    ['knee', 'hné', 'is', 'kn'],
+    ['knife', 'kniv', 'nb', 'kn'],
+    ['white', 'wit', 'nl', 'wh-w'],
+    ['to laugh', 'hlæja', 'is', 'h-loss'],
+    ['raw', 'hrár', 'is', 'h-loss'],
+    ['mouth', 'Mund', 'de', 'nasal-loss'],
+    ['tooth', 'tand', 'sv', 'nasal-loss'],
+    ['goose', 'gans', 'nl', 'nasal-loss'],
+    ['lamb', 'Lamm', 'de', 'mb-m'],
+    ['to comb', 'kamma', 'sv', 'mb-m'],
+    ['ox', 'okse', 'nb', 'x-ks'],
+    ['rest', 'rus', 'af', 'st-s'],
+    // vowels
+    ['heart', 'hjärta', 'sv', 'breaking'],
+    ['star', 'stjerne', 'nb', 'breaking'],
+    ['earth', 'jörð', 'is', 'breaking'],
+    ['deep', 'djup', 'sv', 'ee-ju'],
+    ['to freeze', 'fryse', 'da', 'ee-ju'],
+    ['to hear', 'heyra', 'is', 'ea-ey'],
+    ['green', 'grün', 'de', 'ee-umlaut'],
+    ['sweet', 'zoet', 'nl', 'ee-umlaut'],
+    ['to meet', 'møte', 'nb', 'ee-umlaut'],
+    ['green', 'grænn', 'is', 'ee-ae'],
+    ['hair', 'Haar', 'de', 'ee-aa'],
+    ['steel', 'stål', 'sv', 'ee-aa'],
+    ['needle', 'nál', 'is', 'ee-aa'],
+    ['long', 'lång', 'sv', 'o-a-ng'],
+    ['to kiss', 'küssen', 'de', 'short-i-ue'],
+    ['bridge', 'brug', 'nl', 'short-i-u'],
+    ['to fill', 'fylla', 'sv', 'short-i-y'],
+    ['thin', 'tynd', 'da', 'short-i-y'],
+    ['sun', 'zon', 'nl', 'u-o'],
+    ['butter', 'botter', 'af', 'u-o'],
+    ['egg', 'ägg', 'sv', 'e-ae'],
+    // endings
+    ['thirsty', 'durstig', 'de', 'y-ig'],
+    ['bloody', 'blodig', 'sv', 'y-ig'],
+    ['friendly', 'freundlich', 'de', 'ly-lich'],
+    ['yearly', 'årlig', 'nb', 'ly-lich'],
+    ['blindness', 'blindhet', 'sv', 'ness-heit'],
+    ['baker', 'bagare', 'sv', 'er-are'],
+    ['baker', 'bakari', 'is', 'er-are'],
+    ['to organize', 'organisieren', 'de', 'latin-verbs'],
+    ['to protest', 'protestera', 'sv', 'latin-verbs'],
+    ['to react', 'reageer', 'af', 'latin-verbs'],
+    ['station', 'stasjon', 'nb', 'tion-sjon'],
+    ['sensation', 'sensatie', 'nl', 'tion-sjon'],
+    ['school', 'Schule', 'de', 'lost-endings'],
+    ['to find', 'finna', 'is', 'lost-endings'],
+    ['wing', 'vinge', 'da', 'lost-endings'],
+    ['wolf', 'úlfur', 'is', 'is-ur'],
+    ['green', 'grænn', 'is', 'is-ur'],
+  ])('%s ↔ %s (%s) shows %s', (en, target, lang, rule) => {
+    expect(tagRules(en, target, lang)).toContain(rule);
+  });
+});
+
+describe('look-alikes the new rules leave alone', () => {
+  it.each([
+    ['to develop', 'entwickeln', 'de', 'nasal-loss'],
+    ['customer', 'Kunde', 'de', 'nasal-loss'],
+    ['instruction', 'Unterricht', 'de', 'short-i-ue'],
+    ['flight', 'Flug', 'de', 'short-i-ue'],
+    ['line', 'linje', 'nb', 'breaking'],
+    ['oil', 'olja', 'sv', 'breaking'],
+    ['a Japanese', 'japaner', 'nb', 'breaking'],
+    ['berry', 'Beere', 'de', 'latin-verbs'],
+    ['to admire', 'bewonderen', 'nl', 'latin-verbs'],
+    ['to freeze', 'gefrieren', 'de', 'latin-verbs'],
+    ['water', 'Wasser', 'de', 'lost-endings'],
+    ['increase', 'Zunahme', 'de', 'ee-aa'],
+    ['seat', 'plaats', 'nl', 'ee-aa'],
+    ['through', 'door', 'nl', 'u-o'],
+    ['prejudice', 'vooroordeel', 'nl', 'u-o'],
+    ['lawyer', 'advokat', 'sv', 'aw-g'],
+    ['science', 'Wissenschaft', 'de', 'c-s'],
+    ['woman', 'kvinna', 'sv', 'w-v'],
+    ['dentist', 'tandarts', 'af', 'st-s'],
+    ['to embrace', 'omarmen', 'nl', 'mb-m'],
+    ['friendly', 'vänlig', 'sv', 'y-ig'],
+  ])('%s ↔ %s (%s) is not tagged %s', (en, target, lang, rule) => {
+    expect(tagRules(en, target, lang)).not.toContain(rule);
+  });
+});

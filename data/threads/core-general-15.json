@@ -36,6 +36,17 @@
       "nb": "presse",
       "is": "fjölmiðlar"
     },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -82,6 +93,11 @@
       "nb": "mot",
       "is": "hugrekki"
     },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",
@@ -111,6 +127,9 @@
       ],
       "de": [
         "t-ss"
+      ],
+      "is": [
+        "is-ur"
       ]
     },
     "gender": {
@@ -158,6 +177,17 @@
       "af": "gewig",
       "nb": "vekt",
       "is": "þyngd"
+    },
+    "rules": {
+      "sv": [
+        "w-v"
+      ],
+      "da": [
+        "w-v"
+      ],
+      "nb": [
+        "w-v"
+      ]
     },
     "gender": {
       "sv": "c",

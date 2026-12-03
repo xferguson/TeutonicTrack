@@ -87,6 +87,11 @@
       "nb": "bilde",
       "is": "mynd"
     },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "n",

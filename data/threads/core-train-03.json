@@ -110,6 +110,7 @@
         "ay-ag"
       ],
       "nb": [
+        "w-v",
         "oo-o"
       ]
     },
@@ -137,8 +138,9 @@
       "is": "burðarmaður"
     },
     "rules": {
-      "de": [
-        "umlaut-e-ae"
+      "sv": [
+        "lost-endings",
+        "er-are"
       ]
     },
     "gender": {
@@ -164,6 +166,11 @@
       "nb": "kupé",
       "is": "lestarklefi"
     },
+    "rules": {
+      "af": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -186,14 +193,6 @@
       "af": "sneltrein",
       "nb": "ekspresstog",
       "is": "hraðlest"
-    },
-    "rules": {
-      "sv": [
-        "ay-ag"
-      ],
-      "de": [
-        "ay-ag"
-      ]
     },
     "gender": {
       "sv": "c",

@@ -55,10 +55,12 @@
     },
     "rules": {
       "nl": [
-        "ch-k"
+        "ch-k",
+        "mb-m"
       ],
       "af": [
-        "ch-k"
+        "ch-k",
+        "mb-m"
       ],
       "is": [
         "ch-k"
@@ -206,14 +208,6 @@
       "af": "spiritus",
       "nb": "rødsprit",
       "is": "spritt"
-    },
-    "rules": {
-      "nl": [
-        "th-d"
-      ],
-      "nb": [
-        "th-d"
-      ]
     },
     "gender": {
       "sv": "c",

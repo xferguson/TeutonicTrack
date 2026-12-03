@@ -12,6 +12,29 @@
       "af": "bars",
       "nb": "sprekke",
       "is": "springa"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "st-s"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -27,6 +50,11 @@
       "af": "oes",
       "nb": "høste",
       "is": "uppskera"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -57,6 +85,26 @@
       "af": "boor",
       "nb": "bore",
       "is": "bora"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -87,6 +135,14 @@
       "af": "wikkel",
       "nb": "vikle",
       "is": "vefja"
+    },
+    "rules": {
+      "sv": [
+        "w-v"
+      ],
+      "da": [
+        "w-v"
+      ]
     }
   },
   {
@@ -102,6 +158,11 @@
       "af": "hinder",
       "nb": "hindre",
       "is": "hindra"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -119,11 +180,37 @@
       "is": "skríða"
     },
     "rules": {
+      "sv": [
+        "c-k",
+        "ee-ju",
+        "lost-endings"
+      ],
       "da": [
-        "p-b"
+        "c-k",
+        "ee-ju",
+        "p-b",
+        "lost-endings"
+      ],
+      "nl": [
+        "c-k",
+        "lost-endings"
       ],
       "de": [
-        "ee-ie"
+        "c-k",
+        "ee-ie",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k",
+        "ee-ju",
+        "lost-endings"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
       ]
     }
   }

@@ -15,25 +15,36 @@
     },
     "rules": {
       "sv": [
-        "th-t"
+        "th-t",
+        "c-k"
       ],
       "da": [
-        "th-t"
+        "th-t",
+        "c-k",
+        "short-i-y"
       ],
       "nl": [
-        "th-d"
+        "th-d",
+        "c-k"
       ],
       "de": [
-        "th-d"
+        "th-d",
+        "c-k"
       ],
       "af": [
-        "th-d"
+        "th-d",
+        "c-k"
       ],
       "nb": [
-        "th-t"
+        "th-t",
+        "c-k",
+        "short-i-y"
       ],
       "is": [
-        "th-thorn"
+        "th-thorn",
+        "c-k",
+        "short-i-y",
+        "is-ur"
       ]
     }
   },
@@ -97,11 +108,21 @@
       "is": "blautur"
     },
     "rules": {
+      "sv": [
+        "w-v"
+      ],
       "da": [
+        "w-v",
         "t-d"
       ],
       "de": [
         "t-ss"
+      ],
+      "nb": [
+        "w-v"
+      ],
+      "is": [
+        "is-ur"
       ]
     }
   },
@@ -133,6 +154,14 @@
       "af": "lelik",
       "nb": "stygg",
       "is": "ljótur"
+    },
+    "rules": {
+      "de": [
+        "ly-lich"
+      ],
+      "af": [
+        "ly-lich"
+      ]
     }
   },
   {

@@ -12,6 +12,19 @@
       "af": "beperk",
       "nb": "begrense",
       "is": "takmarka"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ],
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "de": [
+        "c-k"
+      ]
     }
   },
   {
@@ -42,6 +55,12 @@
       "af": "vloek",
       "nb": "banne",
       "is": "blóta"
+    },
+    "rules": {
+      "sv": [
+        "w-v",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -87,6 +106,11 @@
       "af": "verseker",
       "nb": "forsikre",
       "is": "tryggja"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -117,6 +141,17 @@
       "af": "uitpak",
       "nb": "pakke ut",
       "is": "taka upp úr"
+    },
+    "rules": {
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ]
     }
   }
 ]

@@ -36,6 +36,11 @@
       "nb": "rop",
       "is": "kall"
     },
+    "rules": {
+      "is": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",
@@ -82,6 +87,23 @@
       "nb": "komité",
       "is": "nefnd"
     },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -104,6 +126,14 @@
       "af": "honger",
       "nb": "sult",
       "is": "hungur"
+    },
+    "rules": {
+      "nl": [
+        "u-o"
+      ],
+      "af": [
+        "u-o"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -128,6 +158,14 @@
       "nb": "luksus",
       "is": "munaður"
     },
+    "rules": {
+      "da": [
+        "x-ks"
+      ],
+      "nb": [
+        "x-ks"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -150,6 +188,14 @@
       "af": "bestaan",
       "nb": "eksistens",
       "is": "tilvera"
+    },
+    "rules": {
+      "da": [
+        "x-ks"
+      ],
+      "nb": [
+        "x-ks"
+      ]
     },
     "gender": {
       "sv": "c",

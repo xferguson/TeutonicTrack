@@ -12,6 +12,14 @@
       "af": "opwaarts",
       "nb": "oppover",
       "is": "upp"
+    },
+    "rules": {
+      "nl": [
+        "u-o"
+      ],
+      "af": [
+        "u-o"
+      ]
     }
   },
   {
@@ -86,13 +94,8 @@
     },
     "rules": {
       "sv": [
-        "th-d"
-      ],
-      "da": [
-        "th-d"
-      ],
-      "nb": [
-        "th-d"
+        "th-d",
+        "e-ae"
       ],
       "is": [
         "th-thorn"
@@ -142,6 +145,11 @@
       "af": "nêrens",
       "nb": "ingensteds",
       "is": "hvergi"
+    },
+    "rules": {
+      "sv": [
+        "e-ae"
+      ]
     }
   },
   {
@@ -196,9 +204,6 @@
       ],
       "nb": [
         "th-d"
-      ],
-      "is": [
-        "th-thorn"
       ]
     }
   }

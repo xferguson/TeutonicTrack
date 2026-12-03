@@ -176,6 +176,17 @@
       "nb": "adresse",
       "is": "heimilisfang"
     },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",

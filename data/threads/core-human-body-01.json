@@ -42,6 +42,9 @@
       ],
       "de": [
         "ea-o"
+      ],
+      "nb": [
+        "lost-endings"
       ]
     },
     "gender": {
@@ -67,6 +70,26 @@
       "nb": "hår",
       "is": "hár"
     },
+    "rules": {
+      "sv": [
+        "ee-aa"
+      ],
+      "da": [
+        "ee-aa"
+      ],
+      "nl": [
+        "ee-aa"
+      ],
+      "de": [
+        "ee-aa"
+      ],
+      "nb": [
+        "ee-aa"
+      ],
+      "is": [
+        "ee-aa"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",
@@ -91,8 +114,24 @@
       "is": "hjarta"
     },
     "rules": {
+      "sv": [
+        "breaking",
+        "lost-endings"
+      ],
+      "da": [
+        "breaking",
+        "lost-endings"
+      ],
       "de": [
         "t-z"
+      ],
+      "nb": [
+        "breaking",
+        "lost-endings"
+      ],
+      "is": [
+        "breaking",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -119,8 +158,8 @@
       "is": "bak"
     },
     "rules": {
-      "da": [
-        "k-g"
+      "is": [
+        "c-k"
       ]
     },
     "gender": {

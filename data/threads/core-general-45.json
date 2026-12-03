@@ -36,6 +36,18 @@
       "nb": "kube",
       "is": "teningur"
     },
+    "rules": {
+      "nl": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -179,11 +191,6 @@
       "af": "ydelheid",
       "nb": "forfengelighet",
       "is": "hégómi"
-    },
-    "rules": {
-      "da": [
-        "t-d"
-      ]
     },
     "gender": {
       "sv": "c",

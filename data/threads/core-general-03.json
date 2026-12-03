@@ -100,6 +100,11 @@
       "nb": "stat",
       "is": "ríki"
     },
+    "rules": {
+      "de": [
+        "st-sht"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -122,6 +127,14 @@
       "af": "voorbeeld",
       "nb": "eksempel",
       "is": "dæmi"
+    },
+    "rules": {
+      "da": [
+        "x-ks"
+      ],
+      "nb": [
+        "x-ks"
+      ]
     },
     "gender": {
       "sv": "n",
@@ -146,6 +159,20 @@
       "nb": "lov",
       "is": "lög"
     },
+    "rules": {
+      "sv": [
+        "aw-g"
+      ],
+      "da": [
+        "aw-g"
+      ],
+      "nb": [
+        "aw-g"
+      ],
+      "is": [
+        "aw-g"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -168,6 +195,18 @@
       "af": "einde",
       "nb": "slutt",
       "is": "endir"
+    },
+    "rules": {
+      "sv": [
+        "e-ae",
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -194,21 +233,26 @@
     },
     "rules": {
       "sv": [
-        "i-i"
+        "i-i",
+        "lost-endings"
       ],
       "da": [
-        "i-i"
+        "i-i",
+        "lost-endings"
       ],
       "nl": [
         "s-z",
-        "i-ij"
+        "i-ij",
+        "lost-endings"
       ],
       "de": [
         "d-t",
-        "i-ei"
+        "i-ei",
+        "lost-endings"
       ],
       "nb": [
-        "i-i"
+        "i-i",
+        "lost-endings"
       ],
       "is": [
         "d-eth"

@@ -59,6 +59,11 @@
       "nb": "snø",
       "is": "snjór"
     },
+    "rules": {
+      "de": [
+        "s-sch"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -81,6 +86,14 @@
       "af": "storm",
       "nb": "storm",
       "is": "stormur"
+    },
+    "rules": {
+      "de": [
+        "st-sht"
+      ],
+      "is": [
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -105,6 +118,28 @@
       "nb": "kyst",
       "is": "strandlengja"
     },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k",
+        "st-s"
+      ],
+      "nb": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -127,6 +162,17 @@
       "af": "heuwel",
       "nb": "ås",
       "is": "hæð"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "short-i-ue"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -154,6 +200,9 @@
     "rules": {
       "nl": [
         "s-z"
+      ],
+      "is": [
+        "is-ur"
       ]
     },
     "gender": {

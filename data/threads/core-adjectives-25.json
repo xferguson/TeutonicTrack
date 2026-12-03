@@ -12,6 +12,11 @@
       "af": "nugter",
       "nb": "edru",
       "is": "allsgáður"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     }
   },
   {
@@ -27,6 +32,11 @@
       "af": "wreed",
       "nb": "grusom",
       "is": "grimmur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     }
   },
   {
@@ -72,6 +82,11 @@
       "af": "bleek",
       "nb": "blek",
       "is": "fölur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     }
   },
   {
@@ -91,6 +106,9 @@
     "rules": {
       "de": [
         "t-z"
+      ],
+      "is": [
+        "is-ur"
       ]
     }
   },
@@ -107,6 +125,11 @@
       "af": "kwaad",
       "nb": "sint",
       "is": "reiður"
+    },
+    "rules": {
+      "nl": [
+        "y-ig"
+      ]
     }
   },
   {
@@ -122,6 +145,11 @@
       "af": "vermaaklik",
       "nb": "morsom",
       "is": "skemmtilegur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     }
   }
 ]

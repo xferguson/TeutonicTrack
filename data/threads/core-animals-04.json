@@ -13,6 +13,11 @@
       "nb": "edderkopp",
       "is": "könguló"
     },
+    "rules": {
+      "de": [
+        "st-sht"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -84,7 +89,11 @@
     },
     "rules": {
       "sv": [
-        "th-d"
+        "th-d",
+        "breaking"
+      ],
+      "da": [
+        "breaking"
       ],
       "nl": [
         "f-v"
@@ -96,7 +105,8 @@
         "f-v"
       ],
       "is": [
-        "th-eth"
+        "th-eth",
+        "breaking"
       ]
     },
     "gender": {
@@ -160,6 +170,11 @@
       "nb": "frosk",
       "is": "froskur"
     },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -206,6 +221,20 @@
       "nb": "høne",
       "is": "hæna"
     },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -228,6 +257,23 @@
       "af": "rot",
       "nb": "rotte",
       "is": "rotta"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

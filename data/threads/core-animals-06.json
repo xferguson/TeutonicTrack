@@ -13,6 +13,17 @@
       "nb": "bille",
       "is": "bjalla"
     },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -83,11 +94,20 @@
       "is": "ugga"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
       "nl": [
         "f-v"
       ],
       "af": [
         "f-v"
+      ],
+      "nb": [
+        "lost-endings"
       ]
     },
     "gender": {
@@ -133,7 +153,8 @@
         "oo-o"
       ],
       "is": [
-        "oo-o-acute"
+        "oo-o-acute",
+        "is-ur"
       ]
     },
     "gender": {
@@ -183,8 +204,28 @@
       "is": "kálfur"
     },
     "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
       "de": [
+        "c-k",
         "v-b"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k",
+        "is-ur"
       ]
     },
     "gender": {

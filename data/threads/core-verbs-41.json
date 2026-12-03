@@ -12,6 +12,22 @@
       "af": "verskoon",
       "nb": "unnskylde",
       "is": "afsaka"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -42,6 +58,15 @@
       "af": "waarsku",
       "nb": "advare",
       "is": "vara við"
+    },
+    "rules": {
+      "sv": [
+        "w-v",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -60,10 +85,12 @@
     },
     "rules": {
       "sv": [
-        "sh-sk"
+        "sh-sk",
+        "lost-endings"
       ],
       "nl": [
-        "sh-sch"
+        "sh-sch",
+        "lost-endings"
       ],
       "de": [
         "sh-sch"
@@ -141,11 +168,27 @@
       "is": "sökkva"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "short-i-y",
+        "lost-endings"
+      ],
       "nl": [
-        "s-z"
+        "s-z",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "short-i-y",
+        "lost-endings"
       ],
       "is": [
-        "nk-kk"
+        "nk-kk",
+        "lost-endings"
       ]
     }
   }

@@ -13,6 +13,17 @@
       "nb": "stilk",
       "is": "stilkur"
     },
+    "rules": {
+      "sv": [
+        "breaking"
+      ],
+      "de": [
+        "st-sht"
+      ],
+      "is": [
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -82,8 +93,24 @@
       "is": "minta"
     },
     "rules": {
+      "sv": [
+        "short-i-y",
+        "lost-endings"
+      ],
+      "da": [
+        "short-i-y",
+        "lost-endings"
+      ],
       "de": [
-        "t-z"
+        "t-z",
+        "lost-endings"
+      ],
+      "nb": [
+        "short-i-y",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     },
     "gender": {
@@ -156,8 +183,18 @@
       "is": "radísa"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
       "de": [
-        "sh-sch"
+        "sh-sch",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     },
     "gender": {

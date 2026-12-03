@@ -12,6 +12,27 @@
       "af": "wen",
       "nb": "vinne",
       "is": "vinna"
+    },
+    "rules": {
+      "sv": [
+        "w-v",
+        "lost-endings"
+      ],
+      "da": [
+        "w-v",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "nb": [
+        "w-v",
+        "lost-endings"
+      ],
+      "is": [
+        "w-v",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -57,6 +78,11 @@
       "af": "dra",
       "nb": "ha på seg",
       "is": "klæðast"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -92,6 +118,24 @@
       "af": "noem",
       "nb": "kalle",
       "is": "kalla"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ],
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -109,11 +153,22 @@
       "is": "líða"
     },
     "rules": {
+      "da": [
+        "ee-umlaut",
+        "lost-endings"
+      ],
       "nl": [
-        "f-v"
+        "f-v",
+        "ee-umlaut",
+        "lost-endings"
+      ],
+      "de": [
+        "ee-umlaut",
+        "lost-endings"
       ],
       "af": [
-        "f-v"
+        "f-v",
+        "ee-umlaut"
       ]
     }
   },
@@ -132,14 +187,26 @@
       "is": "sitja"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "da": [
-        "t-d"
+        "t-d",
+        "lost-endings"
       ],
       "nl": [
-        "s-z"
+        "s-z",
+        "lost-endings"
       ],
       "de": [
-        "t-tz"
+        "t-tz",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   }

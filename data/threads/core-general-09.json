@@ -38,13 +38,16 @@
     },
     "rules": {
       "sv": [
-        "th-t"
+        "th-t",
+        "lost-endings"
       ],
       "da": [
-        "th-t"
+        "th-t",
+        "lost-endings"
       ],
       "nb": [
-        "th-t"
+        "th-t",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -116,6 +119,14 @@
       "nb": "hvile",
       "is": "hvíld"
     },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "st-s"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -184,6 +195,17 @@
       "af": "belangstelling",
       "nb": "interesse",
       "is": "áhugi"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "n",

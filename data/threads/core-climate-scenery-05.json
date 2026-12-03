@@ -13,6 +13,17 @@
       "nb": "måne",
       "is": "tungl"
     },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -84,8 +95,14 @@
       "is": "ryk"
     },
     "rules": {
+      "nl": [
+        "u-o"
+      ],
       "de": [
         "d-t"
+      ],
+      "af": [
+        "u-o"
       ]
     },
     "gender": {
@@ -136,7 +153,8 @@
     },
     "rules": {
       "is": [
-        "nk-kk"
+        "nk-kk",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -184,6 +202,20 @@
       "af": "golf",
       "nb": "bølge",
       "is": "alda"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

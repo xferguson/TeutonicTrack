@@ -13,6 +13,11 @@
       "nb": "bilde",
       "is": "mynd"
     },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "n",
@@ -66,6 +71,27 @@
       "af": "nommer",
       "nb": "nummer",
       "is": "númer"
+    },
+    "rules": {
+      "sv": [
+        "mb-m"
+      ],
+      "da": [
+        "mb-m"
+      ],
+      "nl": [
+        "mb-m"
+      ],
+      "de": [
+        "mb-m"
+      ],
+      "af": [
+        "u-o",
+        "mb-m"
+      ],
+      "nb": [
+        "mb-m"
+      ]
     },
     "gender": {
       "sv": "n",
@@ -227,21 +253,27 @@
     },
     "rules": {
       "sv": [
+        "c-s",
         "i-i"
       ],
       "da": [
+        "c-s",
         "i-i"
       ],
       "nl": [
+        "c-s",
         "i-ij"
       ],
       "de": [
+        "c-s",
         "i-ei"
       ],
       "af": [
+        "c-s",
         "i-y"
       ],
       "nb": [
+        "c-s",
         "i-i"
       ]
     },

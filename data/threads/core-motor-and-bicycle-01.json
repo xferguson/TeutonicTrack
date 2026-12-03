@@ -60,8 +60,8 @@
       "is": "hraði"
     },
     "rules": {
-      "is": [
-        "d-eth"
+      "af": [
+        "ee-umlaut"
       ]
     },
     "gender": {
@@ -86,6 +86,17 @@
       "af": "boete",
       "nb": "bot",
       "is": "sekt"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "pl",
@@ -156,6 +167,14 @@
       "nb": "sykkel",
       "is": "reiðhjól"
     },
+    "rules": {
+      "nl": [
+        "c-s"
+      ],
+      "af": [
+        "c-s"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -178,6 +197,11 @@
       "af": "bestuurslisensie",
       "nb": "førerkort",
       "is": "ökuskírteini"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "n",

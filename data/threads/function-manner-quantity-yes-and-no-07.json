@@ -87,6 +87,14 @@
       "af": "ongetwyfeld",
       "nb": "uten tvil",
       "is": "án efa"
+    },
+    "rules": {
+      "nl": [
+        "u-o"
+      ],
+      "af": [
+        "u-o"
+      ]
     }
   },
   {
@@ -102,6 +110,11 @@
       "af": "geensins",
       "nb": "på ingen måte",
       "is": "á engan hátt"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {

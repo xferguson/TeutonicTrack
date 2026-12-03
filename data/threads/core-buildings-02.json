@@ -15,10 +15,13 @@
     },
     "rules": {
       "nl": [
-        "dge-gg"
+        "dge-gg",
+        "short-i-u"
       ],
       "de": [
-        "dge-ck"
+        "dge-ck",
+        "short-i-ue",
+        "lost-endings"
       ],
       "af": [
         "dge-gg"
@@ -115,6 +118,14 @@
       "af": "kasteel",
       "nb": "slott",
       "is": "kastali"
+    },
+    "rules": {
+      "af": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "n",
@@ -230,6 +241,11 @@
       "af": "fabriek",
       "nb": "fabrikk",
       "is": "verksmiðja"
+    },
+    "rules": {
+      "is": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",

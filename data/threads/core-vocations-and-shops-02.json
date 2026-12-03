@@ -37,8 +37,16 @@
       "is": "söngvari"
     },
     "rules": {
+      "sv": [
+        "lost-endings",
+        "er-are"
+      ],
       "nl": [
         "s-z"
+      ],
+      "is": [
+        "lost-endings",
+        "er-are"
       ]
     },
     "gender": {
@@ -190,11 +198,6 @@
       "nb": "bonde",
       "is": "bóndi"
     },
-    "rules": {
-      "de": [
-        "ea-au"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -217,6 +220,20 @@
       "af": "kafee",
       "nb": "kafé",
       "is": "kaffihús"
+    },
+    "rules": {
+      "da": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "n",

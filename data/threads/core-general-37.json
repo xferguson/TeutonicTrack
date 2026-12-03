@@ -37,7 +37,11 @@
       "is": "verkfall"
     },
     "rules": {
+      "da": [
+        "lost-endings"
+      ],
       "de": [
+        "st-sht",
         "i-ei"
       ]
     },
@@ -110,6 +114,14 @@
       "nb": "respekt",
       "is": "virðing"
     },
+    "rules": {
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -155,6 +167,23 @@
       "af": "boog",
       "nb": "bue",
       "is": "bogi"
+    },
+    "rules": {
+      "sv": [
+        "aw-g"
+      ],
+      "nl": [
+        "aw-g"
+      ],
+      "de": [
+        "aw-g"
+      ],
+      "af": [
+        "aw-g"
+      ],
+      "is": [
+        "aw-g"
+      ]
     },
     "gender": {
       "sv": "c",

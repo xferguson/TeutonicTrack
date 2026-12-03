@@ -23,8 +23,8 @@
       "af": [
         "ch-k"
       ],
-      "is": [
-        "ch-k"
+      "nb": [
+        "lost-endings"
       ]
     },
     "gender": {
@@ -49,6 +49,11 @@
       "af": "kruisbande",
       "nb": "bukseseler",
       "is": "axlabönd"
+    },
+    "rules": {
+      "nb": [
+        "c-s"
+      ]
     },
     "gender": {
       "sv": "pl",
@@ -210,7 +215,8 @@
         "sh-sk"
       ],
       "nb": [
-        "sh-sk"
+        "sh-sk",
+        "lost-endings"
       ],
       "is": [
         "sh-sk"

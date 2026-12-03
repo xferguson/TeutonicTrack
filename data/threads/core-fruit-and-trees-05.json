@@ -15,13 +15,15 @@
     },
     "rules": {
       "sv": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ],
       "da": [
         "ch-k"
       ],
       "nl": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ],
       "de": [
         "ch-k"
@@ -30,7 +32,8 @@
         "ch-k"
       ],
       "nb": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ],
       "is": [
         "ch-k"
@@ -129,11 +132,30 @@
       "is": "apríkósa"
     },
     "rules": {
+      "sv": [
+        "c-k"
+      ],
       "da": [
+        "c-k",
         "p-b"
       ],
+      "nl": [
+        "c-k"
+      ],
       "de": [
-        "t-ss"
+        "t-ss",
+        "c-k",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -165,6 +187,9 @@
       ],
       "de": [
         "t-ss"
+      ],
+      "is": [
+        "lost-endings"
       ]
     },
     "gender": {
@@ -197,11 +222,15 @@
       "da": [
         "ch-k"
       ],
+      "de": [
+        "lost-endings"
+      ],
       "nb": [
         "ch-k"
       ],
       "is": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -249,6 +278,11 @@
       "af": "kruisbessie",
       "nb": "stikkelsbær",
       "is": "stikilsber"
+    },
+    "rules": {
+      "sv": [
+        "e-ae"
+      ]
     },
     "gender": {
       "sv": "n",

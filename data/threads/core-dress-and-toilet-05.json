@@ -36,6 +36,28 @@
       "nb": "sokk",
       "is": "sokkur"
     },
+    "rules": {
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k",
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -58,6 +80,21 @@
       "af": "sigaar",
       "nb": "sigar",
       "is": "vindill"
+    },
+    "rules": {
+      "nl": [
+        "c-s"
+      ],
+      "de": [
+        "c-s",
+        "lost-endings"
+      ],
+      "af": [
+        "c-s"
+      ],
+      "nb": [
+        "c-s"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -130,19 +167,31 @@
     },
     "rules": {
       "sv": [
-        "th-d"
+        "th-d",
+        "nasal-loss",
+        "lost-endings"
       ],
       "da": [
-        "th-d"
+        "th-d",
+        "nasal-loss",
+        "lost-endings"
       ],
       "nl": [
-        "th-d"
+        "th-d",
+        "nasal-loss",
+        "lost-endings"
       ],
       "de": [
-        "t-z"
+        "t-z",
+        "lost-endings"
       ],
       "af": [
-        "th-d"
+        "th-d",
+        "nasal-loss"
+      ],
+      "nb": [
+        "nasal-loss",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -167,6 +216,11 @@
       "af": "kous",
       "nb": "strømpe",
       "is": "hosa"
+    },
+    "rules": {
+      "de": [
+        "st-sht"
+      ]
     },
     "gender": {
       "sv": "c",

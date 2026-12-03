@@ -30,22 +30,31 @@
     },
     "rules": {
       "sv": [
-        "ea-o-umlaut"
+        "ea-o-umlaut",
+        "lost-endings"
       ],
       "da": [
-        "ea-o-umlaut"
+        "ea-o-umlaut",
+        "lost-endings"
       ],
       "nl": [
-        "ea-oo"
+        "ea-oo",
+        "lost-endings"
       ],
       "de": [
-        "d-t"
+        "d-t",
+        "lost-endings"
       ],
       "af": [
         "ea-oo"
       ],
       "nb": [
-        "ea-o-umlaut"
+        "ea-o-umlaut",
+        "lost-endings"
+      ],
+      "is": [
+        "ea-ey",
+        "lost-endings"
       ]
     }
   },
@@ -77,6 +86,11 @@
       "af": "verseker",
       "nb": "forsikre",
       "is": "fullvissa"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -107,6 +121,27 @@
       "af": "pomp",
       "nb": "pumpe",
       "is": "dæla"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "u-o",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "u-o"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     }
   },
   {

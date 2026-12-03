@@ -36,6 +36,20 @@
       "nb": "trapp",
       "is": "tröppur"
     },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "is": [
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -82,6 +96,11 @@
       "nb": "pledd",
       "is": "ábreiða"
     },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "n",
@@ -104,6 +123,11 @@
       "af": "tapyt",
       "nb": "teppe",
       "is": "gólfteppi"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -175,8 +199,24 @@
       "is": "skápur"
     },
     "rules": {
+      "sv": [
+        "c-k"
+      ],
       "da": [
+        "c-k",
         "p-b"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
       ]
     },
     "gender": {

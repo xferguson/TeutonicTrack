@@ -59,6 +59,36 @@
       "nb": "kam",
       "is": "kambur"
     },
+    "rules": {
+      "sv": [
+        "c-k",
+        "mb-m"
+      ],
+      "da": [
+        "c-k",
+        "mb-m"
+      ],
+      "nl": [
+        "c-k",
+        "mb-m"
+      ],
+      "de": [
+        "c-k",
+        "mb-m"
+      ],
+      "af": [
+        "c-k",
+        "mb-m"
+      ],
+      "nb": [
+        "c-k",
+        "mb-m"
+      ],
+      "is": [
+        "c-k",
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -128,6 +158,29 @@
       "nb": "børste",
       "is": "bursti"
     },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "u-o"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "u-o"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -150,6 +203,11 @@
       "af": "spons",
       "nb": "svamp",
       "is": "svampur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -199,19 +257,34 @@
     },
     "rules": {
       "sv": [
-        "th-d"
+        "th-d",
+        "nasal-loss",
+        "lost-endings"
       ],
       "da": [
-        "th-d"
+        "th-d",
+        "nasal-loss",
+        "lost-endings"
       ],
       "nl": [
-        "th-d"
+        "th-d",
+        "nasal-loss"
       ],
       "de": [
-        "t-z"
+        "t-z",
+        "lost-endings"
       ],
       "af": [
-        "th-d"
+        "th-d",
+        "nasal-loss"
+      ],
+      "nb": [
+        "nasal-loss",
+        "lost-endings"
+      ],
+      "is": [
+        "nasal-loss",
+        "lost-endings"
       ]
     },
     "gender": {

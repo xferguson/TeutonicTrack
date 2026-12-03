@@ -40,7 +40,11 @@ function listNames(langs: LangCode[]): string {
 export function RoundEnd({ round, speaker, soundOn, onNext, catalogue = ruleCatalogue }: Props) {
   const [open, setOpen] = useState(false);
   const [silent, setSilent] = useState<LangCode[]>([]);
-  const notes = whyNotes(round.thread, catalogue);
+  const notes = whyNotes(
+    round.thread,
+    catalogue,
+    round.corners.map((c) => c.lang),
+  );
 
   // speak the full set once; leaving (Next) stops it before the next word
   useEffect(() => {

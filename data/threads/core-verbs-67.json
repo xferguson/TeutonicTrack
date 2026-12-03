@@ -12,6 +12,31 @@
       "af": "spoeg",
       "nb": "spytte",
       "is": "spýta"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "short-i-y",
+        "lost-endings"
+      ],
+      "nl": [
+        "short-i-u",
+        "lost-endings"
+      ],
+      "de": [
+        "st-sht",
+        "lost-endings"
+      ],
+      "nb": [
+        "short-i-y",
+        "lost-endings"
+      ],
+      "is": [
+        "short-i-y",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -47,6 +72,14 @@
       "af": "oppomp",
       "nb": "pumpe opp",
       "is": "pumpa upp"
+    },
+    "rules": {
+      "nl": [
+        "u-o"
+      ],
+      "af": [
+        "u-o"
+      ]
     }
   },
   {
@@ -62,6 +95,11 @@
       "af": "flou val",
       "nb": "besvime",
       "is": "falla í yfirlið"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -95,7 +133,11 @@
     },
     "rules": {
       "da": [
-        "k-g"
+        "k-g",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
       ]
     }
   },
@@ -112,6 +154,20 @@
       "af": "aftrek",
       "nb": "subtrahere",
       "is": "draga frá"
+    },
+    "rules": {
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -127,6 +183,11 @@
       "af": "onderdruk",
       "nb": "undertrykke",
       "is": "kúga"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   }
 ]

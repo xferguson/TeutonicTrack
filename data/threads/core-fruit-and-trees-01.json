@@ -65,11 +65,21 @@
       "is": "epli"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "da": [
-        "p-b"
+        "p-b",
+        "lost-endings"
       ],
       "de": [
         "p-pf"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     },
     "gender": {
@@ -125,14 +135,6 @@
       "af": "tak",
       "nb": "gren",
       "is": "grein"
-    },
-    "rules": {
-      "nl": [
-        "ch-k"
-      ],
-      "af": [
-        "ch-k"
-      ]
     },
     "gender": {
       "sv": "c",
@@ -254,7 +256,8 @@
       ],
       "de": [
         "k-ch",
-        "o-ei"
+        "o-ei",
+        "lost-endings"
       ],
       "nb": [
         "o-ei"

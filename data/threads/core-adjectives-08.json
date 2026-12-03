@@ -12,6 +12,30 @@
       "af": "groen",
       "nb": "grønn",
       "is": "grænn"
+    },
+    "rules": {
+      "sv": [
+        "ee-umlaut"
+      ],
+      "da": [
+        "ee-umlaut"
+      ],
+      "nl": [
+        "ee-umlaut"
+      ],
+      "de": [
+        "ee-umlaut"
+      ],
+      "af": [
+        "ee-umlaut"
+      ],
+      "nb": [
+        "ee-umlaut"
+      ],
+      "is": [
+        "ee-ae",
+        "is-ur"
+      ]
     }
   },
   {
@@ -117,7 +141,8 @@
         "ch-k"
       ],
       "is": [
-        "ch-k"
+        "ch-k",
+        "is-ur"
       ]
     }
   },

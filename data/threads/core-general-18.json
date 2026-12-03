@@ -73,10 +73,12 @@
         "i-y"
       ],
       "nb": [
-        "i-i"
+        "i-i",
+        "lost-endings"
       ],
       "is": [
-        "i-i-acute"
+        "i-i-acute",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -122,7 +124,8 @@
         "j-loss"
       ],
       "is": [
-        "j-loss"
+        "j-loss",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -171,11 +174,6 @@
       "nb": "fordel",
       "is": "kostur"
     },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -198,11 +196,6 @@
       "af": "kennis",
       "nb": "kunnskap",
       "is": "þekking"
-    },
-    "rules": {
-      "is": [
-        "dge-gg"
-      ]
     },
     "gender": {
       "sv": "c",

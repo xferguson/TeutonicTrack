@@ -36,6 +36,11 @@
       "nb": "pels",
       "is": "feldur"
     },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -58,6 +63,23 @@
       "af": "haas",
       "nb": "hare",
       "is": "héri"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -113,7 +135,8 @@
         "w-loss"
       ],
       "is": [
-        "w-loss"
+        "w-loss",
+        "is-ur"
       ]
     },
     "gender": {
@@ -162,6 +185,17 @@
       "nb": "gås",
       "is": "gæs"
     },
+    "rules": {
+      "nl": [
+        "nasal-loss"
+      ],
+      "de": [
+        "nasal-loss"
+      ],
+      "af": [
+        "nasal-loss"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -207,6 +241,27 @@
       "af": "uil",
       "nb": "ugle",
       "is": "ugla"
+    },
+    "rules": {
+      "sv": [
+        "aw-g",
+        "lost-endings"
+      ],
+      "da": [
+        "aw-g",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "aw-g",
+        "lost-endings"
+      ],
+      "is": [
+        "aw-g",
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

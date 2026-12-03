@@ -15,25 +15,28 @@
     },
     "rules": {
       "sv": [
+        "c-s",
         "i-i"
       ],
       "da": [
+        "c-s",
         "i-i"
       ],
       "nl": [
+        "c-s",
         "i-ij"
       ],
       "de": [
+        "c-s",
         "i-ei"
       ],
       "af": [
+        "c-s",
         "i-y"
       ],
       "nb": [
+        "c-s",
         "i-i"
-      ],
-      "is": [
-        "i-i-acute"
       ]
     },
     "gender": {
@@ -105,6 +108,18 @@
       "nb": "hvitløk",
       "is": "hvítlaukur"
     },
+    "rules": {
+      "nl": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k",
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "n",
@@ -129,15 +144,25 @@
       "is": "hveiti"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "da": [
         "wh-hv",
-        "t-d"
+        "t-d",
+        "lost-endings"
+      ],
+      "de": [
+        "wh-w",
+        "lost-endings"
       ],
       "nb": [
-        "wh-hv"
+        "wh-hv",
+        "lost-endings"
       ],
       "is": [
-        "wh-hv"
+        "wh-hv",
+        "lost-endings"
       ]
     },
     "gender": {

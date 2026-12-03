@@ -15,25 +15,33 @@
     },
     "rules": {
       "sv": [
-        "th-d"
+        "th-d",
+        "breaking"
       ],
       "da": [
-        "th-d"
+        "th-d",
+        "breaking"
       ],
       "nl": [
-        "th-d"
+        "th-d",
+        "ee-aa",
+        "lost-endings"
       ],
       "de": [
-        "th-d"
+        "th-d",
+        "lost-endings"
       ],
       "af": [
-        "th-d"
+        "th-d",
+        "ee-aa"
       ],
       "nb": [
-        "th-d"
+        "th-d",
+        "breaking"
       ],
       "is": [
-        "th-eth"
+        "th-eth",
+        "breaking"
       ]
     },
     "gender": {
@@ -67,10 +75,12 @@
         "ea-o-umlaut"
       ],
       "nl": [
-        "ea-oo"
+        "ea-oo",
+        "lost-endings"
       ],
       "de": [
-        "ea-o"
+        "ea-o",
+        "lost-endings"
       ],
       "af": [
         "ea-oo"
@@ -79,7 +89,8 @@
         "ea-o-umlaut"
       ],
       "is": [
-        "ea-au"
+        "ea-au",
+        "is-ur"
       ]
     },
     "gender": {
@@ -104,6 +115,28 @@
       "af": "weste",
       "nb": "vest",
       "is": "vestur"
+    },
+    "rules": {
+      "sv": [
+        "w-v",
+        "e-ae"
+      ],
+      "da": [
+        "w-v"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "w-v"
+      ],
+      "is": [
+        "w-v",
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -153,24 +186,31 @@
     },
     "rules": {
       "sv": [
+        "c-s",
         "i-i"
       ],
       "da": [
+        "c-s",
         "i-i"
       ],
       "nl": [
+        "c-s",
         "i-ij"
       ],
       "de": [
+        "c-s",
         "i-ei"
       ],
       "af": [
+        "c-s",
         "i-y"
       ],
       "nb": [
+        "c-s",
         "i-i"
       ],
       "is": [
+        "c-s",
         "i-i-acute"
       ]
     },
@@ -219,6 +259,11 @@
       "af": "natuur",
       "nb": "natur",
       "is": "náttúra"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -273,7 +318,14 @@
     },
     "rules": {
       "nl": [
-        "s-z"
+        "s-z",
+        "u-o"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "u-o"
       ]
     },
     "gender": {

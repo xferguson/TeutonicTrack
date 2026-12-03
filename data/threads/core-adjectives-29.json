@@ -27,6 +27,11 @@
       "af": "vriendelik",
       "nb": "snill",
       "is": "góðhjartaður"
+    },
+    "rules": {
+      "de": [
+        "short-i-ue"
+      ]
     }
   },
   {

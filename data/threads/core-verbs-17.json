@@ -44,8 +44,25 @@
       "is": "senda"
     },
     "rules": {
+      "sv": [
+        "e-ae",
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
       "nl": [
-        "s-z"
+        "s-z",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },
@@ -62,11 +79,6 @@
       "af": "gaan lê",
       "nb": "legge seg",
       "is": "leggjast"
-    },
-    "rules": {
-      "de": [
-        "ee-ie"
-      ]
     }
   },
   {
@@ -97,6 +109,23 @@
       "af": "leer",
       "nb": "lære",
       "is": "læra"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -127,6 +156,21 @@
       "af": "lui",
       "nb": "ringe",
       "is": "hringja"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "h-loss",
+        "lost-endings"
+      ]
     }
   }
 ]

@@ -27,13 +27,15 @@
         "th-d"
       ],
       "af": [
-        "th-d"
+        "th-d",
+        "st-s"
       ],
       "nb": [
         "th-t"
       ],
       "is": [
-        "th-thorn"
+        "th-thorn",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -59,6 +61,14 @@
       "nb": "svindel",
       "is": "svik"
     },
+    "rules": {
+      "nb": [
+        "w-v"
+      ],
+      "is": [
+        "w-v"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "n",
@@ -82,6 +92,14 @@
       "nb": "omkrets",
       "is": "ummál"
     },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "n",
@@ -104,6 +122,17 @@
       "af": "noodsaaklikheid",
       "nb": "nødvendighet",
       "is": "nauðsyn"
+    },
+    "rules": {
+      "nl": [
+        "c-s"
+      ],
+      "af": [
+        "c-s"
+      ],
+      "is": [
+        "c-s"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -151,6 +180,11 @@
       "nb": "flekk",
       "is": "blettur"
     },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -196,6 +230,17 @@
       "af": "aantrekkingskrag",
       "nb": "tiltrekningskraft",
       "is": "aðdráttarafl"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",

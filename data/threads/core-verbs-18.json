@@ -27,11 +27,6 @@
       "af": "gaan haal",
       "nb": "hente",
       "is": "sækja"
-    },
-    "rules": {
-      "is": [
-        "ch-k"
-      ]
     }
   },
   {
@@ -77,6 +72,35 @@
       "af": "pak",
       "nb": "pakke",
       "is": "pakka"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ],
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "nl": [
+        "c-k",
+        "lost-endings"
+      ],
+      "de": [
+        "c-k",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -107,6 +131,26 @@
       "af": "hang",
       "nb": "henge",
       "is": "hengja"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -124,8 +168,33 @@
       "is": "dansa"
     },
     "rules": {
+      "sv": [
+        "c-s",
+        "lost-endings"
+      ],
+      "da": [
+        "c-s",
+        "lost-endings"
+      ],
+      "nl": [
+        "c-s",
+        "lost-endings"
+      ],
       "de": [
-        "d-t"
+        "d-t",
+        "c-s",
+        "lost-endings"
+      ],
+      "af": [
+        "c-s"
+      ],
+      "nb": [
+        "c-s",
+        "lost-endings"
+      ],
+      "is": [
+        "c-s",
+        "lost-endings"
       ]
     }
   }

@@ -14,8 +14,27 @@
       "is": "undirstrika"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "u-o",
+        "lost-endings"
+      ],
       "de": [
         "i-ei"
+      ],
+      "af": [
+        "u-o"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },
@@ -32,6 +51,11 @@
       "af": "voorgee",
       "nb": "late som",
       "is": "þykjast"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -88,6 +112,17 @@
       "af": "absorbeer",
       "nb": "absorbere",
       "is": "draga í sig"
+    },
+    "rules": {
+      "de": [
+        "latin-verbs"
+      ],
+      "af": [
+        "latin-verbs"
+      ],
+      "nb": [
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -105,8 +140,27 @@
       "is": "syndga"
     },
     "rules": {
+      "sv": [
+        "short-i-y",
+        "lost-endings"
+      ],
+      "da": [
+        "short-i-y",
+        "lost-endings"
+      ],
       "nl": [
         "s-z"
+      ],
+      "de": [
+        "short-i-ue"
+      ],
+      "nb": [
+        "short-i-y",
+        "lost-endings"
+      ],
+      "is": [
+        "short-i-y",
+        "lost-endings"
       ]
     }
   },
@@ -142,6 +196,12 @@
     "rules": {
       "da": [
         "wh-hv"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "short-i-ue"
       ],
       "nb": [
         "wh-hv"

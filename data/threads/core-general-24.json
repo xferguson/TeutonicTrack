@@ -13,11 +13,6 @@
       "nb": "yrke",
       "is": "starf"
     },
-    "rules": {
-      "de": [
-        "p-f"
-      ]
-    },
     "gender": {
       "sv": "n",
       "da": "c",
@@ -63,6 +58,17 @@
       "af": "geskenk",
       "nb": "gave",
       "is": "gjöf"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -110,6 +116,11 @@
       "nb": "tale",
       "is": "ræða"
     },
+    "rules": {
+      "af": [
+        "ee-umlaut"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -156,6 +167,11 @@
       "nb": "løgn",
       "is": "lygi"
     },
+    "rules": {
+      "is": [
+        "ee-ju"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -178,6 +194,11 @@
       "af": "misdaad",
       "nb": "forbrytelse",
       "is": "glæpur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "n",

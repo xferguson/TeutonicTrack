@@ -34,7 +34,7 @@ describe('tagRules on the shipped catalogue', () => {
     ['house', 'huis', 'nl', ['ou-ui']],
     ['thing', 'ting', 'sv', ['th-t']],
     ['that', 'det', 'sv', ['th-d']],
-    ['year', 'år', 'sv', ['j-loss']],
+    ['year', 'år', 'sv', ['ee-aa', 'j-loss']],
     ['book', 'bog', 'da', ['oo-o', 'k-g']],
     ['brother', 'bróðir', 'is', ['th-eth']],
   ])('%s ↔ %s (%s) shows exactly %j', (en, target, lang, expected) => {
@@ -44,6 +44,13 @@ describe('tagRules on the shipped catalogue', () => {
   it('tags nothing for a pair with no correspondence', () => {
     expect(tagRules('hand', 'Hand', 'de')).toEqual([]);
     expect(tagRules('arm', 'arm', 'sv')).toEqual([]);
+  });
+
+  it('tags nothing for words that are not related, even where letters line up', () => {
+    expect(tagRules('write', 'skriva', 'sv')).toEqual([]);
+    expect(tagRules('chalk', 'Kreide', 'de')).toEqual([]);
+    expect(tagRules('smoke', 'Rauch', 'de')).toEqual([]);
+    expect(tagRules('outside', 'draussen', 'de')).toEqual([]);
   });
 
   it('only applies rules to their own languages', () => {

@@ -12,6 +12,14 @@
       "af": "vryf",
       "nb": "gni",
       "is": "nudda"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -27,11 +35,6 @@
       "af": "teel",
       "nb": "avle",
       "is": "rækta"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
     }
   },
   {
@@ -92,6 +95,11 @@
       "af": "vervolg",
       "nb": "forfølge",
       "is": "ofsækja"
+    },
+    "rules": {
+      "is": [
+        "c-k"
+      ]
     }
   },
   {
@@ -109,8 +117,21 @@
       "is": "rotna"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "da": [
-        "t-d"
+        "t-d",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },
@@ -127,6 +148,24 @@
       "af": "fluit",
       "nb": "plystre",
       "is": "flauta"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "nb": [
+        "short-i-y",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   }
 ]

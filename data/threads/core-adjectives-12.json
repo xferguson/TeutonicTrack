@@ -12,6 +12,21 @@
       "af": "wild",
       "nb": "vill",
       "is": "villtur"
+    },
+    "rules": {
+      "sv": [
+        "w-v"
+      ],
+      "da": [
+        "w-v"
+      ],
+      "nb": [
+        "w-v"
+      ],
+      "is": [
+        "w-v",
+        "is-ur"
+      ]
     }
   },
   {
@@ -27,6 +42,11 @@
       "af": "teenwoordig",
       "nb": "nåværende",
       "is": "viðstaddur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     }
   },
   {
@@ -42,6 +62,11 @@
       "af": "donker",
       "nb": "mørk",
       "is": "dökkur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     }
   },
   {
@@ -78,7 +103,8 @@
         "ou-u"
       ],
       "is": [
-        "ou-u-acute"
+        "ou-u-acute",
+        "is-ur"
       ]
     }
   },
@@ -110,6 +136,11 @@
       "af": "los",
       "nb": "løs",
       "is": "laus"
+    },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ]
     }
   },
   {

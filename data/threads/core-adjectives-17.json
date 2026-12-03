@@ -27,6 +27,14 @@
       "af": "nou",
       "nb": "trang",
       "is": "þröngur"
+    },
+    "rules": {
+      "da": [
+        "ght-tt"
+      ],
+      "is": [
+        "is-ur"
+      ]
     }
   },
   {
@@ -57,6 +65,11 @@
       "af": "toekomstig",
       "nb": "fremtidig",
       "is": "komandi"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -128,6 +141,14 @@
       "af": "blind",
       "nb": "blind",
       "is": "blindur"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "is": [
+        "is-ur"
+      ]
     }
   },
   {

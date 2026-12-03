@@ -13,24 +13,6 @@
       "nb": "rikdom",
       "is": "auður"
     },
-    "rules": {
-      "da": [
-        "th-d"
-      ],
-      "nl": [
-        "th-d"
-      ],
-      "af": [
-        "th-d"
-      ],
-      "nb": [
-        "th-d"
-      ],
-      "is": [
-        "th-eth",
-        "ea-au"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -76,6 +58,14 @@
       "af": "breuk",
       "nb": "brudd",
       "is": "brot"
+    },
+    "rules": {
+      "nl": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "n",

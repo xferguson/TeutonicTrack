@@ -27,6 +27,20 @@
       "af": "honger",
       "nb": "sulten",
       "is": "svangur"
+    },
+    "rules": {
+      "sv": [
+        "y-ig"
+      ],
+      "nl": [
+        "u-o"
+      ],
+      "de": [
+        "y-ig"
+      ],
+      "af": [
+        "u-o"
+      ]
     }
   },
   {
@@ -94,6 +108,9 @@
       ],
       "af": [
         "f-v"
+      ],
+      "is": [
+        "is-ur"
       ]
     }
   },
@@ -125,6 +142,11 @@
       "af": "dringend",
       "nb": "presserende",
       "is": "brýnn"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   }
 ]

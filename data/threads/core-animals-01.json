@@ -59,6 +59,11 @@
       "nb": "hest",
       "is": "hestur"
     },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -83,8 +88,29 @@
       "is": "köttur"
     },
     "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
       "de": [
-        "t-tz"
+        "t-tz",
+        "c-k",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k",
+        "is-ur"
       ]
     },
     "gender": {
@@ -109,6 +135,20 @@
       "af": "beer",
       "nb": "bjørn",
       "is": "björn"
+    },
+    "rules": {
+      "sv": [
+        "breaking"
+      ],
+      "da": [
+        "breaking"
+      ],
+      "nb": [
+        "breaking"
+      ],
+      "is": [
+        "breaking"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -158,14 +198,16 @@
     },
     "rules": {
       "nl": [
-        "sh-sch"
+        "sh-sch",
+        "ee-aa"
       ],
       "de": [
         "p-f",
         "sh-sch"
       ],
       "af": [
-        "sh-sk"
+        "sh-sk",
+        "ee-aa"
       ]
     },
     "gender": {
@@ -194,6 +236,9 @@
     "rules": {
       "de": [
         "ee-ie"
+      ],
+      "is": [
+        "ee-ju"
       ]
     },
     "gender": {
@@ -227,7 +272,8 @@
         "w-loss"
       ],
       "is": [
-        "w-loss"
+        "w-loss",
+        "is-ur"
       ]
     },
     "gender": {

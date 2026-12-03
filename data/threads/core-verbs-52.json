@@ -27,6 +27,23 @@
       "af": "bespreek",
       "nb": "reservere",
       "is": "bóka"
+    },
+    "rules": {
+      "sv": [
+        "latin-verbs"
+      ],
+      "da": [
+        "latin-verbs"
+      ],
+      "nl": [
+        "latin-verbs"
+      ],
+      "de": [
+        "latin-verbs"
+      ],
+      "nb": [
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -42,11 +59,6 @@
       "af": "gooi",
       "nb": "helle",
       "is": "hella"
-    },
-    "rules": {
-      "sv": [
-        "ou-u"
-      ]
     }
   },
   {
@@ -77,6 +89,26 @@
       "af": "hoes",
       "nb": "hoste",
       "is": "hósta"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -95,7 +127,8 @@
     },
     "rules": {
       "nl": [
-        "sh-sch"
+        "sh-sch",
+        "lost-endings"
       ],
       "af": [
         "sh-sk"
@@ -115,6 +148,11 @@
       "af": "sneeu",
       "nb": "snø",
       "is": "snjóa"
+    },
+    "rules": {
+      "de": [
+        "s-sch"
+      ]
     }
   },
   {

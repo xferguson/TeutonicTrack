@@ -37,9 +37,6 @@
       "is": "afbrýðisemi"
     },
     "rules": {
-      "sv": [
-        "ou-u"
-      ],
       "nb": [
         "ou-u"
       ]
@@ -181,6 +178,17 @@
       "af": "sensasie",
       "nb": "sensasjon",
       "is": "uppnám"
+    },
+    "rules": {
+      "nl": [
+        "tion-sjon"
+      ],
+      "af": [
+        "tion-sjon"
+      ],
+      "nb": [
+        "tion-sjon"
+      ]
     },
     "gender": {
       "sv": "n",

@@ -14,11 +14,23 @@
       "is": "fíkja"
     },
     "rules": {
+      "da": [
+        "lost-endings"
+      ],
       "nl": [
         "f-v"
       ],
+      "de": [
+        "lost-endings"
+      ],
       "af": [
         "f-v"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     },
     "gender": {
@@ -46,7 +58,8 @@
     },
     "rules": {
       "da": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ],
       "de": [
         "p-pf"
@@ -55,10 +68,12 @@
         "ch-k"
       ],
       "nb": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ],
       "is": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -139,8 +154,18 @@
       "is": "plóma"
     },
     "rules": {
+      "da": [
+        "lost-endings"
+      ],
       "de": [
-        "p-pf"
+        "p-pf",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     },
     "gender": {
@@ -167,11 +192,22 @@
       "is": "valhneta"
     },
     "rules": {
+      "sv": [
+        "w-v"
+      ],
       "da": [
+        "w-v",
         "t-d"
       ],
       "de": [
         "t-ss"
+      ],
+      "nb": [
+        "w-v"
+      ],
+      "is": [
+        "w-v",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -197,6 +233,15 @@
       "nb": "bjørnebær",
       "is": "brómber"
     },
+    "rules": {
+      "sv": [
+        "e-ae",
+        "breaking"
+      ],
+      "nb": [
+        "breaking"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",
@@ -219,6 +264,14 @@
       "af": "olm",
       "nb": "alm",
       "is": "álmur"
+    },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ],
+      "is": [
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "c",

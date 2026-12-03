@@ -12,11 +12,6 @@
       "af": "verbaas",
       "nb": "forbause",
       "is": "undra"
-    },
-    "rules": {
-      "de": [
-        "sh-sch"
-      ]
     }
   },
   {
@@ -54,8 +49,22 @@
       "is": "andvarpa"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
       "nl": [
-        "s-z"
+        "s-z",
+        "gh-ch",
+        "lost-endings"
+      ],
+      "af": [
+        "gh-ch"
+      ],
+      "nb": [
+        "lost-endings"
       ]
     }
   },
@@ -74,6 +83,9 @@
       "is": "blása upp"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "de": [
         "t-ss"
       ]
@@ -107,11 +119,6 @@
       "af": "weglaat",
       "nb": "utelate",
       "is": "fella niður"
-    },
-    "rules": {
-      "de": [
-        "t-ss"
-      ]
     }
   },
   {
@@ -133,13 +140,16 @@
         "th-t"
       ],
       "nl": [
-        "th-d"
+        "th-d",
+        "u-o",
+        "lost-endings"
       ],
       "de": [
         "th-d"
       ],
       "af": [
-        "th-d"
+        "th-d",
+        "u-o"
       ],
       "nb": [
         "th-t"
