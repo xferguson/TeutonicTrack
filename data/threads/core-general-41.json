@@ -82,6 +82,15 @@
       "nb": "ferie",
       "is": "frí"
     },
+    "rules": {
+      "nl": [
+        "tion-sjon"
+      ],
+      "af": [
+        "c-k",
+        "tion-sjon"
+      ]
+    },
     "gender": {
       "sv": "pl",
       "da": "c",
@@ -104,11 +113,6 @@
       "af": "dankbaarheid",
       "nb": "takknemlighet",
       "is": "þakklæti"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
     },
     "gender": {
       "sv": "c",

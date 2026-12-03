@@ -85,6 +85,11 @@
       "nb": "sår",
       "is": "sár"
     },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",
@@ -109,8 +114,14 @@
       "is": "skegg"
     },
     "rules": {
+      "nl": [
+        "ee-aa"
+      ],
       "de": [
         "d-t"
+      ],
+      "af": [
+        "ee-aa"
       ]
     },
     "gender": {
@@ -137,14 +148,15 @@
       "is": "höfuðverkur"
     },
     "rules": {
+      "sv": [
+        "e-ae"
+      ],
       "nl": [
         "ea-oo"
       ],
       "de": [
-        "ea-o"
-      ],
-      "af": [
-        "ea-oo"
+        "ea-o",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -215,6 +227,12 @@
       "af": "kuit",
       "nb": "legg",
       "is": "kálfi"
+    },
+    "rules": {
+      "is": [
+        "c-k",
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

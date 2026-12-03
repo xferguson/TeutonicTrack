@@ -12,14 +12,6 @@
       "af": "raai",
       "nb": "råde",
       "is": "ráðleggja"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ],
-      "is": [
-        "d-eth"
-      ]
     }
   },
   {
@@ -38,13 +30,25 @@
     },
     "rules": {
       "sv": [
-        "i-i"
+        "i-i",
+        "latin-verbs"
       ],
       "da": [
-        "i-i"
+        "i-i",
+        "latin-verbs"
+      ],
+      "nl": [
+        "latin-verbs"
+      ],
+      "de": [
+        "latin-verbs"
+      ],
+      "af": [
+        "latin-verbs"
       ],
       "nb": [
-        "i-i"
+        "i-i",
+        "latin-verbs"
       ]
     }
   },
@@ -61,6 +65,11 @@
       "af": "doodskiet",
       "nb": "skyte ned",
       "is": "skjóta til bana"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -76,11 +85,6 @@
       "af": "verhuur",
       "nb": "leie ut",
       "is": "leigja út"
-    },
-    "rules": {
-      "da": [
-        "t-d"
-      ]
     }
   },
   {

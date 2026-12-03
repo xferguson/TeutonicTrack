@@ -13,14 +13,6 @@
       "nb": "bukse",
       "is": "buxur"
     },
-    "rules": {
-      "da": [
-        "ou-u"
-      ],
-      "nb": [
-        "ou-u"
-      ]
-    },
     "gender": {
       "sv": "pl",
       "da": "pl",
@@ -69,16 +61,21 @@
     },
     "rules": {
       "sv": [
-        "sh-sk"
+        "sh-sk",
+        "lost-endings"
       ],
       "da": [
-        "sh-sk"
+        "sh-sk",
+        "lost-endings"
       ],
       "nb": [
-        "sh-sk"
+        "sh-sk",
+        "lost-endings"
       ],
       "is": [
-        "sh-sk"
+        "sh-sk",
+        "short-i-y",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -104,6 +101,24 @@
       "nb": "stokk",
       "is": "stafur"
     },
+    "rules": {
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k",
+        "st-sht"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -126,6 +141,11 @@
       "af": "pet",
       "nb": "lue",
       "is": "húfa"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -179,6 +199,9 @@
       ],
       "da": [
         "w-loss"
+      ],
+      "de": [
+        "lost-endings"
       ],
       "nb": [
         "w-loss"
@@ -234,8 +257,24 @@
       "is": "silki"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
       "nl": [
-        "s-z"
+        "s-z",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     },
     "gender": {

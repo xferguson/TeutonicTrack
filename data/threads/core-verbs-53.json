@@ -30,10 +30,24 @@
     },
     "rules": {
       "da": [
-        "t-d"
+        "c-k",
+        "t-d",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
       ],
       "de": [
-        "t-tz"
+        "t-tz",
+        "c-k",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
       ]
     }
   },
@@ -65,6 +79,14 @@
       "af": "uitgee",
       "nb": "utgi",
       "is": "gefa út"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -80,11 +102,6 @@
       "af": "verveel",
       "nb": "kjede",
       "is": "þreyta"
-    },
-    "rules": {
-      "da": [
-        "o-e"
-      ]
     }
   },
   {
@@ -118,7 +135,8 @@
     },
     "rules": {
       "nb": [
-        "ea-o-umlaut"
+        "ea-o-umlaut",
+        "lost-endings"
       ]
     }
   },
@@ -138,17 +156,29 @@
     },
     "rules": {
       "sv": [
-        "o-e"
+        "o-e",
+        "lost-endings"
       ],
       "da": [
-        "k-g"
+        "k-g",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
       ],
       "de": [
         "k-ch",
+        "st-sht",
         "o-ei"
       ],
       "af": [
         "o-ee"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   }

@@ -73,13 +73,19 @@
     },
     "rules": {
       "nl": [
-        "ch-k"
+        "ch-k",
+        "ee-aa"
       ],
       "de": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ],
       "af": [
-        "ch-k"
+        "ch-k",
+        "ee-aa"
+      ],
+      "is": [
+        "is-ur"
       ]
     },
     "gender": {
@@ -107,19 +113,25 @@
     },
     "rules": {
       "sv": [
-        "ch-k"
+        "ch-k",
+        "c-k",
+        "short-i-y"
       ],
       "da": [
-        "ch-k"
+        "ch-k",
+        "short-i-y"
       ],
       "nl": [
         "ch-k"
       ],
       "nb": [
-        "ch-k"
+        "ch-k",
+        "short-i-y"
       ],
       "is": [
-        "ch-k"
+        "ch-k",
+        "c-k",
+        "is-ur"
       ]
     },
     "gender": {
@@ -146,11 +158,33 @@
       "is": "kaka"
     },
     "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ],
       "da": [
-        "k-g"
+        "c-k",
+        "k-g",
+        "lost-endings"
+      ],
+      "nl": [
+        "c-k"
       ],
       "de": [
-        "k-ch"
+        "k-ch",
+        "c-k",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -176,6 +210,14 @@
       "nb": "smør",
       "is": "smjör"
     },
+    "rules": {
+      "nl": [
+        "u-o"
+      ],
+      "af": [
+        "u-o"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",
@@ -198,11 +240,6 @@
       "af": "groente",
       "nb": "grønnsaker",
       "is": "grænmeti"
-    },
-    "rules": {
-      "de": [
-        "t-ss"
-      ]
     },
     "gender": {
       "sv": "pl",
@@ -228,14 +265,23 @@
       "is": "súpa"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "da": [
-        "ou-u"
+        "ou-u",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
       ],
       "nb": [
-        "ou-u"
+        "ou-u",
+        "lost-endings"
       ],
       "is": [
-        "ou-u-acute"
+        "ou-u-acute",
+        "lost-endings"
       ]
     },
     "gender": {

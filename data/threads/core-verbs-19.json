@@ -60,19 +60,30 @@
     },
     "rules": {
       "sv": [
-        "ea-o-umlaut"
+        "ea-o-umlaut",
+        "lost-endings"
       ],
       "da": [
-        "ea-o-umlaut"
+        "ea-o-umlaut",
+        "lost-endings"
       ],
       "nl": [
-        "ea-oo"
+        "ea-oo",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
       ],
       "af": [
         "ea-oo"
       ],
       "nb": [
-        "ea-o-umlaut"
+        "ea-o-umlaut",
+        "lost-endings"
+      ],
+      "is": [
+        "ea-ey",
+        "lost-endings"
       ]
     }
   },
@@ -89,6 +100,14 @@
       "af": "voorstel",
       "nb": "presentere",
       "is": "kynna"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -121,8 +140,27 @@
       "is": "syngja"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "short-i-y",
+        "lost-endings"
+      ],
       "nl": [
-        "s-z"
+        "s-z",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "short-i-y",
+        "lost-endings"
+      ],
+      "is": [
+        "short-i-y",
+        "lost-endings"
       ]
     }
   },
@@ -142,28 +180,34 @@
     },
     "rules": {
       "sv": [
-        "sh-sk"
+        "sh-sk",
+        "lost-endings"
       ],
       "da": [
         "sh-sk",
-        "t-d"
+        "t-d",
+        "lost-endings"
       ],
       "nl": [
-        "sh-sch"
+        "sh-sch",
+        "lost-endings"
       ],
       "de": [
         "t-ss",
-        "sh-sch"
+        "sh-sch",
+        "lost-endings"
       ],
       "af": [
         "sh-sk"
       ],
       "nb": [
-        "sh-sk"
+        "sh-sk",
+        "lost-endings"
       ],
       "is": [
         "sh-sk",
-        "oo-o-acute"
+        "oo-o-acute",
+        "lost-endings"
       ]
     }
   }

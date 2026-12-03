@@ -13,6 +13,11 @@
       "nb": "oppgave",
       "is": "verkefni"
     },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -186,16 +191,23 @@
     },
     "rules": {
       "sv": [
-        "th-d"
+        "th-d",
+        "e-ae"
       ],
       "da": [
-        "th-d"
+        "th-d",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
       ],
       "de": [
-        "umlaut-e-ae"
+        "umlaut-e-ae",
+        "lost-endings"
       ],
       "nb": [
-        "th-d"
+        "th-d",
+        "lost-endings"
       ]
     },
     "gender": {

@@ -29,25 +29,11 @@
       "is": "úti"
     },
     "rules": {
-      "sv": [
-        "ou-u"
-      ],
-      "da": [
-        "ou-u",
-        "t-d"
-      ],
       "nl": [
         "ou-ui"
       ],
-      "de": [
-        "t-ss",
-        "ou-au"
-      ],
       "af": [
         "ou-ui"
-      ],
-      "nb": [
-        "ou-u"
       ],
       "is": [
         "ou-u-acute"
@@ -97,6 +83,11 @@
       "af": "van hier",
       "nb": "herfra",
       "is": "héðan"
+    },
+    "rules": {
+      "sv": [
+        "e-ae"
+      ]
     }
   },
   {
@@ -142,6 +133,14 @@
       "af": "naby",
       "nb": "nær",
       "is": "nálægt"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "de": [
+        "ee-aa"
+      ]
     }
   },
   {

@@ -27,6 +27,11 @@
       "af": "waag",
       "nb": "risikere",
       "is": "hætta á"
+    },
+    "rules": {
+      "sv": [
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -42,6 +47,21 @@
       "af": "invoer",
       "nb": "importere",
       "is": "flytja inn"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings",
+        "latin-verbs"
+      ],
+      "nb": [
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -57,6 +77,20 @@
       "af": "ontvlug",
       "nb": "unnslippe",
       "is": "komast undan"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -72,6 +106,26 @@
       "af": "marsjeer",
       "nb": "marsjere",
       "is": "ganga fylktu liði"
+    },
+    "rules": {
+      "sv": [
+        "latin-verbs"
+      ],
+      "da": [
+        "latin-verbs"
+      ],
+      "nl": [
+        "latin-verbs"
+      ],
+      "de": [
+        "latin-verbs"
+      ],
+      "af": [
+        "latin-verbs"
+      ],
+      "nb": [
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -117,6 +171,19 @@
       "af": "klop",
       "nb": "banke",
       "is": "banka"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "kn",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ]
     }
   }
 ]

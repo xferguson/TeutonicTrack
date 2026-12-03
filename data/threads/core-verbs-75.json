@@ -65,6 +65,24 @@
       "af": "snork",
       "nb": "snorke",
       "is": "hrjóta"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "s-sch",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -80,6 +98,11 @@
       "af": "snik",
       "nb": "hulke",
       "is": "gráta ákaft"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -95,6 +118,14 @@
       "af": "ontsmet",
       "nb": "desinfisere",
       "is": "sótthreinsa"
+    },
+    "rules": {
+      "da": [
+        "latin-verbs"
+      ],
+      "nl": [
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -125,6 +156,11 @@
       "af": "belaster",
       "nb": "baktale",
       "is": "rægja"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
     }
   }
 ]

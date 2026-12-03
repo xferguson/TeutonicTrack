@@ -12,11 +12,6 @@
       "af": "maklik",
       "nb": "lett",
       "is": "auðveldur"
-    },
-    "rules": {
-      "is": [
-        "ea-au"
-      ]
     }
   },
   {
@@ -79,11 +74,12 @@
       "is": "fastur"
     },
     "rules": {
-      "nl": [
-        "f-v"
-      ],
       "af": [
-        "f-v"
+        "f-v",
+        "st-s"
+      ],
+      "is": [
+        "is-ur"
       ]
     }
   },
@@ -121,7 +117,8 @@
         "d-t"
       ],
       "is": [
-        "d-eth"
+        "d-eth",
+        "is-ur"
       ]
     }
   },

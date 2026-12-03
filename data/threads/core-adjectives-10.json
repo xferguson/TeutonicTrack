@@ -14,7 +14,11 @@
       "is": "djúpur"
     },
     "rules": {
+      "sv": [
+        "ee-ju"
+      ],
       "da": [
+        "ee-ju",
         "p-b"
       ],
       "nl": [
@@ -27,6 +31,13 @@
       ],
       "af": [
         "ee-ie"
+      ],
+      "nb": [
+        "ee-ju"
+      ],
+      "is": [
+        "ee-ju",
+        "is-ur"
       ]
     }
   },
@@ -60,14 +71,30 @@
       "is": "kaldur"
     },
     "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
       "nl": [
+        "c-k",
         "al-ou"
       ],
       "de": [
-        "d-t"
+        "d-t",
+        "c-k"
       ],
       "af": [
+        "c-k",
         "al-ou"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k",
+        "is-ur"
       ]
     }
   },
@@ -116,11 +143,25 @@
       "is": "sætur"
     },
     "rules": {
+      "sv": [
+        "ee-umlaut"
+      ],
       "da": [
+        "ee-umlaut",
         "t-d"
       ],
+      "nl": [
+        "ee-umlaut"
+      ],
       "de": [
-        "t-ss"
+        "t-ss",
+        "ee-umlaut"
+      ],
+      "af": [
+        "ee-umlaut"
+      ],
+      "nb": [
+        "ee-umlaut"
       ]
     }
   },
@@ -137,6 +178,17 @@
       "af": "warm",
       "nb": "varm",
       "is": "hlýr"
+    },
+    "rules": {
+      "sv": [
+        "w-v"
+      ],
+      "da": [
+        "w-v"
+      ],
+      "nb": [
+        "w-v"
+      ]
     }
   },
   {
@@ -152,6 +204,11 @@
       "af": "gevaarlik",
       "nb": "farlig",
       "is": "hættulegur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     }
   }
 ]

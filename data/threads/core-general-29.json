@@ -151,6 +151,14 @@
       "nb": "advarsel",
       "is": "viðvörun"
     },
+    "rules": {
+      "sv": [
+        "w-v"
+      ],
+      "is": [
+        "w-v"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",

@@ -13,6 +13,11 @@
       "nb": "slette",
       "is": "slétta"
     },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -105,6 +110,14 @@
       "nb": "lyn",
       "is": "elding"
     },
+    "rules": {
+      "da": [
+        "ee-ju"
+      ],
+      "nb": [
+        "ee-ju"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "n",
@@ -161,19 +174,23 @@
         "th-d"
       ],
       "da": [
-        "th-d"
+        "th-d",
+        "lost-endings"
       ],
       "nl": [
-        "th-d"
+        "th-d",
+        "lost-endings"
       ],
       "de": [
-        "th-d"
+        "th-d",
+        "lost-endings"
       ],
       "af": [
         "th-d"
       ],
       "is": [
-        "th-eth"
+        "th-eth",
+        "lost-endings"
       ]
     },
     "gender": {

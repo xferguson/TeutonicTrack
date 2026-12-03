@@ -27,26 +27,6 @@
       "af": "beskryf",
       "nb": "beskrive",
       "is": "lýsa"
-    },
-    "rules": {
-      "sv": [
-        "i-i"
-      ],
-      "da": [
-        "i-i"
-      ],
-      "nl": [
-        "i-ij"
-      ],
-      "de": [
-        "i-ei"
-      ],
-      "af": [
-        "i-y"
-      ],
-      "nb": [
-        "i-i"
-      ]
     }
   },
   {
@@ -62,6 +42,23 @@
       "af": "interesseer",
       "nb": "interessere",
       "is": "vekja áhuga"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "latin-verbs"
+      ],
+      "de": [
+        "latin-verbs"
+      ],
+      "af": [
+        "latin-verbs"
+      ],
+      "nb": [
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -77,6 +74,23 @@
       "af": "breek",
       "nb": "brekke",
       "is": "brjóta"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -92,6 +106,11 @@
       "af": "ondersoek",
       "nb": "undersøke",
       "is": "rannsaka"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -107,6 +126,27 @@
       "af": "beheer",
       "nb": "kontrollere",
       "is": "stjórna"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "latin-verbs"
+      ],
+      "da": [
+        "c-k",
+        "latin-verbs"
+      ],
+      "nl": [
+        "latin-verbs"
+      ],
+      "de": [
+        "c-k",
+        "latin-verbs"
+      ],
+      "nb": [
+        "c-k",
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -125,22 +165,27 @@
     },
     "rules": {
       "sv": [
-        "ay-ag"
+        "ay-ag",
+        "lost-endings"
       ],
       "da": [
-        "ay-ag"
+        "ay-ag",
+        "lost-endings"
       ],
       "nl": [
         "ay-ag"
       ],
       "de": [
-        "ay-ag"
+        "ay-ag",
+        "lost-endings"
       ],
       "nb": [
-        "ay-ag"
+        "ay-ag",
+        "lost-endings"
       ],
       "is": [
-        "ay-ag"
+        "ay-ag",
+        "lost-endings"
       ]
     }
   },
@@ -159,11 +204,12 @@
       "is": "hreinsa"
     },
     "rules": {
-      "nl": [
+      "af": [
+        "c-k",
         "ea-oo"
       ],
-      "af": [
-        "ea-oo"
+      "is": [
+        "lost-endings"
       ]
     }
   }

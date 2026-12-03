@@ -15,10 +15,12 @@
     },
     "rules": {
       "nl": [
-        "ch-k"
+        "ch-k",
+        "c-s"
       ],
       "af": [
-        "ch-k"
+        "ch-k",
+        "c-s"
       ]
     },
     "gender": {
@@ -43,6 +45,11 @@
       "af": "lid",
       "nb": "medlem",
       "is": "meðlimur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -136,6 +143,14 @@
       "nb": "suksess",
       "is": "árangur"
     },
+    "rules": {
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -158,6 +173,16 @@
       "af": "gevoel",
       "nb": "følelse",
       "is": "tilfinning"
+    },
+    "rules": {
+      "da": [
+        "ee-umlaut",
+        "lost-endings"
+      ],
+      "nb": [
+        "ee-umlaut",
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

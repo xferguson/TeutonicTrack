@@ -13,6 +13,20 @@
       "nb": "pære",
       "is": "pera"
     },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "pl",
       "da": "c",
@@ -136,6 +150,11 @@
       "nb": "bark",
       "is": "börkur"
     },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -193,7 +212,8 @@
         "ch-k"
       ],
       "de": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ],
       "af": [
         "ch-k"
@@ -202,7 +222,8 @@
         "ch-k"
       ],
       "is": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -227,6 +248,17 @@
       "af": "aarbei",
       "nb": "jordbær",
       "is": "jarðarber"
+    },
+    "rules": {
+      "da": [
+        "breaking"
+      ],
+      "nb": [
+        "breaking"
+      ],
+      "is": [
+        "breaking"
+      ]
     },
     "gender": {
       "sv": "c",

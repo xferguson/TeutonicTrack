@@ -42,6 +42,25 @@
       "af": "spesiaal",
       "nb": "spesielt",
       "is": "sérstaklega"
+    },
+    "rules": {
+      "sv": [
+        "c-s",
+        "e-ae"
+      ],
+      "da": [
+        "c-s"
+      ],
+      "af": [
+        "c-s"
+      ],
+      "nb": [
+        "c-s"
+      ],
+      "is": [
+        "c-s",
+        "ly-lich"
+      ]
     }
   },
   {
@@ -117,11 +136,6 @@
       "af": "liewer",
       "nb": "helst",
       "is": "helst"
-    },
-    "rules": {
-      "de": [
-        "v-b"
-      ]
     }
   }
 ]

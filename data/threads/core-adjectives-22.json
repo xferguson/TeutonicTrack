@@ -75,26 +75,31 @@
     },
     "rules": {
       "sv": [
-        "ay-ag"
+        "ay-ag",
+        "ly-lich"
       ],
       "da": [
-        "ay-ag"
+        "ay-ag",
+        "ly-lich"
       ],
       "nl": [
         "ay-ag"
       ],
       "de": [
         "d-t",
-        "ay-ag"
+        "ay-ag",
+        "ly-lich"
       ],
       "af": [
         "ay-ag"
       ],
       "nb": [
-        "ay-ag"
+        "ay-ag",
+        "ly-lich"
       ],
       "is": [
-        "ay-ag"
+        "ay-ag",
+        "ly-lich"
       ]
     }
   },
@@ -111,6 +116,11 @@
       "af": "nodig",
       "nb": "nødvendig",
       "is": "nauðsynlegur"
+    },
+    "rules": {
+      "is": [
+        "c-s"
+      ]
     }
   },
   {
@@ -126,6 +136,14 @@
       "af": "vuil",
       "nb": "skitten",
       "is": "óhreinn"
+    },
+    "rules": {
+      "sv": [
+        "y-ig"
+      ],
+      "de": [
+        "y-ig"
+      ]
     }
   },
   {
@@ -141,6 +159,11 @@
       "af": "vernaamste",
       "nb": "viktigst",
       "is": "helstur"
+    },
+    "rules": {
+      "nl": [
+        "c-s"
+      ]
     }
   }
 ]

@@ -36,6 +36,11 @@
       "nb": "gnist",
       "is": "neisti"
     },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -173,6 +178,18 @@
       "af": "domkrag",
       "nb": "jekk",
       "is": "tjakkur"
+    },
+    "rules": {
+      "nl": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k",
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "c",

@@ -59,6 +59,33 @@
       "nb": "karpe",
       "is": "karpi"
     },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -84,7 +111,11 @@
     },
     "rules": {
       "de": [
-        "k-ch"
+        "k-ch",
+        "st-sht"
+      ],
+      "is": [
+        "is-ur"
       ]
     },
     "gender": {
@@ -157,17 +188,29 @@
       "is": "gaukur"
     },
     "rules": {
+      "sv": [
+        "c-k"
+      ],
       "da": [
         "k-g"
       ],
       "nl": [
+        "c-k",
         "oo-oe"
       ],
       "de": [
+        "c-k",
         "oo-u"
       ],
       "af": [
+        "c-k",
         "oo-oe"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
       ]
     },
     "gender": {
@@ -192,6 +235,17 @@
       "af": "wesel",
       "nb": "væsel",
       "is": "hreysiköttur"
+    },
+    "rules": {
+      "sv": [
+        "w-v"
+      ],
+      "da": [
+        "w-v"
+      ],
+      "nb": [
+        "w-v"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -220,11 +274,21 @@
       "da": [
         "wh-hv"
       ],
+      "nl": [
+        "wh-w"
+      ],
+      "de": [
+        "wh-w"
+      ],
+      "af": [
+        "wh-w"
+      ],
       "nb": [
         "wh-hv"
       ],
       "is": [
-        "wh-hv"
+        "wh-hv",
+        "is-ur"
       ]
     },
     "gender": {

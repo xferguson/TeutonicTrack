@@ -14,8 +14,8 @@
       "is": "stuttur"
     },
     "rules": {
-      "de": [
-        "t-z"
+      "is": [
+        "is-ur"
       ]
     }
   },
@@ -47,11 +47,6 @@
       "af": "werklik",
       "nb": "virkelig",
       "is": "raunverulegur"
-    },
-    "rules": {
-      "is": [
-        "ea-au"
-      ]
     }
   },
   {
@@ -67,11 +62,6 @@
       "af": "sleg",
       "nb": "dårlig",
       "is": "slæmur"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
     }
   },
   {
@@ -97,9 +87,16 @@
         "wh-hv",
         "t-d"
       ],
+      "nl": [
+        "wh-w"
+      ],
       "de": [
         "t-ss",
-        "i-ei"
+        "i-ei",
+        "wh-w"
+      ],
+      "af": [
+        "wh-w"
       ],
       "nb": [
         "i-i",
@@ -107,7 +104,8 @@
       ],
       "is": [
         "i-i-acute",
-        "wh-hv"
+        "wh-hv",
+        "is-ur"
       ]
     }
   },
@@ -147,7 +145,8 @@
       ],
       "is": [
         "d-eth",
-        "ea-au"
+        "ea-au",
+        "is-ur"
       ]
     }
   },
@@ -164,6 +163,30 @@
       "af": "lig",
       "nb": "lett",
       "is": "léttur"
+    },
+    "rules": {
+      "sv": [
+        "ght-tt"
+      ],
+      "da": [
+        "ght-tt"
+      ],
+      "nl": [
+        "gh-ch"
+      ],
+      "de": [
+        "gh-ch"
+      ],
+      "af": [
+        "gh-ch"
+      ],
+      "nb": [
+        "ght-tt"
+      ],
+      "is": [
+        "ght-tt",
+        "is-ur"
+      ]
     }
   },
   {

@@ -14,8 +14,22 @@
       "is": "fara í verkfall"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
       "de": [
-        "i-ei"
+        "st-sht",
+        "i-ei",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
       ]
     }
   },
@@ -75,8 +89,17 @@
       "is": "klára"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
       "nl": [
         "f-v"
+      ],
+      "de": [
+        "lost-endings"
       ],
       "af": [
         "f-v"
@@ -96,14 +119,6 @@
       "af": "rook",
       "nb": "røyke",
       "is": "reykja"
-    },
-    "rules": {
-      "da": [
-        "k-g"
-      ],
-      "de": [
-        "k-ch"
-      ]
     }
   },
   {
@@ -122,22 +137,27 @@
     },
     "rules": {
       "sv": [
-        "th-d"
+        "th-d",
+        "lost-endings"
       ],
       "da": [
-        "th-d"
+        "th-d",
+        "lost-endings"
       ],
       "nl": [
-        "th-d"
+        "th-d",
+        "lost-endings"
       ],
       "de": [
-        "th-d"
+        "th-d",
+        "lost-endings"
       ],
       "af": [
         "th-d"
       ],
       "nb": [
-        "th-d"
+        "th-d",
+        "lost-endings"
       ]
     }
   },
@@ -169,6 +189,14 @@
       "af": "vertrek",
       "nb": "reise",
       "is": "fara"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ]
     }
   }
 ]

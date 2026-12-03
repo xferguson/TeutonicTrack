@@ -35,7 +35,8 @@
       ],
       "is": [
         "d-eth",
-        "oo-o-acute"
+        "oo-o-acute",
+        "is-ur"
       ]
     }
   },
@@ -94,6 +95,15 @@
       "af": "korrek",
       "nb": "riktig",
       "is": "réttur"
+    },
+    "rules": {
+      "de": [
+        "gh-ch"
+      ],
+      "is": [
+        "ght-tt",
+        "is-ur"
+      ]
     }
   },
   {
@@ -109,6 +119,29 @@
       "af": "lank",
       "nb": "lang",
       "is": "langur"
+    },
+    "rules": {
+      "sv": [
+        "o-a-ng"
+      ],
+      "da": [
+        "o-a-ng"
+      ],
+      "nl": [
+        "o-a-ng"
+      ],
+      "de": [
+        "o-a-ng"
+      ],
+      "af": [
+        "o-a-ng"
+      ],
+      "nb": [
+        "o-a-ng"
+      ],
+      "is": [
+        "is-ur"
+      ]
     }
   },
   {
@@ -144,6 +177,17 @@
       "af": "regter",
       "nb": "høyre",
       "is": "hægri"
+    },
+    "rules": {
+      "nl": [
+        "gh-ch"
+      ],
+      "de": [
+        "gh-ch"
+      ],
+      "af": [
+        "gh-ch"
+      ]
     }
   },
   {

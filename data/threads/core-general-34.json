@@ -13,11 +13,6 @@
       "nb": "fornuft",
       "is": "skynsemi"
     },
-    "rules": {
-      "sv": [
-        "ea-o-umlaut"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -40,6 +35,12 @@
       "af": "snit",
       "nb": "snitt",
       "is": "skurður"
+    },
+    "rules": {
+      "is": [
+        "c-k",
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "n",
@@ -86,6 +87,23 @@
       "af": "som",
       "nb": "sum",
       "is": "summa"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "nl": [
+        "u-o"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "u-o"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -138,19 +156,23 @@
         "th-d"
       ],
       "da": [
-        "th-d"
+        "th-d",
+        "lost-endings"
       ],
       "nl": [
-        "th-d"
+        "th-d",
+        "lost-endings"
       ],
       "de": [
-        "d-t"
+        "d-t",
+        "lost-endings"
       ],
       "af": [
         "th-d"
       ],
       "nb": [
-        "th-d"
+        "th-d",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -175,6 +197,11 @@
       "af": "bevel",
       "nb": "befaling",
       "is": "skipun"
+    },
+    "rules": {
+      "is": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",

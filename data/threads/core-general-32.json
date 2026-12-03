@@ -36,6 +36,24 @@
       "nb": "latter",
       "is": "hlátur"
     },
+    "rules": {
+      "da": [
+        "ght-tt"
+      ],
+      "nl": [
+        "gh-ch"
+      ],
+      "de": [
+        "gh-ch"
+      ],
+      "nb": [
+        "ght-tt"
+      ],
+      "is": [
+        "h-loss",
+        "ght-tt"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "c",
@@ -87,13 +105,22 @@
         "sh-sk"
       ],
       "da": [
-        "sh-sk"
+        "sh-sk",
+        "lost-endings"
+      ],
+      "nl": [
+        "nasal-loss"
       ],
       "de": [
-        "sh-sch"
+        "sh-sch",
+        "nasal-loss"
+      ],
+      "af": [
+        "nasal-loss"
       ],
       "nb": [
-        "sh-sk"
+        "sh-sk",
+        "lost-endings"
       ],
       "is": [
         "sh-sk"
@@ -121,11 +148,6 @@
       "af": "genot",
       "nb": "fornøyelse",
       "is": "ánægja"
-    },
-    "rules": {
-      "sv": [
-        "ea-o-umlaut"
-      ]
     },
     "gender": {
       "sv": "n",

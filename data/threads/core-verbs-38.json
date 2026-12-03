@@ -12,6 +12,11 @@
       "af": "ontwerp",
       "nb": "utforme",
       "is": "hanna"
+    },
+    "rules": {
+      "nb": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -74,8 +79,29 @@
       "is": "heilsa"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "ee-umlaut",
+        "lost-endings"
+      ],
       "de": [
-        "t-ss"
+        "t-ss",
+        "ee-umlaut",
+        "lost-endings"
+      ],
+      "af": [
+        "ee-umlaut"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },
@@ -92,6 +118,33 @@
       "af": "weeg",
       "nb": "veie",
       "is": "vega"
+    },
+    "rules": {
+      "sv": [
+        "w-v",
+        "lost-endings"
+      ],
+      "da": [
+        "w-v"
+      ],
+      "nl": [
+        "gh-ch",
+        "lost-endings"
+      ],
+      "de": [
+        "gh-ch",
+        "lost-endings"
+      ],
+      "af": [
+        "gh-ch"
+      ],
+      "nb": [
+        "w-v"
+      ],
+      "is": [
+        "w-v",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -109,8 +162,8 @@
       "is": "hætta"
     },
     "rules": {
-      "de": [
-        "ea-au"
+      "is": [
+        "lost-endings"
       ]
     }
   },

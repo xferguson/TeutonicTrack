@@ -69,7 +69,8 @@
         "j-loss"
       ],
       "is": [
-        "j-loss"
+        "j-loss",
+        "is-ur"
       ]
     }
   },
@@ -86,6 +87,11 @@
       "af": "eg",
       "nb": "ekte",
       "is": "ósvikinn"
+    },
+    "rules": {
+      "sv": [
+        "e-ae"
+      ]
     }
   },
   {
@@ -122,7 +128,8 @@
         "d-t"
       ],
       "is": [
-        "d-eth"
+        "d-eth",
+        "is-ur"
       ]
     }
   },
@@ -139,6 +146,11 @@
       "af": "openbaar",
       "nb": "offentlig",
       "is": "opinber"
+    },
+    "rules": {
+      "nl": [
+        "c-k"
+      ]
     }
   }
 ]

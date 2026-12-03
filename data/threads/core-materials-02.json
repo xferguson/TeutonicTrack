@@ -14,8 +14,24 @@
       "is": "kol"
     },
     "rules": {
-      "af": [
-        "o-ee"
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k",
+        "lost-endings"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
       ]
     },
     "gender": {
@@ -96,11 +112,28 @@
       "is": "kopar"
     },
     "rules": {
+      "sv": [
+        "c-k"
+      ],
       "da": [
+        "c-k",
         "p-b"
       ],
+      "nl": [
+        "c-k"
+      ],
       "de": [
-        "p-pf"
+        "p-pf",
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
       ]
     },
     "gender": {
@@ -125,6 +158,14 @@
       "af": "klei",
       "nb": "leire",
       "is": "leir"
+    },
+    "rules": {
+      "nl": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",

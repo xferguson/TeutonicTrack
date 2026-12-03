@@ -52,6 +52,9 @@
       ],
       "af": [
         "f-v"
+      ],
+      "is": [
+        "is-ur"
       ]
     }
   },
@@ -98,6 +101,14 @@
       "af": "gereeld",
       "nb": "regelmessig",
       "is": "reglulegur"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "is": [
+        "is-ur"
+      ]
     }
   },
   {
@@ -113,14 +124,6 @@
       "af": "gesond",
       "nb": "sunn",
       "is": "heilbrigður"
-    },
-    "rules": {
-      "sv": [
-        "th-d"
-      ],
-      "da": [
-        "th-d"
-      ]
     }
   },
   {

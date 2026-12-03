@@ -59,6 +59,26 @@
       "nb": "politikk",
       "is": "stjórnmál"
     },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -81,6 +101,14 @@
       "af": "top",
       "nb": "topp",
       "is": "toppur"
+    },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ],
+      "is": [
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "c",

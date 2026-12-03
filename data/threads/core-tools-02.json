@@ -18,7 +18,8 @@
         "ay-ag"
       ],
       "is": [
-        "ay-ag"
+        "ay-ag",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -44,6 +45,23 @@
       "nb": "skrue",
       "is": "skrúfa"
     },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -66,6 +84,21 @@
       "af": "byl",
       "nb": "øks",
       "is": "öxi"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "x-ks",
+        "lost-endings"
+      ],
+      "nb": [
+        "x-ks"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -125,7 +158,8 @@
         "i-ij"
       ],
       "de": [
-        "i-ei"
+        "i-ei",
+        "lost-endings"
       ],
       "af": [
         "f-v",
@@ -158,6 +192,17 @@
       "nb": "hyssing",
       "is": "snæri"
     },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "nb": [
+        "short-i-y"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "c",
@@ -180,6 +225,12 @@
       "af": "patroon",
       "nb": "patron",
       "is": "skothylki"
+    },
+    "rules": {
+      "is": [
+        "c-k",
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

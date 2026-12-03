@@ -85,6 +85,14 @@
       "nb": "pisket krem",
       "is": "þeyttur rjómi"
     },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "n",
@@ -110,7 +118,8 @@
     },
     "rules": {
       "is": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ]
     },
     "gender": {

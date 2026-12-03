@@ -22,8 +22,11 @@ export interface HandCheck {
   lang: string;
   en: string;
   form: string;
-  /** ok: a real instance. false-positive: the tag was wrong and is still reported. fixed: it was wrong and the tagger no longer tags it. */
-  verdict: 'ok' | 'false-positive' | 'fixed';
+  /**
+   * ok: a real instance. false-positive: the tag was wrong and is still reported. fixed: it was wrong and the tagger no longer tags it.
+   * missed: a real instance the tagger no longer tags.
+   */
+  verdict: 'ok' | 'false-positive' | 'fixed' | 'missed';
   note?: string;
 }
 
@@ -73,12 +76,15 @@ export function renderReport(
     }
     out.push('');
   }
-  const wrong = opts.hand.filter((h) => h.verdict !== 'ok');
+  const wrong = opts.hand.filter((h) => h.verdict === 'false-positive' || h.verdict === 'fixed');
   const open = opts.hand.filter((h) => h.verdict === 'false-positive');
+  const missed = opts.hand.filter((h) => h.verdict === 'missed');
   out.push('## Hand check', '');
-  out.push(`${opts.hand.length} forms checked, ${wrong.length} false positives (${open.length} still tagged, ${wrong.length - open.length} fixed in the tagger).`, '');
+  const misses = missed.length ? `, ${missed.length} missed` : '';
+  out.push(`${opts.hand.length} forms checked, ${wrong.length} false positives (${open.length} still tagged, ${wrong.length - open.length} fixed in the tagger)${misses}.`, '');
   const line = (h: HandCheck) => `- \`${h.rule}\` ${h.lang}: ${h.en} ↔ ${h.form}: ${h.verdict}${h.note ? `, ${h.note}` : ''}`;
   if (wrong.length) out.push('### False positives', '', ...wrong.map(line), '');
+  if (missed.length) out.push('### Missed', '', ...missed.map(line), '');
   out.push('### Judged correct', '', ...opts.hand.filter((h) => h.verdict === 'ok').map(line), '');
   return out.join('\n');
 }

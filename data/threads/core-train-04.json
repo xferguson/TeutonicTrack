@@ -83,8 +83,15 @@
       "is": "svefnvagn"
     },
     "rules": {
+      "nl": [
+        "ee-aa"
+      ],
       "de": [
-        "p-f"
+        "p-f",
+        "s-sch"
+      ],
+      "af": [
+        "ee-aa"
       ]
     },
     "gender": {
@@ -109,14 +116,6 @@
       "af": "rookcoupé",
       "nb": "røykekupé",
       "is": "reykingaklefi"
-    },
-    "rules": {
-      "da": [
-        "k-g"
-      ],
-      "de": [
-        "k-ch"
-      ]
     },
     "gender": {
       "sv": "c",
@@ -187,6 +186,17 @@
       "nb": "håndkoffert",
       "is": "handtaska"
     },
+    "rules": {
+      "da": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -209,6 +219,11 @@
       "af": "bagasiewa",
       "nb": "bagasjevogn",
       "is": "farangursvagn"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

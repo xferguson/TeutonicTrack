@@ -95,6 +95,18 @@
       "nb": "nakke",
       "is": "háls"
     },
+    "rules": {
+      "nl": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -148,10 +160,12 @@
     },
     "rules": {
       "sv": [
-        "ea-o-umlaut"
+        "ea-o-umlaut",
+        "lost-endings"
       ],
       "da": [
-        "ea-o-umlaut"
+        "ea-o-umlaut",
+        "lost-endings"
       ],
       "nl": [
         "ea-oo"
@@ -163,7 +177,12 @@
         "ea-oo"
       ],
       "nb": [
-        "ea-o-umlaut"
+        "ea-o-umlaut",
+        "lost-endings"
+      ],
+      "is": [
+        "ea-ey",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -213,14 +232,29 @@
       "is": "hné"
     },
     "rules": {
+      "sv": [
+        "kn"
+      ],
+      "da": [
+        "kn"
+      ],
       "nl": [
-        "ee-ie"
+        "ee-ie",
+        "kn"
       ],
       "de": [
-        "ee-ie"
+        "ee-ie",
+        "kn"
       ],
       "af": [
-        "ee-ie"
+        "ee-ie",
+        "kn"
+      ],
+      "nb": [
+        "kn"
+      ],
+      "is": [
+        "kn"
       ]
     },
     "gender": {
@@ -245,17 +279,6 @@
       "af": "asem",
       "nb": "pust",
       "is": "andardráttur"
-    },
-    "rules": {
-      "sv": [
-        "th-d"
-      ],
-      "da": [
-        "th-d"
-      ],
-      "nl": [
-        "th-d"
-      ]
     },
     "gender": {
       "sv": "c",

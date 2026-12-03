@@ -60,11 +60,25 @@
       "is": "hjól"
     },
     "rules": {
+      "sv": [
+        "ee-ju"
+      ],
+      "da": [
+        "ee-ju"
+      ],
       "nl": [
-        "ee-ie"
+        "ee-ie",
+        "wh-w"
       ],
       "af": [
-        "ee-ie"
+        "ee-ie",
+        "wh-w"
+      ],
+      "nb": [
+        "ee-ju"
+      ],
+      "is": [
+        "ee-ju"
       ]
     },
     "gender": {
@@ -91,26 +105,23 @@
       "is": "keðja"
     },
     "rules": {
-      "sv": [
-        "ch-k"
-      ],
       "da": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ],
       "nl": [
         "ch-k"
       ],
       "de": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ],
       "af": [
         "ch-k"
       ],
       "nb": [
-        "ch-k"
-      ],
-      "is": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -182,6 +193,11 @@
       "nb": "tank",
       "is": "tankur"
     },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -204,6 +220,17 @@
       "af": "as",
       "nb": "aksel",
       "is": "öxull"
+    },
+    "rules": {
+      "da": [
+        "x-ks"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "x-ks"
+      ]
     },
     "gender": {
       "sv": "c",

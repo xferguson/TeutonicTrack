@@ -13,6 +13,11 @@
       "nb": "bank",
       "is": "banki"
     },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -35,6 +40,14 @@
       "af": "dokter",
       "nb": "lege",
       "is": "læknir"
+    },
+    "rules": {
+      "nl": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -159,6 +172,15 @@
       "nb": "skuespiller",
       "is": "leikari"
     },
+    "rules": {
+      "af": [
+        "c-k"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -182,6 +204,26 @@
       "nb": "kunde",
       "is": "viðskiptavinur"
     },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -204,6 +246,11 @@
       "af": "joernalis",
       "nb": "journalist",
       "is": "blaðamaður"
+    },
+    "rules": {
+      "af": [
+        "st-s"
+      ]
     },
     "gender": {
       "sv": "c",

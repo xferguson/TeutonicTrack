@@ -13,14 +13,6 @@
       "nb": "kost",
       "is": "kústur"
     },
-    "rules": {
-      "da": [
-        "oo-o"
-      ],
-      "nb": [
-        "oo-o"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -171,20 +163,16 @@
       "is": "arinn"
     },
     "rules": {
-      "sv": [
-        "th-d"
-      ],
       "nl": [
-        "th-d"
+        "th-d",
+        "ee-aa"
       ],
       "de": [
         "th-d"
       ],
       "af": [
-        "th-d"
-      ],
-      "nb": [
-        "th-d"
+        "th-d",
+        "ee-aa"
       ]
     },
     "gender": {

@@ -27,6 +27,23 @@
       "af": "skroef",
       "nb": "skru",
       "is": "skrúfa"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
     }
   },
   {
@@ -42,6 +59,11 @@
       "af": "uitlag",
       "nb": "le av",
       "is": "hlæja að"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {

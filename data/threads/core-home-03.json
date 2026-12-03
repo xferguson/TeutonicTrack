@@ -129,22 +129,13 @@
       "is": "gólf"
     },
     "rules": {
-      "sv": [
-        "oo-o"
-      ],
       "nl": [
         "f-v",
         "oo-oe"
       ],
-      "de": [
-        "oo-u"
-      ],
       "af": [
         "f-v",
         "oo-oe"
-      ],
-      "is": [
-        "oo-o-acute"
       ]
     },
     "gender": {

@@ -43,11 +43,23 @@
       "is": "vopn"
     },
     "rules": {
+      "sv": [
+        "w-v"
+      ],
       "da": [
+        "w-v",
+        "ee-aa",
         "p-b"
       ],
       "de": [
         "p-f"
+      ],
+      "nb": [
+        "w-v",
+        "ee-aa"
+      ],
+      "is": [
+        "w-v"
       ]
     },
     "gender": {
@@ -187,6 +199,11 @@
       "af": "twyfel",
       "nb": "tvil",
       "is": "efi"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "n",

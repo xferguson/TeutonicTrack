@@ -72,6 +72,14 @@
       "af": "werklik",
       "nb": "virkelig",
       "is": "í alvöru"
+    },
+    "rules": {
+      "de": [
+        "ly-lich"
+      ],
+      "af": [
+        "ly-lich"
+      ]
     }
   },
   {
@@ -102,11 +110,6 @@
       "af": "saam",
       "nb": "sammen",
       "is": "saman"
-    },
-    "rules": {
-      "de": [
-        "t-z"
-      ]
     }
   },
   {
@@ -137,6 +140,17 @@
       "af": "genoeg",
       "nb": "nok",
       "is": "nóg"
+    },
+    "rules": {
+      "nl": [
+        "gh-ch"
+      ],
+      "de": [
+        "gh-ch"
+      ],
+      "af": [
+        "gh-ch"
+      ]
     }
   }
 ]

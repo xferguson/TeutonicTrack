@@ -27,6 +27,14 @@
       "af": "buig",
       "nb": "bøye",
       "is": "beygja"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -44,14 +52,27 @@
       "is": "gefa"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
       "nl": [
-        "f-v"
+        "f-v",
+        "ee-umlaut",
+        "lost-endings"
       ],
       "de": [
-        "d-t"
+        "d-t",
+        "ee-umlaut"
       ],
       "af": [
-        "f-v"
+        "f-v",
+        "ee-umlaut"
+      ],
+      "nb": [
+        "lost-endings"
       ]
     }
   },
@@ -68,6 +89,23 @@
       "af": "arresteer",
       "nb": "arrestere",
       "is": "handtaka"
+    },
+    "rules": {
+      "sv": [
+        "latin-verbs"
+      ],
+      "da": [
+        "latin-verbs"
+      ],
+      "nl": [
+        "latin-verbs"
+      ],
+      "af": [
+        "latin-verbs"
+      ],
+      "nb": [
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -100,6 +138,9 @@
       "is": "banna"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "nl": [
         "f-v"
       ],

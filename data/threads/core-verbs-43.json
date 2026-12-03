@@ -44,11 +44,16 @@
       "is": "bjóða"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "da": [
-        "t-d"
+        "t-d",
+        "lost-endings"
       ],
       "nb": [
-        "i-i"
+        "i-i",
+        "latin-verbs"
       ]
     }
   },
@@ -65,11 +70,6 @@
       "af": "gryp",
       "nb": "gripe",
       "is": "grípa"
-    },
-    "rules": {
-      "de": [
-        "i-ei"
-      ]
     }
   },
   {
@@ -87,6 +87,9 @@
       "is": "fyrirgefa"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "nl": [
         "f-v"
       ],
@@ -108,6 +111,26 @@
       "af": "protesteer",
       "nb": "protestere",
       "is": "mótmæla"
+    },
+    "rules": {
+      "sv": [
+        "latin-verbs"
+      ],
+      "da": [
+        "latin-verbs"
+      ],
+      "nl": [
+        "latin-verbs"
+      ],
+      "de": [
+        "latin-verbs"
+      ],
+      "af": [
+        "latin-verbs"
+      ],
+      "nb": [
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -125,8 +148,18 @@
       "is": "sökkva"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
       "is": [
-        "nk-kk"
+        "nk-kk",
+        "lost-endings"
       ]
     }
   },
@@ -143,17 +176,6 @@
       "af": "aanhaal",
       "nb": "sitere",
       "is": "vitna í"
-    },
-    "rules": {
-      "sv": [
-        "o-e"
-      ],
-      "da": [
-        "o-e"
-      ],
-      "nl": [
-        "o-ee"
-      ]
     }
   }
 ]

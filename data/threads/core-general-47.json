@@ -105,11 +105,6 @@
       "nb": "feighet",
       "is": "hugleysi"
     },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -134,8 +129,17 @@
       "is": "þurrkur"
     },
     "rules": {
+      "sv": [
+        "ness-heit"
+      ],
+      "da": [
+        "ness-heit"
+      ],
       "de": [
         "d-t"
+      ],
+      "nb": [
+        "ness-heit"
       ]
     },
     "gender": {

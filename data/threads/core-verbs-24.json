@@ -29,11 +29,25 @@
       "is": "hata"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "da": [
-        "t-d"
+        "t-d",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
       ],
       "de": [
-        "t-ss"
+        "t-ss",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },
@@ -52,9 +66,25 @@
       "is": "planta"
     },
     "rules": {
+      "sv": [
+        "latin-verbs"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
       "de": [
         "t-z",
-        "p-pf"
+        "p-pf",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },
@@ -86,6 +116,12 @@
       "af": "skei",
       "nb": "skille",
       "is": "aðskilja"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings",
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -119,6 +155,7 @@
     },
     "rules": {
       "sv": [
+        "c-k",
         "i-i"
       ]
     }

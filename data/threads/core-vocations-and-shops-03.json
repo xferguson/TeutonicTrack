@@ -13,6 +13,11 @@
       "nb": "prest",
       "is": "prestur"
     },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -83,8 +88,16 @@
       "is": "bakari"
     },
     "rules": {
+      "sv": [
+        "lost-endings",
+        "er-are"
+      ],
       "da": [
         "k-g"
+      ],
+      "is": [
+        "lost-endings",
+        "er-are"
       ]
     },
     "gender": {
@@ -144,7 +157,8 @@
         "th-d"
       ],
       "de": [
-        "th-d"
+        "th-d",
+        "s-sch"
       ],
       "af": [
         "th-d"
@@ -153,7 +167,8 @@
         "th-d"
       ],
       "is": [
-        "th-eth"
+        "th-eth",
+        "is-ur"
       ]
     },
     "gender": {
@@ -179,6 +194,11 @@
       "nb": "arbeider",
       "is": "verkamaður"
     },
+    "rules": {
+      "is": [
+        "w-v"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -201,6 +221,14 @@
       "af": "tandarts",
       "nb": "tannlege",
       "is": "tannlæknir"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

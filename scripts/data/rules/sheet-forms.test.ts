@@ -19,6 +19,21 @@ describe('the English infinitive marker is not part of the word', () => {
   });
 });
 
+describe('a sense note in brackets is not part of the word', () => {
+  it.each([
+    ['dear (expensive)', 'teuer', 'de'],
+    ['dear (expensive)', 'dyr', 'sv'],
+    ['light (not heavy)', 'leicht', 'de'],
+  ])('%s ↔ %s (%s) is read as the bare word', (en, target, lang) => {
+    const bare = en.replace(/\s*\(.*\)$/, '');
+    expect(tagRules(en, target, lang)).toEqual(tagRules(bare, target, lang));
+  });
+
+  it('still tags the word itself', () => {
+    expect(tagRules('dear (expensive)', 'teuer', 'de')).toContain('d-t');
+  });
+});
+
 describe('phrases are not aligned letter by letter', () => {
   it.each([
     ['it is five o\'clock', 'es ist fünf Uhr', 'de'],
@@ -32,7 +47,9 @@ describe('phrases are not aligned letter by letter', () => {
 
   it('ignores a reflexive pronoun, so the verb is still read', () => {
     expect(tagRules('to wash', 'sich waschen', 'de')).toContain('sh-sch');
-    expect(tagRules('to wash', 'zich wassen', 'nl')).toEqual([]);
+    // Dutch wassen has no sch, but the verb is read: it shows the ending English lost
+    expect(tagRules('to wash', 'zich wassen', 'nl')).not.toContain('sh-sch');
+    expect(tagRules('to wash', 'zich wassen', 'nl')).toContain('lost-endings');
   });
 
   it('keeps a compound written as one word against an English phrase', () => {

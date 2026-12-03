@@ -13,6 +13,24 @@
       "nb": "agurk",
       "is": "agúrka"
     },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k",
+        "u-o",
+        "mb-m"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k",
+        "u-o",
+        "mb-m"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -38,22 +56,26 @@
     },
     "rules": {
       "sv": [
-        "ea-o-umlaut"
+        "ea-o-umlaut",
+        "lost-endings"
       ],
       "da": [
-        "ea-o-umlaut"
+        "ea-o-umlaut",
+        "lost-endings"
       ],
       "nl": [
         "ea-oo"
       ],
       "de": [
-        "ea-o"
+        "ea-o",
+        "lost-endings"
       ],
       "af": [
         "ea-oo"
       ],
       "nb": [
-        "ea-o-umlaut"
+        "ea-o-umlaut",
+        "lost-endings"
       ],
       "is": [
         "ea-au"
@@ -105,6 +127,11 @@
       "nb": "spinat",
       "is": "spínat"
     },
+    "rules": {
+      "de": [
+        "st-sht"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -150,6 +177,12 @@
       "af": "wortel",
       "nb": "gulrot",
       "is": "gulrót"
+    },
+    "rules": {
+      "de": [
+        "c-k",
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

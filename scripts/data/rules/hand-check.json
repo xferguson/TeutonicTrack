@@ -14,11 +14,19 @@
     "verdict": "ok"
   },
   {
-    "rule": "ay-ag",
-    "lang": "nb",
-    "en": "rainbow",
-    "form": "regnbue",
+    "rule": "aw-g",
+    "lang": "sv",
+    "en": "own",
+    "form": "egen",
     "verdict": "ok"
+  },
+  {
+    "rule": "aw-g",
+    "lang": "sv",
+    "en": "thaw",
+    "form": "töväder",
+    "verdict": "false-positive",
+    "note": "the v is the start of väder, weather"
   },
   {
     "rule": "ay-ag",
@@ -26,6 +34,81 @@
     "en": "nail (2)",
     "form": "nagli",
     "verdict": "ok"
+  },
+  {
+    "rule": "ay-ag",
+    "lang": "nb",
+    "en": "rainbow",
+    "form": "regnbue",
+    "verdict": "ok"
+  },
+  {
+    "rule": "breaking",
+    "lang": "is",
+    "en": "earth",
+    "form": "jörð",
+    "verdict": "ok"
+  },
+  {
+    "rule": "breaking",
+    "lang": "sv",
+    "en": "milk",
+    "form": "mjölk",
+    "verdict": "ok"
+  },
+  {
+    "rule": "c-k",
+    "lang": "de",
+    "en": "clutch",
+    "form": "Kupplung",
+    "verdict": "false-positive",
+    "note": "not cognate (Kupplung is from Latin copula)"
+  },
+  {
+    "rule": "c-k",
+    "lang": "nb",
+    "en": "cross",
+    "form": "kors",
+    "verdict": "ok"
+  },
+  {
+    "rule": "c-s",
+    "lang": "af",
+    "en": "sauce",
+    "form": "sous",
+    "verdict": "ok"
+  },
+  {
+    "rule": "c-s",
+    "lang": "is",
+    "en": "necessity",
+    "form": "nauðsyn",
+    "verdict": "false-positive",
+    "note": "not cognate"
+  },
+  {
+    "rule": "ch-k",
+    "lang": "is",
+    "en": "Christian name",
+    "form": "skírnarnafn",
+    "verdict": "fixed",
+    "note": "Greek ch, not the Germanic one"
+  },
+  {
+    "rule": "ch-k",
+    "lang": "is",
+    "en": "school",
+    "form": "skóli",
+    "verdict": "fixed",
+    "note": "Greek ch, not the Germanic one"
+  },
+  {
+    "rule": "ch-k",
+    "lang": "nb",
+    "en": "school",
+    "form": "skole",
+    "verdict": "fixed",
+    "note": "Greek ch, not the Germanic one"
   },
   {
     "rule": "ch-k",
@@ -44,17 +127,25 @@
   {
     "rule": "d-eth",
     "lang": "is",
-    "en": "mud",
-    "form": "leðja",
-    "verdict": "false-positive",
-    "note": "not cognate (mud, leðja)"
+    "en": "board",
+    "form": "borð",
+    "verdict": "ok"
   },
   {
     "rule": "d-eth",
     "lang": "is",
-    "en": "board",
-    "form": "borð",
-    "verdict": "ok"
+    "en": "mud",
+    "form": "leðja",
+    "verdict": "fixed",
+    "note": "not cognate (mud, leðja); dropped by the cognate check"
+  },
+  {
+    "rule": "d-t",
+    "lang": "de",
+    "en": "United States",
+    "form": "Vereinigten Staaten",
+    "verdict": "fixed",
+    "note": "a phrase, aligned letter by letter"
   },
   {
     "rule": "d-t",
@@ -100,6 +191,21 @@
     "verdict": "ok"
   },
   {
+    "rule": "e-ae",
+    "lang": "sv",
+    "en": "berry",
+    "form": "bär",
+    "verdict": "ok"
+  },
+  {
+    "rule": "e-ae",
+    "lang": "sv",
+    "en": "headache",
+    "form": "huvudvärk",
+    "verdict": "false-positive",
+    "note": "not cognate (värk is not ache)"
+  },
+  {
     "rule": "ea-au",
     "lang": "de",
     "en": "deaf",
@@ -111,8 +217,15 @@
     "lang": "is",
     "en": "wealth",
     "form": "auður",
-    "verdict": "false-positive",
-    "note": "not cognate"
+    "verdict": "fixed",
+    "note": "not cognate; dropped by the cognate check"
+  },
+  {
+    "rule": "ea-ey",
+    "lang": "is",
+    "en": "beech",
+    "form": "beyki",
+    "verdict": "ok"
   },
   {
     "rule": "ea-o",
@@ -133,8 +246,8 @@
     "lang": "da",
     "en": "eagle",
     "form": "Ørn",
-    "verdict": "false-positive",
-    "note": "not cognate (Latin aquila, Ørn)"
+    "verdict": "fixed",
+    "note": "not cognate (Latin aquila, Ørn); dropped by the cognate check"
   },
   {
     "rule": "ea-o-umlaut",
@@ -158,12 +271,18 @@
     "verdict": "ok"
   },
   {
-    "rule": "ee-ie",
+    "rule": "ee-aa",
     "lang": "nl",
-    "en": "coffee",
-    "form": "koffie",
-    "verdict": "false-positive",
-    "note": "loan word, no shift"
+    "en": "sleep",
+    "form": "slaap",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ee-aa",
+    "lang": "sv",
+    "en": "hairdresser",
+    "form": "hårfrisör",
+    "verdict": "ok"
   },
   {
     "rule": "ee-ie",
@@ -172,6 +291,44 @@
     "form": "lieg",
     "verdict": "false-positive",
     "note": "ie on both sides is no shift"
+  },
+  {
+    "rule": "ee-ie",
+    "lang": "nl",
+    "en": "coffee",
+    "form": "koffie",
+    "verdict": "false-positive",
+    "note": "loan word, no shift"
+  },
+  {
+    "rule": "ee-ju",
+    "lang": "da",
+    "en": "deep",
+    "form": "dyb",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ee-ju",
+    "lang": "is",
+    "en": "to lie (tell lie)",
+    "form": "ljúga",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ee-umlaut",
+    "lang": "da",
+    "en": "sleepy",
+    "form": "søvnig",
+    "verdict": "false-positive",
+    "note": "not cognate (søvn is sleep from another root)"
+  },
+  {
+    "rule": "er-are",
+    "lang": "sv",
+    "en": "waiter",
+    "form": "kypare",
+    "verdict": "ok",
+    "note": "the endings match; the stems are not cognate"
   },
   {
     "rule": "f-v",
@@ -188,10 +345,31 @@
     "verdict": "ok"
   },
   {
-    "rule": "i-ei",
+    "rule": "gh-ch",
     "lang": "de",
-    "en": "wine",
-    "form": "Wein",
+    "en": "light (in weight)",
+    "form": "leicht",
+    "verdict": "ok"
+  },
+  {
+    "rule": "gh-ch",
+    "lang": "nl",
+    "en": "light",
+    "form": "licht",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ght-tt",
+    "lang": "is",
+    "en": "right (correct)",
+    "form": "réttur",
+    "verdict": "ok"
+  },
+  {
+    "rule": "h-loss",
+    "lang": "is",
+    "en": "raw",
+    "form": "hrár",
     "verdict": "ok"
   },
   {
@@ -199,6 +377,14 @@
     "lang": "de",
     "en": "to describe",
     "form": "beschreiben",
+    "verdict": "missed",
+    "note": "both from Latin scribere, but behind different prefixes (de-, be-), which the cognate check reads as different first consonants"
+  },
+  {
+    "rule": "i-ei",
+    "lang": "de",
+    "en": "wine",
+    "form": "Wein",
     "verdict": "ok"
   },
   {
@@ -213,6 +399,14 @@
     "lang": "sv",
     "en": "to describe",
     "form": "beskriva",
+    "verdict": "missed",
+    "note": "both from Latin scribere, but behind different prefixes (de-, be-), which the cognate check reads as different first consonants"
+  },
+  {
+    "rule": "i-i-acute",
+    "lang": "is",
+    "en": "line",
+    "form": "lína",
     "verdict": "ok"
   },
   {
@@ -223,10 +417,10 @@
     "verdict": "ok"
   },
   {
-    "rule": "i-i-acute",
-    "lang": "is",
-    "en": "line",
-    "form": "lína",
+    "rule": "i-ij",
+    "lang": "nl",
+    "en": "file",
+    "form": "vijl",
     "verdict": "ok"
   },
   {
@@ -237,11 +431,12 @@
     "verdict": "ok"
   },
   {
-    "rule": "i-ij",
-    "lang": "nl",
-    "en": "file",
-    "form": "vijl",
-    "verdict": "ok"
+    "rule": "i-y",
+    "lang": "af",
+    "en": "to write",
+    "form": "skryf",
+    "verdict": "fixed",
+    "note": "not cognate (skryf is from Latin scribere); dropped by the cognate check"
   },
   {
     "rule": "i-y",
@@ -251,11 +446,19 @@
     "verdict": "ok"
   },
   {
-    "rule": "i-y",
-    "lang": "af",
-    "en": "to write",
-    "form": "skryf",
+    "rule": "is-ur",
+    "lang": "is",
+    "en": "rich",
+    "form": "ríkur",
     "verdict": "ok"
+  },
+  {
+    "rule": "is-ur",
+    "lang": "is",
+    "en": "rumor",
+    "form": "orðrómur",
+    "verdict": "false-positive",
+    "note": "not cognate"
   },
   {
     "rule": "j-loss",
@@ -290,8 +493,8 @@
     "lang": "da",
     "en": "back (noun)",
     "form": "Ryg",
-    "verdict": "false-positive",
-    "note": "not cognate (Ryg is ridge)"
+    "verdict": "fixed",
+    "note": "not cognate (Ryg is ridge); dropped by the cognate check"
   },
   {
     "rule": "k-g",
@@ -299,6 +502,81 @@
     "en": "to stroke",
     "form": "stryge",
     "verdict": "ok"
+  },
+  {
+    "rule": "kn",
+    "lang": "is",
+    "en": "knot",
+    "form": "hnútur",
+    "verdict": "ok"
+  },
+  {
+    "rule": "latin-verbs",
+    "lang": "da",
+    "en": "to compete",
+    "form": "konkurrere",
+    "verdict": "ok"
+  },
+  {
+    "rule": "lost-endings",
+    "lang": "de",
+    "en": "half",
+    "form": "Hälfte",
+    "verdict": "false-positive",
+    "note": "Hälfte adds a suffix -te; it is not a lost ending"
+  },
+  {
+    "rule": "lost-endings",
+    "lang": "is",
+    "en": "time",
+    "form": "tími",
+    "verdict": "ok"
+  },
+  {
+    "rule": "lost-endings",
+    "lang": "is",
+    "en": "to accept",
+    "form": "samþykkja",
+    "verdict": "false-positive",
+    "note": "not cognate"
+  },
+  {
+    "rule": "lost-endings",
+    "lang": "nl",
+    "en": "to laugh",
+    "form": "lachen",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ly-lich",
+    "lang": "de",
+    "en": "probably",
+    "form": "wahrscheinlich",
+    "verdict": "ok",
+    "note": "the endings match; the stems are not cognate"
+  },
+  {
+    "rule": "mb-m",
+    "lang": "sv",
+    "en": "dumb",
+    "form": "stum",
+    "verdict": "false-positive",
+    "note": "not cognate (stum is German stumm)"
+  },
+  {
+    "rule": "nasal-loss",
+    "lang": "af",
+    "en": "mouth",
+    "form": "mond",
+    "verdict": "ok"
+  },
+  {
+    "rule": "ness-heit",
+    "lang": "nb",
+    "en": "dryness",
+    "form": "tørrhet",
+    "verdict": "ok",
+    "note": "the endings match; the stems are not cognate"
   },
   {
     "rule": "nk-kk",
@@ -315,6 +593,13 @@
     "verdict": "ok"
   },
   {
+    "rule": "o-a-ng",
+    "lang": "da",
+    "en": "song",
+    "form": "Sang",
+    "verdict": "ok"
+  },
+  {
     "rule": "o-e",
     "lang": "da",
     "en": "oak",
@@ -323,11 +608,27 @@
   },
   {
     "rule": "o-e",
+    "lang": "da",
+    "en": "to come",
+    "form": "komme",
+    "verdict": "fixed",
+    "note": "the final e is a suffix"
+  },
+  {
+    "rule": "o-e",
+    "lang": "da",
+    "en": "to hope",
+    "form": "håbe",
+    "verdict": "fixed",
+    "note": "the final e is a suffix"
+  },
+  {
+    "rule": "o-e",
     "lang": "sv",
     "en": "to quote",
     "form": "citera",
-    "verdict": "false-positive",
-    "note": "Latin loan, the e is a suffix"
+    "verdict": "fixed",
+    "note": "Latin loan, the e is a suffix; dropped by the cognate check"
   },
   {
     "rule": "o-ee",
@@ -341,8 +642,8 @@
     "lang": "af",
     "en": "to suppose",
     "form": "aanneem",
-    "verdict": "false-positive",
-    "note": "not cognate"
+    "verdict": "fixed",
+    "note": "not cognate; dropped by the cognate check"
   },
   {
     "rule": "o-ei",
@@ -360,23 +661,16 @@
   },
   {
     "rule": "oo-o",
-    "lang": "sv",
-    "en": "root",
-    "form": "rot",
-    "verdict": "ok"
-  },
-  {
-    "rule": "oo-o",
     "lang": "da",
     "en": "to cook",
     "form": "koge",
     "verdict": "ok"
   },
   {
-    "rule": "oo-o-acute",
-    "lang": "is",
-    "en": "school",
-    "form": "skóli",
+    "rule": "oo-o",
+    "lang": "sv",
+    "en": "root",
+    "form": "rot",
     "verdict": "ok"
   },
   {
@@ -384,6 +678,13 @@
     "lang": "is",
     "en": "book",
     "form": "bók",
+    "verdict": "ok"
+  },
+  {
+    "rule": "oo-o-acute",
+    "lang": "is",
+    "en": "school",
+    "form": "skóli",
     "verdict": "ok"
   },
   {
@@ -403,24 +704,17 @@
   {
     "rule": "oo-u",
     "lang": "de",
-    "en": "school",
-    "form": "Schule",
-    "verdict": "false-positive",
-    "note": "both from Latin schola, no shift"
-  },
-  {
-    "rule": "oo-u",
-    "lang": "de",
     "en": "book",
     "form": "Buch",
     "verdict": "ok"
   },
   {
-    "rule": "ou-au",
+    "rule": "oo-u",
     "lang": "de",
-    "en": "sour",
-    "form": "sauer",
-    "verdict": "ok"
+    "en": "school",
+    "form": "Schule",
+    "verdict": "false-positive",
+    "note": "both from Latin schola, no shift"
   },
   {
     "rule": "ou-au",
@@ -430,10 +724,10 @@
     "verdict": "ok"
   },
   {
-    "rule": "ou-u",
-    "lang": "nb",
-    "en": "louse",
-    "form": "lus",
+    "rule": "ou-au",
+    "lang": "de",
+    "en": "sour",
+    "form": "sauer",
     "verdict": "ok"
   },
   {
@@ -445,10 +739,10 @@
     "note": "not cognate"
   },
   {
-    "rule": "ou-u-acute",
-    "lang": "is",
-    "en": "mouse",
-    "form": "mús",
+    "rule": "ou-u",
+    "lang": "nb",
+    "en": "louse",
+    "form": "lus",
     "verdict": "ok"
   },
   {
@@ -459,11 +753,19 @@
     "verdict": "ok"
   },
   {
+    "rule": "ou-u-acute",
+    "lang": "is",
+    "en": "mouse",
+    "form": "mús",
+    "verdict": "ok"
+  },
+  {
     "rule": "ou-ui",
     "lang": "af",
     "en": "outer",
     "form": "buitenste",
-    "verdict": "ok"
+    "verdict": "missed",
+    "note": "cognate behind the prefix b- (be-outen), which the cognate check cannot see past"
   },
   {
     "rule": "ou-ui",
@@ -503,17 +805,24 @@
   {
     "rule": "p-f",
     "lang": "de",
+    "en": "approval",
+    "form": "Beifall",
+    "verdict": "false-positive",
+    "note": "Latin loan, not cognate with Beifall"
+  },
+  {
+    "rule": "p-f",
+    "lang": "de",
     "en": "soap",
     "form": "Seife",
     "verdict": "ok"
   },
   {
-    "rule": "p-f",
+    "rule": "p-pf",
     "lang": "de",
-    "en": "approval",
-    "form": "Beifall",
-    "verdict": "false-positive",
-    "note": "Latin loan, not cognate with Beifall"
+    "en": "copper",
+    "form": "Kupfer",
+    "verdict": "ok"
   },
   {
     "rule": "p-pf",
@@ -523,10 +832,10 @@
     "verdict": "ok"
   },
   {
-    "rule": "p-pf",
+    "rule": "s-sch",
     "lang": "de",
-    "en": "copper",
-    "form": "Kupfer",
+    "en": "smith",
+    "form": "Schmied",
     "verdict": "ok"
   },
   {
@@ -558,6 +867,53 @@
     "verdict": "ok"
   },
   {
+    "rule": "sh-sch",
+    "lang": "nl",
+    "en": "ash (2)",
+    "form": "asch",
+    "verdict": "fixed",
+    "note": "old spelling, modern Dutch is as"
+  },
+  {
+    "rule": "sh-sch",
+    "lang": "nl",
+    "en": "fish",
+    "form": "visch",
+    "verdict": "fixed",
+    "note": "old spelling, modern Dutch is vis"
+  },
+  {
+    "rule": "sh-sch",
+    "lang": "nl",
+    "en": "flesh",
+    "form": "vleesch",
+    "verdict": "fixed",
+    "note": "old spelling, modern Dutch is vlees"
+  },
+  {
+    "rule": "sh-sch",
+    "lang": "nl",
+    "en": "fresh",
+    "form": "versch",
+    "verdict": "fixed",
+    "note": "old spelling, modern Dutch is vers"
+  },
+  {
+    "rule": "sh-sch",
+    "lang": "nl",
+    "en": "wish",
+    "form": "wensch",
+    "verdict": "fixed",
+    "note": "old spelling, modern Dutch is wens"
+  },
+  {
+    "rule": "sh-sk",
+    "lang": "da",
+    "en": "ship",
+    "form": "Skib",
+    "verdict": "ok"
+  },
+  {
     "rule": "sh-sk",
     "lang": "nb",
     "en": "fresh water",
@@ -565,10 +921,40 @@
     "verdict": "ok"
   },
   {
-    "rule": "sh-sk",
-    "lang": "da",
-    "en": "ship",
-    "form": "Skib",
+    "rule": "short-i-u",
+    "lang": "nl",
+    "en": "sister",
+    "form": "zuster",
+    "verdict": "ok"
+  },
+  {
+    "rule": "short-i-ue",
+    "lang": "de",
+    "en": "kind",
+    "form": "gütig",
+    "verdict": "false-positive",
+    "note": "not cognate (gütig is good)"
+  },
+  {
+    "rule": "short-i-y",
+    "lang": "nb",
+    "en": "string",
+    "form": "hyssing",
+    "verdict": "false-positive",
+    "note": "not cognate"
+  },
+  {
+    "rule": "st-s",
+    "lang": "af",
+    "en": "mast",
+    "form": "mas",
+    "verdict": "ok"
+  },
+  {
+    "rule": "st-sht",
+    "lang": "de",
+    "en": "stalk",
+    "form": "Stengel",
     "verdict": "ok"
   },
   {
@@ -588,6 +974,14 @@
   {
     "rule": "t-ss",
     "lang": "de",
+    "en": "it is five o'clock",
+    "form": "es ist fünf Uhr",
+    "verdict": "fixed",
+    "note": "a phrase, aligned letter by letter"
+  },
+  {
+    "rule": "t-ss",
+    "lang": "de",
     "en": "salt water",
     "form": "Salzwasser",
     "verdict": "ok"
@@ -597,16 +991,16 @@
     "lang": "de",
     "en": "to suit",
     "form": "passen",
-    "verdict": "false-positive",
-    "note": "not cognate"
+    "verdict": "fixed",
+    "note": "not cognate; dropped by the cognate check"
   },
   {
     "rule": "t-tz",
     "lang": "de",
     "en": "scratch",
     "form": "Ritze",
-    "verdict": "false-positive",
-    "note": "not cognate"
+    "verdict": "fixed",
+    "note": "not cognate; dropped by the cognate check"
   },
   {
     "rule": "t-tz",
@@ -618,15 +1012,31 @@
   {
     "rule": "t-z",
     "lang": "de",
-    "en": "toothbrush",
-    "form": "Zahnbürste",
+    "en": "tin",
+    "form": "Zinn",
     "verdict": "ok"
   },
   {
     "rule": "t-z",
     "lang": "de",
-    "en": "tin",
-    "form": "Zinn",
+    "en": "to count",
+    "form": "zählen",
+    "verdict": "fixed",
+    "note": "the \"to\" of the infinitive was read as the t"
+  },
+  {
+    "rule": "t-z",
+    "lang": "de",
+    "en": "to show",
+    "form": "zeigen",
+    "verdict": "fixed",
+    "note": "the \"to\" of the infinitive was read as the t"
+  },
+  {
+    "rule": "t-z",
+    "lang": "de",
+    "en": "toothbrush",
+    "form": "Zahnbürste",
     "verdict": "ok"
   },
   {
@@ -641,8 +1051,8 @@
     "lang": "sv",
     "en": "breath",
     "form": "ande",
-    "verdict": "false-positive",
-    "note": "not cognate"
+    "verdict": "fixed",
+    "note": "not cognate; dropped by the cognate check"
   },
   {
     "rule": "th-eth",
@@ -656,8 +1066,8 @@
     "lang": "is",
     "en": "wealth",
     "form": "auður",
-    "verdict": "false-positive",
-    "note": "not cognate"
+    "verdict": "fixed",
+    "note": "not cognate; dropped by the cognate check"
   },
   {
     "rule": "th-t",
@@ -688,6 +1098,28 @@
     "verdict": "ok"
   },
   {
+    "rule": "tion-sjon",
+    "lang": "nb",
+    "en": "observation",
+    "form": "observasjon",
+    "verdict": "ok"
+  },
+  {
+    "rule": "u-o",
+    "lang": "nl",
+    "en": "Hungary",
+    "form": "Hongarije",
+    "verdict": "ok"
+  },
+  {
+    "rule": "u-o",
+    "lang": "nl",
+    "en": "to support (back up)",
+    "form": "ondersteunen",
+    "verdict": "false-positive",
+    "note": "not cognate"
+  },
+  {
     "rule": "umlaut-e-ae",
     "lang": "de",
     "en": "length",
@@ -699,8 +1131,8 @@
     "lang": "de",
     "en": "to sew",
     "form": "nähen",
-    "verdict": "false-positive",
-    "note": "not cognate"
+    "verdict": "fixed",
+    "note": "not cognate; dropped by the cognate check"
   },
   {
     "rule": "v-b",
@@ -718,16 +1150,30 @@
   },
   {
     "rule": "w-loss",
+    "lang": "da",
+    "en": "word",
+    "form": "Ord",
+    "verdict": "ok"
+  },
+  {
+    "rule": "w-loss",
     "lang": "nb",
     "en": "worm",
     "form": "orm",
     "verdict": "ok"
   },
   {
-    "rule": "w-loss",
-    "lang": "da",
-    "en": "word",
-    "form": "Ord",
+    "rule": "w-v",
+    "lang": "is",
+    "en": "twin",
+    "form": "tvíburi",
+    "verdict": "ok"
+  },
+  {
+    "rule": "w-v",
+    "lang": "nb",
+    "en": "to weigh",
+    "form": "veie",
     "verdict": "ok"
   },
   {
@@ -745,10 +1191,17 @@
     "verdict": "ok"
   },
   {
-    "rule": "y-g",
+    "rule": "wh-w",
+    "lang": "af",
+    "en": "white",
+    "form": "wit",
+    "verdict": "ok"
+  },
+  {
+    "rule": "x-ks",
     "lang": "nb",
-    "en": "yellow",
-    "form": "gul",
+    "en": "ox",
+    "form": "okse",
     "verdict": "ok"
   },
   {
@@ -759,115 +1212,25 @@
     "verdict": "ok"
   },
   {
-    "rule": "t-z",
-    "lang": "de",
-    "en": "to show",
-    "form": "zeigen",
-    "verdict": "fixed",
-    "note": "the \"to\" of the infinitive was read as the t"
-  },
-  {
-    "rule": "t-z",
-    "lang": "de",
-    "en": "to count",
-    "form": "zählen",
-    "verdict": "fixed",
-    "note": "the \"to\" of the infinitive was read as the t"
-  },
-  {
-    "rule": "o-e",
-    "lang": "da",
-    "en": "to hope",
-    "form": "håbe",
-    "verdict": "fixed",
-    "note": "the final e is a suffix"
-  },
-  {
-    "rule": "o-e",
-    "lang": "da",
-    "en": "to come",
-    "form": "komme",
-    "verdict": "fixed",
-    "note": "the final e is a suffix"
-  },
-  {
-    "rule": "t-ss",
-    "lang": "de",
-    "en": "it is five o'clock",
-    "form": "es ist fünf Uhr",
-    "verdict": "fixed",
-    "note": "a phrase, aligned letter by letter"
-  },
-  {
-    "rule": "d-t",
-    "lang": "de",
-    "en": "United States",
-    "form": "Vereinigten Staaten",
-    "verdict": "fixed",
-    "note": "a phrase, aligned letter by letter"
-  },
-  {
-    "rule": "sh-sch",
-    "lang": "nl",
-    "en": "fish",
-    "form": "visch",
-    "verdict": "fixed",
-    "note": "old spelling, modern Dutch is vis"
-  },
-  {
-    "rule": "sh-sch",
-    "lang": "nl",
-    "en": "fresh",
-    "form": "versch",
-    "verdict": "fixed",
-    "note": "old spelling, modern Dutch is vers"
-  },
-  {
-    "rule": "sh-sch",
-    "lang": "nl",
-    "en": "flesh",
-    "form": "vleesch",
-    "verdict": "fixed",
-    "note": "old spelling, modern Dutch is vlees"
-  },
-  {
-    "rule": "sh-sch",
-    "lang": "nl",
-    "en": "ash (2)",
-    "form": "asch",
-    "verdict": "fixed",
-    "note": "old spelling, modern Dutch is as"
-  },
-  {
-    "rule": "sh-sch",
-    "lang": "nl",
-    "en": "wish",
-    "form": "wensch",
-    "verdict": "fixed",
-    "note": "old spelling, modern Dutch is wens"
-  },
-  {
-    "rule": "ch-k",
+    "rule": "y-g",
     "lang": "nb",
-    "en": "school",
-    "form": "skole",
-    "verdict": "fixed",
-    "note": "Greek ch, not the Germanic one"
+    "en": "yellow",
+    "form": "gul",
+    "verdict": "ok"
   },
   {
-    "rule": "ch-k",
-    "lang": "is",
-    "en": "school",
-    "form": "skóli",
-    "verdict": "fixed",
-    "note": "Greek ch, not the Germanic one"
+    "rule": "y-ig",
+    "lang": "de",
+    "en": "rusty",
+    "form": "rostig",
+    "verdict": "ok"
   },
   {
-    "rule": "ch-k",
-    "lang": "is",
-    "en": "Christian name",
-    "form": "skírnarnafn",
-    "verdict": "fixed",
-    "note": "Greek ch, not the Germanic one"
+    "rule": "y-ig",
+    "lang": "sv",
+    "en": "guilty",
+    "form": "skyldig",
+    "verdict": "ok",
+    "note": "the endings match; the stems are not cognate"
   }
 ]

@@ -12,6 +12,11 @@
       "af": "nie",
       "nb": "ikke",
       "is": "ekki"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -29,15 +34,9 @@
       "is": "of"
     },
     "rules": {
-      "da": [
-        "oo-o"
-      ],
       "de": [
         "t-z",
         "oo-u"
-      ],
-      "nb": [
-        "oo-o"
       ]
     }
   },
@@ -89,6 +88,11 @@
       "af": "goed",
       "nb": "godt",
       "is": "vel"
+    },
+    "rules": {
+      "is": [
+        "w-v"
+      ]
     }
   },
   {
@@ -151,8 +155,8 @@
       "is": "jafnvel"
     },
     "rules": {
-      "de": [
-        "v-b"
+      "sv": [
+        "e-ae"
       ]
     }
   }

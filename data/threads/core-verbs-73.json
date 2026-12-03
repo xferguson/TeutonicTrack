@@ -15,7 +15,11 @@
     },
     "rules": {
       "nl": [
-        "f-v"
+        "f-v",
+        "gh-ch"
+      ],
+      "de": [
+        "gh-ch"
       ]
     }
   },
@@ -47,6 +51,31 @@
       "af": "adverteer",
       "nb": "annonsere",
       "is": "auglýsa"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings",
+        "latin-verbs"
+      ],
+      "da": [
+        "lost-endings",
+        "latin-verbs"
+      ],
+      "nl": [
+        "lost-endings",
+        "latin-verbs"
+      ],
+      "de": [
+        "lost-endings",
+        "latin-verbs"
+      ],
+      "af": [
+        "latin-verbs"
+      ],
+      "nb": [
+        "lost-endings",
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -64,12 +93,6 @@
       "is": "leggja í bleyti"
     },
     "rules": {
-      "nl": [
-        "o-ee"
-      ],
-      "de": [
-        "o-ei"
-      ],
       "af": [
         "o-ee"
       ]
@@ -88,6 +111,11 @@
       "af": "afskei",
       "nb": "skille ut",
       "is": "seyta"
+    },
+    "rules": {
+      "af": [
+        "c-k"
+      ]
     }
   },
   {
@@ -118,6 +146,21 @@
       "af": "inent",
       "nb": "vaksinere",
       "is": "bólusetja"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings",
+        "latin-verbs"
+      ],
+      "da": [
+        "lost-endings",
+        "latin-verbs"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings",
+        "latin-verbs"
+      ]
     }
   },
   {

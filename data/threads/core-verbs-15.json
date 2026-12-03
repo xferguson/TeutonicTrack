@@ -16,25 +16,31 @@
     "rules": {
       "sv": [
         "th-t",
-        "nk-kk"
+        "nk-kk",
+        "lost-endings"
       ],
       "da": [
         "th-t",
-        "nk-kk"
+        "nk-kk",
+        "lost-endings"
       ],
       "nl": [
-        "th-d"
+        "th-d",
+        "lost-endings"
       ],
       "de": [
-        "th-d"
+        "th-d",
+        "lost-endings"
       ],
       "nb": [
         "th-t",
-        "nk-kk"
+        "nk-kk",
+        "lost-endings"
       ],
       "is": [
         "th-thorn",
-        "nk-kk"
+        "nk-kk",
+        "lost-endings"
       ]
     }
   },
@@ -51,6 +57,11 @@
       "af": "beëindig",
       "nb": "avslutte",
       "is": "ljúka"
+    },
+    "rules": {
+      "nb": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -66,6 +77,20 @@
       "af": "lyk",
       "nb": "synes",
       "is": "virðast"
+    },
+    "rules": {
+      "da": [
+        "ee-ju"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "ee-ju"
+      ]
     }
   },
   {
@@ -96,6 +121,19 @@
       "af": "bestaan",
       "nb": "eksistere",
       "is": "vera til"
+    },
+    "rules": {
+      "sv": [
+        "latin-verbs"
+      ],
+      "da": [
+        "x-ks",
+        "latin-verbs"
+      ],
+      "nb": [
+        "x-ks",
+        "latin-verbs"
+      ]
     }
   },
   {

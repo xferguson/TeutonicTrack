@@ -12,6 +12,20 @@
       "af": "skuldig",
       "nb": "skyldig",
       "is": "sekur"
+    },
+    "rules": {
+      "sv": [
+        "y-ig"
+      ],
+      "da": [
+        "y-ig"
+      ],
+      "af": [
+        "y-ig"
+      ],
+      "nb": [
+        "y-ig"
+      ]
     }
   },
   {
@@ -72,6 +86,11 @@
       "af": "wakker",
       "nb": "våken",
       "is": "vakandi"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -117,6 +136,26 @@
       "af": "prakties",
       "nb": "praktisk",
       "is": "hagnýtur"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
     }
   }
 ]

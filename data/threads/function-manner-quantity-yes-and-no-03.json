@@ -12,14 +12,6 @@
       "af": "natuurlik",
       "nb": "selvfølgelig",
       "is": "auðvitað"
-    },
-    "rules": {
-      "sv": [
-        "ou-u"
-      ],
-      "da": [
-        "ou-u"
-      ]
     }
   },
   {
@@ -80,6 +72,23 @@
       "af": "direk",
       "nb": "direkte",
       "is": "beint"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
     }
   },
   {
@@ -95,6 +104,11 @@
       "af": "presies",
       "nb": "nøyaktig",
       "is": "nákvæmlega"
+    },
+    "rules": {
+      "nb": [
+        "c-k"
+      ]
     }
   },
   {
@@ -113,7 +127,8 @@
     },
     "rules": {
       "is": [
-        "ea-au"
+        "ea-au",
+        "ly-lich"
       ]
     }
   },
@@ -130,6 +145,14 @@
       "af": "waarskynlik",
       "nb": "sannsynligvis",
       "is": "líklega"
+    },
+    "rules": {
+      "de": [
+        "ly-lich"
+      ],
+      "af": [
+        "ly-lich"
+      ]
     }
   },
   {

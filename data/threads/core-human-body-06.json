@@ -14,8 +14,16 @@
       "is": "mjöðm"
     },
     "rules": {
+      "da": [
+        "lost-endings"
+      ],
       "de": [
-        "p-f"
+        "p-f",
+        "short-i-ue",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
       ]
     },
     "gender": {
@@ -41,6 +49,23 @@
       "nb": "hoste",
       "is": "hósti"
     },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -63,6 +88,11 @@
       "af": "kaak",
       "nb": "kjeve",
       "is": "kjálki"
+    },
+    "rules": {
+      "nb": [
+        "aw-g"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -116,6 +146,12 @@
       "is": "haka"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
       "nl": [
         "ch-k"
       ],
@@ -124,6 +160,12 @@
       ],
       "af": [
         "ch-k"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     },
     "gender": {
@@ -148,6 +190,31 @@
       "af": "traan",
       "nb": "tåre",
       "is": "tár"
+    },
+    "rules": {
+      "sv": [
+        "ee-aa"
+      ],
+      "da": [
+        "ee-aa",
+        "lost-endings"
+      ],
+      "nl": [
+        "ee-aa"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "ee-aa"
+      ],
+      "nb": [
+        "ee-aa",
+        "lost-endings"
+      ],
+      "is": [
+        "ee-aa"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -174,7 +241,14 @@
     },
     "rules": {
       "da": [
-        "p-b"
+        "p-b",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
       ]
     },
     "gender": {

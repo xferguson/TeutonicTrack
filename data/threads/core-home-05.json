@@ -36,6 +36,22 @@
       "nb": "stearinlys",
       "is": "kerti"
     },
+    "rules": {
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",
@@ -60,6 +76,9 @@
       "is": "gufa"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "nl": [
         "ea-oo"
       ],
@@ -136,6 +155,23 @@
       "nb": "lampe",
       "is": "lampi"
     },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -158,6 +194,26 @@
       "af": "balkon",
       "nb": "balkong",
       "is": "svalir"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -204,6 +260,20 @@
       "af": "kussing",
       "nb": "pute",
       "is": "púði"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",

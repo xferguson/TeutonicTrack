@@ -37,7 +37,8 @@
         "oo-o"
       ],
       "is": [
-        "oo-o-acute"
+        "oo-o-acute",
+        "is-ur"
       ]
     },
     "gender": {
@@ -88,23 +89,33 @@
     },
     "rules": {
       "sv": [
-        "ou-u"
+        "ou-u",
+        "nasal-loss"
       ],
       "da": [
         "th-d",
-        "ou-u"
+        "ou-u",
+        "nasal-loss"
       ],
       "nl": [
-        "th-d"
+        "th-d",
+        "nasal-loss"
       ],
       "de": [
-        "th-d"
+        "th-d",
+        "nasal-loss"
       ],
       "af": [
-        "th-d"
+        "th-d",
+        "nasal-loss"
       ],
       "nb": [
-        "ou-u"
+        "ou-u",
+        "nasal-loss"
+      ],
+      "is": [
+        "nasal-loss",
+        "is-ur"
       ]
     },
     "gender": {
@@ -239,6 +250,17 @@
       "nb": "hjerne",
       "is": "heili"
     },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -261,6 +283,20 @@
       "af": "neus",
       "nb": "nese",
       "is": "nef"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

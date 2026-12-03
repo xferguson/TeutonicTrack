@@ -82,6 +82,15 @@
       "nb": "planovergang",
       "is": "járnbrautarvegamót"
     },
+    "rules": {
+      "sv": [
+        "e-ae",
+        "breaking"
+      ],
+      "is": [
+        "breaking"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -104,6 +113,11 @@
       "af": "pedaal",
       "nb": "pedal",
       "is": "pedali"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

@@ -14,11 +14,18 @@
       "is": "éta"
     },
     "rules": {
-      "da": [
-        "t-d"
+      "sv": [
+        "lost-endings"
       ],
-      "de": [
-        "t-ss"
+      "da": [
+        "t-d",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },
@@ -50,6 +57,16 @@
       "af": "respekteer",
       "nb": "respektere",
       "is": "virða"
+    },
+    "rules": {
+      "af": [
+        "c-k",
+        "latin-verbs"
+      ],
+      "nb": [
+        "c-k",
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -82,14 +99,26 @@
       "is": "þvo"
     },
     "rules": {
+      "sv": [
+        "w-v",
+        "lost-endings"
+      ],
       "da": [
-        "sh-sk"
+        "sh-sk",
+        "w-v",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
       ],
       "de": [
-        "sh-sch"
+        "sh-sch",
+        "lost-endings"
       ],
       "nb": [
-        "sh-sk"
+        "sh-sk",
+        "w-v",
+        "lost-endings"
       ]
     }
   },
@@ -108,8 +137,12 @@
       "is": "þvo sér"
     },
     "rules": {
+      "nl": [
+        "lost-endings"
+      ],
       "de": [
-        "sh-sch"
+        "sh-sch",
+        "lost-endings"
       ]
     }
   },

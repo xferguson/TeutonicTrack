@@ -35,6 +35,11 @@
       "af": "uitsluit",
       "nb": "utelukke",
       "is": "útiloka"
+    },
+    "rules": {
+      "sv": [
+        "e-ae"
+      ]
     }
   },
   {
@@ -50,6 +55,11 @@
       "af": "uitstel",
       "nb": "utsette",
       "is": "fresta"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -68,13 +78,19 @@
     },
     "rules": {
       "sv": [
-        "ou-u"
+        "ou-u",
+        "lost-endings"
       ],
       "da": [
-        "ou-u"
+        "ou-u",
+        "lost-endings"
       ],
       "nb": [
-        "ou-u"
+        "ou-u",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },
@@ -91,6 +107,21 @@
       "af": "kloof",
       "nb": "splitte",
       "is": "kljúfa"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "st-sht",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -136,17 +167,6 @@
       "af": "braai",
       "nb": "steke",
       "is": "steikja"
-    },
-    "rules": {
-      "sv": [
-        "o-e"
-      ],
-      "da": [
-        "o-e"
-      ],
-      "is": [
-        "o-ei"
-      ]
     }
   }
 ]

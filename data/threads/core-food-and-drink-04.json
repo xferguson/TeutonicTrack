@@ -13,6 +13,11 @@
       "nb": "iskrem",
       "is": "ís"
     },
+    "rules": {
+      "nb": [
+        "c-s"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -35,6 +40,23 @@
       "af": "ham",
       "nb": "skinke",
       "is": "skinka"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -129,9 +151,6 @@
       ],
       "nb": [
         "ay-ag"
-      ],
-      "is": [
-        "ay-ag"
       ]
     },
     "gender": {
@@ -179,6 +198,14 @@
       "af": "mosterd",
       "nb": "sennep",
       "is": "sinnep"
+    },
+    "rules": {
+      "nl": [
+        "u-o"
+      ],
+      "af": [
+        "u-o"
+      ]
     },
     "gender": {
       "sv": "c",

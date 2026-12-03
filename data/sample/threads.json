@@ -21,27 +21,29 @@
     "id": "we",
     "tier": "function",
     "gloss": "we",
-    "forms": { "en": "we", "de": "wir", "nl": "wij", "af": "ons", "sv": "vi", "nb": "vi", "da": "vi", "is": "við" }
+    "forms": { "en": "we", "de": "wir", "nl": "wij", "af": "ons", "sv": "vi", "nb": "vi", "da": "vi", "is": "við" },
+    "rules": { "sv": ["w-v"], "nb": ["w-v"], "da": ["w-v"], "is": ["w-v"] }
   },
   {
     "id": "what",
     "tier": "function",
     "gloss": "what?",
     "forms": { "en": "what", "de": "was", "nl": "wat", "af": "wat", "sv": "vad", "nb": "hva", "da": "hvad", "is": "hvað" },
-    "rules": { "de": ["t-ss"], "nb": ["wh-hv"], "da": ["wh-hv", "t-d"], "is": ["wh-hv"] }
+    "rules": { "de": ["t-ss", "wh-w"], "nl": ["wh-w"], "af": ["wh-w"], "nb": ["wh-hv"], "da": ["wh-hv", "t-d"], "is": ["wh-hv"] }
   },
   {
     "id": "who",
     "tier": "function",
     "gloss": "who?",
     "forms": { "en": "who", "de": "wer", "nl": "wie", "af": "wie", "sv": "vem", "nb": "hvem", "da": "hvem", "is": "hver" },
-    "rules": { "nb": ["wh-hv"], "da": ["wh-hv"], "is": ["wh-hv"] }
+    "rules": { "de": ["wh-w"], "nl": ["wh-w"], "af": ["wh-w"], "nb": ["wh-hv"], "da": ["wh-hv"], "is": ["wh-hv"] }
   },
   {
     "id": "not",
     "tier": "function",
     "gloss": "not",
-    "forms": { "en": "not", "de": "nicht", "nl": "niet", "af": "nie", "sv": "inte", "nb": "ikke", "da": "ikke", "is": "ekki" }
+    "forms": { "en": "not", "de": "nicht", "nl": "niet", "af": "nie", "sv": "inte", "nb": "ikke", "da": "ikke", "is": "ekki" },
+    "rules": { "sv": ["lost-endings"] }
   },
   {
     "id": "in",
@@ -74,7 +76,7 @@
     "tier": "core",
     "gloss": "water",
     "forms": { "en": "water", "de": "Wasser", "nl": "water", "af": "water", "sv": "vatten", "nb": "vann", "da": "vand", "is": "vatn" },
-    "rules": { "de": ["t-ss"] }
+    "rules": { "de": ["t-ss"], "sv": ["w-v"], "da": ["w-v"], "is": ["w-v"] }
   },
   {
     "id": "three",
@@ -128,33 +130,35 @@
     "id": "come",
     "tier": "core",
     "gloss": "to come",
-    "forms": { "en": "come", "de": "kommen", "nl": "komen", "af": "kom", "sv": "komma", "nb": "komme", "da": "komme", "is": "koma" }
+    "forms": { "en": "come", "de": "kommen", "nl": "komen", "af": "kom", "sv": "komma", "nb": "komme", "da": "komme", "is": "koma" },
+    "rules": { "de": ["c-k", "lost-endings"], "nl": ["c-k", "lost-endings"], "af": ["c-k"], "sv": ["c-k", "lost-endings"], "nb": ["c-k", "lost-endings"], "da": ["c-k", "lost-endings"], "is": ["c-k", "lost-endings"] }
   },
   {
     "id": "drink",
     "tier": "core",
     "gloss": "to drink",
     "forms": { "en": "drink", "de": "trinken", "nl": "drinken", "af": "drink", "sv": "dricka", "nb": "drikke", "da": "drikke", "is": "drekka" },
-    "rules": { "de": ["d-t"], "sv": ["nk-kk"], "nb": ["nk-kk"], "da": ["nk-kk"], "is": ["nk-kk"] }
+    "rules": { "de": ["d-t", "lost-endings"], "nl": ["lost-endings"], "sv": ["nk-kk", "lost-endings"], "nb": ["nk-kk", "lost-endings"], "da": ["nk-kk", "lost-endings"], "is": ["nk-kk", "lost-endings"] }
   },
   {
     "id": "give",
     "tier": "core",
     "gloss": "to give",
     "forms": { "en": "give", "de": "geben", "nl": "geven", "af": "gee", "sv": "ge", "nb": "gi", "da": "give", "is": "gefa" },
-    "rules": { "de": ["v-b"] }
+    "rules": { "de": ["v-b", "lost-endings"], "nl": ["lost-endings"], "da": ["lost-endings"], "is": ["lost-endings"] }
   },
   {
     "id": "green",
     "tier": "core",
     "gloss": "green (colour)",
-    "forms": { "en": "green", "de": "grün", "nl": "groen", "af": "groen", "sv": "grön", "nb": "grønn", "da": "grøn", "is": "grænn" }
+    "forms": { "en": "green", "de": "grün", "nl": "groen", "af": "groen", "sv": "grön", "nb": "grønn", "da": "grøn", "is": "grænn" },
+    "rules": { "de": ["ee-umlaut"], "nl": ["ee-umlaut"], "af": ["ee-umlaut"], "sv": ["ee-umlaut"], "nb": ["ee-umlaut"], "da": ["ee-umlaut"], "is": ["ee-ae", "is-ur"] }
   },
   {
     "id": "sun",
     "tier": "core",
     "gloss": "sun",
     "forms": { "en": "sun", "de": "Sonne", "nl": "zon", "af": "son", "sv": "sol", "nb": "sol", "da": "sol", "is": "sól" },
-    "rules": { "nl": ["s-z"] }
+    "rules": { "de": ["lost-endings"], "nl": ["s-z", "u-o"], "af": ["u-o"] }
   }
 ]

@@ -83,6 +83,9 @@
       ],
       "nb": [
         "sh-sk"
+      ],
+      "is": [
+        "lost-endings"
       ]
     },
     "gender": {
@@ -154,6 +157,17 @@
       "nb": "økning",
       "is": "aukning"
     },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",
@@ -180,14 +194,20 @@
     "rules": {
       "da": [
         "th-d",
-        "p-b"
+        "p-b",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
       ],
       "de": [
         "p-f",
-        "d-t"
+        "d-t",
+        "lost-endings"
       ],
       "nb": [
-        "th-d"
+        "th-d",
+        "lost-endings"
       ]
     },
     "gender": {

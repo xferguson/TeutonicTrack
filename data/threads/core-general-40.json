@@ -36,6 +36,14 @@
       "nb": "utvidelse",
       "is": "útþensla"
     },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -129,18 +137,6 @@
       "is": "samúð"
     },
     "rules": {
-      "sv": [
-        "th-d"
-      ],
-      "da": [
-        "th-d"
-      ],
-      "de": [
-        "th-d"
-      ],
-      "nb": [
-        "th-d"
-      ],
       "is": [
         "th-eth"
       ]

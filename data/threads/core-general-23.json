@@ -14,11 +14,23 @@
       "is": "flótti"
     },
     "rules": {
+      "sv": [
+        "ee-ju"
+      ],
       "nl": [
-        "f-v"
+        "f-v",
+        "gh-ch"
+      ],
+      "de": [
+        "gh-ch"
       ],
       "af": [
-        "f-v"
+        "f-v",
+        "gh-ch"
+      ],
+      "is": [
+        "ght-tt",
+        "lost-endings"
       ]
     },
     "gender": {

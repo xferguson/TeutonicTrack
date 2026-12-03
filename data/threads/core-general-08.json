@@ -13,14 +13,6 @@
       "nb": "råd",
       "is": "ráð"
     },
-    "rules": {
-      "de": [
-        "d-t"
-      ],
-      "is": [
-        "d-eth"
-      ]
-    },
     "gender": {
       "sv": "n",
       "da": "n",

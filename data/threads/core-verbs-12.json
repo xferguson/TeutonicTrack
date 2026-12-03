@@ -27,6 +27,14 @@
       "af": "hardloop",
       "nb": "løpe",
       "is": "hlaupa"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -62,6 +70,11 @@
       "af": "toets",
       "nb": "prøve",
       "is": "prófa"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
     }
   },
   {

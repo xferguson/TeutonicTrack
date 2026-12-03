@@ -64,6 +64,26 @@
       "nb": "ål",
       "is": "áll"
     },
+    "rules": {
+      "sv": [
+        "ee-aa"
+      ],
+      "da": [
+        "ee-aa"
+      ],
+      "nl": [
+        "ee-aa"
+      ],
+      "de": [
+        "ee-aa"
+      ],
+      "nb": [
+        "ee-aa"
+      ],
+      "is": [
+        "ee-aa"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -86,6 +106,29 @@
       "af": "klou",
       "nb": "klo",
       "is": "kló"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -132,6 +175,11 @@
       "af": "mot",
       "nb": "møll",
       "is": "mölfluga"
+    },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -186,6 +234,14 @@
       "af": "perdeby",
       "nb": "veps",
       "is": "geitungur"
+    },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "w-v"
+      ]
     },
     "gender": {
       "sv": "c",

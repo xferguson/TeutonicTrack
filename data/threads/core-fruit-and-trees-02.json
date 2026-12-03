@@ -13,6 +13,11 @@
       "nb": "kjerne",
       "is": "kjarni"
     },
+    "rules": {
+      "sv": [
+        "e-ae"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -36,6 +41,11 @@
       "nb": "appelsin",
       "is": "appelsína"
     },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -58,6 +68,11 @@
       "af": "bessie",
       "nb": "bær",
       "is": "ber"
+    },
+    "rules": {
+      "sv": [
+        "e-ae"
+      ]
     },
     "gender": {
       "sv": "n",
@@ -131,6 +146,9 @@
     "rules": {
       "nl": [
         "i-ij"
+      ],
+      "is": [
+        "lost-endings"
       ]
     },
     "gender": {
@@ -164,13 +182,15 @@
         "sh-sk"
       ],
       "de": [
-        "sh-sch"
+        "sh-sch",
+        "lost-endings"
       ],
       "nb": [
         "sh-sk"
       ],
       "is": [
-        "sh-sk"
+        "sh-sk",
+        "is-ur"
       ]
     },
     "gender": {
@@ -200,17 +220,26 @@
       "sv": [
         "ch-k"
       ],
+      "da": [
+        "ee-umlaut"
+      ],
       "nl": [
         "ch-k"
+      ],
+      "de": [
+        "lost-endings"
       ],
       "af": [
         "ch-k"
       ],
       "nb": [
-        "ch-k"
+        "ch-k",
+        "ee-umlaut"
       ],
       "is": [
-        "ch-k"
+        "ch-k",
+        "ea-ey",
+        "lost-endings"
       ]
     },
     "gender": {

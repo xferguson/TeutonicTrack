@@ -17,8 +17,8 @@
       "nl": [
         "f-v"
       ],
-      "af": [
-        "f-v"
+      "is": [
+        "is-ur"
       ]
     }
   },
@@ -65,6 +65,11 @@
       "af": "eetbaar",
       "nb": "spiselig",
       "is": "ætur"
+    },
+    "rules": {
+      "sv": [
+        "e-ae"
+      ]
     }
   },
   {
@@ -82,8 +87,16 @@
       "is": "rykugur"
     },
     "rules": {
+      "sv": [
+        "y-ig"
+      ],
+      "nl": [
+        "u-o",
+        "y-ig"
+      ],
       "de": [
-        "d-t"
+        "d-t",
+        "y-ig"
       ]
     }
   },
@@ -117,8 +130,21 @@
       "is": "syfjaður"
     },
     "rules": {
+      "da": [
+        "ee-umlaut",
+        "y-ig"
+      ],
       "de": [
-        "p-f"
+        "p-f",
+        "s-sch",
+        "y-ig"
+      ],
+      "nb": [
+        "ee-umlaut",
+        "y-ig"
+      ],
+      "is": [
+        "ee-ju"
       ]
     }
   },

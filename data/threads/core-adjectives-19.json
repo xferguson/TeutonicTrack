@@ -42,11 +42,6 @@
       "af": "geskik",
       "nb": "passende",
       "is": "hentugur"
-    },
-    "rules": {
-      "de": [
-        "t-ss"
-      ]
     }
   },
   {
@@ -62,11 +57,6 @@
       "af": "getrou",
       "nb": "trofast",
       "is": "trúr"
-    },
-    "rules": {
-      "sv": [
-        "ay-ag"
-      ]
     }
   },
   {
@@ -82,6 +72,11 @@
       "af": "swanger",
       "nb": "gravid",
       "is": "þunguð"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -100,10 +95,19 @@
     },
     "rules": {
       "sv": [
-        "nk-kk"
+        "nk-kk",
+        "lost-endings"
       ],
       "da": [
-        "nk-kk"
+        "nk-kk",
+        "lost-endings"
+      ],
+      "nl": [
+        "u-o",
+        "lost-endings"
+      ],
+      "af": [
+        "u-o"
       ],
       "is": [
         "nk-kk"

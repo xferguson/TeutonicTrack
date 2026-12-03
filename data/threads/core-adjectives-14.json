@@ -32,7 +32,8 @@
       ],
       "is": [
         "d-eth",
-        "o-ei"
+        "o-ei",
+        "is-ur"
       ]
     }
   },
@@ -49,6 +50,20 @@
       "af": "lewendig",
       "nb": "levende",
       "is": "lifandi"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -104,11 +119,21 @@
       "is": "veikburða"
     },
     "rules": {
+      "sv": [
+        "w-v"
+      ],
       "da": [
+        "w-v",
         "k-g"
       ],
       "de": [
         "k-ch"
+      ],
+      "nb": [
+        "w-v"
+      ],
+      "is": [
+        "w-v"
       ]
     }
   },
@@ -125,6 +150,18 @@
       "af": "spesiaal",
       "nb": "spesiell",
       "is": "sérstakur"
+    },
+    "rules": {
+      "sv": [
+        "c-s",
+        "e-ae"
+      ],
+      "af": [
+        "c-s"
+      ],
+      "nb": [
+        "c-s"
+      ]
     }
   },
   {
@@ -172,13 +209,25 @@
       "is": "vingjarnlegur"
     },
     "rules": {
+      "sv": [
+        "ly-lich"
+      ],
+      "da": [
+        "ly-lich"
+      ],
       "nl": [
         "f-v",
         "ee-ie"
       ],
+      "de": [
+        "ly-lich"
+      ],
       "af": [
         "f-v",
         "ee-ie"
+      ],
+      "nb": [
+        "ly-lich"
       ]
     }
   }

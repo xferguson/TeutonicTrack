@@ -12,6 +12,11 @@
       "af": "verteenwoordig",
       "nb": "representere",
       "is": "tákna"
+    },
+    "rules": {
+      "nb": [
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -42,6 +47,11 @@
       "af": "herinner",
       "nb": "minne",
       "is": "minna"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -117,6 +127,17 @@
       "af": "proe",
       "nb": "smake",
       "is": "bragða"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     }
   }
 ]

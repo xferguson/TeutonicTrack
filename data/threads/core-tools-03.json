@@ -14,11 +14,26 @@
       "is": "spaði"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
       "de": [
-        "d-t"
+        "d-t",
+        "st-sht",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
       ],
       "is": [
-        "d-eth"
+        "d-eth",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -43,6 +58,23 @@
       "af": "skroewedraaier",
       "nb": "skrutrekker",
       "is": "skrúfjárn"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -90,11 +122,6 @@
       "nb": "fiskesnøre",
       "is": "veiðilína"
     },
-    "rules": {
-      "nb": [
-        "i-i"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "n",
@@ -118,6 +145,11 @@
       "nb": "ljå",
       "is": "ljár"
     },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -140,11 +172,6 @@
       "af": "hengel",
       "nb": "fiskestang",
       "is": "veiðistöng"
-    },
-    "rules": {
-      "is": [
-        "d-eth"
-      ]
     },
     "gender": {
       "sv": "n",

@@ -27,6 +27,12 @@
       "af": "skil",
       "nb": "skrelle",
       "is": "flysja"
+    },
+    "rules": {
+      "is": [
+        "ee-ju",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -102,6 +108,17 @@
       "af": "uitbuit",
       "nb": "utnytte",
       "is": "nýta"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -117,6 +134,11 @@
       "af": "blameer",
       "nb": "klandre",
       "is": "ásaka"
+    },
+    "rules": {
+      "af": [
+        "latin-verbs"
+      ]
     }
   }
 ]

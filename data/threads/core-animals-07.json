@@ -14,8 +14,8 @@
       "is": "selur"
     },
     "rules": {
-      "nl": [
-        "s-z"
+      "is": [
+        "is-ur"
       ]
     },
     "gender": {
@@ -70,8 +70,8 @@
       "is": "padda"
     },
     "rules": {
-      "de": [
-        "d-t"
+      "da": [
+        "lost-endings"
       ]
     },
     "gender": {
@@ -120,6 +120,22 @@
       "nb": "okse",
       "is": "uxi"
     },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "x-ks",
+        "lost-endings"
+      ],
+      "nb": [
+        "x-ks",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -142,6 +158,20 @@
       "af": "skub",
       "nb": "skjell",
       "is": "hreistur"
+    },
+    "rules": {
+      "da": [
+        "c-k"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "n",
@@ -188,6 +218,17 @@
       "af": "mier",
       "nb": "maur",
       "is": "maur"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "is": [
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "c",

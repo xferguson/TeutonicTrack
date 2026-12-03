@@ -46,7 +46,9 @@
     },
     "rules": {
       "is": [
-        "d-eth"
+        "d-eth",
+        "w-v",
+        "is-ur"
       ]
     },
     "gender": {
@@ -83,6 +85,7 @@
         "o-ee"
       ],
       "de": [
+        "st-sht",
         "o-ei"
       ],
       "nb": [
@@ -168,6 +171,30 @@
       "af": "staal",
       "nb": "stål",
       "is": "stál"
+    },
+    "rules": {
+      "sv": [
+        "ee-aa"
+      ],
+      "da": [
+        "ee-aa"
+      ],
+      "nl": [
+        "ee-aa"
+      ],
+      "de": [
+        "st-sht",
+        "ee-aa"
+      ],
+      "af": [
+        "ee-aa"
+      ],
+      "nb": [
+        "ee-aa"
+      ],
+      "is": [
+        "ee-aa"
+      ]
     },
     "gender": {
       "sv": "n",

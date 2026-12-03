@@ -12,6 +12,27 @@
       "af": "steek",
       "nb": "stikke",
       "is": "stinga"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "st-sht",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -29,14 +50,8 @@
       "is": "anda"
     },
     "rules": {
-      "sv": [
-        "th-d"
-      ],
-      "da": [
-        "th-d"
-      ],
-      "nl": [
-        "th-d"
+      "nb": [
+        "lost-endings"
       ]
     }
   },
@@ -68,6 +83,29 @@
       "af": "steel",
       "nb": "stjele",
       "is": "stela"
+    },
+    "rules": {
+      "sv": [
+        "breaking",
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "st-sht",
+        "lost-endings"
+      ],
+      "nb": [
+        "breaking",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -85,8 +123,18 @@
       "is": "taka að sér"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "da": [
         "k-g"
+      ],
+      "nl": [
+        "u-o",
+        "lost-endings"
+      ],
+      "af": [
+        "u-o"
       ]
     }
   },
@@ -103,6 +151,23 @@
       "af": "raai",
       "nb": "gjette",
       "is": "giska"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -133,6 +198,23 @@
       "af": "kopieer",
       "nb": "kopiere",
       "is": "afrita"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
     }
   }
 ]

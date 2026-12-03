@@ -56,8 +56,27 @@
       "is": "dóttir"
     },
     "rules": {
+      "sv": [
+        "ght-tt"
+      ],
+      "da": [
+        "ght-tt"
+      ],
+      "nl": [
+        "gh-ch"
+      ],
       "de": [
-        "d-t"
+        "d-t",
+        "gh-ch"
+      ],
+      "af": [
+        "gh-ch"
+      ],
+      "nb": [
+        "ght-tt"
+      ],
+      "is": [
+        "ght-tt"
       ]
     },
     "gender": {
@@ -193,8 +212,15 @@
       "is": "systir"
     },
     "rules": {
+      "sv": [
+        "short-i-y"
+      ],
       "nl": [
-        "s-z"
+        "s-z",
+        "short-i-u"
+      ],
+      "is": [
+        "short-i-y"
       ]
     },
     "gender": {
