@@ -6,14 +6,14 @@ import { fakeSpeech } from './support/speech';
 interface OddSet {
   id: string;
   gloss: string;
-  items: { lang: string; form: string }[];
+  items: { lang: string; form: string; gender?: string }[];
   odd: string;
   reason: string;
 }
 const data = JSON.parse(readFileSync(new URL('../data/drift/drift.json', import.meta.url), 'utf8')) as { oddSets: OddSet[] };
 
-const modes = (page: Page) => page.getByRole('group', { name: 'Modes' });
-const oddMode = (page: Page) => modes(page).getByRole('button', { name: 'Odd one out' });
+const modes = (page: Page) => page.getByRole('group', { name: 'Game' });
+const oddMode = (page: Page) => modes(page).getByRole('button', { name: /^Odd one out/ });
 const question = (page: Page) => page.getByRole('heading', { level: 3, name: /^Which of these words for .+ is the odd one out\?$/ });
 const reveal = (page: Page) => page.getByRole('status').filter({ hasText: 'odd one out' });
 
@@ -51,17 +51,18 @@ async function open(page: Page, n = 5) {
 const stored = (page: Page, key: string) =>
   readStore<Record<string, { seen: number; correct: number }>>(page, 'drift', key);
 
-test('before five pairs are right it is listed with the reason, not offered', async ({ page }) => {
+test('before five pairs are right it is shown locked, with the reason, and cannot be chosen', async ({ page }) => {
   await seedPairs(page, 4);
   await expect(page.getByText(/Odd one out opens after you answer 5 pairs correctly/)).toContainText('4 so far');
-  await expect(oddMode(page)).toHaveCount(0);
-  await expect(modes(page).getByRole('button')).toHaveCount(1);
+  await expect(oddMode(page)).toBeDisabled();
+  await expect(oddMode(page)).toHaveAccessibleDescription(/opens after you answer 5 pairs correctly/);
+  await expect(modes(page).getByRole('button', { name: 'What does it mean?' })).toHaveAttribute('aria-pressed', 'true');
 });
 
 test('at five right pairs the mode is offered', async ({ page }) => {
   await seedPairs(page, 5);
   await expect(page.getByText(/Odd one out opens after/)).toHaveCount(0);
-  await expect(oddMode(page)).toBeVisible();
+  await expect(oddMode(page)).toBeEnabled();
   await expect(modes(page).getByRole('button', { name: 'What does it mean?' })).toHaveAttribute('aria-pressed', 'true');
 });
 
@@ -161,13 +162,38 @@ test('every option has its own accessible name, with its language', async ({ pag
   for (const item of set.items) await expect(byLang(page, item.lang)).toHaveAccessibleName(new RegExp(`^${item.form}, `));
 });
 
-test('each form carries its language, for screen readers and styling', async ({ page }) => {
+test('each form carries its language, for screen readers and styling, and shows its name', async ({ page }) => {
   await open(page);
   const set = await shown(page);
+  const names: Record<string, string> = { en: 'English', de: 'German', nl: 'Dutch', af: 'Afrikaans', sv: 'Swedish', nb: 'Norwegian Bokmål', da: 'Danish', is: 'Icelandic' };
   for (const item of set.items) {
-    await expect(byLang(page, item.lang)).toHaveText(item.form);
+    await expect(byLang(page, item.lang).locator('.drift-form')).toHaveText(item.form);
+    await expect(byLang(page, item.lang).locator('.word-lang')).toHaveText(names[item.lang]);
     await expect(byLang(page, item.lang)).toHaveClass(new RegExp(`lang-${item.lang}`));
   }
+});
+
+test('a noun is tinted by its gender, with its mark, and the key explains the colours', async ({ page }) => {
+  await open(page);
+  let set = await shown(page);
+  for (let i = 0; i < 30 && !set.items.some((it) => it.gender); i++) {
+    await form(page, oddForm(set)).tap();
+    await page.getByRole('button', { name: 'Next set' }).tap();
+    set = await shown(page);
+  }
+  const item = set.items.find((it) => it.gender)!;
+  expect(item, 'a set with a gendered noun').toBeDefined();
+  await expect(byLang(page, item.lang)).toHaveClass(/gendered/);
+  await expect(byLang(page, item.lang).locator('.gender-mark')).toHaveText(item.gender!);
+  await expect(page.locator('.gender-legend')).toBeVisible();
+});
+
+test('the answer comes into view with the next button focused', async ({ page }) => {
+  await open(page);
+  const set = await shown(page);
+  await form(page, oddForm(set)).tap();
+  await expect(reveal(page)).toBeInViewport();
+  await expect(page.getByRole('button', { name: 'Next set' })).toBeFocused();
 });
 
 test('with sound on, all four forms are spoken', async ({ page }) => {

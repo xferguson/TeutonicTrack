@@ -2,6 +2,7 @@
 @import './theme/tokens.css';
 @import './theme/fonts.css';
 @import './theme/base.css';
+@import './theme/controls.css';
 @import './theme/chrome.css';
 @import './theme/loom.css';
 @import './theme/settings.css';
