@@ -1,13 +1,72 @@
 [
   {
+    "id": "hearth",
+    "tier": "core",
+    "gloss": "hearth",
+    "forms": {
+      "en": "hearth",
+      "sv": "eldstad",
+      "da": "Arnested",
+      "nl": "haard",
+      "de": "Herd",
+      "af": "haard",
+      "nb": "ildsted",
+      "is": "arinn"
+    },
+    "rules": {
+      "nl": [
+        "th-d",
+        "ee-aa"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d",
+        "ee-aa"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "blind-roller",
+    "tier": "core",
+    "gloss": "blind (roller)",
+    "forms": {
+      "en": "blind (roller)",
+      "sv": "rullgardin",
+      "da": "Rullegardin",
+      "nl": "rolgordijn",
+      "de": "Rollgardine",
+      "af": "rolgordyn",
+      "nb": "rullegardin",
+      "is": "rúllugardína"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
     "id": "ash-tray",
     "tier": "core",
     "gloss": "ash tray",
     "forms": {
       "en": "ash tray",
-      "sv": "askopp",
+      "sv": "askkopp",
       "da": "Askebæger",
-      "nl": "aschbakje",
+      "nl": "asbak",
       "de": "Aschenbecher",
       "af": "asbak",
       "nb": "askebeger",
@@ -33,7 +92,7 @@
     "gender": {
       "sv": "c",
       "da": "n",
-      "nl": "n",
+      "nl": "c",
       "de": "m",
       "nb": "n",
       "is": "m"
@@ -76,34 +135,6 @@
     }
   },
   {
-    "id": "lavatory",
-    "tier": "core",
-    "gloss": "lavatory",
-    "forms": {
-      "en": "lavatory",
-      "sv": "W.C.",
-      "da": "Toilet",
-      "nl": "W.C.",
-      "de": "Abort",
-      "af": "toilet",
-      "nb": "toalett",
-      "is": "salerni"
-    },
-    "rules": {
-      "de": [
-        "v-b"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
     "id": "paraffin",
     "tier": "core",
     "gloss": "paraffin",
@@ -124,29 +155,6 @@
       "de": "n",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "pillow",
-    "tier": "core",
-    "gloss": "pillow",
-    "forms": {
-      "en": "pillow",
-      "sv": "huvudkudde",
-      "da": "Pude",
-      "nl": "oorkussen",
-      "de": "Kopfkissen",
-      "af": "kopkussing",
-      "nb": "hodepute",
-      "is": "koddi"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "n",
-      "nb": "c",
-      "is": "m"
     }
   },
   {
@@ -203,8 +211,8 @@
       "en": "methylated spirit",
       "sv": "denaturerad sprit",
       "da": "Sprit",
-      "nl": "brand-spiritus",
-      "de": "Brenn-spiritus",
+      "nl": "brandspiritus",
+      "de": "Brennspiritus",
       "af": "spiritus",
       "nb": "rødsprit",
       "is": "spritt"

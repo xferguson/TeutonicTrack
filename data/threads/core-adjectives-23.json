@@ -1,5 +1,66 @@
 [
   {
+    "id": "liquid-adj",
+    "tier": "core",
+    "gloss": "liquid (adjective)",
+    "forms": {
+      "en": "liquid (adjective)",
+      "sv": "flytande",
+      "da": "flydende",
+      "nl": "vloeibaar",
+      "de": "flüssig",
+      "af": "vloeibaar",
+      "nb": "flytende",
+      "is": "fljótandi"
+    }
+  },
+  {
+    "id": "western",
+    "tier": "core",
+    "gloss": "western",
+    "forms": {
+      "en": "western",
+      "sv": "västlig",
+      "da": "vestlig",
+      "nl": "westelijk",
+      "de": "westlich",
+      "af": "westelik",
+      "nb": "vestlig",
+      "is": "vestlægur"
+    },
+    "rules": {
+      "sv": [
+        "w-v",
+        "e-ae"
+      ],
+      "da": [
+        "w-v"
+      ],
+      "nb": [
+        "w-v"
+      ],
+      "is": [
+        "w-v",
+        "is-ur"
+      ]
+    }
+  },
+  {
+    "id": "mutual",
+    "tier": "core",
+    "gloss": "mutual",
+    "forms": {
+      "en": "mutual",
+      "sv": "ömsesidig",
+      "da": "gensidig",
+      "nl": "wederzijds",
+      "de": "gegenseitig",
+      "af": "wedersyds",
+      "nb": "gjensidig",
+      "is": "gagnkvæmur"
+    }
+  },
+  {
     "id": "furious",
     "tier": "core",
     "gloss": "furious",
@@ -44,18 +105,38 @@
     }
   },
   {
-    "id": "patient",
+    "id": "foreign",
     "tier": "core",
-    "gloss": "patient",
+    "gloss": "foreign",
     "forms": {
-      "en": "patient",
-      "sv": "talig",
-      "da": "tålmodig",
-      "nl": "geduldig",
-      "de": "geduldig",
-      "af": "geduldig",
-      "nb": "tålmodig",
-      "is": "þolinmóður"
+      "en": "foreign",
+      "sv": "utländsk",
+      "da": "udenlandsk",
+      "nl": "buitenlands",
+      "de": "ausländisch",
+      "af": "buitelands",
+      "nb": "utenlandsk",
+      "is": "erlendur"
+    }
+  },
+  {
+    "id": "raw",
+    "tier": "core",
+    "gloss": "raw",
+    "forms": {
+      "en": "raw",
+      "sv": "rå",
+      "da": "rå",
+      "nl": "rauw",
+      "de": "roh",
+      "af": "rou",
+      "nb": "rå",
+      "is": "hrár"
+    },
+    "rules": {
+      "is": [
+        "h-loss"
+      ]
     }
   },
   {
@@ -66,87 +147,11 @@
       "en": "comfortable",
       "sv": "bekväm",
       "da": "bekvem",
-      "nl": "behaagelijk",
+      "nl": "comfortabel",
       "de": "bequem",
       "af": "gemaklik",
       "nb": "bekvem",
       "is": "þægilegur"
-    }
-  },
-  {
-    "id": "narrow",
-    "tier": "core",
-    "gloss": "narrow",
-    "forms": {
-      "en": "narrow",
-      "sv": "smal",
-      "da": "smal",
-      "nl": "nauw",
-      "de": "schmal",
-      "af": "smal",
-      "nb": "smal",
-      "is": "mjór"
-    }
-  },
-  {
-    "id": "false",
-    "tier": "core",
-    "gloss": "false",
-    "forms": {
-      "en": "false",
-      "sv": "falsk",
-      "da": "falsk",
-      "nl": "valsch",
-      "de": "falsch",
-      "af": "vals",
-      "nb": "falsk",
-      "is": "falskur"
-    },
-    "rules": {
-      "nl": [
-        "f-v"
-      ],
-      "af": [
-        "f-v"
-      ],
-      "is": [
-        "is-ur"
-      ]
-    }
-  },
-  {
-    "id": "separate",
-    "tier": "core",
-    "gloss": "separate",
-    "forms": {
-      "en": "separate",
-      "sv": "skiljd",
-      "da": "særskilt",
-      "nl": "afzonderlijk",
-      "de": "getrennt",
-      "af": "afsonderlik",
-      "nb": "separat",
-      "is": "aðskilinn"
-    }
-  },
-  {
-    "id": "urgent",
-    "tier": "core",
-    "gloss": "urgent",
-    "forms": {
-      "en": "urgent",
-      "sv": "brådskande",
-      "da": "indtrængende",
-      "nl": "dringend",
-      "de": "dringend",
-      "af": "dringend",
-      "nb": "presserende",
-      "is": "brýnn"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ]
     }
   }
 ]

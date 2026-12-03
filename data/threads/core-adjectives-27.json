@@ -1,5 +1,70 @@
 [
   {
+    "id": "slim",
+    "tier": "core",
+    "gloss": "slim",
+    "forms": {
+      "en": "slim",
+      "sv": "slank",
+      "da": "slank",
+      "nl": "slank",
+      "de": "schlank",
+      "af": "slank",
+      "nb": "slank",
+      "is": "grannur"
+    },
+    "rules": {
+      "de": [
+        "s-sch"
+      ]
+    }
+  },
+  {
+    "id": "hollow",
+    "tier": "core",
+    "gloss": "hollow",
+    "forms": {
+      "en": "hollow",
+      "sv": "ihålig",
+      "da": "hul",
+      "nl": "hol",
+      "de": "hohl",
+      "af": "hol",
+      "nb": "hul",
+      "is": "holur"
+    }
+  },
+  {
+    "id": "absent",
+    "tier": "core",
+    "gloss": "absent",
+    "forms": {
+      "en": "absent",
+      "sv": "frånvarande",
+      "da": "fraværende",
+      "nl": "afwezig",
+      "de": "abwesend",
+      "af": "afwesig",
+      "nb": "fraværende",
+      "is": "fjarverandi"
+    }
+  },
+  {
+    "id": "unemployed",
+    "tier": "core",
+    "gloss": "unemployed",
+    "forms": {
+      "en": "unemployed",
+      "sv": "arbetslös",
+      "da": "arbejdsløs",
+      "nl": "werkloos",
+      "de": "arbeitslos",
+      "af": "werkloos",
+      "nb": "arbeidsløs",
+      "is": "atvinnulaus"
+    }
+  },
+  {
     "id": "agreeable",
     "tier": "core",
     "gloss": "agreeable",
@@ -72,71 +137,6 @@
       ],
       "nb": [
         "i-i"
-      ]
-    }
-  },
-  {
-    "id": "lean",
-    "tier": "core",
-    "gloss": "lean",
-    "forms": {
-      "en": "lean",
-      "sv": "mager",
-      "da": "mager",
-      "nl": "mager",
-      "de": "mager",
-      "af": "maer",
-      "nb": "mager",
-      "is": "magur"
-    }
-  },
-  {
-    "id": "pointed",
-    "tier": "core",
-    "gloss": "pointed",
-    "forms": {
-      "en": "pointed",
-      "sv": "spetsig",
-      "da": "spids",
-      "nl": "puntig",
-      "de": "spitz",
-      "af": "puntig",
-      "nb": "spiss",
-      "is": "oddhvass"
-    }
-  },
-  {
-    "id": "square-adj",
-    "tier": "core",
-    "gloss": "square (adjective)",
-    "forms": {
-      "en": "square (adjective)",
-      "sv": "fyrkantig",
-      "da": "firkantet",
-      "nl": "vierkant",
-      "de": "viereckig",
-      "af": "vierkantig",
-      "nb": "firkantet",
-      "is": "ferkantaður"
-    }
-  },
-  {
-    "id": "slim",
-    "tier": "core",
-    "gloss": "slim",
-    "forms": {
-      "en": "slim",
-      "sv": "smärt",
-      "da": "slank",
-      "nl": "slank",
-      "de": "schlank",
-      "af": "slank",
-      "nb": "slank",
-      "is": "grannur"
-    },
-    "rules": {
-      "de": [
-        "s-sch"
       ]
     }
   }

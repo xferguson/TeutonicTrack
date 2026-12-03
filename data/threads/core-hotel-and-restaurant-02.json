@@ -1,5 +1,57 @@
 [
   {
+    "id": "waiter",
+    "tier": "core",
+    "gloss": "waiter",
+    "forms": {
+      "en": "waiter",
+      "sv": "kypare",
+      "da": "Tjener",
+      "nl": "ober",
+      "de": "Kellner",
+      "af": "kelner",
+      "nb": "kelner",
+      "is": "þjónn"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings",
+        "er-are"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "menu",
+    "tier": "core",
+    "gloss": "menu",
+    "forms": {
+      "en": "menu",
+      "sv": "matsedel",
+      "da": "Spiseseddel",
+      "nl": "menukaart",
+      "de": "Speisekarte",
+      "af": "spyskaart",
+      "nb": "meny",
+      "is": "matseðill"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "tip",
     "tier": "core",
     "gloss": "tip",
@@ -69,58 +121,6 @@
     }
   },
   {
-    "id": "waiter",
-    "tier": "core",
-    "gloss": "waiter",
-    "forms": {
-      "en": "waiter",
-      "sv": "kypare",
-      "da": "Tjener",
-      "nl": "kellner",
-      "de": "Kellner",
-      "af": "kelner",
-      "nb": "kelner",
-      "is": "þjónn"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings",
-        "er-are"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "cloakroom",
-    "tier": "core",
-    "gloss": "cloakroom",
-    "forms": {
-      "en": "cloakroom",
-      "sv": "garderob",
-      "da": "Toilet",
-      "nl": "garderobe",
-      "de": "Garderobe",
-      "af": "garderobe",
-      "nb": "garderobe",
-      "is": "fatahengi"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
     "id": "porter",
     "tier": "core",
     "gloss": "porter",
@@ -144,18 +144,18 @@
     }
   },
   {
-    "id": "menu",
+    "id": "cloakroom",
     "tier": "core",
-    "gloss": "menu",
+    "gloss": "cloakroom",
     "forms": {
-      "en": "menu",
-      "sv": "matsedel",
-      "da": "Spiseseddel",
-      "nl": "spijskaart",
-      "de": "Speisekarte",
-      "af": "spyskaart",
-      "nb": "meny",
-      "is": "matseðill"
+      "en": "cloakroom",
+      "sv": "garderob",
+      "da": "Garderobe",
+      "nl": "garderobe",
+      "de": "Garderobe",
+      "af": "garderobe",
+      "nb": "garderobe",
+      "is": "fatahengi"
     },
     "gender": {
       "sv": "c",
@@ -163,7 +163,7 @@
       "nl": "c",
       "de": "f",
       "nb": "c",
-      "is": "m"
+      "is": "n"
     }
   },
   {

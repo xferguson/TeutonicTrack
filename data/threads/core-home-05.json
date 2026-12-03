@@ -1,25 +1,69 @@
 [
   {
-    "id": "furniture",
+    "id": "scales",
     "tier": "core",
-    "gloss": "furniture",
+    "gloss": "scales",
     "forms": {
-      "en": "furniture",
-      "sv": "möbler",
-      "da": "Møbler",
-      "nl": "meubelen",
-      "de": "Möbel",
-      "af": "meubels",
-      "nb": "møbler",
-      "is": "húsgögn"
+      "en": "scales",
+      "sv": "våg",
+      "da": "Vægt",
+      "nl": "weegschaal",
+      "de": "Waage",
+      "af": "weegskaal",
+      "nb": "vekt",
+      "is": "vog"
     },
     "gender": {
-      "sv": "pl",
-      "da": "pl",
-      "nl": "pl",
-      "de": "pl",
-      "nb": "pl",
-      "is": "pl"
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "cupboard",
+    "tier": "core",
+    "gloss": "cupboard",
+    "forms": {
+      "en": "cupboard",
+      "sv": "skåp",
+      "da": "Skab",
+      "nl": "kast",
+      "de": "Schrank",
+      "af": "kas",
+      "nb": "skap",
+      "is": "skápur"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k",
+        "p-b"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -245,43 +289,6 @@
       "de": "f",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "cushion",
-    "tier": "core",
-    "gloss": "cushion",
-    "forms": {
-      "en": "cushion",
-      "sv": "kudde",
-      "da": "Pude",
-      "nl": "kussen",
-      "de": "Kissen",
-      "af": "kussing",
-      "nb": "pute",
-      "is": "púði"
-    },
-    "rules": {
-      "sv": [
-        "c-k"
-      ],
-      "nl": [
-        "c-k"
-      ],
-      "de": [
-        "c-k"
-      ],
-      "af": [
-        "c-k"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "n",
-      "nb": "c",
-      "is": "m"
     }
   }
 ]

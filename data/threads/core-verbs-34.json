@@ -1,177 +1,211 @@
 [
   {
-    "id": "to-sign",
+    "id": "to-undertake",
     "tier": "core",
-    "gloss": "to sign",
+    "gloss": "to undertake",
     "forms": {
-      "en": "to sign",
-      "sv": "underteckna",
-      "da": "underskrive",
-      "nl": "onderteekenen",
-      "de": "unterschreiben",
-      "af": "onderteken",
-      "nb": "underskrive",
-      "is": "undirrita"
-    }
-  },
-  {
-    "id": "to-surprise",
-    "tier": "core",
-    "gloss": "to surprise",
-    "forms": {
-      "en": "to surprise",
-      "sv": "överraska",
-      "da": "overraske",
-      "nl": "verrassen",
-      "de": "überraschen",
-      "af": "verras",
-      "nb": "overraske",
-      "is": "koma á óvart"
-    }
-  },
-  {
-    "id": "to-hunt",
-    "tier": "core",
-    "gloss": "to hunt",
-    "forms": {
-      "en": "to hunt",
-      "sv": "jaga",
-      "da": "jage",
-      "nl": "jagen",
-      "de": "jagen",
-      "af": "jag",
-      "nb": "jakte",
-      "is": "veiða"
+      "en": "to undertake",
+      "sv": "företa",
+      "da": "foretage",
+      "nl": "ondernemen",
+      "de": "unternehmen",
+      "af": "onderneem",
+      "nb": "foreta",
+      "is": "taka að sér"
     },
     "rules": {
-      "sv": [
-        "lost-endings"
-      ],
       "da": [
-        "lost-endings"
+        "k-g"
       ],
       "nl": [
+        "u-o",
         "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-suppose",
-    "tier": "core",
-    "gloss": "to suppose",
-    "forms": {
-      "en": "to suppose",
-      "sv": "antaga",
-      "da": "antage",
-      "nl": "aannemen",
-      "de": "annehmen",
-      "af": "aanneem",
-      "nb": "anta",
-      "is": "gera ráð fyrir"
-    }
-  },
-  {
-    "id": "to-flee",
-    "tier": "core",
-    "gloss": "to flee",
-    "forms": {
-      "en": "to flee",
-      "sv": "fly",
-      "da": "flygte",
-      "nl": "vluchten",
-      "de": "fliehen",
-      "af": "vlug",
-      "nb": "flykte",
-      "is": "flýja"
-    },
-    "rules": {
-      "sv": [
-        "ee-ju"
-      ],
-      "da": [
-        "ee-ju"
-      ],
-      "nl": [
-        "f-v"
-      ],
-      "de": [
-        "ee-ie"
       ],
       "af": [
-        "f-v"
-      ],
-      "nb": [
-        "ee-ju"
-      ],
-      "is": [
-        "ee-ju"
+        "u-o"
       ]
     }
   },
   {
-    "id": "to-propose",
+    "id": "to-mix",
     "tier": "core",
-    "gloss": "to propose",
+    "gloss": "to mix",
     "forms": {
-      "en": "to propose",
-      "sv": "föreslå",
-      "da": "foreslå",
-      "nl": "voorstellen",
-      "de": "vorschlagen",
-      "af": "voorstel",
-      "nb": "foreslå",
-      "is": "leggja til"
+      "en": "to mix",
+      "sv": "blanda",
+      "da": "blande",
+      "nl": "mengen",
+      "de": "mischen",
+      "af": "meng",
+      "nb": "blande",
+      "is": "blanda"
     },
     "rules": {
-      "sv": [
-        "o-e"
-      ],
-      "da": [
-        "o-e"
-      ],
-      "nl": [
+      "de": [
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-please",
+    "id": "to-wake-trans",
     "tier": "core",
-    "gloss": "to please",
+    "gloss": "to wake (trans.)",
     "forms": {
-      "en": "to please",
-      "sv": "behaga",
-      "da": "behage",
-      "nl": "behagen",
-      "de": "gefallen",
-      "af": "behaag",
-      "nb": "behage",
-      "is": "gleðja"
+      "en": "to wake (trans.)",
+      "sv": "väcka",
+      "da": "vække",
+      "nl": "wekken",
+      "de": "wecken",
+      "af": "wakker maak",
+      "nb": "vekke",
+      "is": "vekja"
+    },
+    "rules": {
+      "sv": [
+        "w-v",
+        "lost-endings"
+      ],
+      "da": [
+        "w-v",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "w-v",
+        "lost-endings"
+      ],
+      "is": [
+        "w-v",
+        "lost-endings"
+      ]
     }
   },
   {
-    "id": "to-dry",
+    "id": "to-contribute",
     "tier": "core",
-    "gloss": "to dry",
+    "gloss": "to contribute",
     "forms": {
-      "en": "to dry",
-      "sv": "torka",
-      "da": "tørre",
-      "nl": "drogen",
-      "de": "trocknen",
-      "af": "droog",
-      "nb": "tørke",
-      "is": "þurrka"
+      "en": "to contribute",
+      "sv": "bidraga",
+      "da": "bidrage",
+      "nl": "bijdragen",
+      "de": "beitragen",
+      "af": "bydra",
+      "nb": "bidra",
+      "is": "leggja til"
+    }
+  },
+  {
+    "id": "to-repeat",
+    "tier": "core",
+    "gloss": "to repeat",
+    "forms": {
+      "en": "to repeat",
+      "sv": "upprepa",
+      "da": "gentage",
+      "nl": "herhalen",
+      "de": "wiederholen",
+      "af": "herhaal",
+      "nb": "gjenta",
+      "is": "endurtaka"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-swim",
+    "tier": "core",
+    "gloss": "to swim",
+    "forms": {
+      "en": "to swim",
+      "sv": "simma",
+      "da": "svømme",
+      "nl": "zwemmen",
+      "de": "schwimmen",
+      "af": "swem",
+      "nb": "svømme",
+      "is": "synda"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "w-v",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
       "de": [
-        "d-t"
+        "s-sch",
+        "lost-endings"
+      ],
+      "nb": [
+        "w-v",
+        "lost-endings"
+      ],
+      "is": [
+        "short-i-y",
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-cover",
+    "tier": "core",
+    "gloss": "to cover",
+    "forms": {
+      "en": "to cover",
+      "sv": "täcka",
+      "da": "dække",
+      "nl": "bedekken",
+      "de": "bedecken",
+      "af": "bedek",
+      "nb": "dekke",
+      "is": "hylja"
+    }
+  },
+  {
+    "id": "to-attract",
+    "tier": "core",
+    "gloss": "to attract",
+    "forms": {
+      "en": "to attract",
+      "sv": "dra till sig",
+      "da": "tiltrække",
+      "nl": "aantrekken",
+      "de": "anziehen",
+      "af": "aantrek",
+      "nb": "tiltrekke",
+      "is": "draga að sér"
+    },
+    "rules": {
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "nl": [
+        "c-k",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
       ]
     }
   }

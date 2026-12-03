@@ -1,5 +1,76 @@
 [
   {
+    "id": "soup",
+    "tier": "core",
+    "gloss": "soup",
+    "forms": {
+      "en": "soup",
+      "sv": "soppa",
+      "da": "Suppe",
+      "nl": "soep",
+      "de": "Suppe",
+      "af": "sop",
+      "nb": "suppe",
+      "is": "súpa"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "ou-u",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "ou-u",
+        "lost-endings"
+      ],
+      "is": [
+        "ou-u-acute",
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "ice-cream",
+    "tier": "core",
+    "gloss": "ice cream",
+    "forms": {
+      "en": "ice cream",
+      "sv": "glass",
+      "da": "Is",
+      "nl": "roomijs",
+      "de": "Eis",
+      "af": "roomys",
+      "nb": "iskrem",
+      "is": "ís"
+    },
+    "rules": {
+      "nb": [
+        "c-s"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "beverage",
     "tier": "core",
     "gloss": "beverage",
@@ -20,29 +91,6 @@
       "de": "n",
       "nb": "c",
       "is": "m"
-    }
-  },
-  {
-    "id": "meat",
-    "tier": "core",
-    "gloss": "meat",
-    "forms": {
-      "en": "meat",
-      "sv": "kött",
-      "da": "Kød",
-      "nl": "vleesch",
-      "de": "Fleisch",
-      "af": "vleis",
-      "nb": "kjøtt",
-      "is": "kjöt"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "n",
-      "de": "n",
-      "nb": "n",
-      "is": "n"
     }
   },
   {
@@ -108,7 +156,7 @@
       "sv": "sås",
       "da": "Sauce",
       "nl": "saus",
-      "de": "Sosse",
+      "de": "Soße",
       "af": "sous",
       "nb": "saus",
       "is": "sósa"
@@ -185,29 +233,29 @@
     }
   },
   {
-    "id": "cream",
+    "id": "evening-meal",
     "tier": "core",
-    "gloss": "cream",
+    "gloss": "evening meal",
     "forms": {
-      "en": "cream",
-      "sv": "grädde",
-      "da": "Fløde",
-      "nl": "room",
-      "de": "Rahm",
-      "af": "room",
-      "nb": "fløte",
-      "is": "rjómi"
+      "en": "evening meal",
+      "sv": "kvällsmat",
+      "da": "Aftensmad",
+      "nl": "avondeten",
+      "de": "Abendessen",
+      "af": "aandete",
+      "nb": "kveldsmat",
+      "is": "kvöldmatur"
     },
     "rules": {
-      "sv": [
-        "lost-endings"
+      "de": [
+        "v-b"
       ]
     },
     "gender": {
       "sv": "c",
       "da": "c",
-      "nl": "c",
-      "de": "m",
+      "nl": "n",
+      "de": "n",
       "nb": "c",
       "is": "m"
     }
@@ -233,38 +281,6 @@
       "de": "f",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "pepper",
-    "tier": "core",
-    "gloss": "pepper",
-    "forms": {
-      "en": "pepper",
-      "sv": "peppar",
-      "da": "Peber",
-      "nl": "peper",
-      "de": "Pfeffer",
-      "af": "peper",
-      "nb": "pepper",
-      "is": "pipar"
-    },
-    "rules": {
-      "da": [
-        "p-b"
-      ],
-      "de": [
-        "p-pf",
-        "p-f"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
     }
   }
 ]

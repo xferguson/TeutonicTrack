@@ -1,52 +1,21 @@
 [
   {
-    "id": "lawyer",
+    "id": "journalist",
     "tier": "core",
-    "gloss": "lawyer",
+    "gloss": "journalist",
     "forms": {
-      "en": "lawyer",
-      "sv": "advokat",
-      "da": "Sagfører",
-      "nl": "advocaat",
-      "de": "Rechtsanwalt",
-      "af": "prokureur",
-      "nb": "advokat",
-      "is": "lögfræðingur"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "singer",
-    "tier": "core",
-    "gloss": "singer",
-    "forms": {
-      "en": "singer",
-      "sv": "sängare",
-      "da": "Sanger",
-      "nl": "zanger",
-      "de": "Sänger",
-      "af": "sanger",
-      "nb": "sanger",
-      "is": "söngvari"
+      "en": "journalist",
+      "sv": "journalist",
+      "da": "Journalist",
+      "nl": "journalist",
+      "de": "Journalist",
+      "af": "joernalis",
+      "nb": "journalist",
+      "is": "blaðamaður"
     },
     "rules": {
-      "sv": [
-        "lost-endings",
-        "er-are"
-      ],
-      "nl": [
-        "s-z"
-      ],
-      "is": [
-        "lost-endings",
-        "er-are"
+      "af": [
+        "st-s"
       ]
     },
     "gender": {
@@ -82,6 +51,42 @@
     }
   },
   {
+    "id": "singer",
+    "tier": "core",
+    "gloss": "singer",
+    "forms": {
+      "en": "singer",
+      "sv": "sångare",
+      "da": "Sanger",
+      "nl": "zanger",
+      "de": "Sänger",
+      "af": "sanger",
+      "nb": "sanger",
+      "is": "söngvari"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings",
+        "er-are"
+      ],
+      "nl": [
+        "s-z"
+      ],
+      "is": [
+        "lost-endings",
+        "er-are"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "soldier",
     "tier": "core",
     "gloss": "soldier",
@@ -94,6 +99,29 @@
       "af": "soldaat",
       "nb": "soldat",
       "is": "hermaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "photographer",
+    "tier": "core",
+    "gloss": "photographer",
+    "forms": {
+      "en": "photographer",
+      "sv": "fotograf",
+      "da": "Fotograf",
+      "nl": "fotograaf",
+      "de": "Fotograf",
+      "af": "fotograaf",
+      "nb": "fotograf",
+      "is": "ljósmyndari"
     },
     "gender": {
       "sv": "c",
@@ -205,43 +233,6 @@
       "de": "m",
       "nb": "c",
       "is": "m"
-    }
-  },
-  {
-    "id": "caf",
-    "tier": "core",
-    "gloss": "café",
-    "forms": {
-      "en": "café",
-      "sv": "café",
-      "da": "Kafé",
-      "nl": "café",
-      "de": "Café",
-      "af": "kafee",
-      "nb": "kafé",
-      "is": "kaffihús"
-    },
-    "rules": {
-      "da": [
-        "c-k"
-      ],
-      "af": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k"
-      ],
-      "is": [
-        "c-k"
-      ]
-    },
-    "gender": {
-      "sv": "n",
-      "da": "c",
-      "nl": "n",
-      "de": "n",
-      "nb": "c",
-      "is": "n"
     }
   }
 ]

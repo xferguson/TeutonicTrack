@@ -1,104 +1,63 @@
 [
   {
-    "id": "ball",
+    "id": "origin",
     "tier": "core",
-    "gloss": "ball",
+    "gloss": "origin",
     "forms": {
-      "en": "ball",
-      "sv": "bol",
-      "da": "Kugle",
-      "nl": "kogel",
-      "de": "Kugel",
-      "af": "bal",
-      "nb": "kule",
-      "is": "kúla"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "laughter",
-    "tier": "core",
-    "gloss": "laughter",
-    "forms": {
-      "en": "laughter",
-      "sv": "skratt",
-      "da": "Latter",
-      "nl": "lach",
-      "de": "Lachen",
-      "af": "gelag",
-      "nb": "latter",
-      "is": "hlátur"
-    },
-    "rules": {
-      "da": [
-        "ght-tt"
-      ],
-      "nl": [
-        "gh-ch"
-      ],
-      "de": [
-        "gh-ch"
-      ],
-      "nb": [
-        "ght-tt"
-      ],
-      "is": [
-        "h-loss",
-        "ght-tt"
-      ]
+      "en": "origin",
+      "sv": "ursprung",
+      "da": "Oprindelse",
+      "nl": "oorsprong",
+      "de": "Ursprung",
+      "af": "oorsprong",
+      "nb": "opprinnelse",
+      "is": "uppruni"
     },
     "gender": {
       "sv": "n",
       "da": "c",
       "nl": "c",
-      "de": "n",
+      "de": "m",
       "nb": "c",
       "is": "m"
     }
   },
   {
-    "id": "opinion",
+    "id": "angle",
     "tier": "core",
-    "gloss": "opinion",
+    "gloss": "angle",
     "forms": {
-      "en": "opinion",
-      "sv": "mening",
-      "da": "Mening",
-      "nl": "meening",
-      "de": "Meinung",
-      "af": "mening",
-      "nb": "mening",
-      "is": "skoðun"
+      "en": "angle",
+      "sv": "vinkel",
+      "da": "Vinkel",
+      "nl": "hoek",
+      "de": "Winkel",
+      "af": "hoek",
+      "nb": "vinkel",
+      "is": "vinkill"
     },
     "gender": {
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "f",
+      "de": "m",
       "nb": "c",
-      "is": "f"
+      "is": "m"
     }
   },
   {
-    "id": "wish",
+    "id": "friendship",
     "tier": "core",
-    "gloss": "wish",
+    "gloss": "friendship",
     "forms": {
-      "en": "wish",
-      "sv": "önskan",
-      "da": "Ønske",
-      "nl": "wensch",
-      "de": "Wunsch",
-      "af": "wens",
-      "nb": "ønske",
-      "is": "ósk"
+      "en": "friendship",
+      "sv": "vänskap",
+      "da": "Venskab",
+      "nl": "vriendschap",
+      "de": "Freundschaft",
+      "af": "vriendskap",
+      "nb": "vennskap",
+      "is": "vinátta"
     },
     "rules": {
       "sv": [
@@ -106,125 +65,159 @@
       ],
       "da": [
         "sh-sk",
-        "lost-endings"
+        "p-b"
       ],
       "nl": [
-        "nasal-loss"
+        "sh-sch",
+        "f-v",
+        "ee-ie"
       ],
       "de": [
-        "sh-sch",
-        "nasal-loss"
+        "p-f",
+        "sh-sch"
       ],
       "af": [
-        "nasal-loss"
+        "sh-sk",
+        "f-v",
+        "ee-ie"
       ],
       "nb": [
-        "sh-sk",
-        "lost-endings"
+        "sh-sk"
       ],
       "is": [
-        "sh-sk"
+        "lost-endings"
       ]
     },
     "gender": {
       "sv": "c",
       "da": "n",
       "nl": "c",
-      "de": "m",
+      "de": "f",
       "nb": "n",
       "is": "f"
     }
   },
   {
-    "id": "pleasure",
+    "id": "crowd",
     "tier": "core",
-    "gloss": "pleasure",
+    "gloss": "crowd",
     "forms": {
-      "en": "pleasure",
-      "sv": "nöje",
-      "da": "Fornøjelse",
-      "nl": "vermaak",
-      "de": "Vergnügen",
-      "af": "genot",
-      "nb": "fornøyelse",
-      "is": "ánægja"
+      "en": "crowd",
+      "sv": "mängd",
+      "da": "Mængde",
+      "nl": "menigte",
+      "de": "Menge",
+      "af": "menigte",
+      "nb": "menneskemengde",
+      "is": "mannfjöldi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "sense-smell-touch-etc",
+    "tier": "core",
+    "gloss": "sense (smell, touch, etc.)",
+    "forms": {
+      "en": "sense (smell, touch, etc.)",
+      "sv": "sinne",
+      "da": "Sans",
+      "nl": "zintuig",
+      "de": "Sinn",
+      "af": "sintuig",
+      "nb": "sans",
+      "is": "skilningarvit"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "nl": [
+        "s-z"
+      ]
     },
     "gender": {
       "sv": "n",
       "da": "c",
       "nl": "n",
-      "de": "n",
+      "de": "m",
       "nb": "c",
-      "is": "f"
+      "is": "n"
     }
   },
   {
-    "id": "payment",
+    "id": "entertainment",
     "tier": "core",
-    "gloss": "payment",
+    "gloss": "entertainment",
     "forms": {
-      "en": "payment",
-      "sv": "betalning",
-      "da": "Betaling",
-      "nl": "betaling",
-      "de": "Bezahlung",
-      "af": "betaling",
-      "nb": "betaling",
-      "is": "greiðsla"
+      "en": "entertainment",
+      "sv": "underhållning",
+      "da": "Underholdning",
+      "nl": "vermaak",
+      "de": "Unterhaltung",
+      "af": "vermaak",
+      "nb": "underholdning",
+      "is": "skemmtun"
     },
     "gender": {
       "sv": "c",
       "da": "c",
-      "nl": "c",
+      "nl": "n",
       "de": "f",
       "nb": "c",
       "is": "f"
     }
   },
   {
-    "id": "mood",
+    "id": "condition-stipulation",
     "tier": "core",
-    "gloss": "mood",
+    "gloss": "condition (stipulation)",
     "forms": {
-      "en": "mood",
-      "sv": "lynne",
-      "da": "Stemning",
-      "nl": "stemming",
-      "de": "Stimmung",
-      "af": "gemoed",
-      "nb": "humør",
-      "is": "skap"
+      "en": "condition (stipulation)",
+      "sv": "villkor",
+      "da": "Betingelse",
+      "nl": "voorwaarde",
+      "de": "Bedingung",
+      "af": "voorwaarde",
+      "nb": "betingelse",
+      "is": "skilyrði"
     },
     "gender": {
       "sv": "n",
       "da": "c",
       "nl": "c",
       "de": "f",
-      "nb": "n",
+      "nb": "c",
       "is": "n"
     }
   },
   {
-    "id": "effect",
+    "id": "anger",
     "tier": "core",
-    "gloss": "effect",
+    "gloss": "anger",
     "forms": {
-      "en": "effect",
-      "sv": "verkning",
-      "da": "Virkning",
-      "nl": "uitwerking",
-      "de": "Wirkung",
-      "af": "uitwerking",
-      "nb": "virkning",
-      "is": "áhrif"
+      "en": "anger",
+      "sv": "vrede",
+      "da": "Vrede",
+      "nl": "woede",
+      "de": "Ärger",
+      "af": "woede",
+      "nb": "sinne",
+      "is": "reiði"
     },
     "gender": {
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "pl"
+      "de": "m",
+      "nb": "n",
+      "is": "f"
     }
   }
 ]

@@ -1,17 +1,129 @@
 [
   {
-    "id": "to-become",
+    "id": "to-take",
     "tier": "core",
-    "gloss": "to become",
+    "gloss": "to take",
     "forms": {
-      "en": "to become",
-      "sv": "bliva",
-      "da": "blive",
-      "nl": "worden",
-      "de": "werden",
-      "af": "word",
-      "nb": "bli",
-      "is": "verða"
+      "en": "to take",
+      "sv": "ta",
+      "da": "tage",
+      "nl": "nemen",
+      "de": "nehmen",
+      "af": "neem",
+      "nb": "ta",
+      "is": "taka"
+    },
+    "rules": {
+      "da": [
+        "k-g",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-say",
+    "tier": "core",
+    "gloss": "to say",
+    "forms": {
+      "en": "to say",
+      "sv": "säga",
+      "da": "sige",
+      "nl": "zeggen",
+      "de": "sagen",
+      "af": "sê",
+      "nb": "si",
+      "is": "segja"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "da": [
+        "ay-ag"
+      ],
+      "nl": [
+        "ay-ag",
+        "s-z"
+      ],
+      "de": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
+    }
+  },
+  {
+    "id": "give",
+    "tier": "core",
+    "gloss": "to give",
+    "forms": {
+      "en": "to give",
+      "sv": "ge",
+      "da": "give",
+      "nl": "geven",
+      "de": "geben",
+      "af": "gee",
+      "nb": "gi",
+      "is": "gefa"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "v-b",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-be-right",
+    "tier": "core",
+    "gloss": "to be right",
+    "forms": {
+      "en": "to be right",
+      "sv": "ha rätt",
+      "da": "have ret",
+      "nl": "gelijk hebben",
+      "de": "Recht haben",
+      "af": "gelyk hê",
+      "nb": "ha rett",
+      "is": "hafa rétt fyrir sér"
+    }
+  },
+  {
+    "id": "to-like",
+    "tier": "core",
+    "gloss": "to like",
+    "forms": {
+      "en": "to like",
+      "sv": "tycka om",
+      "da": "kunne lide",
+      "nl": "houden van",
+      "de": "mögen",
+      "af": "hou van",
+      "nb": "like",
+      "is": "líka"
+    },
+    "rules": {
+      "nb": [
+        "i-i",
+        "lost-endings"
+      ],
+      "is": [
+        "i-i-acute",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -51,6 +163,21 @@
       "is": [
         "lost-endings"
       ]
+    }
+  },
+  {
+    "id": "to-look-at",
+    "tier": "core",
+    "gloss": "to look at",
+    "forms": {
+      "en": "to look at",
+      "sv": "se på",
+      "da": "se på",
+      "nl": "kijken naar",
+      "de": "ansehen",
+      "af": "kyk na",
+      "nb": "se på",
+      "is": "horfa á"
     }
   },
   {
@@ -123,145 +250,6 @@
       "is": [
         "lost-endings"
       ]
-    }
-  },
-  {
-    "id": "to-work",
-    "tier": "core",
-    "gloss": "to work",
-    "forms": {
-      "en": "to work",
-      "sv": "arbeta",
-      "da": "arbejde",
-      "nl": "werken",
-      "de": "arbeiten",
-      "af": "werk",
-      "nb": "arbeide",
-      "is": "vinna"
-    },
-    "rules": {
-      "nl": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-take",
-    "tier": "core",
-    "gloss": "to take",
-    "forms": {
-      "en": "to take",
-      "sv": "taga",
-      "da": "tage",
-      "nl": "nemen",
-      "de": "nehmen",
-      "af": "neem",
-      "nb": "ta",
-      "is": "taka"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "k-g",
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-help",
-    "tier": "core",
-    "gloss": "to help",
-    "forms": {
-      "en": "to help",
-      "sv": "hjälpa",
-      "da": "hjælp",
-      "nl": "helpen",
-      "de": "helfen",
-      "af": "help",
-      "nb": "hjelpe",
-      "is": "hjálpa"
-    },
-    "rules": {
-      "sv": [
-        "e-ae",
-        "breaking",
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "p-f",
-        "lost-endings"
-      ],
-      "nb": [
-        "breaking",
-        "lost-endings"
-      ],
-      "is": [
-        "breaking",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-hold",
-    "tier": "core",
-    "gloss": "to hold",
-    "forms": {
-      "en": "to hold",
-      "sv": "hålla",
-      "da": "holde",
-      "nl": "houden",
-      "de": "halten",
-      "af": "hou",
-      "nb": "holde",
-      "is": "halda"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "nl": [
-        "al-ou",
-        "lost-endings"
-      ],
-      "de": [
-        "d-t",
-        "lost-endings"
-      ],
-      "af": [
-        "al-ou"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-play-instrument",
-    "tier": "core",
-    "gloss": "to play (instrument)",
-    "forms": {
-      "en": "to play (instrument)",
-      "sv": "spela",
-      "da": "spille",
-      "nl": "spelen",
-      "de": "spielen",
-      "af": "speel",
-      "nb": "spille",
-      "is": "spila"
     }
   }
 ]

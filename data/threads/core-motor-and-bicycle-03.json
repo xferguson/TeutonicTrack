@@ -1,12 +1,46 @@
 [
   {
+    "id": "axle",
+    "tier": "core",
+    "gloss": "axle",
+    "forms": {
+      "en": "axle",
+      "sv": "axel",
+      "da": "Aksel",
+      "nl": "as",
+      "de": "Achse",
+      "af": "as",
+      "nb": "aksel",
+      "is": "öxull"
+    },
+    "rules": {
+      "da": [
+        "x-ks"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "x-ks"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "motorcycle",
     "tier": "core",
     "gloss": "motorcycle",
     "forms": {
       "en": "motorcycle",
       "sv": "motorcykel",
-      "da": "Motorcykle",
+      "da": "Motorcykel",
       "nl": "motorfiets",
       "de": "Motorrad",
       "af": "motorfiets",
@@ -18,8 +52,7 @@
         "c-k"
       ],
       "da": [
-        "c-k",
-        "lost-endings"
+        "c-k"
       ],
       "nb": [
         "c-k"
@@ -32,41 +65,6 @@
       "de": "n",
       "nb": "c",
       "is": "n"
-    }
-  },
-  {
-    "id": "speed-limit",
-    "tier": "core",
-    "gloss": "speed limit",
-    "forms": {
-      "en": "speed limit",
-      "sv": "hastighetsbegräns",
-      "da": "Hastighedsbegrænse",
-      "nl": "snelheidsgrens",
-      "de": "Höchstgeschwindigkeit",
-      "af": "spoedgrens",
-      "nb": "fartsgrense",
-      "is": "hámarkshraði"
-    },
-    "rules": {
-      "da": [
-        "t-d"
-      ],
-      "de": [
-        "d-t",
-        "ee-umlaut"
-      ],
-      "af": [
-        "ee-umlaut"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "m"
     }
   },
   {
@@ -107,6 +105,38 @@
       "de": "f",
       "nb": "c",
       "is": "f"
+    }
+  },
+  {
+    "id": "speed-limit",
+    "tier": "core",
+    "gloss": "speed limit",
+    "forms": {
+      "en": "speed limit",
+      "sv": "hastighetsbegränsning",
+      "da": "Hastighedsbegrænsning",
+      "nl": "snelheidsgrens",
+      "de": "Höchstgeschwindigkeit",
+      "af": "spoedgrens",
+      "nb": "fartsgrense",
+      "is": "hámarkshraði"
+    },
+    "rules": {
+      "de": [
+        "d-t",
+        "ee-umlaut"
+      ],
+      "af": [
+        "ee-umlaut"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -223,46 +253,22 @@
     }
   },
   {
-    "id": "bulb",
+    "id": "spark",
     "tier": "core",
-    "gloss": "bulb",
+    "gloss": "spark",
     "forms": {
-      "en": "bulb",
-      "sv": "lampa",
-      "da": "Pære",
-      "nl": "lamp",
-      "de": "Birne",
-      "af": "gloeilamp",
-      "nb": "pære",
-      "is": "pera"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "starter",
-    "tier": "core",
-    "gloss": "starter",
-    "forms": {
-      "en": "starter",
-      "sv": "självstartare",
-      "da": "Selvstarter",
-      "nl": "starter",
-      "de": "Anlasser",
-      "af": "aansitter",
-      "nb": "starter",
-      "is": "startari"
+      "en": "spark",
+      "sv": "gnista",
+      "da": "Gnist",
+      "nl": "vonk",
+      "de": "Funke",
+      "af": "vonk",
+      "nb": "gnist",
+      "is": "neisti"
     },
     "rules": {
-      "is": [
-        "lost-endings",
-        "er-are"
+      "de": [
+        "lost-endings"
       ]
     },
     "gender": {

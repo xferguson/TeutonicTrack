@@ -1,26 +1,36 @@
 [
   {
-    "id": "beetle",
+    "id": "owl",
     "tier": "core",
-    "gloss": "beetle",
+    "gloss": "owl",
     "forms": {
-      "en": "beetle",
-      "sv": "skalbagge",
-      "da": "Bille",
-      "nl": "tor",
-      "de": "Käfer",
-      "af": "kewer",
-      "nb": "bille",
-      "is": "bjalla"
+      "en": "owl",
+      "sv": "uggla",
+      "da": "Ugle",
+      "nl": "uil",
+      "de": "Eule",
+      "af": "uil",
+      "nb": "ugle",
+      "is": "ugla"
     },
     "rules": {
+      "sv": [
+        "aw-g",
+        "lost-endings"
+      ],
       "da": [
+        "aw-g",
+        "lost-endings"
+      ],
+      "de": [
         "lost-endings"
       ],
       "nb": [
+        "aw-g",
         "lost-endings"
       ],
       "is": [
+        "aw-g",
         "lost-endings"
       ]
     },
@@ -28,7 +38,7 @@
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "m",
+      "de": "f",
       "nb": "c",
       "is": "f"
     }
@@ -115,6 +125,40 @@
       "da": "c",
       "nl": "c",
       "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "beetle",
+    "tier": "core",
+    "gloss": "beetle",
+    "forms": {
+      "en": "beetle",
+      "sv": "skalbagge",
+      "da": "Bille",
+      "nl": "kever",
+      "de": "Käfer",
+      "af": "kewer",
+      "nb": "bille",
+      "is": "bjalla"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
       "nb": "c",
       "is": "f"
     }
@@ -250,29 +294,6 @@
       "af": "ratel",
       "nb": "grevling",
       "is": "greifingi"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "lobster",
-    "tier": "core",
-    "gloss": "lobster",
-    "forms": {
-      "en": "lobster",
-      "sv": "hummer",
-      "da": "Hummer",
-      "nl": "kreeft",
-      "de": "Hummer",
-      "af": "kreef",
-      "nb": "hummer",
-      "is": "humar"
     },
     "gender": {
       "sv": "c",

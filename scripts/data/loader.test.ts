@@ -35,6 +35,28 @@ describe('loadWords (the committed sheets)', () => {
     expect(words.find((w) => w.id === 'verb-to-prnounce')).toBeUndefined();
   });
 
+  it('applies data/source/alignment.csv after the corrections', () => {
+    const little = words.find((w) => w.id === 'adverb-a-little')!;
+    expect(little.forms.sv.text).toBe('lite');
+    expect(little.forms.de.text).toBe('ein bisschen');
+  });
+
+  it('lets alignment.csv change a cell that corrections.csv already fixed', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'loom-'));
+    for (const f of readdirSync('data/source')) if (f.endsWith('.csv')) copyFileSync(join('data/source', f), join(dir, f));
+    writeFileSync(join(dir, 'corrections.csv'), 'sheet,row,lang,value,note\nnouns,1,de,die Erste,n\n');
+    writeFileSync(join(dir, 'alignment.csv'), 'sheet,row,lang,value,note\nnouns,1,de,die Zweite,n\n');
+    const first = loadWords(dir).find((w) => w.pos === 'noun')!;
+    expect(first.forms.de.text).toBe('Zweite');
+  });
+
+  it('fails loudly when an alignment does not fit', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'loom-'));
+    for (const f of readdirSync('data/source')) if (f.endsWith('.csv')) copyFileSync(join('data/source', f), join(dir, f));
+    writeFileSync(join(dir, 'alignment.csv'), 'sheet,row,lang,value,note\nnouns,99999,de,x,n\n');
+    expect(() => loadWords(dir)).toThrow(/alignment\.csv.*out of range/is);
+  });
+
   it('fails loudly when a correction does not fit', () => {
     const dir = mkdtempSync(join(tmpdir(), 'loom-'));
     for (const f of readdirSync('data/source')) if (f.endsWith('.csv')) copyFileSync(join('data/source', f), join(dir, f));

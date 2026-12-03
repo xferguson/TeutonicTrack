@@ -1,5 +1,20 @@
 [
   {
+    "id": "contrary",
+    "tier": "core",
+    "gloss": "contrary",
+    "forms": {
+      "en": "contrary",
+      "sv": "motsatt",
+      "da": "modsat",
+      "nl": "tegengesteld",
+      "de": "gegenteilig",
+      "af": "teenoorgestelde",
+      "nb": "motsatt",
+      "is": "gagnstæður"
+    }
+  },
+  {
     "id": "disagreeable",
     "tier": "core",
     "gloss": "disagreeable",
@@ -50,21 +65,6 @@
     }
   },
   {
-    "id": "vulgar",
-    "tier": "core",
-    "gloss": "vulgar",
-    "forms": {
-      "en": "vulgar",
-      "sv": "gemen",
-      "da": "gemen",
-      "nl": "ordinair",
-      "de": "gemein",
-      "af": "ordinêr",
-      "nb": "vulgær",
-      "is": "dónalegur"
-    }
-  },
-  {
     "id": "fragile",
     "tier": "core",
     "gloss": "fragile",
@@ -81,26 +81,6 @@
     "rules": {
       "is": [
         "is-ur"
-      ]
-    }
-  },
-  {
-    "id": "charming",
-    "tier": "core",
-    "gloss": "charming",
-    "forms": {
-      "en": "charming",
-      "sv": "förtjusande",
-      "da": "fortryllende",
-      "nl": "bekoorlijk",
-      "de": "reizend",
-      "af": "bekoorlik",
-      "nb": "sjarmerende",
-      "is": "heillandi"
-    },
-    "rules": {
-      "is": [
-        "lost-endings"
       ]
     }
   },
@@ -165,6 +145,29 @@
       "is": [
         "th-thorn",
         "short-i-y"
+      ]
+    }
+  },
+  {
+    "id": "fertile",
+    "tier": "core",
+    "gloss": "fertile",
+    "forms": {
+      "en": "fertile",
+      "sv": "fruktbar",
+      "da": "frugtbar",
+      "nl": "vruchtbaar",
+      "de": "fruchtbar",
+      "af": "vrugbaar",
+      "nb": "fruktbar",
+      "is": "frjósamur"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "is": [
+        "is-ur"
       ]
     }
   }

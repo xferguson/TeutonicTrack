@@ -4,7 +4,7 @@
       "id": "function-manner-quantity-yes-and-no",
       "tier": "little",
       "theme": "manner-quantity-yes-and-no",
-      "score": 6.233619047619047,
+      "score": 6.2884761904761906,
       "files": [
         "function-manner-quantity-yes-and-no-01.json",
         "function-manner-quantity-yes-and-no-02.json",
@@ -20,7 +20,7 @@
       "id": "function-time",
       "tier": "little",
       "theme": "time",
-      "score": 5.8652305764411015,
+      "score": 5.935095238095238,
       "files": [
         "function-time-01.json",
         "function-time-02.json",
@@ -35,7 +35,7 @@
       "id": "function-place-and-motion",
       "tier": "little",
       "theme": "place-and-motion",
-      "score": 5.756190476190477,
+      "score": 5.80304761904762,
       "files": [
         "function-place-and-motion-01.json",
         "function-place-and-motion-02.json",
@@ -46,7 +46,7 @@
       "id": "core-verbs",
       "tier": "core",
       "theme": "verbs",
-      "score": 5.927190476190477,
+      "score": 5.989761904761904,
       "files": [
         "core-verbs-01.json",
         "core-verbs-02.json",
@@ -129,7 +129,7 @@
       "id": "core-general",
       "tier": "core",
       "theme": "general",
-      "score": 5.67167418546366,
+      "score": 5.6670476190476196,
       "files": [
         "core-general-01.json",
         "core-general-02.json",
@@ -184,7 +184,7 @@
       "id": "core-adjectives",
       "tier": "core",
       "theme": "adjectives",
-      "score": 5.533619047619047,
+      "score": 5.537714285714285,
       "files": [
         "core-adjectives-01.json",
         "core-adjectives-02.json",
@@ -224,7 +224,7 @@
       "id": "core-family",
       "tier": "core",
       "theme": "family",
-      "score": 5.373142857142858,
+      "score": 5.385952380952381,
       "files": [
         "core-family-01.json",
         "core-family-02.json",
@@ -251,7 +251,7 @@
       "id": "core-human-body",
       "tier": "core",
       "theme": "human-body",
-      "score": 4.984476190476191,
+      "score": 4.9948571428571436,
       "files": [
         "core-human-body-01.json",
         "core-human-body-02.json",
@@ -267,7 +267,7 @@
       "id": "core-buildings",
       "tier": "core",
       "theme": "buildings",
-      "score": 4.949809523809524,
+      "score": 4.974190476190477,
       "files": [
         "core-buildings-01.json",
         "core-buildings-02.json",
@@ -279,7 +279,7 @@
       "id": "core-home",
       "tier": "core",
       "theme": "home",
-      "score": 4.914761904761904,
+      "score": 4.9162857142857135,
       "files": [
         "core-home-01.json",
         "core-home-02.json",
@@ -309,7 +309,7 @@
       "id": "core-reading-and-writing",
       "tier": "core",
       "theme": "reading-and-writing",
-      "score": 4.684478696741855,
+      "score": 4.694904761904763,
       "files": [
         "core-reading-and-writing-01.json",
         "core-reading-and-writing-02.json",
@@ -317,23 +317,10 @@
       ]
     },
     {
-      "id": "core-food-and-drink",
-      "tier": "core",
-      "theme": "food-and-drink",
-      "score": 4.64742380952381,
-      "files": [
-        "core-food-and-drink-01.json",
-        "core-food-and-drink-02.json",
-        "core-food-and-drink-03.json",
-        "core-food-and-drink-04.json",
-        "core-food-and-drink-05.json"
-      ]
-    },
-    {
       "id": "core-vocations-and-shops",
       "tier": "core",
       "theme": "vocations-and-shops",
-      "score": 4.646257703081232,
+      "score": 4.669904761904761,
       "files": [
         "core-vocations-and-shops-01.json",
         "core-vocations-and-shops-02.json",
@@ -344,10 +331,23 @@
       ]
     },
     {
+      "id": "core-food-and-drink",
+      "tier": "core",
+      "theme": "food-and-drink",
+      "score": 4.6659476190476195,
+      "files": [
+        "core-food-and-drink-01.json",
+        "core-food-and-drink-02.json",
+        "core-food-and-drink-03.json",
+        "core-food-and-drink-04.json",
+        "core-food-and-drink-05.json"
+      ]
+    },
+    {
       "id": "core-train",
       "tier": "core",
       "theme": "train",
-      "score": 4.563461988304093,
+      "score": 4.558650793650793,
       "files": [
         "core-train-01.json",
         "core-train-02.json",
@@ -356,24 +356,10 @@
       ]
     },
     {
-      "id": "core-motor-and-bicycle",
-      "tier": "core",
-      "theme": "motor-and-bicycle",
-      "score": 4.5361521303258145,
-      "files": [
-        "core-motor-and-bicycle-01.json",
-        "core-motor-and-bicycle-02.json",
-        "core-motor-and-bicycle-03.json",
-        "core-motor-and-bicycle-04.json",
-        "core-motor-and-bicycle-05.json",
-        "core-motor-and-bicycle-06.json"
-      ]
-    },
-    {
       "id": "core-animals",
       "tier": "core",
       "theme": "animals",
-      "score": 4.51405238095238,
+      "score": 4.550814285714284,
       "files": [
         "core-animals-01.json",
         "core-animals-02.json",
@@ -389,10 +375,24 @@
       ]
     },
     {
+      "id": "core-motor-and-bicycle",
+      "tier": "core",
+      "theme": "motor-and-bicycle",
+      "score": 4.541014285714287,
+      "files": [
+        "core-motor-and-bicycle-01.json",
+        "core-motor-and-bicycle-02.json",
+        "core-motor-and-bicycle-03.json",
+        "core-motor-and-bicycle-04.json",
+        "core-motor-and-bicycle-05.json",
+        "core-motor-and-bicycle-06.json"
+      ]
+    },
+    {
       "id": "core-materials",
       "tier": "core",
       "theme": "materials",
-      "score": 4.495380952380953,
+      "score": 4.490523809523809,
       "files": [
         "core-materials-01.json",
         "core-materials-02.json",
@@ -403,7 +403,7 @@
       "id": "core-dress-and-toilet",
       "tier": "core",
       "theme": "dress-and-toilet",
-      "score": 4.350270028011205,
+      "score": 4.366780952380951,
       "files": [
         "core-dress-and-toilet-01.json",
         "core-dress-and-toilet-02.json",
@@ -417,7 +417,7 @@
       "id": "core-hotel-and-restaurant",
       "tier": "core",
       "theme": "hotel-and-restaurant",
-      "score": 4.285619047619048,
+      "score": 4.329412698412698,
       "files": [
         "core-hotel-and-restaurant-01.json",
         "core-hotel-and-restaurant-02.json"
@@ -462,7 +462,7 @@
       "id": "core-eating-and-cooking",
       "tier": "core",
       "theme": "eating-and-cooking",
-      "score": 4.090160401002506,
+      "score": 4.138922305764411,
       "files": [
         "core-eating-and-cooking-01.json",
         "core-eating-and-cooking-02.json"
@@ -472,7 +472,7 @@
       "id": "core-cereals-and-vegetables",
       "tier": "core",
       "theme": "cereals-and-vegetables",
-      "score": 3.7267092731829576,
+      "score": 3.727476190476191,
       "files": [
         "core-cereals-and-vegetables-01.json",
         "core-cereals-and-vegetables-02.json",

@@ -1,20 +1,5 @@
 [
   {
-    "id": "to-limp",
-    "tier": "core",
-    "gloss": "to limp",
-    "forms": {
-      "en": "to limp",
-      "sv": "halta",
-      "da": "halte",
-      "nl": "hinken",
-      "de": "hinken",
-      "af": "hinkel",
-      "nb": "halte",
-      "is": "haltra"
-    }
-  },
-  {
     "id": "to-evaporate",
     "tier": "core",
     "gloss": "to evaporate",
@@ -27,29 +12,6 @@
       "af": "verdamp",
       "nb": "fordampe",
       "is": "gufa upp"
-    }
-  },
-  {
-    "id": "to-flatter",
-    "tier": "core",
-    "gloss": "to flatter",
-    "forms": {
-      "en": "to flatter",
-      "sv": "smichra",
-      "da": "smigre",
-      "nl": "vleien",
-      "de": "schmeicheln",
-      "af": "vlei",
-      "nb": "smigre",
-      "is": "smjaðra"
-    },
-    "rules": {
-      "nl": [
-        "f-v"
-      ],
-      "af": [
-        "f-v"
-      ]
     }
   },
   {
@@ -86,6 +48,46 @@
     }
   },
   {
+    "id": "to-recite",
+    "tier": "core",
+    "gloss": "to recite",
+    "forms": {
+      "en": "to recite",
+      "sv": "recitera",
+      "da": "recitere",
+      "nl": "reciteren",
+      "de": "rezitieren",
+      "af": "opsê",
+      "nb": "resitere",
+      "is": "þylja"
+    },
+    "rules": {
+      "sv": [
+        "i-i",
+        "latin-verbs"
+      ],
+      "da": [
+        "i-i",
+        "latin-verbs"
+      ],
+      "nl": [
+        "latin-verbs"
+      ],
+      "de": [
+        "c-s",
+        "latin-verbs"
+      ],
+      "af": [
+        "c-s"
+      ],
+      "nb": [
+        "c-s",
+        "i-i",
+        "latin-verbs"
+      ]
+    }
+  },
+  {
     "id": "to-sob",
     "tier": "core",
     "gloss": "to sob",
@@ -106,6 +108,29 @@
     }
   },
   {
+    "id": "to-flatter",
+    "tier": "core",
+    "gloss": "to flatter",
+    "forms": {
+      "en": "to flatter",
+      "sv": "smickra",
+      "da": "smigre",
+      "nl": "vleien",
+      "de": "schmeicheln",
+      "af": "vlei",
+      "nb": "smigre",
+      "is": "smjaðra"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
     "id": "to-disinfect",
     "tier": "core",
     "gloss": "to disinfect",
@@ -113,7 +138,7 @@
       "en": "to disinfect",
       "sv": "desinficiera",
       "da": "desinficere",
-      "nl": "desinfecteeren",
+      "nl": "desinfecteren",
       "de": "desinfizieren",
       "af": "ontsmet",
       "nb": "desinfisere",

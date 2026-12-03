@@ -1,202 +1,198 @@
 [
   {
-    "id": "decision",
+    "id": "degree",
     "tier": "core",
-    "gloss": "decision",
+    "gloss": "degree",
     "forms": {
-      "en": "decision",
-      "sv": "beslut",
-      "da": "Beslutning",
-      "nl": "besluit",
-      "de": "Beschluss",
-      "af": "besluit",
-      "nb": "beslutning",
-      "is": "ákvörðun"
+      "en": "degree",
+      "sv": "grad",
+      "da": "Grad",
+      "nl": "graad",
+      "de": "Grad",
+      "af": "graad",
+      "nb": "grad",
+      "is": "stig"
     },
     "gender": {
       "sv": "c",
       "da": "c",
-      "nl": "n",
+      "nl": "c",
       "de": "m",
       "nb": "c",
-      "is": "f"
+      "is": "n"
     }
   },
   {
-    "id": "danger",
+    "id": "story-2",
     "tier": "core",
-    "gloss": "danger",
+    "gloss": "story (2)",
     "forms": {
-      "en": "danger",
-      "sv": "fara",
-      "da": "Fare",
-      "nl": "gevaar",
-      "de": "Gefahr",
-      "af": "gevaar",
-      "nb": "fare",
-      "is": "hætta"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "account",
-    "tier": "core",
-    "gloss": "account",
-    "forms": {
-      "en": "account",
+      "en": "story (2)",
       "sv": "berättelse",
-      "da": "Beretning",
-      "nl": "bericht",
-      "de": "Bericht",
-      "af": "verslag",
-      "nb": "beretning",
-      "is": "frásögn"
+      "da": "Fortælling",
+      "nl": "verhaal",
+      "de": "Erzählung",
+      "af": "verhaal",
+      "nb": "fortelling",
+      "is": "saga"
     },
     "gender": {
       "sv": "c",
       "da": "c",
       "nl": "n",
-      "de": "m",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "trade",
-    "tier": "core",
-    "gloss": "trade",
-    "forms": {
-      "en": "trade",
-      "sv": "handel",
-      "da": "Handel",
-      "nl": "handel",
-      "de": "Handel",
-      "af": "handel",
-      "nb": "handel",
-      "is": "verslun"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "cause",
-    "tier": "core",
-    "gloss": "cause",
-    "forms": {
-      "en": "cause",
-      "sv": "orsak",
-      "da": "Årsag",
-      "nl": "oorzaak",
-      "de": "Ursache",
-      "af": "oorsaak",
-      "nb": "årsak",
-      "is": "orsök"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
       "de": "f",
       "nb": "c",
       "is": "f"
     }
   },
   {
-    "id": "sale",
+    "id": "half",
     "tier": "core",
-    "gloss": "sale",
+    "gloss": "half",
     "forms": {
-      "en": "sale",
-      "sv": "försäljning",
-      "da": "Salg",
-      "nl": "verkoop",
-      "de": "Verkauf",
-      "af": "verkoop",
-      "nb": "salg",
-      "is": "sala"
+      "en": "half",
+      "sv": "hälft",
+      "da": "Halvdel",
+      "nl": "helft",
+      "de": "Hälfte",
+      "af": "helfte",
+      "nb": "halvdel",
+      "is": "helmingur"
     },
     "rules": {
-      "is": [
+      "de": [
         "lost-endings"
       ]
     },
     "gender": {
       "sv": "c",
-      "da": "n",
+      "da": "c",
       "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "f"
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
-    "id": "protection",
+    "id": "victory",
     "tier": "core",
-    "gloss": "protection",
+    "gloss": "victory",
     "forms": {
-      "en": "protection",
-      "sv": "beskyld",
-      "da": "Beskyttelse",
-      "nl": "bescherming",
-      "de": "Schutz",
-      "af": "beskerming",
-      "nb": "beskyttelse",
-      "is": "vernd"
+      "en": "victory",
+      "sv": "seger",
+      "da": "Sejr",
+      "nl": "overwinning",
+      "de": "Sieg",
+      "af": "oorwinning",
+      "nb": "seier",
+      "is": "sigur"
     },
     "gender": {
-      "sv": "n",
+      "sv": "c",
       "da": "c",
       "nl": "c",
       "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "size",
+    "tier": "core",
+    "gloss": "size",
+    "forms": {
+      "en": "size",
+      "sv": "storlek",
+      "da": "Størrelse",
+      "nl": "grootte",
+      "de": "Größe",
+      "af": "grootte",
+      "nb": "størrelse",
+      "is": "stærð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
       "nb": "c",
       "is": "f"
     }
   },
   {
-    "id": "criticism",
+    "id": "peace",
     "tier": "core",
-    "gloss": "criticism",
+    "gloss": "peace",
     "forms": {
-      "en": "criticism",
-      "sv": "kritik",
-      "da": "Kritik",
-      "nl": "kritiek",
-      "de": "Kritik",
-      "af": "kritiek",
-      "nb": "kritikk",
-      "is": "gagnrýni"
+      "en": "peace",
+      "sv": "fred",
+      "da": "Fred",
+      "nl": "vrede",
+      "de": "Frieden",
+      "af": "vrede",
+      "nb": "fred",
+      "is": "friður"
     },
     "rules": {
-      "sv": [
-        "c-k"
-      ],
-      "da": [
-        "c-k"
-      ],
       "nl": [
-        "c-k"
+        "lost-endings"
       ],
       "de": [
-        "c-k"
+        "lost-endings"
       ],
-      "af": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k"
+      "is": [
+        "is-ur"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "truth",
+    "tier": "core",
+    "gloss": "truth",
+    "forms": {
+      "en": "truth",
+      "sv": "sanning",
+      "da": "Sandhed",
+      "nl": "waarheid",
+      "de": "Wahrheit",
+      "af": "waarheid",
+      "nb": "sannhet",
+      "is": "sannleikur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "rule",
+    "tier": "core",
+    "gloss": "rule",
+    "forms": {
+      "en": "rule",
+      "sv": "regel",
+      "da": "Regel",
+      "nl": "regel",
+      "de": "Regel",
+      "af": "reël",
+      "nb": "regel",
+      "is": "regla"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
       ]
     },
     "gender": {

@@ -1,162 +1,138 @@
 [
   {
-    "id": "to-correct",
+    "id": "to-love",
     "tier": "core",
-    "gloss": "to correct",
+    "gloss": "to love",
     "forms": {
-      "en": "to correct",
-      "sv": "rätta",
-      "da": "rette",
-      "nl": "verbeteren",
-      "de": "verbessern",
-      "af": "verbeter",
-      "nb": "rette",
-      "is": "leiðrétta"
+      "en": "to love",
+      "sv": "älska",
+      "da": "elske",
+      "nl": "liefhebben",
+      "de": "lieben",
+      "af": "liefhê",
+      "nb": "elske",
+      "is": "elska"
+    },
+    "rules": {
+      "de": [
+        "v-b",
+        "lost-endings"
+      ]
     }
   },
   {
-    "id": "to-shut",
+    "id": "to-receive",
     "tier": "core",
-    "gloss": "to shut",
+    "gloss": "to receive",
     "forms": {
-      "en": "to shut",
-      "sv": "stänga",
-      "da": "lukke",
-      "nl": "sluiten",
-      "de": "schliessen",
-      "af": "sluit",
-      "nb": "lukke",
-      "is": "loka"
+      "en": "to receive",
+      "sv": "ta emot",
+      "da": "modtage",
+      "nl": "ontvangen",
+      "de": "empfangen",
+      "af": "ontvang",
+      "nb": "motta",
+      "is": "fá"
+    }
+  },
+  {
+    "id": "to-explain",
+    "tier": "core",
+    "gloss": "to explain",
+    "forms": {
+      "en": "to explain",
+      "sv": "förklara",
+      "da": "forklare",
+      "nl": "uitleggen",
+      "de": "erklären",
+      "af": "verduidelik",
+      "nb": "forklare",
+      "is": "útskýra"
     },
     "rules": {
-      "sv": [
-        "lost-endings"
-      ],
+      "nl": [
+        "ay-ag"
+      ]
+    }
+  },
+  {
+    "id": "to-be-wrong",
+    "tier": "core",
+    "gloss": "to be wrong",
+    "forms": {
+      "en": "to be wrong",
+      "sv": "ha fel",
+      "da": "have uret",
+      "nl": "ongelijk hebben",
+      "de": "Unrecht haben",
+      "af": "ongelyk hê",
+      "nb": "ta feil",
+      "is": "hafa rangt fyrir sér"
+    }
+  },
+  {
+    "id": "to-stay",
+    "tier": "core",
+    "gloss": "to stay",
+    "forms": {
+      "en": "to stay",
+      "sv": "stanna hos",
+      "da": "bo",
+      "nl": "logeren",
+      "de": "wohnen bei",
+      "af": "bly",
+      "nb": "bo",
+      "is": "gista"
+    }
+  },
+  {
+    "id": "to-test",
+    "tier": "core",
+    "gloss": "to test",
+    "forms": {
+      "en": "to test",
+      "sv": "prova",
+      "da": "prøve",
+      "nl": "toetsen",
+      "de": "prüfen",
+      "af": "toets",
+      "nb": "prøve",
+      "is": "prófa"
+    },
+    "rules": {
       "nl": [
         "lost-endings"
-      ],
-      "de": [
-        "t-ss",
-        "sh-sch",
-        "lost-endings"
       ]
     }
   },
   {
-    "id": "to-open",
+    "id": "to-move-budge",
     "tier": "core",
-    "gloss": "to open",
+    "gloss": "to move (budge)",
     "forms": {
-      "en": "to open",
-      "sv": "öppna",
-      "da": "åbne",
-      "nl": "opendoen",
-      "de": "öffnen",
-      "af": "oopmaak",
-      "nb": "åpne",
-      "is": "opna"
-    },
-    "rules": {
-      "da": [
-        "p-b"
-      ],
-      "de": [
-        "p-f"
-      ]
+      "en": "to move (budge)",
+      "sv": "röra sig",
+      "da": "røre sig",
+      "nl": "zich bewegen",
+      "de": "sich bewegen",
+      "af": "beweeg",
+      "nb": "bevege seg",
+      "is": "hreyfa sig"
     }
   },
   {
-    "id": "to-call-shout-for",
+    "id": "to-move-change-residence",
     "tier": "core",
-    "gloss": "to call (shout for)",
+    "gloss": "to move (change residence)",
     "forms": {
-      "en": "to call (shout for)",
-      "sv": "ropa",
-      "da": "råbe",
-      "nl": "roepen",
-      "de": "rufen",
-      "af": "roep",
-      "nb": "rope",
-      "is": "kalla"
-    },
-    "rules": {
-      "is": [
-        "c-k",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-serve",
-    "tier": "core",
-    "gloss": "to serve",
-    "forms": {
-      "en": "to serve",
-      "sv": "tjäna",
-      "da": "tjene",
-      "nl": "dienen",
-      "de": "dienen",
-      "af": "dien",
-      "nb": "tjene",
-      "is": "þjóna"
-    }
-  },
-  {
-    "id": "to-report",
-    "tier": "core",
-    "gloss": "to report",
-    "forms": {
-      "en": "to report",
-      "sv": "meddela",
-      "da": "meddele",
-      "nl": "berichten",
-      "de": "berichten",
-      "af": "berig",
-      "nb": "rapportere",
-      "is": "tilkynna"
-    },
-    "rules": {
-      "nb": [
-        "latin-verbs"
-      ]
-    }
-  },
-  {
-    "id": "to-listen-to",
-    "tier": "core",
-    "gloss": "to listen to",
-    "forms": {
-      "en": "to listen to",
-      "sv": "lyssna till",
-      "da": "lytte til",
-      "nl": "toehooren",
-      "de": "zuhören",
-      "af": "luister",
-      "nb": "lytte",
-      "is": "hlusta"
-    },
-    "rules": {
-      "nb": [
-        "short-i-y"
-      ],
-      "is": [
-        "h-loss"
-      ]
-    }
-  },
-  {
-    "id": "to-spend-money",
-    "tier": "core",
-    "gloss": "to spend (money)",
-    "forms": {
-      "en": "to spend (money)",
-      "sv": "kasta ut",
-      "da": "give ud",
-      "nl": "uitgeven",
-      "de": "ausgeben",
-      "af": "bestee",
-      "nb": "bruke",
-      "is": "eyða"
+      "en": "to move (change residence)",
+      "sv": "flytta",
+      "da": "flytte",
+      "nl": "verhuizen",
+      "de": "umziehen",
+      "af": "verhuis",
+      "nb": "flytte",
+      "is": "flytja"
     }
   }
 ]

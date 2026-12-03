@@ -1,82 +1,135 @@
 [
   {
-    "id": "to-design",
+    "id": "to-organize",
     "tier": "core",
-    "gloss": "to design",
+    "gloss": "to organize",
     "forms": {
-      "en": "to design",
-      "sv": "planlägga",
-      "da": "planlægge",
-      "nl": "ontwerpen",
-      "de": "entwerfen",
-      "af": "ontwerp",
-      "nb": "utforme",
-      "is": "hanna"
+      "en": "to organize",
+      "sv": "organisera",
+      "da": "organisere",
+      "nl": "organiseren",
+      "de": "organisieren",
+      "af": "organiseer",
+      "nb": "organisere",
+      "is": "skipa til"
     },
     "rules": {
+      "sv": [
+        "i-i",
+        "latin-verbs"
+      ],
+      "da": [
+        "i-i",
+        "latin-verbs"
+      ],
+      "nl": [
+        "latin-verbs"
+      ],
+      "de": [
+        "latin-verbs"
+      ],
+      "af": [
+        "latin-verbs"
+      ],
       "nb": [
-        "lost-endings"
+        "i-i",
+        "latin-verbs"
       ]
     }
   },
   {
-    "id": "to-tie",
+    "id": "to-light",
     "tier": "core",
-    "gloss": "to tie",
+    "gloss": "to light",
     "forms": {
-      "en": "to tie",
-      "sv": "binda",
-      "da": "binde",
-      "nl": "binden",
-      "de": "binden",
-      "af": "bind",
-      "nb": "binde",
-      "is": "binda"
+      "en": "to light",
+      "sv": "tända",
+      "da": "tænde",
+      "nl": "aansteken",
+      "de": "anzünden",
+      "af": "aansteek",
+      "nb": "tenne",
+      "is": "kveikja"
     }
   },
   {
-    "id": "to-join",
+    "id": "to-blow",
     "tier": "core",
-    "gloss": "to join",
+    "gloss": "to blow",
     "forms": {
-      "en": "to join",
-      "sv": "förena",
-      "da": "forene",
-      "nl": "vereenigen",
-      "de": "vereinigen",
-      "af": "verenig",
-      "nb": "forene",
-      "is": "sameina"
+      "en": "to blow",
+      "sv": "blåsa",
+      "da": "blæse",
+      "nl": "blazen",
+      "de": "blasen",
+      "af": "waai",
+      "nb": "blåse",
+      "is": "blása"
     }
   },
   {
-    "id": "to-marry",
+    "id": "to-estimate",
     "tier": "core",
-    "gloss": "to marry",
+    "gloss": "to estimate",
     "forms": {
-      "en": "to marry",
-      "sv": "gifta sig med",
-      "da": "gifte sig med",
-      "nl": "huwen",
-      "de": "heiraten",
-      "af": "trou",
-      "nb": "gifte seg",
-      "is": "giftast"
+      "en": "to estimate",
+      "sv": "uppskatta",
+      "da": "vurdere",
+      "nl": "schatten",
+      "de": "schätzen",
+      "af": "skat",
+      "nb": "anslå",
+      "is": "meta"
+    },
+    "rules": {
+      "de": [
+        "umlaut-e-ae"
+      ]
     }
   },
   {
-    "id": "to-greet",
+    "id": "to-damage",
     "tier": "core",
-    "gloss": "to greet",
+    "gloss": "to damage",
     "forms": {
-      "en": "to greet",
-      "sv": "hälsa",
-      "da": "hilse",
-      "nl": "groeten",
-      "de": "grüßen",
-      "af": "groet",
-      "nb": "hilse",
-      "is": "heilsa"
+      "en": "to damage",
+      "sv": "skada",
+      "da": "beskadige",
+      "nl": "beschadigen",
+      "de": "beschädigen",
+      "af": "beskadig",
+      "nb": "skade",
+      "is": "skemma"
+    }
+  },
+  {
+    "id": "to-signify",
+    "tier": "core",
+    "gloss": "to signify",
+    "forms": {
+      "en": "to signify",
+      "sv": "betyda",
+      "da": "betyde",
+      "nl": "betekenen",
+      "de": "bedeuten",
+      "af": "beteken",
+      "nb": "bety",
+      "is": "merkja"
+    }
+  },
+  {
+    "id": "to-sting",
+    "tier": "core",
+    "gloss": "to sting",
+    "forms": {
+      "en": "to sting",
+      "sv": "sticka",
+      "da": "stikke",
+      "nl": "steken",
+      "de": "stechen",
+      "af": "steek",
+      "nb": "stikke",
+      "is": "stinga"
     },
     "rules": {
       "sv": [
@@ -86,16 +139,11 @@
         "lost-endings"
       ],
       "nl": [
-        "ee-umlaut",
         "lost-endings"
       ],
       "de": [
-        "t-ss",
-        "ee-umlaut",
+        "st-sht",
         "lost-endings"
-      ],
-      "af": [
-        "ee-umlaut"
       ],
       "nb": [
         "lost-endings"
@@ -106,80 +154,23 @@
     }
   },
   {
-    "id": "to-weigh",
+    "id": "to-breathe",
     "tier": "core",
-    "gloss": "to weigh",
+    "gloss": "to breathe",
     "forms": {
-      "en": "to weigh",
-      "sv": "väga",
-      "da": "vejer",
-      "nl": "wegen",
-      "de": "wiegen",
-      "af": "weeg",
-      "nb": "veie",
-      "is": "vega"
+      "en": "to breathe",
+      "sv": "andas",
+      "da": "ånde",
+      "nl": "ademen",
+      "de": "atmen",
+      "af": "asem",
+      "nb": "puste",
+      "is": "anda"
     },
     "rules": {
-      "sv": [
-        "w-v",
-        "lost-endings"
-      ],
-      "da": [
-        "w-v"
-      ],
-      "nl": [
-        "gh-ch",
-        "lost-endings"
-      ],
-      "de": [
-        "gh-ch",
-        "lost-endings"
-      ],
-      "af": [
-        "gh-ch"
-      ],
       "nb": [
-        "w-v"
-      ],
-      "is": [
-        "w-v",
         "lost-endings"
       ]
-    }
-  },
-  {
-    "id": "to-cease",
-    "tier": "core",
-    "gloss": "to cease",
-    "forms": {
-      "en": "to cease",
-      "sv": "upphöra",
-      "da": "ophøre",
-      "nl": "ophouden",
-      "de": "aufhören",
-      "af": "ophou",
-      "nb": "opphøre",
-      "is": "hætta"
-    },
-    "rules": {
-      "is": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-wrap-up",
-    "tier": "core",
-    "gloss": "to wrap up",
-    "forms": {
-      "en": "to wrap up",
-      "sv": "inpacka",
-      "da": "pakke ind",
-      "nl": "inpakken",
-      "de": "einpacken",
-      "af": "toedraai",
-      "nb": "pakke inn",
-      "is": "pakka inn"
     }
   }
 ]

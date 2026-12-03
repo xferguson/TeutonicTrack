@@ -139,6 +139,29 @@
     }
   },
   {
+    "id": "forest",
+    "tier": "core",
+    "gloss": "forest",
+    "forms": {
+      "en": "forest",
+      "sv": "skog",
+      "da": "Skov",
+      "nl": "bos",
+      "de": "Wald",
+      "af": "bos",
+      "nb": "skog",
+      "is": "skógur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "beach",
     "tier": "core",
     "gloss": "beach",
@@ -228,51 +251,6 @@
       "de": "f",
       "nb": "c",
       "is": "n"
-    }
-  },
-  {
-    "id": "rain",
-    "tier": "core",
-    "gloss": "rain",
-    "forms": {
-      "en": "rain",
-      "sv": "regn",
-      "da": "Regn",
-      "nl": "regen",
-      "de": "Regen",
-      "af": "reën",
-      "nb": "regn",
-      "is": "rigning"
-    },
-    "rules": {
-      "sv": [
-        "ay-ag"
-      ],
-      "da": [
-        "ay-ag"
-      ],
-      "nl": [
-        "ay-ag",
-        "lost-endings"
-      ],
-      "de": [
-        "ay-ag",
-        "lost-endings"
-      ],
-      "nb": [
-        "ay-ag"
-      ],
-      "is": [
-        "ay-ag"
-      ]
-    },
-    "gender": {
-      "sv": "n",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "f"
     }
   }
 ]

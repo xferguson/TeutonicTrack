@@ -1,5 +1,99 @@
 [
   {
+    "id": "simple",
+    "tier": "core",
+    "gloss": "simple",
+    "forms": {
+      "en": "simple",
+      "sv": "enkel",
+      "da": "enkelt",
+      "nl": "eenvoudig",
+      "de": "einfach",
+      "af": "eenvoudig",
+      "nb": "enkel",
+      "is": "einfaldur"
+    }
+  },
+  {
+    "id": "wrong",
+    "tier": "core",
+    "gloss": "wrong",
+    "forms": {
+      "en": "wrong",
+      "sv": "fel",
+      "da": "forkert",
+      "nl": "verkeerd",
+      "de": "falsch",
+      "af": "verkeerd",
+      "nb": "gal",
+      "is": "rangur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
+    }
+  },
+  {
+    "id": "left",
+    "tier": "core",
+    "gloss": "left",
+    "forms": {
+      "en": "left",
+      "sv": "vänster",
+      "da": "venstre",
+      "nl": "linker",
+      "de": "linke",
+      "af": "linker",
+      "nb": "venstre",
+      "is": "vinstri"
+    }
+  },
+  {
+    "id": "hard",
+    "tier": "core",
+    "gloss": "hard",
+    "forms": {
+      "en": "hard",
+      "sv": "hård",
+      "da": "hård",
+      "nl": "hard",
+      "de": "hart",
+      "af": "hard",
+      "nb": "hard",
+      "is": "harður"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ],
+      "is": [
+        "d-eth",
+        "is-ur"
+      ]
+    }
+  },
+  {
+    "id": "public",
+    "tier": "core",
+    "gloss": "public",
+    "forms": {
+      "en": "public",
+      "sv": "offentlig",
+      "da": "offentlig",
+      "nl": "publiek",
+      "de": "öffentlich",
+      "af": "openbaar",
+      "nb": "offentlig",
+      "is": "opinber"
+    },
+    "rules": {
+      "nl": [
+        "c-k"
+      ]
+    }
+  },
+  {
     "id": "easy",
     "tier": "core",
     "gloss": "easy",
@@ -30,21 +124,6 @@
     }
   },
   {
-    "id": "left",
-    "tier": "core",
-    "gloss": "left",
-    "forms": {
-      "en": "left",
-      "sv": "vänster",
-      "da": "venstre",
-      "nl": "linker",
-      "de": "link",
-      "af": "linker",
-      "nb": "venstre",
-      "is": "vinstri"
-    }
-  },
-  {
     "id": "interesting",
     "tier": "core",
     "gloss": "interesting",
@@ -57,84 +136,6 @@
       "af": "interessant",
       "nb": "interessant",
       "is": "áhugaverður"
-    }
-  },
-  {
-    "id": "fast-firm",
-    "tier": "core",
-    "gloss": "fast (firm)",
-    "forms": {
-      "en": "fast (firm)",
-      "sv": "fast",
-      "da": "fast",
-      "nl": "vlug",
-      "de": "fest",
-      "af": "vas",
-      "nb": "fast",
-      "is": "fastur"
-    },
-    "rules": {
-      "af": [
-        "f-v",
-        "st-s"
-      ],
-      "is": [
-        "is-ur"
-      ]
-    }
-  },
-  {
-    "id": "last",
-    "tier": "core",
-    "gloss": "last",
-    "forms": {
-      "en": "last",
-      "sv": "sist",
-      "da": "sidst",
-      "nl": "laatst",
-      "de": "letzt",
-      "af": "laaste",
-      "nb": "siste",
-      "is": "síðastur"
-    }
-  },
-  {
-    "id": "red",
-    "tier": "core",
-    "gloss": "red",
-    "forms": {
-      "en": "red",
-      "sv": "röd",
-      "da": "rød",
-      "nl": "rood",
-      "de": "rot",
-      "af": "rooi",
-      "nb": "rød",
-      "is": "rauður"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ],
-      "is": [
-        "d-eth",
-        "is-ur"
-      ]
-    }
-  },
-  {
-    "id": "happy",
-    "tier": "core",
-    "gloss": "happy",
-    "forms": {
-      "en": "happy",
-      "sv": "lycklig",
-      "da": "lykkelig",
-      "nl": "gelukkig",
-      "de": "glücklich",
-      "af": "gelukkig",
-      "nb": "lykkelig",
-      "is": "hamingjusamur"
     }
   }
 ]

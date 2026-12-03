@@ -1,71 +1,52 @@
 [
   {
-    "id": "to-manage",
+    "id": "to-compare",
     "tier": "core",
-    "gloss": "to manage",
+    "gloss": "to compare",
     "forms": {
-      "en": "to manage",
-      "sv": "sköta",
-      "da": "lede",
-      "nl": "besturen",
-      "de": "leiten",
-      "af": "bestuur",
-      "nb": "lede",
-      "is": "stýra"
-    }
-  },
-  {
-    "id": "to-accept",
-    "tier": "core",
-    "gloss": "to accept",
-    "forms": {
-      "en": "to accept",
-      "sv": "mottaga",
-      "da": "modtage",
-      "nl": "aannemen",
-      "de": "annehmen",
-      "af": "aanvaar",
-      "nb": "akseptere",
-      "is": "samþykkja"
+      "en": "to compare",
+      "sv": "jämföra",
+      "da": "sammenligne",
+      "nl": "vergelijken",
+      "de": "vergleichen",
+      "af": "vergelyk",
+      "nb": "sammenligne",
+      "is": "bera saman"
     },
     "rules": {
-      "nb": [
-        "c-k",
-        "latin-verbs"
-      ],
-      "is": [
+      "sv": [
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-divide",
+    "id": "to-allow",
     "tier": "core",
-    "gloss": "to divide",
+    "gloss": "to allow",
     "forms": {
-      "en": "to divide",
-      "sv": "dela",
-      "da": "dele",
-      "nl": "deelen",
-      "de": "teilen",
-      "af": "deel",
-      "nb": "dele",
-      "is": "skipta"
+      "en": "to allow",
+      "sv": "tillåta",
+      "da": "tillade",
+      "nl": "toelaten",
+      "de": "erlauben",
+      "af": "toelaat",
+      "nb": "tillate",
+      "is": "leyfa"
     }
   },
   {
-    "id": "to-burn",
+    "id": "to-roll",
     "tier": "core",
-    "gloss": "to burn",
+    "gloss": "to roll",
     "forms": {
-      "en": "to burn",
-      "sv": "bränna",
-      "da": "brænde",
-      "nl": "branden",
-      "de": "brennen",
-      "af": "brand",
-      "nb": "brenne",
-      "is": "brenna"
+      "en": "to roll",
+      "sv": "rulla",
+      "da": "rulle",
+      "nl": "rollen",
+      "de": "rollen",
+      "af": "rol",
+      "nb": "rulle",
+      "is": "rúlla"
     },
     "rules": {
       "sv": [
@@ -89,87 +70,119 @@
     }
   },
   {
-    "id": "to-disappear",
+    "id": "to-perform",
     "tier": "core",
-    "gloss": "to disappear",
+    "gloss": "to perform",
     "forms": {
-      "en": "to disappear",
-      "sv": "försvinna",
-      "da": "forsvinde",
-      "nl": "verdwijnen",
-      "de": "verschwinden",
-      "af": "verdwyn",
-      "nb": "forsvinne",
-      "is": "hverfa"
-    }
-  },
-  {
-    "id": "to-measure",
-    "tier": "core",
-    "gloss": "to measure",
-    "forms": {
-      "en": "to measure",
-      "sv": "mäta",
-      "da": "måle",
-      "nl": "meten",
-      "de": "messen",
-      "af": "meet",
-      "nb": "måle",
-      "is": "mæla"
-    }
-  },
-  {
-    "id": "to-struggle",
-    "tier": "core",
-    "gloss": "to struggle",
-    "forms": {
-      "en": "to struggle",
-      "sv": "streta",
-      "da": "kæmpe",
-      "nl": "vechten",
-      "de": "ringen",
-      "af": "stry",
-      "nb": "kjempe",
-      "is": "streitast"
+      "en": "to perform",
+      "sv": "utföra",
+      "da": "udføre",
+      "nl": "uitvoeren",
+      "de": "ausführen",
+      "af": "uitvoer",
+      "nb": "utføre",
+      "is": "framkvæma"
     },
     "rules": {
       "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-complain",
+    "id": "to-marry",
     "tier": "core",
-    "gloss": "to complain",
+    "gloss": "to marry",
     "forms": {
-      "en": "to complain",
-      "sv": "klaga",
-      "da": "klage",
-      "nl": "klagen",
-      "de": "klagen",
-      "af": "kla",
-      "nb": "klage",
-      "is": "kvarta"
+      "en": "to marry",
+      "sv": "gifta sig med",
+      "da": "gifte sig med",
+      "nl": "trouwen met",
+      "de": "heiraten",
+      "af": "trou",
+      "nb": "gifte seg",
+      "is": "giftast"
+    }
+  },
+  {
+    "id": "to-describe",
+    "tier": "core",
+    "gloss": "to describe",
+    "forms": {
+      "en": "to describe",
+      "sv": "beskriva",
+      "da": "beskrive",
+      "nl": "beschrijven",
+      "de": "beschreiben",
+      "af": "beskryf",
+      "nb": "beskrive",
+      "is": "lýsa"
+    }
+  },
+  {
+    "id": "to-pray",
+    "tier": "core",
+    "gloss": "to pray",
+    "forms": {
+      "en": "to pray",
+      "sv": "be",
+      "da": "bede",
+      "nl": "bidden",
+      "de": "beten",
+      "af": "bid",
+      "nb": "be",
+      "is": "biðjast fyrir"
+    }
+  },
+  {
+    "id": "to-fish",
+    "tier": "core",
+    "gloss": "to fish",
+    "forms": {
+      "en": "to fish",
+      "sv": "fiska",
+      "da": "fiske",
+      "nl": "vissen",
+      "de": "fischen",
+      "af": "visvang",
+      "nb": "fiske",
+      "is": "veiða"
     },
     "rules": {
       "sv": [
-        "c-k"
+        "sh-sk",
+        "lost-endings"
       ],
       "da": [
-        "c-k"
+        "sh-sk",
+        "lost-endings"
       ],
       "nl": [
-        "c-k"
+        "f-v",
+        "lost-endings"
       ],
       "de": [
-        "c-k"
+        "sh-sch",
+        "lost-endings"
       ],
       "af": [
-        "c-k"
+        "f-v"
       ],
       "nb": [
-        "c-k"
+        "sh-sk",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   }

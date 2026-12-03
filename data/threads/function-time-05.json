@@ -1,5 +1,65 @@
 [
   {
+    "id": "this-morning",
+    "tier": "function",
+    "gloss": "this morning",
+    "forms": {
+      "en": "this morning",
+      "sv": "i morse",
+      "da": "imorges",
+      "nl": "vanochtend",
+      "de": "heute morgen",
+      "af": "vanoggend",
+      "nb": "i morges",
+      "is": "í morgun"
+    }
+  },
+  {
+    "id": "in-the-evening",
+    "tier": "function",
+    "gloss": "in the evening",
+    "forms": {
+      "en": "in the evening",
+      "sv": "på kvällen",
+      "da": "om Aftenen",
+      "nl": "'s avonds",
+      "de": "abends",
+      "af": "saans",
+      "nb": "om kvelden",
+      "is": "á kvöldin"
+    }
+  },
+  {
+    "id": "it-is-five-o-clock",
+    "tier": "function",
+    "gloss": "it is five o'clock",
+    "forms": {
+      "en": "it is five o'clock",
+      "sv": "klockan är fem",
+      "da": "Klokken er fem",
+      "nl": "het is vijf uur",
+      "de": "es ist fünf Uhr",
+      "af": "dit is vyf uur",
+      "nb": "klokka er fem",
+      "is": "klukkan er fimm"
+    }
+  },
+  {
+    "id": "in-the-morning",
+    "tier": "function",
+    "gloss": "in the morning",
+    "forms": {
+      "en": "in the morning",
+      "sv": "på morgonen",
+      "da": "om Morgenen",
+      "nl": "'s morgens",
+      "de": "morgens",
+      "af": "soggens",
+      "nb": "om morgenen",
+      "is": "á morgnana"
+    }
+  },
+  {
     "id": "it-is-half-past-five",
     "tier": "function",
     "gloss": "it is half past five",
@@ -15,25 +75,22 @@
     }
   },
   {
-    "id": "formerly",
+    "id": "meanwhile",
     "tier": "function",
-    "gloss": "formerly",
+    "gloss": "meanwhile",
     "forms": {
-      "en": "formerly",
-      "sv": "fordom",
-      "da": "forhen",
-      "nl": "vroeger",
-      "de": "früher",
-      "af": "vroeër",
-      "nb": "tidligere",
-      "is": "áður fyrr"
+      "en": "meanwhile",
+      "sv": "under tiden",
+      "da": "i mellemtiden",
+      "nl": "intussen",
+      "de": "inzwischen",
+      "af": "intussen",
+      "nb": "i mellomtiden",
+      "is": "á meðan"
     },
     "rules": {
-      "nl": [
-        "f-v"
-      ],
-      "af": [
-        "f-v"
+      "de": [
+        "lost-endings"
       ]
     }
   },
@@ -87,66 +144,6 @@
       "af": "onlangs",
       "nb": "nylig",
       "is": "nýlega"
-    }
-  },
-  {
-    "id": "in-the-evening",
-    "tier": "function",
-    "gloss": "in the evening",
-    "forms": {
-      "en": "in the evening",
-      "sv": "i afton",
-      "da": "om Aftenen",
-      "nl": "'s avonds",
-      "de": "abends",
-      "af": "saans",
-      "nb": "om kvelden",
-      "is": "á kvöldin"
-    }
-  },
-  {
-    "id": "this-afternoon",
-    "tier": "function",
-    "gloss": "this afternoon",
-    "forms": {
-      "en": "this afternoon",
-      "sv": "i eftermiddag",
-      "da": "i Eftermiddag",
-      "nl": "vanmiddag",
-      "de": "heute nachmittag",
-      "af": "vanmiddag",
-      "nb": "i ettermiddag",
-      "is": "í dag eftir hádegi"
-    }
-  },
-  {
-    "id": "tomorrow-morning",
-    "tier": "function",
-    "gloss": "tomorrow morning",
-    "forms": {
-      "en": "tomorrow morning",
-      "sv": "i morgon bittida",
-      "da": "i Morgen tidlig",
-      "nl": "morgen ochtend",
-      "de": "morgen früh",
-      "af": "môreoggend",
-      "nb": "i morgen tidlig",
-      "is": "á morgun snemma"
-    }
-  },
-  {
-    "id": "in-the-morning",
-    "tier": "function",
-    "gloss": "in the morning",
-    "forms": {
-      "en": "in the morning",
-      "sv": "i morgen",
-      "da": "om Morgenen",
-      "nl": "'s morgens",
-      "de": "morgens",
-      "af": "soggens",
-      "nb": "om morgenen",
-      "is": "á morgnana"
     }
   }
 ]

@@ -23,6 +23,37 @@
     }
   },
   {
+    "id": "mud",
+    "tier": "core",
+    "gloss": "mud",
+    "forms": {
+      "en": "mud",
+      "sv": "gyttja",
+      "da": "Mudder",
+      "nl": "modder",
+      "de": "Schlamm",
+      "af": "modder",
+      "nb": "gjørme",
+      "is": "leðja"
+    },
+    "rules": {
+      "nl": [
+        "u-o"
+      ],
+      "af": [
+        "u-o"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
     "id": "foam",
     "tier": "core",
     "gloss": "foam",
@@ -155,34 +186,6 @@
       "da": "c",
       "nl": "c",
       "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "mud",
-    "tier": "core",
-    "gloss": "mud",
-    "forms": {
-      "en": "mud",
-      "sv": "mudder",
-      "da": "Dynd",
-      "nl": "slijk",
-      "de": "Schlamm",
-      "af": "modder",
-      "nb": "gjørme",
-      "is": "leðja"
-    },
-    "rules": {
-      "af": [
-        "u-o"
-      ]
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "n",
-      "de": "m",
       "nb": "c",
       "is": "f"
     }

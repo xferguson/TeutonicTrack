@@ -1,25 +1,25 @@
 [
   {
-    "id": "laziness",
+    "id": "reproach",
     "tier": "core",
-    "gloss": "laziness",
+    "gloss": "reproach",
     "forms": {
-      "en": "laziness",
-      "sv": "lättja",
-      "da": "Dovenskab",
-      "nl": "luiheid",
-      "de": "Trägheit",
-      "af": "luiheid",
-      "nb": "latskap",
-      "is": "leti"
+      "en": "reproach",
+      "sv": "förebråelse",
+      "da": "Bebrejdelse",
+      "nl": "verwijt",
+      "de": "Vorwurf",
+      "af": "verwyt",
+      "nb": "bebreidelse",
+      "is": "ámæli"
     },
     "gender": {
       "sv": "c",
       "da": "c",
-      "nl": "c",
-      "de": "f",
+      "nl": "n",
+      "de": "m",
       "nb": "c",
-      "is": "f"
+      "is": "n"
     }
   },
   {

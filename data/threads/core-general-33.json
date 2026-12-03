@@ -1,17 +1,87 @@
 [
   {
-    "id": "gathering",
+    "id": "poison",
     "tier": "core",
-    "gloss": "gathering",
+    "gloss": "poison",
     "forms": {
-      "en": "gathering",
-      "sv": "församling",
-      "da": "Forsamling",
-      "nl": "vergadering",
-      "de": "Versammlung",
-      "af": "vergadering",
-      "nb": "samling",
-      "is": "samkoma"
+      "en": "poison",
+      "sv": "gift",
+      "da": "Gift",
+      "nl": "gif",
+      "de": "Gift",
+      "af": "gif",
+      "nb": "gift",
+      "is": "eitur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "depth",
+    "tier": "core",
+    "gloss": "depth",
+    "forms": {
+      "en": "depth",
+      "sv": "djup",
+      "da": "Dybde",
+      "nl": "diepte",
+      "de": "Tiefe",
+      "af": "diepte",
+      "nb": "dybde",
+      "is": "dýpt"
+    },
+    "rules": {
+      "da": [
+        "th-d",
+        "p-b",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "p-f",
+        "d-t",
+        "lost-endings"
+      ],
+      "nb": [
+        "th-d",
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "tension",
+    "tier": "core",
+    "gloss": "tension",
+    "forms": {
+      "en": "tension",
+      "sv": "spänning",
+      "da": "Spænding",
+      "nl": "spanning",
+      "de": "Spannung",
+      "af": "spanning",
+      "nb": "spenning",
+      "is": "spenna"
+    },
+    "rules": {
+      "sv": [
+        "e-ae"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -23,23 +93,104 @@
     }
   },
   {
-    "id": "cry",
+    "id": "screen",
     "tier": "core",
-    "gloss": "cry",
+    "gloss": "screen",
     "forms": {
-      "en": "cry",
-      "sv": "rop",
-      "da": "Råb",
-      "nl": "roep",
-      "de": "Ruf",
-      "af": "roep",
-      "nb": "rop",
-      "is": "kall"
+      "en": "screen",
+      "sv": "skärm",
+      "da": "Skærm",
+      "nl": "scherm",
+      "de": "Schirm",
+      "af": "skerm",
+      "nb": "skjerm",
+      "is": "skjár"
     },
     "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
       "is": [
         "c-k"
       ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "desire",
+    "tier": "core",
+    "gloss": "desire",
+    "forms": {
+      "en": "desire",
+      "sv": "begär",
+      "da": "Begær",
+      "nl": "verlangen",
+      "de": "Verlangen",
+      "af": "begeerte",
+      "nb": "begjær",
+      "is": "löngun"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "defeat",
+    "tier": "core",
+    "gloss": "defeat",
+    "forms": {
+      "en": "defeat",
+      "sv": "nederlag",
+      "da": "Nederlag",
+      "nl": "nederlaag",
+      "de": "Niederlage",
+      "af": "nederlaag",
+      "nb": "nederlag",
+      "is": "ósigur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "jump",
+    "tier": "core",
+    "gloss": "jump",
+    "forms": {
+      "en": "jump",
+      "sv": "språng",
+      "da": "Spring",
+      "nl": "sprong",
+      "de": "Sprung",
+      "af": "sprong",
+      "nb": "hopp",
+      "is": "stökk"
     },
     "gender": {
       "sv": "n",
@@ -51,182 +202,26 @@
     }
   },
   {
-    "id": "mixture",
+    "id": "property-quality",
     "tier": "core",
-    "gloss": "mixture",
+    "gloss": "property (quality)",
     "forms": {
-      "en": "mixture",
-      "sv": "blandning",
-      "da": "Blanding",
-      "nl": "mengsel",
-      "de": "Mischung",
-      "af": "mengsel",
-      "nb": "blanding",
-      "is": "blanda"
+      "en": "property (quality)",
+      "sv": "egenskap",
+      "da": "Egenskab",
+      "nl": "eigenschap",
+      "de": "Eigenschaft",
+      "af": "eienskap",
+      "nb": "egenskap",
+      "is": "eiginleiki"
     },
     "gender": {
       "sv": "c",
       "da": "c",
-      "nl": "n",
+      "nl": "c",
       "de": "f",
       "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "committee",
-    "tier": "core",
-    "gloss": "committee",
-    "forms": {
-      "en": "committee",
-      "sv": "kommitté",
-      "da": "Komité",
-      "nl": "comité",
-      "de": "Komitee",
-      "af": "komitee",
-      "nb": "komité",
-      "is": "nefnd"
-    },
-    "rules": {
-      "sv": [
-        "c-k"
-      ],
-      "da": [
-        "c-k"
-      ],
-      "de": [
-        "c-k"
-      ],
-      "af": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "n",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "hunger",
-    "tier": "core",
-    "gloss": "hunger",
-    "forms": {
-      "en": "hunger",
-      "sv": "hunger",
-      "da": "Sult",
-      "nl": "honger",
-      "de": "Hunger",
-      "af": "honger",
-      "nb": "sult",
-      "is": "hungur"
-    },
-    "rules": {
-      "nl": [
-        "u-o"
-      ],
-      "af": [
-        "u-o"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "luxury",
-    "tier": "core",
-    "gloss": "luxury",
-    "forms": {
-      "en": "luxury",
-      "sv": "lyx",
-      "da": "Luksus",
-      "nl": "luxe",
-      "de": "Luxus",
-      "af": "luukse",
-      "nb": "luksus",
-      "is": "munaður"
-    },
-    "rules": {
-      "da": [
-        "x-ks"
-      ],
-      "nb": [
-        "x-ks"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
       "is": "m"
-    }
-  },
-  {
-    "id": "existence",
-    "tier": "core",
-    "gloss": "existence",
-    "forms": {
-      "en": "existence",
-      "sv": "tillvaro",
-      "da": "Eksistens",
-      "nl": "bestaan",
-      "de": "Vorhandensein",
-      "af": "bestaan",
-      "nb": "eksistens",
-      "is": "tilvera"
-    },
-    "rules": {
-      "da": [
-        "x-ks"
-      ],
-      "nb": [
-        "x-ks"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "n",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "vehicle",
-    "tier": "core",
-    "gloss": "vehicle",
-    "forms": {
-      "en": "vehicle",
-      "sv": "åkdon",
-      "da": "Køretøj",
-      "nl": "voertuig",
-      "de": "Fahrzeug",
-      "af": "voertuig",
-      "nb": "kjøretøy",
-      "is": "farartæki"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "n",
-      "de": "n",
-      "nb": "n",
-      "is": "n"
     }
   }
 ]

@@ -1,85 +1,11 @@
 [
   {
-    "id": "tube",
-    "tier": "core",
-    "gloss": "tube",
-    "forms": {
-      "en": "tube",
-      "sv": "inerring",
-      "da": "Slange",
-      "nl": "binnenband",
-      "de": "Schlauch",
-      "af": "binnebuis",
-      "nb": "slange",
-      "is": "slanga"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "spark",
-    "tier": "core",
-    "gloss": "spark",
-    "forms": {
-      "en": "spark",
-      "sv": "gnista",
-      "da": "Gnist",
-      "nl": "vonk",
-      "de": "Funke",
-      "af": "vonk",
-      "nb": "gnist",
-      "is": "neisti"
-    },
-    "rules": {
-      "de": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "truck",
-    "tier": "core",
-    "gloss": "truck",
-    "forms": {
-      "en": "truck",
-      "sv": "lastbil",
-      "da": "Lastvogn",
-      "nl": "vrachtauto",
-      "de": "Lastauto",
-      "af": "vragmotor",
-      "nb": "lastebil",
-      "is": "vörubíll"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "n",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
     "id": "starting-handle",
     "tier": "core",
     "gloss": "starting handle",
     "forms": {
       "en": "starting handle",
-      "sv": "startväv",
+      "sv": "startvev",
       "da": "Startsving",
       "nl": "slinger",
       "de": "Handkurbel",
@@ -94,6 +20,35 @@
       "de": "f",
       "nb": "c",
       "is": "f"
+    }
+  },
+  {
+    "id": "starter",
+    "tier": "core",
+    "gloss": "starter",
+    "forms": {
+      "en": "starter",
+      "sv": "startmotor",
+      "da": "Selvstarter",
+      "nl": "starter",
+      "de": "Anlasser",
+      "af": "aansitter",
+      "nb": "starter",
+      "is": "startari"
+    },
+    "rules": {
+      "is": [
+        "lost-endings",
+        "er-are"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -143,6 +98,29 @@
     }
   },
   {
+    "id": "tube",
+    "tier": "core",
+    "gloss": "tube",
+    "forms": {
+      "en": "tube",
+      "sv": "innerslang",
+      "da": "Slange",
+      "nl": "binnenband",
+      "de": "Schlauch",
+      "af": "binnebuis",
+      "nb": "slange",
+      "is": "slanga"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
     "id": "hood",
     "tier": "core",
     "gloss": "hood",
@@ -166,38 +144,49 @@
     }
   },
   {
-    "id": "jack",
+    "id": "bulb",
     "tier": "core",
-    "gloss": "jack",
+    "gloss": "bulb",
     "forms": {
-      "en": "jack",
-      "sv": "domkraft",
-      "da": "Donkraft",
-      "nl": "krik",
-      "de": "Heber",
-      "af": "domkrag",
-      "nb": "jekk",
-      "is": "tjakkur"
-    },
-    "rules": {
-      "nl": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k"
-      ],
-      "is": [
-        "c-k",
-        "is-ur"
-      ]
+      "en": "bulb",
+      "sv": "glödlampa",
+      "da": "Pære",
+      "nl": "gloeilamp",
+      "de": "Birne",
+      "af": "gloeilamp",
+      "nb": "pære",
+      "is": "pera"
     },
     "gender": {
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "m",
+      "de": "f",
       "nb": "c",
-      "is": "m"
+      "is": "f"
+    }
+  },
+  {
+    "id": "horn-2",
+    "tier": "core",
+    "gloss": "horn (2)",
+    "forms": {
+      "en": "horn (2)",
+      "sv": "signalhorn",
+      "da": "Signalhorn",
+      "nl": "claxon",
+      "de": "Hupe",
+      "af": "toeter",
+      "nb": "horn",
+      "is": "flauta"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
     }
   }
 ]

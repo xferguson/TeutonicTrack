@@ -1,5 +1,25 @@
 [
   {
+    "id": "by-no-means",
+    "tier": "function",
+    "gloss": "by no means",
+    "forms": {
+      "en": "by no means",
+      "sv": "ingalunda",
+      "da": "ingenlunde",
+      "nl": "geenszins",
+      "de": "keineswegs",
+      "af": "geensins",
+      "nb": "på ingen måte",
+      "is": "á engan hátt"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
     "id": "on-the-contrary",
     "tier": "function",
     "gloss": "on the contrary",
@@ -20,7 +40,7 @@
     "gloss": "chiefly",
     "forms": {
       "en": "chiefly",
-      "sv": "havudsakligen",
+      "sv": "huvudsakligen",
       "da": "hovedsagelig",
       "nl": "voornamelijk",
       "de": "hauptsächlich",
@@ -50,18 +70,18 @@
     }
   },
   {
-    "id": "by-the-way",
+    "id": "gradually",
     "tier": "function",
-    "gloss": "by the way",
+    "gloss": "gradually",
     "forms": {
-      "en": "by the way",
-      "sv": "i förbigående",
-      "da": "apropos for Resten",
-      "nl": "à propos",
-      "de": "beiläufig gesagt",
-      "af": "terloops",
-      "nb": "forresten",
-      "is": "í framhjáhlaupi"
+      "en": "gradually",
+      "sv": "gradvis",
+      "da": "gradvis",
+      "nl": "geleidelijk",
+      "de": "allmählich",
+      "af": "geleidelik",
+      "nb": "gradvis",
+      "is": "smám saman"
     }
   },
   {
@@ -80,21 +100,6 @@
     }
   },
   {
-    "id": "extraordinarily",
-    "tier": "function",
-    "gloss": "extraordinarily",
-    "forms": {
-      "en": "extraordinarily",
-      "sv": "utomordentlig",
-      "da": "overordentlig",
-      "nl": "buitengewoon",
-      "de": "ungewöhnlich",
-      "af": "buitengewoon",
-      "nb": "usedvanlig",
-      "is": "óvenjulega"
-    }
-  },
-  {
     "id": "in-vain",
     "tier": "function",
     "gloss": "in vain",
@@ -110,18 +115,18 @@
     }
   },
   {
-    "id": "gradually",
+    "id": "extraordinarily",
     "tier": "function",
-    "gloss": "gradually",
+    "gloss": "extraordinarily",
     "forms": {
-      "en": "gradually",
-      "sv": "småningom",
-      "da": "gradvis",
-      "nl": "trapsgewijze",
-      "de": "allmählich",
-      "af": "geleidelik",
-      "nb": "gradvis",
-      "is": "smám saman"
+      "en": "extraordinarily",
+      "sv": "utomordentligt",
+      "da": "overordentlig",
+      "nl": "buitengewoon",
+      "de": "außerordentlich",
+      "af": "buitengewoon",
+      "nb": "usedvanlig",
+      "is": "óvenjulega"
     }
   }
 ]

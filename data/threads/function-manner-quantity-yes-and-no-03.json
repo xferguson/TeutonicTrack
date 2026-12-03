@@ -1,5 +1,35 @@
 [
   {
+    "id": "together",
+    "tier": "function",
+    "gloss": "together",
+    "forms": {
+      "en": "together",
+      "sv": "tillsammans",
+      "da": "tilsammen",
+      "nl": "samen",
+      "de": "zusammen",
+      "af": "saam",
+      "nb": "sammen",
+      "is": "saman"
+    }
+  },
+  {
+    "id": "almost",
+    "tier": "function",
+    "gloss": "almost",
+    "forms": {
+      "en": "almost",
+      "sv": "nästan",
+      "da": "næsten",
+      "nl": "bijna",
+      "de": "fast",
+      "af": "amper",
+      "nb": "nesten",
+      "is": "næstum"
+    }
+  },
+  {
     "id": "of-course",
     "tier": "function",
     "gloss": "of course",
@@ -30,18 +60,38 @@
     }
   },
   {
-    "id": "so-much-the-better",
+    "id": "quickly",
     "tier": "function",
-    "gloss": "so much the better",
+    "gloss": "quickly",
     "forms": {
-      "en": "so much the better",
-      "sv": "så mycket bättre",
-      "da": "så meget des bedre",
-      "nl": "des te beter",
-      "de": "um so besser",
-      "af": "soveel te beter",
-      "nb": "så mye bedre",
-      "is": "þeim mun betra"
+      "en": "quickly",
+      "sv": "snabbt",
+      "da": "hurtigt",
+      "nl": "snel",
+      "de": "schnell",
+      "af": "vinnig",
+      "nb": "raskt",
+      "is": "fljótt"
+    }
+  },
+  {
+    "id": "so-to-speak",
+    "tier": "function",
+    "gloss": "so to speak",
+    "forms": {
+      "en": "so to speak",
+      "sv": "så att säga",
+      "da": "så at sige",
+      "nl": "om zo te zeggen",
+      "de": "sozusagen",
+      "af": "so te sê",
+      "nb": "så å si",
+      "is": "svo að segja"
+    },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -57,6 +107,21 @@
       "af": "al hoe minder",
       "nb": "stadig mindre",
       "is": "sífellt minna"
+    }
+  },
+  {
+    "id": "by-the-way",
+    "tier": "function",
+    "gloss": "by the way",
+    "forms": {
+      "en": "by the way",
+      "sv": "förresten",
+      "da": "for resten",
+      "nl": "trouwens",
+      "de": "übrigens",
+      "af": "terloops",
+      "nb": "forresten",
+      "is": "meðal annarra orða"
     }
   },
   {
@@ -89,85 +154,6 @@
       "nb": [
         "c-k"
       ]
-    }
-  },
-  {
-    "id": "exactly",
-    "tier": "function",
-    "gloss": "exactly",
-    "forms": {
-      "en": "exactly",
-      "sv": "precis",
-      "da": "akkurat",
-      "nl": "precies",
-      "de": "genau",
-      "af": "presies",
-      "nb": "nøyaktig",
-      "is": "nákvæmlega"
-    },
-    "rules": {
-      "nb": [
-        "c-k"
-      ]
-    }
-  },
-  {
-    "id": "easily",
-    "tier": "function",
-    "gloss": "easily",
-    "forms": {
-      "en": "easily",
-      "sv": "lätt",
-      "da": "let",
-      "nl": "licht",
-      "de": "leicht",
-      "af": "maklik",
-      "nb": "lett",
-      "is": "auðveldlega"
-    },
-    "rules": {
-      "is": [
-        "ea-au",
-        "ly-lich"
-      ]
-    }
-  },
-  {
-    "id": "probably",
-    "tier": "function",
-    "gloss": "probably",
-    "forms": {
-      "en": "probably",
-      "sv": "sannolikt",
-      "da": "sandsynligvis",
-      "nl": "waarschijnlijk",
-      "de": "wahrscheinlich",
-      "af": "waarskynlik",
-      "nb": "sannsynligvis",
-      "is": "líklega"
-    },
-    "rules": {
-      "de": [
-        "ly-lich"
-      ],
-      "af": [
-        "ly-lich"
-      ]
-    }
-  },
-  {
-    "id": "so-to-speak",
-    "tier": "function",
-    "gloss": "so to speak",
-    "forms": {
-      "en": "so to speak",
-      "sv": "så at såga",
-      "da": "så at sige",
-      "nl": "om zoo te zeggen",
-      "de": "so zu sagen",
-      "af": "so te sê",
-      "nb": "så å si",
-      "is": "svo að segja"
     }
   }
 ]

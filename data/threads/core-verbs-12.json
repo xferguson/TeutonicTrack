@@ -1,140 +1,196 @@
 [
   {
-    "id": "to-support-prop-up",
+    "id": "to-change-intrans",
     "tier": "core",
-    "gloss": "to support (prop up)",
+    "gloss": "to change (intrans.)",
     "forms": {
-      "en": "to support (prop up)",
-      "sv": "stötta",
-      "da": "støtte",
-      "nl": "steunen",
-      "de": "stützen",
-      "af": "stut",
-      "nb": "støtte",
-      "is": "styðja við"
+      "en": "to change (intrans.)",
+      "sv": "förändras",
+      "da": "forandre sig",
+      "nl": "veranderen",
+      "de": "sich verändern",
+      "af": "verander",
+      "nb": "endre seg",
+      "is": "breytast"
     }
   },
   {
-    "id": "to-run",
+    "id": "to-hit",
     "tier": "core",
-    "gloss": "to run",
+    "gloss": "to hit",
     "forms": {
-      "en": "to run",
-      "sv": "löpa",
-      "da": "løbe",
-      "nl": "rennen",
-      "de": "rennen",
-      "af": "hardloop",
-      "nb": "løpe",
-      "is": "hlaupa"
+      "en": "to hit",
+      "sv": "träffa",
+      "da": "træffe",
+      "nl": "treffen",
+      "de": "treffen",
+      "af": "tref",
+      "nb": "treffe",
+      "is": "slá"
+    }
+  },
+  {
+    "id": "to-carry",
+    "tier": "core",
+    "gloss": "to carry",
+    "forms": {
+      "en": "to carry",
+      "sv": "bära",
+      "da": "bære",
+      "nl": "dragen",
+      "de": "tragen",
+      "af": "dra",
+      "nb": "bære",
+      "is": "bera"
+    }
+  },
+  {
+    "id": "drink",
+    "tier": "core",
+    "gloss": "to drink",
+    "forms": {
+      "en": "to drink",
+      "sv": "dricka",
+      "da": "drikke",
+      "nl": "drinken",
+      "de": "trinken",
+      "af": "drink",
+      "nb": "drikke",
+      "is": "drekka"
     },
     "rules": {
+      "sv": [
+        "nk-kk",
+        "lost-endings"
+      ],
+      "da": [
+        "nk-kk",
+        "lost-endings"
+      ],
       "nl": [
         "lost-endings"
       ],
       "de": [
+        "d-t",
+        "lost-endings"
+      ],
+      "nb": [
+        "nk-kk",
+        "lost-endings"
+      ],
+      "is": [
+        "nk-kk",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-explain",
+    "id": "to-wish",
     "tier": "core",
-    "gloss": "to explain",
+    "gloss": "to wish",
     "forms": {
-      "en": "to explain",
-      "sv": "förklara",
-      "da": "forklare",
-      "nl": "uitleggen",
-      "de": "erklären",
-      "af": "verduidelik",
-      "nb": "forklare",
-      "is": "útskýra"
+      "en": "to wish",
+      "sv": "önska",
+      "da": "ønske",
+      "nl": "wensen",
+      "de": "wünschen",
+      "af": "wens",
+      "nb": "ønske",
+      "is": "óska"
     },
     "rules": {
+      "sv": [
+        "sh-sk",
+        "lost-endings"
+      ],
+      "da": [
+        "sh-sk",
+        "lost-endings"
+      ],
       "nl": [
-        "ay-ag"
-      ]
-    }
-  },
-  {
-    "id": "to-test",
-    "tier": "core",
-    "gloss": "to test",
-    "forms": {
-      "en": "to test",
-      "sv": "prova",
-      "da": "prøve",
-      "nl": "toetsen",
-      "de": "prüfen",
-      "af": "toets",
-      "nb": "prøve",
-      "is": "prófa"
-    },
-    "rules": {
-      "nl": [
+        "nasal-loss",
+        "lost-endings"
+      ],
+      "de": [
+        "sh-sch",
+        "short-i-ue",
+        "nasal-loss",
+        "lost-endings"
+      ],
+      "af": [
+        "nasal-loss"
+      ],
+      "nb": [
+        "sh-sk",
+        "lost-endings"
+      ],
+      "is": [
+        "sh-sk",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-move-budge",
+    "id": "to-meet",
     "tier": "core",
-    "gloss": "to move (budge)",
+    "gloss": "to meet",
     "forms": {
-      "en": "to move (budge)",
-      "sv": "röra sig",
-      "da": "røre sig",
-      "nl": "zich bewegen",
-      "de": "sich bewegen",
-      "af": "beweeg",
-      "nb": "bevege seg",
-      "is": "hreyfa sig"
+      "en": "to meet",
+      "sv": "möta",
+      "da": "møde",
+      "nl": "ontmoeten",
+      "de": "begegnen",
+      "af": "ontmoet",
+      "nb": "møte",
+      "is": "hitta"
+    },
+    "rules": {
+      "sv": [
+        "ee-umlaut",
+        "lost-endings"
+      ],
+      "da": [
+        "ee-umlaut",
+        "t-d",
+        "lost-endings"
+      ],
+      "nb": [
+        "ee-umlaut",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
-    "id": "to-move-change-residence",
+    "id": "to-save-from",
     "tier": "core",
-    "gloss": "to move (change residence)",
+    "gloss": "to save (from)",
     "forms": {
-      "en": "to move (change residence)",
-      "sv": "flytta",
-      "da": "flytte",
-      "nl": "verhuizen",
-      "de": "umziehen",
-      "af": "verhuis",
-      "nb": "flytte",
-      "is": "flytja"
+      "en": "to save (from)",
+      "sv": "rädda",
+      "da": "redde",
+      "nl": "redden",
+      "de": "retten",
+      "af": "red",
+      "nb": "redde",
+      "is": "bjarga"
     }
   },
   {
-    "id": "to-make-a-mistake",
+    "id": "to-kill",
     "tier": "core",
-    "gloss": "to make a mistake",
+    "gloss": "to kill",
     "forms": {
-      "en": "to make a mistake",
-      "sv": "taga fel",
-      "da": "tage Fejl",
-      "nl": "een fout maken",
-      "de": "einen Fehler machen",
-      "af": "'n fout maak",
-      "nb": "gjøre en feil",
-      "is": "gera mistök"
-    }
-  },
-  {
-    "id": "to-trade",
-    "tier": "core",
-    "gloss": "to trade",
-    "forms": {
-      "en": "to trade",
-      "sv": "handla",
-      "da": "handle",
-      "nl": "handelen",
-      "de": "handeln",
-      "af": "handel dryf",
-      "nb": "handle",
-      "is": "versla"
+      "en": "to kill",
+      "sv": "döda",
+      "da": "dræbe",
+      "nl": "doden",
+      "de": "töten",
+      "af": "doodmaak",
+      "nb": "drepe",
+      "is": "drepa"
     }
   }
 ]

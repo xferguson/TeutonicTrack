@@ -29,8 +29,8 @@
     "forms": {
       "en": "clothes",
       "sv": "kläder",
-      "da": "Klæder",
-      "nl": "kleeren",
+      "da": "Tøj",
+      "nl": "kleren",
       "de": "Kleider",
       "af": "klere",
       "nb": "klær",
@@ -38,10 +38,6 @@
     },
     "rules": {
       "sv": [
-        "th-d",
-        "c-k"
-      ],
-      "da": [
         "th-d",
         "c-k"
       ],
@@ -60,10 +56,10 @@
       ]
     },
     "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
+      "sv": "pl",
+      "da": "n",
+      "nl": "pl",
+      "de": "pl",
       "nb": "pl",
       "is": "pl"
     }
@@ -128,7 +124,7 @@
       "sv": "jacka",
       "da": "Jakke",
       "nl": "jas",
-      "de": "Rock",
+      "de": "Jacke",
       "af": "jas",
       "nb": "frakk",
       "is": "frakki"
@@ -139,13 +135,16 @@
       ],
       "da": [
         "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
       ]
     },
     "gender": {
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "m",
+      "de": "f",
       "nb": "c",
       "is": "m"
     }
@@ -174,6 +173,57 @@
       "da": "c",
       "nl": "c",
       "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "thread",
+    "tier": "core",
+    "gloss": "thread",
+    "forms": {
+      "en": "thread",
+      "sv": "tråd",
+      "da": "Tråd",
+      "nl": "draad",
+      "de": "Faden",
+      "af": "draad",
+      "nb": "tråd",
+      "is": "þráður"
+    },
+    "rules": {
+      "sv": [
+        "th-t",
+        "ee-aa"
+      ],
+      "da": [
+        "th-t",
+        "ee-aa"
+      ],
+      "nl": [
+        "th-d",
+        "ee-aa"
+      ],
+      "af": [
+        "th-d",
+        "ee-aa"
+      ],
+      "nb": [
+        "th-t",
+        "ee-aa"
+      ],
+      "is": [
+        "th-thorn",
+        "d-eth",
+        "ee-aa",
+        "is-ur"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
       "nb": "c",
       "is": "m"
     }
@@ -242,53 +292,6 @@
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "thread",
-    "tier": "core",
-    "gloss": "thread",
-    "forms": {
-      "en": "thread",
-      "sv": "tråd",
-      "da": "Tråd",
-      "nl": "garen",
-      "de": "Faden",
-      "af": "draad",
-      "nb": "tråd",
-      "is": "þráður"
-    },
-    "rules": {
-      "sv": [
-        "th-t",
-        "ee-aa"
-      ],
-      "da": [
-        "th-t",
-        "ee-aa"
-      ],
-      "af": [
-        "th-d",
-        "ee-aa"
-      ],
-      "nb": [
-        "th-t",
-        "ee-aa"
-      ],
-      "is": [
-        "th-thorn",
-        "d-eth",
-        "ee-aa",
-        "is-ur"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
       "de": "m",
       "nb": "c",
       "is": "m"

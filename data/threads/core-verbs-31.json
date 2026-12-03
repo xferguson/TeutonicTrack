@@ -1,193 +1,137 @@
 [
   {
-    "id": "to-wish",
+    "id": "to-eat-of-animals",
     "tier": "core",
-    "gloss": "to wish",
+    "gloss": "to eat (of animals)",
     "forms": {
-      "en": "to wish",
-      "sv": "önska",
-      "da": "ønske",
-      "nl": "wenschen",
-      "de": "wünschen",
-      "af": "wens",
-      "nb": "ønske",
-      "is": "óska"
+      "en": "to eat (of animals)",
+      "sv": "äta",
+      "da": "æde",
+      "nl": "vreten",
+      "de": "fressen",
+      "af": "vreet",
+      "nb": "ete",
+      "is": "éta"
     },
     "rules": {
       "sv": [
-        "sh-sk",
         "lost-endings"
       ],
       "da": [
-        "sh-sk",
-        "lost-endings"
-      ],
-      "nl": [
-        "nasal-loss",
-        "lost-endings"
-      ],
-      "de": [
-        "sh-sch",
-        "short-i-ue",
-        "nasal-loss",
-        "lost-endings"
-      ],
-      "af": [
-        "nasal-loss"
-      ],
-      "nb": [
-        "sh-sk",
-        "lost-endings"
-      ],
-      "is": [
-        "sh-sk",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-teach",
-    "tier": "core",
-    "gloss": "to teach",
-    "forms": {
-      "en": "to teach",
-      "sv": "lära",
-      "da": "undervise",
-      "nl": "onderwijzen",
-      "de": "lehren",
-      "af": "leer",
-      "nb": "undervise",
-      "is": "kenna"
-    }
-  },
-  {
-    "id": "to-mix",
-    "tier": "core",
-    "gloss": "to mix",
-    "forms": {
-      "en": "to mix",
-      "sv": "blanda",
-      "da": "blande",
-      "nl": "mengen",
-      "de": "mischen",
-      "af": "meng",
-      "nb": "blande",
-      "is": "blanda"
-    },
-    "rules": {
-      "de": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-profit",
-    "tier": "core",
-    "gloss": "to profit",
-    "forms": {
-      "en": "to profit",
-      "sv": "draga fördel",
-      "da": "profitere",
-      "nl": "profiteeren",
-      "de": "profitieren",
-      "af": "baat vind by",
-      "nb": "tjene på",
-      "is": "hagnast"
-    },
-    "rules": {
-      "da": [
-        "latin-verbs"
-      ],
-      "nl": [
-        "latin-verbs"
-      ],
-      "de": [
-        "latin-verbs"
-      ]
-    }
-  },
-  {
-    "id": "to-kill",
-    "tier": "core",
-    "gloss": "to kill",
-    "forms": {
-      "en": "to kill",
-      "sv": "döda",
-      "da": "dræbe",
-      "nl": "dooden",
-      "de": "töten",
-      "af": "doodmaak",
-      "nb": "drepe",
-      "is": "drepa"
-    }
-  },
-  {
-    "id": "to-wake-trans",
-    "tier": "core",
-    "gloss": "to wake (trans.)",
-    "forms": {
-      "en": "to wake (trans.)",
-      "sv": "väcka",
-      "da": "vække",
-      "nl": "wekken",
-      "de": "wecken",
-      "af": "wakker maak",
-      "nb": "vekke",
-      "is": "vekja"
-    },
-    "rules": {
-      "sv": [
-        "w-v",
-        "lost-endings"
-      ],
-      "da": [
-        "w-v",
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
+        "t-d",
         "lost-endings"
       ],
       "nb": [
-        "w-v",
         "lost-endings"
       ],
       "is": [
-        "w-v",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-divorce",
+    "id": "to-destroy",
     "tier": "core",
-    "gloss": "to divorce",
+    "gloss": "to destroy",
     "forms": {
-      "en": "to divorce",
-      "sv": "skilja sig",
-      "da": "skille fra",
-      "nl": "scheiden",
-      "de": "sich scheiden",
-      "af": "skei",
-      "nb": "skille seg",
-      "is": "skilja"
+      "en": "to destroy",
+      "sv": "förstöra",
+      "da": "ødelægge",
+      "nl": "vernielen",
+      "de": "zerstören",
+      "af": "vernietig",
+      "nb": "ødelegge",
+      "is": "eyðileggja"
     }
   },
   {
-    "id": "to-contribute",
+    "id": "to-kick",
     "tier": "core",
-    "gloss": "to contribute",
+    "gloss": "to kick",
     "forms": {
-      "en": "to contribute",
-      "sv": "bidraga",
-      "da": "bidrage",
-      "nl": "bijdragen",
-      "de": "beitragen",
-      "af": "bydra",
-      "nb": "bidra",
-      "is": "leggja til"
+      "en": "to kick",
+      "sv": "sparka",
+      "da": "sparke",
+      "nl": "schoppen",
+      "de": "treten",
+      "af": "skop",
+      "nb": "sparke",
+      "is": "sparka"
+    }
+  },
+  {
+    "id": "to-discover",
+    "tier": "core",
+    "gloss": "to discover",
+    "forms": {
+      "en": "to discover",
+      "sv": "upptäcka",
+      "da": "opdage",
+      "nl": "ontdekken",
+      "de": "entdecken",
+      "af": "ontdek",
+      "nb": "oppdage",
+      "is": "uppgötva"
+    }
+  },
+  {
+    "id": "to-paint",
+    "tier": "core",
+    "gloss": "to paint",
+    "forms": {
+      "en": "to paint",
+      "sv": "måla",
+      "da": "male",
+      "nl": "schilderen",
+      "de": "malen",
+      "af": "verf",
+      "nb": "male",
+      "is": "mála"
+    }
+  },
+  {
+    "id": "to-prepare",
+    "tier": "core",
+    "gloss": "to prepare",
+    "forms": {
+      "en": "to prepare",
+      "sv": "förbereda",
+      "da": "forberede",
+      "nl": "voorbereiden",
+      "de": "vorbereiten",
+      "af": "voorberei",
+      "nb": "forberede",
+      "is": "undirbúa"
+    }
+  },
+  {
+    "id": "to-convince",
+    "tier": "core",
+    "gloss": "to convince",
+    "forms": {
+      "en": "to convince",
+      "sv": "övertyga",
+      "da": "overtyde",
+      "nl": "overtuigen",
+      "de": "überzeugen",
+      "af": "oortuig",
+      "nb": "overbevise",
+      "is": "sannfæra"
+    }
+  },
+  {
+    "id": "to-hide-intrans-from",
+    "tier": "core",
+    "gloss": "to hide (intrans.; from)",
+    "forms": {
+      "en": "to hide (intrans.; from)",
+      "sv": "gömma sig",
+      "da": "skjule sig",
+      "nl": "zich verbergen",
+      "de": "sich verbergen",
+      "af": "wegkruip",
+      "nb": "gjemme seg",
+      "is": "fela sig"
     }
   }
 ]

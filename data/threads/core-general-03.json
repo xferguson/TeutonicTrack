@@ -1,5 +1,28 @@
 [
   {
+    "id": "part-in-play-etc",
+    "tier": "core",
+    "gloss": "part (in play, etc.)",
+    "forms": {
+      "en": "part (in play, etc.)",
+      "sv": "roll",
+      "da": "Rolle",
+      "nl": "rol",
+      "de": "Rolle",
+      "af": "rol",
+      "nb": "rolle",
+      "is": "hlutverk"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
     "id": "history",
     "tier": "core",
     "gloss": "history",
@@ -115,6 +138,29 @@
     }
   },
   {
+    "id": "man-human-being",
+    "tier": "core",
+    "gloss": "man (human being)",
+    "forms": {
+      "en": "man (human being)",
+      "sv": "människa",
+      "da": "Menneske",
+      "nl": "mens",
+      "de": "Mensch",
+      "af": "mens",
+      "nb": "menneske",
+      "is": "manneskja"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
     "id": "example",
     "tier": "core",
     "gloss": "example",
@@ -183,41 +229,6 @@
     }
   },
   {
-    "id": "end",
-    "tier": "core",
-    "gloss": "end",
-    "forms": {
-      "en": "end",
-      "sv": "ände",
-      "da": "Ende",
-      "nl": "einde",
-      "de": "Ende",
-      "af": "einde",
-      "nb": "slutt",
-      "is": "endir"
-    },
-    "rules": {
-      "sv": [
-        "e-ae",
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "n",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
     "id": "side",
     "tier": "core",
     "gloss": "side",
@@ -265,29 +276,6 @@
       "de": "f",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "game",
-    "tier": "core",
-    "gloss": "game",
-    "forms": {
-      "en": "game",
-      "sv": "lek",
-      "da": "Spil",
-      "nl": "spel",
-      "de": "Spiel",
-      "af": "spel",
-      "nb": "lek",
-      "is": "leikur"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "n",
-      "de": "n",
-      "nb": "c",
-      "is": "m"
     }
   }
 ]

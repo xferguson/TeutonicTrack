@@ -1,36 +1,79 @@
 [
   {
-    "id": "flight-escape",
+    "id": "taste",
     "tier": "core",
-    "gloss": "flight (escape)",
+    "gloss": "taste",
     "forms": {
-      "en": "flight (escape)",
-      "sv": "flykt",
-      "da": "Flugt",
-      "nl": "vlucht",
-      "de": "Flucht",
-      "af": "vlug",
-      "nb": "flukt",
-      "is": "flótti"
+      "en": "taste",
+      "sv": "smak",
+      "da": "Smag",
+      "nl": "smaak",
+      "de": "Geschmack",
+      "af": "smaak",
+      "nb": "smak",
+      "is": "bragð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "average",
+    "tier": "core",
+    "gloss": "average",
+    "forms": {
+      "en": "average",
+      "sv": "genomsnitt",
+      "da": "Gennemsnit",
+      "nl": "gemiddelde",
+      "de": "Durchschnitt",
+      "af": "gemiddelde",
+      "nb": "gjennomsnitt",
+      "is": "meðaltal"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "competition",
+    "tier": "core",
+    "gloss": "competition",
+    "forms": {
+      "en": "competition",
+      "sv": "konkurrens",
+      "da": "Konkurrence",
+      "nl": "concurrentie",
+      "de": "Konkurrenz",
+      "af": "mededinging",
+      "nb": "konkurranse",
+      "is": "samkeppni"
     },
     "rules": {
       "sv": [
-        "ee-ju"
+        "c-k"
+      ],
+      "da": [
+        "c-k"
       ],
       "nl": [
-        "f-v",
-        "gh-ch"
+        "tion-sjon"
       ],
       "de": [
-        "gh-ch"
+        "c-k"
       ],
-      "af": [
-        "f-v",
-        "gh-ch"
-      ],
-      "is": [
-        "ght-tt",
-        "lost-endings"
+      "nb": [
+        "c-k"
       ]
     },
     "gender": {
@@ -39,114 +82,91 @@
       "nl": "c",
       "de": "f",
       "nb": "c",
-      "is": "m"
+      "is": "f"
     }
   },
   {
-    "id": "environment",
+    "id": "judgment",
     "tier": "core",
-    "gloss": "environment",
+    "gloss": "judgment",
     "forms": {
-      "en": "environment",
-      "sv": "omgivning",
-      "da": "Omgivelse",
-      "nl": "omgeving",
-      "de": "Umgebung",
-      "af": "omgewing",
-      "nb": "omgivelse",
-      "is": "umhverfi"
+      "en": "judgment",
+      "sv": "dom",
+      "da": "Dom",
+      "nl": "oordeel",
+      "de": "Urteil",
+      "af": "oordeel",
+      "nb": "dom",
+      "is": "dómur"
     },
     "gender": {
       "sv": "c",
       "da": "c",
-      "nl": "c",
-      "de": "f",
+      "nl": "n",
+      "de": "n",
       "nb": "c",
-      "is": "n"
+      "is": "m"
     }
   },
   {
-    "id": "amount",
+    "id": "cross",
     "tier": "core",
-    "gloss": "amount",
+    "gloss": "cross",
     "forms": {
-      "en": "amount",
-      "sv": "belopp",
-      "da": "Beløb",
-      "nl": "bedrag",
-      "de": "Betrag",
-      "af": "bedrag",
-      "nb": "beløp",
-      "is": "upphæð"
+      "en": "cross",
+      "sv": "kors",
+      "da": "Kors",
+      "nl": "kruis",
+      "de": "Kreuz",
+      "af": "kruis",
+      "nb": "kors",
+      "is": "kross"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "n",
       "da": "n",
       "nl": "n",
-      "de": "m",
+      "de": "n",
       "nb": "n",
-      "is": "f"
-    }
-  },
-  {
-    "id": "honor",
-    "tier": "core",
-    "gloss": "honor",
-    "forms": {
-      "en": "honor",
-      "sv": "heder",
-      "da": "Ære",
-      "nl": "eer",
-      "de": "Ehre",
-      "af": "eer",
-      "nb": "ære",
-      "is": "heiður"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
       "is": "m"
     }
   },
   {
-    "id": "instruction",
+    "id": "joy",
     "tier": "core",
-    "gloss": "instruction",
+    "gloss": "joy",
     "forms": {
-      "en": "instruction",
-      "sv": "undervisning",
-      "da": "Undervisning",
-      "nl": "onderwijs",
-      "de": "Unterricht",
-      "af": "onderwys",
-      "nb": "undervisning",
-      "is": "kennsla"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "m",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "boundary",
-    "tier": "core",
-    "gloss": "boundary",
-    "forms": {
-      "en": "boundary",
-      "sv": "gräns",
-      "da": "Grænse",
-      "nl": "grens",
-      "de": "Grenze",
-      "af": "grens",
-      "nb": "grense",
-      "is": "mörk"
+      "en": "joy",
+      "sv": "glädje",
+      "da": "Glæde",
+      "nl": "vreugde",
+      "de": "Freude",
+      "af": "vreugde",
+      "nb": "glede",
+      "is": "gleði"
     },
     "gender": {
       "sv": "c",
@@ -158,18 +178,24 @@
     }
   },
   {
-    "id": "explanation",
+    "id": "action",
     "tier": "core",
-    "gloss": "explanation",
+    "gloss": "action",
     "forms": {
-      "en": "explanation",
-      "sv": "förklaring",
-      "da": "Forklaring",
-      "nl": "verklaring",
-      "de": "Erklärung",
-      "af": "verduideliking",
-      "nb": "forklaring",
-      "is": "útskýring"
+      "en": "action",
+      "sv": "handling",
+      "da": "Handling",
+      "nl": "handeling",
+      "de": "Handlung",
+      "af": "aksie",
+      "nb": "handling",
+      "is": "handling"
+    },
+    "rules": {
+      "af": [
+        "c-k",
+        "tion-sjon"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -181,26 +207,26 @@
     }
   },
   {
-    "id": "man-human-being",
+    "id": "encounter",
     "tier": "core",
-    "gloss": "man (human being)",
+    "gloss": "encounter",
     "forms": {
-      "en": "man (human being)",
-      "sv": "menniska",
-      "da": "Menneske",
-      "nl": "mensch",
-      "de": "Mensch",
-      "af": "mens",
-      "nb": "menneske",
-      "is": "manneskja"
+      "en": "encounter",
+      "sv": "möte",
+      "da": "Møde",
+      "nl": "ontmoeting",
+      "de": "Begegnung",
+      "af": "ontmoeting",
+      "nb": "møte",
+      "is": "fundur"
     },
     "gender": {
-      "sv": "c",
+      "sv": "n",
       "da": "n",
       "nl": "c",
-      "de": "m",
+      "de": "f",
       "nb": "n",
-      "is": "f"
+      "is": "m"
     }
   }
 ]

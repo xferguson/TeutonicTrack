@@ -5,7 +5,7 @@
     "gloss": "plain",
     "forms": {
       "en": "plain",
-      "sv": "slät",
+      "sv": "slätt",
       "da": "Slette",
       "nl": "vlakte",
       "de": "Ebene",
@@ -199,22 +199,40 @@
       "nl": "c",
       "de": "f",
       "nb": "c",
-      "is": "n"
+      "is": "f"
     }
   },
   {
-    "id": "pond",
+    "id": "bush",
     "tier": "core",
-    "gloss": "pond",
+    "gloss": "bush",
     "forms": {
-      "en": "pond",
-      "sv": "damm",
-      "da": "Dam",
-      "nl": "vijver",
-      "de": "Teich",
-      "af": "dam",
-      "nb": "dam",
-      "is": "tjörn"
+      "en": "bush",
+      "sv": "buske",
+      "da": "Busk",
+      "nl": "struik",
+      "de": "Busch",
+      "af": "bos",
+      "nb": "busk",
+      "is": "runni"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk",
+        "lost-endings"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "de": [
+        "sh-sch"
+      ],
+      "af": [
+        "u-o"
+      ],
+      "nb": [
+        "sh-sk"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -222,7 +240,7 @@
       "nl": "c",
       "de": "m",
       "nb": "c",
-      "is": "f"
+      "is": "m"
     }
   }
 ]

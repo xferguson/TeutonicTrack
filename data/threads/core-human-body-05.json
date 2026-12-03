@@ -1,5 +1,34 @@
 [
   {
+    "id": "calf",
+    "tier": "core",
+    "gloss": "calf",
+    "forms": {
+      "en": "calf",
+      "sv": "vad",
+      "da": "Læg",
+      "nl": "kuit",
+      "de": "Wade",
+      "af": "kuit",
+      "nb": "legg",
+      "is": "kálfi"
+    },
+    "rules": {
+      "is": [
+        "c-k",
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "tooth",
     "tier": "core",
     "gloss": "tooth",
@@ -48,40 +77,6 @@
       "de": "m",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "flesh",
-    "tier": "core",
-    "gloss": "flesh",
-    "forms": {
-      "en": "flesh",
-      "sv": "kött",
-      "da": "Kød",
-      "nl": "vleesch",
-      "de": "Fleisch",
-      "af": "vleis",
-      "nb": "kjøtt",
-      "is": "hold"
-    },
-    "rules": {
-      "nl": [
-        "f-v"
-      ],
-      "de": [
-        "sh-sch"
-      ],
-      "af": [
-        "f-v"
-      ]
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "n",
-      "de": "n",
-      "nb": "n",
-      "is": "n"
     }
   },
   {

@@ -1,5 +1,41 @@
 [
   {
+    "id": "loud-adv",
+    "tier": "function",
+    "gloss": "loud (adverb)",
+    "forms": {
+      "en": "loud (adverb)",
+      "sv": "högt",
+      "da": "højt",
+      "nl": "hard",
+      "de": "laut",
+      "af": "hard",
+      "nb": "høyt",
+      "is": "hátt"
+    },
+    "rules": {
+      "de": [
+        "d-t",
+        "ou-au"
+      ]
+    }
+  },
+  {
+    "id": "at-least",
+    "tier": "function",
+    "gloss": "at least",
+    "forms": {
+      "en": "at least",
+      "sv": "åtminstone",
+      "da": "i det mindste",
+      "nl": "ten minste",
+      "de": "wenigstens",
+      "af": "ten minste",
+      "nb": "i det minste",
+      "is": "að minnsta kosti"
+    }
+  },
+  {
     "id": "hardly",
     "tier": "function",
     "gloss": "hardly",
@@ -12,21 +48,6 @@
       "af": "skaars",
       "nb": "knapt",
       "is": "varla"
-    }
-  },
-  {
-    "id": "slowly",
-    "tier": "function",
-    "gloss": "slowly",
-    "forms": {
-      "en": "slowly",
-      "sv": "långsamt",
-      "da": "langsomt",
-      "nl": "langzaam",
-      "de": "langsam",
-      "af": "stadig",
-      "nb": "sakte",
-      "is": "hægt"
     }
   },
   {
@@ -64,21 +85,6 @@
     }
   },
   {
-    "id": "obviously",
-    "tier": "function",
-    "gloss": "obviously",
-    "forms": {
-      "en": "obviously",
-      "sv": "påtagligen",
-      "da": "øjensynlig",
-      "nl": "blijkbaar",
-      "de": "offensichtlich",
-      "af": "klaarblyklik",
-      "nb": "åpenbart",
-      "is": "augljóslega"
-    }
-  },
-  {
     "id": "completely",
     "tier": "function",
     "gloss": "completely",
@@ -91,6 +97,21 @@
       "af": "heeltemal",
       "nb": "fullstendig",
       "is": "alveg"
+    }
+  },
+  {
+    "id": "obviously",
+    "tier": "function",
+    "gloss": "obviously",
+    "forms": {
+      "en": "obviously",
+      "sv": "uppenbarligen",
+      "da": "øjensynlig",
+      "nl": "blijkbaar",
+      "de": "offensichtlich",
+      "af": "klaarblyklik",
+      "nb": "åpenbart",
+      "is": "augljóslega"
     }
   },
   {
@@ -121,21 +142,6 @@
       "af": "boonop",
       "nb": "dessuten",
       "is": "þar að auki"
-    }
-  },
-  {
-    "id": "preferably",
-    "tier": "function",
-    "gloss": "preferably",
-    "forms": {
-      "en": "preferably",
-      "sv": "hellre",
-      "da": "hellere",
-      "nl": "liever",
-      "de": "lieber",
-      "af": "liewer",
-      "nb": "helst",
-      "is": "helst"
     }
   }
 ]

@@ -1,5 +1,28 @@
 [
   {
+    "id": "grapes",
+    "tier": "core",
+    "gloss": "grapes",
+    "forms": {
+      "en": "grapes",
+      "sv": "vindruvor",
+      "da": "Vindruer",
+      "nl": "druiven",
+      "de": "Trauben",
+      "af": "druiwe",
+      "nb": "druer",
+      "is": "vínber"
+    },
+    "gender": {
+      "sv": "pl",
+      "da": "pl",
+      "nl": "pl",
+      "de": "pl",
+      "nb": "pl",
+      "is": "pl"
+    }
+  },
+  {
     "id": "pear",
     "tier": "core",
     "gloss": "pear",
@@ -28,7 +51,7 @@
       ]
     },
     "gender": {
-      "sv": "pl",
+      "sv": "n",
       "da": "c",
       "nl": "c",
       "de": "f",
@@ -162,29 +185,6 @@
       "de": "f",
       "nb": "c",
       "is": "m"
-    }
-  },
-  {
-    "id": "grapes",
-    "tier": "core",
-    "gloss": "grapes",
-    "forms": {
-      "en": "grapes",
-      "sv": "vindruva",
-      "da": "Vindrue",
-      "nl": "druif",
-      "de": "Trauben",
-      "af": "druiwe",
-      "nb": "druer",
-      "is": "vínber"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "pl",
-      "is": "pl"
     }
   },
   {

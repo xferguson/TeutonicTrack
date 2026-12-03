@@ -23,34 +23,6 @@
     }
   },
   {
-    "id": "stern",
-    "tier": "core",
-    "gloss": "stern",
-    "forms": {
-      "en": "stern",
-      "sv": "akter",
-      "da": "Agterende",
-      "nl": "achtersteven",
-      "de": "Hintersteven",
-      "af": "agterstewe",
-      "nb": "akterende",
-      "is": "skutur"
-    },
-    "rules": {
-      "is": [
-        "is-ur"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
     "id": "tug",
     "tier": "core",
     "gloss": "tug",
@@ -69,6 +41,34 @@
       "da": "c",
       "nl": "c",
       "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "cabin",
+    "tier": "core",
+    "gloss": "cabin",
+    "forms": {
+      "en": "cabin",
+      "sv": "kajuta",
+      "da": "Kahyt",
+      "nl": "kajuit",
+      "de": "Kajüte",
+      "af": "kajuit",
+      "nb": "lugar",
+      "is": "klefi"
+    },
+    "rules": {
+      "is": [
+        "c-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
       "nb": "c",
       "is": "m"
     }

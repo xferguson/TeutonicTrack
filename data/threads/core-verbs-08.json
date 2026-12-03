@@ -1,5 +1,130 @@
 [
   {
+    "id": "to-open",
+    "tier": "core",
+    "gloss": "to open",
+    "forms": {
+      "en": "to open",
+      "sv": "öppna",
+      "da": "åbne",
+      "nl": "openen",
+      "de": "öffnen",
+      "af": "oopmaak",
+      "nb": "åpne",
+      "is": "opna"
+    },
+    "rules": {
+      "da": [
+        "p-b"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "p-f"
+      ]
+    }
+  },
+  {
+    "id": "to-understand",
+    "tier": "core",
+    "gloss": "to understand",
+    "forms": {
+      "en": "to understand",
+      "sv": "förstå",
+      "da": "forstå",
+      "nl": "verstaan",
+      "de": "verstehen",
+      "af": "verstaan",
+      "nb": "forstå",
+      "is": "skilja"
+    }
+  },
+  {
+    "id": "to-lie-position",
+    "tier": "core",
+    "gloss": "to lie (position)",
+    "forms": {
+      "en": "to lie (position)",
+      "sv": "ligga",
+      "da": "ligge",
+      "nl": "liggen",
+      "de": "liegen",
+      "af": "lê",
+      "nb": "ligge",
+      "is": "liggja"
+    },
+    "rules": {
+      "de": [
+        "ee-ie"
+      ]
+    }
+  },
+  {
+    "id": "to-begin",
+    "tier": "core",
+    "gloss": "to begin",
+    "forms": {
+      "en": "to begin",
+      "sv": "börja",
+      "da": "begynde",
+      "nl": "beginnen",
+      "de": "beginnen",
+      "af": "begin",
+      "nb": "begynne",
+      "is": "byrja"
+    }
+  },
+  {
+    "id": "to-vote",
+    "tier": "core",
+    "gloss": "to vote",
+    "forms": {
+      "en": "to vote",
+      "sv": "rösta",
+      "da": "stemme",
+      "nl": "stemmen",
+      "de": "stimmen",
+      "af": "stem",
+      "nb": "stemme",
+      "is": "kjósa"
+    }
+  },
+  {
+    "id": "to-hope",
+    "tier": "core",
+    "gloss": "to hope",
+    "forms": {
+      "en": "to hope",
+      "sv": "hoppas",
+      "da": "håbe",
+      "nl": "hopen",
+      "de": "hoffen",
+      "af": "hoop",
+      "nb": "håpe",
+      "is": "vona"
+    },
+    "rules": {
+      "da": [
+        "p-b",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "p-f",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
     "id": "to-get-up",
     "tier": "core",
     "gloss": "to get up",
@@ -35,159 +160,6 @@
       ],
       "af": [
         "ch-k"
-      ]
-    }
-  },
-  {
-    "id": "to-change-alter",
-    "tier": "core",
-    "gloss": "to change (alter)",
-    "forms": {
-      "en": "to change (alter)",
-      "sv": "förändra",
-      "da": "forandre",
-      "nl": "veranderen",
-      "de": "ändern",
-      "af": "verander",
-      "nb": "endre",
-      "is": "breyta"
-    }
-  },
-  {
-    "id": "to-act-upon",
-    "tier": "core",
-    "gloss": "to act upon",
-    "forms": {
-      "en": "to act upon",
-      "sv": "verka på",
-      "da": "virke på",
-      "nl": "werken op",
-      "de": "wirken auf",
-      "af": "inwerk op",
-      "nb": "virke på",
-      "is": "hafa áhrif á"
-    }
-  },
-  {
-    "id": "to-forget",
-    "tier": "core",
-    "gloss": "to forget",
-    "forms": {
-      "en": "to forget",
-      "sv": "glömma",
-      "da": "glemme",
-      "nl": "vergeten",
-      "de": "vergessen",
-      "af": "vergeet",
-      "nb": "glemme",
-      "is": "gleyma"
-    },
-    "rules": {
-      "nl": [
-        "f-v"
-      ],
-      "de": [
-        "t-ss"
-      ],
-      "af": [
-        "f-v"
-      ]
-    }
-  },
-  {
-    "id": "to-build",
-    "tier": "core",
-    "gloss": "to build",
-    "forms": {
-      "en": "to build",
-      "sv": "bygga",
-      "da": "bygge",
-      "nl": "bouwen",
-      "de": "bauen",
-      "af": "bou",
-      "nb": "bygge",
-      "is": "byggja"
-    }
-  },
-  {
-    "id": "to-seek",
-    "tier": "core",
-    "gloss": "to seek",
-    "forms": {
-      "en": "to seek",
-      "sv": "söka",
-      "da": "søge",
-      "nl": "zoeken",
-      "de": "suchen",
-      "af": "soek",
-      "nb": "søke",
-      "is": "leita að"
-    },
-    "rules": {
-      "sv": [
-        "ee-umlaut",
-        "lost-endings"
-      ],
-      "da": [
-        "ee-umlaut",
-        "k-g",
-        "lost-endings"
-      ],
-      "nl": [
-        "s-z",
-        "ee-umlaut",
-        "lost-endings"
-      ],
-      "de": [
-        "k-ch",
-        "lost-endings"
-      ],
-      "af": [
-        "ee-umlaut"
-      ],
-      "nb": [
-        "ee-umlaut",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-sleep",
-    "tier": "core",
-    "gloss": "to sleep",
-    "forms": {
-      "en": "to sleep",
-      "sv": "sova",
-      "da": "sove",
-      "nl": "slapen",
-      "de": "schlafen",
-      "af": "slaap",
-      "nb": "sove",
-      "is": "sofa"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "p-f",
-        "s-sch",
-        "lost-endings"
-      ],
-      "af": [
-        "ee-aa"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
       ]
     }
   }

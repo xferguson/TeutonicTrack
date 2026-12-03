@@ -28,6 +28,50 @@
     }
   },
   {
+    "id": "whale",
+    "tier": "core",
+    "gloss": "whale",
+    "forms": {
+      "en": "whale",
+      "sv": "val",
+      "da": "Hval",
+      "nl": "walvis",
+      "de": "Wal",
+      "af": "walvis",
+      "nb": "hval",
+      "is": "hvalur"
+    },
+    "rules": {
+      "da": [
+        "wh-hv"
+      ],
+      "nl": [
+        "wh-w"
+      ],
+      "de": [
+        "wh-w"
+      ],
+      "af": [
+        "wh-w"
+      ],
+      "nb": [
+        "wh-hv"
+      ],
+      "is": [
+        "wh-hv",
+        "is-ur"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "bull",
     "tier": "core",
     "gloss": "bull",
@@ -63,6 +107,34 @@
       "af": "haai",
       "nb": "hai",
       "is": "hákarl"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "frog",
+    "tier": "core",
+    "gloss": "frog",
+    "forms": {
+      "en": "frog",
+      "sv": "groda",
+      "da": "Frø",
+      "nl": "kikker",
+      "de": "Frosch",
+      "af": "padda",
+      "nb": "frosk",
+      "is": "froskur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -157,34 +229,6 @@
     }
   },
   {
-    "id": "frog",
-    "tier": "core",
-    "gloss": "frog",
-    "forms": {
-      "en": "frog",
-      "sv": "groda",
-      "da": "Frø",
-      "nl": "kikvorsch",
-      "de": "Frosch",
-      "af": "padda",
-      "nb": "frosk",
-      "is": "froskur"
-    },
-    "rules": {
-      "is": [
-        "is-ur"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
     "id": "butterfly",
     "tier": "core",
     "gloss": "butterfly",
@@ -240,46 +284,6 @@
       "da": "c",
       "nl": "c",
       "de": "n",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "rat",
-    "tier": "core",
-    "gloss": "rat",
-    "forms": {
-      "en": "rat",
-      "sv": "råtta",
-      "da": "Rotte",
-      "nl": "rat",
-      "de": "Ratte",
-      "af": "rot",
-      "nb": "rotte",
-      "is": "rotta"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
       "nb": "c",
       "is": "f"
     }

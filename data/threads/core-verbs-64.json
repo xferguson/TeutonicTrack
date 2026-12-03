@@ -1,5 +1,20 @@
 [
   {
+    "id": "to-surpass",
+    "tier": "core",
+    "gloss": "to surpass",
+    "forms": {
+      "en": "to surpass",
+      "sv": "överträffa",
+      "da": "overgå",
+      "nl": "overtreffen",
+      "de": "übertreffen",
+      "af": "oortref",
+      "nb": "overgå",
+      "is": "fara fram úr"
+    }
+  },
+  {
     "id": "to-invent",
     "tier": "core",
     "gloss": "to invent",
@@ -16,6 +31,35 @@
     "rules": {
       "sv": [
         "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-subtract",
+    "tier": "core",
+    "gloss": "to subtract",
+    "forms": {
+      "en": "to subtract",
+      "sv": "dra ifrån",
+      "da": "fradrage",
+      "nl": "aftrekken",
+      "de": "abziehen",
+      "af": "aftrek",
+      "nb": "subtrahere",
+      "is": "draga frá"
+    },
+    "rules": {
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "latin-verbs"
       ]
     }
   },
@@ -46,18 +90,26 @@
     }
   },
   {
-    "id": "to-surround",
+    "id": "to-skate",
     "tier": "core",
-    "gloss": "to surround",
+    "gloss": "to skate",
     "forms": {
-      "en": "to surround",
-      "sv": "omgiva",
-      "da": "omgive",
-      "nl": "omringen",
-      "de": "umgeben",
-      "af": "omring",
-      "nb": "omgi",
-      "is": "umkringja"
+      "en": "to skate",
+      "sv": "åka skridskor",
+      "da": "løbe på skøjter",
+      "nl": "schaatsen",
+      "de": "Schlittschuh laufen",
+      "af": "skaats",
+      "nb": "gå på skøyter",
+      "is": "skauta"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -128,53 +180,23 @@
     }
   },
   {
-    "id": "to-annoy",
+    "id": "to-decorate",
     "tier": "core",
-    "gloss": "to annoy",
+    "gloss": "to decorate",
     "forms": {
-      "en": "to annoy",
-      "sv": "plåga",
-      "da": "plage",
-      "nl": "ergeren",
-      "de": "ärgern",
-      "af": "irriteer",
-      "nb": "irritere",
-      "is": "pirra"
-    }
-  },
-  {
-    "id": "to-skate",
-    "tier": "core",
-    "gloss": "to skate",
-    "forms": {
-      "en": "to skate",
-      "sv": "åka skridskor",
-      "da": "løbe på Skøjter",
-      "nl": "schaatsen rijden",
-      "de": "Schlittschuh laufen",
-      "af": "skaats",
-      "nb": "gå på skøyter",
-      "is": "skauta"
+      "en": "to decorate",
+      "sv": "pryda",
+      "da": "smykke",
+      "nl": "versieren",
+      "de": "schmücken",
+      "af": "versier",
+      "nb": "pynte",
+      "is": "skreyta"
     },
     "rules": {
-      "is": [
-        "lost-endings"
+      "da": [
+        "c-k"
       ]
-    }
-  },
-  {
-    "id": "to-pity",
-    "tier": "core",
-    "gloss": "to pity",
-    "forms": {
-      "en": "to pity",
-      "sv": "ömka",
-      "da": "ynke",
-      "nl": "medelijden hebben met",
-      "de": "bemitleiden",
-      "af": "jammer wees vir",
-      "nb": "synes synd på",
-      "is": "vorkenna"
     }
   }
 ]

@@ -1,5 +1,20 @@
 [
   {
+    "id": "to-blow-one-s-nose",
+    "tier": "core",
+    "gloss": "to blow one's nose",
+    "forms": {
+      "en": "to blow one's nose",
+      "sv": "snyta sig",
+      "da": "pudse næse",
+      "nl": "zijn neus snuiten",
+      "de": "sich die Nase putzen",
+      "af": "snuit",
+      "nb": "pusse nesen",
+      "is": "snýta sér"
+    }
+  },
+  {
     "id": "to-confuse",
     "tier": "core",
     "gloss": "to confuse",
@@ -82,6 +97,21 @@
     }
   },
   {
+    "id": "to-digest",
+    "tier": "core",
+    "gloss": "to digest",
+    "forms": {
+      "en": "to digest",
+      "sv": "smälta",
+      "da": "fordøje",
+      "nl": "verteren",
+      "de": "verdauen",
+      "af": "verteer",
+      "nb": "fordøye",
+      "is": "melta"
+    }
+  },
+  {
     "id": "to-incline",
     "tier": "core",
     "gloss": "to incline",
@@ -97,59 +127,18 @@
     }
   },
   {
-    "id": "to-infect",
+    "id": "to-surround",
     "tier": "core",
-    "gloss": "to infect",
+    "gloss": "to surround",
     "forms": {
-      "en": "to infect",
-      "sv": "smitta",
-      "da": "smitte",
-      "nl": "besmetten",
-      "de": "anstecken",
-      "af": "besmet",
-      "nb": "smitte",
-      "is": "smita"
-    },
-    "rules": {
-      "de": [
-        "c-k",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-poison",
-    "tier": "core",
-    "gloss": "to poison",
-    "forms": {
-      "en": "to poison",
-      "sv": "förgifta",
-      "da": "forgifte",
-      "nl": "vergiftigen",
-      "de": "vergiften",
-      "af": "vergiftig",
-      "nb": "forgifte",
-      "is": "eitra"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-squeeze-out",
-    "tier": "core",
-    "gloss": "to squeeze out",
-    "forms": {
-      "en": "to squeeze out",
-      "sv": "pressa",
-      "da": "trykke ud",
-      "nl": "uitpersen",
-      "de": "auspressen",
-      "af": "uitpers",
-      "nb": "presse ut",
-      "is": "kreista"
+      "en": "to surround",
+      "sv": "omge",
+      "da": "omgive",
+      "nl": "omringen",
+      "de": "umgeben",
+      "af": "omring",
+      "nb": "omgi",
+      "is": "umkringja"
     }
   }
 ]

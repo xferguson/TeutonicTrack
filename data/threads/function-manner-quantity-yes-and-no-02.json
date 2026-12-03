@@ -15,6 +15,21 @@
     }
   },
   {
+    "id": "no",
+    "tier": "function",
+    "gloss": "no",
+    "forms": {
+      "en": "no",
+      "sv": "nej",
+      "da": "nej",
+      "nl": "nee",
+      "de": "nein",
+      "af": "nee",
+      "nb": "nei",
+      "is": "nei"
+    }
+  },
+  {
     "id": "not-even",
     "tier": "function",
     "gloss": "not even",
@@ -27,6 +42,36 @@
       "af": "nie eens nie",
       "nb": "ikke engang",
       "is": "ekki einu sinni"
+    }
+  },
+  {
+    "id": "a-little",
+    "tier": "function",
+    "gloss": "a little",
+    "forms": {
+      "en": "a little",
+      "sv": "lite",
+      "da": "lidt",
+      "nl": "een beetje",
+      "de": "ein bisschen",
+      "af": "'n bietjie",
+      "nb": "litt",
+      "is": "dálítið"
+    }
+  },
+  {
+    "id": "not-at-all",
+    "tier": "function",
+    "gloss": "not at all",
+    "forms": {
+      "en": "not at all",
+      "sv": "inte alls",
+      "da": "slet ikke",
+      "nl": "helemaal niet",
+      "de": "gar nicht",
+      "af": "glad nie",
+      "nb": "slett ikke",
+      "is": "alls ekki"
     }
   },
   {
@@ -45,18 +90,29 @@
     }
   },
   {
-    "id": "no",
+    "id": "enough",
     "tier": "function",
-    "gloss": "no",
+    "gloss": "enough",
     "forms": {
-      "en": "no",
-      "sv": "nej",
-      "da": "nej",
-      "nl": "neen",
-      "de": "nein",
-      "af": "nee",
-      "nb": "nei",
-      "is": "nei"
+      "en": "enough",
+      "sv": "nog",
+      "da": "nok",
+      "nl": "genoeg",
+      "de": "genug",
+      "af": "genoeg",
+      "nb": "nok",
+      "is": "nóg"
+    },
+    "rules": {
+      "nl": [
+        "gh-ch"
+      ],
+      "de": [
+        "gh-ch"
+      ],
+      "af": [
+        "gh-ch"
+      ]
     }
   },
   {
@@ -71,7 +127,7 @@
       "de": "wirklich",
       "af": "werklik",
       "nb": "virkelig",
-      "is": "í alvöru"
+      "is": "virkilega"
     },
     "rules": {
       "de": [
@@ -83,73 +139,22 @@
     }
   },
   {
-    "id": "a-little",
+    "id": "as-much",
     "tier": "function",
-    "gloss": "a little",
+    "gloss": "as much",
     "forms": {
-      "en": "a little",
-      "sv": "en smula",
-      "da": "lidt",
-      "nl": "een beetje",
-      "de": "ein wenig",
-      "af": "'n bietjie",
-      "nb": "litt",
-      "is": "dálítið"
-    }
-  },
-  {
-    "id": "together",
-    "tier": "function",
-    "gloss": "together",
-    "forms": {
-      "en": "together",
-      "sv": "tillsammans",
-      "da": "tilsammen",
-      "nl": "samen",
-      "de": "zusammen",
-      "af": "saam",
-      "nb": "sammen",
-      "is": "saman"
-    }
-  },
-  {
-    "id": "almost",
-    "tier": "function",
-    "gloss": "almost",
-    "forms": {
-      "en": "almost",
-      "sv": "nästan",
-      "da": "næsten",
-      "nl": "bijna",
-      "de": "fast",
-      "af": "amper",
-      "nb": "nesten",
-      "is": "næstum"
-    }
-  },
-  {
-    "id": "enough",
-    "tier": "function",
-    "gloss": "enough",
-    "forms": {
-      "en": "enough",
-      "sv": "nog",
-      "da": "nok",
-      "nl": "genoeg",
-      "de": "genügend",
-      "af": "genoeg",
-      "nb": "nok",
-      "is": "nóg"
+      "en": "as much",
+      "sv": "så mycket",
+      "da": "ligeså meget",
+      "nl": "zoveel",
+      "de": "so viel",
+      "af": "soveel",
+      "nb": "like mye",
+      "is": "jafnmikið"
     },
     "rules": {
-      "nl": [
-        "gh-ch"
-      ],
-      "de": [
-        "gh-ch"
-      ],
-      "af": [
-        "gh-ch"
+      "is": [
+        "ch-k"
       ]
     }
   }

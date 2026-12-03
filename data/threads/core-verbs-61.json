@@ -1,166 +1,127 @@
 [
   {
-    "id": "to-freeze-intrans",
+    "id": "to-blame",
     "tier": "core",
-    "gloss": "to freeze (intrans.)",
+    "gloss": "to blame",
     "forms": {
-      "en": "to freeze (intrans.)",
-      "sv": "frysa",
-      "da": "fryse",
-      "nl": "bevriezen",
-      "de": "gefrieren",
-      "af": "vries",
-      "nb": "fryse",
-      "is": "frjósa"
+      "en": "to blame",
+      "sv": "klandra",
+      "da": "bebrejde",
+      "nl": "verwijten",
+      "de": "tadeln",
+      "af": "blameer",
+      "nb": "klandre",
+      "is": "ásaka"
     },
     "rules": {
-      "sv": [
-        "ee-ju",
-        "lost-endings"
-      ],
-      "da": [
-        "ee-ju",
-        "lost-endings"
-      ],
       "af": [
-        "f-v",
-        "ee-ie"
-      ],
-      "nb": [
-        "ee-ju",
-        "lost-endings"
-      ],
-      "is": [
-        "ee-ju",
-        "lost-endings"
+        "latin-verbs"
       ]
     }
   },
   {
-    "id": "to-sweep",
+    "id": "to-split",
     "tier": "core",
-    "gloss": "to sweep",
+    "gloss": "to split",
     "forms": {
-      "en": "to sweep",
-      "sv": "sopa",
-      "da": "feje",
-      "nl": "vegen",
-      "de": "fegen",
-      "af": "vee",
-      "nb": "feie",
-      "is": "sópa"
+      "en": "to split",
+      "sv": "klyva",
+      "da": "spalte",
+      "nl": "splijten",
+      "de": "spalten",
+      "af": "kloof",
+      "nb": "splitte",
+      "is": "kljúfa"
     },
     "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-smear",
-    "tier": "core",
-    "gloss": "to smear",
-    "forms": {
-      "en": "to smear",
-      "sv": "smörja",
-      "da": "smøre",
-      "nl": "smeren",
-      "de": "schmieren",
-      "af": "smeer",
-      "nb": "smøre",
-      "is": "maka"
-    },
-    "rules": {
-      "sv": [
-        "ea-o-umlaut",
-        "lost-endings"
-      ],
       "da": [
-        "ea-o-umlaut",
         "lost-endings"
       ],
       "nl": [
         "lost-endings"
       ],
       "de": [
-        "s-sch",
+        "st-sht",
         "lost-endings"
       ],
       "nb": [
-        "ea-o-umlaut",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-obey",
+    "id": "to-alight-from",
     "tier": "core",
-    "gloss": "to obey",
+    "gloss": "to alight from",
     "forms": {
-      "en": "to obey",
-      "sv": "lyda",
-      "da": "adlyde",
-      "nl": "gehoorzamen",
-      "de": "gehorchen",
-      "af": "gehoorsaam",
-      "nb": "adlyde",
-      "is": "hlýða"
+      "en": "to alight from",
+      "sv": "stiga ur",
+      "da": "stige ud",
+      "nl": "uitstijgen",
+      "de": "aussteigen",
+      "af": "uitklim",
+      "nb": "gå av",
+      "is": "stíga út"
     }
   },
   {
-    "id": "to-ruin",
+    "id": "to-roast",
     "tier": "core",
-    "gloss": "to ruin",
+    "gloss": "to roast",
     "forms": {
-      "en": "to ruin",
-      "sv": "ruinera",
-      "da": "ruinere",
-      "nl": "ruineeren",
-      "de": "ruinieren",
-      "af": "ruïneer",
-      "nb": "ruinere",
-      "is": "rústa"
-    },
-    "rules": {
-      "sv": [
-        "latin-verbs"
-      ],
-      "da": [
-        "latin-verbs"
-      ],
-      "nl": [
-        "latin-verbs"
-      ],
-      "de": [
-        "latin-verbs"
-      ],
-      "af": [
-        "latin-verbs"
-      ],
-      "nb": [
-        "latin-verbs"
-      ],
-      "is": [
-        "lost-endings"
-      ]
+      "en": "to roast",
+      "sv": "steka",
+      "da": "stege",
+      "nl": "braden",
+      "de": "braten",
+      "af": "braai",
+      "nb": "steke",
+      "is": "steikja"
     }
   },
   {
-    "id": "to-mourn",
+    "id": "to-offend",
     "tier": "core",
-    "gloss": "to mourn",
+    "gloss": "to offend",
     "forms": {
-      "en": "to mourn",
-      "sv": "beklaga",
-      "da": "beklage",
-      "nl": "betreuren",
-      "de": "beklagen",
-      "af": "beween",
-      "nb": "sørge",
-      "is": "syrgja"
+      "en": "to offend",
+      "sv": "förolämpa",
+      "da": "fornærme",
+      "nl": "beledigen",
+      "de": "beleidigen",
+      "af": "aanstoot gee",
+      "nb": "fornærme",
+      "is": "særa"
+    }
+  },
+  {
+    "id": "to-renew",
+    "tier": "core",
+    "gloss": "to renew",
+    "forms": {
+      "en": "to renew",
+      "sv": "förnya",
+      "da": "forny",
+      "nl": "vernieuwen",
+      "de": "erneuern",
+      "af": "hernuwe",
+      "nb": "fornye",
+      "is": "endurnýja"
+    }
+  },
+  {
+    "id": "to-endeavor",
+    "tier": "core",
+    "gloss": "to endeavor",
+    "forms": {
+      "en": "to endeavor",
+      "sv": "bemöda sig",
+      "da": "bestræbe sig",
+      "nl": "streven",
+      "de": "sich bemühen",
+      "af": "poog",
+      "nb": "bestrebe seg",
+      "is": "reyna"
     }
   },
   {
@@ -172,7 +133,7 @@
       "sv": "addera",
       "da": "addere",
       "nl": "optellen",
-      "de": "addieren zusammenzählen",
+      "de": "zusammenzählen",
       "af": "optel",
       "nb": "addere",
       "is": "leggja saman"
@@ -187,21 +148,6 @@
       "nb": [
         "lost-endings"
       ]
-    }
-  },
-  {
-    "id": "to-reject",
-    "tier": "core",
-    "gloss": "to reject",
-    "forms": {
-      "en": "to reject",
-      "sv": "förkasta",
-      "da": "afvise",
-      "nl": "verwerpen",
-      "de": "zurückweisen",
-      "af": "verwerp",
-      "nb": "avvise",
-      "is": "hafna"
     }
   }
 ]

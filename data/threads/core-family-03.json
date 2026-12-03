@@ -35,9 +35,9 @@
     "forms": {
       "en": "grandfather",
       "sv": "farfar",
-      "da": "Bedstefader",
+      "da": "Bedstefar",
       "nl": "grootvader",
-      "de": "Grossvater",
+      "de": "Großvater",
       "af": "oupa",
       "nb": "bestefar",
       "is": "afi"
@@ -63,9 +63,9 @@
     "forms": {
       "en": "grandmother",
       "sv": "mormor",
-      "da": "Bedstemoder",
+      "da": "Bedstemor",
       "nl": "grootmoeder",
-      "de": "Grossmutter",
+      "de": "Großmutter",
       "af": "ouma",
       "nb": "bestemor",
       "is": "amma"
@@ -82,29 +82,6 @@
       "de": "f",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "brothers-and-sisters",
-    "tier": "core",
-    "gloss": "brothers and sisters",
-    "forms": {
-      "en": "brothers and sisters",
-      "sv": "syskon",
-      "da": "Søskende",
-      "nl": "broers en zusters",
-      "de": "Geschwister",
-      "af": "broers en susters",
-      "nb": "søsken",
-      "is": "systkini"
-    },
-    "gender": {
-      "sv": "pl",
-      "da": "pl",
-      "nl": "c",
-      "de": "pl",
-      "nb": "pl",
-      "is": "pl"
     }
   },
   {
@@ -131,6 +108,29 @@
     }
   },
   {
+    "id": "brothers-and-sisters",
+    "tier": "core",
+    "gloss": "brothers and sisters",
+    "forms": {
+      "en": "brothers and sisters",
+      "sv": "syskon",
+      "da": "Søskende",
+      "nl": "broers en zussen",
+      "de": "Geschwister",
+      "af": "broers en susters",
+      "nb": "søsken",
+      "is": "systkini"
+    },
+    "gender": {
+      "sv": "pl",
+      "da": "pl",
+      "nl": "pl",
+      "de": "pl",
+      "nb": "pl",
+      "is": "pl"
+    }
+  },
+  {
     "id": "divorce",
     "tier": "core",
     "gloss": "divorce",
@@ -151,6 +151,29 @@
       "de": "f",
       "nb": "c",
       "is": "m"
+    }
+  },
+  {
+    "id": "surname",
+    "tier": "core",
+    "gloss": "surname",
+    "forms": {
+      "en": "surname",
+      "sv": "efternamn",
+      "da": "Efternavn",
+      "nl": "achternaam",
+      "de": "Nachname",
+      "af": "van",
+      "nb": "etternavn",
+      "is": "eftirnafn"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -214,29 +237,6 @@
       "de": "m",
       "nb": "c",
       "is": "m"
-    }
-  },
-  {
-    "id": "surname",
-    "tier": "core",
-    "gloss": "surname",
-    "forms": {
-      "en": "surname",
-      "sv": "tillnamn",
-      "da": "Efternavn",
-      "nl": "achternaam",
-      "de": "Familienname",
-      "af": "van",
-      "nb": "etternavn",
-      "is": "eftirnafn"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "n"
     }
   }
 ]

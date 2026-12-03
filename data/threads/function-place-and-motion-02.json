@@ -23,7 +23,7 @@
       "sv": "utanför",
       "da": "udenfor",
       "nl": "buiten",
-      "de": "draussen",
+      "de": "draußen",
       "af": "buite",
       "nb": "utenfor",
       "is": "úti"
@@ -41,21 +41,6 @@
     }
   },
   {
-    "id": "behind",
-    "tier": "function",
-    "gloss": "behind",
-    "forms": {
-      "en": "behind",
-      "sv": "bakom",
-      "da": "bagefter",
-      "nl": "achter",
-      "de": "hinten",
-      "af": "agter",
-      "nb": "bak",
-      "is": "aftan"
-    }
-  },
-  {
     "id": "past-adv",
     "tier": "function",
     "gloss": "past (adverb)",
@@ -68,6 +53,36 @@
       "af": "verby",
       "nb": "forbi",
       "is": "framhjá"
+    }
+  },
+  {
+    "id": "behind",
+    "tier": "function",
+    "gloss": "behind",
+    "forms": {
+      "en": "behind",
+      "sv": "bakom",
+      "da": "bagved",
+      "nl": "achter",
+      "de": "hinten",
+      "af": "agter",
+      "nb": "bak",
+      "is": "aftan"
+    }
+  },
+  {
+    "id": "down",
+    "tier": "function",
+    "gloss": "down",
+    "forms": {
+      "en": "down",
+      "sv": "ned",
+      "da": "nedad",
+      "nl": "naar beneden",
+      "de": "nach unten",
+      "af": "af",
+      "nb": "nedover",
+      "is": "niður"
     }
   },
   {
@@ -144,38 +159,18 @@
     }
   },
   {
-    "id": "everywhere",
+    "id": "somewhere",
     "tier": "function",
-    "gloss": "everywhere",
+    "gloss": "somewhere",
     "forms": {
-      "en": "everywhere",
-      "sv": "överallt",
-      "da": "overalt",
-      "nl": "overal",
-      "de": "überall",
-      "af": "oral",
-      "nb": "overalt",
-      "is": "alls staðar"
-    },
-    "rules": {
-      "de": [
-        "v-b"
-      ]
-    }
-  },
-  {
-    "id": "down",
-    "tier": "function",
-    "gloss": "down",
-    "forms": {
-      "en": "down",
-      "sv": "ned",
-      "da": "nedad",
-      "nl": "naar beneden",
-      "de": "hinab",
-      "af": "af",
-      "nb": "nedover",
-      "is": "niður"
+      "en": "somewhere",
+      "sv": "någonstans",
+      "da": "nogensteds",
+      "nl": "ergens",
+      "de": "irgendwo",
+      "af": "êrens",
+      "nb": "et sted",
+      "is": "einhvers staðar"
     }
   }
 ]

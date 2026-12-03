@@ -1,32 +1,24 @@
 [
   {
-    "id": "father",
+    "id": "mother",
     "tier": "core",
-    "gloss": "father",
+    "gloss": "mother",
     "forms": {
-      "en": "father",
-      "sv": "fader",
-      "da": "Fader",
-      "nl": "vader",
-      "de": "Vater",
-      "af": "vader",
-      "nb": "far",
-      "is": "faðir"
+      "en": "mother",
+      "sv": "mor",
+      "da": "Mor",
+      "nl": "moeder",
+      "de": "Mutter",
+      "af": "moeder",
+      "nb": "mor",
+      "is": "móðir"
     },
     "rules": {
-      "sv": [
-        "th-d"
-      ],
-      "da": [
-        "th-d"
-      ],
       "nl": [
-        "th-d",
-        "f-v"
+        "th-d"
       ],
       "af": [
-        "th-d",
-        "f-v"
+        "th-d"
       ],
       "is": [
         "th-eth"
@@ -36,9 +28,32 @@
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "m",
+      "de": "f",
       "nb": "c",
-      "is": "m"
+      "is": "f"
+    }
+  },
+  {
+    "id": "girl",
+    "tier": "core",
+    "gloss": "girl",
+    "forms": {
+      "en": "girl",
+      "sv": "flicka",
+      "da": "Pige",
+      "nl": "meisje",
+      "de": "Mädchen",
+      "af": "meisie",
+      "nb": "jente",
+      "is": "stúlka"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -89,52 +104,12 @@
     }
   },
   {
-    "id": "mother",
-    "tier": "core",
-    "gloss": "mother",
-    "forms": {
-      "en": "mother",
-      "sv": "moder",
-      "da": "Moder",
-      "nl": "moeder",
-      "de": "Mutter",
-      "af": "moeder",
-      "nb": "mor",
-      "is": "móðir"
-    },
-    "rules": {
-      "sv": [
-        "th-d"
-      ],
-      "da": [
-        "th-d"
-      ],
-      "nl": [
-        "th-d"
-      ],
-      "af": [
-        "th-d"
-      ],
-      "is": [
-        "th-eth"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
     "id": "boy",
     "tier": "core",
     "gloss": "boy",
     "forms": {
       "en": "boy",
-      "sv": "gosse",
+      "sv": "pojke",
       "da": "Dreng",
       "nl": "jongen",
       "de": "Junge",
@@ -149,6 +124,72 @@
       "de": "m",
       "nb": "c",
       "is": "m"
+    }
+  },
+  {
+    "id": "brother",
+    "tier": "core",
+    "gloss": "brother",
+    "forms": {
+      "en": "brother",
+      "sv": "bror",
+      "da": "Bror",
+      "nl": "broer",
+      "de": "Bruder",
+      "af": "broer",
+      "nb": "bror",
+      "is": "bróðir"
+    },
+    "rules": {
+      "de": [
+        "th-d"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "sister",
+    "tier": "core",
+    "gloss": "sister",
+    "forms": {
+      "en": "sister",
+      "sv": "syster",
+      "da": "Søster",
+      "nl": "zus",
+      "de": "Schwester",
+      "af": "suster",
+      "nb": "søster",
+      "is": "systir"
+    },
+    "rules": {
+      "sv": [
+        "short-i-y"
+      ],
+      "nl": [
+        "s-z",
+        "short-i-u"
+      ],
+      "is": [
+        "short-i-y"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -198,41 +239,6 @@
     }
   },
   {
-    "id": "sister",
-    "tier": "core",
-    "gloss": "sister",
-    "forms": {
-      "en": "sister",
-      "sv": "syster",
-      "da": "Søster",
-      "nl": "zuster",
-      "de": "Schwester",
-      "af": "suster",
-      "nb": "søster",
-      "is": "systir"
-    },
-    "rules": {
-      "sv": [
-        "short-i-y"
-      ],
-      "nl": [
-        "s-z",
-        "short-i-u"
-      ],
-      "is": [
-        "short-i-y"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
     "id": "gentleman",
     "tier": "core",
     "gloss": "gentleman",
@@ -245,46 +251,6 @@
       "af": "heer",
       "nb": "herre",
       "is": "herra"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "brother",
-    "tier": "core",
-    "gloss": "brother",
-    "forms": {
-      "en": "brother",
-      "sv": "broder",
-      "da": "Broder",
-      "nl": "broeder",
-      "de": "Bruder",
-      "af": "broer",
-      "nb": "bror",
-      "is": "bróðir"
-    },
-    "rules": {
-      "sv": [
-        "th-d"
-      ],
-      "da": [
-        "th-d"
-      ],
-      "nl": [
-        "th-d"
-      ],
-      "de": [
-        "th-d"
-      ],
-      "is": [
-        "th-eth"
-      ]
     },
     "gender": {
       "sv": "c",

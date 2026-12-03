@@ -1,50 +1,44 @@
 [
   {
-    "id": "to-behave",
+    "id": "to-surprise",
     "tier": "core",
-    "gloss": "to behave",
+    "gloss": "to surprise",
     "forms": {
-      "en": "to behave",
-      "sv": "uppföra sig",
-      "da": "opføre sig",
-      "nl": "zich gedragen",
-      "de": "sich betragen",
-      "af": "gedra",
-      "nb": "oppføre seg",
-      "is": "hegða sér"
+      "en": "to surprise",
+      "sv": "överraska",
+      "da": "overraske",
+      "nl": "verrassen",
+      "de": "überraschen",
+      "af": "verras",
+      "nb": "overraske",
+      "is": "koma á óvart"
     }
   },
   {
-    "id": "to-pick-up",
+    "id": "to-hunt",
     "tier": "core",
-    "gloss": "to pick up",
+    "gloss": "to hunt",
     "forms": {
-      "en": "to pick up",
-      "sv": "plocka upp",
-      "da": "tage op",
-      "nl": "oprapen",
-      "de": "auflesen",
-      "af": "optel",
-      "nb": "plukke opp",
-      "is": "taka upp"
-    }
-  },
-  {
-    "id": "to-ring-intrans",
-    "tier": "core",
-    "gloss": "to ring (intrans.)",
-    "forms": {
-      "en": "to ring (intrans.)",
-      "sv": "ringa",
-      "da": "klinge",
-      "nl": "luiden",
-      "de": "läuten",
-      "af": "lui",
-      "nb": "ringe",
-      "is": "hljóma"
+      "en": "to hunt",
+      "sv": "jaga",
+      "da": "jage",
+      "nl": "jagen",
+      "de": "jagen",
+      "af": "jag",
+      "nb": "jakte",
+      "is": "veiða"
     },
     "rules": {
       "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
         "lost-endings"
       ],
       "nb": [
@@ -53,149 +47,162 @@
     }
   },
   {
-    "id": "to-kiss",
+    "id": "to-spread-out",
     "tier": "core",
-    "gloss": "to kiss",
+    "gloss": "to spread out",
     "forms": {
-      "en": "to kiss",
-      "sv": "kyssa",
-      "da": "kysse",
-      "nl": "kussen",
-      "de": "küssen",
-      "af": "soen",
-      "nb": "kysse",
-      "is": "kyssa"
+      "en": "to spread out",
+      "sv": "breda ut",
+      "da": "sprede",
+      "nl": "uitbreiden",
+      "de": "ausbreiten",
+      "af": "uitsprei",
+      "nb": "spre",
+      "is": "breiða út"
+    },
+    "rules": {
+      "de": [
+        "ea-au"
+      ]
+    }
+  },
+  {
+    "id": "to-flee",
+    "tier": "core",
+    "gloss": "to flee",
+    "forms": {
+      "en": "to flee",
+      "sv": "fly",
+      "da": "flygte",
+      "nl": "vluchten",
+      "de": "fliehen",
+      "af": "vlug",
+      "nb": "flykte",
+      "is": "flýja"
     },
     "rules": {
       "sv": [
-        "short-i-y",
+        "ee-ju"
+      ],
+      "da": [
+        "ee-ju"
+      ],
+      "nl": [
+        "f-v"
+      ],
+      "de": [
+        "ee-ie"
+      ],
+      "af": [
+        "f-v"
+      ],
+      "nb": [
+        "ee-ju"
+      ],
+      "is": [
+        "ee-ju"
+      ]
+    }
+  },
+  {
+    "id": "to-propose",
+    "tier": "core",
+    "gloss": "to propose",
+    "forms": {
+      "en": "to propose",
+      "sv": "föreslå",
+      "da": "foreslå",
+      "nl": "voorstellen",
+      "de": "vorschlagen",
+      "af": "voorstel",
+      "nb": "foreslå",
+      "is": "leggja til"
+    },
+    "rules": {
+      "sv": [
+        "o-e"
+      ],
+      "da": [
+        "o-e"
+      ],
+      "nl": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-please",
+    "tier": "core",
+    "gloss": "to please",
+    "forms": {
+      "en": "to please",
+      "sv": "behaga",
+      "da": "behage",
+      "nl": "behagen",
+      "de": "gefallen",
+      "af": "behaag",
+      "nb": "behage",
+      "is": "gleðja"
+    }
+  },
+  {
+    "id": "to-dry",
+    "tier": "core",
+    "gloss": "to dry",
+    "forms": {
+      "en": "to dry",
+      "sv": "torka",
+      "da": "tørre",
+      "nl": "drogen",
+      "de": "trocknen",
+      "af": "droog",
+      "nb": "tørke",
+      "is": "þurrka"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "to-rain",
+    "tier": "core",
+    "gloss": "to rain",
+    "forms": {
+      "en": "to rain",
+      "sv": "regna",
+      "da": "regne",
+      "nl": "regenen",
+      "de": "regnen",
+      "af": "reën",
+      "nb": "regne",
+      "is": "rigna"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag",
         "lost-endings"
       ],
       "da": [
-        "short-i-y",
+        "ay-ag",
         "lost-endings"
       ],
       "nl": [
-        "short-i-u",
-        "lost-endings"
+        "ay-ag"
       ],
       "de": [
-        "short-i-ue",
+        "ay-ag",
         "lost-endings"
       ],
       "nb": [
-        "short-i-y",
+        "ay-ag",
         "lost-endings"
       ],
       "is": [
-        "short-i-y",
+        "ay-ag",
         "lost-endings"
       ]
-    }
-  },
-  {
-    "id": "to-attract",
-    "tier": "core",
-    "gloss": "to attract",
-    "forms": {
-      "en": "to attract",
-      "sv": "tildraga",
-      "da": "tiltrække",
-      "nl": "aantrekken",
-      "de": "anziehen",
-      "af": "aantrek",
-      "nb": "tiltrekke",
-      "is": "draga að sér"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "c-k",
-        "lost-endings"
-      ],
-      "nl": [
-        "c-k",
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "af": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-doubt",
-    "tier": "core",
-    "gloss": "to doubt",
-    "forms": {
-      "en": "to doubt",
-      "sv": "tvivla",
-      "da": "tvivle",
-      "nl": "twijfelen",
-      "de": "zweifeln",
-      "af": "twyfel",
-      "nb": "tvile",
-      "is": "efast"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-feed-people",
-    "tier": "core",
-    "gloss": "to feed (people)",
-    "forms": {
-      "en": "to feed (people)",
-      "sv": "nära",
-      "da": "(er) nære",
-      "nl": "voeden",
-      "de": "(er) nähren",
-      "af": "voed",
-      "nb": "made",
-      "is": "næra"
-    },
-    "rules": {
-      "nl": [
-        "f-v",
-        "ee-umlaut",
-        "lost-endings"
-      ],
-      "af": [
-        "f-v",
-        "ee-umlaut"
-      ]
-    }
-  },
-  {
-    "id": "to-fall-in-love-with",
-    "tier": "core",
-    "gloss": "to fall in love with",
-    "forms": {
-      "en": "to fall in love with",
-      "sv": "förälska sig",
-      "da": "forelske sig",
-      "nl": "verliefd worden op",
-      "de": "sich verlieben in",
-      "af": "verlief raak op",
-      "nb": "forelske seg i",
-      "is": "verða ástfanginn af"
     }
   }
 ]

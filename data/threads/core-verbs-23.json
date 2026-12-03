@@ -1,187 +1,181 @@
 [
   {
-    "id": "to-defend",
+    "id": "to-dream",
     "tier": "core",
-    "gloss": "to defend",
+    "gloss": "to dream",
     "forms": {
-      "en": "to defend",
-      "sv": "försvara",
-      "da": "forsvare",
-      "nl": "verdedigen",
-      "de": "verteidigen",
-      "af": "verdedig",
-      "nb": "forsvare",
-      "is": "verja"
-    }
-  },
-  {
-    "id": "to-earn",
-    "tier": "core",
-    "gloss": "to earn",
-    "forms": {
-      "en": "to earn",
-      "sv": "förtjäna",
-      "da": "fortjene",
-      "nl": "verdienen",
-      "de": "verdienen",
-      "af": "verdien",
-      "nb": "tjene",
-      "is": "vinna sér inn"
+      "en": "to dream",
+      "sv": "drömma",
+      "da": "drømme",
+      "nl": "dromen",
+      "de": "träumen",
+      "af": "droom",
+      "nb": "drømme",
+      "is": "dreyma"
     },
     "rules": {
       "sv": [
-        "ea-o-umlaut"
-      ]
-    }
-  },
-  {
-    "id": "to-lie-tell-lie",
-    "tier": "core",
-    "gloss": "to lie (tell lie)",
-    "forms": {
-      "en": "to lie (tell lie)",
-      "sv": "ljuga",
-      "da": "lyve",
-      "nl": "liegen",
-      "de": "lügen",
-      "af": "lieg",
-      "nb": "lyve",
-      "is": "ljúga"
-    },
-    "rules": {
-      "sv": [
-        "ee-ju"
+        "ea-o-umlaut",
+        "lost-endings"
       ],
       "da": [
-        "ee-ju"
-      ],
-      "nl": [
-        "ee-ie"
-      ],
-      "af": [
-        "ee-ie"
-      ],
-      "nb": [
-        "ee-ju"
-      ],
-      "is": [
-        "ee-ju"
-      ]
-    }
-  },
-  {
-    "id": "to-rest",
-    "tier": "core",
-    "gloss": "to rest",
-    "forms": {
-      "en": "to rest",
-      "sv": "vila",
-      "da": "hvile",
-      "nl": "rusten",
-      "de": "ruhen",
-      "af": "rus",
-      "nb": "hvile",
-      "is": "hvílast"
-    },
-    "rules": {
-      "nl": [
+        "ea-o-umlaut",
         "lost-endings"
       ],
-      "af": [
-        "st-s"
-      ]
-    }
-  },
-  {
-    "id": "to-hurt",
-    "tier": "core",
-    "gloss": "to hurt",
-    "forms": {
-      "en": "to hurt",
-      "sv": "skada",
-      "da": "såre",
-      "nl": "bezeeren",
-      "de": "verletzen",
-      "af": "seermaak",
-      "nb": "skade",
-      "is": "meiða"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-type",
-    "tier": "core",
-    "gloss": "to type",
-    "forms": {
-      "en": "to type",
-      "sv": "maskinskriva",
-      "da": "maskinskrive",
-      "nl": "typen",
-      "de": "tippen",
-      "af": "tik",
-      "nb": "skrive på maskin",
-      "is": "vélrita"
-    },
-    "rules": {
       "nl": [
         "lost-endings"
       ],
       "de": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-fit",
-    "tier": "core",
-    "gloss": "to fit",
-    "forms": {
-      "en": "to fit",
-      "sv": "passa",
-      "da": "tilpasse",
-      "nl": "aanpassen",
-      "de": "anpassen",
-      "af": "aanpas",
-      "nb": "tilpasse",
-      "is": "laga"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-jump",
-    "tier": "core",
-    "gloss": "to jump",
-    "forms": {
-      "en": "to jump",
-      "sv": "hoppa",
-      "da": "springe",
-      "nl": "springen",
-      "de": "springen",
-      "af": "spring",
-      "nb": "hoppe",
-      "is": "stökkva"
-    },
-    "rules": {
-      "sv": [
+        "d-t",
         "lost-endings"
       ],
+      "af": [
+        "ea-oo"
+      ],
       "nb": [
+        "ea-o-umlaut",
         "lost-endings"
+      ],
+      "is": [
+        "ea-ey",
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-suffer",
+    "tier": "core",
+    "gloss": "to suffer",
+    "forms": {
+      "en": "to suffer",
+      "sv": "lida",
+      "da": "lide",
+      "nl": "lijden",
+      "de": "leiden",
+      "af": "ly",
+      "nb": "lide",
+      "is": "þjást"
+    }
+  },
+  {
+    "id": "to-sow",
+    "tier": "core",
+    "gloss": "to sow",
+    "forms": {
+      "en": "to sow",
+      "sv": "så",
+      "da": "så",
+      "nl": "zaaien",
+      "de": "säen",
+      "af": "saai",
+      "nb": "så",
+      "is": "sá"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    }
+  },
+  {
+    "id": "to-accept",
+    "tier": "core",
+    "gloss": "to accept",
+    "forms": {
+      "en": "to accept",
+      "sv": "acceptera",
+      "da": "acceptere",
+      "nl": "aannemen",
+      "de": "annehmen",
+      "af": "aanvaar",
+      "nb": "akseptere",
+      "is": "samþykkja"
+    },
+    "rules": {
+      "sv": [
+        "latin-verbs"
+      ],
+      "da": [
+        "latin-verbs"
+      ],
+      "nb": [
+        "c-k",
+        "latin-verbs"
       ],
       "is": [
         "lost-endings"
       ]
+    }
+  },
+  {
+    "id": "to-treat",
+    "tier": "core",
+    "gloss": "to treat",
+    "forms": {
+      "en": "to treat",
+      "sv": "behandla",
+      "da": "behandle",
+      "nl": "behandelen",
+      "de": "behandeln",
+      "af": "behandel",
+      "nb": "behandle",
+      "is": "meðhöndla"
+    }
+  },
+  {
+    "id": "to-release",
+    "tier": "core",
+    "gloss": "to release",
+    "forms": {
+      "en": "to release",
+      "sv": "släppa",
+      "da": "løslade",
+      "nl": "loslaten",
+      "de": "loslassen",
+      "af": "loslaat",
+      "nb": "slippe",
+      "is": "sleppa"
+    }
+  },
+  {
+    "id": "to-profit",
+    "tier": "core",
+    "gloss": "to profit",
+    "forms": {
+      "en": "to profit",
+      "sv": "dra fördel",
+      "da": "profitere",
+      "nl": "profiteeren",
+      "de": "profitieren",
+      "af": "baat vind by",
+      "nb": "tjene på",
+      "is": "hagnast"
+    },
+    "rules": {
+      "da": [
+        "latin-verbs"
+      ],
+      "nl": [
+        "latin-verbs"
+      ],
+      "de": [
+        "latin-verbs"
+      ]
+    }
+  },
+  {
+    "id": "to-yield",
+    "tier": "core",
+    "gloss": "to yield",
+    "forms": {
+      "en": "to yield",
+      "sv": "ge efter",
+      "da": "give efter",
+      "nl": "toegeven",
+      "de": "nachgeben",
+      "af": "toegee",
+      "nb": "gi etter",
+      "is": "láta undan"
     }
   }
 ]

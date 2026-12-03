@@ -1,95 +1,69 @@
 [
   {
-    "id": "to-cure",
+    "id": "to-join",
     "tier": "core",
-    "gloss": "to cure",
+    "gloss": "to join",
     "forms": {
-      "en": "to cure",
-      "sv": "bota",
-      "da": "helbrede",
-      "nl": "genezen",
-      "de": "heilen",
-      "af": "genees",
-      "nb": "helbrede",
-      "is": "lækna"
+      "en": "to join",
+      "sv": "förena",
+      "da": "forene",
+      "nl": "verenigen",
+      "de": "vereinigen",
+      "af": "verenig",
+      "nb": "forene",
+      "is": "sameina"
     }
   },
   {
-    "id": "to-interfere",
+    "id": "to-weep",
     "tier": "core",
-    "gloss": "to interfere",
+    "gloss": "to weep",
     "forms": {
-      "en": "to interfere",
-      "sv": "blanda sig",
-      "da": "blande sig",
-      "nl": "zich bemoeien",
-      "de": "sich einmischen",
-      "af": "inmeng",
-      "nb": "blande seg inn",
-      "is": "blanda sér í"
-    }
-  },
-  {
-    "id": "to-invite",
-    "tier": "core",
-    "gloss": "to invite",
-    "forms": {
-      "en": "to invite",
-      "sv": "inbjuda",
-      "da": "indbyde",
-      "nl": "uitnoodigen",
-      "de": "einladen",
-      "af": "nooi",
-      "nb": "invitere",
-      "is": "bjóða"
+      "en": "to weep",
+      "sv": "gråta",
+      "da": "græde",
+      "nl": "huilen",
+      "de": "weinen",
+      "af": "huil",
+      "nb": "gråte",
+      "is": "gráta"
     },
     "rules": {
-      "sv": [
+      "de": [
         "lost-endings"
-      ],
-      "da": [
-        "t-d",
-        "lost-endings"
-      ],
-      "nb": [
-        "i-i",
-        "latin-verbs"
       ]
     }
   },
   {
-    "id": "to-seize",
+    "id": "to-be-ashamed-of",
     "tier": "core",
-    "gloss": "to seize",
+    "gloss": "to be ashamed of",
     "forms": {
-      "en": "to seize",
-      "sv": "gripa",
-      "da": "gribe",
-      "nl": "grijpen",
-      "de": "ergreifen",
-      "af": "gryp",
-      "nb": "gripe",
-      "is": "grípa"
+      "en": "to be ashamed of",
+      "sv": "skämmas för",
+      "da": "skamme sig over",
+      "nl": "zich schamen over",
+      "de": "sich schämen",
+      "af": "skaam wees oor",
+      "nb": "skamme seg over",
+      "is": "skammast sín fyrir"
     }
   },
   {
-    "id": "to-forgive",
+    "id": "to-flow",
     "tier": "core",
-    "gloss": "to forgive",
+    "gloss": "to flow",
     "forms": {
-      "en": "to forgive",
-      "sv": "förlåta",
-      "da": "tilgive",
-      "nl": "vergeven",
-      "de": "verzeihen",
-      "af": "vergewe",
-      "nb": "tilgi",
-      "is": "fyrirgefa"
+      "en": "to flow",
+      "sv": "flyta",
+      "da": "flyde",
+      "nl": "vloeien",
+      "de": "fließen",
+      "af": "vloei",
+      "nb": "flyte",
+      "is": "renna"
     },
     "rules": {
-      "sv": [
-        "lost-endings"
-      ],
       "nl": [
         "f-v"
       ],
@@ -99,83 +73,98 @@
     }
   },
   {
-    "id": "to-protest",
+    "id": "to-feed-animals",
     "tier": "core",
-    "gloss": "to protest",
+    "gloss": "to feed (animals)",
     "forms": {
-      "en": "to protest",
-      "sv": "protestera",
-      "da": "protestere",
-      "nl": "protesteeren",
-      "de": "protestieren",
-      "af": "protesteer",
-      "nb": "protestere",
-      "is": "mótmæla"
+      "en": "to feed (animals)",
+      "sv": "fodra",
+      "da": "fodre",
+      "nl": "voeren",
+      "de": "füttern",
+      "af": "voer",
+      "nb": "fôre",
+      "is": "gefa"
     },
     "rules": {
       "sv": [
-        "latin-verbs"
+        "lost-endings"
       ],
       "da": [
-        "latin-verbs"
-      ],
-      "nl": [
-        "latin-verbs"
+        "lost-endings"
       ],
       "de": [
-        "latin-verbs"
+        "d-t",
+        "ee-umlaut"
       ],
       "af": [
-        "latin-verbs"
+        "f-v",
+        "ee-umlaut"
       ],
       "nb": [
-        "latin-verbs"
+        "lost-endings"
       ]
     }
   },
   {
-    "id": "to-sink-trans",
+    "id": "to-excuse",
     "tier": "core",
-    "gloss": "to sink (trans.)",
+    "gloss": "to excuse",
     "forms": {
-      "en": "to sink (trans.)",
-      "sv": "sänka",
-      "da": "sænke",
-      "nl": "doen zinken",
-      "de": "versenken",
-      "af": "laat sink",
-      "nb": "senke",
-      "is": "sökkva"
+      "en": "to excuse",
+      "sv": "ursäkta",
+      "da": "undskylde",
+      "nl": "verontschuldigen",
+      "de": "entschuldigen",
+      "af": "verskoon",
+      "nb": "unnskylde",
+      "is": "afsaka"
     },
     "rules": {
       "sv": [
         "lost-endings"
       ],
       "da": [
+        "c-k",
         "lost-endings"
+      ],
+      "af": [
+        "c-k"
       ],
       "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "nk-kk",
+        "c-k",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-quote",
+    "id": "to-take-aim-at",
     "tier": "core",
-    "gloss": "to quote",
+    "gloss": "to take aim at",
     "forms": {
-      "en": "to quote",
-      "sv": "citera",
-      "da": "citere",
-      "nl": "citeeren",
-      "de": "zitieren",
-      "af": "aanhaal",
-      "nb": "sitere",
-      "is": "vitna í"
+      "en": "to take aim at",
+      "sv": "sikta på",
+      "da": "sigte på",
+      "nl": "mikken op",
+      "de": "zielen auf",
+      "af": "mik op",
+      "nb": "sikte på",
+      "is": "miða á"
+    }
+  },
+  {
+    "id": "to-refuse-to",
+    "tier": "core",
+    "gloss": "to refuse to",
+    "forms": {
+      "en": "to refuse to",
+      "sv": "vägra att",
+      "da": "nægte at",
+      "nl": "weigeren te",
+      "de": "sich weigern zu",
+      "af": "weier om",
+      "nb": "nekte å",
+      "is": "synja"
     }
   }
 ]

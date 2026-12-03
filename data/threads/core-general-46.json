@@ -1,11 +1,71 @@
 [
   {
+    "id": "fold",
+    "tier": "core",
+    "gloss": "fold",
+    "forms": {
+      "en": "fold",
+      "sv": "veck",
+      "da": "Fold",
+      "nl": "vouw",
+      "de": "Falte",
+      "af": "vou",
+      "nb": "fold",
+      "is": "felling"
+    },
+    "rules": {
+      "nl": [
+        "f-v",
+        "al-ou"
+      ],
+      "de": [
+        "d-t",
+        "lost-endings"
+      ],
+      "af": [
+        "f-v",
+        "al-ou"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "vanity",
+    "tier": "core",
+    "gloss": "vanity",
+    "forms": {
+      "en": "vanity",
+      "sv": "fåfänga",
+      "da": "Forfængelighed",
+      "nl": "ijdelheid",
+      "de": "Eitelkeit",
+      "af": "ydelheid",
+      "nb": "forfengelighet",
+      "is": "hégómi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "imitation",
     "tier": "core",
     "gloss": "imitation",
     "forms": {
       "en": "imitation",
-      "sv": "efterhärmande",
+      "sv": "imitation",
       "da": "Efterligning",
       "nl": "imitatie",
       "de": "Nachahmung",
@@ -22,7 +82,7 @@
       ]
     },
     "gender": {
-      "sv": "n",
+      "sv": "c",
       "da": "c",
       "nl": "c",
       "de": "f",
@@ -62,66 +122,6 @@
       ],
       "nb": [
         "ness-heit"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "advertisement",
-    "tier": "core",
-    "gloss": "advertisement",
-    "forms": {
-      "en": "advertisement",
-      "sv": "annons",
-      "da": "Annonce",
-      "nl": "annonce",
-      "de": "Annonce",
-      "af": "advertensie",
-      "nb": "annonse",
-      "is": "auglýsing"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "fold",
-    "tier": "core",
-    "gloss": "fold",
-    "forms": {
-      "en": "fold",
-      "sv": "fåll",
-      "da": "Fold",
-      "nl": "vouw",
-      "de": "Falte",
-      "af": "vou",
-      "nb": "fold",
-      "is": "felling"
-    },
-    "rules": {
-      "nl": [
-        "f-v",
-        "al-ou"
-      ],
-      "de": [
-        "d-t",
-        "lost-endings"
-      ],
-      "af": [
-        "f-v",
-        "al-ou"
       ]
     },
     "gender": {
@@ -200,6 +200,29 @@
     }
   },
   {
+    "id": "laziness",
+    "tier": "core",
+    "gloss": "laziness",
+    "forms": {
+      "en": "laziness",
+      "sv": "lättja",
+      "da": "Dovenskab",
+      "nl": "luiheid",
+      "de": "Faulheit",
+      "af": "luiheid",
+      "nb": "latskap",
+      "is": "leti"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
     "id": "scratch",
     "tier": "core",
     "gloss": "scratch",
@@ -233,29 +256,6 @@
       "de": "f",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "reproach",
-    "tier": "core",
-    "gloss": "reproach",
-    "forms": {
-      "en": "reproach",
-      "sv": "förebråelse",
-      "da": "Bebrejdelse",
-      "nl": "verwijt",
-      "de": "Vorwurf",
-      "af": "verwyt",
-      "nb": "bebreidelse",
-      "is": "ámæli"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "m",
-      "nb": "c",
-      "is": "n"
     }
   }
 ]

@@ -1,149 +1,36 @@
 [
   {
-    "id": "detail",
+    "id": "hearing",
     "tier": "core",
-    "gloss": "detail",
+    "gloss": "hearing",
     "forms": {
-      "en": "detail",
-      "sv": "detalj",
-      "da": "Enkelthed",
-      "nl": "detail",
-      "de": "Einzelheit",
-      "af": "detail",
-      "nb": "detalj",
-      "is": "smáatriði"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "f",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "expansion",
-    "tier": "core",
-    "gloss": "expansion",
-    "forms": {
-      "en": "expansion",
-      "sv": "utvidgning",
-      "da": "Udvidelse",
-      "nl": "uitzetting",
-      "de": "Ausdehnung",
-      "af": "uitbreiding",
-      "nb": "utvidelse",
-      "is": "útþensla"
+      "en": "hearing",
+      "sv": "hörsel",
+      "da": "Hørelse",
+      "nl": "gehoor",
+      "de": "Gehör",
+      "af": "gehoor",
+      "nb": "hørsel",
+      "is": "heyrn"
     },
     "rules": {
+      "sv": [
+        "ea-o-umlaut"
+      ],
       "da": [
+        "ea-o-umlaut",
         "lost-endings"
       ],
       "nb": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "lesson",
-    "tier": "core",
-    "gloss": "lesson",
-    "forms": {
-      "en": "lesson",
-      "sv": "lexa",
-      "da": "Lektie",
-      "nl": "les",
-      "de": "Lektion",
-      "af": "les",
-      "nb": "leksjon",
-      "is": "kennslustund"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "invention",
-    "tier": "core",
-    "gloss": "invention",
-    "forms": {
-      "en": "invention",
-      "sv": "uppfinning",
-      "da": "Opfindelse",
-      "nl": "uitvinding",
-      "de": "Erfindung",
-      "af": "uitvinding",
-      "nb": "oppfinnelse",
-      "is": "uppfinning"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "ray",
-    "tier": "core",
-    "gloss": "ray",
-    "forms": {
-      "en": "ray",
-      "sv": "stråle",
-      "da": "Stråle",
-      "nl": "straal",
-      "de": "Strahl",
-      "af": "straal",
-      "nb": "stråle",
-      "is": "geisli"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "sympathy",
-    "tier": "core",
-    "gloss": "sympathy",
-    "forms": {
-      "en": "sympathy",
-      "sv": "medlidande",
-      "da": "Medlidenhed",
-      "nl": "medelijden",
-      "de": "Mitleid",
-      "af": "medelye",
-      "nb": "medlidenhet",
-      "is": "samúð"
-    },
-    "rules": {
+        "ea-o-umlaut"
+      ],
       "is": [
-        "th-eth"
+        "ea-ey"
       ]
     },
     "gender": {
-      "sv": "n",
-      "da": "c",
+      "sv": "c",
+      "da": "n",
       "nl": "n",
       "de": "n",
       "nb": "c",
@@ -151,18 +38,46 @@
     }
   },
   {
-    "id": "suspicion",
+    "id": "juice",
     "tier": "core",
-    "gloss": "suspicion",
+    "gloss": "juice",
     "forms": {
-      "en": "suspicion",
-      "sv": "misstanke",
-      "da": "Mistanke",
-      "nl": "achterdocht",
-      "de": "Verdacht",
-      "af": "agterdog",
-      "nb": "mistanke",
-      "is": "grunur"
+      "en": "juice",
+      "sv": "saft",
+      "da": "Saft",
+      "nl": "sap",
+      "de": "Saft",
+      "af": "sap",
+      "nb": "saft",
+      "is": "safi"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "smell",
+    "tier": "core",
+    "gloss": "smell",
+    "forms": {
+      "en": "smell",
+      "sv": "lukt",
+      "da": "Lugt",
+      "nl": "reuk",
+      "de": "Geruch",
+      "af": "reuk",
+      "nb": "lukt",
+      "is": "lykt"
     },
     "gender": {
       "sv": "c",
@@ -170,22 +85,22 @@
       "nl": "c",
       "de": "m",
       "nb": "c",
-      "is": "m"
+      "is": "f"
     }
   },
   {
-    "id": "recollection",
+    "id": "tendency",
     "tier": "core",
-    "gloss": "recollection",
+    "gloss": "tendency",
     "forms": {
-      "en": "recollection",
-      "sv": "erinring",
-      "da": "Erindring",
-      "nl": "herinnering",
-      "de": "Erinnerung",
-      "af": "herinnering",
-      "nb": "erindring",
-      "is": "minning"
+      "en": "tendency",
+      "sv": "tendens",
+      "da": "Tendens",
+      "nl": "neiging",
+      "de": "Neigung",
+      "af": "neiging",
+      "nb": "tendens",
+      "is": "tilhneiging"
     },
     "gender": {
       "sv": "c",
@@ -194,6 +109,124 @@
       "de": "f",
       "nb": "c",
       "is": "f"
+    }
+  },
+  {
+    "id": "greeting",
+    "tier": "core",
+    "gloss": "greeting",
+    "forms": {
+      "en": "greeting",
+      "sv": "hälsning",
+      "da": "Hilsen",
+      "nl": "groet",
+      "de": "Gruß",
+      "af": "groet",
+      "nb": "hilsen",
+      "is": "kveðja"
+    },
+    "rules": {
+      "nl": [
+        "ee-umlaut"
+      ],
+      "de": [
+        "t-ss"
+      ],
+      "af": [
+        "ee-umlaut"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "observation",
+    "tier": "core",
+    "gloss": "observation",
+    "forms": {
+      "en": "observation",
+      "sv": "iakttagelse",
+      "da": "Iagttagelse",
+      "nl": "opmerking",
+      "de": "Beobachtung",
+      "af": "waarneming",
+      "nb": "observasjon",
+      "is": "athugun"
+    },
+    "rules": {
+      "nb": [
+        "tion-sjon"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "effort",
+    "tier": "core",
+    "gloss": "effort",
+    "forms": {
+      "en": "effort",
+      "sv": "ansträngning",
+      "da": "Anstrengelse",
+      "nl": "inspanning",
+      "de": "Anstrengung",
+      "af": "inspanning",
+      "nb": "anstrengelse",
+      "is": "áreynsla"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "rumor",
+    "tier": "core",
+    "gloss": "rumor",
+    "forms": {
+      "en": "rumor",
+      "sv": "rykte",
+      "da": "Rygte",
+      "nl": "gerucht",
+      "de": "Gerücht",
+      "af": "gerug",
+      "nb": "rykte",
+      "is": "orðrómur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "m"
     }
   }
 ]

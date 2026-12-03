@@ -1,5 +1,33 @@
 [
   {
+    "id": "village",
+    "tier": "core",
+    "gloss": "village",
+    "forms": {
+      "en": "village",
+      "sv": "by",
+      "da": "Landsby",
+      "nl": "dorp",
+      "de": "Dorf",
+      "af": "dorp",
+      "nb": "landsby",
+      "is": "þorp"
+    },
+    "rules": {
+      "sv": [
+        "short-i-y"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
     "id": "bridge",
     "tier": "core",
     "gloss": "bridge",
@@ -34,29 +62,6 @@
       "de": "f",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "hospital",
-    "tier": "core",
-    "gloss": "hospital",
-    "forms": {
-      "en": "hospital",
-      "sv": "sjukhus",
-      "da": "Hospital",
-      "nl": "hospitaal",
-      "de": "Krankenhaus",
-      "af": "hospitaal",
-      "nb": "sykehus",
-      "is": "sjúkrahús"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "n",
-      "de": "n",
-      "nb": "n",
-      "is": "n"
     }
   },
   {
@@ -206,29 +211,6 @@
     }
   },
   {
-    "id": "town-hall",
-    "tier": "core",
-    "gloss": "town hall",
-    "forms": {
-      "en": "town hall",
-      "sv": "rådshus",
-      "da": "Rådhus",
-      "nl": "stadhuis",
-      "de": "Rathaus",
-      "af": "stadsaal",
-      "nb": "rådhus",
-      "is": "ráðhús"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "n",
-      "de": "n",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
     "id": "factory",
     "tier": "core",
     "gloss": "factory",
@@ -276,6 +258,29 @@
       "nl": "c",
       "de": "m",
       "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "farm",
+    "tier": "core",
+    "gloss": "farm",
+    "forms": {
+      "en": "farm",
+      "sv": "bondgård",
+      "da": "Bondegård",
+      "nl": "boerderij",
+      "de": "Bauernhof",
+      "af": "plaas",
+      "nb": "gård",
+      "is": "bóndabær"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
       "is": "m"
     }
   }

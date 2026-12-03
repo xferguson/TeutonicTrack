@@ -1,5 +1,54 @@
 [
   {
+    "id": "a-frenchman",
+    "tier": "core",
+    "gloss": "a Frenchman",
+    "forms": {
+      "en": "a Frenchman",
+      "sv": "en fransman",
+      "da": "En Franskmand",
+      "nl": "een Fransman",
+      "de": "ein Franzose",
+      "af": "Fransman",
+      "nb": "franskmann",
+      "is": "Frakki"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "a-brazilian",
+    "tier": "core",
+    "gloss": "a Brazilian",
+    "forms": {
+      "en": "a Brazilian",
+      "sv": "en brasilianare",
+      "da": "en Brasilianer",
+      "nl": "een Braziliaan",
+      "de": "ein Brasilianer",
+      "af": "Brasilianer",
+      "nb": "brasilianer",
+      "is": "Brasilíumaður"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "a-portuguese",
     "tier": "core",
     "gloss": "a Portuguese",
@@ -22,28 +71,6 @@
     }
   },
   {
-    "id": "a-spaniard",
-    "tier": "core",
-    "gloss": "a Spaniard",
-    "forms": {
-      "en": "a Spaniard",
-      "sv": "en spanior",
-      "da": "en Spanier",
-      "nl": "een Spanjaard",
-      "de": "ein Spanier",
-      "af": "Spanjaard",
-      "nb": "spanjol",
-      "is": "Spánverji"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
     "id": "a-belgian",
     "tier": "core",
     "gloss": "a Belgian",
@@ -56,6 +83,28 @@
       "af": "Belg",
       "nb": "belgier",
       "is": "Belgi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "a-spaniard",
+    "tier": "core",
+    "gloss": "a Spaniard",
+    "forms": {
+      "en": "a Spaniard",
+      "sv": "en spanjor",
+      "da": "en Spanier",
+      "nl": "een Spanjaard",
+      "de": "ein Spanier",
+      "af": "Spanjaard",
+      "nb": "spanjol",
+      "is": "Spánverji"
     },
     "gender": {
       "sv": "c",
@@ -110,56 +159,12 @@
     }
   },
   {
-    "id": "a-japanese",
-    "tier": "core",
-    "gloss": "a Japanese",
-    "forms": {
-      "en": "a Japanese",
-      "sv": "en japanes",
-      "da": "en Japaner",
-      "nl": "een Japanees",
-      "de": "ein Japaner",
-      "af": "Japannees",
-      "nb": "japaner",
-      "is": "Japani"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "an-englishman",
-    "tier": "core",
-    "gloss": "an Englishman",
-    "forms": {
-      "en": "an Englishman",
-      "sv": "en engelsman",
-      "da": "en Englænder",
-      "nl": "een Engelschman",
-      "de": "ein Engländer",
-      "af": "Engelsman",
-      "nb": "engelskmann",
-      "is": "Englendingur"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
     "id": "an-argentine",
     "tier": "core",
     "gloss": "an Argentine",
     "forms": {
       "en": "an Argentine",
-      "sv": "en Argentinare",
+      "sv": "en argentinare",
       "da": "En Argentiner",
       "nl": "een Argentijn",
       "de": "ein Argentinier",

@@ -28,6 +28,48 @@
     }
   },
   {
+    "id": "ash",
+    "tier": "core",
+    "gloss": "ash",
+    "forms": {
+      "en": "ash",
+      "sv": "ask",
+      "da": "Ask",
+      "nl": "es",
+      "de": "Esche",
+      "af": "es",
+      "nb": "ask",
+      "is": "askur"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "de": [
+        "sh-sch",
+        "lost-endings"
+      ],
+      "nb": [
+        "sh-sk"
+      ],
+      "is": [
+        "sh-sk",
+        "is-ur"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "orange",
     "tier": "core",
     "gloss": "orange",
@@ -158,48 +200,6 @@
       "de": "f",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "ash",
-    "tier": "core",
-    "gloss": "ash",
-    "forms": {
-      "en": "ash",
-      "sv": "ask",
-      "da": "Ask",
-      "nl": "esch",
-      "de": "Esche",
-      "af": "es",
-      "nb": "ask",
-      "is": "askur"
-    },
-    "rules": {
-      "sv": [
-        "sh-sk"
-      ],
-      "da": [
-        "sh-sk"
-      ],
-      "de": [
-        "sh-sch",
-        "lost-endings"
-      ],
-      "nb": [
-        "sh-sk"
-      ],
-      "is": [
-        "sh-sk",
-        "is-ur"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "m"
     }
   },
   {

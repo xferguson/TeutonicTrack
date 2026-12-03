@@ -1,167 +1,143 @@
 [
   {
-    "id": "empty",
+    "id": "sharp",
     "tier": "core",
-    "gloss": "empty",
+    "gloss": "sharp",
     "forms": {
-      "en": "empty",
-      "sv": "tom",
-      "da": "tom",
-      "nl": "ledig",
-      "de": "leer",
-      "af": "leeg",
-      "nb": "tom",
-      "is": "tómur"
-    }
-  },
-  {
-    "id": "sad",
-    "tier": "core",
-    "gloss": "sad",
-    "forms": {
-      "en": "sad",
-      "sv": "bedrövad",
-      "da": "bedrøvet",
-      "nl": "treurig",
-      "de": "traurig",
-      "af": "hartseer",
-      "nb": "trist",
-      "is": "sorgmæddur"
-    }
-  },
-  {
-    "id": "suitable",
-    "tier": "core",
-    "gloss": "suitable",
-    "forms": {
-      "en": "suitable",
-      "sv": "passande",
-      "da": "passende",
-      "nl": "passend",
-      "de": "passend",
-      "af": "geskik",
-      "nb": "passende",
-      "is": "hentugur"
-    }
-  },
-  {
-    "id": "faithful",
-    "tier": "core",
-    "gloss": "faithful",
-    "forms": {
-      "en": "faithful",
-      "sv": "trogen",
-      "da": "tro",
-      "nl": "trouw",
-      "de": "treu",
-      "af": "getrou",
-      "nb": "trofast",
-      "is": "trúr"
-    }
-  },
-  {
-    "id": "pregnant",
-    "tier": "core",
-    "gloss": "pregnant",
-    "forms": {
-      "en": "pregnant",
-      "sv": "havande",
-      "da": "svanger",
-      "nl": "zwanger",
-      "de": "schwanger",
-      "af": "swanger",
-      "nb": "gravid",
-      "is": "þunguð"
+      "en": "sharp",
+      "sv": "skarp",
+      "da": "skarp",
+      "nl": "scherp",
+      "de": "scharf",
+      "af": "skerp",
+      "nb": "skarp",
+      "is": "beittur"
     },
     "rules": {
       "sv": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "drunk",
-    "tier": "core",
-    "gloss": "drunk",
-    "forms": {
-      "en": "drunk",
-      "sv": "drucken",
-      "da": "drukken",
-      "nl": "dronken",
-      "de": "betrunken",
-      "af": "dronk",
-      "nb": "full",
-      "is": "drukkinn"
-    },
-    "rules": {
-      "sv": [
-        "nk-kk",
-        "lost-endings"
+        "sh-sk"
       ],
       "da": [
-        "nk-kk",
-        "lost-endings"
+        "sh-sk"
       ],
       "nl": [
-        "u-o",
-        "lost-endings"
-      ],
-      "af": [
-        "u-o"
-      ],
-      "is": [
-        "nk-kk"
-      ]
-    }
-  },
-  {
-    "id": "accidental",
-    "tier": "core",
-    "gloss": "accidental",
-    "forms": {
-      "en": "accidental",
-      "sv": "tillfällig",
-      "da": "tilfældig",
-      "nl": "toevallig",
-      "de": "zufällig",
-      "af": "toevallig",
-      "nb": "tilfeldig",
-      "is": "tilviljunarkenndur"
-    }
-  },
-  {
-    "id": "sour",
-    "tier": "core",
-    "gloss": "sour",
-    "forms": {
-      "en": "sour",
-      "sv": "sur",
-      "da": "sur",
-      "nl": "zuur",
-      "de": "sauer",
-      "af": "suur",
-      "nb": "sur",
-      "is": "súr"
-    },
-    "rules": {
-      "sv": [
-        "ou-u"
-      ],
-      "da": [
-        "ou-u"
-      ],
-      "nl": [
-        "s-z"
+        "sh-sch"
       ],
       "de": [
-        "ou-au"
+        "p-f",
+        "sh-sch"
+      ],
+      "af": [
+        "sh-sk"
       ],
       "nb": [
-        "ou-u"
-      ],
-      "is": [
-        "ou-u-acute"
+        "sh-sk"
       ]
+    }
+  },
+  {
+    "id": "shallow",
+    "tier": "core",
+    "gloss": "shallow",
+    "forms": {
+      "en": "shallow",
+      "sv": "grund",
+      "da": "lav",
+      "nl": "ondiep",
+      "de": "flach",
+      "af": "vlak",
+      "nb": "grunn",
+      "is": "grunnur"
+    }
+  },
+  {
+    "id": "famous",
+    "tier": "core",
+    "gloss": "famous",
+    "forms": {
+      "en": "famous",
+      "sv": "berömd",
+      "da": "berømt",
+      "nl": "beroemd",
+      "de": "berühmt",
+      "af": "beroemd",
+      "nb": "berømt",
+      "is": "frægur"
+    }
+  },
+  {
+    "id": "probable",
+    "tier": "core",
+    "gloss": "probable",
+    "forms": {
+      "en": "probable",
+      "sv": "sannolik",
+      "da": "sandsynlig",
+      "nl": "waarschijnlijk",
+      "de": "wahrscheinlich",
+      "af": "waarskynlik",
+      "nb": "sannsynlig",
+      "is": "líklegur"
+    }
+  },
+  {
+    "id": "military",
+    "tier": "core",
+    "gloss": "military",
+    "forms": {
+      "en": "military",
+      "sv": "militärisk",
+      "da": "militær",
+      "nl": "militair",
+      "de": "militärisch",
+      "af": "militêr",
+      "nb": "militær",
+      "is": "hernaðarlegur"
+    }
+  },
+  {
+    "id": "useful",
+    "tier": "core",
+    "gloss": "useful",
+    "forms": {
+      "en": "useful",
+      "sv": "nyttig",
+      "da": "nyttig",
+      "nl": "nuttig",
+      "de": "nützlich",
+      "af": "nuttig",
+      "nb": "nyttig",
+      "is": "gagnlegur"
+    }
+  },
+  {
+    "id": "visible",
+    "tier": "core",
+    "gloss": "visible",
+    "forms": {
+      "en": "visible",
+      "sv": "synlig",
+      "da": "synlig",
+      "nl": "zichtbaar",
+      "de": "sichtbar",
+      "af": "sigbaar",
+      "nb": "synlig",
+      "is": "sýnilegur"
+    }
+  },
+  {
+    "id": "intelligent",
+    "tier": "core",
+    "gloss": "intelligent",
+    "forms": {
+      "en": "intelligent",
+      "sv": "klok",
+      "da": "klog",
+      "nl": "slim",
+      "de": "klug",
+      "af": "intelligent",
+      "nb": "intelligent",
+      "is": "greindur"
     }
   }
 ]

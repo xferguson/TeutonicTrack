@@ -1,51 +1,5 @@
 [
   {
-    "id": "boot",
-    "tier": "core",
-    "gloss": "boot",
-    "forms": {
-      "en": "boot",
-      "sv": "känga",
-      "da": "Støvle",
-      "nl": "laars",
-      "de": "Stiefel",
-      "af": "stewel",
-      "nb": "støvel",
-      "is": "stígvél"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "pants",
-    "tier": "core",
-    "gloss": "pants",
-    "forms": {
-      "en": "pants",
-      "sv": "kalsonger",
-      "da": "Underbukser",
-      "nl": "onderbroek",
-      "de": "Unterhose",
-      "af": "onderbroek",
-      "nb": "underbukse",
-      "is": "nærbuxur"
-    },
-    "gender": {
-      "sv": "pl",
-      "da": "pl",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "pl"
-    }
-  },
-  {
     "id": "comb",
     "tier": "core",
     "gloss": "comb",
@@ -119,6 +73,75 @@
       "de": "n",
       "nb": "c",
       "is": "f"
+    }
+  },
+  {
+    "id": "boot",
+    "tier": "core",
+    "gloss": "boot",
+    "forms": {
+      "en": "boot",
+      "sv": "stövel",
+      "da": "Støvle",
+      "nl": "laars",
+      "de": "Stiefel",
+      "af": "stewel",
+      "nb": "støvel",
+      "is": "stígvél"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "collar",
+    "tier": "core",
+    "gloss": "collar",
+    "forms": {
+      "en": "collar",
+      "sv": "krage",
+      "da": "Krave",
+      "nl": "kraag",
+      "de": "Kragen",
+      "af": "kraag",
+      "nb": "krage",
+      "is": "kragi"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {

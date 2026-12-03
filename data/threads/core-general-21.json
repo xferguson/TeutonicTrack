@@ -1,222 +1,17 @@
 [
   {
-    "id": "peace",
+    "id": "property-things-owned",
     "tier": "core",
-    "gloss": "peace",
+    "gloss": "property (things owned)",
     "forms": {
-      "en": "peace",
-      "sv": "fred",
-      "da": "Fred",
-      "nl": "vrede",
-      "de": "Friede",
-      "af": "vrede",
-      "nb": "fred",
-      "is": "friður"
-    },
-    "rules": {
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "is": [
-        "is-ur"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "pull",
-    "tier": "core",
-    "gloss": "pull",
-    "forms": {
-      "en": "pull",
-      "sv": "drag",
-      "da": "Træk",
-      "nl": "trek",
-      "de": "Zug",
-      "af": "trek",
-      "nb": "drag",
-      "is": "tog"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
-    "id": "taste",
-    "tier": "core",
-    "gloss": "taste",
-    "forms": {
-      "en": "taste",
-      "sv": "smak",
-      "da": "Smag",
-      "nl": "smaak",
-      "de": "Geschmack",
-      "af": "smaak",
-      "nb": "smak",
-      "is": "bragð"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "government",
-    "tier": "core",
-    "gloss": "government",
-    "forms": {
-      "en": "government",
-      "sv": "regering",
-      "da": "Regering",
-      "nl": "regeering",
-      "de": "Regierung",
-      "af": "regering",
-      "nb": "regjering",
-      "is": "ríkisstjórn"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "average",
-    "tier": "core",
-    "gloss": "average",
-    "forms": {
-      "en": "average",
-      "sv": "genomsnitt",
-      "da": "Gennemsnit",
-      "nl": "gemiddelde",
-      "de": "Durchschnitt",
-      "af": "gemiddelde",
-      "nb": "gjennomsnitt",
-      "is": "meðaltal"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "n",
-      "de": "m",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
-    "id": "flight-air",
-    "tier": "core",
-    "gloss": "flight (air)",
-    "forms": {
-      "en": "flight (air)",
-      "sv": "flykt",
-      "da": "Flugt",
-      "nl": "vlucht",
-      "de": "Flug",
-      "af": "vlug",
-      "nb": "flukt",
-      "is": "flug"
-    },
-    "rules": {
-      "sv": [
-        "ee-ju"
-      ],
-      "nl": [
-        "f-v",
-        "gh-ch"
-      ],
-      "de": [
-        "gh-ch"
-      ],
-      "af": [
-        "f-v",
-        "gh-ch"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "competition",
-    "tier": "core",
-    "gloss": "competition",
-    "forms": {
-      "en": "competition",
-      "sv": "konkurrens",
-      "da": "Konkurrence",
-      "nl": "concurrentie",
-      "de": "Konkurrenz",
-      "af": "mededinging",
-      "nb": "konkurranse",
-      "is": "samkeppni"
-    },
-    "rules": {
-      "sv": [
-        "c-k"
-      ],
-      "da": [
-        "c-k"
-      ],
-      "nl": [
-        "tion-sjon"
-      ],
-      "de": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "judgment",
-    "tier": "core",
-    "gloss": "judgment",
-    "forms": {
-      "en": "judgment",
-      "sv": "dom",
-      "da": "Dom",
-      "nl": "oordeel",
-      "de": "Urteil",
-      "af": "oordeel",
-      "nb": "dom",
-      "is": "dómur"
+      "en": "property (things owned)",
+      "sv": "egendom",
+      "da": "Ejendom",
+      "nl": "eigendom",
+      "de": "Eigentum",
+      "af": "eiendom",
+      "nb": "eiendom",
+      "is": "eign"
     },
     "gender": {
       "sv": "c",
@@ -224,7 +19,199 @@
       "nl": "n",
       "de": "n",
       "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "load",
+    "tier": "core",
+    "gloss": "load",
+    "forms": {
+      "en": "load",
+      "sv": "last",
+      "da": "Læs",
+      "nl": "last",
+      "de": "Last",
+      "af": "las",
+      "nb": "last",
+      "is": "farmur"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
       "is": "m"
+    }
+  },
+  {
+    "id": "pain-2",
+    "tier": "core",
+    "gloss": "pain (2)",
+    "forms": {
+      "en": "pain (2)",
+      "sv": "smärta",
+      "da": "Smerte",
+      "nl": "pijn",
+      "de": "Schmerz",
+      "af": "pyn",
+      "nb": "smerte",
+      "is": "verkur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "unit",
+    "tier": "core",
+    "gloss": "unit",
+    "forms": {
+      "en": "unit",
+      "sv": "enhet",
+      "da": "Enhed",
+      "nl": "eenheid",
+      "de": "Einheit",
+      "af": "eenheid",
+      "nb": "enhet",
+      "is": "eining"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "occasion",
+    "tier": "core",
+    "gloss": "occasion",
+    "forms": {
+      "en": "occasion",
+      "sv": "tillfälle",
+      "da": "Lejlighed",
+      "nl": "gelegenheid",
+      "de": "Gelegenheit",
+      "af": "geleentheid",
+      "nb": "anledning",
+      "is": "tækifæri"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "guilt",
+    "tier": "core",
+    "gloss": "guilt",
+    "forms": {
+      "en": "guilt",
+      "sv": "skuld",
+      "da": "Skyld",
+      "nl": "schuld",
+      "de": "Schuld",
+      "af": "skuld",
+      "nb": "skyld",
+      "is": "sekt"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "length",
+    "tier": "core",
+    "gloss": "length",
+    "forms": {
+      "en": "length",
+      "sv": "längd",
+      "da": "Længde",
+      "nl": "lengte",
+      "de": "Länge",
+      "af": "lengte",
+      "nb": "lengde",
+      "is": "lengd"
+    },
+    "rules": {
+      "sv": [
+        "th-d",
+        "e-ae"
+      ],
+      "da": [
+        "th-d",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "umlaut-e-ae",
+        "lost-endings"
+      ],
+      "nb": [
+        "th-d",
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "collection",
+    "tier": "core",
+    "gloss": "collection",
+    "forms": {
+      "en": "collection",
+      "sv": "samling",
+      "da": "Samling",
+      "nl": "verzameling",
+      "de": "Sammlung",
+      "af": "versameling",
+      "nb": "samling",
+      "is": "safn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   }
 ]

@@ -1,5 +1,119 @@
 [
   {
+    "id": "to-infect",
+    "tier": "core",
+    "gloss": "to infect",
+    "forms": {
+      "en": "to infect",
+      "sv": "smitta",
+      "da": "smitte",
+      "nl": "besmetten",
+      "de": "anstecken",
+      "af": "besmet",
+      "nb": "smitte",
+      "is": "smita"
+    },
+    "rules": {
+      "de": [
+        "c-k",
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-poison",
+    "tier": "core",
+    "gloss": "to poison",
+    "forms": {
+      "en": "to poison",
+      "sv": "förgifta",
+      "da": "forgifte",
+      "nl": "vergiftigen",
+      "de": "vergiften",
+      "af": "vergiftig",
+      "nb": "forgifte",
+      "is": "eitra"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-breed-intrans",
+    "tier": "core",
+    "gloss": "to breed (intrans.)",
+    "forms": {
+      "en": "to breed (intrans.)",
+      "sv": "avla",
+      "da": "yngle",
+      "nl": "zich voortplanten",
+      "de": "sich vermehren",
+      "af": "broei",
+      "nb": "yngle",
+      "is": "fjölga sér"
+    },
+    "rules": {
+      "af": [
+        "ee-umlaut"
+      ]
+    }
+  },
+  {
+    "id": "to-ruin",
+    "tier": "core",
+    "gloss": "to ruin",
+    "forms": {
+      "en": "to ruin",
+      "sv": "ruinera",
+      "da": "ruinere",
+      "nl": "ruïneren",
+      "de": "ruinieren",
+      "af": "ruïneer",
+      "nb": "ruinere",
+      "is": "rústa"
+    },
+    "rules": {
+      "sv": [
+        "latin-verbs"
+      ],
+      "da": [
+        "latin-verbs"
+      ],
+      "nl": [
+        "latin-verbs"
+      ],
+      "de": [
+        "latin-verbs"
+      ],
+      "af": [
+        "latin-verbs"
+      ],
+      "nb": [
+        "latin-verbs"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-squeeze-out",
+    "tier": "core",
+    "gloss": "to squeeze out",
+    "forms": {
+      "en": "to squeeze out",
+      "sv": "pressa",
+      "da": "trykke ud",
+      "nl": "uitpersen",
+      "de": "auspressen",
+      "af": "uitpers",
+      "nb": "presse ut",
+      "is": "kreista"
+    }
+  },
+  {
     "id": "to-spit",
     "tier": "core",
     "gloss": "to spit",
@@ -40,23 +154,18 @@
     }
   },
   {
-    "id": "to-borrow",
+    "id": "to-boast",
     "tier": "core",
-    "gloss": "to borrow",
+    "gloss": "to boast",
     "forms": {
-      "en": "to borrow",
-      "sv": "låna",
-      "da": "lanne",
-      "nl": "leenen",
-      "de": "borgen",
-      "af": "leen",
-      "nb": "låne",
-      "is": "fá lánað"
-    },
-    "rules": {
-      "de": [
-        "ow-g"
-      ]
+      "en": "to boast",
+      "sv": "skryta",
+      "da": "prale",
+      "nl": "opscheppen",
+      "de": "prahlen",
+      "af": "spog",
+      "nb": "skryte",
+      "is": "monta sig"
     }
   },
   {
@@ -79,114 +188,6 @@
       ],
       "af": [
         "u-o"
-      ]
-    }
-  },
-  {
-    "id": "to-faint",
-    "tier": "core",
-    "gloss": "to faint",
-    "forms": {
-      "en": "to faint",
-      "sv": "svimma",
-      "da": "besvime",
-      "nl": "in onmacht vallen",
-      "de": "in Ohnmacht fallen",
-      "af": "flou val",
-      "nb": "besvime",
-      "is": "falla í yfirlið"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-groan",
-    "tier": "core",
-    "gloss": "to groan",
-    "forms": {
-      "en": "to groan",
-      "sv": "stöna",
-      "da": "stønne",
-      "nl": "steunen",
-      "de": "stöhnen",
-      "af": "kreun",
-      "nb": "stønne",
-      "is": "stynja"
-    }
-  },
-  {
-    "id": "to-joke",
-    "tier": "core",
-    "gloss": "to joke",
-    "forms": {
-      "en": "to joke",
-      "sv": "skämta",
-      "da": "spøge",
-      "nl": "schertsen",
-      "de": "scherzen",
-      "af": "grap maak",
-      "nb": "spøke",
-      "is": "grínast"
-    },
-    "rules": {
-      "da": [
-        "k-g",
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-subtract",
-    "tier": "core",
-    "gloss": "to subtract",
-    "forms": {
-      "en": "to subtract",
-      "sv": "afdraga",
-      "da": "fradrage",
-      "nl": "aftrekken",
-      "de": "abziehen",
-      "af": "aftrek",
-      "nb": "subtrahere",
-      "is": "draga frá"
-    },
-    "rules": {
-      "nl": [
-        "c-k"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "af": [
-        "c-k"
-      ],
-      "nb": [
-        "latin-verbs"
-      ]
-    }
-  },
-  {
-    "id": "to-oppress",
-    "tier": "core",
-    "gloss": "to oppress",
-    "forms": {
-      "en": "to oppress",
-      "sv": "förtrycka",
-      "da": "undertrykke",
-      "nl": "onderdrukken",
-      "de": "unterdrücken",
-      "af": "onderdruk",
-      "nb": "undertrykke",
-      "is": "kúga"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
       ]
     }
   }

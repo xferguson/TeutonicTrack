@@ -1,5 +1,69 @@
 [
   {
+    "id": "distributor",
+    "tier": "core",
+    "gloss": "distributor",
+    "forms": {
+      "en": "distributor",
+      "sv": "fördelare",
+      "da": "Fordeler",
+      "nl": "verdeler",
+      "de": "Verteiler",
+      "af": "verdeler",
+      "nb": "fordeler",
+      "is": "kveikjulok"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "crossroad",
+    "tier": "core",
+    "gloss": "crossroad",
+    "forms": {
+      "en": "crossroad",
+      "sv": "korsväg",
+      "da": "Korsvej",
+      "nl": "kruispunt",
+      "de": "Kreuzung",
+      "af": "kruispad",
+      "nb": "veikryss",
+      "is": "gatnamót"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k",
+        "o-e"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "n",
+      "is": "pl"
+    }
+  },
+  {
     "id": "license-plate",
     "tier": "core",
     "gloss": "license plate",
@@ -23,26 +87,26 @@
     }
   },
   {
-    "id": "piston",
+    "id": "plug",
     "tier": "core",
-    "gloss": "piston",
+    "gloss": "plug",
     "forms": {
-      "en": "piston",
-      "sv": "pistong",
-      "da": "Stempel",
-      "nl": "piston",
-      "de": "Kolben",
-      "af": "suier",
-      "nb": "stempel",
-      "is": "stimpill"
+      "en": "plug",
+      "sv": "tändstift",
+      "da": "Tændrør",
+      "nl": "bougie",
+      "de": "Zündkerze",
+      "af": "vonkprop",
+      "nb": "tennplugg",
+      "is": "kerti"
     },
     "gender": {
-      "sv": "c",
+      "sv": "n",
       "da": "n",
       "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "m"
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -80,67 +144,6 @@
     }
   },
   {
-    "id": "crossroad",
-    "tier": "core",
-    "gloss": "crossroad",
-    "forms": {
-      "en": "crossroad",
-      "sv": "korsväg",
-      "da": "Korsvej",
-      "nl": "kruispunt",
-      "de": "Strassenkreuzung",
-      "af": "kruispad",
-      "nb": "veikryss",
-      "is": "gatnamót"
-    },
-    "rules": {
-      "sv": [
-        "c-k"
-      ],
-      "da": [
-        "c-k",
-        "o-e"
-      ],
-      "nl": [
-        "c-k"
-      ],
-      "af": [
-        "c-k"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "f",
-      "nb": "n",
-      "is": "pl"
-    }
-  },
-  {
-    "id": "bumper",
-    "tier": "core",
-    "gloss": "bumper",
-    "forms": {
-      "en": "bumper",
-      "sv": "koffångare",
-      "da": "Kofanger",
-      "nl": "schokbreker",
-      "de": "Stossfänger",
-      "af": "stootskraper",
-      "nb": "støtfanger",
-      "is": "stuðari"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
     "id": "carburetor",
     "tier": "core",
     "gloss": "carburetor",
@@ -169,6 +172,29 @@
     }
   },
   {
+    "id": "horsepower",
+    "tier": "core",
+    "gloss": "horsepower",
+    "forms": {
+      "en": "horsepower",
+      "sv": "hästkraft",
+      "da": "Hestekraft",
+      "nl": "paardenkracht",
+      "de": "Pferdestärke",
+      "af": "perdekrag",
+      "nb": "hestekraft",
+      "is": "hestafl"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
     "id": "mudguard",
     "tier": "core",
     "gloss": "mudguard",
@@ -194,29 +220,6 @@
       "de": "m",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "horsepower",
-    "tier": "core",
-    "gloss": "horsepower",
-    "forms": {
-      "en": "horsepower",
-      "sv": "hästkraft",
-      "da": "Hestekraft",
-      "nl": "paardekracht",
-      "de": "Pferdestärke",
-      "af": "perdekrag",
-      "nb": "hestekraft",
-      "is": "hestafl"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "n"
     }
   }
 ]

@@ -1,5 +1,27 @@
 [
   {
+    "id": "a-european",
+    "tier": "core",
+    "gloss": "a European",
+    "forms": {
+      "en": "a European",
+      "sv": "en europé",
+      "da": "en Europæer",
+      "nl": "een Europeaan",
+      "de": "ein Europäer",
+      "af": "Europeër",
+      "nb": "europeer",
+      "is": "Evrópubúi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "a-pole",
     "tier": "core",
     "gloss": "a Pole",
@@ -17,28 +39,6 @@
       "is": [
         "lost-endings"
       ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "a-german",
-    "tier": "core",
-    "gloss": "a German",
-    "forms": {
-      "en": "a German",
-      "sv": "en tysk",
-      "da": "en Tysker",
-      "nl": "een Duitscher",
-      "de": "ein Deutscher",
-      "af": "Duitser",
-      "nb": "tysker",
-      "is": "Þjóðverji"
     },
     "gender": {
       "sv": "c",
@@ -71,6 +71,28 @@
     }
   },
   {
+    "id": "a-dane",
+    "tier": "core",
+    "gloss": "a Dane",
+    "forms": {
+      "en": "a Dane",
+      "sv": "en dansk",
+      "da": "en Dansker",
+      "nl": "een Deen",
+      "de": "ein Däne",
+      "af": "Deen",
+      "nb": "danske",
+      "is": "Dani"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "a-norwegian",
     "tier": "core",
     "gloss": "a Norwegian",
@@ -83,28 +105,6 @@
       "af": "Noor",
       "nb": "nordmann",
       "is": "Norðmaður"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "a-dane",
-    "tier": "core",
-    "gloss": "a Dane",
-    "forms": {
-      "en": "a Dane",
-      "sv": "en dansk",
-      "da": "en Dansker",
-      "nl": "een Deen",
-      "de": "ein Däne",
-      "af": "Deen",
-      "nb": "dansk",
-      "is": "Dani"
     },
     "gender": {
       "sv": "c",
@@ -159,23 +159,18 @@
     }
   },
   {
-    "id": "a-brazilian",
+    "id": "a-japanese",
     "tier": "core",
-    "gloss": "a Brazilian",
+    "gloss": "a Japanese",
     "forms": {
-      "en": "a Brazilian",
-      "sv": "en Brasilianare",
-      "da": "en Brasilianer",
-      "nl": "een Braziliaan",
-      "de": "ein Brasilianer",
-      "af": "Brasilianer",
-      "nb": "brasilianer",
-      "is": "Brasilíumaður"
-    },
-    "rules": {
-      "is": [
-        "is-ur"
-      ]
+      "en": "a Japanese",
+      "sv": "en japan",
+      "da": "en Japaner",
+      "nl": "een Japanees",
+      "de": "ein Japaner",
+      "af": "Japannees",
+      "nb": "japaner",
+      "is": "Japani"
     },
     "gender": {
       "sv": "c",
@@ -186,18 +181,18 @@
     }
   },
   {
-    "id": "a-frenchman",
+    "id": "an-englishman",
     "tier": "core",
-    "gloss": "a Frenchman",
+    "gloss": "an Englishman",
     "forms": {
-      "en": "a Frenchman",
-      "sv": "en fransman",
-      "da": "En Franskmand",
-      "nl": "een Franschman",
-      "de": "ein Franzose",
-      "af": "Fransman",
-      "nb": "franskmann",
-      "is": "Frakki"
+      "en": "an Englishman",
+      "sv": "en engelsman",
+      "da": "en Englænder",
+      "nl": "een Engelsman",
+      "de": "ein Engländer",
+      "af": "Engelsman",
+      "nb": "engelskmann",
+      "is": "Englendingur"
     },
     "gender": {
       "sv": "c",

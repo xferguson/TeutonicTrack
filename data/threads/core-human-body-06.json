@@ -76,34 +76,6 @@
     }
   },
   {
-    "id": "jaw",
-    "tier": "core",
-    "gloss": "jaw",
-    "forms": {
-      "en": "jaw",
-      "sv": "käft",
-      "da": "Kæbe",
-      "nl": "kaak",
-      "de": "Kiefer",
-      "af": "kaak",
-      "nb": "kjeve",
-      "is": "kjálki"
-    },
-    "rules": {
-      "nb": [
-        "aw-g"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
     "id": "toe",
     "tier": "core",
     "gloss": "toe",
@@ -301,6 +273,29 @@
       "de": "m",
       "nb": "c",
       "is": "f"
+    }
+  },
+  {
+    "id": "wrist",
+    "tier": "core",
+    "gloss": "wrist",
+    "forms": {
+      "en": "wrist",
+      "sv": "handled",
+      "da": "Håndled",
+      "nl": "pols",
+      "de": "Handgelenk",
+      "af": "pols",
+      "nb": "håndledd",
+      "is": "úlnliður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "m"
     }
   }
 ]

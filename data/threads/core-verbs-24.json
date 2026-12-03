@@ -1,177 +1,167 @@
 [
   {
-    "id": "to-be-called",
+    "id": "to-go-for-a-walk",
     "tier": "core",
-    "gloss": "to be called",
+    "gloss": "to go for a walk",
     "forms": {
-      "en": "to be called",
-      "sv": "heta",
-      "da": "hedde",
-      "nl": "heeten",
-      "de": "heissen",
-      "af": "heet",
-      "nb": "hete",
-      "is": "heita"
+      "en": "to go for a walk",
+      "sv": "promenera",
+      "da": "spadsere",
+      "nl": "wandelen",
+      "de": "spazieren gehen",
+      "af": "gaan stap",
+      "nb": "gå tur",
+      "is": "fara í göngutúr"
     }
   },
   {
-    "id": "to-hate",
+    "id": "to-ride",
     "tier": "core",
-    "gloss": "to hate",
+    "gloss": "to ride",
     "forms": {
-      "en": "to hate",
-      "sv": "hata",
-      "da": "hade",
-      "nl": "haten",
-      "de": "hassen",
-      "af": "haat",
-      "nb": "hate",
-      "is": "hata"
+      "en": "to ride",
+      "sv": "rida",
+      "da": "ride",
+      "nl": "rijden",
+      "de": "reiten",
+      "af": "ry",
+      "nb": "ri",
+      "is": "ríða"
     },
     "rules": {
       "sv": [
+        "i-i",
         "lost-endings"
       ],
       "da": [
-        "t-d",
+        "i-i",
         "lost-endings"
       ],
       "nl": [
+        "i-ij",
         "lost-endings"
       ],
       "de": [
-        "t-ss",
+        "d-t",
+        "i-ei",
         "lost-endings"
+      ],
+      "af": [
+        "i-y"
       ],
       "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-plant",
-    "tier": "core",
-    "gloss": "to plant",
-    "forms": {
-      "en": "to plant",
-      "sv": "plantera",
-      "da": "plante",
-      "nl": "planten",
-      "de": "pflanzen",
-      "af": "plant",
-      "nb": "plante",
-      "is": "planta"
-    },
-    "rules": {
-      "sv": [
-        "latin-verbs"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "t-z",
-        "p-pf",
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-protect",
-    "tier": "core",
-    "gloss": "to protect",
-    "forms": {
-      "en": "to protect",
-      "sv": "beskydda",
-      "da": "beskytte",
-      "nl": "beschermen",
-      "de": "beschützen",
-      "af": "beskerm",
-      "nb": "beskytte",
-      "is": "vernda"
-    }
-  },
-  {
-    "id": "to-separate",
-    "tier": "core",
-    "gloss": "to separate",
-    "forms": {
-      "en": "to separate",
-      "sv": "skilja",
-      "da": "skille",
-      "nl": "separeeren",
-      "de": "trennen",
-      "af": "skei",
-      "nb": "skille",
-      "is": "aðskilja"
-    },
-    "rules": {
-      "nl": [
-        "lost-endings",
-        "latin-verbs"
-      ]
-    }
-  },
-  {
-    "id": "to-attack",
-    "tier": "core",
-    "gloss": "to attack",
-    "forms": {
-      "en": "to attack",
-      "sv": "angripa",
-      "da": "angribe",
-      "nl": "aanvallen",
-      "de": "angreifen",
-      "af": "aanval",
-      "nb": "angripe",
-      "is": "ráðast á"
-    }
-  },
-  {
-    "id": "to-practice",
-    "tier": "core",
-    "gloss": "to practice",
-    "forms": {
-      "en": "to practice",
-      "sv": "praktisera",
-      "da": "øve",
-      "nl": "oefenen",
-      "de": "üben",
-      "af": "oefen",
-      "nb": "øve",
-      "is": "æfa"
-    },
-    "rules": {
-      "sv": [
-        "c-k",
         "i-i"
+      ],
+      "is": [
+        "d-eth",
+        "i-i-acute",
+        "lost-endings"
       ]
     }
   },
   {
-    "id": "to-spend-time",
+    "id": "to-change-money",
     "tier": "core",
-    "gloss": "to spend (time)",
+    "gloss": "to change (money)",
     "forms": {
-      "en": "to spend (time)",
-      "sv": "tillbringa",
-      "da": "tilbringe",
-      "nl": "besteden",
-      "de": "verbringen",
-      "af": "deurbring",
-      "nb": "tilbringe",
+      "en": "to change (money)",
+      "sv": "växla",
+      "da": "veksle",
+      "nl": "wisselen",
+      "de": "wechseln",
+      "af": "wissel",
+      "nb": "veksle",
+      "is": "skipta"
+    }
+  },
+  {
+    "id": "to-prevent",
+    "tier": "core",
+    "gloss": "to prevent",
+    "forms": {
+      "en": "to prevent",
+      "sv": "förhindra",
+      "da": "forhindre",
+      "nl": "verhinderen",
+      "de": "verhindern",
+      "af": "verhinder",
+      "nb": "forhindre",
+      "is": "koma í veg fyrir"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-collect",
+    "tier": "core",
+    "gloss": "to collect",
+    "forms": {
+      "en": "to collect",
+      "sv": "samla",
+      "da": "samle",
+      "nl": "verzamelen",
+      "de": "sammeln",
+      "af": "versamel",
+      "nb": "samle",
+      "is": "safna"
+    }
+  },
+  {
+    "id": "to-recognize",
+    "tier": "core",
+    "gloss": "to recognize",
+    "forms": {
+      "en": "to recognize",
+      "sv": "känna igen",
+      "da": "genkende",
+      "nl": "herkennen",
+      "de": "erkennen",
+      "af": "herken",
+      "nb": "gjenkjenne",
+      "is": "kannast við"
+    },
+    "rules": {
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ]
+    }
+  },
+  {
+    "id": "to-promise",
+    "tier": "core",
+    "gloss": "to promise",
+    "forms": {
+      "en": "to promise",
+      "sv": "lova",
+      "da": "love",
+      "nl": "beloven",
+      "de": "versprechen",
+      "af": "belowe",
+      "nb": "love",
+      "is": "lofa"
+    }
+  },
+  {
+    "id": "to-defend",
+    "tier": "core",
+    "gloss": "to defend",
+    "forms": {
+      "en": "to defend",
+      "sv": "försvara",
+      "da": "forsvare",
+      "nl": "verdedigen",
+      "de": "verteidigen",
+      "af": "verdedig",
+      "nb": "forsvare",
       "is": "verja"
     }
   }

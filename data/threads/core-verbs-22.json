@@ -1,160 +1,183 @@
 [
   {
-    "id": "to-judge",
+    "id": "to-sing",
     "tier": "core",
-    "gloss": "to judge",
+    "gloss": "to sing",
     "forms": {
-      "en": "to judge",
-      "sv": "döma",
-      "da": "dømme",
-      "nl": "beoordeelen",
-      "de": "beurteilen",
-      "af": "beoordeel",
-      "nb": "dømme",
-      "is": "dæma"
-    }
-  },
-  {
-    "id": "to-ride",
-    "tier": "core",
-    "gloss": "to ride",
-    "forms": {
-      "en": "to ride",
-      "sv": "rida",
-      "da": "ride",
-      "nl": "rijden",
-      "de": "reiten",
-      "af": "ry",
-      "nb": "ri",
-      "is": "ríða"
+      "en": "to sing",
+      "sv": "sjunga",
+      "da": "synge",
+      "nl": "zingen",
+      "de": "singen",
+      "af": "sing",
+      "nb": "synge",
+      "is": "syngja"
     },
     "rules": {
       "sv": [
-        "i-i",
         "lost-endings"
       ],
       "da": [
-        "i-i",
+        "short-i-y",
         "lost-endings"
       ],
       "nl": [
-        "i-ij",
+        "s-z",
         "lost-endings"
       ],
       "de": [
-        "d-t",
-        "i-ei",
         "lost-endings"
-      ],
-      "af": [
-        "i-y"
       ],
       "nb": [
-        "i-i"
+        "short-i-y",
+        "lost-endings"
       ],
       "is": [
-        "d-eth",
-        "i-i-acute",
+        "short-i-y",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-change-money",
+    "id": "to-shoot",
     "tier": "core",
-    "gloss": "to change (money)",
+    "gloss": "to shoot",
     "forms": {
-      "en": "to change (money)",
-      "sv": "växla",
-      "da": "veksle",
-      "nl": "wisselen",
-      "de": "wechseln",
-      "af": "wissel",
-      "nb": "veksle",
-      "is": "skipta"
-    }
-  },
-  {
-    "id": "to-contain",
-    "tier": "core",
-    "gloss": "to contain",
-    "forms": {
-      "en": "to contain",
-      "sv": "innehålla",
-      "da": "indeholder",
-      "nl": "bevatten",
-      "de": "enthalten",
-      "af": "bevat",
-      "nb": "inneholde",
-      "is": "innihalda"
-    }
-  },
-  {
-    "id": "to-be-wrong",
-    "tier": "core",
-    "gloss": "to be wrong",
-    "forms": {
-      "en": "to be wrong",
-      "sv": "hava orätt",
-      "da": "have Uret",
-      "nl": "ongelijk hebben",
-      "de": "Unrecht haben",
-      "af": "ongelyk hê",
-      "nb": "ta feil",
-      "is": "hafa rangt fyrir sér"
-    }
-  },
-  {
-    "id": "to-collect",
-    "tier": "core",
-    "gloss": "to collect",
-    "forms": {
-      "en": "to collect",
-      "sv": "samla",
-      "da": "samle",
-      "nl": "verzamelen",
-      "de": "sammeln",
-      "af": "versamel",
-      "nb": "samle",
-      "is": "safna"
-    }
-  },
-  {
-    "id": "to-promise",
-    "tier": "core",
-    "gloss": "to promise",
-    "forms": {
-      "en": "to promise",
-      "sv": "lova",
-      "da": "love",
-      "nl": "beloven",
-      "de": "versprechen",
-      "af": "belowe",
-      "nb": "love",
-      "is": "lofa"
-    }
-  },
-  {
-    "id": "to-support-back-up",
-    "tier": "core",
-    "gloss": "to support (back up)",
-    "forms": {
-      "en": "to support (back up)",
-      "sv": "understödja",
-      "da": "understøtte",
-      "nl": "ondersteunen",
-      "de": "unterstützen",
-      "af": "ondersteun",
-      "nb": "understøtte",
-      "is": "styðja"
+      "en": "to shoot",
+      "sv": "skjuta",
+      "da": "skyde",
+      "nl": "schieten",
+      "de": "schießen",
+      "af": "skiet",
+      "nb": "skyte",
+      "is": "skjóta"
     },
     "rules": {
+      "sv": [
+        "sh-sk",
+        "lost-endings"
+      ],
+      "da": [
+        "sh-sk",
+        "t-d",
+        "lost-endings"
+      ],
       "nl": [
-        "u-o"
+        "sh-sch",
+        "lost-endings"
+      ],
+      "de": [
+        "t-ss",
+        "sh-sch",
+        "lost-endings"
       ],
       "af": [
-        "u-o"
+        "sh-sk"
+      ],
+      "nb": [
+        "sh-sk",
+        "lost-endings"
+      ],
+      "is": [
+        "sh-sk",
+        "oo-o-acute",
+        "lost-endings"
       ]
+    }
+  },
+  {
+    "id": "to-represent",
+    "tier": "core",
+    "gloss": "to represent",
+    "forms": {
+      "en": "to represent",
+      "sv": "föreställa",
+      "da": "forestille",
+      "nl": "voorstellen",
+      "de": "vorstellen",
+      "af": "verteenwoordig",
+      "nb": "representere",
+      "is": "tákna"
+    },
+    "rules": {
+      "nb": [
+        "latin-verbs"
+      ]
+    }
+  },
+  {
+    "id": "to-remind",
+    "tier": "core",
+    "gloss": "to remind",
+    "forms": {
+      "en": "to remind",
+      "sv": "påminna",
+      "da": "minde om",
+      "nl": "herinneren",
+      "de": "erinnern",
+      "af": "herinner",
+      "nb": "minne",
+      "is": "minna"
+    }
+  },
+  {
+    "id": "to-turn-over",
+    "tier": "core",
+    "gloss": "to turn over",
+    "forms": {
+      "en": "to turn over",
+      "sv": "vända",
+      "da": "vende",
+      "nl": "wenden",
+      "de": "wenden",
+      "af": "omdraai",
+      "nb": "vende",
+      "is": "snúa"
+    }
+  },
+  {
+    "id": "to-catch",
+    "tier": "core",
+    "gloss": "to catch",
+    "forms": {
+      "en": "to catch",
+      "sv": "fånga",
+      "da": "fange",
+      "nl": "vangen",
+      "de": "fangen",
+      "af": "vang",
+      "nb": "fange",
+      "is": "fanga"
+    }
+  },
+  {
+    "id": "to-cut",
+    "tier": "core",
+    "gloss": "to cut",
+    "forms": {
+      "en": "to cut",
+      "sv": "skära",
+      "da": "skære",
+      "nl": "snijden",
+      "de": "schneiden",
+      "af": "sny",
+      "nb": "skjære",
+      "is": "skera"
+    }
+  },
+  {
+    "id": "to-practice",
+    "tier": "core",
+    "gloss": "to practice",
+    "forms": {
+      "en": "to practice",
+      "sv": "öva",
+      "da": "øve",
+      "nl": "oefenen",
+      "de": "üben",
+      "af": "oefen",
+      "nb": "øve",
+      "is": "æfa"
     }
   }
 ]

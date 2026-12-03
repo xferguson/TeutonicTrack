@@ -1,5 +1,59 @@
 [
   {
+    "id": "copy-of-book-etc",
+    "tier": "core",
+    "gloss": "copy (of book, etc.)",
+    "forms": {
+      "en": "copy (of book, etc.)",
+      "sv": "exemplar",
+      "da": "Eksemplar",
+      "nl": "exemplaar",
+      "de": "Exemplar",
+      "af": "eksemplaar",
+      "nb": "eksemplar",
+      "is": "eintak"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "pen",
+    "tier": "core",
+    "gloss": "pen",
+    "forms": {
+      "en": "pen",
+      "sv": "penna",
+      "da": "Pen",
+      "nl": "pen",
+      "de": "Stift",
+      "af": "pen",
+      "nb": "penn",
+      "is": "penni"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "parcel",
     "tier": "core",
     "gloss": "parcel",
@@ -46,77 +100,6 @@
     }
   },
   {
-    "id": "pen",
-    "tier": "core",
-    "gloss": "pen",
-    "forms": {
-      "en": "pen",
-      "sv": "penna",
-      "da": "Pen",
-      "nl": "pen",
-      "de": "Feder",
-      "af": "pen",
-      "nb": "penn",
-      "is": "penni"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "copy-of-letter-etc",
-    "tier": "core",
-    "gloss": "copy (of letter, etc.)",
-    "forms": {
-      "en": "copy (of letter, etc.)",
-      "sv": "kopia",
-      "da": "Kopi",
-      "nl": "copie",
-      "de": "Kopie",
-      "af": "kopie",
-      "nb": "kopi",
-      "is": "afrit"
-    },
-    "rules": {
-      "sv": [
-        "c-k"
-      ],
-      "da": [
-        "c-k"
-      ],
-      "de": [
-        "c-k"
-      ],
-      "af": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
     "id": "signature",
     "tier": "core",
     "gloss": "signature",
@@ -124,7 +107,7 @@
       "en": "signature",
       "sv": "underskrift",
       "da": "Underskrift",
-      "nl": "handteekening",
+      "nl": "handtekening",
       "de": "Unterschrift",
       "af": "handtekening",
       "nb": "underskrift",

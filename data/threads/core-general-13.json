@@ -1,151 +1,24 @@
 [
   {
-    "id": "risk",
+    "id": "color",
     "tier": "core",
-    "gloss": "risk",
+    "gloss": "color",
     "forms": {
-      "en": "risk",
-      "sv": "risk",
-      "da": "Risiko",
-      "nl": "risico",
-      "de": "Risiko",
-      "af": "risiko",
-      "nb": "risiko",
-      "is": "áhætta"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "n",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "connection-2",
-    "tier": "core",
-    "gloss": "connection (2)",
-    "forms": {
-      "en": "connection (2)",
-      "sv": "förbindelse",
-      "da": "Forbindelse",
-      "nl": "verbinding",
-      "de": "Verbindung",
-      "af": "verbinding",
-      "nb": "forbindelse",
-      "is": "samband"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "purchase",
-    "tier": "core",
-    "gloss": "purchase",
-    "forms": {
-      "en": "purchase",
-      "sv": "köp",
-      "da": "Køb",
-      "nl": "koop",
-      "de": "Kauf",
-      "af": "koop",
-      "nb": "kjøp",
-      "is": "kaup"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
-    "id": "consequence",
-    "tier": "core",
-    "gloss": "consequence",
-    "forms": {
-      "en": "consequence",
-      "sv": "följd",
-      "da": "Følge",
-      "nl": "gevolg",
-      "de": "Folge",
-      "af": "gevolg",
-      "nb": "følge",
-      "is": "afleiðing"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "movement",
-    "tier": "core",
-    "gloss": "movement",
-    "forms": {
-      "en": "movement",
-      "sv": "rörelse",
-      "da": "Bevægelse",
-      "nl": "beweging",
-      "de": "Bewegung",
-      "af": "beweging",
-      "nb": "bevegelse",
-      "is": "hreyfing"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "mass",
-    "tier": "core",
-    "gloss": "mass",
-    "forms": {
-      "en": "mass",
-      "sv": "massa",
-      "da": "Masse",
-      "nl": "massa",
-      "de": "Masse",
-      "af": "massa",
-      "nb": "masse",
-      "is": "massi"
+      "en": "color",
+      "sv": "färg",
+      "da": "Farve",
+      "nl": "kleur",
+      "de": "Farbe",
+      "af": "kleur",
+      "nb": "farge",
+      "is": "litur"
     },
     "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
       "nl": [
-        "lost-endings"
+        "c-k"
       ],
-      "de": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
+      "af": [
+        "c-k"
       ]
     },
     "gender": {
@@ -158,46 +31,204 @@
     }
   },
   {
-    "id": "loss",
+    "id": "treatment",
     "tier": "core",
-    "gloss": "loss",
+    "gloss": "treatment",
     "forms": {
-      "en": "loss",
-      "sv": "förlust",
-      "da": "Tab",
-      "nl": "verlies",
-      "de": "Verlust",
-      "af": "verlies",
-      "nb": "tap",
-      "is": "tap"
+      "en": "treatment",
+      "sv": "behandling",
+      "da": "Behandling",
+      "nl": "behandeling",
+      "de": "Behandlung",
+      "af": "behandeling",
+      "nb": "behandling",
+      "is": "meðferð"
     },
     "gender": {
       "sv": "c",
-      "da": "n",
-      "nl": "n",
-      "de": "m",
-      "nb": "n",
-      "is": "n"
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
-    "id": "past-noun",
+    "id": "center",
     "tier": "core",
-    "gloss": "past (noun)",
+    "gloss": "center",
     "forms": {
-      "en": "past (noun)",
-      "sv": "det förflutna",
-      "da": "Fortid",
-      "nl": "verleden",
-      "de": "Vergangenheit",
-      "af": "verlede",
-      "nb": "fortid",
-      "is": "fortíð"
+      "en": "center",
+      "sv": "mitt",
+      "da": "Midte",
+      "nl": "midden",
+      "de": "Mitte",
+      "af": "middelpunt",
+      "nb": "midte",
+      "is": "miðja"
     },
     "gender": {
       "sv": "c",
       "da": "c",
       "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "height",
+    "tier": "core",
+    "gloss": "height",
+    "forms": {
+      "en": "height",
+      "sv": "höjd",
+      "da": "Højde",
+      "nl": "hoogte",
+      "de": "Höhe",
+      "af": "hoogte",
+      "nb": "høyde",
+      "is": "hæð"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "gh-ch",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "gh-ch"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "respect",
+    "tier": "core",
+    "gloss": "respect",
+    "forms": {
+      "en": "respect",
+      "sv": "respekt",
+      "da": "Respekt",
+      "nl": "respect",
+      "de": "Respekt",
+      "af": "respek",
+      "nb": "respekt",
+      "is": "virðing"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "speech",
+    "tier": "core",
+    "gloss": "speech",
+    "forms": {
+      "en": "speech",
+      "sv": "tal",
+      "da": "Tale",
+      "nl": "toespraak",
+      "de": "Rede",
+      "af": "toespraak",
+      "nb": "tale",
+      "is": "ræða"
+    },
+    "rules": {
+      "nl": [
+        "ee-umlaut"
+      ],
+      "af": [
+        "ee-umlaut"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "investigation",
+    "tier": "core",
+    "gloss": "investigation",
+    "forms": {
+      "en": "investigation",
+      "sv": "undersökning",
+      "da": "Undersøgelse",
+      "nl": "onderzoek",
+      "de": "Untersuchung",
+      "af": "ondersoek",
+      "nb": "undersøkelse",
+      "is": "rannsókn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "change-alteration",
+    "tier": "core",
+    "gloss": "change (alteration)",
+    "forms": {
+      "en": "change (alteration)",
+      "sv": "förändring",
+      "da": "Forandring",
+      "nl": "verandering",
+      "de": "Veränderung",
+      "af": "verandering",
+      "nb": "endring",
+      "is": "breyting"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
       "de": "f",
       "nb": "c",
       "is": "f"

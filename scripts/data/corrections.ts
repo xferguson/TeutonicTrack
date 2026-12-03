@@ -1,5 +1,5 @@
 import { ADDED_LANGUAGES, LANGUAGE_CODES, SHEET_LANGUAGES, type LanguageCode } from './languages.ts';
-import { parseCsv } from './wordlist.ts';
+import { parseCsv, parseEnglish } from './wordlist.ts';
 
 /** Sheet names as used in `data/source/corrections.csv` (the file stem without `loom-`). */
 export const SHEET_NAMES = ['nouns', 'adverbs', 'adjectives', 'verbs'] as const;
@@ -16,17 +16,20 @@ export interface Correction {
 
 const HEADER = ['sheet', 'row', 'lang', 'value', 'note'];
 
-/** Read and validate `corrections.csv`. Errors name the offending correction (1-based, after the header). */
-export function parseCorrections(text: string): Correction[] {
+/**
+ * Read and validate an overlay file (`corrections.csv` or `alignment.csv`).
+ * Errors name the file and the offending correction (1-based, after the header).
+ */
+export function parseCorrections(text: string, file = 'corrections.csv'): Correction[] {
   const [header, ...rows] = parseCsv(text);
   if (!header || HEADER.some((h, i) => header[i]?.trim() !== h)) {
-    throw new Error(`corrections.csv: header must be "${HEADER.join(',')}"`);
+    throw new Error(`${file}: header must be "${HEADER.join(',')}"`);
   }
   return rows
     .filter((r) => r.some((c) => c.trim() !== ''))
     .map((r, i) => {
       const fail = (msg: string): never => {
-        throw new Error(`corrections.csv, correction ${i + 1}: ${msg}`);
+        throw new Error(`${file}, correction ${i + 1}: ${msg}`);
       };
       const [sheet = '', rowText = '', lang = '', value = '', note = ''] = r.map((c) => c.trim());
       if (!(SHEET_NAMES as readonly string[]).includes(sheet)) fail(`unknown sheet "${sheet}" (expected ${SHEET_NAMES.join(', ')})`);
@@ -71,7 +74,7 @@ export function applyCorrections(
     target[col] = c.value;
     if (c.lang === 'en') {
       const echo = addedByRow.get(c.row);
-      if (echo) echo[1] = c.value;
+      if (echo) echo[1] = parseEnglish(c.value).text;
     }
   }
   return tables;

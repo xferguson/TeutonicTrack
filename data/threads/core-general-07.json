@@ -1,5 +1,117 @@
 [
   {
+    "id": "level",
+    "tier": "core",
+    "gloss": "level",
+    "forms": {
+      "en": "level",
+      "sv": "nivå",
+      "da": "Niveau",
+      "nl": "niveau",
+      "de": "Niveau",
+      "af": "vlak",
+      "nb": "nivå",
+      "is": "stig"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "future-noun",
+    "tier": "core",
+    "gloss": "future (noun)",
+    "forms": {
+      "en": "future (noun)",
+      "sv": "framtid",
+      "da": "Fremtid",
+      "nl": "toekomst",
+      "de": "Zukunft",
+      "af": "toekoms",
+      "nb": "framtid",
+      "is": "framtíð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "list",
+    "tier": "core",
+    "gloss": "list",
+    "forms": {
+      "en": "list",
+      "sv": "lista",
+      "da": "Liste",
+      "nl": "lijst",
+      "de": "Liste",
+      "af": "lys",
+      "nb": "liste",
+      "is": "listi"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "st-s"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "language",
+    "tier": "core",
+    "gloss": "language",
+    "forms": {
+      "en": "language",
+      "sv": "språk",
+      "da": "Sprog",
+      "nl": "taal",
+      "de": "Sprache",
+      "af": "taal",
+      "nb": "språk",
+      "is": "tungumál"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
     "id": "choice",
     "tier": "core",
     "gloss": "choice",
@@ -30,6 +142,58 @@
       "de": "f",
       "nb": "n",
       "is": "n"
+    }
+  },
+  {
+    "id": "voice",
+    "tier": "core",
+    "gloss": "voice",
+    "forms": {
+      "en": "voice",
+      "sv": "röst",
+      "da": "Stemme",
+      "nl": "stem",
+      "de": "Stimme",
+      "af": "stem",
+      "nb": "stemme",
+      "is": "rödd"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "food",
+    "tier": "core",
+    "gloss": "food",
+    "forms": {
+      "en": "food",
+      "sv": "mat",
+      "da": "Mad",
+      "nl": "voedsel",
+      "de": "Nahrung",
+      "af": "kos",
+      "nb": "mat",
+      "is": "matur"
+    },
+    "rules": {
+      "nl": [
+        "f-v",
+        "oo-oe"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -81,162 +245,6 @@
       "de": "f",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "visit",
-    "tier": "core",
-    "gloss": "visit",
-    "forms": {
-      "en": "visit",
-      "sv": "besök",
-      "da": "Besøg",
-      "nl": "bezoek",
-      "de": "Besuch",
-      "af": "besoek",
-      "nb": "besøk",
-      "is": "heimsókn"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "n",
-      "de": "m",
-      "nb": "n",
-      "is": "f"
-    }
-  },
-  {
-    "id": "value",
-    "tier": "core",
-    "gloss": "value",
-    "forms": {
-      "en": "value",
-      "sv": "värde",
-      "da": "Værd",
-      "nl": "waarde",
-      "de": "Wert",
-      "af": "waarde",
-      "nb": "verdi",
-      "is": "verðmæti"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "success",
-    "tier": "core",
-    "gloss": "success",
-    "forms": {
-      "en": "success",
-      "sv": "framgång",
-      "da": "Succes",
-      "nl": "succes",
-      "de": "Erfolg",
-      "af": "sukses",
-      "nb": "suksess",
-      "is": "árangur"
-    },
-    "rules": {
-      "af": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "feeling",
-    "tier": "core",
-    "gloss": "feeling",
-    "forms": {
-      "en": "feeling",
-      "sv": "känsla",
-      "da": "Følelse",
-      "nl": "gevoel",
-      "de": "Gefühl",
-      "af": "gevoel",
-      "nb": "følelse",
-      "is": "tilfinning"
-    },
-    "rules": {
-      "da": [
-        "ee-umlaut",
-        "lost-endings"
-      ],
-      "nb": [
-        "ee-umlaut",
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "n",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "society",
-    "tier": "core",
-    "gloss": "society",
-    "forms": {
-      "en": "society",
-      "sv": "sällskap",
-      "da": "Selskab",
-      "nl": "maatschappij",
-      "de": "Gesellschaft",
-      "af": "samelewing",
-      "nb": "samfunn",
-      "is": "samfélag"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "f",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
-    "id": "mistake",
-    "tier": "core",
-    "gloss": "mistake",
-    "forms": {
-      "en": "mistake",
-      "sv": "misstag",
-      "da": "Fejl",
-      "nl": "fout",
-      "de": "Fehler",
-      "af": "fout",
-      "nb": "feil",
-      "is": "mistök"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "pl"
     }
   }
 ]

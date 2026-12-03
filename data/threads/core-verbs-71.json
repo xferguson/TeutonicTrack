@@ -1,20 +1,5 @@
 [
   {
-    "id": "to-dress-oneself",
-    "tier": "core",
-    "gloss": "to dress oneself",
-    "forms": {
-      "en": "to dress oneself",
-      "sv": "kläda sig",
-      "da": "klæde sig",
-      "nl": "zich aankleeden",
-      "de": "sich ankleiden",
-      "af": "aantrek",
-      "nb": "kle på seg",
-      "is": "klæða sig"
-    }
-  },
-  {
     "id": "to-scrape",
     "tier": "core",
     "gloss": "to scrape",
@@ -78,11 +63,11 @@
     }
   },
   {
-    "id": "to-deceive-trans",
+    "id": "to-deceive",
     "tier": "core",
-    "gloss": "to deceive (trans.)",
+    "gloss": "to deceive",
     "forms": {
-      "en": "to deceive (trans.)",
+      "en": "to deceive",
       "sv": "bedraga",
       "da": "bedrage",
       "nl": "bedriegen",
@@ -90,6 +75,34 @@
       "af": "bedrieg",
       "nb": "bedra",
       "is": "blekkja"
+    }
+  },
+  {
+    "id": "to-urinate",
+    "tier": "core",
+    "gloss": "to urinate",
+    "forms": {
+      "en": "to urinate",
+      "sv": "kissa",
+      "da": "tisse",
+      "nl": "urineren",
+      "de": "urinieren",
+      "af": "urineer",
+      "nb": "late vann",
+      "is": "pissa"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings",
+        "latin-verbs"
+      ],
+      "de": [
+        "lost-endings",
+        "latin-verbs"
+      ],
+      "af": [
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -190,18 +203,43 @@
     }
   },
   {
-    "id": "to-multiply",
+    "id": "to-advertise",
     "tier": "core",
-    "gloss": "to multiply",
+    "gloss": "to advertise",
     "forms": {
-      "en": "to multiply",
-      "sv": "multiplicera",
-      "da": "multiplicere",
-      "nl": "vermenigvuldigen",
-      "de": "multiplizieren",
-      "af": "vermenigvuldig",
-      "nb": "multiplisere",
-      "is": "margfalda"
+      "en": "to advertise",
+      "sv": "annonsera",
+      "da": "annoncere",
+      "nl": "adverteren",
+      "de": "annoncieren",
+      "af": "adverteer",
+      "nb": "annonsere",
+      "is": "auglýsa"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings",
+        "latin-verbs"
+      ],
+      "da": [
+        "lost-endings",
+        "latin-verbs"
+      ],
+      "nl": [
+        "lost-endings",
+        "latin-verbs"
+      ],
+      "de": [
+        "lost-endings",
+        "latin-verbs"
+      ],
+      "af": [
+        "latin-verbs"
+      ],
+      "nb": [
+        "lost-endings",
+        "latin-verbs"
+      ]
     }
   }
 ]

@@ -1,196 +1,86 @@
 [
   {
-    "id": "share",
+    "id": "past-noun",
     "tier": "core",
-    "gloss": "share",
+    "gloss": "past (noun)",
     "forms": {
-      "en": "share",
-      "sv": "andel",
-      "da": "Andel",
-      "nl": "aandeel",
-      "de": "Anteil",
-      "af": "aandeel",
-      "nb": "andel",
-      "is": "hlutur"
-    },
-    "rules": {
-      "is": [
-        "is-ur"
-      ]
+      "en": "past (noun)",
+      "sv": "det förflutna",
+      "da": "Fortid",
+      "nl": "verleden",
+      "de": "Vergangenheit",
+      "af": "verlede",
+      "nb": "fortid",
+      "is": "fortíð"
     },
     "gender": {
       "sv": "c",
       "da": "c",
       "nl": "n",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "trouble",
-    "tier": "core",
-    "gloss": "trouble",
-    "forms": {
-      "en": "trouble",
-      "sv": "sorg",
-      "da": "Sorg",
-      "nl": "zorg",
-      "de": "Sorge",
-      "af": "sorg",
-      "nb": "bekymring",
-      "is": "áhyggja"
-    },
-    "rules": {
-      "de": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
       "de": "f",
       "nb": "c",
       "is": "f"
     }
   },
   {
-    "id": "health",
+    "id": "decision",
     "tier": "core",
-    "gloss": "health",
+    "gloss": "decision",
     "forms": {
-      "en": "health",
-      "sv": "sundhet",
-      "da": "Sundhed",
-      "nl": "gezondheid",
-      "de": "Gesundheit",
-      "af": "gesondheid",
-      "nb": "helse",
-      "is": "heilsa"
-    },
-    "rules": {
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "sleep",
-    "tier": "core",
-    "gloss": "sleep",
-    "forms": {
-      "en": "sleep",
-      "sv": "sömn",
-      "da": "Søvn",
-      "nl": "slaap",
-      "de": "Schlaf",
-      "af": "slaap",
-      "nb": "søvn",
-      "is": "svefn"
-    },
-    "rules": {
-      "da": [
-        "ee-umlaut"
-      ],
-      "nl": [
-        "ee-aa"
-      ],
-      "de": [
-        "p-f",
-        "s-sch"
-      ],
-      "af": [
-        "ee-aa"
-      ],
-      "nb": [
-        "ee-umlaut"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "rule",
-    "tier": "core",
-    "gloss": "rule",
-    "forms": {
-      "en": "rule",
-      "sv": "regel",
-      "da": "Regel",
-      "nl": "regeling",
-      "de": "Regel",
-      "af": "reël",
-      "nb": "regel",
-      "is": "regla"
-    },
-    "rules": {
-      "is": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "tie-bond",
-    "tier": "core",
-    "gloss": "tie (bond)",
-    "forms": {
-      "en": "tie (bond)",
-      "sv": "band",
-      "da": "Bånd",
-      "nl": "band",
-      "de": "Band",
-      "af": "band",
-      "nb": "bånd",
-      "is": "band"
+      "en": "decision",
+      "sv": "beslut",
+      "da": "Beslutning",
+      "nl": "besluit",
+      "de": "Beschluss",
+      "af": "besluit",
+      "nb": "beslutning",
+      "is": "ákvörðun"
     },
     "gender": {
       "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "n",
-      "nb": "n",
-      "is": "n"
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
-    "id": "beginning",
+    "id": "danger",
     "tier": "core",
-    "gloss": "beginning",
+    "gloss": "danger",
     "forms": {
-      "en": "beginning",
-      "sv": "begynnelse",
-      "da": "Begyndelse",
-      "nl": "begin",
-      "de": "Beginn",
-      "af": "begin",
-      "nb": "begynnelse",
-      "is": "upphaf"
+      "en": "danger",
+      "sv": "fara",
+      "da": "Fare",
+      "nl": "gevaar",
+      "de": "Gefahr",
+      "af": "gevaar",
+      "nb": "fare",
+      "is": "hætta"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "account",
+    "tier": "core",
+    "gloss": "account",
+    "forms": {
+      "en": "account",
+      "sv": "berättelse",
+      "da": "Beretning",
+      "nl": "bericht",
+      "de": "Bericht",
+      "af": "verslag",
+      "nb": "beretning",
+      "is": "frásögn"
     },
     "gender": {
       "sv": "c",
@@ -198,30 +88,22 @@
       "nl": "n",
       "de": "m",
       "nb": "c",
-      "is": "n"
+      "is": "f"
     }
   },
   {
-    "id": "owner",
+    "id": "trade",
     "tier": "core",
-    "gloss": "owner",
+    "gloss": "trade",
     "forms": {
-      "en": "owner",
-      "sv": "egare",
-      "da": "Ejer",
-      "nl": "eigenaar",
-      "de": "Eigentümer",
-      "af": "eienaar",
-      "nb": "eier",
-      "is": "eigandi"
-    },
-    "rules": {
-      "nl": [
-        "aw-g"
-      ],
-      "de": [
-        "aw-g"
-      ]
+      "en": "trade",
+      "sv": "handel",
+      "da": "Handel",
+      "nl": "handel",
+      "de": "Handel",
+      "af": "handel",
+      "nb": "handel",
+      "is": "verslun"
     },
     "gender": {
       "sv": "c",
@@ -229,7 +111,81 @@
       "nl": "c",
       "de": "m",
       "nb": "c",
-      "is": "m"
+      "is": "f"
+    }
+  },
+  {
+    "id": "cause",
+    "tier": "core",
+    "gloss": "cause",
+    "forms": {
+      "en": "cause",
+      "sv": "orsak",
+      "da": "Årsag",
+      "nl": "oorzaak",
+      "de": "Ursache",
+      "af": "oorsaak",
+      "nb": "årsak",
+      "is": "orsök"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "sale",
+    "tier": "core",
+    "gloss": "sale",
+    "forms": {
+      "en": "sale",
+      "sv": "försäljning",
+      "da": "Salg",
+      "nl": "verkoop",
+      "de": "Verkauf",
+      "af": "verkoop",
+      "nb": "salg",
+      "is": "sala"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "task",
+    "tier": "core",
+    "gloss": "task",
+    "forms": {
+      "en": "task",
+      "sv": "uppgift",
+      "da": "Opgave",
+      "nl": "taak",
+      "de": "Aufgabe",
+      "af": "taak",
+      "nb": "oppgave",
+      "is": "verkefni"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   }
 ]

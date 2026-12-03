@@ -1,5 +1,79 @@
 [
   {
+    "id": "space",
+    "tier": "core",
+    "gloss": "space",
+    "forms": {
+      "en": "space",
+      "sv": "rum",
+      "da": "Rum",
+      "nl": "ruimte",
+      "de": "Raum",
+      "af": "ruimte",
+      "nb": "rom",
+      "is": "rými"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "belief",
+    "tier": "core",
+    "gloss": "belief",
+    "forms": {
+      "en": "belief",
+      "sv": "tro",
+      "da": "Tro",
+      "nl": "geloof",
+      "de": "Glaube",
+      "af": "geloof",
+      "nb": "tro",
+      "is": "trú"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "point-in-space-or-time",
+    "tier": "core",
+    "gloss": "point (in space or time)",
+    "forms": {
+      "en": "point (in space or time)",
+      "sv": "punkt",
+      "da": "Punkt",
+      "nl": "punt",
+      "de": "Punkt",
+      "af": "punt",
+      "nb": "punkt",
+      "is": "punktur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
     "id": "shape",
     "tier": "core",
     "gloss": "shape",
@@ -89,6 +163,29 @@
     }
   },
   {
+    "id": "society",
+    "tier": "core",
+    "gloss": "society",
+    "forms": {
+      "en": "society",
+      "sv": "samhälle",
+      "da": "Samfund",
+      "nl": "maatschappij",
+      "de": "Gesellschaft",
+      "af": "samelewing",
+      "nb": "samfunn",
+      "is": "samfélag"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
     "id": "top",
     "tier": "core",
     "gloss": "top",
@@ -140,98 +237,6 @@
       "de": "f",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "place",
-    "tier": "core",
-    "gloss": "place",
-    "forms": {
-      "en": "place",
-      "sv": "ställe",
-      "da": "Sted",
-      "nl": "oord",
-      "de": "Ort",
-      "af": "plek",
-      "nb": "sted",
-      "is": "staður"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "n",
-      "de": "m",
-      "nb": "n",
-      "is": "m"
-    }
-  },
-  {
-    "id": "level",
-    "tier": "core",
-    "gloss": "level",
-    "forms": {
-      "en": "level",
-      "sv": "nivå",
-      "da": "Niveau",
-      "nl": "niveau",
-      "de": "Niveau",
-      "af": "vlak",
-      "nb": "nivå",
-      "is": "stig"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "n",
-      "de": "n",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
-    "id": "future-noun",
-    "tier": "core",
-    "gloss": "future (noun)",
-    "forms": {
-      "en": "future (noun)",
-      "sv": "framtid",
-      "da": "Fremtid",
-      "nl": "toekomst",
-      "de": "Zukunft",
-      "af": "toekoms",
-      "nb": "framtid",
-      "is": "framtíð"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "language",
-    "tier": "core",
-    "gloss": "language",
-    "forms": {
-      "en": "language",
-      "sv": "språk",
-      "da": "Sprog",
-      "nl": "taal",
-      "de": "Sprache",
-      "af": "taal",
-      "nb": "språk",
-      "is": "tungumál"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "f",
-      "nb": "n",
-      "is": "n"
     }
   }
 ]

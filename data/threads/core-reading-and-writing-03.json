@@ -77,7 +77,7 @@
       "sv": "kuvert",
       "da": "Konvolut",
       "nl": "enveloppe",
-      "de": "Kuvert",
+      "de": "Briefumschlag",
       "af": "koevert",
       "nb": "konvolutt",
       "is": "umslag"
@@ -91,7 +91,7 @@
       "sv": "n",
       "da": "c",
       "nl": "c",
-      "de": "n",
+      "de": "m",
       "nb": "c",
       "is": "n"
     }
@@ -145,6 +145,37 @@
     }
   },
   {
+    "id": "fountain-pen",
+    "tier": "core",
+    "gloss": "fountain pen",
+    "forms": {
+      "en": "fountain pen",
+      "sv": "reservoarpenna",
+      "da": "Fyldepen",
+      "nl": "vulpen",
+      "de": "Füller",
+      "af": "vulpen",
+      "nb": "fyllepenn",
+      "is": "sjálfblekungur"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "typewriter",
     "tier": "core",
     "gloss": "typewriter",
@@ -173,9 +204,9 @@
     "gloss": "eraser",
     "forms": {
       "en": "eraser",
-      "sv": "gummi",
+      "sv": "suddgummi",
       "da": "Viskelæder",
-      "nl": "gummi",
+      "nl": "gum",
       "de": "Radiergummi",
       "af": "uitveër",
       "nb": "viskelær",
@@ -196,34 +227,6 @@
     }
   },
   {
-    "id": "fountain-pen",
-    "tier": "core",
-    "gloss": "fountain pen",
-    "forms": {
-      "en": "fountain pen",
-      "sv": "reservoirpenna",
-      "da": "Fyldepen",
-      "nl": "vulpenhouder",
-      "de": "Füllfeder",
-      "af": "vulpen",
-      "nb": "fyllepenn",
-      "is": "sjálfblekungur"
-    },
-    "rules": {
-      "af": [
-        "f-v"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
     "id": "shorthand",
     "tier": "core",
     "gloss": "shorthand",
@@ -231,7 +234,7 @@
       "en": "shorthand",
       "sv": "stenografi",
       "da": "Stenografi",
-      "nl": "snelscrift",
+      "nl": "snelschrift",
       "de": "Kurzschrift",
       "af": "snelskrif",
       "nb": "stenografi",

@@ -106,26 +106,26 @@
     }
   },
   {
-    "id": "pin",
+    "id": "knickers",
     "tier": "core",
-    "gloss": "pin",
+    "gloss": "knickers",
     "forms": {
-      "en": "pin",
-      "sv": "knappnål",
-      "da": "Knappenål",
-      "nl": "speld",
-      "de": "Stechnadel",
-      "af": "speld",
-      "nb": "knappenål",
-      "is": "títuprjónn"
+      "en": "knickers",
+      "sv": "trosor",
+      "da": "Trusser",
+      "nl": "slipje",
+      "de": "Schlüpfer",
+      "af": "broekie",
+      "nb": "truse",
+      "is": "brækur"
     },
     "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
+      "sv": "pl",
+      "da": "pl",
+      "nl": "n",
+      "de": "m",
       "nb": "c",
-      "is": "m"
+      "is": "pl"
     }
   },
   {
@@ -204,6 +204,29 @@
     }
   },
   {
+    "id": "pin",
+    "tier": "core",
+    "gloss": "pin",
+    "forms": {
+      "en": "pin",
+      "sv": "knappnål",
+      "da": "Knappenål",
+      "nl": "speld",
+      "de": "Stecknadel",
+      "af": "speld",
+      "nb": "knappenål",
+      "is": "títuprjónn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "stocking",
     "tier": "core",
     "gloss": "stocking",
@@ -227,29 +250,6 @@
       "da": "c",
       "nl": "c",
       "de": "m",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "vest",
-    "tier": "core",
-    "gloss": "vest",
-    "forms": {
-      "en": "vest",
-      "sv": "undertröja",
-      "da": "Undertrøje",
-      "nl": "hemd",
-      "de": "Unterhemd",
-      "af": "onderhemp",
-      "nb": "undertrøye",
-      "is": "nærskyrta"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "n",
       "nb": "c",
       "is": "f"
     }

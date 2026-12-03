@@ -1,23 +1,22 @@
 [
   {
-    "id": "customs",
+    "id": "ticket-return",
     "tier": "core",
-    "gloss": "customs",
+    "gloss": "ticket (return)",
     "forms": {
-      "en": "customs",
-      "sv": "tull",
-      "da": "Told",
-      "nl": "douane",
-      "de": "Zollamt",
-      "af": "doeane",
-      "nb": "toll",
-      "is": "tollur"
+      "en": "ticket (return)",
+      "sv": "retur",
+      "da": "retur",
+      "nl": "retour",
+      "de": "retour",
+      "af": "retoerkaartjie",
+      "nb": "returbillett",
+      "is": "farmiði fram og til baka"
     },
     "gender": {
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "m",
       "nb": "c",
       "is": "m"
     }
@@ -118,7 +117,7 @@
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "n",
+      "de": "m",
       "nb": "n",
       "is": "f"
     }
@@ -161,7 +160,7 @@
       "sv": "kupé",
       "da": "Kupé",
       "nl": "coupé",
-      "de": "Kupé",
+      "de": "Abteil",
       "af": "kompartement",
       "nb": "kupé",
       "is": "lestarklefi"
@@ -178,29 +177,6 @@
       "de": "n",
       "nb": "c",
       "is": "m"
-    }
-  },
-  {
-    "id": "fast-train",
-    "tier": "core",
-    "gloss": "fast train",
-    "forms": {
-      "en": "fast train",
-      "sv": "snelltåg",
-      "da": "Iltog Eksprestog",
-      "nl": "sneltrein",
-      "de": "Eilzug",
-      "af": "sneltrein",
-      "nb": "ekspresstog",
-      "is": "hraðlest"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "f"
     }
   },
   {
@@ -224,6 +200,29 @@
       "de": "m",
       "nb": "c",
       "is": "m"
+    }
+  },
+  {
+    "id": "cloakroom-2",
+    "tier": "core",
+    "gloss": "cloakroom (2)",
+    "forms": {
+      "en": "cloakroom (2)",
+      "sv": "garderob",
+      "da": "Garderobe",
+      "nl": "bagage-depot",
+      "de": "Gepäckabgabe",
+      "af": "bagasiebewaarplek",
+      "nb": "oppbevaring",
+      "is": "farangursgeymsla"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   }
 ]

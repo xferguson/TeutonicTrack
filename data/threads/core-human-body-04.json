@@ -1,5 +1,28 @@
 [
   {
+    "id": "breath",
+    "tier": "core",
+    "gloss": "breath",
+    "forms": {
+      "en": "breath",
+      "sv": "andning",
+      "da": "Ånde",
+      "nl": "adem",
+      "de": "Atem",
+      "af": "asem",
+      "nb": "pust",
+      "is": "andardráttur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "fever",
     "tier": "core",
     "gloss": "fever",
@@ -212,35 +235,6 @@
       "de": "f",
       "nb": "c",
       "is": "n"
-    }
-  },
-  {
-    "id": "calf",
-    "tier": "core",
-    "gloss": "calf",
-    "forms": {
-      "en": "calf",
-      "sv": "vad",
-      "da": "Læg",
-      "nl": "kuit",
-      "de": "Wade",
-      "af": "kuit",
-      "nb": "legg",
-      "is": "kálfi"
-    },
-    "rules": {
-      "is": [
-        "c-k",
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "m"
     }
   }
 ]

@@ -9,7 +9,7 @@
       "da": "Bil",
       "nl": "auto",
       "de": "Auto",
-      "af": "motorkar",
+      "af": "motor",
       "nb": "bil",
       "is": "bíll"
     },
@@ -74,6 +74,29 @@
     }
   },
   {
+    "id": "bearing",
+    "tier": "core",
+    "gloss": "bearing",
+    "forms": {
+      "en": "bearing",
+      "sv": "lager",
+      "da": "Leje",
+      "nl": "lager",
+      "de": "Lager",
+      "af": "laer",
+      "nb": "lager",
+      "is": "legur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
     "id": "fine",
     "tier": "core",
     "gloss": "fine",
@@ -82,7 +105,7 @@
       "sv": "böter",
       "da": "Bøde",
       "nl": "boete",
-      "de": "Busse",
+      "de": "Bußgeld",
       "af": "boete",
       "nb": "bot",
       "is": "sekt"
@@ -93,41 +116,15 @@
       ],
       "nl": [
         "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
       ]
     },
     "gender": {
       "sv": "pl",
       "da": "c",
       "nl": "c",
-      "de": "f",
+      "de": "n",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "tire",
-    "tier": "core",
-    "gloss": "tire",
-    "forms": {
-      "en": "tire",
-      "sv": "ring",
-      "da": "Dæk",
-      "nl": "band",
-      "de": "Reifen",
-      "af": "band",
-      "nb": "dekk",
-      "is": "hjólbarði"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "m"
     }
   },
   {
@@ -185,31 +182,26 @@
     }
   },
   {
-    "id": "driving-license",
+    "id": "tire",
     "tier": "core",
-    "gloss": "driving license",
+    "gloss": "tire",
     "forms": {
-      "en": "driving license",
-      "sv": "körkort",
-      "da": "Koretilladelse",
-      "nl": "rijbewijs",
-      "de": "Führerschein",
-      "af": "bestuurslisensie",
-      "nb": "førerkort",
-      "is": "ökuskírteini"
-    },
-    "rules": {
-      "is": [
-        "lost-endings"
-      ]
+      "en": "tire",
+      "sv": "däck",
+      "da": "Dæk",
+      "nl": "band",
+      "de": "Reifen",
+      "af": "band",
+      "nb": "dekk",
+      "is": "hjólbarði"
     },
     "gender": {
       "sv": "n",
-      "da": "c",
-      "nl": "n",
+      "da": "n",
+      "nl": "c",
       "de": "m",
       "nb": "n",
-      "is": "n"
+      "is": "m"
     }
   }
 ]

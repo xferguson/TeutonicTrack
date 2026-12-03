@@ -1,71 +1,20 @@
 [
   {
-    "id": "study",
+    "id": "secret-noun",
     "tier": "core",
-    "gloss": "study",
+    "gloss": "secret (noun)",
     "forms": {
-      "en": "study",
-      "sv": "studium",
-      "da": "Studium",
-      "nl": "studie",
-      "de": "Studium",
-      "af": "studie",
-      "nb": "studium",
-      "is": "nám"
-    },
-    "rules": {
-      "de": [
-        "st-sht"
-      ]
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "n",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
-    "id": "center",
-    "tier": "core",
-    "gloss": "center",
-    "forms": {
-      "en": "center",
-      "sv": "midt",
-      "da": "Midte",
-      "nl": "midden",
-      "de": "Mitte",
-      "af": "middel",
-      "nb": "midte",
-      "is": "miðja"
+      "en": "secret (noun)",
+      "sv": "hemlighet",
+      "da": "Hemmelighed",
+      "nl": "geheim",
+      "de": "Geheimnis",
+      "af": "geheim",
+      "nb": "hemmelighet",
+      "is": "leyndarmál"
     },
     "gender": {
       "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "memory",
-    "tier": "core",
-    "gloss": "memory",
-    "forms": {
-      "en": "memory",
-      "sv": "minne",
-      "da": "Hukommelse",
-      "nl": "geheugen",
-      "de": "Gedächtnis",
-      "af": "geheue",
-      "nb": "hukommelse",
-      "is": "minni"
-    },
-    "gender": {
-      "sv": "n",
       "da": "c",
       "nl": "n",
       "de": "n",
@@ -74,116 +23,75 @@
     }
   },
   {
-    "id": "opening",
+    "id": "gift",
     "tier": "core",
-    "gloss": "opening",
+    "gloss": "gift",
     "forms": {
-      "en": "opening",
-      "sv": "öppning",
-      "da": "Åbning",
-      "nl": "opening",
-      "de": "Öffnung",
-      "af": "opening",
-      "nb": "åpning",
-      "is": "opnun"
-    },
-    "rules": {
-      "da": [
-        "p-b"
-      ],
-      "de": [
-        "p-f"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "duty",
-    "tier": "core",
-    "gloss": "duty",
-    "forms": {
-      "en": "duty",
-      "sv": "plikt",
-      "da": "Pligt",
-      "nl": "plicht",
-      "de": "Pflicht",
-      "af": "plig",
-      "nb": "plikt",
-      "is": "skylda"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "seat-2",
-    "tier": "core",
-    "gloss": "seat (2)",
-    "forms": {
-      "en": "seat (2)",
-      "sv": "säte",
-      "da": "Sæde",
-      "nl": "zitting",
-      "de": "Sitz",
-      "af": "sitplek",
-      "nb": "sete",
-      "is": "sæti"
+      "en": "gift",
+      "sv": "gåva",
+      "da": "Gave",
+      "nl": "geschenk",
+      "de": "Geschenk",
+      "af": "geskenk",
+      "nb": "gave",
+      "is": "gjöf"
     },
     "rules": {
       "sv": [
         "lost-endings"
       ],
       "da": [
-        "t-d",
         "lost-endings"
-      ],
-      "nl": [
-        "s-z"
-      ],
-      "de": [
-        "t-tz"
       ],
       "nb": [
-        "lost-endings"
-      ],
-      "is": [
         "lost-endings"
       ]
     },
     "gender": {
-      "sv": "n",
-      "da": "n",
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "permission",
+    "tier": "core",
+    "gloss": "permission",
+    "forms": {
+      "en": "permission",
+      "sv": "tillåtelse",
+      "da": "Tilladelse",
+      "nl": "toestemming",
+      "de": "Erlaubnis",
+      "af": "toestemming",
+      "nb": "tillatelse",
+      "is": "leyfi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
       "nl": "c",
-      "de": "m",
-      "nb": "n",
+      "de": "f",
+      "nb": "c",
       "is": "n"
     }
   },
   {
-    "id": "sense-meaning",
+    "id": "translation",
     "tier": "core",
-    "gloss": "sense (meaning)",
+    "gloss": "translation",
     "forms": {
-      "en": "sense (meaning)",
-      "sv": "betydelse",
-      "da": "Betydning",
-      "nl": "beteekenis",
-      "de": "Bedeutung",
-      "af": "betekenis",
-      "nb": "betydning",
-      "is": "merking"
+      "en": "translation",
+      "sv": "översättning",
+      "da": "Oversættelse",
+      "nl": "vertaling",
+      "de": "Übersetzung",
+      "af": "vertaling",
+      "nb": "oversettelse",
+      "is": "þýðing"
     },
     "gender": {
       "sv": "c",
@@ -195,18 +103,97 @@
     }
   },
   {
-    "id": "rent",
+    "id": "lie",
     "tier": "core",
-    "gloss": "rent",
+    "gloss": "lie",
     "forms": {
-      "en": "rent",
-      "sv": "hyra",
-      "da": "Leje",
-      "nl": "huur",
-      "de": "Miete",
-      "af": "huur",
-      "nb": "leie",
-      "is": "leiga"
+      "en": "lie",
+      "sv": "lögn",
+      "da": "Løgn",
+      "nl": "leugen",
+      "de": "Lüge",
+      "af": "leuen",
+      "nb": "løgn",
+      "is": "lygi"
+    },
+    "rules": {
+      "is": [
+        "ee-ju"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "crime",
+    "tier": "core",
+    "gloss": "crime",
+    "forms": {
+      "en": "crime",
+      "sv": "brott",
+      "da": "Forbrydelse",
+      "nl": "misdaad",
+      "de": "Verbrechen",
+      "af": "misdaad",
+      "nb": "forbrytelse",
+      "is": "glæpur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "pleasure",
+    "tier": "core",
+    "gloss": "pleasure",
+    "forms": {
+      "en": "pleasure",
+      "sv": "nöje",
+      "da": "Fornøjelse",
+      "nl": "plezier",
+      "de": "Vergnügen",
+      "af": "genot",
+      "nb": "fornøyelse",
+      "is": "ánægja"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "surprise",
+    "tier": "core",
+    "gloss": "surprise",
+    "forms": {
+      "en": "surprise",
+      "sv": "överraskning",
+      "da": "Overraskelse",
+      "nl": "verrassing",
+      "de": "Überraschung",
+      "af": "verrassing",
+      "nb": "overraskelse",
+      "is": "undrun"
     },
     "gender": {
       "sv": "c",

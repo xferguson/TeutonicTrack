@@ -150,7 +150,7 @@
       "sv": "gata",
       "da": "Gade",
       "nl": "straat",
-      "de": "Strasse",
+      "de": "Straße",
       "af": "straat",
       "nb": "gate",
       "is": "gata"
@@ -178,6 +178,37 @@
     }
   },
   {
+    "id": "market",
+    "tier": "core",
+    "gloss": "market",
+    "forms": {
+      "en": "market",
+      "sv": "marknad",
+      "da": "Marked",
+      "nl": "markt",
+      "de": "Markt",
+      "af": "mark",
+      "nb": "marked",
+      "is": "markaður"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "is": [
+        "is-ur"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
     "id": "building",
     "tier": "core",
     "gloss": "building",
@@ -201,31 +232,26 @@
     }
   },
   {
-    "id": "market",
+    "id": "hospital",
     "tier": "core",
-    "gloss": "market",
+    "gloss": "hospital",
     "forms": {
-      "en": "market",
-      "sv": "marknad",
-      "da": "Torv",
-      "nl": "markt",
-      "de": "Markt",
-      "af": "mark",
-      "nb": "marked",
-      "is": "markaður"
-    },
-    "rules": {
-      "is": [
-        "is-ur"
-      ]
+      "en": "hospital",
+      "sv": "sjukhus",
+      "da": "Hospital",
+      "nl": "ziekenhuis",
+      "de": "Krankenhaus",
+      "af": "hospitaal",
+      "nb": "sykehus",
+      "is": "sjúkrahús"
     },
     "gender": {
-      "sv": "c",
+      "sv": "n",
       "da": "n",
-      "nl": "c",
-      "de": "m",
+      "nl": "n",
+      "de": "n",
       "nb": "n",
-      "is": "m"
+      "is": "n"
     }
   },
   {
@@ -271,34 +297,6 @@
       "nl": "n",
       "de": "m",
       "nb": "n",
-      "is": "n"
-    }
-  },
-  {
-    "id": "village",
-    "tier": "core",
-    "gloss": "village",
-    "forms": {
-      "en": "village",
-      "sv": "by",
-      "da": "Landsby",
-      "nl": "dorp",
-      "de": "Dorf",
-      "af": "dorp",
-      "nb": "landsby",
-      "is": "þorp"
-    },
-    "rules": {
-      "sv": [
-        "short-i-y"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "n",
-      "nb": "c",
       "is": "n"
     }
   }

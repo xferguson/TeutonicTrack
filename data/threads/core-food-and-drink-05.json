@@ -1,11 +1,42 @@
 [
   {
+    "id": "mustard",
+    "tier": "core",
+    "gloss": "mustard",
+    "forms": {
+      "en": "mustard",
+      "sv": "senap",
+      "da": "Sennep",
+      "nl": "mosterd",
+      "de": "Senf",
+      "af": "mosterd",
+      "nb": "sennep",
+      "is": "sinnep"
+    },
+    "rules": {
+      "nl": [
+        "u-o"
+      ],
+      "af": [
+        "u-o"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
     "id": "fried-egg",
     "tier": "core",
     "gloss": "fried egg",
     "forms": {
       "en": "fried egg",
-      "sv": "stäkta ägg",
+      "sv": "stekt ägg",
       "da": "Spejlæg",
       "nl": "gebakken ei",
       "de": "Spiegelei",
@@ -19,9 +50,10 @@
       ]
     },
     "gender": {
-      "sv": "c",
+      "sv": "n",
       "da": "c",
       "nl": "c",
+      "de": "n",
       "nb": "n",
       "is": "n"
     }
@@ -32,7 +64,7 @@
     "gloss": "boiled egg",
     "forms": {
       "en": "boiled egg",
-      "sv": "koktaägg",
+      "sv": "kokt ägg",
       "da": "kogt Æg",
       "nl": "gekookt ei",
       "de": "gekochtes Ei",
@@ -41,8 +73,8 @@
       "is": "soðið egg"
     },
     "gender": {
-      "sv": "c",
-      "da": "c",
+      "sv": "n",
+      "da": "n",
       "nl": "c",
       "nb": "n",
       "is": "n"
@@ -77,7 +109,7 @@
     "gloss": "whipped cream",
     "forms": {
       "en": "whipped cream",
-      "sv": "vispadgrädde",
+      "sv": "vispgrädde",
       "da": "Flødeskum",
       "nl": "slagroom",
       "de": "Schlagsahne",
@@ -87,7 +119,7 @@
     },
     "rules": {
       "sv": [
-        "lost-endings"
+        "e-ae"
       ],
       "da": [
         "c-k"
@@ -100,35 +132,6 @@
       "de": "f",
       "nb": "c",
       "is": "m"
-    }
-  },
-  {
-    "id": "sandwich",
-    "tier": "core",
-    "gloss": "sandwich",
-    "forms": {
-      "en": "sandwich",
-      "sv": "smörgås",
-      "da": "Smørrebrød",
-      "nl": "boterhammetje",
-      "de": "belegte Brötchen",
-      "af": "toebroodjie",
-      "nb": "smørbrød",
-      "is": "samloka"
-    },
-    "rules": {
-      "is": [
-        "ch-k",
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "n",
-      "de": "n",
-      "nb": "n",
-      "is": "f"
     }
   },
   {
@@ -162,7 +165,7 @@
       "en": "veal",
       "sv": "kalvkött",
       "da": "Kalvekød",
-      "nl": "kalfsvleesch",
+      "nl": "kalfsvlees",
       "de": "Kalbfleisch",
       "af": "kalfsvleis",
       "nb": "kalvekjøtt",
@@ -185,7 +188,7 @@
       "en": "mutton",
       "sv": "fårkött",
       "da": "Fårekød",
-      "nl": "schapenvleesch",
+      "nl": "schapenvlees",
       "de": "Hammelfleisch",
       "af": "skaapvleis",
       "nb": "fårekjøtt",

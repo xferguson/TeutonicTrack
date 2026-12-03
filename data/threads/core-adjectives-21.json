@@ -1,62 +1,170 @@
 [
   {
-    "id": "medical",
+    "id": "accidental",
     "tier": "core",
-    "gloss": "medical",
+    "gloss": "accidental",
     "forms": {
-      "en": "medical",
-      "sv": "medicinsk",
-      "da": "medicinsk",
-      "nl": "geneeskundig",
-      "de": "medizinisch",
-      "af": "mediese",
-      "nb": "medisinsk",
-      "is": "læknisfræðilegur"
+      "en": "accidental",
+      "sv": "tillfällig",
+      "da": "tilfældig",
+      "nl": "toevallig",
+      "de": "zufällig",
+      "af": "toevallig",
+      "nb": "tilfeldig",
+      "is": "tilviljunarkenndur"
     }
   },
   {
-    "id": "yearly-adj",
+    "id": "sour",
     "tier": "core",
-    "gloss": "yearly (adjective)",
+    "gloss": "sour",
     "forms": {
-      "en": "yearly (adjective)",
-      "sv": "årlig",
-      "da": "årlig",
-      "nl": "jaarlijksch",
-      "de": "jährlich",
-      "af": "jaarliks",
-      "nb": "årlig",
-      "is": "árlegur"
+      "en": "sour",
+      "sv": "sur",
+      "da": "sur",
+      "nl": "zuur",
+      "de": "sauer",
+      "af": "suur",
+      "nb": "sur",
+      "is": "súr"
     },
     "rules": {
       "sv": [
-        "ee-aa",
-        "j-loss",
-        "ly-lich"
+        "ou-u"
       ],
       "da": [
-        "ee-aa",
-        "j-loss",
-        "ly-lich"
+        "ou-u"
       ],
       "nl": [
-        "ee-aa"
+        "s-z"
       ],
       "de": [
-        "ly-lich"
-      ],
-      "af": [
-        "ee-aa"
+        "ou-au"
       ],
       "nb": [
-        "ee-aa",
-        "j-loss",
-        "ly-lich"
+        "ou-u"
       ],
       "is": [
-        "ee-aa",
-        "j-loss",
-        "ly-lich"
+        "ou-u-acute"
+      ]
+    }
+  },
+  {
+    "id": "reasonable",
+    "tier": "core",
+    "gloss": "reasonable",
+    "forms": {
+      "en": "reasonable",
+      "sv": "förnuftig",
+      "da": "fornuftig",
+      "nl": "verstandig",
+      "de": "vernünftig",
+      "af": "redelik",
+      "nb": "fornuftig",
+      "is": "skynsamur"
+    }
+  },
+  {
+    "id": "thankful",
+    "tier": "core",
+    "gloss": "thankful",
+    "forms": {
+      "en": "thankful",
+      "sv": "tacksam",
+      "da": "taknemmelig",
+      "nl": "dankbaar",
+      "de": "dankbar",
+      "af": "dankbaar",
+      "nb": "takknemlig",
+      "is": "þakklátur"
+    },
+    "rules": {
+      "da": [
+        "th-t"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-t",
+        "nk-kk"
+      ],
+      "is": [
+        "th-thorn",
+        "nk-kk",
+        "is-ur"
+      ]
+    }
+  },
+  {
+    "id": "principal",
+    "tier": "core",
+    "gloss": "principal",
+    "forms": {
+      "en": "principal",
+      "sv": "huvudsaklig",
+      "da": "hovedsagelig",
+      "nl": "hoofdzakelijk",
+      "de": "hauptsächlich",
+      "af": "vernaamste",
+      "nb": "viktigst",
+      "is": "helstur"
+    },
+    "rules": {
+      "nl": [
+        "c-s"
+      ],
+      "de": [
+        "c-s"
+      ]
+    }
+  },
+  {
+    "id": "thin",
+    "tier": "core",
+    "gloss": "thin",
+    "forms": {
+      "en": "thin",
+      "sv": "tunn",
+      "da": "tynd",
+      "nl": "dun",
+      "de": "dünn",
+      "af": "dun",
+      "nb": "tynn",
+      "is": "þunnur"
+    },
+    "rules": {
+      "sv": [
+        "th-t"
+      ],
+      "da": [
+        "th-t",
+        "short-i-y"
+      ],
+      "nl": [
+        "th-d",
+        "short-i-u"
+      ],
+      "de": [
+        "th-d",
+        "short-i-ue"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-t",
+        "short-i-y"
+      ],
+      "is": [
+        "th-thorn",
+        "is-ur"
       ]
     }
   },
@@ -68,8 +176,8 @@
       "en": "outer",
       "sv": "yttre",
       "da": "ydre",
-      "nl": "buiten",
-      "de": "äusser",
+      "nl": "buitenste",
+      "de": "äußere",
       "af": "buitenste",
       "nb": "ytre",
       "is": "ytri"
@@ -79,95 +187,45 @@
         "t-d"
       ],
       "de": [
-        "t-ss"
+        "t-ss",
+        "lost-endings"
       ]
     }
   },
   {
-    "id": "sensitive",
+    "id": "cool",
     "tier": "core",
-    "gloss": "sensitive",
+    "gloss": "cool",
     "forms": {
-      "en": "sensitive",
-      "sv": "känslig",
-      "da": "følsom",
-      "nl": "gevoelig",
-      "de": "empfindlich",
-      "af": "gevoelig",
-      "nb": "følsom",
-      "is": "viðkvæmur"
-    }
-  },
-  {
-    "id": "valid",
-    "tier": "core",
-    "gloss": "valid",
-    "forms": {
-      "en": "valid",
-      "sv": "giltig",
-      "da": "gyldig",
-      "nl": "geldig",
-      "de": "gültig",
-      "af": "geldig",
-      "nb": "gyldig",
-      "is": "gildur"
-    }
-  },
-  {
-    "id": "smooth",
-    "tier": "core",
-    "gloss": "smooth",
-    "forms": {
-      "en": "smooth",
-      "sv": "slät",
-      "da": "glat",
-      "nl": "glad",
-      "de": "glatt",
-      "af": "glad",
-      "nb": "glatt",
-      "is": "sléttur"
+      "en": "cool",
+      "sv": "kylig",
+      "da": "kølig",
+      "nl": "koel",
+      "de": "kühl",
+      "af": "koel",
+      "nb": "kjølig",
+      "is": "svalur"
     },
     "rules": {
-      "is": [
-        "is-ur"
-      ]
-    }
-  },
-  {
-    "id": "foreign",
-    "tier": "core",
-    "gloss": "foreign",
-    "forms": {
-      "en": "foreign",
-      "sv": "utländsk",
-      "da": "udenlandsk",
-      "nl": "buitenlandsch",
-      "de": "ausländisch",
-      "af": "buitelands",
-      "nb": "utenlandsk",
-      "is": "erlendur"
-    }
-  },
-  {
-    "id": "female",
-    "tier": "core",
-    "gloss": "female",
-    "forms": {
-      "en": "female",
-      "sv": "kvinlig",
-      "da": "kvindelig",
-      "nl": "vrouwelijk",
-      "de": "weiblich",
-      "af": "vroulik",
-      "nb": "kvinnelig",
-      "is": "kvenkyns"
-    },
-    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
       "nl": [
-        "f-v"
+        "c-k",
+        "oo-oe"
+      ],
+      "de": [
+        "c-k"
       ],
       "af": [
-        "f-v"
+        "c-k",
+        "oo-oe"
+      ],
+      "nb": [
+        "c-k"
       ]
     }
   }

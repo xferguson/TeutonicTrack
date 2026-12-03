@@ -1,138 +1,170 @@
 [
   {
-    "id": "to-stock",
+    "id": "to-melt",
     "tier": "core",
-    "gloss": "to stock",
+    "gloss": "to melt",
     "forms": {
-      "en": "to stock",
-      "sv": "klibba",
-      "da": "klæbe",
-      "nl": "kleven",
-      "de": "kleben",
-      "af": "kleef",
-      "nb": "klistre",
-      "is": "festast"
-    }
-  },
-  {
-    "id": "to-sew",
-    "tier": "core",
-    "gloss": "to sew",
-    "forms": {
-      "en": "to sew",
-      "sv": "sy",
-      "da": "sy",
-      "nl": "naaien",
-      "de": "nähen",
-      "af": "naai",
-      "nb": "sy",
-      "is": "sauma"
-    }
-  },
-  {
-    "id": "to-tear",
-    "tier": "core",
-    "gloss": "to tear",
-    "forms": {
-      "en": "to tear",
-      "sv": "riva sönder",
-      "da": "rive itu",
-      "nl": "verscheuren",
-      "de": "zerreißen",
-      "af": "skeur",
-      "nb": "rive i stykker",
-      "is": "rífa"
-    },
-    "rules": {
-      "de": [
-        "t-z"
-      ]
-    }
-  },
-  {
-    "id": "to-detain",
-    "tier": "core",
-    "gloss": "to detain",
-    "forms": {
-      "en": "to detain",
-      "sv": "uppehålla",
-      "da": "opholde",
-      "nl": "ophouden",
-      "de": "aufhalten",
-      "af": "ophou",
-      "nb": "oppholde",
-      "is": "tefja"
-    }
-  },
-  {
-    "id": "to-distinguish-between",
-    "tier": "core",
-    "gloss": "to distinguish between",
-    "forms": {
-      "en": "to distinguish between",
-      "sv": "åtskilja mellan",
-      "da": "skelne mellem",
-      "nl": "onderscheiden tusschen",
-      "de": "unterscheiden zwischen",
-      "af": "onderskei",
-      "nb": "skille mellom",
-      "is": "greina á milli"
-    }
-  },
-  {
-    "id": "to-console",
-    "tier": "core",
-    "gloss": "to console",
-    "forms": {
-      "en": "to console",
-      "sv": "trösta",
-      "da": "trøste",
-      "nl": "troosten",
-      "de": "trösten",
-      "af": "troos",
-      "nb": "trøste",
-      "is": "hugga"
-    }
-  },
-  {
-    "id": "to-forecast",
-    "tier": "core",
-    "gloss": "to forecast",
-    "forms": {
-      "en": "to forecast",
-      "sv": "förutsäga",
-      "da": "forudsige",
-      "nl": "voorspellen",
-      "de": "voraussagen",
-      "af": "voorspel",
-      "nb": "forutsi",
-      "is": "spá"
+      "en": "to melt",
+      "sv": "smälta",
+      "da": "smelte",
+      "nl": "smelten",
+      "de": "schmelzen",
+      "af": "smelt",
+      "nb": "smelte",
+      "is": "bráðna"
     },
     "rules": {
       "sv": [
+        "e-ae",
+        "lost-endings"
+      ],
+      "da": [
         "lost-endings"
       ],
       "nl": [
-        "f-v"
+        "lost-endings"
       ],
-      "af": [
-        "f-v"
+      "de": [
+        "t-z",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
       ]
     }
   },
   {
-    "id": "to-lend",
+    "id": "to-disappoint",
     "tier": "core",
-    "gloss": "to lend",
+    "gloss": "to disappoint",
     "forms": {
-      "en": "to lend",
-      "sv": "låna",
-      "da": "låne",
-      "nl": "leenen",
-      "de": "leihen",
-      "af": "leen uit",
-      "nb": "låne ut",
-      "is": "lána"
+      "en": "to disappoint",
+      "sv": "göra besviken",
+      "da": "skuffe",
+      "nl": "teleurstellen",
+      "de": "enttäuschen",
+      "af": "teleurstel",
+      "nb": "skuffe",
+      "is": "valda vonbrigðum"
+    }
+  },
+  {
+    "id": "to-add-to",
+    "tier": "core",
+    "gloss": "to add to",
+    "forms": {
+      "en": "to add to",
+      "sv": "tillfoga",
+      "da": "tilføje",
+      "nl": "bijvoegen",
+      "de": "hinzufügen",
+      "af": "byvoeg",
+      "nb": "tilføye",
+      "is": "bæta við"
+    }
+  },
+  {
+    "id": "to-confess",
+    "tier": "core",
+    "gloss": "to confess",
+    "forms": {
+      "en": "to confess",
+      "sv": "erkänna",
+      "da": "bekende",
+      "nl": "bekennen",
+      "de": "gestehen",
+      "af": "bely",
+      "nb": "tilstå",
+      "is": "játa"
+    },
+    "rules": {
+      "sv": [
+        "e-ae"
+      ],
+      "de": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-consent",
+    "tier": "core",
+    "gloss": "to consent",
+    "forms": {
+      "en": "to consent",
+      "sv": "samtycka",
+      "da": "samtykke",
+      "nl": "toestemmen",
+      "de": "zustimmen",
+      "af": "toestem",
+      "nb": "samtykke",
+      "is": "fallast á"
+    }
+  },
+  {
+    "id": "to-depend-upon",
+    "tier": "core",
+    "gloss": "to depend upon",
+    "forms": {
+      "en": "to depend upon",
+      "sv": "bero av",
+      "da": "afhænge af",
+      "nl": "afhangen van",
+      "de": "abhängen von",
+      "af": "afhang van",
+      "nb": "avhenge av",
+      "is": "velta á"
+    }
+  },
+  {
+    "id": "to-criticize",
+    "tier": "core",
+    "gloss": "to criticize",
+    "forms": {
+      "en": "to criticize",
+      "sv": "kritisera",
+      "da": "kritisere",
+      "nl": "bekritiseren",
+      "de": "kritisieren",
+      "af": "kritiseer",
+      "nb": "kritisere",
+      "is": "gagnrýna"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ],
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "de": [
+        "c-k",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-burst",
+    "tier": "core",
+    "gloss": "to burst",
+    "forms": {
+      "en": "to burst",
+      "sv": "brista",
+      "da": "briste",
+      "nl": "barsten",
+      "de": "platzen",
+      "af": "bars",
+      "nb": "sprekke",
+      "is": "springa"
     },
     "rules": {
       "sv": [
@@ -145,6 +177,12 @@
         "lost-endings"
       ],
       "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "st-s"
+      ],
+      "nb": [
         "lost-endings"
       ],
       "is": [

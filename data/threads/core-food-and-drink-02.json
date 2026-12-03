@@ -1,5 +1,33 @@
 [
   {
+    "id": "egg",
+    "tier": "core",
+    "gloss": "egg",
+    "forms": {
+      "en": "egg",
+      "sv": "ägg",
+      "da": "Æg",
+      "nl": "ei",
+      "de": "Ei",
+      "af": "eier",
+      "nb": "egg",
+      "is": "egg"
+    },
+    "rules": {
+      "sv": [
+        "e-ae"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
     "id": "sugar",
     "tier": "core",
     "gloss": "sugar",
@@ -251,36 +279,21 @@
     }
   },
   {
-    "id": "soup",
+    "id": "cream",
     "tier": "core",
-    "gloss": "soup",
+    "gloss": "cream",
     "forms": {
-      "en": "soup",
-      "sv": "soppa",
-      "da": "Suppe",
-      "nl": "soep",
-      "de": "Suppe",
-      "af": "sop",
-      "nb": "suppe",
-      "is": "súpa"
+      "en": "cream",
+      "sv": "grädde",
+      "da": "Fløde",
+      "nl": "room",
+      "de": "Sahne",
+      "af": "room",
+      "nb": "fløte",
+      "is": "rjómi"
     },
     "rules": {
       "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "ou-u",
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "nb": [
-        "ou-u",
-        "lost-endings"
-      ],
-      "is": [
-        "ou-u-acute",
         "lost-endings"
       ]
     },
@@ -289,34 +302,6 @@
       "da": "c",
       "nl": "c",
       "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "evening-meal",
-    "tier": "core",
-    "gloss": "evening meal",
-    "forms": {
-      "en": "evening meal",
-      "sv": "aftonmål",
-      "da": "Aftensmad",
-      "nl": "avondeeten",
-      "de": "Abendessen",
-      "af": "aandete",
-      "nb": "kveldsmat",
-      "is": "kvöldmatur"
-    },
-    "rules": {
-      "de": [
-        "v-b"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "n",
       "nb": "c",
       "is": "m"
     }

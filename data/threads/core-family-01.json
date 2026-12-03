@@ -217,6 +217,65 @@
     }
   },
   {
+    "id": "wife",
+    "tier": "core",
+    "gloss": "wife",
+    "forms": {
+      "en": "wife",
+      "sv": "fru",
+      "da": "Kone",
+      "nl": "vrouw",
+      "de": "Frau",
+      "af": "vrou",
+      "nb": "kone",
+      "is": "eiginkona"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "father",
+    "tier": "core",
+    "gloss": "father",
+    "forms": {
+      "en": "father",
+      "sv": "far",
+      "da": "Far",
+      "nl": "vader",
+      "de": "Vater",
+      "af": "vader",
+      "nb": "far",
+      "is": "faðir"
+    },
+    "rules": {
+      "nl": [
+        "th-d",
+        "f-v"
+      ],
+      "af": [
+        "th-d",
+        "f-v"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "parents",
     "tier": "core",
     "gloss": "parents",
@@ -236,58 +295,12 @@
       ]
     },
     "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
+      "sv": "pl",
+      "da": "pl",
+      "nl": "pl",
+      "de": "pl",
       "nb": "pl",
       "is": "pl"
-    }
-  },
-  {
-    "id": "girl",
-    "tier": "core",
-    "gloss": "girl",
-    "forms": {
-      "en": "girl",
-      "sv": "flicka",
-      "da": "Pige",
-      "nl": "meisje",
-      "de": "Mädchen",
-      "af": "meisie",
-      "nb": "jente",
-      "is": "stúlka"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "n",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "wife",
-    "tier": "core",
-    "gloss": "wife",
-    "forms": {
-      "en": "wife",
-      "sv": "hustru",
-      "da": "Hustru",
-      "nl": "vrouw",
-      "de": "Frau",
-      "af": "vrou",
-      "nb": "kone",
-      "is": "eiginkona"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
     }
   }
 ]

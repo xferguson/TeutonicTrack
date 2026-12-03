@@ -1,21 +1,66 @@
 [
   {
-    "id": "to-imitate",
+    "id": "to-dazzle",
     "tier": "core",
-    "gloss": "to imitate",
+    "gloss": "to dazzle",
     "forms": {
-      "en": "to imitate",
-      "sv": "efterhärma",
-      "da": "efterligne",
-      "nl": "nabootsen",
-      "de": "nachahmen",
-      "af": "namaak",
-      "nb": "imitere",
-      "is": "herma eftir"
+      "en": "to dazzle",
+      "sv": "blända",
+      "da": "blænde",
+      "nl": "verblinden",
+      "de": "blenden",
+      "af": "verblind",
+      "nb": "blende",
+      "is": "blinda"
+    }
+  },
+  {
+    "id": "to-vaccinate",
+    "tier": "core",
+    "gloss": "to vaccinate",
+    "forms": {
+      "en": "to vaccinate",
+      "sv": "vaccinera",
+      "da": "vaccinere",
+      "nl": "inenten",
+      "de": "impfen",
+      "af": "inent",
+      "nb": "vaksinere",
+      "is": "bólusetja"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings",
+        "latin-verbs"
+      ],
+      "da": [
+        "lost-endings",
+        "latin-verbs"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings",
+        "latin-verbs"
+      ]
+    }
+  },
+  {
+    "id": "to-converge",
+    "tier": "core",
+    "gloss": "to converge",
+    "forms": {
+      "en": "to converge",
+      "sv": "löpa samman",
+      "da": "løbe sammen",
+      "nl": "samenlopen",
+      "de": "zusammenlaufen",
+      "af": "saamloop",
+      "nb": "konvergere",
+      "is": "renna saman"
     },
     "rules": {
       "nb": [
-        "lost-endings",
+        "c-k",
         "latin-verbs"
       ]
     }
@@ -33,36 +78,6 @@
       "af": "verwaarloos",
       "nb": "forsømme",
       "is": "vanrækja"
-    }
-  },
-  {
-    "id": "to-soil",
-    "tier": "core",
-    "gloss": "to soil",
-    "forms": {
-      "en": "to soil",
-      "sv": "smutsa",
-      "da": "tilsøle",
-      "nl": "bezoedelen",
-      "de": "beschmutzen",
-      "af": "bevuil",
-      "nb": "tilsmusse",
-      "is": "óhreinka"
-    }
-  },
-  {
-    "id": "to-despair-of",
-    "tier": "core",
-    "gloss": "to despair of",
-    "forms": {
-      "en": "to despair of",
-      "sv": "förtvivla om",
-      "da": "fortvivle over",
-      "nl": "wanhopen aan",
-      "de": "verzeifeln an",
-      "af": "wanhoop",
-      "nb": "fortvile",
-      "is": "örvænta"
     }
   },
   {
@@ -142,58 +157,33 @@
     }
   },
   {
-    "id": "to-extinguish",
+    "id": "to-wander-about",
     "tier": "core",
-    "gloss": "to extinguish",
+    "gloss": "to wander about",
     "forms": {
-      "en": "to extinguish",
-      "sv": "utsläcka",
-      "da": "udslukke",
-      "nl": "uitdooven",
-      "de": "auslöschen",
-      "af": "blus",
-      "nb": "slokke",
-      "is": "slökkva"
+      "en": "to wander about",
+      "sv": "vandra omkring",
+      "da": "strejfe om",
+      "nl": "omzwerven",
+      "de": "umherschweifen",
+      "af": "rondswerf",
+      "nb": "streife omkring",
+      "is": "ráfa um"
     }
   },
   {
-    "id": "to-recite",
+    "id": "to-limp",
     "tier": "core",
-    "gloss": "to recite",
+    "gloss": "to limp",
     "forms": {
-      "en": "to recite",
-      "sv": "recitera",
-      "da": "recitere",
-      "nl": "reciteeren",
-      "de": "rezitieren",
-      "af": "opsê",
-      "nb": "resitere",
-      "is": "þylja"
-    },
-    "rules": {
-      "sv": [
-        "i-i",
-        "latin-verbs"
-      ],
-      "da": [
-        "i-i",
-        "latin-verbs"
-      ],
-      "nl": [
-        "latin-verbs"
-      ],
-      "de": [
-        "c-s",
-        "latin-verbs"
-      ],
-      "af": [
-        "c-s"
-      ],
-      "nb": [
-        "c-s",
-        "i-i",
-        "latin-verbs"
-      ]
+      "en": "to limp",
+      "sv": "halta",
+      "da": "halte",
+      "nl": "hinken",
+      "de": "hinken",
+      "af": "hinkel",
+      "nb": "halte",
+      "is": "haltra"
     }
   }
 ]

@@ -1,172 +1,179 @@
 [
   {
-    "id": "to-save-from",
+    "id": "to-make-a-mistake",
     "tier": "core",
-    "gloss": "to save (from)",
+    "gloss": "to make a mistake",
     "forms": {
-      "en": "to save (from)",
-      "sv": "rädda",
-      "da": "redde",
-      "nl": "redden",
-      "de": "retten",
-      "af": "red",
-      "nb": "redde",
-      "is": "bjarga"
+      "en": "to make a mistake",
+      "sv": "göra ett misstag",
+      "da": "tage fejl",
+      "nl": "een fout maken",
+      "de": "einen Fehler machen",
+      "af": "'n fout maak",
+      "nb": "gjøre en feil",
+      "is": "gera mistök"
     }
   },
   {
-    "id": "to-ask-beg",
+    "id": "to-answer",
     "tier": "core",
-    "gloss": "to ask (beg)",
+    "gloss": "to answer",
     "forms": {
-      "en": "to ask (beg)",
-      "sv": "bedja",
-      "da": "bede",
-      "nl": "vragen",
-      "de": "bitten",
-      "af": "vra",
-      "nb": "be",
-      "is": "biðja"
+      "en": "to answer",
+      "sv": "svara",
+      "da": "svare",
+      "nl": "antwoorden",
+      "de": "antworten",
+      "af": "antwoord",
+      "nb": "svare",
+      "is": "svara"
     },
     "rules": {
-      "is": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-die",
-    "tier": "core",
-    "gloss": "to die",
-    "forms": {
-      "en": "to die",
-      "sv": "dö",
-      "da": "dø",
-      "nl": "sterven",
-      "de": "sterben",
-      "af": "sterf",
-      "nb": "dø",
-      "is": "deyja"
-    }
-  },
-  {
-    "id": "to-stop-make-a-halt",
-    "tier": "core",
-    "gloss": "to stop (make a halt)",
-    "forms": {
-      "en": "to stop (make a halt)",
-      "sv": "stanna",
-      "da": "standse",
-      "nl": "stoppen",
-      "de": "anhalten",
-      "af": "stilhou",
-      "nb": "stoppe",
-      "is": "stansa"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-talk",
-    "tier": "core",
-    "gloss": "to talk",
-    "forms": {
-      "en": "to talk",
-      "sv": "prata",
-      "da": "snakke",
-      "nl": "praten",
-      "de": "plaudern",
-      "af": "gesels",
-      "nb": "prate",
-      "is": "spjalla"
-    },
-    "rules": {
-      "da": [
-        "lost-endings"
-      ],
-      "is": [
-        "breaking",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-lose",
-    "tier": "core",
-    "gloss": "to lose",
-    "forms": {
-      "en": "to lose",
-      "sv": "tappa",
-      "da": "tabe",
-      "nl": "verliezen",
-      "de": "verlieren",
-      "af": "verloor",
-      "nb": "miste",
-      "is": "tapa"
-    }
-  },
-  {
-    "id": "to-expect",
-    "tier": "core",
-    "gloss": "to expect",
-    "forms": {
-      "en": "to expect",
-      "sv": "vänta",
-      "da": "forvente",
-      "nl": "verwachten",
-      "de": "erwarten",
-      "af": "verwag",
-      "nb": "forvente",
-      "is": "búast við"
-    },
-    "rules": {
-      "sv": [
-        "e-ae"
-      ]
-    }
-  },
-  {
-    "id": "to-land",
-    "tier": "core",
-    "gloss": "to land",
-    "forms": {
-      "en": "to land",
-      "sv": "landa",
-      "da": "lande",
-      "nl": "landen",
-      "de": "landen",
-      "af": "land",
-      "nb": "lande",
-      "is": "lenda"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
       "nl": [
         "lost-endings"
       ],
       "de": [
         "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-fight",
+    "tier": "core",
+    "gloss": "to fight",
+    "forms": {
+      "en": "to fight",
+      "sv": "kämpa",
+      "da": "kæmpe",
+      "nl": "vechten",
+      "de": "kämpfen",
+      "af": "veg",
+      "nb": "kjempe",
+      "is": "berjast"
+    },
+    "rules": {
+      "nl": [
+        "f-v",
+        "gh-ch",
+        "lost-endings"
+      ],
+      "af": [
+        "f-v",
+        "gh-ch"
+      ]
+    }
+  },
+  {
+    "id": "to-be-in-agreement-with",
+    "tier": "core",
+    "gloss": "to be in agreement with",
+    "forms": {
+      "en": "to be in agreement with",
+      "sv": "hålla med",
+      "da": "stemme overeens med",
+      "nl": "het eens zijn met",
+      "de": "übereinstimmen mit",
+      "af": "saamstem met",
+      "nb": "være enig med",
+      "is": "vera sammála"
+    }
+  },
+  {
+    "id": "to-remember",
+    "tier": "core",
+    "gloss": "to remember",
+    "forms": {
+      "en": "to remember",
+      "sv": "komma ihåg",
+      "da": "mindes",
+      "nl": "zich herinneren",
+      "de": "sich erinnern",
+      "af": "onthou",
+      "nb": "huske",
+      "is": "muna"
+    }
+  },
+  {
+    "id": "to-cost",
+    "tier": "core",
+    "gloss": "to cost",
+    "forms": {
+      "en": "to cost",
+      "sv": "kosta",
+      "da": "koste",
+      "nl": "kosten",
+      "de": "kosten",
+      "af": "kos",
+      "nb": "koste",
+      "is": "kosta"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ],
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "nl": [
+        "c-k",
+        "lost-endings"
+      ],
+      "de": [
+        "c-k",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k",
+        "st-s"
       ],
       "nb": [
+        "c-k",
         "lost-endings"
       ],
       "is": [
+        "c-k",
         "lost-endings"
       ]
+    }
+  },
+  {
+    "id": "to-run",
+    "tier": "core",
+    "gloss": "to run",
+    "forms": {
+      "en": "to run",
+      "sv": "springa",
+      "da": "løbe",
+      "nl": "rennen",
+      "de": "rennen",
+      "af": "hardloop",
+      "nb": "løpe",
+      "is": "hlaupa"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-beat",
+    "tier": "core",
+    "gloss": "to beat",
+    "forms": {
+      "en": "to beat",
+      "sv": "slå",
+      "da": "slå",
+      "nl": "slaan",
+      "de": "schlagen",
+      "af": "slaan",
+      "nb": "slå",
+      "is": "berja"
     }
   }
 ]

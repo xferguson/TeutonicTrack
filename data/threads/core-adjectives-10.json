@@ -1,5 +1,106 @@
 [
   {
+    "id": "honest",
+    "tier": "core",
+    "gloss": "honest",
+    "forms": {
+      "en": "honest",
+      "sv": "ärlig",
+      "da": "ærlig",
+      "nl": "eerlijk",
+      "de": "ehrlich",
+      "af": "eerlik",
+      "nb": "ærlig",
+      "is": "heiðarlegur"
+    }
+  },
+  {
+    "id": "stupid",
+    "tier": "core",
+    "gloss": "stupid",
+    "forms": {
+      "en": "stupid",
+      "sv": "dum",
+      "da": "dum",
+      "nl": "dom",
+      "de": "dumm",
+      "af": "dom",
+      "nb": "dum",
+      "is": "heimskur"
+    }
+  },
+  {
+    "id": "similar",
+    "tier": "core",
+    "gloss": "similar",
+    "forms": {
+      "en": "similar",
+      "sv": "liknande",
+      "da": "lignende",
+      "nl": "soortgelijk",
+      "de": "ähnlich",
+      "af": "soortgelyk",
+      "nb": "lignende",
+      "is": "líkur"
+    }
+  },
+  {
+    "id": "ordinary",
+    "tier": "core",
+    "gloss": "ordinary",
+    "forms": {
+      "en": "ordinary",
+      "sv": "vanlig",
+      "da": "sædvanlig",
+      "nl": "gewoon",
+      "de": "gewöhnlich",
+      "af": "gewoon",
+      "nb": "vanlig",
+      "is": "venjulegur"
+    }
+  },
+  {
+    "id": "shut",
+    "tier": "core",
+    "gloss": "shut",
+    "forms": {
+      "en": "shut",
+      "sv": "stängd",
+      "da": "lukket",
+      "nl": "dicht",
+      "de": "geschlossen",
+      "af": "toe",
+      "nb": "lukket",
+      "is": "lokaður"
+    }
+  },
+  {
+    "id": "distinct",
+    "tier": "core",
+    "gloss": "distinct",
+    "forms": {
+      "en": "distinct",
+      "sv": "tydlig",
+      "da": "tydelig",
+      "nl": "duidelijk",
+      "de": "deutlich",
+      "af": "duidelik",
+      "nb": "tydelig",
+      "is": "greinilegur"
+    },
+    "rules": {
+      "sv": [
+        "short-i-y"
+      ],
+      "da": [
+        "short-i-y"
+      ],
+      "nb": [
+        "short-i-y"
+      ]
+    }
+  },
+  {
     "id": "deep",
     "tier": "core",
     "gloss": "deep",
@@ -42,173 +143,18 @@
     }
   },
   {
-    "id": "tired",
+    "id": "angry",
     "tier": "core",
-    "gloss": "tired",
+    "gloss": "angry",
     "forms": {
-      "en": "tired",
-      "sv": "trött",
-      "da": "træt",
-      "nl": "moe",
-      "de": "müde",
-      "af": "moeg",
-      "nb": "trøtt",
-      "is": "þreyttur"
-    }
-  },
-  {
-    "id": "cold-adj",
-    "tier": "core",
-    "gloss": "cold (adjective)",
-    "forms": {
-      "en": "cold (adjective)",
-      "sv": "kall",
-      "da": "kold",
-      "nl": "koud",
-      "de": "kalt",
-      "af": "koud",
-      "nb": "kald",
-      "is": "kaldur"
-    },
-    "rules": {
-      "sv": [
-        "c-k"
-      ],
-      "da": [
-        "c-k"
-      ],
-      "nl": [
-        "c-k",
-        "al-ou"
-      ],
-      "de": [
-        "d-t",
-        "c-k"
-      ],
-      "af": [
-        "c-k",
-        "al-ou"
-      ],
-      "nb": [
-        "c-k"
-      ],
-      "is": [
-        "c-k",
-        "is-ur"
-      ]
-    }
-  },
-  {
-    "id": "married",
-    "tier": "core",
-    "gloss": "married",
-    "forms": {
-      "en": "married",
-      "sv": "gift",
-      "da": "gift",
-      "nl": "gehuwd",
-      "de": "verheiratet",
-      "af": "getroud",
-      "nb": "gift",
-      "is": "giftur"
-    }
-  },
-  {
-    "id": "inner",
-    "tier": "core",
-    "gloss": "inner",
-    "forms": {
-      "en": "inner",
-      "sv": "inre",
-      "da": "indre",
-      "nl": "binnen",
-      "de": "inner",
-      "af": "binneste",
-      "nb": "indre",
-      "is": "innri"
-    }
-  },
-  {
-    "id": "sweet",
-    "tier": "core",
-    "gloss": "sweet",
-    "forms": {
-      "en": "sweet",
-      "sv": "söt",
-      "da": "sød",
-      "nl": "zoet",
-      "de": "süss",
-      "af": "soet",
-      "nb": "søt",
-      "is": "sætur"
-    },
-    "rules": {
-      "sv": [
-        "ee-umlaut"
-      ],
-      "da": [
-        "ee-umlaut",
-        "t-d"
-      ],
-      "nl": [
-        "ee-umlaut"
-      ],
-      "de": [
-        "t-ss",
-        "ee-umlaut"
-      ],
-      "af": [
-        "ee-umlaut"
-      ],
-      "nb": [
-        "ee-umlaut"
-      ]
-    }
-  },
-  {
-    "id": "warm",
-    "tier": "core",
-    "gloss": "warm",
-    "forms": {
-      "en": "warm",
-      "sv": "varm",
-      "da": "varm",
-      "nl": "warm",
-      "de": "warm",
-      "af": "warm",
-      "nb": "varm",
-      "is": "hlýr"
-    },
-    "rules": {
-      "sv": [
-        "w-v"
-      ],
-      "da": [
-        "w-v"
-      ],
-      "nb": [
-        "w-v"
-      ]
-    }
-  },
-  {
-    "id": "dangerous",
-    "tier": "core",
-    "gloss": "dangerous",
-    "forms": {
-      "en": "dangerous",
-      "sv": "farlig",
-      "da": "farlig",
-      "nl": "gevaarlijk",
-      "de": "gefährlich",
-      "af": "gevaarlik",
-      "nb": "farlig",
-      "is": "hættulegur"
-    },
-    "rules": {
-      "is": [
-        "is-ur"
-      ]
+      "en": "angry",
+      "sv": "arg",
+      "da": "vred",
+      "nl": "boos",
+      "de": "böse",
+      "af": "kwaad",
+      "nb": "sint",
+      "is": "reiður"
     }
   }
 ]

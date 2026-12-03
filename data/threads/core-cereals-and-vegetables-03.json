@@ -8,7 +8,7 @@
       "sv": "stjälk",
       "da": "Stilk",
       "nl": "stengel",
-      "de": "Stengel",
+      "de": "Stängel",
       "af": "stingel",
       "nb": "stilk",
       "is": "stilkur"
@@ -64,8 +64,8 @@
       "en": "brussels sprouts",
       "sv": "brysselkål",
       "da": "Rosenkål",
-      "nl": "Brusselsch spruitje",
-      "de": "Der Rosenkohl",
+      "nl": "spruitjes",
+      "de": "Rosenkohl",
       "af": "spruitjies",
       "nb": "rosenkål",
       "is": "rósakál"
@@ -73,7 +73,8 @@
     "gender": {
       "sv": "c",
       "da": "c",
-      "nl": "c",
+      "nl": "pl",
+      "de": "m",
       "nb": "c",
       "is": "n"
     }

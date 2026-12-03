@@ -189,6 +189,29 @@
     }
   },
   {
+    "id": "alloy",
+    "tier": "core",
+    "gloss": "alloy",
+    "forms": {
+      "en": "alloy",
+      "sv": "legering",
+      "da": "Legering",
+      "nl": "legering",
+      "de": "Legierung",
+      "af": "legering",
+      "nb": "legering",
+      "is": "málmblanda"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
     "id": "brass",
     "tier": "core",
     "gloss": "brass",
@@ -209,29 +232,6 @@
       "de": "n",
       "nb": "c",
       "is": "n"
-    }
-  },
-  {
-    "id": "alloy",
-    "tier": "core",
-    "gloss": "alloy",
-    "forms": {
-      "en": "alloy",
-      "sv": "legering",
-      "da": "Legering",
-      "nl": "allooi",
-      "de": "Legierung",
-      "af": "legering",
-      "nb": "legering",
-      "is": "málmblanda"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
     }
   }
 ]

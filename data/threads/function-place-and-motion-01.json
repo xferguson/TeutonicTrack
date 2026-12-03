@@ -99,6 +99,33 @@
     }
   },
   {
+    "id": "through",
+    "tier": "function",
+    "gloss": "through",
+    "forms": {
+      "en": "through",
+      "sv": "igenom",
+      "da": "igennem",
+      "nl": "door",
+      "de": "durch",
+      "af": "deur",
+      "nb": "gjennom",
+      "is": "í gegnum"
+    },
+    "rules": {
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d",
+        "gh-ch"
+      ],
+      "af": [
+        "th-d"
+      ]
+    }
+  },
+  {
     "id": "back-adv",
     "tier": "function",
     "gloss": "back (adverb)",
@@ -152,29 +179,6 @@
       "af": "weg",
       "nb": "bort",
       "is": "burt"
-    }
-  },
-  {
-    "id": "through",
-    "tier": "function",
-    "gloss": "through",
-    "forms": {
-      "en": "through",
-      "sv": "igenom",
-      "da": "igennem",
-      "nl": "door",
-      "de": "hindurch",
-      "af": "deur",
-      "nb": "gjennom",
-      "is": "í gegnum"
-    },
-    "rules": {
-      "nl": [
-        "th-d"
-      ],
-      "af": [
-        "th-d"
-      ]
     }
   },
   {

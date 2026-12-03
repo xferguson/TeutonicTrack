@@ -1,144 +1,179 @@
 [
   {
-    "id": "to-translate",
+    "id": "to-climb",
     "tier": "core",
-    "gloss": "to translate",
+    "gloss": "to climb",
     "forms": {
-      "en": "to translate",
-      "sv": "översätta",
-      "da": "oversætte",
-      "nl": "vertalen",
-      "de": "übersetzen",
-      "af": "vertaal",
-      "nb": "oversette",
-      "is": "þýða"
-    }
-  },
-  {
-    "id": "to-screw",
-    "tier": "core",
-    "gloss": "to screw",
-    "forms": {
-      "en": "to screw",
-      "sv": "skruva",
-      "da": "skrue",
-      "nl": "schroeven",
-      "de": "schrauben",
-      "af": "skroef",
-      "nb": "skru",
-      "is": "skrúfa"
+      "en": "to climb",
+      "sv": "klättra",
+      "da": "klatre",
+      "nl": "klimmen",
+      "de": "klettern",
+      "af": "klim",
+      "nb": "klatre",
+      "is": "klifra"
     },
     "rules": {
       "sv": [
-        "c-k"
+        "c-k",
+        "lost-endings"
       ],
       "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "nl": [
+        "c-k",
+        "mb-m",
+        "lost-endings"
+      ],
+      "de": [
         "c-k"
       ],
       "af": [
-        "c-k"
+        "c-k",
+        "mb-m"
       ],
       "nb": [
-        "c-k"
+        "c-k",
+        "lost-endings"
       ],
       "is": [
-        "c-k"
-      ]
-    }
-  },
-  {
-    "id": "to-laugh-at",
-    "tier": "core",
-    "gloss": "to laugh at",
-    "forms": {
-      "en": "to laugh at",
-      "sv": "utskratta",
-      "da": "udle",
-      "nl": "uitlachen",
-      "de": "auslachen",
-      "af": "uitlag",
-      "nb": "le av",
-      "is": "hlæja að"
-    },
-    "rules": {
-      "sv": [
+        "c-k",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-compel",
+    "id": "to-suck",
     "tier": "core",
-    "gloss": "to compel",
+    "gloss": "to suck",
     "forms": {
-      "en": "to compel",
-      "sv": "tvinga",
-      "da": "tvinge",
-      "nl": "dwingen",
-      "de": "zwingen",
-      "af": "dwing",
-      "nb": "tvinge",
-      "is": "neyða"
+      "en": "to suck",
+      "sv": "suga",
+      "da": "suge",
+      "nl": "zuigen",
+      "de": "saugen",
+      "af": "suig",
+      "nb": "suge",
+      "is": "sjúga"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "k-g",
+        "lost-endings"
+      ],
+      "nl": [
+        "s-z",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
-    "id": "to-wind-up",
+    "id": "to-pronounce",
     "tier": "core",
-    "gloss": "to wind up",
+    "gloss": "to pronounce",
     "forms": {
-      "en": "to wind up",
-      "sv": "draga upp",
-      "da": "trække op",
-      "nl": "opwinden",
-      "de": "aufziehen",
-      "af": "opwen",
-      "nb": "trekke opp",
-      "is": "trekkja upp"
+      "en": "to pronounce",
+      "sv": "uttala",
+      "da": "udtale",
+      "nl": "uitspreken",
+      "de": "aussprechen",
+      "af": "uitspreek",
+      "nb": "uttale",
+      "is": "bera fram"
     }
   },
   {
-    "id": "to-emphasize",
+    "id": "to-arrive",
     "tier": "core",
-    "gloss": "to emphasize",
+    "gloss": "to arrive",
     "forms": {
-      "en": "to emphasize",
-      "sv": "betona",
-      "da": "lægge Vægt på",
-      "nl": "nadruk leggen op",
-      "de": "betonen",
-      "af": "beklemtoon",
-      "nb": "understreke",
-      "is": "leggja áherslu á"
+      "en": "to arrive",
+      "sv": "ankomma",
+      "da": "ankomme",
+      "nl": "aankomen",
+      "de": "ankommen",
+      "af": "aankom",
+      "nb": "ankomme",
+      "is": "koma"
     }
   },
   {
-    "id": "to-dye",
+    "id": "to-cure",
     "tier": "core",
-    "gloss": "to dye",
+    "gloss": "to cure",
     "forms": {
-      "en": "to dye",
-      "sv": "färga",
-      "da": "farve",
-      "nl": "verven",
-      "de": "färben",
-      "af": "verf",
-      "nb": "farge",
-      "is": "lita"
+      "en": "to cure",
+      "sv": "bota",
+      "da": "helbrede",
+      "nl": "genezen",
+      "de": "heilen",
+      "af": "genees",
+      "nb": "helbrede",
+      "is": "lækna"
     }
   },
   {
-    "id": "to-resemble",
+    "id": "to-interfere",
     "tier": "core",
-    "gloss": "to resemble",
+    "gloss": "to interfere",
     "forms": {
-      "en": "to resemble",
-      "sv": "likna",
-      "da": "ligne",
-      "nl": "gelijken",
-      "de": "gleichen",
-      "af": "lyk op",
-      "nb": "ligne",
-      "is": "líkjast"
+      "en": "to interfere",
+      "sv": "blanda sig",
+      "da": "blande sig",
+      "nl": "zich bemoeien",
+      "de": "sich einmischen",
+      "af": "inmeng",
+      "nb": "blande seg inn",
+      "is": "blanda sér í"
+    }
+  },
+  {
+    "id": "to-bother-oneself-about",
+    "tier": "core",
+    "gloss": "to bother oneself about",
+    "forms": {
+      "en": "to bother oneself about",
+      "sv": "bry sig om",
+      "da": "bryde sig om",
+      "nl": "zich bekommeren om",
+      "de": "sich kümmern um",
+      "af": "bekommer hom oor",
+      "nb": "bry seg om",
+      "is": "skipta sér af"
+    }
+  },
+  {
+    "id": "to-borrow",
+    "tier": "core",
+    "gloss": "to borrow",
+    "forms": {
+      "en": "to borrow",
+      "sv": "låna",
+      "da": "låne",
+      "nl": "lenen",
+      "de": "borgen",
+      "af": "leen",
+      "nb": "låne",
+      "is": "fá lánað"
+    },
+    "rules": {
+      "de": [
+        "ow-g"
+      ]
     }
   }
 ]

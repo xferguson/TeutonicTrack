@@ -1,118 +1,51 @@
 [
   {
-    "id": "angle",
+    "id": "experience",
     "tier": "core",
-    "gloss": "angle",
+    "gloss": "experience",
     "forms": {
-      "en": "angle",
-      "sv": "vinkel",
-      "da": "Vinkel",
-      "nl": "hoek",
-      "de": "Winkel",
-      "af": "hoek",
-      "nb": "vinkel",
-      "is": "vinkill"
+      "en": "experience",
+      "sv": "erfarenhet",
+      "da": "Erfaring",
+      "nl": "ondervinding",
+      "de": "Erfahrung",
+      "af": "ondervinding",
+      "nb": "erfaring",
+      "is": "reynsla"
     },
     "gender": {
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "walk",
-    "tier": "core",
-    "gloss": "walk",
-    "forms": {
-      "en": "walk",
-      "sv": "spatsergång",
-      "da": "Spadseretur",
-      "nl": "wandeling",
-      "de": "Spaziergang",
-      "af": "wandeling",
-      "nb": "spasertur",
-      "is": "gönguferð"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
+      "de": "f",
       "nb": "c",
       "is": "f"
     }
   },
   {
-    "id": "friendship",
+    "id": "fear",
     "tier": "core",
-    "gloss": "friendship",
+    "gloss": "fear",
     "forms": {
-      "en": "friendship",
-      "sv": "vänskap",
-      "da": "Venskab",
-      "nl": "vriendschap",
-      "de": "Freundschaft",
-      "af": "vriendskap",
-      "nb": "vennskap",
-      "is": "vinátta"
+      "en": "fear",
+      "sv": "fruktan",
+      "da": "Frygt",
+      "nl": "vrees",
+      "de": "Furcht",
+      "af": "vrees",
+      "nb": "frykt",
+      "is": "ótti"
     },
     "rules": {
-      "sv": [
-        "sh-sk"
-      ],
-      "da": [
-        "sh-sk",
-        "p-b"
-      ],
       "nl": [
-        "sh-sch",
-        "f-v",
-        "ee-ie"
-      ],
-      "de": [
-        "p-f",
-        "sh-sch"
+        "f-v"
       ],
       "af": [
-        "sh-sk",
-        "f-v",
-        "ee-ie"
-      ],
-      "nb": [
-        "sh-sk"
-      ],
-      "is": [
-        "lost-endings"
+        "f-v"
       ]
     },
     "gender": {
       "sv": "c",
-      "da": "n",
-      "nl": "c",
-      "de": "f",
-      "nb": "n",
-      "is": "f"
-    }
-  },
-  {
-    "id": "crowd",
-    "tier": "core",
-    "gloss": "crowd",
-    "forms": {
-      "en": "crowd",
-      "sv": "mängd",
-      "da": "Mængde",
-      "nl": "menigte",
-      "de": "Menge",
-      "af": "menigte",
-      "nb": "menneskemengde",
-      "is": "mannfjöldi"
-    },
-    "gender": {
-      "sv": "c",
       "da": "c",
       "nl": "c",
       "de": "f",
@@ -121,24 +54,143 @@
     }
   },
   {
-    "id": "entertainment",
+    "id": "circle",
     "tier": "core",
-    "gloss": "entertainment",
+    "gloss": "circle",
     "forms": {
-      "en": "entertainment",
-      "sv": "underhållning",
-      "da": "Underholdning",
-      "nl": "vermaak",
-      "de": "Unterhaltung",
-      "af": "vermaak",
-      "nb": "underholdning",
-      "is": "skemmtun"
+      "en": "circle",
+      "sv": "cirkel",
+      "da": "Cirkel",
+      "nl": "cirkel",
+      "de": "Kreis",
+      "af": "sirkel",
+      "nb": "sirkel",
+      "is": "hringur"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "af": [
+        "c-k",
+        "c-s"
+      ],
+      "nb": [
+        "c-k",
+        "c-s"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "substance",
+    "tier": "core",
+    "gloss": "substance",
+    "forms": {
+      "en": "substance",
+      "sv": "stoff",
+      "da": "Stof",
+      "nl": "stof",
+      "de": "Stoff",
+      "af": "stof",
+      "nb": "stoff",
+      "is": "efni"
+    },
+    "rules": {
+      "nl": [
+        "u-o"
+      ],
+      "af": [
+        "u-o"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "education",
+    "tier": "core",
+    "gloss": "education",
+    "forms": {
+      "en": "education",
+      "sv": "uppfostran",
+      "da": "Opdragelse",
+      "nl": "opvoeding",
+      "de": "Erziehung",
+      "af": "opvoeding",
+      "nb": "oppdragelse",
+      "is": "uppeldi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "ball",
+    "tier": "core",
+    "gloss": "ball",
+    "forms": {
+      "en": "ball",
+      "sv": "kula",
+      "da": "Kugle",
+      "nl": "kogel",
+      "de": "Kugel",
+      "af": "bal",
+      "nb": "kule",
+      "is": "kúla"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "lawsuit",
+    "tier": "core",
+    "gloss": "lawsuit",
+    "forms": {
+      "en": "lawsuit",
+      "sv": "process",
+      "da": "Proces",
+      "nl": "proces",
+      "de": "Prozess",
+      "af": "regsgeding",
+      "nb": "rettssak",
+      "is": "málsókn"
     },
     "gender": {
       "sv": "c",
       "da": "c",
       "nl": "n",
-      "de": "f",
+      "de": "m",
       "nb": "c",
       "is": "f"
     }
@@ -149,8 +201,8 @@
     "gloss": "increase",
     "forms": {
       "en": "increase",
-      "sv": "tilltagande",
-      "da": "Tiltagen",
+      "sv": "ökning",
+      "da": "Forøgelse",
       "nl": "toename",
       "de": "Zunahme",
       "af": "toename",
@@ -158,6 +210,9 @@
       "is": "aukning"
     },
     "rules": {
+      "sv": [
+        "c-k"
+      ],
       "de": [
         "lost-endings"
       ],
@@ -169,77 +224,12 @@
       ]
     },
     "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "depth",
-    "tier": "core",
-    "gloss": "depth",
-    "forms": {
-      "en": "depth",
-      "sv": "djup",
-      "da": "Dybde",
-      "nl": "diepte",
-      "de": "Tiefe",
-      "af": "diepte",
-      "nb": "dybde",
-      "is": "dýpt"
-    },
-    "rules": {
-      "da": [
-        "th-d",
-        "p-b",
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "p-f",
-        "d-t",
-        "lost-endings"
-      ],
-      "nb": [
-        "th-d",
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "n",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "leisure",
-    "tier": "core",
-    "gloss": "leisure",
-    "forms": {
-      "en": "leisure",
-      "sv": "ledighet",
-      "da": "Fritid",
-      "nl": "vrije tijd",
-      "de": "freie Zeit",
-      "af": "vrye tyd",
-      "nb": "fritid",
-      "is": "frítími"
-    },
-    "gender": {
       "sv": "c",
       "da": "c",
       "nl": "c",
       "de": "f",
       "nb": "c",
-      "is": "m"
+      "is": "f"
     }
   }
 ]

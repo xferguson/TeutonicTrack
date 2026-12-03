@@ -1,5 +1,50 @@
 [
   {
+    "id": "painful",
+    "tier": "core",
+    "gloss": "painful",
+    "forms": {
+      "en": "painful",
+      "sv": "smärtsam",
+      "da": "smertefuld",
+      "nl": "pijnlijk",
+      "de": "schmerzhaft",
+      "af": "pynlik",
+      "nb": "smertefull",
+      "is": "sársaukafullur"
+    }
+  },
+  {
+    "id": "patient",
+    "tier": "core",
+    "gloss": "patient",
+    "forms": {
+      "en": "patient",
+      "sv": "tålmodig",
+      "da": "tålmodig",
+      "nl": "geduldig",
+      "de": "geduldig",
+      "af": "geduldig",
+      "nb": "tålmodig",
+      "is": "þolinmóður"
+    }
+  },
+  {
+    "id": "insane",
+    "tier": "core",
+    "gloss": "insane",
+    "forms": {
+      "en": "insane",
+      "sv": "vansinnig",
+      "da": "sindssyg",
+      "nl": "krankzinnig",
+      "de": "wahnsinnig",
+      "af": "kranksinnig",
+      "nb": "sinnssyk",
+      "is": "geðveikur"
+    }
+  },
+  {
     "id": "sober",
     "tier": "core",
     "gloss": "sober",
@@ -82,69 +127,6 @@
       "af": "bleek",
       "nb": "blek",
       "is": "fölur"
-    },
-    "rules": {
-      "is": [
-        "is-ur"
-      ]
-    }
-  },
-  {
-    "id": "tough",
-    "tier": "core",
-    "gloss": "tough",
-    "forms": {
-      "en": "tough",
-      "sv": "seg",
-      "da": "sejg",
-      "nl": "taai",
-      "de": "zäh",
-      "af": "taai",
-      "nb": "seig",
-      "is": "seigur"
-    },
-    "rules": {
-      "de": [
-        "t-z"
-      ],
-      "is": [
-        "is-ur"
-      ]
-    }
-  },
-  {
-    "id": "angry",
-    "tier": "core",
-    "gloss": "angry",
-    "forms": {
-      "en": "angry",
-      "sv": "vred",
-      "da": "vred",
-      "nl": "toornig",
-      "de": "böse",
-      "af": "kwaad",
-      "nb": "sint",
-      "is": "reiður"
-    },
-    "rules": {
-      "nl": [
-        "y-ig"
-      ]
-    }
-  },
-  {
-    "id": "amusing",
-    "tier": "core",
-    "gloss": "amusing",
-    "forms": {
-      "en": "amusing",
-      "sv": "rolig",
-      "da": "morsom",
-      "nl": "vermakelijk",
-      "de": "amüsant",
-      "af": "vermaaklik",
-      "nb": "morsom",
-      "is": "skemmtilegur"
     },
     "rules": {
       "is": [

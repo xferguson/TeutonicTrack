@@ -276,46 +276,31 @@
     }
   },
   {
-    "id": "will",
+    "id": "name",
     "tier": "core",
-    "gloss": "will",
+    "gloss": "name",
     "forms": {
-      "en": "will",
-      "sv": "vilja",
-      "da": "Villie",
-      "nl": "wil",
-      "de": "Wille",
-      "af": "wil",
-      "nb": "vilje",
-      "is": "vilji"
+      "en": "name",
+      "sv": "namn",
+      "da": "Navn",
+      "nl": "naam",
+      "de": "Name",
+      "af": "naam",
+      "nb": "navn",
+      "is": "nafn"
     },
     "rules": {
-      "sv": [
-        "w-v",
-        "lost-endings"
-      ],
-      "da": [
-        "w-v"
-      ],
       "de": [
-        "lost-endings"
-      ],
-      "nb": [
-        "w-v",
-        "lost-endings"
-      ],
-      "is": [
-        "w-v",
         "lost-endings"
       ]
     },
     "gender": {
-      "sv": "c",
-      "da": "c",
+      "sv": "n",
+      "da": "n",
       "nl": "c",
       "de": "m",
-      "nb": "c",
-      "is": "m"
+      "nb": "n",
+      "is": "n"
     }
   }
 ]

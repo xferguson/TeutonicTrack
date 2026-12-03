@@ -1,5 +1,72 @@
 [
   {
+    "id": "spectacles",
+    "tier": "core",
+    "gloss": "spectacles",
+    "forms": {
+      "en": "spectacles",
+      "sv": "glasögon",
+      "da": "Briller",
+      "nl": "bril",
+      "de": "Brille",
+      "af": "bril",
+      "nb": "briller",
+      "is": "gleraugu"
+    },
+    "gender": {
+      "sv": "pl",
+      "da": "pl",
+      "nl": "c",
+      "de": "f",
+      "nb": "pl",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "silk",
+    "tier": "core",
+    "gloss": "silk",
+    "forms": {
+      "en": "silk",
+      "sv": "silke",
+      "da": "Silke",
+      "nl": "zijde",
+      "de": "Seide",
+      "af": "sy",
+      "nb": "silke",
+      "is": "silki"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "s-z",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
     "id": "soap",
     "tier": "core",
     "gloss": "soap",
@@ -78,46 +145,6 @@
     }
   },
   {
-    "id": "collar",
-    "tier": "core",
-    "gloss": "collar",
-    "forms": {
-      "en": "collar",
-      "sv": "krage",
-      "da": "Flip",
-      "nl": "boord",
-      "de": "Kragen",
-      "af": "kraag",
-      "nb": "krage",
-      "is": "kragi"
-    },
-    "rules": {
-      "sv": [
-        "c-k"
-      ],
-      "de": [
-        "c-k"
-      ],
-      "af": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k"
-      ],
-      "is": [
-        "c-k"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
     "id": "pipe",
     "tier": "core",
     "gloss": "pipe",
@@ -169,29 +196,6 @@
       "de": "f",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "spectacles",
-    "tier": "core",
-    "gloss": "spectacles",
-    "forms": {
-      "en": "spectacles",
-      "sv": "glasögonen",
-      "da": "Briller",
-      "nl": "bril",
-      "de": "Brille",
-      "af": "bril",
-      "nb": "briller",
-      "is": "gleraugu"
-    },
-    "gender": {
-      "sv": "pl",
-      "da": "pl",
-      "nl": "c",
-      "de": "f",
-      "nb": "pl",
-      "is": "pl"
     }
   },
   {
@@ -317,35 +321,26 @@
     }
   },
   {
-    "id": "belt",
+    "id": "pants",
     "tier": "core",
-    "gloss": "belt",
+    "gloss": "pants",
     "forms": {
-      "en": "belt",
-      "sv": "bälte",
-      "da": "Bælte",
-      "nl": "ceintuur",
-      "de": "Gürtel",
-      "af": "gordel",
-      "nb": "belte",
-      "is": "belti"
-    },
-    "rules": {
-      "sv": [
-        "e-ae",
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ]
+      "en": "pants",
+      "sv": "kalsonger",
+      "da": "Underbukser",
+      "nl": "onderbroek",
+      "de": "Unterhose",
+      "af": "onderbroek",
+      "nb": "underbukse",
+      "is": "nærbuxur"
     },
     "gender": {
-      "sv": "n",
-      "da": "n",
+      "sv": "pl",
+      "da": "pl",
       "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "n"
+      "de": "f",
+      "nb": "c",
+      "is": "pl"
     }
   }
 ]

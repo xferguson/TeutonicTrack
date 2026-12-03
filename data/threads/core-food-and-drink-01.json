@@ -76,7 +76,7 @@
       ]
     },
     "gender": {
-      "sv": "c",
+      "sv": "n",
       "da": "n",
       "nl": "n",
       "de": "n",
@@ -162,6 +162,29 @@
       "nl": "c",
       "de": "m",
       "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "meat",
+    "tier": "core",
+    "gloss": "meat",
+    "forms": {
+      "en": "meat",
+      "sv": "kött",
+      "da": "Kød",
+      "nl": "vlees",
+      "de": "Fleisch",
+      "af": "vleis",
+      "nb": "kjøtt",
+      "is": "kjöt"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
       "is": "n"
     }
   },
@@ -325,34 +348,6 @@
       "de": "f",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "egg",
-    "tier": "core",
-    "gloss": "egg",
-    "forms": {
-      "en": "egg",
-      "sv": "ägg",
-      "da": "Æg",
-      "nl": "ei",
-      "de": "Ei",
-      "af": "eier",
-      "nb": "egg",
-      "is": "egg"
-    },
-    "rules": {
-      "sv": [
-        "e-ae"
-      ]
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "n",
-      "de": "n",
-      "nb": "n",
-      "is": "n"
     }
   }
 ]

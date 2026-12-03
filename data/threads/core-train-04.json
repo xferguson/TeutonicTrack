@@ -1,24 +1,24 @@
 [
   {
-    "id": "cloakroom-2",
+    "id": "fast-train",
     "tier": "core",
-    "gloss": "cloakroom (2)",
+    "gloss": "fast train",
     "forms": {
-      "en": "cloakroom (2)",
-      "sv": "garderob",
-      "da": "Garderobe",
-      "nl": "bagage-depot",
-      "de": "Gepäckabgabe",
-      "af": "bagasiebewaarplek",
-      "nb": "oppbevaring",
-      "is": "farangursgeymsla"
+      "en": "fast train",
+      "sv": "snälltåg",
+      "da": "Iltog",
+      "nl": "sneltrein",
+      "de": "Eilzug",
+      "af": "sneltrein",
+      "nb": "ekspresstog",
+      "is": "hraðlest"
     },
     "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "f",
-      "nb": "c",
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
       "is": "f"
     }
   },
@@ -104,6 +104,40 @@
     }
   },
   {
+    "id": "suitcase",
+    "tier": "core",
+    "gloss": "suitcase",
+    "forms": {
+      "en": "suitcase",
+      "sv": "resväska",
+      "da": "Håndkuffert",
+      "nl": "valies",
+      "de": "Handkoffer",
+      "af": "handkoffer",
+      "nb": "håndkoffert",
+      "is": "handtaska"
+    },
+    "rules": {
+      "da": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
     "id": "smokers",
     "tier": "core",
     "gloss": "smokers",
@@ -121,7 +155,7 @@
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "f",
+      "de": "n",
       "nb": "c",
       "is": "m"
     }
@@ -169,40 +203,6 @@
       "nl": "n",
       "de": "f",
       "nb": "n",
-      "is": "f"
-    }
-  },
-  {
-    "id": "suitcase",
-    "tier": "core",
-    "gloss": "suitcase",
-    "forms": {
-      "en": "suitcase",
-      "sv": "kappsäck",
-      "da": "Håndkuffert",
-      "nl": "valies",
-      "de": "Handkoffer",
-      "af": "handkoffer",
-      "nb": "håndkoffert",
-      "is": "handtaska"
-    },
-    "rules": {
-      "da": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "m",
-      "nb": "c",
       "is": "f"
     }
   },

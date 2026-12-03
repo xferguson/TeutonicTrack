@@ -1,5 +1,28 @@
 [
   {
+    "id": "game",
+    "tier": "core",
+    "gloss": "game",
+    "forms": {
+      "en": "game",
+      "sv": "lek",
+      "da": "Spil",
+      "nl": "spel",
+      "de": "Spiel",
+      "af": "spel",
+      "nb": "lek",
+      "is": "leikur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "picture-2",
     "tier": "core",
     "gloss": "picture (2)",
@@ -146,6 +169,29 @@
     }
   },
   {
+    "id": "government",
+    "tier": "core",
+    "gloss": "government",
+    "forms": {
+      "en": "government",
+      "sv": "regering",
+      "da": "Regering",
+      "nl": "regering",
+      "de": "Regierung",
+      "af": "regering",
+      "nb": "regjering",
+      "is": "ríkisstjórn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
     "id": "war",
     "tier": "core",
     "gloss": "war",
@@ -212,78 +258,6 @@
       "de": "f",
       "nb": "n",
       "is": "m"
-    }
-  },
-  {
-    "id": "idea",
-    "tier": "core",
-    "gloss": "idea",
-    "forms": {
-      "en": "idea",
-      "sv": "idé",
-      "da": "Ide",
-      "nl": "idee",
-      "de": "Idee",
-      "af": "idee",
-      "nb": "idé",
-      "is": "hugmynd"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "price",
-    "tier": "core",
-    "gloss": "price",
-    "forms": {
-      "en": "price",
-      "sv": "pris",
-      "da": "Pris",
-      "nl": "prijs",
-      "de": "Preis",
-      "af": "prys",
-      "nb": "pris",
-      "is": "verð"
-    },
-    "rules": {
-      "sv": [
-        "c-s",
-        "i-i"
-      ],
-      "da": [
-        "c-s",
-        "i-i"
-      ],
-      "nl": [
-        "c-s",
-        "i-ij"
-      ],
-      "de": [
-        "c-s",
-        "i-ei"
-      ],
-      "af": [
-        "c-s",
-        "i-y"
-      ],
-      "nb": [
-        "c-s",
-        "i-i"
-      ]
-    },
-    "gender": {
-      "sv": "n",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "n"
     }
   }
 ]

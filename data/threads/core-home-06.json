@@ -1,5 +1,65 @@
 [
   {
+    "id": "cushion",
+    "tier": "core",
+    "gloss": "cushion",
+    "forms": {
+      "en": "cushion",
+      "sv": "kudde",
+      "da": "Pude",
+      "nl": "kussen",
+      "de": "Kissen",
+      "af": "kussing",
+      "nb": "pute",
+      "is": "púði"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "bucket",
+    "tier": "core",
+    "gloss": "bucket",
+    "forms": {
+      "en": "bucket",
+      "sv": "hink",
+      "da": "Spand",
+      "nl": "emmer",
+      "de": "Eimer",
+      "af": "emmer",
+      "nb": "bøtte",
+      "is": "fata"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
     "id": "flame",
     "tier": "core",
     "gloss": "flame",
@@ -40,6 +100,29 @@
       "de": "f",
       "nb": "c",
       "is": "m"
+    }
+  },
+  {
+    "id": "lavatory",
+    "tier": "core",
+    "gloss": "lavatory",
+    "forms": {
+      "en": "lavatory",
+      "sv": "toalett",
+      "da": "Toilet",
+      "nl": "wc",
+      "de": "Toilette",
+      "af": "toilet",
+      "nb": "toalett",
+      "is": "salerni"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -89,51 +172,6 @@
     }
   },
   {
-    "id": "ash-2",
-    "tier": "core",
-    "gloss": "ash (2)",
-    "forms": {
-      "en": "ash (2)",
-      "sv": "aska",
-      "da": "Aske",
-      "nl": "asch",
-      "de": "Asche",
-      "af": "as",
-      "nb": "aske",
-      "is": "aska"
-    },
-    "rules": {
-      "sv": [
-        "sh-sk",
-        "lost-endings"
-      ],
-      "da": [
-        "sh-sk",
-        "lost-endings"
-      ],
-      "de": [
-        "sh-sch",
-        "lost-endings"
-      ],
-      "nb": [
-        "sh-sk",
-        "lost-endings"
-      ],
-      "is": [
-        "sh-sk",
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
     "id": "basket",
     "tier": "core",
     "gloss": "basket",
@@ -154,6 +192,29 @@
       "de": "m",
       "nb": "c",
       "is": "f"
+    }
+  },
+  {
+    "id": "sheet",
+    "tier": "core",
+    "gloss": "sheet",
+    "forms": {
+      "en": "sheet",
+      "sv": "lakan",
+      "da": "Lagen",
+      "nl": "laken",
+      "de": "Bettlaken",
+      "af": "laken",
+      "nb": "laken",
+      "is": "lak"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -190,83 +251,6 @@
       "de": "m",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "bucket",
-    "tier": "core",
-    "gloss": "bucket",
-    "forms": {
-      "en": "bucket",
-      "sv": "ämbar",
-      "da": "Spand",
-      "nl": "emmer",
-      "de": "Eimer",
-      "af": "emmer",
-      "nb": "bøtte",
-      "is": "fata"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "mattress",
-    "tier": "core",
-    "gloss": "mattress",
-    "forms": {
-      "en": "mattress",
-      "sv": "madrass",
-      "da": "Madras",
-      "nl": "matras",
-      "de": "Matratze",
-      "af": "matras",
-      "nb": "madrass",
-      "is": "dýna"
-    },
-    "rules": {
-      "da": [
-        "t-d"
-      ],
-      "de": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "curtain",
-    "tier": "core",
-    "gloss": "curtain",
-    "forms": {
-      "en": "curtain",
-      "sv": "gardin",
-      "da": "Gardin",
-      "nl": "gordijn",
-      "de": "Vorhang",
-      "af": "gordyn",
-      "nb": "gardin",
-      "is": "gluggatjald"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "n",
-      "de": "m",
-      "nb": "c",
-      "is": "n"
     }
   }
 ]

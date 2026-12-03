@@ -1,179 +1,155 @@
 [
   {
-    "id": "to-save-money",
+    "id": "to-plan",
     "tier": "core",
-    "gloss": "to save (money)",
+    "gloss": "to plan",
     "forms": {
-      "en": "to save (money)",
-      "sv": "spara",
-      "da": "spare",
-      "nl": "sparen",
-      "de": "sparen",
-      "af": "spaar",
-      "nb": "spare",
-      "is": "spara"
+      "en": "to plan",
+      "sv": "planera",
+      "da": "planere",
+      "nl": "plannen",
+      "de": "planen",
+      "af": "beplan",
+      "nb": "planlegge",
+      "is": "áætla"
     },
     "rules": {
       "sv": [
-        "lost-endings"
+        "latin-verbs"
       ],
       "da": [
-        "lost-endings"
+        "latin-verbs"
       ],
       "nl": [
         "lost-endings"
       ],
       "de": [
         "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
       ]
     }
   },
   {
-    "id": "to-keep-preserve",
+    "id": "to-inquire",
     "tier": "core",
-    "gloss": "to keep (preserve)",
+    "gloss": "to inquire",
     "forms": {
-      "en": "to keep (preserve)",
-      "sv": "bevara",
-      "da": "bevare",
-      "nl": "bewaren",
-      "de": "(auf) bewahren",
-      "af": "bewaar",
-      "nb": "bevare",
-      "is": "varðveita"
+      "en": "to inquire",
+      "sv": "fråga",
+      "da": "spørge",
+      "nl": "vragen",
+      "de": "fragen",
+      "af": "navraag doen",
+      "nb": "spørre",
+      "is": "spyrjast fyrir"
     }
   },
   {
-    "id": "to-pull",
+    "id": "to-suit",
     "tier": "core",
-    "gloss": "to pull",
+    "gloss": "to suit",
     "forms": {
-      "en": "to pull",
-      "sv": "draga",
-      "da": "trække",
-      "nl": "trekken",
-      "de": "ziehen",
-      "af": "trek",
-      "nb": "trekke",
-      "is": "toga"
+      "en": "to suit",
+      "sv": "passa",
+      "da": "passe",
+      "nl": "passen",
+      "de": "passen",
+      "af": "pas",
+      "nb": "passe",
+      "is": "passa"
     }
   },
   {
-    "id": "to-imagine",
+    "id": "to-lie-down",
     "tier": "core",
-    "gloss": "to imagine",
+    "gloss": "to lie down",
     "forms": {
-      "en": "to imagine",
-      "sv": "föreställa sig",
-      "da": "forestille",
-      "nl": "zich voorstellen",
-      "de": "sich vorstellen",
-      "af": "voorstel",
-      "nb": "forestille seg",
-      "is": "ímynda sér"
+      "en": "to lie down",
+      "sv": "lägga sig",
+      "da": "lægge sig",
+      "nl": "gaan liggen",
+      "de": "sich hinlegen",
+      "af": "gaan lê",
+      "nb": "legge seg",
+      "is": "leggjast"
     }
   },
   {
-    "id": "to-rely-on",
+    "id": "to-correct",
     "tier": "core",
-    "gloss": "to rely on",
+    "gloss": "to correct",
     "forms": {
-      "en": "to rely on",
-      "sv": "lita på",
-      "da": "stole på",
-      "nl": "vertrouwen op",
-      "de": "sich verlassen auf",
-      "af": "staatmaak op",
-      "nb": "stole på",
-      "is": "treysta á"
+      "en": "to correct",
+      "sv": "rätta",
+      "da": "rette",
+      "nl": "verbeteren",
+      "de": "verbessern",
+      "af": "verbeter",
+      "nb": "rette",
+      "is": "leiðrétta"
     }
   },
   {
-    "id": "to-laugh",
+    "id": "to-shut",
     "tier": "core",
-    "gloss": "to laugh",
+    "gloss": "to shut",
     "forms": {
-      "en": "to laugh",
-      "sv": "skratta",
-      "da": "le",
-      "nl": "lachen",
-      "de": "lachen",
-      "af": "lag",
-      "nb": "le",
-      "is": "hlæja"
-    },
-    "rules": {
-      "nl": [
-        "gh-ch",
-        "lost-endings"
-      ],
-      "de": [
-        "gh-ch",
-        "lost-endings"
-      ],
-      "af": [
-        "gh-ch"
-      ],
-      "is": [
-        "h-loss",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-stop-cause-to-stop",
-    "tier": "core",
-    "gloss": "to stop (cause to stop)",
-    "forms": {
-      "en": "to stop (cause to stop)",
-      "sv": "stoppa",
-      "da": "stoppe",
-      "nl": "aanhouden",
-      "de": "anhalten",
-      "af": "stop",
-      "nb": "stoppe",
-      "is": "stöðva"
+      "en": "to shut",
+      "sv": "stänga",
+      "da": "lukke",
+      "nl": "sluiten",
+      "de": "schließen",
+      "af": "sluit",
+      "nb": "lukke",
+      "is": "loka"
     },
     "rules": {
       "sv": [
         "lost-endings"
       ],
-      "da": [
+      "nl": [
         "lost-endings"
       ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
+      "de": [
+        "t-ss",
+        "sh-sch",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-love",
+    "id": "to-call-shout-for",
     "tier": "core",
-    "gloss": "to love",
+    "gloss": "to call (shout for)",
     "forms": {
-      "en": "to love",
-      "sv": "älska",
-      "da": "elske",
-      "nl": "beminnen",
-      "de": "lieben",
-      "af": "bemin",
-      "nb": "elske",
-      "is": "elska"
+      "en": "to call (shout for)",
+      "sv": "ropa",
+      "da": "råbe",
+      "nl": "roepen",
+      "de": "rufen",
+      "af": "roep",
+      "nb": "rope",
+      "is": "kalla"
     },
     "rules": {
-      "de": [
-        "v-b",
+      "is": [
+        "c-k",
         "lost-endings"
       ]
+    }
+  },
+  {
+    "id": "to-serve",
+    "tier": "core",
+    "gloss": "to serve",
+    "forms": {
+      "en": "to serve",
+      "sv": "tjäna",
+      "da": "tjene",
+      "nl": "dienen",
+      "de": "dienen",
+      "af": "dien",
+      "nb": "tjene",
+      "is": "þjóna"
     }
   }
 ]

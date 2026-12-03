@@ -1,112 +1,37 @@
 [
   {
-    "id": "food",
+    "id": "criticism",
     "tier": "core",
-    "gloss": "food",
+    "gloss": "criticism",
     "forms": {
-      "en": "food",
-      "sv": "näring",
-      "da": "Næring",
-      "nl": "voedsel",
-      "de": "Nahrung",
-      "af": "kos",
-      "nb": "mat",
-      "is": "matur"
-    },
-    "rules": {
-      "nl": [
-        "f-v",
-        "oo-oe"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "f",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "weapon",
-    "tier": "core",
-    "gloss": "weapon",
-    "forms": {
-      "en": "weapon",
-      "sv": "vapen",
-      "da": "Våben",
-      "nl": "wapen",
-      "de": "Waffe",
-      "af": "wapen",
-      "nb": "våpen",
-      "is": "vopn"
+      "en": "criticism",
+      "sv": "kritik",
+      "da": "Kritik",
+      "nl": "kritiek",
+      "de": "Kritik",
+      "af": "kritiek",
+      "nb": "kritikk",
+      "is": "gagnrýni"
     },
     "rules": {
       "sv": [
-        "w-v"
+        "c-k"
       ],
       "da": [
-        "w-v",
-        "ee-aa",
-        "p-b"
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
       ],
       "de": [
-        "p-f"
+        "c-k"
+      ],
+      "af": [
+        "c-k"
       ],
       "nb": [
-        "w-v",
-        "ee-aa"
-      ],
-      "is": [
-        "w-v"
+        "c-k"
       ]
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "n",
-      "de": "f",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
-    "id": "relation",
-    "tier": "core",
-    "gloss": "relation",
-    "forms": {
-      "en": "relation",
-      "sv": "förhållande",
-      "da": "Forhold",
-      "nl": "verhouding",
-      "de": "Beziehung",
-      "af": "verhouding",
-      "nb": "forhold",
-      "is": "samband"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "f",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
-    "id": "debt",
-    "tier": "core",
-    "gloss": "debt",
-    "forms": {
-      "en": "debt",
-      "sv": "skuld",
-      "da": "Gæld",
-      "nl": "schuld",
-      "de": "Schuld",
-      "af": "skuld",
-      "nb": "gjeld",
-      "is": "skuld"
     },
     "gender": {
       "sv": "c",
@@ -118,41 +43,52 @@
     }
   },
   {
-    "id": "condition-state",
+    "id": "confidence",
     "tier": "core",
-    "gloss": "condition (state)",
+    "gloss": "confidence",
     "forms": {
-      "en": "condition (state)",
-      "sv": "tillstånd",
-      "da": "Tilstand",
-      "nl": "toestand",
-      "de": "Zustand",
-      "af": "toestand",
-      "nb": "tilstand",
-      "is": "ástand"
+      "en": "confidence",
+      "sv": "förtroende",
+      "da": "Tillid",
+      "nl": "vertrouwen",
+      "de": "Vertrauen",
+      "af": "vertroue",
+      "nb": "tillit",
+      "is": "traust"
     },
     "gender": {
       "sv": "n",
       "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
       "is": "n"
     }
   },
   {
-    "id": "science",
+    "id": "press",
     "tier": "core",
-    "gloss": "science",
+    "gloss": "press",
     "forms": {
-      "en": "science",
-      "sv": "vetenskap",
-      "da": "Videnskab",
-      "nl": "wetenschap",
-      "de": "Wissenschaft",
-      "af": "wetenskap",
-      "nb": "vitenskap",
-      "is": "vísindi"
+      "en": "press",
+      "sv": "press",
+      "da": "Presse",
+      "nl": "pers",
+      "de": "Presse",
+      "af": "pers",
+      "nb": "presse",
+      "is": "fjölmiðlar"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -164,41 +100,64 @@
     }
   },
   {
-    "id": "growth",
+    "id": "tax",
     "tier": "core",
-    "gloss": "growth",
+    "gloss": "tax",
     "forms": {
-      "en": "growth",
-      "sv": "växt",
-      "da": "Vækst",
-      "nl": "groei",
-      "de": "Wachstum",
-      "af": "groei",
-      "nb": "vekst",
-      "is": "vöxtur"
+      "en": "tax",
+      "sv": "skatt",
+      "da": "Skat",
+      "nl": "belasting",
+      "de": "Steuer",
+      "af": "belasting",
+      "nb": "skatt",
+      "is": "skattur"
     },
     "gender": {
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "n",
+      "de": "f",
       "nb": "c",
       "is": "m"
     }
   },
   {
-    "id": "doubt",
+    "id": "protection",
     "tier": "core",
-    "gloss": "doubt",
+    "gloss": "protection",
     "forms": {
-      "en": "doubt",
-      "sv": "tvivel",
-      "da": "Tvivl",
-      "nl": "twijfel",
-      "de": "Zweifel",
-      "af": "twyfel",
-      "nb": "tvil",
-      "is": "efi"
+      "en": "protection",
+      "sv": "skydd",
+      "da": "Beskyttelse",
+      "nl": "bescherming",
+      "de": "Schutz",
+      "af": "beskerming",
+      "nb": "beskyttelse",
+      "is": "vernd"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "courage",
+    "tier": "core",
+    "gloss": "courage",
+    "forms": {
+      "en": "courage",
+      "sv": "mod",
+      "da": "Mod",
+      "nl": "moed",
+      "de": "Mut",
+      "af": "moed",
+      "nb": "mot",
+      "is": "hugrekki"
     },
     "rules": {
       "is": [
@@ -207,9 +166,66 @@
     },
     "gender": {
       "sv": "n",
-      "da": "c",
+      "da": "n",
       "nl": "c",
       "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "hate",
+    "tier": "core",
+    "gloss": "hate",
+    "forms": {
+      "en": "hate",
+      "sv": "hat",
+      "da": "Had",
+      "nl": "haat",
+      "de": "Hass",
+      "af": "haat",
+      "nb": "hat",
+      "is": "hatur"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "de": [
+        "t-ss"
+      ],
+      "is": [
+        "is-ur"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "disease",
+    "tier": "core",
+    "gloss": "disease",
+    "forms": {
+      "en": "disease",
+      "sv": "sjukdom",
+      "da": "Sygdom",
+      "nl": "ziekte",
+      "de": "Krankheit",
+      "af": "siekte",
+      "nb": "sykdom",
+      "is": "sjúkdómur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
       "nb": "c",
       "is": "m"
     }

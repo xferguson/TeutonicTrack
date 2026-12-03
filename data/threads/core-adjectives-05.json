@@ -1,5 +1,58 @@
 [
   {
+    "id": "black",
+    "tier": "core",
+    "gloss": "black",
+    "forms": {
+      "en": "black",
+      "sv": "svart",
+      "da": "sort",
+      "nl": "zwart",
+      "de": "schwarz",
+      "af": "swart",
+      "nb": "svart",
+      "is": "svartur"
+    }
+  },
+  {
+    "id": "early-adj",
+    "tier": "core",
+    "gloss": "early (adjective)",
+    "forms": {
+      "en": "early (adjective)",
+      "sv": "tidig",
+      "da": "tidlig",
+      "nl": "vroeg",
+      "de": "früh",
+      "af": "vroeg",
+      "nb": "tidlig",
+      "is": "snemmbúinn"
+    }
+  },
+  {
+    "id": "strong",
+    "tier": "core",
+    "gloss": "strong",
+    "forms": {
+      "en": "strong",
+      "sv": "stark",
+      "da": "stærk",
+      "nl": "sterk",
+      "de": "stark",
+      "af": "sterk",
+      "nb": "sterk",
+      "is": "sterkur"
+    },
+    "rules": {
+      "de": [
+        "st-sht"
+      ],
+      "is": [
+        "is-ur"
+      ]
+    }
+  },
+  {
     "id": "late-adj",
     "tier": "core",
     "gloss": "late (adjective)",
@@ -91,65 +144,6 @@
     "rules": {
       "sv": [
         "e-ae"
-      ]
-    }
-  },
-  {
-    "id": "simple",
-    "tier": "core",
-    "gloss": "simple",
-    "forms": {
-      "en": "simple",
-      "sv": "enkel",
-      "da": "enkelt",
-      "nl": "eenvoudig",
-      "de": "einfach",
-      "af": "eenvoudig",
-      "nb": "enkel",
-      "is": "einfaldur"
-    }
-  },
-  {
-    "id": "hard",
-    "tier": "core",
-    "gloss": "hard",
-    "forms": {
-      "en": "hard",
-      "sv": "hård",
-      "da": "hård",
-      "nl": "hard",
-      "de": "hart",
-      "af": "hard",
-      "nb": "hard",
-      "is": "harður"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ],
-      "is": [
-        "d-eth",
-        "is-ur"
-      ]
-    }
-  },
-  {
-    "id": "public",
-    "tier": "core",
-    "gloss": "public",
-    "forms": {
-      "en": "public",
-      "sv": "offentlig",
-      "da": "offentlig",
-      "nl": "publiek",
-      "de": "öffentlich",
-      "af": "openbaar",
-      "nb": "offentlig",
-      "is": "opinber"
-    },
-    "rules": {
-      "nl": [
-        "c-k"
       ]
     }
   }

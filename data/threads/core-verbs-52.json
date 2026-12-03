@@ -1,94 +1,17 @@
 [
   {
-    "id": "to-vomit",
+    "id": "to-spell",
     "tier": "core",
-    "gloss": "to vomit",
+    "gloss": "to spell",
     "forms": {
-      "en": "to vomit",
-      "sv": "kräkas",
-      "da": "kaste op",
-      "nl": "braken",
-      "de": "sich erbrechen",
-      "af": "opgooi",
-      "nb": "kaste opp",
-      "is": "æla"
-    }
-  },
-  {
-    "id": "to-reserve",
-    "tier": "core",
-    "gloss": "to reserve",
-    "forms": {
-      "en": "to reserve",
-      "sv": "reservera",
-      "da": "reservere",
-      "nl": "reserveeren",
-      "de": "reservieren",
-      "af": "bespreek",
-      "nb": "reservere",
-      "is": "bóka"
-    },
-    "rules": {
-      "sv": [
-        "latin-verbs"
-      ],
-      "da": [
-        "latin-verbs"
-      ],
-      "nl": [
-        "latin-verbs"
-      ],
-      "de": [
-        "latin-verbs"
-      ],
-      "nb": [
-        "latin-verbs"
-      ]
-    }
-  },
-  {
-    "id": "to-pour",
-    "tier": "core",
-    "gloss": "to pour",
-    "forms": {
-      "en": "to pour",
-      "sv": "gjuta",
-      "da": "øse",
-      "nl": "gieten",
-      "de": "gießen",
-      "af": "gooi",
-      "nb": "helle",
-      "is": "hella"
-    }
-  },
-  {
-    "id": "to-belong-to",
-    "tier": "core",
-    "gloss": "to belong to",
-    "forms": {
-      "en": "to belong to",
-      "sv": "tillhöra",
-      "da": "tilhøre",
-      "nl": "behooren",
-      "de": "gehören",
-      "af": "behoort aan",
-      "nb": "tilhøre",
-      "is": "tilheyra"
-    }
-  },
-  {
-    "id": "to-cough",
-    "tier": "core",
-    "gloss": "to cough",
-    "forms": {
-      "en": "to cough",
-      "sv": "hosta",
-      "da": "hoste",
-      "nl": "hoesten",
-      "de": "husten",
-      "af": "hoes",
-      "nb": "hoste",
-      "is": "hósta"
+      "en": "to spell",
+      "sv": "stava",
+      "da": "stave",
+      "nl": "spellen",
+      "de": "buchstabieren",
+      "af": "spel",
+      "nb": "stave",
+      "is": "stafa"
     },
     "rules": {
       "sv": [
@@ -98,9 +21,6 @@
         "lost-endings"
       ],
       "nl": [
-        "lost-endings"
-      ],
-      "de": [
         "lost-endings"
       ],
       "nb": [
@@ -112,62 +32,147 @@
     }
   },
   {
-    "id": "to-shave",
+    "id": "to-mate",
     "tier": "core",
-    "gloss": "to shave",
+    "gloss": "to mate",
     "forms": {
-      "en": "to shave",
-      "sv": "raka sig",
-      "da": "barbere sig",
-      "nl": "zich scheren",
-      "de": "sich rasieren",
-      "af": "skeer",
-      "nb": "barbere seg",
-      "is": "raka sig"
+      "en": "to mate",
+      "sv": "para",
+      "da": "parre sig",
+      "nl": "paren",
+      "de": "sich paaren",
+      "af": "paar",
+      "nb": "pare seg",
+      "is": "para sig"
+    }
+  },
+  {
+    "id": "to-search",
+    "tier": "core",
+    "gloss": "to search",
+    "forms": {
+      "en": "to search",
+      "sv": "genomsöka",
+      "da": "gennemsøge",
+      "nl": "doorzoeken",
+      "de": "durchsuchen",
+      "af": "deursoek",
+      "nb": "gjennomsøke",
+      "is": "leita"
     },
     "rules": {
       "nl": [
-        "sh-sch",
-        "lost-endings"
-      ],
-      "af": [
-        "sh-sk"
+        "ea-oo"
       ]
     }
   },
   {
-    "id": "to-snow",
+    "id": "to-deduce",
     "tier": "core",
-    "gloss": "to snow",
+    "gloss": "to deduce",
     "forms": {
-      "en": "to snow",
-      "sv": "snöa",
-      "da": "sne",
-      "nl": "sneeuwen",
-      "de": "schneien",
-      "af": "sneeu",
-      "nb": "snø",
-      "is": "snjóa"
+      "en": "to deduce",
+      "sv": "sluta",
+      "da": "slutte",
+      "nl": "afleiden",
+      "de": "schließen",
+      "af": "aflei",
+      "nb": "utlede",
+      "is": "álykta"
     },
     "rules": {
-      "de": [
-        "s-sch"
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },
   {
-    "id": "to-revolt",
+    "id": "to-express-oneself",
     "tier": "core",
-    "gloss": "to revolt",
+    "gloss": "to express oneself",
     "forms": {
-      "en": "to revolt",
-      "sv": "uppresa sig",
-      "da": "ejse sig",
-      "nl": "opstaan",
-      "de": "sich erheben",
-      "af": "opstaan",
-      "nb": "gjøre opprør",
-      "is": "gera uppreisn"
+      "en": "to express oneself",
+      "sv": "uttrycka sig",
+      "da": "udtrykke sig",
+      "nl": "zich uitdrukken",
+      "de": "sich ausdrücken",
+      "af": "uitdruk",
+      "nb": "uttrykke seg",
+      "is": "tjá sig"
+    }
+  },
+  {
+    "id": "to-calculate",
+    "tier": "core",
+    "gloss": "to calculate",
+    "forms": {
+      "en": "to calculate",
+      "sv": "beräkna",
+      "da": "beregne",
+      "nl": "berekenen",
+      "de": "berechnen",
+      "af": "bereken",
+      "nb": "beregne",
+      "is": "reikna"
+    }
+  },
+  {
+    "id": "to-grind",
+    "tier": "core",
+    "gloss": "to grind",
+    "forms": {
+      "en": "to grind",
+      "sv": "mala",
+      "da": "male",
+      "nl": "malen",
+      "de": "mahlen",
+      "af": "maal",
+      "nb": "male",
+      "is": "mala"
+    }
+  },
+  {
+    "id": "to-stroke",
+    "tier": "core",
+    "gloss": "to stroke",
+    "forms": {
+      "en": "to stroke",
+      "sv": "stryka",
+      "da": "stryge",
+      "nl": "strijken",
+      "de": "streicheln",
+      "af": "streel",
+      "nb": "stryke",
+      "is": "strjúka"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "k-g",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "k-ch",
+        "st-sht",
+        "o-ei"
+      ],
+      "af": [
+        "o-ee"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   }
 ]

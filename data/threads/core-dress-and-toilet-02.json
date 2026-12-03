@@ -8,7 +8,7 @@
       "sv": "byxor",
       "da": "Bukser",
       "nl": "broek",
-      "de": "Hosen",
+      "de": "Hose",
       "af": "broek",
       "nb": "bukse",
       "is": "buxur"
@@ -17,7 +17,7 @@
       "sv": "pl",
       "da": "pl",
       "nl": "c",
-      "de": "pl",
+      "de": "f",
       "nb": "c",
       "is": "pl"
     }
@@ -129,6 +129,38 @@
     }
   },
   {
+    "id": "belt",
+    "tier": "core",
+    "gloss": "belt",
+    "forms": {
+      "en": "belt",
+      "sv": "bälte",
+      "da": "Bælte",
+      "nl": "riem",
+      "de": "Gürtel",
+      "af": "gordel",
+      "nb": "belte",
+      "is": "belti"
+    },
+    "rules": {
+      "sv": [
+        "e-ae",
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
     "id": "cap",
     "tier": "core",
     "gloss": "cap",
@@ -180,6 +212,29 @@
     }
   },
   {
+    "id": "tie",
+    "tier": "core",
+    "gloss": "tie",
+    "forms": {
+      "en": "tie",
+      "sv": "slips",
+      "da": "Slips",
+      "nl": "das",
+      "de": "Schlips",
+      "af": "das",
+      "nb": "slips",
+      "is": "bindi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
     "id": "wool",
     "tier": "core",
     "gloss": "wool",
@@ -217,73 +272,6 @@
       "de": "f",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "tie",
-    "tier": "core",
-    "gloss": "tie",
-    "forms": {
-      "en": "tie",
-      "sv": "halsduk",
-      "da": "Slips",
-      "nl": "das",
-      "de": "Schlips",
-      "af": "das",
-      "nb": "slips",
-      "is": "bindi"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "silk",
-    "tier": "core",
-    "gloss": "silk",
-    "forms": {
-      "en": "silk",
-      "sv": "silke",
-      "da": "Silke",
-      "nl": "zijde",
-      "de": "Seide",
-      "af": "sy",
-      "nb": "silke",
-      "is": "silki"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "nl": [
-        "s-z",
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "n",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "n"
     }
   }
 ]

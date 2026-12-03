@@ -1,5 +1,83 @@
 [
   {
+    "id": "postman",
+    "tier": "core",
+    "gloss": "postman",
+    "forms": {
+      "en": "postman",
+      "sv": "brevbärare",
+      "da": "Postbud",
+      "nl": "postbode",
+      "de": "Briefträger",
+      "af": "posbode",
+      "nb": "postbud",
+      "is": "póstburðarmaður"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "shoemaker",
+    "tier": "core",
+    "gloss": "shoemaker",
+    "forms": {
+      "en": "shoemaker",
+      "sv": "skomakare",
+      "da": "Skomager",
+      "nl": "schoenmaker",
+      "de": "Schuhmacher",
+      "af": "skoenmaker",
+      "nb": "skomaker",
+      "is": "skósmiður"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk",
+        "lost-endings",
+        "er-are"
+      ],
+      "da": [
+        "sh-sk",
+        "k-g"
+      ],
+      "nl": [
+        "sh-sch"
+      ],
+      "de": [
+        "k-ch",
+        "sh-sch"
+      ],
+      "af": [
+        "sh-sk"
+      ],
+      "nb": [
+        "sh-sk"
+      ],
+      "is": [
+        "sh-sk"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "jeweler",
     "tier": "core",
     "gloss": "jeweler",
@@ -20,69 +98,6 @@
       "de": "m",
       "nb": "c",
       "is": "m"
-    }
-  },
-  {
-    "id": "dairy",
-    "tier": "core",
-    "gloss": "dairy",
-    "forms": {
-      "en": "dairy",
-      "sv": "mjölkbod",
-      "da": "Mejeri",
-      "nl": "melkinrichting",
-      "de": "Michgeschäft",
-      "af": "melkery",
-      "nb": "meieri",
-      "is": "mjólkurbú"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "c",
-      "de": "n",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
-    "id": "confectionery",
-    "tier": "core",
-    "gloss": "confectionery",
-    "forms": {
-      "en": "confectionery",
-      "sv": "konditori",
-      "da": "Konditori",
-      "nl": "suikerbakkerij",
-      "de": "Konditorei",
-      "af": "banketbakkery",
-      "nb": "konditori",
-      "is": "kondítorí"
-    },
-    "rules": {
-      "sv": [
-        "c-k"
-      ],
-      "da": [
-        "c-k"
-      ],
-      "de": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k"
-      ],
-      "is": [
-        "c-k"
-      ]
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "f",
-      "nb": "n",
-      "is": "n"
     }
   },
   {
@@ -137,21 +152,38 @@
     }
   },
   {
-    "id": "laundry",
+    "id": "confectionery",
     "tier": "core",
-    "gloss": "laundry",
+    "gloss": "confectionery",
     "forms": {
-      "en": "laundry",
-      "sv": "tvättinrättning",
-      "da": "Vaskeri",
-      "nl": "wasscherij",
-      "de": "Waschanstalt",
-      "af": "wassery",
-      "nb": "vaskeri",
-      "is": "þvottahús"
+      "en": "confectionery",
+      "sv": "konditori",
+      "da": "Konditori",
+      "nl": "banketbakkerij",
+      "de": "Konditorei",
+      "af": "banketbakkery",
+      "nb": "konditori",
+      "is": "kondítorí"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
     },
     "gender": {
-      "sv": "c",
+      "sv": "n",
       "da": "n",
       "nl": "c",
       "de": "f",

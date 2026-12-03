@@ -1,126 +1,32 @@
 [
   {
-    "id": "painful",
+    "id": "innocent",
     "tier": "core",
-    "gloss": "painful",
+    "gloss": "innocent",
     "forms": {
-      "en": "painful",
-      "sv": "smärtful",
-      "da": "smertelig",
-      "nl": "pijnlijk",
-      "de": "schmerzhaft",
-      "af": "pynlik",
-      "nb": "smertefull",
-      "is": "sársaukafullur"
+      "en": "innocent",
+      "sv": "oskyldig",
+      "da": "uskyldig",
+      "nl": "onschuldig",
+      "de": "unschuldig",
+      "af": "onskuldig",
+      "nb": "uskyldig",
+      "is": "saklaus"
     }
   },
   {
-    "id": "mutual",
+    "id": "medical",
     "tier": "core",
-    "gloss": "mutual",
+    "gloss": "medical",
     "forms": {
-      "en": "mutual",
-      "sv": "ömsesidig",
-      "da": "gensidig",
-      "nl": "wederzijdsch",
-      "de": "gegenseitig",
-      "af": "wedersyds",
-      "nb": "gjensidig",
-      "is": "gagnkvæmur"
-    }
-  },
-  {
-    "id": "valuable",
-    "tier": "core",
-    "gloss": "valuable",
-    "forms": {
-      "en": "valuable",
-      "sv": "värdefull",
-      "da": "værdifuld",
-      "nl": "kostbaar",
-      "de": "wertvoll",
-      "af": "waardevol",
-      "nb": "verdifull",
-      "is": "verðmætur"
-    }
-  },
-  {
-    "id": "liquid-adj",
-    "tier": "core",
-    "gloss": "liquid (adjective)",
-    "forms": {
-      "en": "liquid (adjective)",
-      "sv": "flytande",
-      "da": "flydende",
-      "nl": "vloeibaar",
-      "de": "flüssig",
-      "af": "vloeibaar",
-      "nb": "flytende",
-      "is": "fljótandi"
-    }
-  },
-  {
-    "id": "daily",
-    "tier": "core",
-    "gloss": "daily",
-    "forms": {
-      "en": "daily",
-      "sv": "daglig",
-      "da": "daglig",
-      "nl": "dagelijksch",
-      "de": "täglich",
-      "af": "daagliks",
-      "nb": "daglig",
-      "is": "daglegur"
-    },
-    "rules": {
-      "sv": [
-        "ay-ag",
-        "ly-lich"
-      ],
-      "da": [
-        "ay-ag",
-        "ly-lich"
-      ],
-      "nl": [
-        "ay-ag"
-      ],
-      "de": [
-        "d-t",
-        "ay-ag",
-        "ly-lich"
-      ],
-      "af": [
-        "ay-ag"
-      ],
-      "nb": [
-        "ay-ag",
-        "ly-lich"
-      ],
-      "is": [
-        "ay-ag",
-        "ly-lich"
-      ]
-    }
-  },
-  {
-    "id": "necessary",
-    "tier": "core",
-    "gloss": "necessary",
-    "forms": {
-      "en": "necessary",
-      "sv": "nödvändig",
-      "da": "nødvendig",
-      "nl": "noodig",
-      "de": "nötig",
-      "af": "nodig",
-      "nb": "nødvendig",
-      "is": "nauðsynlegur"
-    },
-    "rules": {
-      "is": [
-        "c-s"
-      ]
+      "en": "medical",
+      "sv": "medicinsk",
+      "da": "medicinsk",
+      "nl": "geneeskundig",
+      "de": "medizinisch",
+      "af": "medies",
+      "nb": "medisinsk",
+      "is": "læknisfræðilegur"
     }
   },
   {
@@ -130,7 +36,7 @@
     "forms": {
       "en": "dirty",
       "sv": "smutsig",
-      "da": "snavset",
+      "da": "beskidt",
       "nl": "vuil",
       "de": "schmutzig",
       "af": "vuil",
@@ -147,22 +53,82 @@
     }
   },
   {
-    "id": "principal",
+    "id": "sensitive",
     "tier": "core",
-    "gloss": "principal",
+    "gloss": "sensitive",
     "forms": {
-      "en": "principal",
-      "sv": "huvudsaklig",
-      "da": "hovedsagelig",
-      "nl": "hoofdzakelijk",
-      "de": "wichtigst",
-      "af": "vernaamste",
-      "nb": "viktigst",
-      "is": "helstur"
+      "en": "sensitive",
+      "sv": "känslig",
+      "da": "følsom",
+      "nl": "gevoelig",
+      "de": "empfindlich",
+      "af": "gevoelig",
+      "nb": "følsom",
+      "is": "viðkvæmur"
+    }
+  },
+  {
+    "id": "lazy",
+    "tier": "core",
+    "gloss": "lazy",
+    "forms": {
+      "en": "lazy",
+      "sv": "lat",
+      "da": "doven",
+      "nl": "lui",
+      "de": "faul",
+      "af": "lui",
+      "nb": "lat",
+      "is": "latur"
+    }
+  },
+  {
+    "id": "valuable",
+    "tier": "core",
+    "gloss": "valuable",
+    "forms": {
+      "en": "valuable",
+      "sv": "värdefull",
+      "da": "værdifuld",
+      "nl": "waardevol",
+      "de": "wertvoll",
+      "af": "waardevol",
+      "nb": "verdifull",
+      "is": "verðmætur"
+    }
+  },
+  {
+    "id": "valid",
+    "tier": "core",
+    "gloss": "valid",
+    "forms": {
+      "en": "valid",
+      "sv": "giltig",
+      "da": "gyldig",
+      "nl": "geldig",
+      "de": "gültig",
+      "af": "geldig",
+      "nb": "gyldig",
+      "is": "gildur"
+    }
+  },
+  {
+    "id": "smooth",
+    "tier": "core",
+    "gloss": "smooth",
+    "forms": {
+      "en": "smooth",
+      "sv": "slät",
+      "da": "glat",
+      "nl": "glad",
+      "de": "glatt",
+      "af": "glad",
+      "nb": "glatt",
+      "is": "sléttur"
     },
     "rules": {
-      "nl": [
-        "c-s"
+      "is": [
+        "is-ur"
       ]
     }
   }

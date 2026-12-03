@@ -1,19 +1,59 @@
 [
   {
-    "id": "to-foresee",
+    "id": "to-scratch",
     "tier": "core",
-    "gloss": "to foresee",
+    "gloss": "to scratch",
     "forms": {
-      "en": "to foresee",
-      "sv": "förutse",
-      "da": "forudse",
-      "nl": "voorzien",
-      "de": "voraussehen",
-      "af": "voorsien",
-      "nb": "forutse",
-      "is": "sjá fyrir"
+      "en": "to scratch",
+      "sv": "klia",
+      "da": "kradse",
+      "nl": "schrabben",
+      "de": "kratzen",
+      "af": "krap",
+      "nb": "klø",
+      "is": "klóra"
     },
     "rules": {
+      "da": [
+        "c-k",
+        "t-d",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "t-tz",
+        "c-k",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-forecast",
+    "tier": "core",
+    "gloss": "to forecast",
+    "forms": {
+      "en": "to forecast",
+      "sv": "förutsäga",
+      "da": "forudsige",
+      "nl": "voorspellen",
+      "de": "voraussagen",
+      "af": "voorspel",
+      "nb": "forutsi",
+      "is": "spá"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "nl": [
         "f-v"
       ],
@@ -23,150 +63,98 @@
     }
   },
   {
-    "id": "to-exclude",
+    "id": "to-inherit",
     "tier": "core",
-    "gloss": "to exclude",
+    "gloss": "to inherit",
     "forms": {
-      "en": "to exclude",
-      "sv": "utestänga",
-      "da": "udelukke",
-      "nl": "uitsluiten",
-      "de": "ausschließen",
-      "af": "uitsluit",
-      "nb": "utelukke",
-      "is": "útiloka"
-    },
-    "rules": {
-      "sv": [
-        "e-ae"
-      ]
+      "en": "to inherit",
+      "sv": "ärva",
+      "da": "arve",
+      "nl": "erven",
+      "de": "erben",
+      "af": "erf",
+      "nb": "arve",
+      "is": "erfa"
     }
   },
   {
-    "id": "to-postpone",
+    "id": "to-admire",
     "tier": "core",
-    "gloss": "to postpone",
+    "gloss": "to admire",
     "forms": {
-      "en": "to postpone",
-      "sv": "uppskjuta",
-      "da": "udsætte",
-      "nl": "uitstellen",
-      "de": "verschieben",
-      "af": "uitstel",
-      "nb": "utsette",
-      "is": "fresta"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ]
+      "en": "to admire",
+      "sv": "beundra",
+      "da": "beundre",
+      "nl": "bewonderen",
+      "de": "bewundern",
+      "af": "bewonder",
+      "nb": "beundre",
+      "is": "dást að"
     }
   },
   {
-    "id": "to-drown",
+    "id": "to-hurry",
     "tier": "core",
-    "gloss": "to drown",
+    "gloss": "to hurry",
     "forms": {
-      "en": "to drown",
-      "sv": "drunkna",
-      "da": "drukne",
-      "nl": "verdrinken",
-      "de": "ertrinken",
-      "af": "verdrink",
-      "nb": "drukne",
-      "is": "drukkna"
+      "en": "to hurry",
+      "sv": "skynda sig",
+      "da": "skynde sig",
+      "nl": "zich haasten",
+      "de": "sich beeilen",
+      "af": "haas maak",
+      "nb": "skynde seg",
+      "is": "flýta sér"
+    }
+  },
+  {
+    "id": "to-stick",
+    "tier": "core",
+    "gloss": "to stick",
+    "forms": {
+      "en": "to stick",
+      "sv": "klibba",
+      "da": "klæbe",
+      "nl": "kleven",
+      "de": "kleben",
+      "af": "kleef",
+      "nb": "klistre",
+      "is": "festast"
+    }
+  },
+  {
+    "id": "to-worship",
+    "tier": "core",
+    "gloss": "to worship",
+    "forms": {
+      "en": "to worship",
+      "sv": "dyrka",
+      "da": "dyrke",
+      "nl": "vereren",
+      "de": "verehren",
+      "af": "aanbid",
+      "nb": "dyrke",
+      "is": "tilbiðja"
     },
     "rules": {
-      "sv": [
-        "ou-u",
-        "lost-endings"
-      ],
-      "da": [
-        "ou-u",
-        "lost-endings"
-      ],
-      "nb": [
-        "ou-u",
-        "lost-endings"
-      ],
       "is": [
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-split",
+    "id": "to-tolerate",
     "tier": "core",
-    "gloss": "to split",
+    "gloss": "to tolerate",
     "forms": {
-      "en": "to split",
-      "sv": "klyva",
-      "da": "spalte",
-      "nl": "splijten",
-      "de": "spalten",
-      "af": "kloof",
-      "nb": "splitte",
-      "is": "kljúfa"
-    },
-    "rules": {
-      "da": [
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "st-sht",
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-disappoint",
-    "tier": "core",
-    "gloss": "to disappoint",
-    "forms": {
-      "en": "to disappoint",
-      "sv": "svika",
-      "da": "skuffe",
-      "nl": "teleurstellen",
-      "de": "enttäuschen",
-      "af": "teleurstel",
-      "nb": "skuffe",
-      "is": "valda vonbrigðum"
-    }
-  },
-  {
-    "id": "to-alight-from",
-    "tier": "core",
-    "gloss": "to alight from",
-    "forms": {
-      "en": "to alight from",
-      "sv": "stiga ur",
-      "da": "stige ud",
-      "nl": "uitstijgen",
-      "de": "aussteigen",
-      "af": "uitklim",
-      "nb": "gå av",
-      "is": "stíga út"
-    }
-  },
-  {
-    "id": "to-roast",
-    "tier": "core",
-    "gloss": "to roast",
-    "forms": {
-      "en": "to roast",
-      "sv": "steka",
-      "da": "stege",
-      "nl": "braden",
-      "de": "braten",
-      "af": "braai",
-      "nb": "steke",
-      "is": "steikja"
+      "en": "to tolerate",
+      "sv": "tåla",
+      "da": "tåle",
+      "nl": "dulden",
+      "de": "dulden",
+      "af": "verdra",
+      "nb": "tåle",
+      "is": "umbera"
     }
   }
 ]

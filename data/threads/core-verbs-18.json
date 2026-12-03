@@ -1,32 +1,138 @@
 [
   {
-    "id": "to-remain",
+    "id": "to-exist",
     "tier": "core",
-    "gloss": "to remain",
+    "gloss": "to exist",
     "forms": {
-      "en": "to remain",
-      "sv": "förbliva",
-      "da": "forblive",
-      "nl": "blijven",
-      "de": "bleiben",
-      "af": "bly",
-      "nb": "forbli",
-      "is": "vera kyrr"
+      "en": "to exist",
+      "sv": "existera",
+      "da": "eksistere",
+      "nl": "bestaan",
+      "de": "bestehen",
+      "af": "bestaan",
+      "nb": "eksistere",
+      "is": "vera til"
+    },
+    "rules": {
+      "sv": [
+        "latin-verbs"
+      ],
+      "da": [
+        "x-ks",
+        "latin-verbs"
+      ],
+      "nb": [
+        "x-ks",
+        "latin-verbs"
+      ]
     }
   },
   {
-    "id": "to-fetch",
+    "id": "to-spend-money",
     "tier": "core",
-    "gloss": "to fetch",
+    "gloss": "to spend (money)",
     "forms": {
-      "en": "to fetch",
-      "sv": "hämta",
-      "da": "hente",
-      "nl": "halen",
-      "de": "holen",
-      "af": "gaan haal",
-      "nb": "hente",
-      "is": "sækja"
+      "en": "to spend (money)",
+      "sv": "spendera",
+      "da": "bruge",
+      "nl": "uitgeven",
+      "de": "ausgeben",
+      "af": "bestee",
+      "nb": "bruke",
+      "is": "eyða"
+    },
+    "rules": {
+      "sv": [
+        "latin-verbs"
+      ]
+    }
+  },
+  {
+    "id": "to-develop-intrans",
+    "tier": "core",
+    "gloss": "to develop (intrans.)",
+    "forms": {
+      "en": "to develop (intrans.)",
+      "sv": "utveckla sig",
+      "da": "udvikle sig",
+      "nl": "zich ontwikkelen",
+      "de": "sich entwickeln",
+      "af": "ontwikkel",
+      "nb": "utvikle seg",
+      "is": "þróast"
+    }
+  },
+  {
+    "id": "to-fly",
+    "tier": "core",
+    "gloss": "to fly",
+    "forms": {
+      "en": "to fly",
+      "sv": "flyga",
+      "da": "flyve",
+      "nl": "vliegen",
+      "de": "fliegen",
+      "af": "vlieg",
+      "nb": "fly",
+      "is": "fljúga"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "to-study",
+    "tier": "core",
+    "gloss": "to study",
+    "forms": {
+      "en": "to study",
+      "sv": "studera",
+      "da": "studere",
+      "nl": "studeren",
+      "de": "studieren",
+      "af": "studeer",
+      "nb": "studere",
+      "is": "nema"
+    },
+    "rules": {
+      "de": [
+        "st-sht"
+      ]
+    }
+  },
+  {
+    "id": "to-move-shift",
+    "tier": "core",
+    "gloss": "to move (shift)",
+    "forms": {
+      "en": "to move (shift)",
+      "sv": "flytta på",
+      "da": "rykke",
+      "nl": "verschuiven",
+      "de": "rücken",
+      "af": "skuif",
+      "nb": "flytte",
+      "is": "færa"
+    }
+  },
+  {
+    "id": "to-avoid",
+    "tier": "core",
+    "gloss": "to avoid",
+    "forms": {
+      "en": "to avoid",
+      "sv": "undvika",
+      "da": "undgå",
+      "nl": "vermijden",
+      "de": "vermeiden",
+      "af": "vermy",
+      "nb": "unngå",
+      "is": "forðast"
     }
   },
   {
@@ -35,167 +141,13 @@
     "gloss": "to take away",
     "forms": {
       "en": "to take away",
-      "sv": "taga bort",
+      "sv": "ta bort",
       "da": "tage bort",
-      "nl": "wegnemem",
+      "nl": "wegnemen",
       "de": "wegnehmen",
       "af": "wegneem",
       "nb": "ta bort",
       "is": "taka burt"
-    }
-  },
-  {
-    "id": "to-catch",
-    "tier": "core",
-    "gloss": "to catch",
-    "forms": {
-      "en": "to catch",
-      "sv": "fånga",
-      "da": "fange",
-      "nl": "vangen",
-      "de": "fangen",
-      "af": "vang",
-      "nb": "fange",
-      "is": "ná"
-    }
-  },
-  {
-    "id": "to-pack",
-    "tier": "core",
-    "gloss": "to pack",
-    "forms": {
-      "en": "to pack",
-      "sv": "packa",
-      "da": "pakke",
-      "nl": "pakken",
-      "de": "packen",
-      "af": "pak",
-      "nb": "pakke",
-      "is": "pakka"
-    },
-    "rules": {
-      "sv": [
-        "c-k",
-        "lost-endings"
-      ],
-      "da": [
-        "c-k",
-        "lost-endings"
-      ],
-      "nl": [
-        "c-k",
-        "lost-endings"
-      ],
-      "de": [
-        "c-k",
-        "lost-endings"
-      ],
-      "af": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k",
-        "lost-endings"
-      ],
-      "is": [
-        "c-k",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-celebrate",
-    "tier": "core",
-    "gloss": "to celebrate",
-    "forms": {
-      "en": "to celebrate",
-      "sv": "fira",
-      "da": "fejre",
-      "nl": "vieren",
-      "de": "feiern",
-      "af": "vier",
-      "nb": "feire",
-      "is": "fagna"
-    }
-  },
-  {
-    "id": "to-hang-trans",
-    "tier": "core",
-    "gloss": "to hang (trans.)",
-    "forms": {
-      "en": "to hang (trans.)",
-      "sv": "hänga",
-      "da": "hænge",
-      "nl": "hangen",
-      "de": "hängen",
-      "af": "hang",
-      "nb": "henge",
-      "is": "hengja"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-dance",
-    "tier": "core",
-    "gloss": "to dance",
-    "forms": {
-      "en": "to dance",
-      "sv": "dansa",
-      "da": "danse",
-      "nl": "dansen",
-      "de": "tanzen",
-      "af": "dans",
-      "nb": "danse",
-      "is": "dansa"
-    },
-    "rules": {
-      "sv": [
-        "c-s",
-        "lost-endings"
-      ],
-      "da": [
-        "c-s",
-        "lost-endings"
-      ],
-      "nl": [
-        "c-s",
-        "lost-endings"
-      ],
-      "de": [
-        "d-t",
-        "c-s",
-        "lost-endings"
-      ],
-      "af": [
-        "c-s"
-      ],
-      "nb": [
-        "c-s",
-        "lost-endings"
-      ],
-      "is": [
-        "c-s",
-        "lost-endings"
-      ]
     }
   }
 ]

@@ -1,157 +1,171 @@
 [
   {
-    "id": "to-advise",
+    "id": "to-sign",
     "tier": "core",
-    "gloss": "to advise",
+    "gloss": "to sign",
     "forms": {
-      "en": "to advise",
-      "sv": "råda",
-      "da": "råde",
-      "nl": "raden",
-      "de": "raten",
-      "af": "raai",
-      "nb": "råde",
-      "is": "ráðleggja"
+      "en": "to sign",
+      "sv": "underteckna",
+      "da": "underskrive",
+      "nl": "ondertekenen",
+      "de": "unterschreiben",
+      "af": "onderteken",
+      "nb": "underskrive",
+      "is": "undirrita"
     }
   },
   {
-    "id": "to-organize",
+    "id": "to-ring-intrans",
     "tier": "core",
-    "gloss": "to organize",
+    "gloss": "to ring (intrans.)",
     "forms": {
-      "en": "to organize",
-      "sv": "organisera",
-      "da": "organisere",
-      "nl": "organiseeren",
-      "de": "organisieren",
-      "af": "organiseer",
-      "nb": "organisere",
-      "is": "skipa til"
+      "en": "to ring (intrans.)",
+      "sv": "ringa",
+      "da": "klinge",
+      "nl": "luiden",
+      "de": "läuten",
+      "af": "lui",
+      "nb": "ringe",
+      "is": "hljóma"
     },
     "rules": {
       "sv": [
-        "i-i",
-        "latin-verbs"
-      ],
-      "da": [
-        "i-i",
-        "latin-verbs"
-      ],
-      "nl": [
-        "latin-verbs"
-      ],
-      "de": [
-        "latin-verbs"
-      ],
-      "af": [
-        "latin-verbs"
+        "lost-endings"
       ],
       "nb": [
-        "i-i",
-        "latin-verbs"
-      ]
-    }
-  },
-  {
-    "id": "to-shoot-dead",
-    "tier": "core",
-    "gloss": "to shoot dead",
-    "forms": {
-      "en": "to shoot dead",
-      "sv": "skjuta ihjäl",
-      "da": "ihjelskyde",
-      "nl": "doodschieten",
-      "de": "erschießen",
-      "af": "doodskiet",
-      "nb": "skyte ned",
-      "is": "skjóta til bana"
-    },
-    "rules": {
-      "nl": [
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-let",
+    "id": "to-kiss",
     "tier": "core",
-    "gloss": "to let",
+    "gloss": "to kiss",
     "forms": {
-      "en": "to let",
-      "sv": "uthyra",
-      "da": "udleje",
-      "nl": "verhuren",
-      "de": "vermieten",
-      "af": "verhuur",
-      "nb": "leie ut",
-      "is": "leigja út"
-    }
-  },
-  {
-    "id": "to-punish",
-    "tier": "core",
-    "gloss": "to punish",
-    "forms": {
-      "en": "to punish",
-      "sv": "straffa",
-      "da": "straffe",
-      "nl": "straffen",
-      "de": "(be)strafen",
-      "af": "straf",
-      "nb": "straffe",
-      "is": "refsa"
-    }
-  },
-  {
-    "id": "to-possess",
-    "tier": "core",
-    "gloss": "to possess",
-    "forms": {
-      "en": "to possess",
-      "sv": "besitte",
-      "da": "besidde",
-      "nl": "bezitten",
-      "de": "besitzen",
-      "af": "besit",
-      "nb": "besitte",
-      "is": "eiga"
-    }
-  },
-  {
-    "id": "to-be-ashamed-of",
-    "tier": "core",
-    "gloss": "to be ashamed of",
-    "forms": {
-      "en": "to be ashamed of",
-      "sv": "skämmas för",
-      "da": "skamme sig over",
-      "nl": "zich schamen over",
-      "de": "sich schämen",
-      "af": "skaam wees oor",
-      "nb": "skamme seg over",
-      "is": "skammast sín fyrir"
-    }
-  },
-  {
-    "id": "to-flow",
-    "tier": "core",
-    "gloss": "to flow",
-    "forms": {
-      "en": "to flow",
-      "sv": "flyta",
-      "da": "flyde",
-      "nl": "vloeien",
-      "de": "fließen",
-      "af": "vloei",
-      "nb": "flyte",
-      "is": "renna"
+      "en": "to kiss",
+      "sv": "kyssa",
+      "da": "kysse",
+      "nl": "kussen",
+      "de": "küssen",
+      "af": "soen",
+      "nb": "kysse",
+      "is": "kyssa"
     },
     "rules": {
-      "nl": [
-        "f-v"
+      "sv": [
+        "short-i-y",
+        "lost-endings"
       ],
-      "af": [
-        "f-v"
+      "da": [
+        "short-i-y",
+        "lost-endings"
+      ],
+      "nl": [
+        "short-i-u",
+        "lost-endings"
+      ],
+      "de": [
+        "short-i-ue",
+        "lost-endings"
+      ],
+      "nb": [
+        "short-i-y",
+        "lost-endings"
+      ],
+      "is": [
+        "short-i-y",
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-doubt",
+    "tier": "core",
+    "gloss": "to doubt",
+    "forms": {
+      "en": "to doubt",
+      "sv": "tvivla",
+      "da": "tvivle",
+      "nl": "twijfelen",
+      "de": "zweifeln",
+      "af": "twyfel",
+      "nb": "tvile",
+      "is": "efast"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-behave",
+    "tier": "core",
+    "gloss": "to behave",
+    "forms": {
+      "en": "to behave",
+      "sv": "uppföra sig",
+      "da": "opføre sig",
+      "nl": "zich gedragen",
+      "de": "sich benehmen",
+      "af": "gedra",
+      "nb": "oppføre seg",
+      "is": "hegða sér"
+    }
+  },
+  {
+    "id": "to-wrap-up",
+    "tier": "core",
+    "gloss": "to wrap up",
+    "forms": {
+      "en": "to wrap up",
+      "sv": "packa in",
+      "da": "pakke ind",
+      "nl": "inpakken",
+      "de": "einpacken",
+      "af": "toedraai",
+      "nb": "pakke inn",
+      "is": "pakka inn"
+    }
+  },
+  {
+    "id": "to-fall-in-love-with",
+    "tier": "core",
+    "gloss": "to fall in love with",
+    "forms": {
+      "en": "to fall in love with",
+      "sv": "förälska sig",
+      "da": "forelske sig",
+      "nl": "verliefd worden op",
+      "de": "sich verlieben in",
+      "af": "verlief raak op",
+      "nb": "forelske seg i",
+      "is": "verða ástfanginn af"
+    }
+  },
+  {
+    "id": "to-design",
+    "tier": "core",
+    "gloss": "to design",
+    "forms": {
+      "en": "to design",
+      "sv": "planlägga",
+      "da": "planlægge",
+      "nl": "ontwerpen",
+      "de": "entwerfen",
+      "af": "ontwerp",
+      "nb": "utforme",
+      "is": "hanna"
+    },
+    "rules": {
+      "nb": [
+        "lost-endings"
       ]
     }
   }

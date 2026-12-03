@@ -1,40 +1,40 @@
 [
   {
-    "id": "change-alteration",
+    "id": "sex",
     "tier": "core",
-    "gloss": "change (alteration)",
+    "gloss": "sex",
     "forms": {
-      "en": "change (alteration)",
-      "sv": "förändring",
-      "da": "Forandring",
-      "nl": "verandering",
-      "de": "Veränderung",
-      "af": "verandering",
-      "nb": "endring",
-      "is": "breyting"
+      "en": "sex",
+      "sv": "kön",
+      "da": "Køn",
+      "nl": "geslacht",
+      "de": "Geschlecht",
+      "af": "geslag",
+      "nb": "kjønn",
+      "is": "kyn"
     },
     "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
-    "id": "degree",
+    "id": "damage",
     "tier": "core",
-    "gloss": "degree",
+    "gloss": "damage",
     "forms": {
-      "en": "degree",
-      "sv": "grad",
-      "da": "Grad",
-      "nl": "graad",
-      "de": "Grad",
-      "af": "graad",
-      "nb": "grad",
-      "is": "stig"
+      "en": "damage",
+      "sv": "skada",
+      "da": "Skade",
+      "nl": "schade",
+      "de": "Schaden",
+      "af": "skade",
+      "nb": "skade",
+      "is": "skaði"
     },
     "gender": {
       "sv": "c",
@@ -42,22 +42,22 @@
       "nl": "c",
       "de": "m",
       "nb": "c",
-      "is": "n"
+      "is": "m"
     }
   },
   {
-    "id": "story-2",
+    "id": "army",
     "tier": "core",
-    "gloss": "story (2)",
+    "gloss": "army",
     "forms": {
-      "en": "story (2)",
-      "sv": "berättelse",
-      "da": "Fortælling",
-      "nl": "verhaal",
-      "de": "Erzählung",
-      "af": "verhaal",
-      "nb": "fortelling",
-      "is": "saga"
+      "en": "army",
+      "sv": "armé",
+      "da": "Hær",
+      "nl": "leger",
+      "de": "Armee",
+      "af": "leër",
+      "nb": "hær",
+      "is": "her"
     },
     "gender": {
       "sv": "c",
@@ -65,50 +65,22 @@
       "nl": "n",
       "de": "f",
       "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "half",
-    "tier": "core",
-    "gloss": "half",
-    "forms": {
-      "en": "half",
-      "sv": "hälft",
-      "da": "Halvdel",
-      "nl": "helft",
-      "de": "Hälfte",
-      "af": "helfte",
-      "nb": "halvdel",
-      "is": "helmingur"
-    },
-    "rules": {
-      "de": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
       "is": "m"
     }
   },
   {
-    "id": "victory",
+    "id": "struggle",
     "tier": "core",
-    "gloss": "victory",
+    "gloss": "struggle",
     "forms": {
-      "en": "victory",
-      "sv": "seger",
-      "da": "Sejr",
-      "nl": "overwinning",
-      "de": "Sieg",
-      "af": "oorwinning",
-      "nb": "seier",
-      "is": "sigur"
+      "en": "struggle",
+      "sv": "kamp",
+      "da": "Kamp",
+      "nl": "strijd",
+      "de": "Kampf",
+      "af": "stryd",
+      "nb": "kamp",
+      "is": "barátta"
     },
     "gender": {
       "sv": "c",
@@ -116,26 +88,29 @@
       "nl": "c",
       "de": "m",
       "nb": "c",
-      "is": "m"
+      "is": "f"
     }
   },
   {
-    "id": "point-sharp-end",
+    "id": "freedom",
     "tier": "core",
-    "gloss": "point (sharp end)",
+    "gloss": "freedom",
     "forms": {
-      "en": "point (sharp end)",
-      "sv": "spets",
-      "da": "Spids",
-      "nl": "punt",
-      "de": "Spitza",
-      "af": "punt",
-      "nb": "spiss",
-      "is": "oddur"
+      "en": "freedom",
+      "sv": "frihet",
+      "da": "Frihed",
+      "nl": "vrijheid",
+      "de": "Freiheit",
+      "af": "vryheid",
+      "nb": "frihet",
+      "is": "frelsi"
     },
     "rules": {
-      "de": [
-        "lost-endings"
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
       ]
     },
     "gender": {
@@ -144,51 +119,88 @@
       "nl": "c",
       "de": "f",
       "nb": "c",
-      "is": "m"
+      "is": "n"
     }
   },
   {
-    "id": "size",
+    "id": "test",
     "tier": "core",
-    "gloss": "size",
+    "gloss": "test",
     "forms": {
-      "en": "size",
-      "sv": "storlek",
-      "da": "Størrelse",
-      "nl": "grootte",
-      "de": "Grösse",
-      "af": "grootte",
-      "nb": "størrelse",
-      "is": "stærð"
+      "en": "test",
+      "sv": "prov",
+      "da": "Prøve",
+      "nl": "toets",
+      "de": "Prüfung",
+      "af": "toets",
+      "nb": "prøve",
+      "is": "próf"
     },
     "gender": {
-      "sv": "c",
+      "sv": "n",
       "da": "c",
       "nl": "c",
       "de": "f",
       "nb": "c",
-      "is": "f"
+      "is": "n"
     }
   },
   {
-    "id": "truth",
+    "id": "measure",
     "tier": "core",
-    "gloss": "truth",
+    "gloss": "measure",
     "forms": {
-      "en": "truth",
-      "sv": "sanning",
-      "da": "Sandhed",
-      "nl": "waarheid",
-      "de": "Wahrheit",
-      "af": "waarheid",
-      "nb": "sannhet",
-      "is": "sannleikur"
+      "en": "measure",
+      "sv": "mått",
+      "da": "Mål",
+      "nl": "maat",
+      "de": "Maß",
+      "af": "maat",
+      "nb": "mål",
+      "is": "mál"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "song",
+    "tier": "core",
+    "gloss": "song",
+    "forms": {
+      "en": "song",
+      "sv": "sång",
+      "da": "Sang",
+      "nl": "lied",
+      "de": "Lied",
+      "af": "lied",
+      "nb": "sang",
+      "is": "söngur"
+    },
+    "rules": {
+      "sv": [
+        "o-a-ng"
+      ],
+      "da": [
+        "o-a-ng"
+      ],
+      "nb": [
+        "o-a-ng"
+      ],
+      "is": [
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "c",
       "da": "c",
-      "nl": "c",
-      "de": "f",
+      "nl": "n",
+      "de": "n",
       "nb": "c",
       "is": "m"
     }

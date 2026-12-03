@@ -50,6 +50,33 @@
     }
   },
   {
+    "id": "fast-firm",
+    "tier": "core",
+    "gloss": "fast (firm)",
+    "forms": {
+      "en": "fast (firm)",
+      "sv": "fast",
+      "da": "fast",
+      "nl": "vast",
+      "de": "fest",
+      "af": "vas",
+      "nb": "fast",
+      "is": "fastur"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v",
+        "st-s"
+      ],
+      "is": [
+        "is-ur"
+      ]
+    }
+  },
+  {
     "id": "bad",
     "tier": "core",
     "gloss": "bad",
@@ -73,7 +100,7 @@
       "sv": "vit",
       "da": "hvid",
       "nl": "wit",
-      "de": "weiss",
+      "de": "weiß",
       "af": "wit",
       "nb": "hvit",
       "is": "hvítur"
@@ -186,29 +213,6 @@
       "is": [
         "ght-tt",
         "is-ur"
-      ]
-    }
-  },
-  {
-    "id": "open",
-    "tier": "core",
-    "gloss": "open",
-    "forms": {
-      "en": "open",
-      "sv": "öppen",
-      "da": "åben",
-      "nl": "open",
-      "de": "offen",
-      "af": "oop",
-      "nb": "åpen",
-      "is": "opinn"
-    },
-    "rules": {
-      "da": [
-        "p-b"
-      ],
-      "de": [
-        "p-f"
       ]
     }
   }

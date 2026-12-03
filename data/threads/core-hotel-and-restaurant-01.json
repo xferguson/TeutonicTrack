@@ -7,7 +7,7 @@
       "en": "office",
       "sv": "kontor",
       "da": "Kontor",
-      "nl": "Kantoor",
+      "nl": "kantoor",
       "de": "Büro",
       "af": "kantoor",
       "nb": "kontor",
@@ -33,7 +33,7 @@
     "gloss": "hotel",
     "forms": {
       "en": "hotel",
-      "sv": "hotel",
+      "sv": "hotell",
       "da": "Hotel",
       "nl": "hotel",
       "de": "Hotel",
@@ -97,6 +97,29 @@
     }
   },
   {
+    "id": "manager",
+    "tier": "core",
+    "gloss": "manager",
+    "forms": {
+      "en": "manager",
+      "sv": "direktör",
+      "da": "Direktør",
+      "nl": "directeur",
+      "de": "Direktor",
+      "af": "bestuurder",
+      "nb": "direktør",
+      "is": "forstjóri"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "bill",
     "tier": "core",
     "gloss": "bill",
@@ -115,29 +138,6 @@
       "da": "c",
       "nl": "c",
       "de": "f",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "manager",
-    "tier": "core",
-    "gloss": "manager",
-    "forms": {
-      "en": "manager",
-      "sv": "direktör",
-      "da": "Bestyrer",
-      "nl": "directeur",
-      "de": "Direktor",
-      "af": "bestuurder",
-      "nb": "direktør",
-      "is": "forstjóri"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
       "nb": "c",
       "is": "m"
     }

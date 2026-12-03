@@ -1,5 +1,28 @@
 [
   {
+    "id": "traveler",
+    "tier": "core",
+    "gloss": "traveler",
+    "forms": {
+      "en": "traveler",
+      "sv": "resande",
+      "da": "Rejsende",
+      "nl": "reiziger",
+      "de": "Reisende",
+      "af": "reisiger",
+      "nb": "reisende",
+      "is": "ferðamaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "publisher",
     "tier": "core",
     "gloss": "publisher",
@@ -8,7 +31,7 @@
       "sv": "förläggare",
       "da": "Forlægger",
       "nl": "uitgever",
-      "de": "Der Verleger",
+      "de": "Verleger",
       "af": "uitgewer",
       "nb": "forlegger",
       "is": "útgefandi"
@@ -23,6 +46,7 @@
       "sv": "c",
       "da": "c",
       "nl": "c",
+      "de": "m",
       "nb": "c",
       "is": "m"
     }
@@ -74,6 +98,123 @@
     }
   },
   {
+    "id": "mechanic",
+    "tier": "core",
+    "gloss": "mechanic",
+    "forms": {
+      "en": "mechanic",
+      "sv": "mekaniker",
+      "da": "Mekaniker",
+      "nl": "monteur",
+      "de": "Mechaniker",
+      "af": "werktuigkundige",
+      "nb": "mekaniker",
+      "is": "vélvirki"
+    },
+    "rules": {
+      "sv": [
+        "ch-k",
+        "c-k"
+      ],
+      "da": [
+        "ch-k",
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k",
+        "c-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "cook",
+    "tier": "core",
+    "gloss": "cook",
+    "forms": {
+      "en": "cook",
+      "sv": "kokerska",
+      "da": "Kok",
+      "nl": "kokkin",
+      "de": "Köchin",
+      "af": "kokkin",
+      "nb": "kokk",
+      "is": "matreiðslukona"
+    },
+    "rules": {
+      "da": [
+        "c-k",
+        "oo-o"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "k-ch",
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k",
+        "oo-o"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "hairdresser",
+    "tier": "core",
+    "gloss": "hairdresser",
+    "forms": {
+      "en": "hairdresser",
+      "sv": "frisör",
+      "da": "Frisør",
+      "nl": "kapper",
+      "de": "Friseur",
+      "af": "haarkapper",
+      "nb": "frisør",
+      "is": "hárgreiðslumaður"
+    },
+    "rules": {
+      "af": [
+        "ee-aa"
+      ],
+      "is": [
+        "ee-aa"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "tailor",
     "tier": "core",
     "gloss": "tailor",
@@ -114,134 +255,6 @@
       "af": "slagter",
       "nb": "slakter",
       "is": "slátrari"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "gardener",
-    "tier": "core",
-    "gloss": "gardener",
-    "forms": {
-      "en": "gardener",
-      "sv": "trädgårdsmästare",
-      "da": "Gartner",
-      "nl": "tuinman",
-      "de": "Gärtner",
-      "af": "tuinier",
-      "nb": "gartner",
-      "is": "garðyrkjumaður"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ],
-      "is": [
-        "d-eth"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "clerk",
-    "tier": "core",
-    "gloss": "clerk",
-    "forms": {
-      "en": "clerk",
-      "sv": "kontorist",
-      "da": "Kontorist",
-      "nl": "klerk",
-      "de": "Angestellte",
-      "af": "klerk",
-      "nb": "kontorist",
-      "is": "skrifstofumaður"
-    },
-    "rules": {
-      "nl": [
-        "c-k"
-      ],
-      "af": [
-        "c-k"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "cook",
-    "tier": "core",
-    "gloss": "cook",
-    "forms": {
-      "en": "cook",
-      "sv": "kokerska",
-      "da": "Kokkepige",
-      "nl": "keukenmeid",
-      "de": "Köchin",
-      "af": "kokkin",
-      "nb": "kokk",
-      "is": "matreiðslukona"
-    },
-    "rules": {
-      "da": [
-        "c-k",
-        "oo-o"
-      ],
-      "nl": [
-        "c-k"
-      ],
-      "de": [
-        "k-ch",
-        "c-k"
-      ],
-      "af": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k",
-        "oo-o"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "chemist",
-    "tier": "core",
-    "gloss": "chemist",
-    "forms": {
-      "en": "chemist",
-      "sv": "apotekare",
-      "da": "Apoteker",
-      "nl": "apotheker",
-      "de": "Apotheker",
-      "af": "apteker",
-      "nb": "apoteker",
-      "is": "lyfsali"
     },
     "gender": {
       "sv": "c",

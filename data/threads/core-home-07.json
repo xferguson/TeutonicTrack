@@ -1,5 +1,59 @@
 [
   {
+    "id": "mattress",
+    "tier": "core",
+    "gloss": "mattress",
+    "forms": {
+      "en": "mattress",
+      "sv": "madrass",
+      "da": "Madras",
+      "nl": "matras",
+      "de": "Matratze",
+      "af": "matras",
+      "nb": "madrass",
+      "is": "dýna"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "de": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "curtain",
+    "tier": "core",
+    "gloss": "curtain",
+    "forms": {
+      "en": "curtain",
+      "sv": "gardin",
+      "da": "Gardin",
+      "nl": "gordijn",
+      "de": "Vorhang",
+      "af": "gordyn",
+      "nb": "gardin",
+      "is": "gluggatjald"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
     "id": "broom",
     "tier": "core",
     "gloss": "broom",
@@ -43,6 +97,29 @@
       "de": "n",
       "nb": "n",
       "is": "n"
+    }
+  },
+  {
+    "id": "pillow",
+    "tier": "core",
+    "gloss": "pillow",
+    "forms": {
+      "en": "pillow",
+      "sv": "huvudkudde",
+      "da": "Pude",
+      "nl": "kussen",
+      "de": "Kopfkissen",
+      "af": "kopkussing",
+      "nb": "hodepute",
+      "is": "koddi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -133,7 +210,7 @@
       "en": "paper basket",
       "sv": "papperskorg",
       "da": "Papirkurv",
-      "nl": "prullemand",
+      "nl": "prullenbak",
       "de": "Papierkorb",
       "af": "snippermandjie",
       "nb": "papirkurv",
@@ -144,88 +221,6 @@
       "da": "c",
       "nl": "c",
       "de": "m",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "hearth",
-    "tier": "core",
-    "gloss": "hearth",
-    "forms": {
-      "en": "hearth",
-      "sv": "eldstad",
-      "da": "Arnested",
-      "nl": "haard",
-      "de": "Herd",
-      "af": "haard",
-      "nb": "ildsted",
-      "is": "arinn"
-    },
-    "rules": {
-      "nl": [
-        "th-d",
-        "ee-aa"
-      ],
-      "de": [
-        "th-d"
-      ],
-      "af": [
-        "th-d",
-        "ee-aa"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "m"
-    }
-  },
-  {
-    "id": "sheet",
-    "tier": "core",
-    "gloss": "sheet",
-    "forms": {
-      "en": "sheet",
-      "sv": "lakan",
-      "da": "Lagen",
-      "nl": "laken",
-      "de": "Bettuch",
-      "af": "laken",
-      "nb": "laken",
-      "is": "lak"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "n",
-      "de": "n",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
-    "id": "blind-roller",
-    "tier": "core",
-    "gloss": "blind (roller)",
-    "forms": {
-      "en": "blind (roller)",
-      "sv": "rullgardin",
-      "da": "Rullegardin",
-      "nl": "rolgordijn",
-      "de": "Rollgardine",
-      "af": "rolgordyn",
-      "nb": "rullegardin",
-      "is": "rúllugardína"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "n",
-      "de": "f",
       "nb": "c",
       "is": "f"
     }

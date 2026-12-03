@@ -1,43 +1,89 @@
 [
   {
-    "id": "occupation",
+    "id": "contents",
     "tier": "core",
-    "gloss": "occupation",
+    "gloss": "contents",
     "forms": {
-      "en": "occupation",
-      "sv": "yrke",
-      "da": "Stilling",
-      "nl": "beroep",
-      "de": "Beruf",
-      "af": "beroep",
-      "nb": "yrke",
-      "is": "starf"
+      "en": "contents",
+      "sv": "innehåll",
+      "da": "Indhold",
+      "nl": "inhoud",
+      "de": "Inhalt",
+      "af": "inhoud",
+      "nb": "innhold",
+      "is": "innihald"
     },
     "gender": {
       "sv": "n",
-      "da": "c",
-      "nl": "n",
+      "da": "n",
+      "nl": "c",
       "de": "m",
       "nb": "n",
       "is": "n"
     }
   },
   {
-    "id": "secret-noun",
+    "id": "comparison",
     "tier": "core",
-    "gloss": "secret (noun)",
+    "gloss": "comparison",
     "forms": {
-      "en": "secret (noun)",
-      "sv": "hemlighet",
-      "da": "Hemmelighed",
-      "nl": "geheim",
-      "de": "Geheimnis",
-      "af": "geheim",
-      "nb": "hemmelighet",
-      "is": "leyndarmál"
+      "en": "comparison",
+      "sv": "jämförelse",
+      "da": "Sammenligning",
+      "nl": "vergelijking",
+      "de": "Vergleich",
+      "af": "vergelyking",
+      "nb": "sammenligning",
+      "is": "samanburður"
     },
     "gender": {
       "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "reason",
+    "tier": "core",
+    "gloss": "reason",
+    "forms": {
+      "en": "reason",
+      "sv": "förnuft",
+      "da": "Fornuft",
+      "nl": "verstand",
+      "de": "Vernunft",
+      "af": "rede",
+      "nb": "fornuft",
+      "is": "skynsemi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "sample",
+    "tier": "core",
+    "gloss": "sample",
+    "forms": {
+      "en": "sample",
+      "sv": "prov",
+      "da": "Prøve",
+      "nl": "monster",
+      "de": "Muster",
+      "af": "monster",
+      "nb": "prøve",
+      "is": "sýnishorn"
+    },
+    "gender": {
+      "sv": "n",
       "da": "c",
       "nl": "n",
       "de": "n",
@@ -46,28 +92,35 @@
     }
   },
   {
-    "id": "gift",
+    "id": "income",
     "tier": "core",
-    "gloss": "gift",
+    "gloss": "income",
     "forms": {
-      "en": "gift",
-      "sv": "gåva",
-      "da": "Gave",
-      "nl": "geschenk",
-      "de": "Geschenk",
-      "af": "geskenk",
-      "nb": "gave",
-      "is": "gjöf"
+      "en": "income",
+      "sv": "inkomst",
+      "da": "Indkomst",
+      "nl": "inkomen",
+      "de": "Einkommen",
+      "af": "inkomste",
+      "nb": "inntekt",
+      "is": "tekjur"
     },
     "rules": {
       "sv": [
-        "lost-endings"
+        "c-k"
       ],
       "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k",
         "lost-endings"
       ],
-      "nb": [
-        "lost-endings"
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
       ]
     },
     "gender": {
@@ -76,100 +129,41 @@
       "nl": "n",
       "de": "n",
       "nb": "c",
-      "is": "f"
+      "is": "pl"
     }
   },
   {
-    "id": "accident-chance-event",
+    "id": "flight-escape",
     "tier": "core",
-    "gloss": "accident (chance event)",
+    "gloss": "flight (escape)",
     "forms": {
-      "en": "accident (chance event)",
-      "sv": "händelse",
-      "da": "Tilfælde",
-      "nl": "toeval",
-      "de": "Zufall",
-      "af": "toeval",
-      "nb": "tilfeldighet",
-      "is": "tilviljun"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "n",
-      "de": "m",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "speech",
-    "tier": "core",
-    "gloss": "speech",
-    "forms": {
-      "en": "speech",
-      "sv": "tal",
-      "da": "Tale",
-      "nl": "redevoering",
-      "de": "Rede",
-      "af": "toespraak",
-      "nb": "tale",
-      "is": "ræða"
+      "en": "flight (escape)",
+      "sv": "flykt",
+      "da": "Flugt",
+      "nl": "vlucht",
+      "de": "Flucht",
+      "af": "vlug",
+      "nb": "flukt",
+      "is": "flótti"
     },
     "rules": {
-      "af": [
-        "ee-umlaut"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "translation",
-    "tier": "core",
-    "gloss": "translation",
-    "forms": {
-      "en": "translation",
-      "sv": "översättning",
-      "da": "Oversættelse",
-      "nl": "vertaling",
-      "de": "Übersetzung",
-      "af": "vertaling",
-      "nb": "oversettelse",
-      "is": "þýðing"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "lie",
-    "tier": "core",
-    "gloss": "lie",
-    "forms": {
-      "en": "lie",
-      "sv": "lögn",
-      "da": "Løgn",
-      "nl": "leugen",
-      "de": "Lüge",
-      "af": "leuen",
-      "nb": "løgn",
-      "is": "lygi"
-    },
-    "rules": {
-      "is": [
+      "sv": [
         "ee-ju"
+      ],
+      "nl": [
+        "f-v",
+        "gh-ch"
+      ],
+      "de": [
+        "gh-ch"
+      ],
+      "af": [
+        "f-v",
+        "gh-ch"
+      ],
+      "is": [
+        "ght-tt",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -178,35 +172,53 @@
       "nl": "c",
       "de": "f",
       "nb": "c",
-      "is": "f"
+      "is": "m"
     }
   },
   {
-    "id": "crime",
+    "id": "environment",
     "tier": "core",
-    "gloss": "crime",
+    "gloss": "environment",
     "forms": {
-      "en": "crime",
-      "sv": "brott",
-      "da": "Forbrydelse",
-      "nl": "misdaad",
-      "de": "Verbrechen",
-      "af": "misdaad",
-      "nb": "forbrytelse",
-      "is": "glæpur"
+      "en": "environment",
+      "sv": "omgivning",
+      "da": "Omgivelse",
+      "nl": "omgeving",
+      "de": "Umgebung",
+      "af": "omgewing",
+      "nb": "omgivelse",
+      "is": "umhverfi"
     },
-    "rules": {
-      "is": [
-        "is-ur"
-      ]
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "amount",
+    "tier": "core",
+    "gloss": "amount",
+    "forms": {
+      "en": "amount",
+      "sv": "belopp",
+      "da": "Beløb",
+      "nl": "bedrag",
+      "de": "Betrag",
+      "af": "bedrag",
+      "nb": "beløp",
+      "is": "upphæð"
     },
     "gender": {
       "sv": "n",
-      "da": "c",
-      "nl": "c",
-      "de": "n",
-      "nb": "c",
-      "is": "m"
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
     }
   }
 ]

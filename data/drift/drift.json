@@ -360,20 +360,6 @@
       "reviewed": false
     },
     {
-      "id": "sheet-fast-firm",
-      "gloss": "fast (firm)",
-      "items": [
-        { "lang": "en", "form": "fast (firm)" },
-        { "lang": "nl", "form": "vlug" },
-        { "lang": "sv", "form": "fast" },
-        { "lang": "da", "form": "fast" }
-      ],
-      "odd": "nl",
-      "reason": "English, Swedish and Danish use forms that look alike (fast (firm), fast, fast). Dutch vlug looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: fast (firm), vlug, fast, fast",
-      "reviewed": false
-    },
-    {
       "id": "sheet-lobster",
       "gloss": "lobster",
       "items": [
@@ -385,6 +371,20 @@
       "odd": "nl",
       "reason": "German, Swedish and Danish use forms that look alike (Hummer, hummer, Hummer). Dutch kreeft looks like a different word.",
       "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Hummer, kreeft, hummer, Hummer",
+      "reviewed": false
+    },
+    {
+      "id": "sheet-pen",
+      "gloss": "pen",
+      "items": [
+        { "lang": "en", "form": "pen" },
+        { "lang": "de", "form": "Stift", "gender": "m" },
+        { "lang": "nl", "form": "pen", "gender": "c" },
+        { "lang": "da", "form": "Pen", "gender": "c" }
+      ],
+      "odd": "de",
+      "reason": "English, Dutch and Danish use forms that look alike (pen, pen, Pen). German Stift looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: pen, Stift, pen, Pen",
       "reviewed": false
     },
     {
@@ -584,31 +584,17 @@
       "reviewed": false
     },
     {
-      "id": "sheet-diameter",
-      "gloss": "diameter",
+      "id": "sheet-whole",
+      "gloss": "whole",
       "items": [
-        { "lang": "en", "form": "diameter" },
-        { "lang": "nl", "form": "middellijn", "gender": "c" },
-        { "lang": "sv", "form": "diameter", "gender": "c" },
-        { "lang": "da", "form": "Diameter", "gender": "c" }
-      ],
-      "odd": "nl",
-      "reason": "English, Swedish and Danish use forms that look alike (diameter, diameter, Diameter). Dutch middellijn looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: diameter, middellijn, diameter, Diameter",
-      "reviewed": false
-    },
-    {
-      "id": "sheet-pen",
-      "gloss": "pen",
-      "items": [
-        { "lang": "en", "form": "pen" },
-        { "lang": "de", "form": "Feder", "gender": "f" },
-        { "lang": "nl", "form": "pen", "gender": "c" },
-        { "lang": "da", "form": "Pen", "gender": "c" }
+        { "lang": "de", "form": "ganz" },
+        { "lang": "nl", "form": "heel" },
+        { "lang": "sv", "form": "hel" },
+        { "lang": "da", "form": "hel" }
       ],
       "odd": "de",
-      "reason": "English, Dutch and Danish use forms that look alike (pen, pen, Pen). German Feder looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: pen, Feder, pen, Pen",
+      "reason": "Dutch, Swedish and Danish use forms that look alike (heel, hel, hel). German ganz looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: ganz, heel, hel, hel",
       "reviewed": false
     },
     {
@@ -626,6 +612,20 @@
       "reviewed": false
     },
     {
+      "id": "sheet-separate",
+      "gloss": "separate",
+      "items": [
+        { "lang": "en", "form": "separate" },
+        { "lang": "nl", "form": "afzonderlijk" },
+        { "lang": "sv", "form": "separat" },
+        { "lang": "da", "form": "separat" }
+      ],
+      "odd": "nl",
+      "reason": "English, Swedish and Danish use forms that look alike (separate, separat, separat). Dutch afzonderlijk looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: separate, afzonderlijk, separat, separat",
+      "reviewed": false
+    },
+    {
       "id": "sheet-yard",
       "gloss": "yard",
       "items": [
@@ -637,20 +637,6 @@
       "odd": "de",
       "reason": "English, Swedish and Danish use forms that look alike (yard, gård, Gård). German Hof looks like a different word.",
       "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: yard, Hof, gård, Gård",
-      "reviewed": false
-    },
-    {
-      "id": "sheet-to-bring",
-      "gloss": "to bring",
-      "items": [
-        { "lang": "de", "form": "bringen" },
-        { "lang": "nl", "form": "brengen" },
-        { "lang": "sv", "form": "hämta" },
-        { "lang": "da", "form": "bringe" }
-      ],
-      "odd": "sv",
-      "reason": "German, Dutch and Danish use forms that look alike (bringen, brengen, bringe). Swedish hämta looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: bringen, brengen, hämta, bringe",
       "reviewed": false
     },
     {
@@ -668,45 +654,31 @@
       "reviewed": false
     },
     {
-      "id": "sheet-cloakroom",
-      "gloss": "cloakroom",
-      "items": [
-        { "lang": "de", "form": "Garderobe", "gender": "f" },
-        { "lang": "nl", "form": "garderobe", "gender": "c" },
-        { "lang": "sv", "form": "garderob", "gender": "c" },
-        { "lang": "da", "form": "Toilet", "gender": "c" }
-      ],
-      "odd": "da",
-      "reason": "German, Dutch and Swedish use forms that look alike (Garderobe, garderobe, garderob). Danish Toilet looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Garderobe, garderobe, garderob, Toilet",
-      "reviewed": false
-    },
-    {
       "id": "sheet-often",
       "gloss": "often",
       "items": [
         { "lang": "de", "form": "oft" },
-        { "lang": "nl", "form": "dikwijls" },
+        { "lang": "nl", "form": "vaak" },
         { "lang": "sv", "form": "ofta" },
         { "lang": "da", "form": "ofte" }
       ],
       "odd": "nl",
-      "reason": "German, Swedish and Danish use forms that look alike (oft, ofta, ofte). Dutch dikwijls looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: oft, dikwijls, ofta, ofte",
+      "reason": "German, Swedish and Danish use forms that look alike (oft, ofta, ofte). Dutch vaak looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: oft, vaak, ofta, ofte",
       "reviewed": false
     },
     {
-      "id": "sheet-list",
-      "gloss": "list",
+      "id": "sheet-pipe-water-etc",
+      "gloss": "pipe (water, etc.)",
       "items": [
-        { "lang": "en", "form": "list" },
-        { "lang": "de", "form": "Verzeichnis", "gender": "n" },
-        { "lang": "sv", "form": "lista", "gender": "c" },
-        { "lang": "da", "form": "Liste", "gender": "c" }
+        { "lang": "de", "form": "Rohr", "gender": "n" },
+        { "lang": "nl", "form": "buis", "gender": "c" },
+        { "lang": "sv", "form": "rör", "gender": "n" },
+        { "lang": "da", "form": "Rør", "gender": "n" }
       ],
-      "odd": "de",
-      "reason": "English, Swedish and Danish use forms that look alike (list, lista, Liste). German Verzeichnis looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: list, Verzeichnis, lista, Liste",
+      "odd": "nl",
+      "reason": "German, Swedish and Danish use forms that look alike (Rohr, rör, Rør). Dutch buis looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Rohr, buis, rör, Rør",
       "reviewed": false
     },
     {
@@ -738,17 +710,17 @@
       "reviewed": false
     },
     {
-      "id": "sheet-piston",
-      "gloss": "piston",
+      "id": "sheet-lavatory",
+      "gloss": "lavatory",
       "items": [
-        { "lang": "en", "form": "piston" },
-        { "lang": "nl", "form": "piston", "gender": "c" },
-        { "lang": "sv", "form": "pistong", "gender": "c" },
-        { "lang": "da", "form": "Stempel", "gender": "n" }
+        { "lang": "de", "form": "Toilette", "gender": "f" },
+        { "lang": "nl", "form": "wc", "gender": "c" },
+        { "lang": "sv", "form": "toalett", "gender": "c" },
+        { "lang": "da", "form": "Toilet", "gender": "n" }
       ],
-      "odd": "da",
-      "reason": "English, Dutch and Swedish use forms that look alike (piston, piston, pistong). Danish Stempel looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: piston, piston, pistong, Stempel",
+      "odd": "nl",
+      "reason": "German, Swedish and Danish use forms that look alike (Toilette, toalett, Toilet). Dutch wc looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Toilette, wc, toalett, Toilet",
       "reviewed": false
     },
     {
@@ -878,17 +850,17 @@
       "reviewed": false
     },
     {
-      "id": "sheet-market",
-      "gloss": "market",
+      "id": "sheet-imitation",
+      "gloss": "imitation",
       "items": [
-        { "lang": "en", "form": "market" },
-        { "lang": "de", "form": "Markt", "gender": "m" },
-        { "lang": "nl", "form": "markt", "gender": "c" },
-        { "lang": "da", "form": "Torv", "gender": "n" }
+        { "lang": "en", "form": "imitation" },
+        { "lang": "nl", "form": "imitatie", "gender": "c" },
+        { "lang": "sv", "form": "imitation", "gender": "c" },
+        { "lang": "da", "form": "Efterligning", "gender": "c" }
       ],
       "odd": "da",
-      "reason": "English, German and Dutch use forms that look alike (market, Markt, markt). Danish Torv looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: market, Markt, markt, Torv",
+      "reason": "English, Dutch and Swedish use forms that look alike (imitation, imitatie, imitation). Danish Efterligning looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: imitation, imitatie, imitation, Efterligning",
       "reviewed": false
     },
     {
@@ -917,20 +889,6 @@
       "odd": "nl",
       "reason": "German, Swedish and Danish use forms that look alike (Nerv, nerv, Nerve). Dutch zenuw looks like a different word.",
       "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Nerv, zenuw, nerv, Nerve",
-      "reviewed": false
-    },
-    {
-      "id": "sheet-pipe-water-etc",
-      "gloss": "pipe (water, etc.)",
-      "items": [
-        { "lang": "de", "form": "Röhre", "gender": "f" },
-        { "lang": "nl", "form": "buis", "gender": "c" },
-        { "lang": "sv", "form": "rör", "gender": "n" },
-        { "lang": "da", "form": "Rør", "gender": "n" }
-      ],
-      "odd": "nl",
-      "reason": "German, Swedish and Danish use forms that look alike (Röhre, rör, Rør). Dutch buis looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Röhre, buis, rör, Rør",
       "reviewed": false
     },
     {
@@ -976,6 +934,20 @@
       "reviewed": false
     },
     {
+      "id": "sheet-spectacles",
+      "gloss": "spectacles",
+      "items": [
+        { "lang": "de", "form": "Brille", "gender": "f" },
+        { "lang": "nl", "form": "bril", "gender": "c" },
+        { "lang": "sv", "form": "glasögon", "gender": "pl" },
+        { "lang": "da", "form": "Briller", "gender": "pl" }
+      ],
+      "odd": "sv",
+      "reason": "German, Dutch and Danish use forms that look alike (Brille, bril, Briller). Swedish glasögon looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Brille, bril, glasögon, Briller",
+      "reviewed": false
+    },
+    {
       "id": "sheet-heel",
       "gloss": "heel",
       "items": [
@@ -1008,13 +980,13 @@
       "gloss": "office",
       "items": [
         { "lang": "de", "form": "Büro", "gender": "n" },
-        { "lang": "nl", "form": "Kantoor", "gender": "n" },
+        { "lang": "nl", "form": "kantoor", "gender": "n" },
         { "lang": "sv", "form": "kontor", "gender": "n" },
         { "lang": "da", "form": "Kontor", "gender": "n" }
       ],
       "odd": "de",
-      "reason": "Dutch, Swedish and Danish use forms that look alike (Kantoor, kontor, Kontor). German Büro looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Büro, Kantoor, kontor, Kontor",
+      "reason": "Dutch, Swedish and Danish use forms that look alike (kantoor, kontor, Kontor). German Büro looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Büro, kantoor, kontor, Kontor",
       "reviewed": false
     },
     {
@@ -1060,6 +1032,20 @@
       "reviewed": false
     },
     {
+      "id": "sheet-pregnant",
+      "gloss": "pregnant",
+      "items": [
+        { "lang": "de", "form": "schwanger" },
+        { "lang": "nl", "form": "zwanger" },
+        { "lang": "sv", "form": "gravid" },
+        { "lang": "da", "form": "svanger" }
+      ],
+      "odd": "sv",
+      "reason": "German, Dutch and Danish use forms that look alike (schwanger, zwanger, svanger). Swedish gravid looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: schwanger, zwanger, gravid, svanger",
+      "reviewed": false
+    },
+    {
       "id": "sheet-cock",
       "gloss": "cock",
       "items": [
@@ -1074,17 +1060,45 @@
       "reviewed": false
     },
     {
-      "id": "sheet-square-noun-2",
-      "gloss": "square (noun) (2)",
+      "id": "sheet-tie",
+      "gloss": "tie",
       "items": [
-        { "lang": "de", "form": "Rechteck", "gender": "n" },
-        { "lang": "nl", "form": "vierkant", "gender": "n" },
-        { "lang": "sv", "form": "fyrkant", "gender": "c" },
-        { "lang": "da", "form": "Firkant", "gender": "c" }
+        { "lang": "de", "form": "Schlips", "gender": "m" },
+        { "lang": "nl", "form": "das", "gender": "c" },
+        { "lang": "sv", "form": "slips", "gender": "c" },
+        { "lang": "da", "form": "Slips", "gender": "c" }
+      ],
+      "odd": "nl",
+      "reason": "German, Swedish and Danish use forms that look alike (Schlips, slips, Slips). Dutch das looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Schlips, das, slips, Slips",
+      "reviewed": false
+    },
+    {
+      "id": "sheet-thread",
+      "gloss": "thread",
+      "items": [
+        { "lang": "en", "form": "thread" },
+        { "lang": "de", "form": "Faden", "gender": "m" },
+        { "lang": "sv", "form": "tråd", "gender": "c" },
+        { "lang": "da", "form": "Tråd", "gender": "c" }
       ],
       "odd": "de",
-      "reason": "Dutch, Swedish and Danish use forms that look alike (vierkant, fyrkant, Firkant). German Rechteck looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Rechteck, vierkant, fyrkant, Firkant",
+      "reason": "English, Swedish and Danish use forms that look alike (thread, tråd, Tråd). German Faden looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: thread, Faden, tråd, Tråd",
+      "reviewed": false
+    },
+    {
+      "id": "sheet-frog",
+      "gloss": "frog",
+      "items": [
+        { "lang": "en", "form": "frog" },
+        { "lang": "de", "form": "Frosch", "gender": "m" },
+        { "lang": "nl", "form": "kikker", "gender": "c" },
+        { "lang": "da", "form": "Frø", "gender": "c" }
+      ],
+      "odd": "nl",
+      "reason": "English, German and Danish use forms that look alike (frog, Frosch, Frø). Dutch kikker looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: frog, Frosch, kikker, Frø",
       "reviewed": false
     },
     {
@@ -1102,17 +1116,17 @@
       "reviewed": false
     },
     {
-      "id": "sheet-spectacles",
-      "gloss": "spectacles",
+      "id": "sheet-next",
+      "gloss": "next",
       "items": [
-        { "lang": "de", "form": "Brille", "gender": "f" },
-        { "lang": "nl", "form": "bril", "gender": "c" },
-        { "lang": "sv", "form": "glasögonen", "gender": "pl" },
-        { "lang": "da", "form": "Briller", "gender": "pl" }
+        { "lang": "de", "form": "nächste" },
+        { "lang": "nl", "form": "volgende" },
+        { "lang": "sv", "form": "näst" },
+        { "lang": "da", "form": "næst" }
       ],
-      "odd": "sv",
-      "reason": "German, Dutch and Danish use forms that look alike (Brille, bril, Briller). Swedish glasögonen looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Brille, bril, glasögonen, Briller",
+      "odd": "nl",
+      "reason": "German, Swedish and Danish use forms that look alike (nächste, näst, næst). Dutch volgende looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: nächste, volgende, näst, næst",
       "reviewed": false
     },
     {
@@ -1169,20 +1183,6 @@
       "odd": "de",
       "reason": "Dutch, Swedish and Danish use forms that look alike (kopje, kopp, Kop). German Tasse looks like a different word.",
       "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Tasse, kopje, kopp, Kop",
-      "reviewed": false
-    },
-    {
-      "id": "sheet-sheet",
-      "gloss": "sheet",
-      "items": [
-        { "lang": "de", "form": "Bettuch", "gender": "n" },
-        { "lang": "nl", "form": "laken", "gender": "n" },
-        { "lang": "sv", "form": "lakan", "gender": "n" },
-        { "lang": "da", "form": "Lagen", "gender": "n" }
-      ],
-      "odd": "de",
-      "reason": "Dutch, Swedish and Danish use forms that look alike (laken, lakan, Lagen). German Bettuch looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Bettuch, laken, lakan, Lagen",
       "reviewed": false
     }
   ]

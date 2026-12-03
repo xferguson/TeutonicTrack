@@ -159,7 +159,7 @@
     "gloss": "stop",
     "forms": {
       "en": "stop",
-      "sv": "halt",
+      "sv": "hållplats",
       "da": "Holdeplads",
       "nl": "halte",
       "de": "Haltestelle",
@@ -183,7 +183,7 @@
     "forms": {
       "en": "coach",
       "sv": "vagn",
-      "da": "Waggon",
+      "da": "Vogn",
       "nl": "wagon",
       "de": "Wagen",
       "af": "wa",

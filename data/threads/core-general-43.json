@@ -1,5 +1,130 @@
 [
   {
+    "id": "caution",
+    "tier": "core",
+    "gloss": "caution",
+    "forms": {
+      "en": "caution",
+      "sv": "försiktighet",
+      "da": "Forsigtighed",
+      "nl": "voorzichtigheid",
+      "de": "Vorsicht",
+      "af": "versigtigheid",
+      "nb": "forsiktighet",
+      "is": "varúð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "decay",
+    "tier": "core",
+    "gloss": "decay",
+    "forms": {
+      "en": "decay",
+      "sv": "förfall",
+      "da": "Forfald",
+      "nl": "verval",
+      "de": "Verfall",
+      "af": "verval",
+      "nb": "forfall",
+      "is": "hnignun"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "knot",
+    "tier": "core",
+    "gloss": "knot",
+    "forms": {
+      "en": "knot",
+      "sv": "knut",
+      "da": "Knude",
+      "nl": "knoop",
+      "de": "Knoten",
+      "af": "knoop",
+      "nb": "knute",
+      "is": "hnútur"
+    },
+    "rules": {
+      "sv": [
+        "kn"
+      ],
+      "da": [
+        "kn",
+        "t-d",
+        "lost-endings"
+      ],
+      "nl": [
+        "kn"
+      ],
+      "de": [
+        "kn",
+        "lost-endings"
+      ],
+      "af": [
+        "kn"
+      ],
+      "nb": [
+        "kn",
+        "lost-endings"
+      ],
+      "is": [
+        "kn",
+        "is-ur"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "custom",
+    "tier": "core",
+    "gloss": "custom",
+    "forms": {
+      "en": "custom",
+      "sv": "sedvana",
+      "da": "Sædvane",
+      "nl": "gewoonte",
+      "de": "Sitte",
+      "af": "gewoonte",
+      "nb": "skikk",
+      "is": "siður"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "despair",
     "tier": "core",
     "gloss": "despair",
@@ -51,29 +176,6 @@
     }
   },
   {
-    "id": "noise-din",
-    "tier": "core",
-    "gloss": "noise (din)",
-    "forms": {
-      "en": "noise (din)",
-      "sv": "buller",
-      "da": "Larm",
-      "nl": "geraas",
-      "de": "Lärm",
-      "af": "lawaai",
-      "nb": "larm",
-      "is": "hávaði"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "c",
-      "nl": "n",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
     "id": "remark",
     "tier": "core",
     "gloss": "remark",
@@ -86,29 +188,6 @@
       "af": "opmerking",
       "nb": "bemerkning",
       "is": "athugasemd"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "distribution",
-    "tier": "core",
-    "gloss": "distribution",
-    "forms": {
-      "en": "distribution",
-      "sv": "fördelning",
-      "da": "Fordeling",
-      "nl": "verdeeling",
-      "de": "Verteilung",
-      "af": "verspreiding",
-      "nb": "fordeling",
-      "is": "dreifing"
     },
     "gender": {
       "sv": "c",
@@ -138,63 +217,6 @@
       "da": "c",
       "nl": "c",
       "de": "f",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "equilibrium",
-    "tier": "core",
-    "gloss": "equilibrium",
-    "forms": {
-      "en": "equilibrium",
-      "sv": "jämvikt",
-      "da": "Ligevægt",
-      "nl": "evenwicht",
-      "de": "Gleichgewicht",
-      "af": "ewewig",
-      "nb": "likevekt",
-      "is": "jafnvægi"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "n",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "sensation",
-    "tier": "core",
-    "gloss": "sensation",
-    "forms": {
-      "en": "sensation",
-      "sv": "uppseende",
-      "da": "Røre",
-      "nl": "sensatie",
-      "de": "Aufsehen",
-      "af": "sensasie",
-      "nb": "sensasjon",
-      "is": "uppnám"
-    },
-    "rules": {
-      "nl": [
-        "tion-sjon"
-      ],
-      "af": [
-        "tion-sjon"
-      ],
-      "nb": [
-        "tion-sjon"
-      ]
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "n",
       "nb": "c",
       "is": "n"
     }

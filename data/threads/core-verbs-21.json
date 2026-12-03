@@ -1,157 +1,188 @@
 [
   {
-    "id": "to-be-in-agreement-with",
+    "id": "to-finish-conclude",
     "tier": "core",
-    "gloss": "to be in agreement with",
+    "gloss": "to finish (conclude)",
     "forms": {
-      "en": "to be in agreement with",
-      "sv": "hålla med",
-      "da": "stemme overeens med",
-      "nl": "overeenstemming met",
-      "de": "übereinstimmen mit",
-      "af": "saamstem met",
-      "nb": "være enig med",
-      "is": "vera sammála"
+      "en": "to finish (conclude)",
+      "sv": "sluta",
+      "da": "slutte",
+      "nl": "beëindigen",
+      "de": "beenden",
+      "af": "beëindig",
+      "nb": "avslutte",
+      "is": "ljúka"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     }
   },
   {
-    "id": "to-cook",
+    "id": "to-hang-trans",
     "tier": "core",
-    "gloss": "to cook",
+    "gloss": "to hang (trans.)",
     "forms": {
-      "en": "to cook",
-      "sv": "koka",
-      "da": "koge",
-      "nl": "koken",
-      "de": "kochen",
-      "af": "kook",
-      "nb": "lage mat",
-      "is": "elda"
+      "en": "to hang (trans.)",
+      "sv": "hänga",
+      "da": "hænge",
+      "nl": "hangen",
+      "de": "hängen",
+      "af": "hang",
+      "nb": "henge",
+      "is": "hengja"
     },
     "rules": {
       "sv": [
-        "c-k",
-        "oo-o",
         "lost-endings"
       ],
       "da": [
-        "c-k",
-        "oo-o",
-        "k-g",
         "lost-endings"
       ],
       "nl": [
-        "c-k",
         "lost-endings"
       ],
       "de": [
-        "k-ch",
-        "c-k",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-dance",
+    "tier": "core",
+    "gloss": "to dance",
+    "forms": {
+      "en": "to dance",
+      "sv": "dansa",
+      "da": "danse",
+      "nl": "dansen",
+      "de": "tanzen",
+      "af": "dans",
+      "nb": "danse",
+      "is": "dansa"
+    },
+    "rules": {
+      "sv": [
+        "c-s",
+        "lost-endings"
+      ],
+      "da": [
+        "c-s",
+        "lost-endings"
+      ],
+      "nl": [
+        "c-s",
+        "lost-endings"
+      ],
+      "de": [
+        "d-t",
+        "c-s",
         "lost-endings"
       ],
       "af": [
-        "c-k"
+        "c-s"
+      ],
+      "nb": [
+        "c-s",
+        "lost-endings"
+      ],
+      "is": [
+        "c-s",
+        "lost-endings"
       ]
     }
   },
   {
-    "id": "to-suffer",
+    "id": "to-continue",
     "tier": "core",
-    "gloss": "to suffer",
+    "gloss": "to continue",
     "forms": {
-      "en": "to suffer",
-      "sv": "lida",
-      "da": "lide",
-      "nl": "lijden",
-      "de": "leiden",
-      "af": "ly",
-      "nb": "lide",
-      "is": "þjást"
+      "en": "to continue",
+      "sv": "fortsätta",
+      "da": "fortsætte",
+      "nl": "voortzetten",
+      "de": "fortsetzen",
+      "af": "voortgaan",
+      "nb": "fortsette",
+      "is": "halda áfram"
     }
   },
   {
-    "id": "to-sow",
+    "id": "to-count",
     "tier": "core",
-    "gloss": "to sow",
+    "gloss": "to count",
     "forms": {
-      "en": "to sow",
-      "sv": "så",
-      "da": "så",
-      "nl": "zaaien",
-      "de": "säen",
-      "af": "saai",
-      "nb": "så",
-      "is": "sá"
-    },
-    "rules": {
-      "nl": [
-        "s-z"
-      ]
+      "en": "to count",
+      "sv": "räkna",
+      "da": "tælle",
+      "nl": "tellen",
+      "de": "zählen",
+      "af": "tel",
+      "nb": "telle",
+      "is": "telja"
     }
   },
   {
-    "id": "to-attempt",
+    "id": "to-press",
     "tier": "core",
-    "gloss": "to attempt",
+    "gloss": "to press",
     "forms": {
-      "en": "to attempt",
-      "sv": "försöka",
-      "da": "forsøge",
-      "nl": "beproeven",
-      "de": "versuchen",
-      "af": "probeer",
-      "nb": "forsøke",
-      "is": "reyna"
+      "en": "to press",
+      "sv": "trycka",
+      "da": "trykke",
+      "nl": "drukken",
+      "de": "drücken",
+      "af": "druk",
+      "nb": "trykke",
+      "is": "þrýsta"
+    }
+  },
+  {
+    "id": "to-introduce",
+    "tier": "core",
+    "gloss": "to introduce",
+    "forms": {
+      "en": "to introduce",
+      "sv": "föreställa",
+      "da": "forestille",
+      "nl": "voorstellen",
+      "de": "vorstellen",
+      "af": "voorstel",
+      "nb": "presentere",
+      "is": "kynna"
     },
     "rules": {
       "sv": [
         "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
       ]
     }
   },
   {
-    "id": "to-release",
+    "id": "to-prove",
     "tier": "core",
-    "gloss": "to release",
+    "gloss": "to prove",
     "forms": {
-      "en": "to release",
-      "sv": "släppa",
-      "da": "løslade",
-      "nl": "loslaten",
-      "de": "loslassen",
-      "af": "loslaat",
-      "nb": "slippe",
-      "is": "sleppa"
-    }
-  },
-  {
-    "id": "to-prevent",
-    "tier": "core",
-    "gloss": "to prevent",
-    "forms": {
-      "en": "to prevent",
-      "sv": "hindre",
-      "da": "forhindre",
-      "nl": "verhinderen",
-      "de": "verhindern",
-      "af": "verhinder",
-      "nb": "forhindre",
-      "is": "koma í veg fyrir"
-    }
-  },
-  {
-    "id": "to-go-for-a-walk",
-    "tier": "core",
-    "gloss": "to go for a walk",
-    "forms": {
-      "en": "to go for a walk",
-      "sv": "promenera",
-      "da": "spadsere",
-      "nl": "wandelen",
-      "de": "spazieren gehen",
-      "af": "gaan stap",
-      "nb": "gå tur",
-      "is": "fara í göngutúr"
+      "en": "to prove",
+      "sv": "bevisa",
+      "da": "bevise",
+      "nl": "bewijzen",
+      "de": "beweisen",
+      "af": "bewys",
+      "nb": "bevise",
+      "is": "sanna"
     }
   }
 ]

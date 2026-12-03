@@ -1,24 +1,46 @@
 [
   {
-    "id": "to-sell",
+    "id": "to-risk",
     "tier": "core",
-    "gloss": "to sell",
+    "gloss": "to risk",
     "forms": {
-      "en": "to sell",
-      "sv": "sälja",
-      "da": "sælge",
-      "nl": "verkoopen",
-      "de": "verkaufen",
-      "af": "verkoop",
-      "nb": "selge",
-      "is": "selja"
+      "en": "to risk",
+      "sv": "riskera",
+      "da": "risikere",
+      "nl": "riskeren",
+      "de": "riskieren",
+      "af": "waag",
+      "nb": "risikere",
+      "is": "hætta á"
     },
     "rules": {
       "sv": [
-        "e-ae",
-        "lost-endings"
+        "latin-verbs"
       ],
-      "da": [
+      "nl": [
+        "latin-verbs"
+      ],
+      "de": [
+        "latin-verbs"
+      ]
+    }
+  },
+  {
+    "id": "to-dare",
+    "tier": "core",
+    "gloss": "to dare",
+    "forms": {
+      "en": "to dare",
+      "sv": "våga",
+      "da": "vove",
+      "nl": "durven",
+      "de": "wagen",
+      "af": "durf",
+      "nb": "tørre",
+      "is": "þora"
+    },
+    "rules": {
+      "nl": [
         "lost-endings"
       ],
       "nb": [
@@ -30,44 +52,61 @@
     }
   },
   {
-    "id": "to-repeat",
+    "id": "to-react",
     "tier": "core",
-    "gloss": "to repeat",
+    "gloss": "to react",
     "forms": {
-      "en": "to repeat",
-      "sv": "upprepa",
-      "da": "gentage",
-      "nl": "herhalen",
-      "de": "wiederholen",
-      "af": "herhaal",
-      "nb": "gjenta",
-      "is": "endurtaka"
+      "en": "to react",
+      "sv": "reagera",
+      "da": "reagere",
+      "nl": "reageren",
+      "de": "reagieren",
+      "af": "reageer",
+      "nb": "reagere",
+      "is": "bregðast við"
     },
     "rules": {
       "sv": [
-        "lost-endings"
+        "latin-verbs"
+      ],
+      "da": [
+        "latin-verbs"
+      ],
+      "nl": [
+        "latin-verbs"
+      ],
+      "de": [
+        "latin-verbs"
+      ],
+      "af": [
+        "latin-verbs"
+      ],
+      "nb": [
+        "latin-verbs"
       ]
     }
   },
   {
-    "id": "to-swim",
+    "id": "to-wash-trans",
     "tier": "core",
-    "gloss": "to swim",
+    "gloss": "to wash (trans.)",
     "forms": {
-      "en": "to swim",
-      "sv": "simma",
-      "da": "svømme",
-      "nl": "zwemmen",
-      "de": "schwimmen",
-      "af": "swem",
-      "nb": "svømme",
-      "is": "synda"
+      "en": "to wash (trans.)",
+      "sv": "tvätta",
+      "da": "vaske",
+      "nl": "wassen",
+      "de": "waschen",
+      "af": "was",
+      "nb": "vaske",
+      "is": "þvo"
     },
     "rules": {
       "sv": [
+        "w-v",
         "lost-endings"
       ],
       "da": [
+        "sh-sk",
         "w-v",
         "lost-endings"
       ],
@@ -75,56 +114,78 @@
         "lost-endings"
       ],
       "de": [
-        "s-sch",
+        "sh-sch",
         "lost-endings"
       ],
       "nb": [
+        "sh-sk",
         "w-v",
         "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-wash-intrans",
+    "tier": "core",
+    "gloss": "to wash (intrans.)",
+    "forms": {
+      "en": "to wash (intrans.)",
+      "sv": "tvätta sig",
+      "da": "vaske sig",
+      "nl": "zich wassen",
+      "de": "sich waschen",
+      "af": "jou was",
+      "nb": "vaske seg",
+      "is": "þvo sér"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
       ],
-      "is": [
-        "short-i-y",
+      "de": [
+        "sh-sch",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-treat",
+    "id": "to-be-quiet",
     "tier": "core",
-    "gloss": "to treat",
+    "gloss": "to be quiet",
     "forms": {
-      "en": "to treat",
-      "sv": "traktera",
-      "da": "behandle",
-      "nl": "behandelen",
-      "de": "behandeln",
-      "af": "behandel",
-      "nb": "behandle",
-      "is": "meðhöndla"
-    },
-    "rules": {
-      "sv": [
-        "latin-verbs"
-      ]
+      "en": "to be quiet",
+      "sv": "vara tyst",
+      "da": "tie",
+      "nl": "zwijgen",
+      "de": "schweigen",
+      "af": "swyg",
+      "nb": "tie",
+      "is": "þegja"
     }
   },
   {
-    "id": "to-push",
+    "id": "to-feed-people",
     "tier": "core",
-    "gloss": "to push",
+    "gloss": "to feed (people)",
     "forms": {
-      "en": "to push",
-      "sv": "stöta",
-      "da": "støde",
-      "nl": "stooten",
-      "de": "stossen",
-      "af": "stoot",
-      "nb": "skyve",
-      "is": "ýta"
+      "en": "to feed (people)",
+      "sv": "nära",
+      "da": "ernære",
+      "nl": "voeden",
+      "de": "ernähren",
+      "af": "voed",
+      "nb": "mate",
+      "is": "næra"
     },
     "rules": {
-      "is": [
+      "nl": [
+        "f-v",
+        "ee-umlaut",
         "lost-endings"
+      ],
+      "af": [
+        "f-v",
+        "ee-umlaut"
       ]
     }
   },
@@ -137,7 +198,7 @@
       "sv": "vakna",
       "da": "vågne op",
       "nl": "ontwaken",
-      "de": "erwachen",
+      "de": "aufwachen",
       "af": "wakker word",
       "nb": "våkne",
       "is": "vakna"
@@ -154,53 +215,6 @@
       "is": [
         "w-v",
         "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-cover",
-    "tier": "core",
-    "gloss": "to cover",
-    "forms": {
-      "en": "to cover",
-      "sv": "täcka",
-      "da": "dække",
-      "nl": "bedekken",
-      "de": "bedecken",
-      "af": "bedek",
-      "nb": "dekke",
-      "is": "hylja"
-    }
-  },
-  {
-    "id": "to-saw",
-    "tier": "core",
-    "gloss": "to saw",
-    "forms": {
-      "en": "to saw",
-      "sv": "såga",
-      "da": "save",
-      "nl": "zagen",
-      "de": "sägen",
-      "af": "saag",
-      "nb": "sage",
-      "is": "saga"
-    },
-    "rules": {
-      "sv": [
-        "aw-g"
-      ],
-      "da": [
-        "aw-g"
-      ],
-      "af": [
-        "aw-g"
-      ],
-      "nb": [
-        "aw-g"
-      ],
-      "is": [
-        "aw-g"
       ]
     }
   }

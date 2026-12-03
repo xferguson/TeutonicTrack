@@ -135,12 +135,35 @@
       ]
     },
     "gender": {
-      "sv": "c",
+      "sv": "n",
       "da": "n",
-      "nl": "c",
+      "nl": "n",
       "de": "n",
       "nb": "n",
       "is": "n"
+    }
+  },
+  {
+    "id": "body",
+    "tier": "core",
+    "gloss": "body",
+    "forms": {
+      "en": "body",
+      "sv": "kropp",
+      "da": "Krop",
+      "nl": "lichaam",
+      "de": "Körper",
+      "af": "liggaam",
+      "nb": "kropp",
+      "is": "líkami"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -187,34 +210,11 @@
     },
     "gender": {
       "sv": "n",
-      "da": "c",
+      "da": "n",
       "nl": "n",
       "de": "n",
       "nb": "n",
       "is": "n"
-    }
-  },
-  {
-    "id": "body",
-    "tier": "core",
-    "gloss": "body",
-    "forms": {
-      "en": "body",
-      "sv": "kropp",
-      "da": "Legeme",
-      "nl": "lichaam",
-      "de": "Körper",
-      "af": "liggaam",
-      "nb": "kropp",
-      "is": "líkami"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "n",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
     }
   },
   {

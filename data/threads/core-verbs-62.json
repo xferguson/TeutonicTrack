@@ -1,5 +1,146 @@
 [
   {
+    "id": "to-oppose",
+    "tier": "core",
+    "gloss": "to oppose",
+    "forms": {
+      "en": "to oppose",
+      "sv": "motstå",
+      "da": "modsætte sig",
+      "nl": "weerstaan",
+      "de": "sich widersetzen",
+      "af": "weerstaan",
+      "nb": "motsette seg",
+      "is": "standast"
+    }
+  },
+  {
+    "id": "to-freeze-intrans",
+    "tier": "core",
+    "gloss": "to freeze (intrans.)",
+    "forms": {
+      "en": "to freeze (intrans.)",
+      "sv": "frysa",
+      "da": "fryse",
+      "nl": "bevriezen",
+      "de": "gefrieren",
+      "af": "vries",
+      "nb": "fryse",
+      "is": "frjósa"
+    },
+    "rules": {
+      "sv": [
+        "ee-ju",
+        "lost-endings"
+      ],
+      "da": [
+        "ee-ju",
+        "lost-endings"
+      ],
+      "af": [
+        "f-v",
+        "ee-ie"
+      ],
+      "nb": [
+        "ee-ju",
+        "lost-endings"
+      ],
+      "is": [
+        "ee-ju",
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-sweep",
+    "tier": "core",
+    "gloss": "to sweep",
+    "forms": {
+      "en": "to sweep",
+      "sv": "sopa",
+      "da": "feje",
+      "nl": "vegen",
+      "de": "fegen",
+      "af": "vee",
+      "nb": "feie",
+      "is": "sópa"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-smear",
+    "tier": "core",
+    "gloss": "to smear",
+    "forms": {
+      "en": "to smear",
+      "sv": "smörja",
+      "da": "smøre",
+      "nl": "smeren",
+      "de": "schmieren",
+      "af": "smeer",
+      "nb": "smøre",
+      "is": "maka"
+    },
+    "rules": {
+      "sv": [
+        "ea-o-umlaut",
+        "lost-endings"
+      ],
+      "da": [
+        "ea-o-umlaut",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "s-sch",
+        "lost-endings"
+      ],
+      "nb": [
+        "ea-o-umlaut",
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-obey",
+    "tier": "core",
+    "gloss": "to obey",
+    "forms": {
+      "en": "to obey",
+      "sv": "lyda",
+      "da": "adlyde",
+      "nl": "gehoorzamen",
+      "de": "gehorchen",
+      "af": "gehoorsaam",
+      "nb": "adlyde",
+      "is": "hlýða"
+    }
+  },
+  {
+    "id": "to-reject",
+    "tier": "core",
+    "gloss": "to reject",
+    "forms": {
+      "en": "to reject",
+      "sv": "förkasta",
+      "da": "afvise",
+      "nl": "verwerpen",
+      "de": "zurückweisen",
+      "af": "verwerp",
+      "nb": "avvise",
+      "is": "hafna"
+    }
+  },
+  {
     "id": "to-rub",
     "tier": "core",
     "gloss": "to rub",
@@ -35,137 +176,6 @@
       "af": "teel",
       "nb": "avle",
       "is": "rækta"
-    }
-  },
-  {
-    "id": "to-precede",
-    "tier": "core",
-    "gloss": "to precede",
-    "forms": {
-      "en": "to precede",
-      "sv": "gå förut",
-      "da": "gå foran",
-      "nl": "voorafgaan",
-      "de": "vorangehen",
-      "af": "voorafgaan",
-      "nb": "gå foran",
-      "is": "fara á undan"
-    }
-  },
-  {
-    "id": "to-hesitate",
-    "tier": "core",
-    "gloss": "to hesitate",
-    "forms": {
-      "en": "to hesitate",
-      "sv": "tveka",
-      "da": "tøve",
-      "nl": "aarzelen",
-      "de": "zögern",
-      "af": "aarsel",
-      "nb": "nøle",
-      "is": "hika"
-    }
-  },
-  {
-    "id": "to-signify",
-    "tier": "core",
-    "gloss": "to signify",
-    "forms": {
-      "en": "to signify",
-      "sv": "betyda",
-      "da": "betyde",
-      "nl": "beduiden",
-      "de": "bedeuten",
-      "af": "beteken",
-      "nb": "bety",
-      "is": "merkja"
-    }
-  },
-  {
-    "id": "to-persecute",
-    "tier": "core",
-    "gloss": "to persecute",
-    "forms": {
-      "en": "to persecute",
-      "sv": "förfölja",
-      "da": "forfølge",
-      "nl": "vervolgen",
-      "de": "verfolgen",
-      "af": "vervolg",
-      "nb": "forfølge",
-      "is": "ofsækja"
-    },
-    "rules": {
-      "is": [
-        "c-k"
-      ]
-    }
-  },
-  {
-    "id": "to-rot",
-    "tier": "core",
-    "gloss": "to rot",
-    "forms": {
-      "en": "to rot",
-      "sv": "ruttna",
-      "da": "rådne",
-      "nl": "rotten",
-      "de": "faulen",
-      "af": "vrot",
-      "nb": "råtne",
-      "is": "rotna"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "t-d",
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-whistle",
-    "tier": "core",
-    "gloss": "to whistle",
-    "forms": {
-      "en": "to whistle",
-      "sv": "vissla",
-      "da": "fløjte",
-      "nl": "fluiten",
-      "de": "pfeifen",
-      "af": "fluit",
-      "nb": "plystre",
-      "is": "flauta"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "nb": [
-        "short-i-y",
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
     }
   }
 ]

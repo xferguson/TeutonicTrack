@@ -1,5 +1,28 @@
 [
   {
+    "id": "flat-noun",
+    "tier": "core",
+    "gloss": "flat (noun)",
+    "forms": {
+      "en": "flat (noun)",
+      "sv": "lägenhet",
+      "da": "Lejlighed",
+      "nl": "flat",
+      "de": "Wohnung",
+      "af": "woonstel",
+      "nb": "leilighet",
+      "is": "íbúð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
     "id": "roof",
     "tier": "core",
     "gloss": "roof",
@@ -185,60 +208,36 @@
     }
   },
   {
-    "id": "smoke",
+    "id": "floor",
     "tier": "core",
-    "gloss": "smoke",
+    "gloss": "floor",
     "forms": {
-      "en": "smoke",
-      "sv": "rök",
-      "da": "Røg",
-      "nl": "rook",
-      "de": "Rauch",
-      "af": "rook",
-      "nb": "røyk",
-      "is": "reykur"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "wall-partition",
-    "tier": "core",
-    "gloss": "wall (partition)",
-    "forms": {
-      "en": "wall (partition)",
-      "sv": "vägg",
-      "da": "Væg",
-      "nl": "wand",
-      "de": "Wand",
-      "af": "wand",
-      "nb": "vegg",
-      "is": "veggur"
+      "en": "floor",
+      "sv": "golv",
+      "da": "Gulv",
+      "nl": "vloer",
+      "de": "Boden",
+      "af": "vloer",
+      "nb": "gulv",
+      "is": "gólf"
     },
     "rules": {
-      "sv": [
-        "w-v"
+      "nl": [
+        "f-v",
+        "oo-oe"
       ],
-      "da": [
-        "w-v"
-      ],
-      "nb": [
-        "w-v"
+      "af": [
+        "f-v",
+        "oo-oe"
       ]
     },
     "gender": {
-      "sv": "c",
-      "da": "c",
+      "sv": "n",
+      "da": "n",
       "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "m"
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   }
 ]

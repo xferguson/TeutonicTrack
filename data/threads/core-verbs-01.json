@@ -5,7 +5,7 @@
     "gloss": "to have",
     "forms": {
       "en": "to have",
-      "sv": "hava",
+      "sv": "ha",
       "da": "have",
       "nl": "hebben",
       "de": "haben",
@@ -14,9 +14,6 @@
       "is": "hafa"
     },
     "rules": {
-      "sv": [
-        "lost-endings"
-      ],
       "da": [
         "lost-endings"
       ],
@@ -74,6 +71,21 @@
       "af": [
         "ee-ie"
       ]
+    }
+  },
+  {
+    "id": "to-become",
+    "tier": "core",
+    "gloss": "to become",
+    "forms": {
+      "en": "to become",
+      "sv": "bli",
+      "da": "blive",
+      "nl": "worden",
+      "de": "werden",
+      "af": "word",
+      "nb": "bli",
+      "is": "verða"
     }
   },
   {
@@ -186,39 +198,6 @@
       "is": [
         "c-k",
         "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-say",
-    "tier": "core",
-    "gloss": "to say",
-    "forms": {
-      "en": "to say",
-      "sv": "säga",
-      "da": "sige",
-      "nl": "zeggen",
-      "de": "sagen",
-      "af": "sê",
-      "nb": "si",
-      "is": "segja"
-    },
-    "rules": {
-      "sv": [
-        "ay-ag"
-      ],
-      "da": [
-        "ay-ag"
-      ],
-      "nl": [
-        "ay-ag",
-        "s-z"
-      ],
-      "de": [
-        "ay-ag"
-      ],
-      "is": [
-        "ay-ag"
       ]
     }
   }

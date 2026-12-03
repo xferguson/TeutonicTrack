@@ -1,5 +1,35 @@
 [
   {
+    "id": "at-once",
+    "tier": "function",
+    "gloss": "at once",
+    "forms": {
+      "en": "at once",
+      "sv": "genast",
+      "da": "straks",
+      "nl": "meteen",
+      "de": "sofort",
+      "af": "dadelik",
+      "nb": "med en gang",
+      "is": "strax"
+    }
+  },
+  {
+    "id": "sometimes",
+    "tier": "function",
+    "gloss": "sometimes",
+    "forms": {
+      "en": "sometimes",
+      "sv": "ibland",
+      "da": "sommetider",
+      "nl": "soms",
+      "de": "manchmal",
+      "af": "soms",
+      "nb": "noen ganger",
+      "is": "stundum"
+    }
+  },
+  {
     "id": "early-adv",
     "tier": "function",
     "gloss": "early (adverb)",
@@ -30,18 +60,48 @@
     }
   },
   {
-    "id": "often",
+    "id": "next-week",
     "tier": "function",
-    "gloss": "often",
+    "gloss": "next week",
     "forms": {
-      "en": "often",
-      "sv": "ofta",
-      "da": "ofte",
-      "nl": "dikwijls",
-      "de": "oft",
-      "af": "dikwels",
-      "nb": "ofte",
-      "is": "oft"
+      "en": "next week",
+      "sv": "nästa vecka",
+      "da": "næste Uge",
+      "nl": "volgende week",
+      "de": "nächste Woche",
+      "af": "volgende week",
+      "nb": "neste uke",
+      "is": "í næstu viku"
+    }
+  },
+  {
+    "id": "as-soon-as",
+    "tier": "function",
+    "gloss": "as soon as",
+    "forms": {
+      "en": "as soon as",
+      "sv": "så snart som",
+      "da": "så snart som",
+      "nl": "zodra",
+      "de": "sobald",
+      "af": "sodra",
+      "nb": "så snart som",
+      "is": "um leið og"
+    }
+  },
+  {
+    "id": "soon",
+    "tier": "function",
+    "gloss": "soon",
+    "forms": {
+      "en": "soon",
+      "sv": "snart",
+      "da": "snart",
+      "nl": "gauw",
+      "de": "bald",
+      "af": "gou",
+      "nb": "snart",
+      "is": "bráðum"
     }
   },
   {
@@ -65,95 +125,18 @@
     }
   },
   {
-    "id": "last-week",
+    "id": "in-future",
     "tier": "function",
-    "gloss": "last week",
+    "gloss": "in future",
     "forms": {
-      "en": "last week",
-      "sv": "förra veckan",
-      "da": "sidste Uge",
-      "nl": "verleden week",
-      "de": "letzte Woche",
-      "af": "verlede week",
-      "nb": "forrige uke",
-      "is": "í síðustu viku"
-    }
-  },
-  {
-    "id": "soon",
-    "tier": "function",
-    "gloss": "soon",
-    "forms": {
-      "en": "soon",
-      "sv": "snart",
-      "da": "snart",
-      "nl": "spoedig",
-      "de": "bald",
-      "af": "gou",
-      "nb": "snart",
-      "is": "bráðum"
-    }
-  },
-  {
-    "id": "yesterday",
-    "tier": "function",
-    "gloss": "yesterday",
-    "forms": {
-      "en": "yesterday",
-      "sv": "igår",
-      "da": "igår",
-      "nl": "gisteren",
-      "de": "gestern",
-      "af": "gister",
-      "nb": "i går",
-      "is": "í gær"
-    },
-    "rules": {
-      "sv": [
-        "j-loss"
-      ],
-      "da": [
-        "j-loss"
-      ],
-      "nl": [
-        "y-g"
-      ],
-      "de": [
-        "y-g"
-      ],
-      "af": [
-        "y-g"
-      ]
-    }
-  },
-  {
-    "id": "last-night",
-    "tier": "function",
-    "gloss": "last night",
-    "forms": {
-      "en": "last night",
-      "sv": "i går kväll",
-      "da": "sidste Nat",
-      "nl": "gisteravond",
-      "de": "gestern abend",
-      "af": "gisteraand",
-      "nb": "i går kveld",
-      "is": "í gærkvöldi"
-    }
-  },
-  {
-    "id": "at-first",
-    "tier": "function",
-    "gloss": "at first",
-    "forms": {
-      "en": "at first",
-      "sv": "först",
-      "da": "først",
-      "nl": "vooreerst",
-      "de": "zuerst",
-      "af": "eers",
-      "nb": "først",
-      "is": "fyrst"
+      "en": "in future",
+      "sv": "i framtiden",
+      "da": "i Fremtiden",
+      "nl": "in de toekomst",
+      "de": "in Zukunft",
+      "af": "in die toekoms",
+      "nb": "i fremtiden",
+      "is": "í framtíðinni"
     }
   }
 ]

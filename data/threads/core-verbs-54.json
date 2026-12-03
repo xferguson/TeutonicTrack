@@ -1,17 +1,73 @@
 [
   {
-    "id": "to-swing",
+    "id": "to-unpack",
     "tier": "core",
-    "gloss": "to swing",
+    "gloss": "to unpack",
     "forms": {
-      "en": "to swing",
-      "sv": "svänga",
-      "da": "svinge",
-      "nl": "schommelen",
-      "de": "schwingen",
-      "af": "swaai",
-      "nb": "svinge",
-      "is": "sveifla"
+      "en": "to unpack",
+      "sv": "packa upp",
+      "da": "pakke ud",
+      "nl": "uitpakken",
+      "de": "auspacken",
+      "af": "uitpak",
+      "nb": "pakke ut",
+      "is": "taka upp úr"
+    },
+    "rules": {
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ]
+    }
+  },
+  {
+    "id": "to-vomit",
+    "tier": "core",
+    "gloss": "to vomit",
+    "forms": {
+      "en": "to vomit",
+      "sv": "kräkas",
+      "da": "kaste op",
+      "nl": "braken",
+      "de": "sich erbrechen",
+      "af": "opgooi",
+      "nb": "kaste opp",
+      "is": "æla"
+    }
+  },
+  {
+    "id": "to-emphasize",
+    "tier": "core",
+    "gloss": "to emphasize",
+    "forms": {
+      "en": "to emphasize",
+      "sv": "betona",
+      "da": "understrege",
+      "nl": "benadrukken",
+      "de": "betonen",
+      "af": "beklemtoon",
+      "nb": "understreke",
+      "is": "leggja áherslu á"
+    }
+  },
+  {
+    "id": "to-wave",
+    "tier": "core",
+    "gloss": "to wave",
+    "forms": {
+      "en": "to wave",
+      "sv": "vinka",
+      "da": "vinke",
+      "nl": "zwaaien",
+      "de": "winken",
+      "af": "waai",
+      "nb": "vinke",
+      "is": "veifa"
     },
     "rules": {
       "sv": [
@@ -20,10 +76,6 @@
       ],
       "da": [
         "w-v",
-        "lost-endings"
-      ],
-      "de": [
-        "s-sch",
         "lost-endings"
       ],
       "nb": [
@@ -37,45 +89,36 @@
     }
   },
   {
-    "id": "to-broadcast",
+    "id": "to-reward",
     "tier": "core",
-    "gloss": "to broadcast",
+    "gloss": "to reward",
     "forms": {
-      "en": "to broadcast",
-      "sv": "utsända",
-      "da": "udsende",
-      "nl": "uitzenden",
-      "de": "rundfunken",
-      "af": "uitsaai",
-      "nb": "kringkaste",
-      "is": "útvarpa"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ]
+      "en": "to reward",
+      "sv": "belöna",
+      "da": "belønne",
+      "nl": "belonen",
+      "de": "belohnen",
+      "af": "beloon",
+      "nb": "belønne",
+      "is": "verðlauna"
     }
   },
   {
-    "id": "to-melt",
+    "id": "to-cough",
     "tier": "core",
-    "gloss": "to melt",
+    "gloss": "to cough",
     "forms": {
-      "en": "to melt",
-      "sv": "smälta",
-      "da": "smelte",
-      "nl": "smelten",
-      "de": "schmelzen",
-      "af": "smelt",
-      "nb": "smelte",
-      "is": "bráðna"
+      "en": "to cough",
+      "sv": "hosta",
+      "da": "hoste",
+      "nl": "hoesten",
+      "de": "husten",
+      "af": "hoes",
+      "nb": "hoste",
+      "is": "hósta"
     },
     "rules": {
       "sv": [
-        "e-ae",
         "lost-endings"
       ],
       "da": [
@@ -85,100 +128,70 @@
         "lost-endings"
       ],
       "de": [
-        "t-z",
         "lost-endings"
       ],
       "nb": [
         "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-praise",
-    "tier": "core",
-    "gloss": "to praise",
-    "forms": {
-      "en": "to praise",
-      "sv": "berömma",
-      "da": "rose",
-      "nl": "roemen",
-      "de": "loben",
-      "af": "prys",
-      "nb": "rose",
-      "is": "hrósa"
-    },
-    "rules": {
+      ],
       "is": [
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-add-to",
+    "id": "to-reserve",
     "tier": "core",
-    "gloss": "to add to",
+    "gloss": "to reserve",
     "forms": {
-      "en": "to add to",
-      "sv": "tillfoga",
-      "da": "tilføje",
-      "nl": "bijvoegen",
-      "de": "hinzufügen",
-      "af": "byvoeg",
-      "nb": "tilføye",
-      "is": "bæta við"
-    }
-  },
-  {
-    "id": "to-confess",
-    "tier": "core",
-    "gloss": "to confess",
-    "forms": {
-      "en": "to confess",
-      "sv": "erkänna",
-      "da": "bekende",
-      "nl": "bekennen",
-      "de": "gestehen",
-      "af": "bely",
-      "nb": "tilstå",
-      "is": "játa"
+      "en": "to reserve",
+      "sv": "reservera",
+      "da": "reservere",
+      "nl": "reserveren",
+      "de": "reservieren",
+      "af": "bespreek",
+      "nb": "reservere",
+      "is": "bóka"
     },
     "rules": {
       "sv": [
-        "e-ae"
+        "latin-verbs"
+      ],
+      "da": [
+        "latin-verbs"
+      ],
+      "nl": [
+        "latin-verbs"
       ],
       "de": [
-        "lost-endings"
+        "latin-verbs"
+      ],
+      "nb": [
+        "latin-verbs"
       ]
     }
   },
   {
-    "id": "to-deceive-intrans",
+    "id": "to-shave",
     "tier": "core",
-    "gloss": "to deceive (intrans.)",
+    "gloss": "to shave",
     "forms": {
-      "en": "to deceive (intrans.)",
-      "sv": "besluta",
-      "da": "beslutte",
-      "nl": "beslissen",
-      "de": "beschliessen",
-      "af": "besluit",
-      "nb": "beslutte",
-      "is": "ákveða"
-    }
-  },
-  {
-    "id": "to-depend-upon",
-    "tier": "core",
-    "gloss": "to depend upon",
-    "forms": {
-      "en": "to depend upon",
-      "sv": "bero av",
-      "da": "afhænge af",
-      "nl": "afhangen van",
-      "de": "abhängen von",
-      "af": "afhang van",
-      "nb": "avhenge av",
-      "is": "velta á"
+      "en": "to shave",
+      "sv": "raka sig",
+      "da": "barbere sig",
+      "nl": "zich scheren",
+      "de": "sich rasieren",
+      "af": "skeer",
+      "nb": "barbere seg",
+      "is": "raka sig"
+    },
+    "rules": {
+      "nl": [
+        "sh-sch",
+        "lost-endings"
+      ],
+      "af": [
+        "sh-sk"
+      ]
     }
   }
 ]

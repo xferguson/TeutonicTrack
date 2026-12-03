@@ -1,69 +1,209 @@
 [
   {
-    "id": "luck",
+    "id": "want",
     "tier": "core",
-    "gloss": "luck",
+    "gloss": "want",
     "forms": {
-      "en": "luck",
-      "sv": "lycka",
-      "da": "Held",
-      "nl": "geluk",
-      "de": "Glück",
-      "af": "geluk",
-      "nb": "hell",
-      "is": "heppni"
+      "en": "want",
+      "sv": "brist",
+      "da": "Mangel",
+      "nl": "gebrek",
+      "de": "Mangel",
+      "af": "gebrek",
+      "nb": "mangel",
+      "is": "skortur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "journey",
+    "tier": "core",
+    "gloss": "journey",
+    "forms": {
+      "en": "journey",
+      "sv": "resa",
+      "da": "Rejse",
+      "nl": "reis",
+      "de": "Reise",
+      "af": "reis",
+      "nb": "reise",
+      "is": "ferð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "rest",
+    "tier": "core",
+    "gloss": "rest",
+    "forms": {
+      "en": "rest",
+      "sv": "vila",
+      "da": "Ro",
+      "nl": "rust",
+      "de": "Ruhe",
+      "af": "rus",
+      "nb": "hvile",
+      "is": "hvíld"
+    },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "st-s"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "line",
+    "tier": "core",
+    "gloss": "line",
+    "forms": {
+      "en": "line",
+      "sv": "linje",
+      "da": "Linie",
+      "nl": "lijn",
+      "de": "Linie",
+      "af": "lyn",
+      "nb": "linje",
+      "is": "lína"
     },
     "rules": {
       "sv": [
-        "c-k",
+        "i-i",
+        "lost-endings"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nl": [
+        "i-ij"
+      ],
+      "af": [
+        "i-y"
+      ],
+      "nb": [
+        "i-i",
+        "lost-endings"
+      ],
+      "is": [
+        "i-i-acute",
         "lost-endings"
       ]
     },
     "gender": {
       "sv": "c",
-      "da": "n",
-      "nl": "n",
-      "de": "n",
-      "nb": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
       "is": "f"
     }
   },
   {
-    "id": "attempt",
+    "id": "manager-2",
     "tier": "core",
-    "gloss": "attempt",
+    "gloss": "manager (2)",
     "forms": {
-      "en": "attempt",
-      "sv": "försök",
-      "da": "Forsøg",
-      "nl": "poging",
-      "de": "Versuch",
-      "af": "poging",
-      "nb": "forsøk",
-      "is": "tilraun"
+      "en": "manager (2)",
+      "sv": "ledare",
+      "da": "Leder",
+      "nl": "leider",
+      "de": "Leiter",
+      "af": "leier",
+      "nb": "leder",
+      "is": "leiðtogi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "sense-meaning",
+    "tier": "core",
+    "gloss": "sense (meaning)",
+    "forms": {
+      "en": "sense (meaning)",
+      "sv": "betydelse",
+      "da": "Betydning",
+      "nl": "betekenis",
+      "de": "Bedeutung",
+      "af": "betekenis",
+      "nb": "betydning",
+      "is": "merking"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "purpose",
+    "tier": "core",
+    "gloss": "purpose",
+    "forms": {
+      "en": "purpose",
+      "sv": "mål",
+      "da": "Formål",
+      "nl": "doel",
+      "de": "Zweck",
+      "af": "doel",
+      "nb": "formål",
+      "is": "tilgangur"
     },
     "gender": {
       "sv": "n",
       "da": "n",
-      "nl": "c",
+      "nl": "n",
       "de": "m",
       "nb": "n",
-      "is": "f"
+      "is": "m"
     }
   },
   {
-    "id": "sex",
+    "id": "piece",
     "tier": "core",
-    "gloss": "sex",
+    "gloss": "piece",
     "forms": {
-      "en": "sex",
-      "sv": "kön",
-      "da": "Køn",
-      "nl": "geslacht",
-      "de": "Geschlecht",
-      "af": "geslag",
-      "nb": "kjønn",
-      "is": "kyn"
+      "en": "piece",
+      "sv": "stycke",
+      "da": "Stykke",
+      "nl": "stuk",
+      "de": "Stück",
+      "af": "stuk",
+      "nb": "stykke",
+      "is": "stykki"
     },
     "gender": {
       "sv": "n",
@@ -72,138 +212,6 @@
       "de": "n",
       "nb": "n",
       "is": "n"
-    }
-  },
-  {
-    "id": "bottom",
-    "tier": "core",
-    "gloss": "bottom",
-    "forms": {
-      "en": "bottom",
-      "sv": "botten",
-      "da": "Grund",
-      "nl": "bodem",
-      "de": "Grund",
-      "af": "bodem",
-      "nb": "bunn",
-      "is": "botn"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "list",
-    "tier": "core",
-    "gloss": "list",
-    "forms": {
-      "en": "list",
-      "sv": "lista",
-      "da": "Liste",
-      "nl": "lijst",
-      "de": "Verzeichnis",
-      "af": "lys",
-      "nb": "liste",
-      "is": "listi"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "af": [
-        "st-s"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "n",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "damage",
-    "tier": "core",
-    "gloss": "damage",
-    "forms": {
-      "en": "damage",
-      "sv": "skada",
-      "da": "Skade",
-      "nl": "schade",
-      "de": "Schaden",
-      "af": "skade",
-      "nb": "skade",
-      "is": "skaði"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "army",
-    "tier": "core",
-    "gloss": "army",
-    "forms": {
-      "en": "army",
-      "sv": "armé",
-      "da": "Hær",
-      "nl": "leger",
-      "de": "Armee",
-      "af": "leër",
-      "nb": "hær",
-      "is": "her"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "f",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "struggle",
-    "tier": "core",
-    "gloss": "struggle",
-    "forms": {
-      "en": "struggle",
-      "sv": "kamp",
-      "da": "Kamp",
-      "nl": "strijd",
-      "de": "Kampf",
-      "af": "stryd",
-      "nb": "kamp",
-      "is": "barátta"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "f"
     }
   }
 ]

@@ -1,5 +1,109 @@
 [
   {
+    "id": "rough",
+    "tier": "core",
+    "gloss": "rough",
+    "forms": {
+      "en": "rough",
+      "sv": "skrovlig",
+      "da": "ru",
+      "nl": "ruw",
+      "de": "rau",
+      "af": "grof",
+      "nb": "ru",
+      "is": "grófur"
+    }
+  },
+  {
+    "id": "shy",
+    "tier": "core",
+    "gloss": "shy",
+    "forms": {
+      "en": "shy",
+      "sv": "blyg",
+      "da": "genert",
+      "nl": "schuw",
+      "de": "scheu",
+      "af": "skaam",
+      "nb": "sky",
+      "is": "feiminn"
+    },
+    "rules": {
+      "nl": [
+        "sh-sch"
+      ],
+      "de": [
+        "sh-sch"
+      ],
+      "af": [
+        "sh-sk"
+      ],
+      "nb": [
+        "sh-sk"
+      ]
+    }
+  },
+  {
+    "id": "lean",
+    "tier": "core",
+    "gloss": "lean",
+    "forms": {
+      "en": "lean",
+      "sv": "mager",
+      "da": "mager",
+      "nl": "mager",
+      "de": "mager",
+      "af": "maer",
+      "nb": "mager",
+      "is": "magur"
+    }
+  },
+  {
+    "id": "pointed",
+    "tier": "core",
+    "gloss": "pointed",
+    "forms": {
+      "en": "pointed",
+      "sv": "spetsig",
+      "da": "spids",
+      "nl": "puntig",
+      "de": "spitz",
+      "af": "puntig",
+      "nb": "spiss",
+      "is": "oddhvass"
+    }
+  },
+  {
+    "id": "mobile",
+    "tier": "core",
+    "gloss": "mobile",
+    "forms": {
+      "en": "mobile",
+      "sv": "rörlig",
+      "da": "bevægelig",
+      "nl": "beweeglijk",
+      "de": "beweglich",
+      "af": "beweeglik",
+      "nb": "bevegelig",
+      "is": "hreyfanlegur"
+    }
+  },
+  {
+    "id": "square-adj",
+    "tier": "core",
+    "gloss": "square (adjective)",
+    "forms": {
+      "en": "square (adjective)",
+      "sv": "fyrkantig",
+      "da": "firkantet",
+      "nl": "vierkant",
+      "de": "viereckig",
+      "af": "vierkantig",
+      "nb": "firkantet",
+      "is": "ferkantaður"
+    }
+  },
+  {
     "id": "rigid",
     "tier": "core",
     "gloss": "rigid",
@@ -27,118 +131,6 @@
       "af": "giftig",
       "nb": "giftig",
       "is": "eitraður"
-    }
-  },
-  {
-    "id": "strange",
-    "tier": "core",
-    "gloss": "strange",
-    "forms": {
-      "en": "strange",
-      "sv": "egendomlig",
-      "da": "ejendommelig",
-      "nl": "eigenaardig",
-      "de": "eigentümlich",
-      "af": "vreemd",
-      "nb": "merkelig",
-      "is": "undarlegur"
-    }
-  },
-  {
-    "id": "bent",
-    "tier": "core",
-    "gloss": "bent",
-    "forms": {
-      "en": "bent",
-      "sv": "böjd",
-      "da": "bøjet",
-      "nl": "gebogen",
-      "de": "gebogen",
-      "af": "krom",
-      "nb": "bøyd",
-      "is": "boginn"
-    }
-  },
-  {
-    "id": "unconscious",
-    "tier": "core",
-    "gloss": "unconscious",
-    "forms": {
-      "en": "unconscious",
-      "sv": "medvetslös",
-      "da": "bevidstløs",
-      "nl": "bewusteloos",
-      "de": "bewusstlos",
-      "af": "bewusteloos",
-      "nb": "bevisstløs",
-      "is": "meðvitundarlaus"
-    }
-  },
-  {
-    "id": "deaf",
-    "tier": "core",
-    "gloss": "deaf",
-    "forms": {
-      "en": "deaf",
-      "sv": "döv",
-      "da": "døv",
-      "nl": "doof",
-      "de": "taub",
-      "af": "doof",
-      "nb": "døv",
-      "is": "heyrnarlaus"
-    },
-    "rules": {
-      "sv": [
-        "ea-o-umlaut"
-      ],
-      "da": [
-        "ea-o-umlaut"
-      ],
-      "nl": [
-        "ea-oo"
-      ],
-      "de": [
-        "d-t",
-        "v-b",
-        "ea-au"
-      ],
-      "af": [
-        "ea-oo"
-      ],
-      "nb": [
-        "ea-o-umlaut"
-      ]
-    }
-  },
-  {
-    "id": "mobile",
-    "tier": "core",
-    "gloss": "mobile",
-    "forms": {
-      "en": "mobile",
-      "sv": "rörlig",
-      "da": "bevægelig",
-      "nl": "beweegbaar",
-      "de": "beweglich",
-      "af": "beweeglik",
-      "nb": "bevegelig",
-      "is": "hreyfanlegur"
-    }
-  },
-  {
-    "id": "topmost",
-    "tier": "core",
-    "gloss": "topmost",
-    "forms": {
-      "en": "topmost",
-      "sv": "överst",
-      "da": "øverst",
-      "nl": "bovenste",
-      "de": "oberst",
-      "af": "boonste",
-      "nb": "øverst",
-      "is": "efstur"
     }
   }
 ]

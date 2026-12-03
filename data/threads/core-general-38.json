@@ -1,168 +1,40 @@
 [
   {
-    "id": "invitation",
+    "id": "fleet",
     "tier": "core",
-    "gloss": "invitation",
+    "gloss": "fleet",
     "forms": {
-      "en": "invitation",
-      "sv": "bjudning",
-      "da": "Indbydelse",
-      "nl": "uitnodiging",
-      "de": "Einladung",
-      "af": "uitnodiging",
-      "nb": "invitasjon",
-      "is": "boð"
-    },
-    "rules": {
-      "da": [
-        "t-d"
-      ],
-      "nb": [
-        "tion-sjon"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "practice",
-    "tier": "core",
-    "gloss": "practice",
-    "forms": {
-      "en": "practice",
-      "sv": "övning",
-      "da": "Øvelse",
-      "nl": "oefening",
-      "de": "Ubung",
-      "af": "oefening",
-      "nb": "øvelse",
-      "is": "æfing"
+      "en": "fleet",
+      "sv": "flotta",
+      "da": "Flåde",
+      "nl": "vloot",
+      "de": "Flotte",
+      "af": "vloot",
+      "nb": "flåte",
+      "is": "floti"
     },
     "rules": {
       "sv": [
-        "i-i"
+        "lost-endings"
       ],
       "da": [
+        "ee-aa",
+        "t-d",
         "lost-endings"
+      ],
+      "nl": [
+        "f-v"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "f-v"
       ],
       "nb": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "apology",
-    "tier": "core",
-    "gloss": "apology",
-    "forms": {
-      "en": "apology",
-      "sv": "ursäkt",
-      "da": "Undskyldning",
-      "nl": "verontschuldiging",
-      "de": "Entschuldigung",
-      "af": "verskoning",
-      "nb": "unnskyldning",
-      "is": "afsökun"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "vessel",
-    "tier": "core",
-    "gloss": "vessel",
-    "forms": {
-      "en": "vessel",
-      "sv": "behållare",
-      "da": "Beholder",
-      "nl": "vat",
-      "de": "Gefäss",
-      "af": "houer",
-      "nb": "beholder",
-      "is": "ílát"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "n",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "hearing",
-    "tier": "core",
-    "gloss": "hearing",
-    "forms": {
-      "en": "hearing",
-      "sv": "hörsel",
-      "da": "Hørelse",
-      "nl": "gehoor",
-      "de": "Gehör",
-      "af": "gehoor",
-      "nb": "hørsel",
-      "is": "heyrn"
-    },
-    "rules": {
-      "sv": [
-        "ea-o-umlaut"
-      ],
-      "da": [
-        "ea-o-umlaut",
+        "ee-aa",
         "lost-endings"
       ],
-      "nb": [
-        "ea-o-umlaut"
-      ],
-      "is": [
-        "ea-ey"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "n",
-      "de": "n",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "juice",
-    "tier": "core",
-    "gloss": "juice",
-    "forms": {
-      "en": "juice",
-      "sv": "saft",
-      "da": "Saft",
-      "nl": "sap",
-      "de": "Saft",
-      "af": "sap",
-      "nb": "saft",
-      "is": "safi"
-    },
-    "rules": {
       "is": [
         "lost-endings"
       ]
@@ -170,48 +42,65 @@
     "gender": {
       "sv": "c",
       "da": "c",
-      "nl": "n",
-      "de": "m",
+      "nl": "c",
+      "de": "f",
       "nb": "c",
       "is": "m"
     }
   },
   {
-    "id": "smell",
+    "id": "trade-union",
     "tier": "core",
-    "gloss": "smell",
+    "gloss": "trade union",
     "forms": {
-      "en": "smell",
-      "sv": "lukt",
-      "da": "Lugt",
-      "nl": "reuk",
-      "de": "Geruch",
-      "af": "reuk",
-      "nb": "lukt",
-      "is": "lykt"
+      "en": "trade union",
+      "sv": "fackförening",
+      "da": "Fagforening",
+      "nl": "vakbond",
+      "de": "Gewerkschaft",
+      "af": "vakbond",
+      "nb": "fagforening",
+      "is": "verkalýðsfélag"
     },
     "gender": {
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "m",
+      "de": "f",
       "nb": "c",
-      "is": "f"
+      "is": "n"
     }
   },
   {
-    "id": "tendency",
+    "id": "disk",
     "tier": "core",
-    "gloss": "tendency",
+    "gloss": "disk",
     "forms": {
-      "en": "tendency",
-      "sv": "tendens",
-      "da": "Tendens",
-      "nl": "neiging",
-      "de": "Neigung",
-      "af": "neiging",
-      "nb": "tendens",
-      "is": "tilhneiging"
+      "en": "disk",
+      "sv": "skiva",
+      "da": "Skive",
+      "nl": "schijf",
+      "de": "Scheibe",
+      "af": "skyf",
+      "nb": "skive",
+      "is": "skífa"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -220,6 +109,140 @@
       "de": "f",
       "nb": "c",
       "is": "f"
+    }
+  },
+  {
+    "id": "fuel",
+    "tier": "core",
+    "gloss": "fuel",
+    "forms": {
+      "en": "fuel",
+      "sv": "bränsle",
+      "da": "Brændsel",
+      "nl": "brandstof",
+      "de": "Brennstoff",
+      "af": "brandstof",
+      "nb": "brensel",
+      "is": "eldsneyti"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "strike",
+    "tier": "core",
+    "gloss": "strike",
+    "forms": {
+      "en": "strike",
+      "sv": "strejk",
+      "da": "Strejke",
+      "nl": "staking",
+      "de": "Streik",
+      "af": "staking",
+      "nb": "streik",
+      "is": "verkfall"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "st-sht",
+        "i-ei"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "liquid-noun",
+    "tier": "core",
+    "gloss": "liquid (noun)",
+    "forms": {
+      "en": "liquid (noun)",
+      "sv": "vätska",
+      "da": "Væske",
+      "nl": "vloeistof",
+      "de": "Flüssigkeit",
+      "af": "vloeistof",
+      "nb": "væske",
+      "is": "vökvi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "advertisement",
+    "tier": "core",
+    "gloss": "advertisement",
+    "forms": {
+      "en": "advertisement",
+      "sv": "annons",
+      "da": "Annonce",
+      "nl": "advertentie",
+      "de": "Anzeige",
+      "af": "advertensie",
+      "nb": "annonse",
+      "is": "auglýsing"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "unemployment",
+    "tier": "core",
+    "gloss": "unemployment",
+    "forms": {
+      "en": "unemployment",
+      "sv": "arbetslöshet",
+      "da": "Arbejdsløshed",
+      "nl": "werkloosheid",
+      "de": "Arbeitslosigkeit",
+      "af": "werkloosheid",
+      "nb": "arbeidsløshet",
+      "is": "atvinnuleysi"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   }
 ]

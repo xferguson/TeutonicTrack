@@ -1,191 +1,161 @@
 [
   {
-    "id": "to-dig",
+    "id": "to-taste-of",
     "tier": "core",
-    "gloss": "to dig",
+    "gloss": "to taste of",
     "forms": {
-      "en": "to dig",
-      "sv": "gräva",
-      "da": "grave",
-      "nl": "graven",
-      "de": "graben",
-      "af": "grawe",
-      "nb": "grave",
-      "is": "grafa"
+      "en": "to taste of",
+      "sv": "smaka på",
+      "da": "smage af",
+      "nl": "smaken naar",
+      "de": "schmecken nach",
+      "af": "smaak na",
+      "nb": "smake av",
+      "is": "bragðast af"
     }
   },
   {
-    "id": "to-lift",
+    "id": "to-resemble",
     "tier": "core",
-    "gloss": "to lift",
+    "gloss": "to resemble",
     "forms": {
-      "en": "to lift",
-      "sv": "lyfta",
-      "da": "løfte",
-      "nl": "tillen",
-      "de": "heben",
-      "af": "lig",
-      "nb": "løfte",
-      "is": "lyfta"
+      "en": "to resemble",
+      "sv": "likna",
+      "da": "ligne",
+      "nl": "lijken op",
+      "de": "gleichen",
+      "af": "lyk op",
+      "nb": "ligne",
+      "is": "líkjast"
+    }
+  },
+  {
+    "id": "to-respect",
+    "tier": "core",
+    "gloss": "to respect",
+    "forms": {
+      "en": "to respect",
+      "sv": "respektera",
+      "da": "respektere",
+      "nl": "respecteren",
+      "de": "respektieren",
+      "af": "respekteer",
+      "nb": "respektere",
+      "is": "virða"
     },
     "rules": {
       "sv": [
-        "short-i-y",
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "short-i-y",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-accompany",
-    "tier": "core",
-    "gloss": "to accompany",
-    "forms": {
-      "en": "to accompany",
-      "sv": "följa",
-      "da": "ledsage",
-      "nl": "begeleiden",
-      "de": "begleiten",
-      "af": "vergesel",
-      "nb": "følge",
-      "is": "fylgja"
-    }
-  },
-  {
-    "id": "to-bet",
-    "tier": "core",
-    "gloss": "to bet",
-    "forms": {
-      "en": "to bet",
-      "sv": "slå vad",
-      "da": "vædde",
-      "nl": "wedden",
-      "de": "wetten",
-      "af": "wed",
-      "nb": "vedde",
-      "is": "veðja"
-    },
-    "rules": {
-      "da": [
-        "t-d",
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-yield",
-    "tier": "core",
-    "gloss": "to yield",
-    "forms": {
-      "en": "to yield",
-      "sv": "giva efter för",
-      "da": "give efter",
-      "nl": "toegeven",
-      "de": "nachgeben",
-      "af": "toegee",
-      "nb": "gi etter",
-      "is": "láta undan"
-    }
-  },
-  {
-    "id": "to-row",
-    "tier": "core",
-    "gloss": "to row",
-    "forms": {
-      "en": "to row",
-      "sv": "ro",
-      "da": "ro",
-      "nl": "roeien",
-      "de": "rudern",
-      "af": "roei",
-      "nb": "ro",
-      "is": "róa"
-    }
-  },
-  {
-    "id": "to-serve-meals",
-    "tier": "core",
-    "gloss": "to serve (meals)",
-    "forms": {
-      "en": "to serve (meals)",
-      "sv": "servera",
-      "da": "servere",
-      "nl": "serveeren",
-      "de": "servieren",
-      "af": "bedien",
-      "nb": "servere",
-      "is": "framreiða"
-    },
-    "rules": {
-      "sv": [
+        "c-k",
         "latin-verbs"
       ],
       "da": [
+        "c-k",
         "latin-verbs"
       ],
       "nl": [
         "latin-verbs"
       ],
       "de": [
+        "c-k",
+        "latin-verbs"
+      ],
+      "af": [
+        "c-k",
         "latin-verbs"
       ],
       "nb": [
+        "c-k",
         "latin-verbs"
       ]
     }
   },
   {
-    "id": "to-cycle",
+    "id": "to-hire",
     "tier": "core",
-    "gloss": "to cycle",
+    "gloss": "to hire",
     "forms": {
-      "en": "to cycle",
-      "sv": "cykla",
-      "da": "cykle",
-      "nl": "fietsen",
-      "de": "radeln",
-      "af": "fietsry",
-      "nb": "sykle",
-      "is": "hjóla"
+      "en": "to hire",
+      "sv": "hyra",
+      "da": "hyre",
+      "nl": "huren",
+      "de": "mieten",
+      "af": "huur",
+      "nb": "leie",
+      "is": "leigja"
     },
     "rules": {
       "sv": [
-        "c-k",
         "lost-endings"
       ],
       "da": [
-        "c-k",
         "lost-endings"
       ],
-      "nb": [
-        "c-k",
-        "c-s",
+      "nl": [
         "lost-endings"
       ],
       "is": [
         "lost-endings"
       ]
+    }
+  },
+  {
+    "id": "to-deserve",
+    "tier": "core",
+    "gloss": "to deserve",
+    "forms": {
+      "en": "to deserve",
+      "sv": "förtjäna",
+      "da": "fortjene",
+      "nl": "verdienen",
+      "de": "verdienen",
+      "af": "verdien",
+      "nb": "fortjene",
+      "is": "verðskulda"
+    }
+  },
+  {
+    "id": "to-demand",
+    "tier": "core",
+    "gloss": "to demand",
+    "forms": {
+      "en": "to demand",
+      "sv": "fordra",
+      "da": "fordre",
+      "nl": "verlangen",
+      "de": "fordern",
+      "af": "eis",
+      "nb": "kreve",
+      "is": "krefjast"
+    }
+  },
+  {
+    "id": "to-associate-with",
+    "tier": "core",
+    "gloss": "to associate with",
+    "forms": {
+      "en": "to associate with",
+      "sv": "umgås med",
+      "da": "omgås med",
+      "nl": "omgaan met",
+      "de": "umgehen mit",
+      "af": "omgaan met",
+      "nb": "omgås",
+      "is": "umgangast"
+    }
+  },
+  {
+    "id": "to-teach",
+    "tier": "core",
+    "gloss": "to teach",
+    "forms": {
+      "en": "to teach",
+      "sv": "lära",
+      "da": "undervise",
+      "nl": "onderwijzen",
+      "de": "lehren",
+      "af": "leer",
+      "nb": "undervise",
+      "is": "kenna"
     }
   }
 ]

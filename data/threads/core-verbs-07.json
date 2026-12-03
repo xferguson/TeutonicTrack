@@ -1,5 +1,161 @@
 [
   {
+    "id": "to-sit-down",
+    "tier": "core",
+    "gloss": "to sit down",
+    "forms": {
+      "en": "to sit down",
+      "sv": "sätta sig",
+      "da": "sætte sig",
+      "nl": "gaan zitten",
+      "de": "sich setzen",
+      "af": "gaan sit",
+      "nb": "sette seg",
+      "is": "setjast"
+    },
+    "rules": {
+      "de": [
+        "t-tz"
+      ]
+    }
+  },
+  {
+    "id": "to-call-name",
+    "tier": "core",
+    "gloss": "to call (name)",
+    "forms": {
+      "en": "to call (name)",
+      "sv": "kalla",
+      "da": "kalde",
+      "nl": "noemen",
+      "de": "nennen",
+      "af": "noem",
+      "nb": "kalle",
+      "is": "kalla"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ],
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-feel",
+    "tier": "core",
+    "gloss": "to feel",
+    "forms": {
+      "en": "to feel",
+      "sv": "känna sig",
+      "da": "føle sig",
+      "nl": "zich voelen",
+      "de": "sich fühlen",
+      "af": "voel",
+      "nb": "føle seg",
+      "is": "líða"
+    },
+    "rules": {
+      "nl": [
+        "f-v",
+        "ee-umlaut",
+        "lost-endings"
+      ],
+      "de": [
+        "ee-umlaut",
+        "lost-endings"
+      ],
+      "af": [
+        "f-v",
+        "ee-umlaut"
+      ]
+    }
+  },
+  {
+    "id": "to-share-with",
+    "tier": "core",
+    "gloss": "to share with",
+    "forms": {
+      "en": "to share with",
+      "sv": "dela med",
+      "da": "dele med",
+      "nl": "delen met",
+      "de": "teilen mit",
+      "af": "deel met",
+      "nb": "dele med",
+      "is": "deila með"
+    }
+  },
+  {
+    "id": "to-sit",
+    "tier": "core",
+    "gloss": "to sit",
+    "forms": {
+      "en": "to sit",
+      "sv": "sitta",
+      "da": "sidde",
+      "nl": "zitten",
+      "de": "sitzen",
+      "af": "sit",
+      "nb": "sitte",
+      "is": "sitja"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "t-d",
+        "lost-endings"
+      ],
+      "nl": [
+        "s-z",
+        "lost-endings"
+      ],
+      "de": [
+        "t-tz",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-ask-beg",
+    "tier": "core",
+    "gloss": "to ask (beg)",
+    "forms": {
+      "en": "to ask (beg)",
+      "sv": "be",
+      "da": "bede",
+      "nl": "vragen",
+      "de": "bitten",
+      "af": "vra",
+      "nb": "be",
+      "is": "biðja"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
     "id": "to-happen",
     "tier": "core",
     "gloss": "to happen",
@@ -23,132 +179,18 @@
     }
   },
   {
-    "id": "to-understand",
+    "id": "to-side-with",
     "tier": "core",
-    "gloss": "to understand",
+    "gloss": "to side with",
     "forms": {
-      "en": "to understand",
-      "sv": "förstå",
-      "da": "forstå",
-      "nl": "verstaan",
-      "de": "verstehen",
-      "af": "verstaan",
-      "nb": "forstå",
-      "is": "skilja"
-    }
-  },
-  {
-    "id": "to-look-after",
-    "tier": "core",
-    "gloss": "to look after",
-    "forms": {
-      "en": "to look after",
-      "sv": "se efter",
-      "da": "se efter",
-      "nl": "oppassen",
-      "de": "achten auf",
-      "af": "oppas",
-      "nb": "passe på",
-      "is": "gæta"
-    }
-  },
-  {
-    "id": "to-lie-position",
-    "tier": "core",
-    "gloss": "to lie (position)",
-    "forms": {
-      "en": "to lie (position)",
-      "sv": "ligga",
-      "da": "ligge",
-      "nl": "liggen",
-      "de": "liegen",
-      "af": "lê",
-      "nb": "ligge",
-      "is": "liggja"
-    },
-    "rules": {
-      "de": [
-        "ee-ie"
-      ]
-    }
-  },
-  {
-    "id": "to-begin",
-    "tier": "core",
-    "gloss": "to begin",
-    "forms": {
-      "en": "to begin",
-      "sv": "börja",
-      "da": "begynde",
-      "nl": "beginnen",
-      "de": "beginnen",
-      "af": "begin",
-      "nb": "begynne",
-      "is": "byrja"
-    }
-  },
-  {
-    "id": "to-vote",
-    "tier": "core",
-    "gloss": "to vote",
-    "forms": {
-      "en": "to vote",
-      "sv": "rösta",
-      "da": "stemme",
-      "nl": "stemmen",
-      "de": "stimmen",
-      "af": "stem",
-      "nb": "stemme",
-      "is": "kjósa"
-    }
-  },
-  {
-    "id": "to-hope",
-    "tier": "core",
-    "gloss": "to hope",
-    "forms": {
-      "en": "to hope",
-      "sv": "hoppas",
-      "da": "håbe",
-      "nl": "hopen",
-      "de": "hoffen",
-      "af": "hoop",
-      "nb": "håpe",
-      "is": "vona"
-    },
-    "rules": {
-      "da": [
-        "p-b",
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "p-f",
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-stay",
-    "tier": "core",
-    "gloss": "to stay",
-    "forms": {
-      "en": "to stay",
-      "sv": "stanna hos",
-      "da": "bo",
-      "nl": "logeeren",
-      "de": "wohnen bei",
-      "af": "bly",
-      "nb": "bo",
-      "is": "gista"
+      "en": "to side with",
+      "sv": "ta parti för",
+      "da": "tage parti for",
+      "nl": "partij kiezen voor",
+      "de": "Partei nehmen für",
+      "af": "kant kies met",
+      "nb": "ta parti for",
+      "is": "taka afstöðu með"
     }
   }
 ]

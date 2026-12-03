@@ -1,202 +1,207 @@
 [
   {
-    "id": "to-strike",
+    "id": "to-bite",
     "tier": "core",
-    "gloss": "to strike",
+    "gloss": "to bite",
     "forms": {
-      "en": "to strike",
-      "sv": "stryka",
-      "da": "strejke",
-      "nl": "staken",
-      "de": "streiken",
-      "af": "staak",
-      "nb": "streike",
-      "is": "fara í verkfall"
+      "en": "to bite",
+      "sv": "bita",
+      "da": "bide",
+      "nl": "bijten",
+      "de": "beißen",
+      "af": "byt",
+      "nb": "bite",
+      "is": "bíta"
     },
     "rules": {
       "sv": [
+        "i-i",
         "lost-endings"
       ],
       "da": [
+        "i-i",
+        "t-d",
         "lost-endings"
       ],
       "nl": [
+        "i-ij",
         "lost-endings"
       ],
       "de": [
-        "st-sht",
+        "t-ss",
         "i-ei",
         "lost-endings"
       ],
+      "af": [
+        "i-y"
+      ],
       "nb": [
+        "i-i",
+        "lost-endings"
+      ],
+      "is": [
+        "i-i-acute",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-draw",
+    "id": "to-apologize",
     "tier": "core",
-    "gloss": "to draw",
+    "gloss": "to apologize",
     "forms": {
-      "en": "to draw",
-      "sv": "rita",
-      "da": "tegne",
-      "nl": "teekenen",
-      "de": "zeichnen",
-      "af": "teken",
-      "nb": "tegne",
-      "is": "teikna"
+      "en": "to apologize",
+      "sv": "be om ursäkt",
+      "da": "undskylde",
+      "nl": "zich verontschuldigen",
+      "de": "sich entschuldigen",
+      "af": "verskoning vra",
+      "nb": "be om unnskyldning",
+      "is": "afsaka sig"
     }
   },
   {
-    "id": "to-threaten",
+    "id": "to-shine",
     "tier": "core",
-    "gloss": "to threaten",
+    "gloss": "to shine",
     "forms": {
-      "en": "to threaten",
-      "sv": "hota",
-      "da": "true",
-      "nl": "bedreigen",
-      "de": "bedrohen",
-      "af": "dreig",
-      "nb": "true",
-      "is": "hóta"
-    },
-    "rules": {
-      "da": [
-        "th-t"
-      ],
-      "af": [
-        "th-d"
-      ],
-      "nb": [
-        "th-t"
-      ]
-    }
-  },
-  {
-    "id": "to-finish-complete",
-    "tier": "core",
-    "gloss": "to finish (complete)",
-    "forms": {
-      "en": "to finish (complete)",
-      "sv": "fullända",
-      "da": "fuldende",
-      "nl": "voltooien",
-      "de": "vollenden",
-      "af": "voltooi",
-      "nb": "fullføre",
-      "is": "klára"
+      "en": "to shine",
+      "sv": "skina",
+      "da": "skinne",
+      "nl": "schijnen",
+      "de": "scheinen",
+      "af": "skyn",
+      "nb": "skinne",
+      "is": "skína"
     },
     "rules": {
       "sv": [
+        "sh-sk",
+        "i-i",
         "lost-endings"
       ],
       "da": [
+        "sh-sk",
+        "i-i",
         "lost-endings"
       ],
       "nl": [
-        "f-v"
+        "sh-sch",
+        "i-ij",
+        "lost-endings"
       ],
       "de": [
+        "sh-sch",
+        "i-ei",
         "lost-endings"
       ],
       "af": [
-        "f-v"
+        "sh-sk",
+        "i-y"
+      ],
+      "nb": [
+        "sh-sk",
+        "i-i",
+        "lost-endings"
+      ],
+      "is": [
+        "sh-sk",
+        "i-i-acute",
+        "lost-endings"
       ]
     }
   },
   {
-    "id": "to-smoke",
+    "id": "to-gather-come-together",
     "tier": "core",
-    "gloss": "to smoke",
+    "gloss": "to gather (come together)",
     "forms": {
-      "en": "to smoke",
-      "sv": "röka",
-      "da": "ryge",
-      "nl": "rooken",
-      "de": "rauchen",
-      "af": "rook",
-      "nb": "røyke",
-      "is": "reykja"
+      "en": "to gather (come together)",
+      "sv": "samlas",
+      "da": "forsamles",
+      "nl": "vergaderen",
+      "de": "sich versammeln",
+      "af": "vergader",
+      "nb": "samles",
+      "is": "safnast saman"
     }
   },
   {
-    "id": "to-bathe",
+    "id": "to-reveal",
     "tier": "core",
-    "gloss": "to bathe",
+    "gloss": "to reveal",
     "forms": {
-      "en": "to bathe",
-      "sv": "bada",
-      "da": "bade",
-      "nl": "baden",
-      "de": "baden",
-      "af": "bad",
-      "nb": "bade",
-      "is": "baða sig"
+      "en": "to reveal",
+      "sv": "avslöja",
+      "da": "afsløre",
+      "nl": "onthullen",
+      "de": "enthüllen",
+      "af": "onthul",
+      "nb": "avsløre",
+      "is": "afhjúpa"
     },
     "rules": {
       "sv": [
-        "th-d",
+        "ea-o-umlaut",
         "lost-endings"
       ],
       "da": [
-        "th-d",
-        "lost-endings"
-      ],
-      "nl": [
-        "th-d",
-        "lost-endings"
-      ],
-      "de": [
-        "th-d",
-        "lost-endings"
-      ],
-      "af": [
-        "th-d"
+        "ea-o-umlaut"
       ],
       "nb": [
-        "th-d",
+        "ea-o-umlaut",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-leave-behind",
+    "id": "to-shut-in",
     "tier": "core",
-    "gloss": "to leave behind",
+    "gloss": "to shut in",
     "forms": {
-      "en": "to leave behind",
-      "sv": "lemna efter",
-      "da": "efterlade",
-      "nl": "achterlaten",
-      "de": "zurücklassen",
-      "af": "agterlaat",
-      "nb": "etterlate",
-      "is": "skilja eftir"
-    }
-  },
-  {
-    "id": "to-depart",
-    "tier": "core",
-    "gloss": "to depart",
-    "forms": {
-      "en": "to depart",
-      "sv": "avresa",
-      "da": "afrejse",
-      "nl": "vertrekken",
-      "de": "abreisen",
-      "af": "vertrek",
-      "nb": "reise",
-      "is": "fara"
+      "en": "to shut in",
+      "sv": "stänga in",
+      "da": "indelukke",
+      "nl": "insluiten",
+      "de": "einschließen",
+      "af": "toesluit",
+      "nb": "stenge inne",
+      "is": "loka inni"
     },
     "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "de": [
+      "nl": [
         "lost-endings"
       ]
+    }
+  },
+  {
+    "id": "to-translate",
+    "tier": "core",
+    "gloss": "to translate",
+    "forms": {
+      "en": "to translate",
+      "sv": "översätta",
+      "da": "oversætte",
+      "nl": "vertalen",
+      "de": "übersetzen",
+      "af": "vertaal",
+      "nb": "oversette",
+      "is": "þýða"
+    }
+  },
+  {
+    "id": "to-possess",
+    "tier": "core",
+    "gloss": "to possess",
+    "forms": {
+      "en": "to possess",
+      "sv": "besitta",
+      "da": "besidde",
+      "nl": "bezitten",
+      "de": "besitzen",
+      "af": "besit",
+      "nb": "besitte",
+      "is": "eiga"
     }
   }
 ]

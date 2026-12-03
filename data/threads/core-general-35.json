@@ -1,69 +1,20 @@
 [
   {
-    "id": "wealth",
+    "id": "cry",
     "tier": "core",
-    "gloss": "wealth",
+    "gloss": "cry",
     "forms": {
-      "en": "wealth",
-      "sv": "rikedom",
-      "da": "Rigdom",
-      "nl": "rijkdom",
-      "de": "Reichtum",
-      "af": "rykdom",
-      "nb": "rikdom",
-      "is": "auður"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "condition-stipulation",
-    "tier": "core",
-    "gloss": "condition (stipulation)",
-    "forms": {
-      "en": "condition (stipulation)",
-      "sv": "vilkor",
-      "da": "Betingelse",
-      "nl": "voorwaarde",
-      "de": "Bedingung",
-      "af": "voorwaarde",
-      "nb": "betingelse",
-      "is": "skilyrði"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "fracture",
-    "tier": "core",
-    "gloss": "fracture",
-    "forms": {
-      "en": "fracture",
-      "sv": "brott",
-      "da": "Brud",
-      "nl": "breuk",
-      "de": "Bruch",
-      "af": "breuk",
-      "nb": "brudd",
-      "is": "brot"
+      "en": "cry",
+      "sv": "rop",
+      "da": "Råb",
+      "nl": "roep",
+      "de": "Ruf",
+      "af": "roep",
+      "nb": "rop",
+      "is": "kall"
     },
     "rules": {
-      "nl": [
-        "c-k"
-      ],
-      "af": [
+      "is": [
         "c-k"
       ]
     },
@@ -77,64 +28,18 @@
     }
   },
   {
-    "id": "revenge",
+    "id": "mixture",
     "tier": "core",
-    "gloss": "revenge",
+    "gloss": "mixture",
     "forms": {
-      "en": "revenge",
-      "sv": "hämnd",
-      "da": "Hævn",
-      "nl": "wraak",
-      "de": "Rache",
-      "af": "wraak",
-      "nb": "hevn",
-      "is": "hefnd"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "discovery",
-    "tier": "core",
-    "gloss": "discovery",
-    "forms": {
-      "en": "discovery",
-      "sv": "upptäckt",
-      "da": "Opdagelse",
-      "nl": "ontdekking",
-      "de": "Entdeckung",
-      "af": "ontdekking",
-      "nb": "oppdagelse",
-      "is": "uppgötvun"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "intention",
-    "tier": "core",
-    "gloss": "intention",
-    "forms": {
-      "en": "intention",
-      "sv": "avsikt",
-      "da": "Hensigt",
-      "nl": "voornemen",
-      "de": "Absicht",
-      "af": "voorneme",
-      "nb": "hensikt",
-      "is": "ásetningur"
+      "en": "mixture",
+      "sv": "blandning",
+      "da": "Blanding",
+      "nl": "mengsel",
+      "de": "Mischung",
+      "af": "mengsel",
+      "nb": "blanding",
+      "is": "blanda"
     },
     "gender": {
       "sv": "c",
@@ -142,52 +47,183 @@
       "nl": "n",
       "de": "f",
       "nb": "c",
-      "is": "m"
+      "is": "f"
     }
   },
   {
-    "id": "anger",
+    "id": "kick",
     "tier": "core",
-    "gloss": "anger",
+    "gloss": "kick",
     "forms": {
-      "en": "anger",
-      "sv": "vrede",
-      "da": "Vrede",
-      "nl": "toorn",
-      "de": "Ärger",
-      "af": "woede",
-      "nb": "sinne",
-      "is": "reiði"
+      "en": "kick",
+      "sv": "spark",
+      "da": "Spark",
+      "nl": "schop",
+      "de": "Tritt",
+      "af": "skop",
+      "nb": "spark",
+      "is": "spark"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "distribution",
+    "tier": "core",
+    "gloss": "distribution",
+    "forms": {
+      "en": "distribution",
+      "sv": "fördelning",
+      "da": "Fordeling",
+      "nl": "verdeling",
+      "de": "Verteilung",
+      "af": "verspreiding",
+      "nb": "fordeling",
+      "is": "dreifing"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "committee",
+    "tier": "core",
+    "gloss": "committee",
+    "forms": {
+      "en": "committee",
+      "sv": "kommitté",
+      "da": "Komité",
+      "nl": "comité",
+      "de": "Komitee",
+      "af": "komitee",
+      "nb": "komité",
+      "is": "nefnd"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "hunger",
+    "tier": "core",
+    "gloss": "hunger",
+    "forms": {
+      "en": "hunger",
+      "sv": "hunger",
+      "da": "Sult",
+      "nl": "honger",
+      "de": "Hunger",
+      "af": "honger",
+      "nb": "sult",
+      "is": "hungur"
+    },
+    "rules": {
+      "nl": [
+        "u-o"
+      ],
+      "af": [
+        "u-o"
+      ]
     },
     "gender": {
       "sv": "c",
       "da": "c",
       "nl": "c",
       "de": "m",
-      "nb": "n",
-      "is": "f"
+      "nb": "c",
+      "is": "n"
     }
   },
   {
-    "id": "lecture",
+    "id": "luxury",
     "tier": "core",
-    "gloss": "lecture",
+    "gloss": "luxury",
     "forms": {
-      "en": "lecture",
-      "sv": "föredrag",
-      "da": "Foredrag",
-      "nl": "voordracht",
-      "de": "Der Vortrag",
-      "af": "lesing",
-      "nb": "foredrag",
-      "is": "fyrirlestur"
+      "en": "luxury",
+      "sv": "lyx",
+      "da": "Luksus",
+      "nl": "luxe",
+      "de": "Luxus",
+      "af": "luukse",
+      "nb": "luksus",
+      "is": "munaður"
+    },
+    "rules": {
+      "da": [
+        "x-ks"
+      ],
+      "nb": [
+        "x-ks"
+      ]
     },
     "gender": {
-      "sv": "n",
-      "da": "n",
+      "sv": "c",
+      "da": "c",
       "nl": "c",
-      "nb": "n",
+      "de": "m",
+      "nb": "c",
       "is": "m"
+    }
+  },
+  {
+    "id": "invitation",
+    "tier": "core",
+    "gloss": "invitation",
+    "forms": {
+      "en": "invitation",
+      "sv": "inbjudan",
+      "da": "Invitation",
+      "nl": "uitnodiging",
+      "de": "Einladung",
+      "af": "uitnodiging",
+      "nb": "invitasjon",
+      "is": "boð"
+    },
+    "rules": {
+      "nb": [
+        "tion-sjon"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   }
 ]

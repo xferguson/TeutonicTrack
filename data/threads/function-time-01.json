@@ -62,6 +62,21 @@
     }
   },
   {
+    "id": "again",
+    "tier": "function",
+    "gloss": "again",
+    "forms": {
+      "en": "again",
+      "sv": "igen",
+      "da": "igen",
+      "nl": "weer",
+      "de": "wieder",
+      "af": "weer",
+      "nb": "igjen",
+      "is": "aftur"
+    }
+  },
+  {
     "id": "always",
     "tier": "function",
     "gloss": "always",
@@ -77,18 +92,18 @@
     }
   },
   {
-    "id": "from-time-to-time",
+    "id": "not-yet",
     "tier": "function",
-    "gloss": "from time to time",
+    "gloss": "not yet",
     "forms": {
-      "en": "from time to time",
-      "sv": "tid eften annan",
-      "da": "fra Tid til anden",
-      "nl": "nu en dan",
-      "de": "von Zeit zu Zeit",
-      "af": "van tyd tot tyd",
-      "nb": "fra tid til annen",
-      "is": "af og til"
+      "en": "not yet",
+      "sv": "inte ännu",
+      "da": "endnu ikke",
+      "nl": "nog niet",
+      "de": "noch nicht",
+      "af": "nog nie",
+      "nb": "ikke ennå",
+      "is": "ekki enn"
     }
   },
   {
@@ -107,6 +122,21 @@
     }
   },
   {
+    "id": "from-time-to-time",
+    "tier": "function",
+    "gloss": "from time to time",
+    "forms": {
+      "en": "from time to time",
+      "sv": "från tid till annan",
+      "da": "fra Tid til anden",
+      "nl": "nu en dan",
+      "de": "von Zeit zu Zeit",
+      "af": "van tyd tot tyd",
+      "nb": "fra tid til annen",
+      "is": "af og til"
+    }
+  },
+  {
     "id": "ago",
     "tier": "function",
     "gloss": "ago",
@@ -119,36 +149,6 @@
       "af": "gelede",
       "nb": "siden",
       "is": "síðan"
-    }
-  },
-  {
-    "id": "not-yet",
-    "tier": "function",
-    "gloss": "not yet",
-    "forms": {
-      "en": "not yet",
-      "sv": "ännu icke",
-      "da": "endnu ikke",
-      "nl": "nog niet",
-      "de": "noch nicht",
-      "af": "nog nie",
-      "nb": "ikke ennå",
-      "is": "ekki enn"
-    }
-  },
-  {
-    "id": "already",
-    "tier": "function",
-    "gloss": "already",
-    "forms": {
-      "en": "already",
-      "sv": "redan",
-      "da": "allerede",
-      "nl": "reeds",
-      "de": "schon",
-      "af": "reeds",
-      "nb": "allerede",
-      "is": "þegar"
     }
   }
 ]
