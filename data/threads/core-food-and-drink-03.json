@@ -36,15 +36,6 @@
       "nb": "kjøtt",
       "is": "kjöt"
     },
-    "rules": {
-      "sv": [
-        "ea-o-umlaut"
-      ],
-      "da": [
-        "ea-o-umlaut",
-        "t-d"
-      ]
-    },
     "gender": {
       "sv": "n",
       "da": "n",
@@ -69,6 +60,9 @@
       "is": "salat"
     },
     "rules": {
+      "nl": [
+        "lost-endings"
+      ],
       "de": [
         "d-t"
       ]
@@ -119,6 +113,31 @@
       "nb": "saus",
       "is": "sósa"
     },
+    "rules": {
+      "sv": [
+        "c-s"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "c-s"
+      ],
+      "de": [
+        "c-s",
+        "lost-endings"
+      ],
+      "af": [
+        "c-s"
+      ],
+      "nb": [
+        "c-s"
+      ],
+      "is": [
+        "c-s",
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -141,6 +160,20 @@
       "af": "spek",
       "nb": "bacon",
       "is": "beikon"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "n",
@@ -166,11 +199,8 @@
       "is": "rjómi"
     },
     "rules": {
-      "nl": [
-        "ea-oo"
-      ],
-      "af": [
-        "ea-oo"
+      "sv": [
+        "lost-endings"
       ]
     },
     "gender": {

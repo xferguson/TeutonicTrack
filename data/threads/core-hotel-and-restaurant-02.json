@@ -82,6 +82,12 @@
       "nb": "kelner",
       "is": "þjónn"
     },
+    "rules": {
+      "sv": [
+        "lost-endings",
+        "er-are"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -176,10 +182,12 @@
     },
     "rules": {
       "nl": [
-        "ch-k"
+        "ch-k",
+        "mb-m"
       ],
       "af": [
-        "ch-k"
+        "ch-k",
+        "mb-m"
       ]
     },
     "gender": {

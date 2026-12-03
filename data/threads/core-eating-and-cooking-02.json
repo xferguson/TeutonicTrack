@@ -13,6 +13,20 @@
       "nb": "mugge",
       "is": "kanna"
     },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -36,6 +50,11 @@
       "nb": "duk",
       "is": "dúkur"
     },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -58,6 +77,11 @@
       "af": "braaipan",
       "nb": "stekepanne",
       "is": "steikarpanna"
+    },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -106,11 +130,33 @@
       "is": "kaffikanna"
     },
     "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ],
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
       "nl": [
+        "c-k",
         "ee-ie"
       ],
+      "de": [
+        "c-k",
+        "lost-endings"
+      ],
       "af": [
+        "c-k",
         "ee-ie"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -158,6 +204,11 @@
       "af": "teepot",
       "nb": "tekanne",
       "is": "tekanna"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -250,6 +301,23 @@
       "af": "kurktrekker",
       "nb": "korketrekker",
       "is": "tappatogari"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",

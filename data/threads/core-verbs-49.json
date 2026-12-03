@@ -30,22 +30,30 @@
     },
     "rules": {
       "sv": [
-        "sh-sk"
+        "sh-sk",
+        "lost-endings"
       ],
       "da": [
-        "sh-sk"
+        "sh-sk",
+        "lost-endings"
       ],
       "nl": [
-        "f-v"
+        "f-v",
+        "lost-endings"
       ],
       "de": [
-        "sh-sch"
+        "sh-sch",
+        "lost-endings"
       ],
       "af": [
         "f-v"
       ],
       "nb": [
-        "sh-sk"
+        "sh-sk",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },
@@ -62,6 +70,30 @@
       "af": "kritiseer",
       "nb": "kritisere",
       "is": "gagnrýna"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ],
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "c-k",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -84,6 +116,9 @@
       ],
       "da": [
         "ou-u"
+      ],
+      "nl": [
+        "lost-endings"
       ],
       "nb": [
         "ou-u"
@@ -123,6 +158,23 @@
       "af": "spel",
       "nb": "stave",
       "is": "stafa"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -155,11 +207,29 @@
       "is": "svitna"
     },
     "rules": {
+      "sv": [
+        "w-v"
+      ],
       "da": [
-        "t-d"
+        "w-v",
+        "t-d",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
       ],
       "de": [
-        "t-tz"
+        "t-tz",
+        "s-sch",
+        "lost-endings"
+      ],
+      "nb": [
+        "w-v",
+        "lost-endings"
+      ],
+      "is": [
+        "w-v",
+        "lost-endings"
       ]
     }
   }

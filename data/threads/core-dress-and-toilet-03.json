@@ -15,7 +15,8 @@
     },
     "rules": {
       "da": [
-        "p-b"
+        "p-b",
+        "lost-endings"
       ],
       "nl": [
         "s-z",
@@ -23,10 +24,17 @@
       ],
       "de": [
         "p-f",
-        "o-ei"
+        "o-ei",
+        "lost-endings"
       ],
       "af": [
         "o-ee"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     },
     "gender": {
@@ -52,6 +60,14 @@
       "nb": "bomull",
       "is": "bómull"
     },
+    "rules": {
+      "nl": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "n",
@@ -74,6 +90,23 @@
       "af": "kraag",
       "nb": "krage",
       "is": "kragi"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -100,11 +133,13 @@
     },
     "rules": {
       "sv": [
-        "i-i"
+        "i-i",
+        "lost-endings"
       ],
       "da": [
         "i-i",
-        "p-b"
+        "p-b",
+        "lost-endings"
       ],
       "nl": [
         "i-ij"
@@ -112,16 +147,19 @@
       "de": [
         "p-pf",
         "p-f",
-        "i-ei"
+        "i-ei",
+        "lost-endings"
       ],
       "af": [
         "i-y"
       ],
       "nb": [
-        "i-i"
+        "i-i",
+        "lost-endings"
       ],
       "is": [
-        "i-i-acute"
+        "i-i-acute",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -170,6 +208,25 @@
       "nb": "sigarett",
       "is": "sígaretta"
     },
+    "rules": {
+      "nl": [
+        "c-s"
+      ],
+      "de": [
+        "c-s",
+        "lost-endings"
+      ],
+      "af": [
+        "c-s"
+      ],
+      "nb": [
+        "c-s"
+      ],
+      "is": [
+        "c-s",
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -192,6 +249,26 @@
       "af": "naald",
       "nb": "nål",
       "is": "nál"
+    },
+    "rules": {
+      "sv": [
+        "ee-aa"
+      ],
+      "da": [
+        "ee-aa"
+      ],
+      "nl": [
+        "ee-aa"
+      ],
+      "af": [
+        "ee-aa"
+      ],
+      "nb": [
+        "ee-aa"
+      ],
+      "is": [
+        "ee-aa"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -216,6 +293,20 @@
       "nb": "vest",
       "is": "vesti"
     },
+    "rules": {
+      "sv": [
+        "w-v"
+      ],
+      "da": [
+        "w-v"
+      ],
+      "nb": [
+        "w-v"
+      ],
+      "is": [
+        "w-v"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -238,6 +329,15 @@
       "af": "gordel",
       "nb": "belte",
       "is": "belti"
+    },
+    "rules": {
+      "sv": [
+        "e-ae",
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "n",

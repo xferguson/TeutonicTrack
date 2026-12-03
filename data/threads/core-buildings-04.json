@@ -36,6 +36,27 @@
       "nb": "katedral",
       "is": "dómkirkja"
     },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -105,6 +126,23 @@
       "nb": "konsulat",
       "is": "ræðismannsskrifstofa"
     },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",
@@ -127,6 +165,11 @@
       "af": "voorstad",
       "nb": "forstad",
       "is": "úthverfi"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -174,6 +217,11 @@
       "nb": "monument",
       "is": "minnismerki"
     },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "n",
@@ -196,6 +244,14 @@
       "af": "gesantskap",
       "nb": "legasjon",
       "is": "sendiráð"
+    },
+    "rules": {
+      "nl": [
+        "tion-sjon"
+      ],
+      "nb": [
+        "tion-sjon"
+      ]
     },
     "gender": {
       "sv": "c",

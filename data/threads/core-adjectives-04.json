@@ -44,8 +44,18 @@
       "is": "næstur"
     },
     "rules": {
+      "sv": [
+        "e-ae"
+      ],
       "de": [
-        "umlaut-e-ae"
+        "umlaut-e-ae",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "is-ur"
       ]
     }
   },
@@ -122,6 +132,14 @@
       "af": "sterk",
       "nb": "sterk",
       "is": "sterkur"
+    },
+    "rules": {
+      "de": [
+        "st-sht"
+      ],
+      "is": [
+        "is-ur"
+      ]
     }
   }
 ]

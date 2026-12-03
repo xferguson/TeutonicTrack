@@ -49,11 +49,23 @@
       "is": "ljúga"
     },
     "rules": {
+      "sv": [
+        "ee-ju"
+      ],
+      "da": [
+        "ee-ju"
+      ],
       "nl": [
         "ee-ie"
       ],
       "af": [
         "ee-ie"
+      ],
+      "nb": [
+        "ee-ju"
+      ],
+      "is": [
+        "ee-ju"
       ]
     }
   },
@@ -70,6 +82,14 @@
       "af": "rus",
       "nb": "hvile",
       "is": "hvílast"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ],
+      "af": [
+        "st-s"
+      ]
     }
   },
   {
@@ -85,6 +105,14 @@
       "af": "seermaak",
       "nb": "skade",
       "is": "meiða"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -100,6 +128,14 @@
       "af": "tik",
       "nb": "skrive på maskin",
       "is": "vélrita"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -115,6 +151,11 @@
       "af": "aanpas",
       "nb": "tilpasse",
       "is": "laga"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -130,6 +171,17 @@
       "af": "spring",
       "nb": "hoppe",
       "is": "stökkva"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   }
 ]

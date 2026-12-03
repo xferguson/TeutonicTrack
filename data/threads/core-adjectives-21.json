@@ -30,16 +30,33 @@
     },
     "rules": {
       "sv": [
-        "j-loss"
+        "ee-aa",
+        "j-loss",
+        "ly-lich"
       ],
       "da": [
-        "j-loss"
+        "ee-aa",
+        "j-loss",
+        "ly-lich"
+      ],
+      "nl": [
+        "ee-aa"
+      ],
+      "de": [
+        "ly-lich"
+      ],
+      "af": [
+        "ee-aa"
       ],
       "nb": [
-        "j-loss"
+        "ee-aa",
+        "j-loss",
+        "ly-lich"
       ],
       "is": [
-        "j-loss"
+        "ee-aa",
+        "j-loss",
+        "ly-lich"
       ]
     }
   },
@@ -109,6 +126,11 @@
       "af": "glad",
       "nb": "glatt",
       "is": "sléttur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     }
   },
   {

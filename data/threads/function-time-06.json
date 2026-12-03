@@ -14,6 +14,9 @@
       "is": "sjaldan"
     },
     "rules": {
+      "sv": [
+        "e-ae"
+      ],
       "nl": [
         "s-z"
       ],
@@ -53,16 +56,32 @@
     },
     "rules": {
       "sv": [
+        "ee-aa",
         "j-loss"
       ],
       "da": [
-        "j-loss"
+        "ee-aa",
+        "j-loss",
+        "ly-lich"
+      ],
+      "nl": [
+        "ee-aa"
+      ],
+      "de": [
+        "ly-lich"
+      ],
+      "af": [
+        "ee-aa"
       ],
       "nb": [
-        "j-loss"
+        "ee-aa",
+        "j-loss",
+        "ly-lich"
       ],
       "is": [
-        "j-loss"
+        "ee-aa",
+        "j-loss",
+        "ly-lich"
       ]
     }
   },
@@ -113,6 +132,9 @@
     "rules": {
       "de": [
         "d-t"
+      ],
+      "af": [
+        "ly-lich"
       ],
       "is": [
         "d-eth"

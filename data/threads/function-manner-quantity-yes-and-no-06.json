@@ -12,6 +12,11 @@
       "af": "skielik",
       "nb": "plutselig",
       "is": "skyndilega"
+    },
+    "rules": {
+      "is": [
+        "ly-lich"
+      ]
     }
   },
   {

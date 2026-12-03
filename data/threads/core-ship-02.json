@@ -13,6 +13,29 @@
       "nb": "baug",
       "is": "bógur"
     },
+    "rules": {
+      "sv": [
+        "aw-g"
+      ],
+      "da": [
+        "aw-g"
+      ],
+      "nl": [
+        "aw-g"
+      ],
+      "de": [
+        "aw-g"
+      ],
+      "af": [
+        "aw-g"
+      ],
+      "nb": [
+        "aw-g"
+      ],
+      "is": [
+        "aw-g"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -35,6 +58,26 @@
       "af": "kompas",
       "nb": "kompass",
       "is": "áttaviti"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -59,6 +102,11 @@
       "nb": "sjømann",
       "is": "sjómaður"
     },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -82,6 +130,11 @@
       "nb": "kai",
       "is": "bryggja"
     },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -104,6 +157,30 @@
       "af": "dok",
       "nb": "dokk",
       "is": "dokk"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -151,6 +228,14 @@
       "nb": "mast",
       "is": "mastur"
     },
+    "rules": {
+      "af": [
+        "st-s"
+      ],
+      "is": [
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -197,6 +282,11 @@
       "nb": "fyrtårn",
       "is": "viti"
     },
+    "rules": {
+      "de": [
+        "gh-ch"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",
@@ -219,6 +309,15 @@
       "af": "kajuit",
       "nb": "lugar",
       "is": "klefi"
+    },
+    "rules": {
+      "de": [
+        "c-k",
+        "lost-endings"
+      ],
+      "is": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",

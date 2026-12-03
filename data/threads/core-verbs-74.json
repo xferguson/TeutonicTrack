@@ -12,6 +12,12 @@
       "af": "namaak",
       "nb": "imitere",
       "is": "herma eftir"
+    },
+    "rules": {
+      "nb": [
+        "lost-endings",
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -75,13 +81,19 @@
     },
     "rules": {
       "sv": [
-        "i-i"
+        "i-i",
+        "latin-verbs"
       ],
       "da": [
-        "i-i"
+        "i-i",
+        "latin-verbs"
+      ],
+      "af": [
+        "latin-verbs"
       ],
       "nb": [
-        "i-i"
+        "i-i",
+        "latin-verbs"
       ]
     }
   },
@@ -101,25 +113,31 @@
     },
     "rules": {
       "sv": [
-        "y-g"
+        "y-g",
+        "lost-endings"
       ],
       "da": [
-        "y-g"
+        "y-g",
+        "lost-endings"
       ],
       "nl": [
-        "y-g"
+        "y-g",
+        "lost-endings"
       ],
       "de": [
-        "y-g"
+        "y-g",
+        "lost-endings"
       ],
       "af": [
         "y-g"
       ],
       "nb": [
-        "y-g"
+        "y-g",
+        "lost-endings"
       ],
       "is": [
-        "y-g"
+        "y-g",
+        "lost-endings"
       ]
     }
   },
@@ -154,13 +172,27 @@
     },
     "rules": {
       "sv": [
-        "i-i"
+        "i-i",
+        "latin-verbs"
       ],
       "da": [
-        "i-i"
+        "i-i",
+        "latin-verbs"
+      ],
+      "nl": [
+        "latin-verbs"
+      ],
+      "de": [
+        "c-s",
+        "latin-verbs"
+      ],
+      "af": [
+        "c-s"
       ],
       "nb": [
-        "i-i"
+        "c-s",
+        "i-i",
+        "latin-verbs"
       ]
     }
   }

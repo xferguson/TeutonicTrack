@@ -12,6 +12,29 @@
       "af": "skree",
       "nb": "skrike",
       "is": "öskra"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ],
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -30,27 +53,33 @@
     },
     "rules": {
       "sv": [
-        "i-i"
+        "i-i",
+        "lost-endings"
       ],
       "da": [
         "i-i",
-        "t-d"
+        "t-d",
+        "lost-endings"
       ],
       "nl": [
-        "i-ij"
+        "i-ij",
+        "lost-endings"
       ],
       "de": [
         "t-ss",
-        "i-ei"
+        "i-ei",
+        "lost-endings"
       ],
       "af": [
         "i-y"
       ],
       "nb": [
-        "i-i"
+        "i-i",
+        "lost-endings"
       ],
       "is": [
-        "i-i-acute"
+        "i-i-acute",
+        "lost-endings"
       ]
     }
   },
@@ -71,19 +100,23 @@
     "rules": {
       "sv": [
         "sh-sk",
-        "i-i"
+        "i-i",
+        "lost-endings"
       ],
       "da": [
         "sh-sk",
-        "i-i"
+        "i-i",
+        "lost-endings"
       ],
       "nl": [
         "sh-sch",
-        "i-ij"
+        "i-ij",
+        "lost-endings"
       ],
       "de": [
         "sh-sch",
-        "i-ei"
+        "i-ei",
+        "lost-endings"
       ],
       "af": [
         "sh-sk",
@@ -91,11 +124,13 @@
       ],
       "nb": [
         "sh-sk",
-        "i-i"
+        "i-i",
+        "lost-endings"
       ],
       "is": [
         "sh-sk",
-        "i-i-acute"
+        "i-i-acute",
+        "lost-endings"
       ]
     }
   },
@@ -114,11 +149,16 @@
       "is": "brosa"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "da": [
-        "i-i"
+        "i-i",
+        "lost-endings"
       ],
       "nb": [
-        "i-i"
+        "i-i",
+        "lost-endings"
       ]
     }
   },
@@ -135,6 +175,15 @@
       "af": "insluit",
       "nb": "inkludere",
       "is": "innifela"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ],
+      "nb": [
+        "c-k",
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -180,6 +229,14 @@
       "af": "aflei",
       "nb": "utlede",
       "is": "álykta"
+    },
+    "rules": {
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   }
 ]

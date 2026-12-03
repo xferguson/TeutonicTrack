@@ -14,8 +14,17 @@
       "is": "heimur"
     },
     "rules": {
+      "sv": [
+        "w-v"
+      ],
+      "da": [
+        "w-v"
+      ],
       "de": [
         "d-t"
+      ],
+      "nb": [
+        "w-v"
       ]
     },
     "gender": {
@@ -42,8 +51,17 @@
       "is": "vatn"
     },
     "rules": {
+      "sv": [
+        "w-v"
+      ],
+      "da": [
+        "w-v"
+      ],
       "de": [
         "t-ss"
+      ],
+      "is": [
+        "w-v"
       ]
     },
     "gender": {
@@ -92,6 +110,29 @@
       "nb": "lys",
       "is": "ljós"
     },
+    "rules": {
+      "sv": [
+        "ee-ju"
+      ],
+      "da": [
+        "ee-ju"
+      ],
+      "nl": [
+        "gh-ch"
+      ],
+      "de": [
+        "gh-ch"
+      ],
+      "af": [
+        "gh-ch"
+      ],
+      "nb": [
+        "ee-ju"
+      ],
+      "is": [
+        "ee-ju"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",
@@ -117,10 +158,18 @@
     },
     "rules": {
       "sv": [
-        "th-d"
+        "th-d",
+        "w-v"
+      ],
+      "da": [
+        "w-v"
+      ],
+      "nb": [
+        "w-v"
       ],
       "is": [
-        "th-eth"
+        "th-eth",
+        "w-v"
       ]
     },
     "gender": {
@@ -179,17 +228,20 @@
       "nl": [
         "th-d",
         "s-z",
-        "ou-ui"
+        "ou-ui",
+        "lost-endings"
       ],
       "de": [
-        "th-d"
+        "th-d",
+        "lost-endings"
       ],
       "af": [
         "th-d",
         "ou-ui"
       ],
       "is": [
-        "th-eth"
+        "th-eth",
+        "is-ur"
       ]
     },
     "gender": {
@@ -220,10 +272,12 @@
         "th-d"
       ],
       "nl": [
-        "th-d"
+        "th-d",
+        "lost-endings"
       ],
       "de": [
-        "th-d"
+        "th-d",
+        "lost-endings"
       ],
       "af": [
         "th-d"
@@ -232,7 +286,8 @@
         "th-d"
       ],
       "is": [
-        "th-eth"
+        "th-eth",
+        "is-ur"
       ]
     },
     "gender": {

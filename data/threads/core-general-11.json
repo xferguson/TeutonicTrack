@@ -90,6 +90,20 @@
       "nb": "sang",
       "is": "söngur"
     },
+    "rules": {
+      "sv": [
+        "o-a-ng"
+      ],
+      "da": [
+        "o-a-ng"
+      ],
+      "nb": [
+        "o-a-ng"
+      ],
+      "is": [
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -112,6 +126,14 @@
       "af": "kleur",
       "nb": "farge",
       "is": "litur"
+    },
+    "rules": {
+      "nl": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -136,6 +158,24 @@
       "nb": "høyde",
       "is": "hæð"
     },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "gh-ch",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "gh-ch"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -158,6 +198,14 @@
       "af": "feit",
       "nb": "faktum",
       "is": "staðreynd"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "n",

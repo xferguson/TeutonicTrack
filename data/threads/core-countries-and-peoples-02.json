@@ -57,6 +57,17 @@
       "nb": "Spania",
       "is": "Spánn"
     },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "st-sht"
+      ],
+      "is": [
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",

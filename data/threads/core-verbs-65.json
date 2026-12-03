@@ -12,6 +12,19 @@
       "af": "urineer",
       "nb": "late vann",
       "is": "pissa"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings",
+        "latin-verbs"
+      ],
+      "de": [
+        "lost-endings",
+        "latin-verbs"
+      ],
+      "af": [
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -30,7 +43,8 @@
     },
     "rules": {
       "nl": [
-        "f-v"
+        "f-v",
+        "lost-endings"
       ],
       "af": [
         "f-v"
@@ -56,7 +70,8 @@
         "ch-k"
       ],
       "is": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ]
     }
   },
@@ -106,16 +121,20 @@
     },
     "rules": {
       "sv": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ],
       "da": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ],
       "nb": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ],
       "is": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ]
     }
   },
@@ -132,6 +151,14 @@
       "af": "huil",
       "nb": "gråte",
       "is": "gráta"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ]
     }
   },
   {

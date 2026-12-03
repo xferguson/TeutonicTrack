@@ -14,8 +14,14 @@
       "is": "kveðja"
     },
     "rules": {
+      "nl": [
+        "ee-umlaut"
+      ],
       "de": [
         "t-ss"
+      ],
+      "af": [
+        "ee-umlaut"
       ]
     },
     "gender": {
@@ -41,6 +47,11 @@
       "nb": "observasjon",
       "is": "athugun"
     },
+    "rules": {
+      "nb": [
+        "tion-sjon"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -64,6 +75,11 @@
       "nb": "anstrengelse",
       "is": "áreynsla"
     },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -86,6 +102,11 @@
       "af": "gerug",
       "nb": "rykte",
       "is": "orðrómur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "n",
@@ -133,6 +154,11 @@
       "nb": "arbeidsløshet",
       "is": "atvinnuleysi"
     },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -178,6 +204,11 @@
       "af": "brandstof",
       "nb": "brensel",
       "is": "eldsneyti"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "n",

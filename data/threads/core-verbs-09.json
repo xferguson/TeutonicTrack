@@ -29,8 +29,12 @@
       "is": "leiða"
     },
     "rules": {
+      "nb": [
+        "lost-endings"
+      ],
       "is": [
-        "d-eth"
+        "d-eth",
+        "lost-endings"
       ]
     }
   },
@@ -79,11 +83,27 @@
       "is": "falla"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
       "nl": [
-        "f-v"
+        "f-v",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
       ],
       "af": [
         "f-v"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },
@@ -100,6 +120,14 @@
       "af": "antwoord",
       "nb": "svare",
       "is": "svara"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -118,10 +146,13 @@
     },
     "rules": {
       "nl": [
-        "f-v"
+        "f-v",
+        "gh-ch",
+        "lost-endings"
       ],
       "af": [
-        "f-v"
+        "f-v",
+        "gh-ch"
       ]
     }
   },

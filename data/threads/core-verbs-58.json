@@ -27,6 +27,27 @@
       "af": "melk",
       "nb": "melke",
       "is": "mjólka"
+    },
+    "rules": {
+      "sv": [
+        "breaking",
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -42,6 +63,19 @@
       "af": "weerkaats",
       "nb": "reflektere",
       "is": "endurspegla"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "latin-verbs"
+      ],
+      "nl": [
+        "latin-verbs"
+      ],
+      "nb": [
+        "c-k",
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -87,6 +121,23 @@
       "af": "omhels",
       "nb": "omfavne",
       "is": "faðma"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -102,6 +153,15 @@
       "af": "beskuldig",
       "nb": "anklage",
       "is": "ákæra"
+    },
+    "rules": {
+      "af": [
+        "c-k"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
+      ]
     }
   },
   {

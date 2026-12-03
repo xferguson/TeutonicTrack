@@ -42,6 +42,13 @@ describe('whyNotes', () => {
     ]);
   });
 
+  it('keeps only the rules shown by the languages in play, when they are given', () => {
+    const t = thread({ rules: { de: ['t-z'], nl: ['k-ch'] } });
+    expect(whyNotes(t, catalogue, ['en', 'nl'])).toEqual([{ title: 'English k ↔ Dutch ch', text: 'A hard k became ch.' }]);
+    expect(whyNotes(t, catalogue, ['en', 'sv'])).toEqual([]);
+    expect(whyNotes(thread({ why: 'Old word.', rules: { de: ['t-z'] } }), catalogue, ['sv'])).toEqual([{ text: 'Old word.' }]);
+  });
+
   it('skips a rule id missing from the catalogue, and says so', () => {
     const warn = vi.spyOn(console, 'warn').mockImplementation(() => {});
     const t = thread({ rules: { de: ['nope', 't-z'] } });

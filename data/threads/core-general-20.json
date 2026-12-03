@@ -151,6 +151,11 @@
       "nb": "hastighet",
       "is": "hraði"
     },
+    "rules": {
+      "af": [
+        "ee-umlaut"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",

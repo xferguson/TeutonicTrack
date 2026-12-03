@@ -38,13 +38,25 @@
     },
     "rules": {
       "sv": [
-        "th-d"
+        "th-d",
+        "c-k"
       ],
       "da": [
-        "th-d"
+        "th-d",
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
       ],
       "de": [
-        "th-d"
+        "th-d",
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
       ]
     },
     "gender": {
@@ -70,11 +82,6 @@
       "nb": "mote",
       "is": "tíska"
     },
-    "rules": {
-      "is": [
-        "sh-sk"
-      ]
-    },
     "gender": {
       "sv": "n",
       "da": "c",
@@ -97,6 +104,11 @@
       "af": "hoed",
       "nb": "hatt",
       "is": "hattur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -121,6 +133,14 @@
       "nb": "frakk",
       "is": "frakki"
     },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -143,6 +163,11 @@
       "af": "sak",
       "nb": "lomme",
       "is": "vasi"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -238,20 +263,26 @@
     },
     "rules": {
       "sv": [
-        "th-t"
+        "th-t",
+        "ee-aa"
       ],
       "da": [
-        "th-t"
+        "th-t",
+        "ee-aa"
       ],
       "af": [
-        "th-d"
+        "th-d",
+        "ee-aa"
       ],
       "nb": [
-        "th-t"
+        "th-t",
+        "ee-aa"
       ],
       "is": [
         "th-thorn",
-        "d-eth"
+        "d-eth",
+        "ee-aa",
+        "is-ur"
       ]
     },
     "gender": {

@@ -13,6 +13,14 @@
       "nb": "diskusjon",
       "is": "umræða"
     },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -172,14 +180,29 @@
       "is": "floti"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "da": [
-        "t-d"
+        "ee-aa",
+        "t-d",
+        "lost-endings"
       ],
       "nl": [
         "f-v"
       ],
+      "de": [
+        "lost-endings"
+      ],
       "af": [
         "f-v"
+      ],
+      "nb": [
+        "ee-aa",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     },
     "gender": {
@@ -204,6 +227,23 @@
       "af": "skyf",
       "nb": "skive",
       "is": "skífa"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

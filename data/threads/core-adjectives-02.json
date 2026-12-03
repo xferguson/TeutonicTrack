@@ -12,6 +12,17 @@
       "af": "hoog",
       "nb": "høy",
       "is": "hár"
+    },
+    "rules": {
+      "nl": [
+        "gh-ch"
+      ],
+      "de": [
+        "gh-ch"
+      ],
+      "af": [
+        "gh-ch"
+      ]
     }
   },
   {
@@ -27,6 +38,27 @@
       "af": "helder",
       "nb": "klar",
       "is": "skýr"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k",
+        "ee-aa"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
     }
   },
   {
@@ -65,6 +97,31 @@
       "af": "eie",
       "nb": "egen",
       "is": "eigin"
+    },
+    "rules": {
+      "sv": [
+        "aw-g",
+        "lost-endings"
+      ],
+      "da": [
+        "aw-g",
+        "lost-endings"
+      ],
+      "nl": [
+        "aw-g",
+        "lost-endings"
+      ],
+      "de": [
+        "aw-g",
+        "lost-endings"
+      ],
+      "nb": [
+        "aw-g",
+        "lost-endings"
+      ],
+      "is": [
+        "aw-g"
+      ]
     }
   },
   {
@@ -80,6 +137,11 @@
       "af": "belangrik",
       "nb": "viktig",
       "is": "mikilvægur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     }
   },
   {
@@ -98,10 +160,15 @@
     },
     "rules": {
       "nl": [
-        "f-v"
+        "f-v",
+        "u-o"
       ],
       "af": [
-        "f-v"
+        "f-v",
+        "u-o"
+      ],
+      "is": [
+        "is-ur"
       ]
     }
   },
@@ -118,11 +185,6 @@
       "af": "reguit",
       "nb": "rett",
       "is": "beinn"
-    },
-    "rules": {
-      "af": [
-        "ay-ag"
-      ]
     }
   },
   {

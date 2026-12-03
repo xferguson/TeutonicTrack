@@ -12,6 +12,11 @@
       "af": "versier",
       "nb": "pynte",
       "is": "skreyta"
+    },
+    "rules": {
+      "da": [
+        "c-k"
+      ]
     }
   },
   {
@@ -29,14 +34,28 @@
       "is": "hnerra"
     },
     "rules": {
+      "sv": [
+        "ee-ju",
+        "lost-endings"
+      ],
+      "da": [
+        "ee-ju",
+        "lost-endings"
+      ],
       "nl": [
-        "ee-ie"
+        "ee-ie",
+        "lost-endings"
       ],
       "de": [
-        "ee-ie"
+        "ee-ie",
+        "lost-endings"
       ],
       "af": [
         "ee-ie"
+      ],
+      "nb": [
+        "ee-ju",
+        "lost-endings"
       ]
     }
   },
@@ -55,14 +74,29 @@
       "is": "krjúpa"
     },
     "rules": {
+      "sv": [
+        "kn"
+      ],
+      "da": [
+        "kn",
+        "lost-endings"
+      ],
       "nl": [
-        "ee-ie"
+        "ee-ie",
+        "kn",
+        "lost-endings"
       ],
       "de": [
-        "ee-ie"
+        "ee-ie",
+        "kn"
       ],
       "af": [
-        "ee-ie"
+        "ee-ie",
+        "kn"
+      ],
+      "nb": [
+        "kn",
+        "lost-endings"
       ]
     }
   },
@@ -109,6 +143,16 @@
       "af": "swel",
       "nb": "hovne opp",
       "is": "bólgna"
+    },
+    "rules": {
+      "sv": [
+        "w-v",
+        "lost-endings"
+      ],
+      "da": [
+        "w-v",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -126,8 +170,28 @@
       "is": "vefa"
     },
     "rules": {
+      "sv": [
+        "w-v",
+        "lost-endings"
+      ],
+      "da": [
+        "w-v",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
       "de": [
-        "v-b"
+        "v-b",
+        "lost-endings"
+      ],
+      "nb": [
+        "w-v",
+        "lost-endings"
+      ],
+      "is": [
+        "w-v",
+        "lost-endings"
       ]
     }
   },

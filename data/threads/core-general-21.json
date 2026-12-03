@@ -13,6 +13,17 @@
       "nb": "fred",
       "is": "friður"
     },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "is": [
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -129,11 +140,19 @@
       "is": "flug"
     },
     "rules": {
+      "sv": [
+        "ee-ju"
+      ],
       "nl": [
-        "f-v"
+        "f-v",
+        "gh-ch"
+      ],
+      "de": [
+        "gh-ch"
       ],
       "af": [
-        "f-v"
+        "f-v",
+        "gh-ch"
       ]
     },
     "gender": {
@@ -158,6 +177,23 @@
       "af": "mededinging",
       "nb": "konkurranse",
       "is": "samkeppni"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "tion-sjon"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",

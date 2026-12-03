@@ -31,7 +31,8 @@
         "i-i"
       ],
       "is": [
-        "i-i-acute"
+        "i-i-acute",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -64,8 +65,12 @@
       "da": [
         "i-i"
       ],
+      "nl": [
+        "lost-endings"
+      ],
       "de": [
-        "v-b"
+        "v-b",
+        "lost-endings"
       ],
       "nb": [
         "i-i"
@@ -122,7 +127,11 @@
     },
     "rules": {
       "sv": [
-        "ay-ag"
+        "ay-ag",
+        "w-v"
+      ],
+      "da": [
+        "w-v"
       ],
       "nl": [
         "ay-ag"
@@ -133,8 +142,12 @@
       "af": [
         "ay-ag"
       ],
+      "nb": [
+        "w-v"
+      ],
       "is": [
-        "ay-ag"
+        "ay-ag",
+        "w-v"
       ]
     },
     "gender": {
@@ -182,6 +195,30 @@
       "af": "reg",
       "nb": "rett",
       "is": "réttur"
+    },
+    "rules": {
+      "sv": [
+        "ght-tt"
+      ],
+      "da": [
+        "ght-tt"
+      ],
+      "nl": [
+        "gh-ch"
+      ],
+      "de": [
+        "gh-ch"
+      ],
+      "af": [
+        "gh-ch"
+      ],
+      "nb": [
+        "ght-tt"
+      ],
+      "is": [
+        "ght-tt",
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -251,6 +288,26 @@
       "af": "wil",
       "nb": "vilje",
       "is": "vilji"
+    },
+    "rules": {
+      "sv": [
+        "w-v",
+        "lost-endings"
+      ],
+      "da": [
+        "w-v"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "w-v",
+        "lost-endings"
+      ],
+      "is": [
+        "w-v",
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

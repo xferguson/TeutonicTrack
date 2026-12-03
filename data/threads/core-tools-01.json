@@ -14,6 +14,9 @@
       "is": "net"
     },
     "rules": {
+      "sv": [
+        "e-ae"
+      ],
       "de": [
         "t-tz"
       ]
@@ -42,6 +45,9 @@
       "is": "borð"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "de": [
         "d-t"
       ],
@@ -72,6 +78,11 @@
       "nb": "tråd",
       "is": "vír"
     },
+    "rules": {
+      "is": [
+        "w-v"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -96,8 +107,27 @@
       "is": "sög"
     },
     "rules": {
+      "sv": [
+        "aw-g"
+      ],
+      "da": [
+        "aw-g"
+      ],
       "nl": [
+        "aw-g",
         "s-z"
+      ],
+      "de": [
+        "aw-g"
+      ],
+      "af": [
+        "aw-g"
+      ],
+      "nb": [
+        "aw-g"
+      ],
+      "is": [
+        "aw-g"
       ]
     },
     "gender": {
@@ -196,6 +226,12 @@
       "af": "hamer",
       "nb": "hammer",
       "is": "hamar"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings",
+        "er-are"
+      ]
     },
     "gender": {
       "sv": "c",

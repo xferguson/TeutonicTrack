@@ -90,6 +90,9 @@
       "af": [
         "f-v",
         "ee-ie"
+      ],
+      "is": [
+        "is-ur"
       ]
     },
     "gender": {
@@ -214,6 +217,11 @@
       "af": "punt",
       "nb": "punkt",
       "is": "punktur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "c",

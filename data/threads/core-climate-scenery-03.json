@@ -19,6 +19,9 @@
       ],
       "af": [
         "f-v"
+      ],
+      "is": [
+        "is-ur"
       ]
     },
     "gender": {
@@ -43,6 +46,27 @@
       "af": "ster",
       "nb": "stjerne",
       "is": "stjarna"
+    },
+    "rules": {
+      "sv": [
+        "breaking",
+        "lost-endings"
+      ],
+      "da": [
+        "breaking",
+        "lost-endings"
+      ],
+      "de": [
+        "st-sht"
+      ],
+      "nb": [
+        "breaking",
+        "lost-endings"
+      ],
+      "is": [
+        "breaking",
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -89,6 +113,21 @@
       "af": "wind",
       "nb": "vind",
       "is": "vindur"
+    },
+    "rules": {
+      "sv": [
+        "w-v"
+      ],
+      "da": [
+        "w-v"
+      ],
+      "nb": [
+        "w-v"
+      ],
+      "is": [
+        "w-v",
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -213,10 +252,12 @@
         "ay-ag"
       ],
       "nl": [
-        "ay-ag"
+        "ay-ag",
+        "lost-endings"
       ],
       "de": [
-        "ay-ag"
+        "ay-ag",
+        "lost-endings"
       ],
       "nb": [
         "ay-ag"

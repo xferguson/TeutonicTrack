@@ -14,11 +14,23 @@
       "is": "logi"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
       "nl": [
         "f-v"
       ],
+      "de": [
+        "lost-endings"
+      ],
       "af": [
         "f-v"
+      ],
+      "nb": [
+        "lost-endings"
       ]
     },
     "gender": {
@@ -92,19 +104,24 @@
     },
     "rules": {
       "sv": [
-        "sh-sk"
+        "sh-sk",
+        "lost-endings"
       ],
       "da": [
-        "sh-sk"
+        "sh-sk",
+        "lost-endings"
       ],
       "de": [
-        "sh-sch"
+        "sh-sch",
+        "lost-endings"
       ],
       "nb": [
-        "sh-sk"
+        "sh-sk",
+        "lost-endings"
       ],
       "is": [
-        "sh-sk"
+        "sh-sk",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -152,6 +169,19 @@
       "af": "wekker",
       "nb": "vekkerklokke",
       "is": "vekjaraklukka"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
+      ],
+      "is": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -202,6 +232,9 @@
     "rules": {
       "da": [
         "t-d"
+      ],
+      "de": [
+        "lost-endings"
       ]
     },
     "gender": {

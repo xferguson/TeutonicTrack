@@ -13,6 +13,11 @@
       "nb": "høy",
       "is": "hey"
     },
+    "rules": {
+      "is": [
+        "ea-ey"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",
@@ -73,13 +78,15 @@
         "th-t"
       ],
       "nl": [
-        "th-d"
+        "th-d",
+        "u-o"
       ],
       "de": [
         "th-d"
       ],
       "af": [
-        "th-d"
+        "th-d",
+        "u-o"
       ],
       "nb": [
         "th-t"
@@ -136,10 +143,14 @@
     },
     "rules": {
       "sv": [
-        "sh-sk"
+        "sh-sk",
+        "lost-endings"
       ],
       "da": [
         "sh-sk"
+      ],
+      "af": [
+        "u-o"
       ],
       "nb": [
         "sh-sk"
@@ -171,9 +182,6 @@
     "rules": {
       "da": [
         "sh-sk"
-      ],
-      "de": [
-        "t-ss"
       ],
       "af": [
         "f-v"
@@ -209,6 +217,12 @@
       "is": "foss"
     },
     "rules": {
+      "sv": [
+        "w-v"
+      ],
+      "da": [
+        "w-v"
+      ],
       "de": [
         "t-ss"
       ]

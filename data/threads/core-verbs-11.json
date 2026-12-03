@@ -27,6 +27,11 @@
       "af": "vra",
       "nb": "be",
       "is": "biðja"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -57,6 +62,17 @@
       "af": "stilhou",
       "nb": "stoppe",
       "is": "stansa"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -72,6 +88,15 @@
       "af": "gesels",
       "nb": "prate",
       "is": "spjalla"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "is": [
+        "breaking",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -102,6 +127,11 @@
       "af": "verwag",
       "nb": "forvente",
       "is": "búast við"
+    },
+    "rules": {
+      "sv": [
+        "e-ae"
+      ]
     }
   },
   {
@@ -117,6 +147,26 @@
       "af": "land",
       "nb": "lande",
       "is": "lenda"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   }
 ]

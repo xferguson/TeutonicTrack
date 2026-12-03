@@ -15,19 +15,30 @@
     },
     "rules": {
       "sv": [
-        "th-d"
+        "th-d",
+        "nasal-loss"
       ],
       "da": [
-        "th-d"
+        "th-d",
+        "nasal-loss"
       ],
       "nl": [
-        "th-d"
+        "th-d",
+        "nasal-loss"
       ],
       "de": [
-        "t-z"
+        "t-z",
+        "nasal-loss"
       ],
       "af": [
-        "th-d"
+        "th-d",
+        "nasal-loss"
+      ],
+      "nb": [
+        "nasal-loss"
+      ],
+      "is": [
+        "nasal-loss"
       ]
     },
     "gender": {
@@ -89,22 +100,30 @@
     },
     "rules": {
       "sv": [
-        "th-t"
+        "th-t",
+        "mb-m",
+        "lost-endings"
       ],
       "da": [
-        "th-t"
+        "th-t",
+        "mb-m"
       ],
       "nl": [
-        "th-d"
+        "th-d",
+        "mb-m"
       ],
       "de": [
-        "th-d"
+        "th-d",
+        "mb-m",
+        "lost-endings"
       ],
       "af": [
-        "th-d"
+        "th-d",
+        "mb-m"
       ],
       "nb": [
-        "th-t"
+        "th-t",
+        "mb-m"
       ],
       "is": [
         "th-thorn"
@@ -171,6 +190,9 @@
       "da": [
         "ch-k"
       ],
+      "de": [
+        "lost-endings"
+      ],
       "nb": [
         "ch-k"
       ],
@@ -201,6 +223,17 @@
       "nb": "strupe",
       "is": "kverk"
     },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -224,6 +257,20 @@
       "nb": "muskel",
       "is": "vöðvi"
     },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -246,6 +293,29 @@
       "af": "long",
       "nb": "lunge",
       "is": "lunga"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "u-o"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "u-o"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

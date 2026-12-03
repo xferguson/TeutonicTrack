@@ -13,6 +13,17 @@
       "nb": "løve",
       "is": "ljón"
     },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "c",
@@ -36,6 +47,27 @@
       "nb": "vinge",
       "is": "vængur"
     },
+    "rules": {
+      "sv": [
+        "w-v",
+        "lost-endings"
+      ],
+      "da": [
+        "w-v",
+        "lost-endings"
+      ],
+      "de": [
+        "short-i-ue"
+      ],
+      "nb": [
+        "w-v",
+        "lost-endings"
+      ],
+      "is": [
+        "w-v",
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -58,6 +90,21 @@
       "af": "slang",
       "nb": "slange",
       "is": "snákur"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "s-sch",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -128,6 +175,26 @@
       "nb": "lam",
       "is": "lamb"
     },
+    "rules": {
+      "sv": [
+        "mb-m"
+      ],
+      "da": [
+        "mb-m"
+      ],
+      "nl": [
+        "mb-m"
+      ],
+      "de": [
+        "mb-m"
+      ],
+      "af": [
+        "mb-m"
+      ],
+      "nb": [
+        "mb-m"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",
@@ -178,6 +245,17 @@
       "af": "haan",
       "nb": "hane",
       "is": "hani"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

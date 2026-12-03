@@ -14,11 +14,26 @@
       "is": "spaði"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
       "de": [
-        "d-t"
+        "d-t",
+        "st-sht",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
       ],
       "is": [
-        "d-eth"
+        "d-eth",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -43,6 +58,23 @@
       "af": "skroewedraaier",
       "nb": "skrutrekker",
       "is": "skrúfjárn"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -112,6 +144,11 @@
       "af": "sekel",
       "nb": "ljå",
       "is": "ljár"
+    },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

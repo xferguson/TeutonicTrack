@@ -61,7 +61,8 @@
     },
     "rules": {
       "sv": [
-        "ay-ag"
+        "ay-ag",
+        "aw-g"
       ],
       "da": [
         "ay-ag"
@@ -72,11 +73,15 @@
       "de": [
         "ay-ag"
       ],
+      "af": [
+        "aw-g"
+      ],
       "nb": [
         "ay-ag"
       ],
       "is": [
-        "ay-ag"
+        "ay-ag",
+        "aw-g"
       ]
     },
     "gender": {
@@ -168,6 +173,11 @@
       "nb": "gjørme",
       "is": "leðja"
     },
+    "rules": {
+      "af": [
+        "u-o"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",
@@ -221,10 +231,12 @@
     },
     "rules": {
       "sv": [
-        "th-t"
+        "th-t",
+        "aw-g"
       ],
       "da": [
-        "th-t"
+        "th-t",
+        "aw-g"
       ],
       "nl": [
         "th-d"
@@ -233,7 +245,8 @@
         "th-d"
       ],
       "nb": [
-        "th-t"
+        "th-t",
+        "aw-g"
       ],
       "is": [
         "th-thorn"

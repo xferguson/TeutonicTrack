@@ -12,6 +12,36 @@
       "af": "kos",
       "nb": "koste",
       "is": "kosta"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ],
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "nl": [
+        "c-k",
+        "lost-endings"
+      ],
+      "de": [
+        "c-k",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k",
+        "st-s"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -90,19 +120,27 @@
     },
     "rules": {
       "sv": [
-        "nk-kk"
+        "nk-kk",
+        "lost-endings"
       ],
       "da": [
-        "nk-kk"
+        "nk-kk",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
       ],
       "de": [
-        "d-t"
+        "d-t",
+        "lost-endings"
       ],
       "nb": [
-        "nk-kk"
+        "nk-kk",
+        "lost-endings"
       ],
       "is": [
-        "nk-kk"
+        "nk-kk",
+        "lost-endings"
       ]
     }
   },
@@ -119,6 +157,11 @@
       "af": "wys",
       "nb": "vise",
       "is": "sýna"
+    },
+    "rules": {
+      "de": [
+        "aw-g"
+      ]
     }
   },
   {
@@ -136,8 +179,21 @@
       "is": "hitta"
     },
     "rules": {
+      "sv": [
+        "ee-umlaut",
+        "lost-endings"
+      ],
       "da": [
-        "t-d"
+        "ee-umlaut",
+        "t-d",
+        "lost-endings"
+      ],
+      "nb": [
+        "ee-umlaut",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   }

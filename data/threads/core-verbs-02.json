@@ -29,11 +29,27 @@
       "is": "finna"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
       "nl": [
-        "f-v"
+        "f-v",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
       ],
       "af": [
         "f-v"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },
@@ -53,19 +69,23 @@
     },
     "rules": {
       "sv": [
-        "th-t"
+        "th-t",
+        "lost-endings"
       ],
       "da": [
-        "th-t"
+        "th-t",
+        "lost-endings"
       ],
       "nl": [
-        "th-d"
+        "th-d",
+        "lost-endings"
       ],
       "af": [
         "th-d"
       ],
       "nb": [
-        "th-t"
+        "th-t",
+        "lost-endings"
       ]
     }
   },
@@ -84,8 +104,24 @@
       "is": "lifa"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
       "de": [
-        "v-b"
+        "v-b",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },
@@ -102,6 +138,11 @@
       "af": "werk",
       "nb": "arbeide",
       "is": "vinna"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -119,8 +160,15 @@
       "is": "taka"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "da": [
-        "k-g"
+        "k-g",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },
@@ -139,8 +187,25 @@
       "is": "hjálpa"
     },
     "rules": {
+      "sv": [
+        "e-ae",
+        "breaking",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
       "de": [
-        "p-f"
+        "p-f",
+        "lost-endings"
+      ],
+      "nb": [
+        "breaking",
+        "lost-endings"
+      ],
+      "is": [
+        "breaking",
+        "lost-endings"
       ]
     }
   },
@@ -159,14 +224,28 @@
       "is": "halda"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
       "nl": [
-        "al-ou"
+        "al-ou",
+        "lost-endings"
       ],
       "de": [
-        "d-t"
+        "d-t",
+        "lost-endings"
       ],
       "af": [
         "al-ou"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },

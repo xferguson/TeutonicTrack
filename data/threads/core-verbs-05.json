@@ -12,6 +12,11 @@
       "af": "gebruik",
       "nb": "bruke",
       "is": "nota"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -29,8 +34,29 @@
       "is": "bíða"
     },
     "rules": {
+      "sv": [
+        "w-v",
+        "lost-endings"
+      ],
+      "da": [
+        "w-v",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
       "af": [
         "ay-ag"
+      ],
+      "nb": [
+        "w-v",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },
@@ -77,6 +103,11 @@
       "af": "woon",
       "nb": "bo",
       "is": "búa"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -109,8 +140,16 @@
       "is": "tala"
     },
     "rules": {
+      "nl": [
+        "lost-endings"
+      ],
       "de": [
-        "k-ch"
+        "k-ch",
+        "st-sht",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
       ]
     }
   },
@@ -127,6 +166,20 @@
       "af": "bring",
       "nb": "bringe",
       "is": "koma með"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     }
   }
 ]

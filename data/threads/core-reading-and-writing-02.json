@@ -59,6 +59,14 @@
       "nb": "penn",
       "is": "penni"
     },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -81,6 +89,23 @@
       "af": "kopie",
       "nb": "kopi",
       "is": "afrit"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",

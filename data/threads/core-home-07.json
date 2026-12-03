@@ -164,13 +164,15 @@
     },
     "rules": {
       "nl": [
-        "th-d"
+        "th-d",
+        "ee-aa"
       ],
       "de": [
         "th-d"
       ],
       "af": [
-        "th-d"
+        "th-d",
+        "ee-aa"
       ]
     },
     "gender": {

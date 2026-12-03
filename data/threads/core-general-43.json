@@ -179,6 +179,17 @@
       "nb": "sensasjon",
       "is": "uppnám"
     },
+    "rules": {
+      "nl": [
+        "tion-sjon"
+      ],
+      "af": [
+        "tion-sjon"
+      ],
+      "nb": [
+        "tion-sjon"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",

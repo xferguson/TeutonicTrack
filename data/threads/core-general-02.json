@@ -13,6 +13,11 @@
       "nb": "navn",
       "is": "nafn"
     },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",
@@ -83,8 +88,19 @@
       "is": "hjálp"
     },
     "rules": {
+      "sv": [
+        "e-ae",
+        "breaking"
+      ],
       "de": [
-        "p-f"
+        "p-f",
+        "lost-endings"
+      ],
+      "nb": [
+        "breaking"
+      ],
+      "is": [
+        "breaking"
       ]
     },
     "gender": {
@@ -160,8 +176,12 @@
       "is": "ást"
     },
     "rules": {
+      "nl": [
+        "lost-endings"
+      ],
       "de": [
-        "v-b"
+        "v-b",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -238,7 +258,8 @@
       ],
       "is": [
         "th-eth",
-        "ea-au"
+        "ea-au",
+        "lost-endings"
       ]
     },
     "gender": {

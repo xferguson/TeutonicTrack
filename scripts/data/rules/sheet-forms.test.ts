@@ -47,7 +47,9 @@ describe('phrases are not aligned letter by letter', () => {
 
   it('ignores a reflexive pronoun, so the verb is still read', () => {
     expect(tagRules('to wash', 'sich waschen', 'de')).toContain('sh-sch');
-    expect(tagRules('to wash', 'zich wassen', 'nl')).toEqual([]);
+    // Dutch wassen has no sch, but the verb is read: it shows the ending English lost
+    expect(tagRules('to wash', 'zich wassen', 'nl')).not.toContain('sh-sch');
+    expect(tagRules('to wash', 'zich wassen', 'nl')).toContain('lost-endings');
   });
 
   it('keeps a compound written as one word against an English phrase', () => {

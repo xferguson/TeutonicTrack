@@ -15,16 +15,25 @@
     },
     "rules": {
       "sv": [
-        "ay-ag"
+        "ay-ag",
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
       ],
       "nl": [
-        "s-z"
+        "s-z",
+        "lost-endings"
       ],
       "de": [
         "ay-ag"
       ],
+      "nb": [
+        "lost-endings"
+      ],
       "is": [
-        "ay-ag"
+        "ay-ag",
+        "lost-endings"
       ]
     }
   },
@@ -41,6 +50,17 @@
       "af": "duik",
       "nb": "dykke",
       "is": "kafa"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -58,6 +78,9 @@
       "is": "breiða út"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "de": [
         "ea-au"
       ]
@@ -91,6 +114,36 @@
       "af": "klim",
       "nb": "klatre",
       "is": "klifra"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ],
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "nl": [
+        "c-k",
+        "mb-m",
+        "lost-endings"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k",
+        "mb-m"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -108,11 +161,25 @@
       "is": "sjúga"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "da": [
-        "k-g"
+        "k-g",
+        "lost-endings"
       ],
       "nl": [
-        "s-z"
+        "s-z",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },

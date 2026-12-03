@@ -36,6 +36,11 @@
       "nb": "ulykke",
       "is": "slys"
     },
+    "rules": {
+      "sv": [
+        "e-ae"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "n",
@@ -90,6 +95,25 @@
       "nb": "sirkel",
       "is": "hringur"
     },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "af": [
+        "c-k",
+        "c-s"
+      ],
+      "nb": [
+        "c-k",
+        "c-s"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -112,6 +136,14 @@
       "af": "stof",
       "nb": "stoff",
       "is": "efni"
+    },
+    "rules": {
+      "nl": [
+        "u-o"
+      ],
+      "af": [
+        "u-o"
+      ]
     },
     "gender": {
       "sv": "n",
@@ -181,11 +213,6 @@
       "af": "regsgeding",
       "nb": "rettssak",
       "is": "málsókn"
-    },
-    "rules": {
-      "de": [
-        "t-ss"
-      ]
     },
     "gender": {
       "sv": "c",

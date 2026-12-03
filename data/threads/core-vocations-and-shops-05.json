@@ -13,6 +13,14 @@
       "nb": "tjener",
       "is": "þjónn"
     },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -58,6 +66,11 @@
       "af": "apteek",
       "nb": "apotek",
       "is": "apótek"
+    },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "n",
@@ -153,6 +166,17 @@
       "nb": "frisør",
       "is": "hárgreiðslumaður"
     },
+    "rules": {
+      "sv": [
+        "ee-aa"
+      ],
+      "af": [
+        "ee-aa"
+      ],
+      "is": [
+        "ee-aa"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -178,13 +202,18 @@
     },
     "rules": {
       "da": [
-        "ch-k"
+        "ch-k",
+        "c-k"
+      ],
+      "de": [
+        "c-k"
       ],
       "af": [
         "ch-k"
       ],
       "nb": [
-        "ch-k"
+        "ch-k",
+        "c-k"
       ]
     },
     "gender": {
@@ -209,6 +238,11 @@
       "af": "posbode",
       "nb": "postbud",
       "is": "póstburðarmaður"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -235,7 +269,9 @@
     },
     "rules": {
       "sv": [
-        "sh-sk"
+        "sh-sk",
+        "lost-endings",
+        "er-are"
       ],
       "da": [
         "sh-sk",

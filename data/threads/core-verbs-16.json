@@ -12,6 +12,26 @@
       "af": "spaar",
       "nb": "spare",
       "is": "spara"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -87,6 +107,23 @@
       "af": "lag",
       "nb": "le",
       "is": "hlæja"
+    },
+    "rules": {
+      "nl": [
+        "gh-ch",
+        "lost-endings"
+      ],
+      "de": [
+        "gh-ch",
+        "lost-endings"
+      ],
+      "af": [
+        "gh-ch"
+      ],
+      "is": [
+        "h-loss",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -102,6 +139,20 @@
       "af": "stop",
       "nb": "stoppe",
       "is": "stöðva"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -120,7 +171,8 @@
     },
     "rules": {
       "de": [
-        "v-b"
+        "v-b",
+        "lost-endings"
       ]
     }
   }

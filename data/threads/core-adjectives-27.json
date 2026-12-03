@@ -42,6 +42,11 @@
       "af": "steil",
       "nb": "bratt",
       "is": "brattur"
+    },
+    "rules": {
+      "de": [
+        "st-sht"
+      ]
     }
   },
   {
@@ -128,6 +133,11 @@
       "af": "slank",
       "nb": "slank",
       "is": "grannur"
+    },
+    "rules": {
+      "de": [
+        "s-sch"
+      ]
     }
   }
 ]

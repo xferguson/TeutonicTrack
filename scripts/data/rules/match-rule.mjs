@@ -184,17 +184,44 @@ const CONSONANT_CLASS = {
 };
 
 /**
+ * A word folded and respelled as sounds: English wh as its older hw, soft c as s, th, ph and gh as one letter.
+ * @param {string} word
+ */
+function asSounds(word) {
+  return normalise(word, ['case', 'diacritics'])
+    .replace(/[æø]/g, 'e')
+    .replace(/^wh/, 'hw')
+    .replace(/c(?=[eiy])/g, 's')
+    .replace(/([tpg])h/g, '$1');
+}
+
+/** Sounds a related word may have lost or gained at its start: a vowel, h, or a glide (w, j, y). */
+const SOFT_START = /^[^bcdfgklmnpqrstvxzßþð]/;
+
+/**
+ * The classes a word's first consonant can be compared by, or null when the word starts softly.
+ * A leading s (German sch) before a consonant also offers the next consonant's class, since one
+ * cousin often has an s in front that the other lacks (melt, schmelzen; sneeze, niesen).
+ * @param {string} word
+ * @returns {Set<string> | null}
+ */
+function onsets(word) {
+  const f = asSounds(word);
+  if (SOFT_START.test(f)) return null;
+  const classes = new Set([CONSONANT_CLASS[f[0]]]);
+  const rest = f.replace(/^s(?:ch)?/, '');
+  if (rest !== f && !SOFT_START.test(rest)) classes.add(CONSONANT_CLASS[rest[0]]);
+  return classes;
+}
+
+/**
  * The word's consonants as a string of class letters, one per run of the same class.
  * Spellings read as sounds first: English wh as its older hw, soft c as s, and th, ph, gh as one sound.
  * A y before a vowel is a consonant; anywhere else it is a vowel and is dropped.
  * @param {string} word
  */
 export function skeleton(word) {
-  const f = normalise(word, ['case', 'diacritics'])
-    .replace(/[æø]/g, 'e')
-    .replace(/^wh/, 'hw')
-    .replace(/c(?=[eiy])/g, 's')
-    .replace(/([tpg])h/g, '$1');
+  const f = asSounds(word);
   let out = '';
   for (let i = 0; i < f.length; i++) {
     if (f[i] === 'y' && !/[aeiouy]/.test(f[i + 1] ?? '')) continue;
@@ -220,7 +247,8 @@ export const COGNATE_THRESHOLD = 0.5;
 
 /**
  * Could these two words be cognates? Compares their consonant skeletons, so that a sound rule is
- * only tagged on related words and not on any pair whose letters happen to line up.
+ * only tagged on related words and not on any pair whose letters happen to line up. Two words that
+ * both start with a firm consonant must also start with the same kind (see `onsets`).
  * A word with no consonants is not judged.
  * @param {string} en
  * @param {string} target
@@ -229,5 +257,7 @@ export function looksCognate(en, target) {
   const a = skeleton(en);
   const b = skeleton(target);
   if (!a || !b) return true;
+  const first = [onsets(en), onsets(target)];
+  if (first[0] && first[1] && ![...first[0]].some((c) => first[1]?.has(c))) return false;
   return (2 * commonLength(a, b)) / (a.length + b.length) >= COGNATE_THRESHOLD;
 }

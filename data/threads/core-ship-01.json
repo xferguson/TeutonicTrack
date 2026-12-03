@@ -64,6 +64,9 @@
     "rules": {
       "da": [
         "t-d"
+      ],
+      "is": [
+        "is-ur"
       ]
     },
     "gender": {
@@ -88,6 +91,30 @@
       "af": "kaptein",
       "nb": "kaptein",
       "is": "skipstjóri"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -114,13 +141,18 @@
     },
     "rules": {
       "sv": [
-        "dge-gg"
+        "dge-gg",
+        "short-i-y",
+        "lost-endings"
       ],
       "nl": [
-        "dge-gg"
+        "dge-gg",
+        "short-i-u"
       ],
       "de": [
-        "dge-ck"
+        "dge-ck",
+        "short-i-ue",
+        "lost-endings"
       ],
       "af": [
         "dge-gg"
@@ -150,8 +182,14 @@
       "is": "fáni"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "nl": [
         "f-v"
+      ],
+      "de": [
+        "lost-endings"
       ],
       "af": [
         "f-v"
@@ -203,6 +241,27 @@
       "nb": "dekk",
       "is": "þilfar"
     },
+    "rules": {
+      "sv": [
+        "c-k",
+        "e-ae"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",
@@ -235,7 +294,8 @@
         "p-b"
       ],
       "is": [
-        "o-ei"
+        "o-ei",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -263,7 +323,8 @@
     },
     "rules": {
       "sv": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ],
       "da": [
         "ch-k"
@@ -281,7 +342,8 @@
         "ch-k"
       ],
       "is": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ]
     },
     "gender": {

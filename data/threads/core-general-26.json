@@ -13,6 +13,11 @@
       "nb": "studium",
       "is": "nám"
     },
+    "rules": {
+      "de": [
+        "st-sht"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",
@@ -137,14 +142,24 @@
       "is": "sæti"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "da": [
-        "t-d"
+        "t-d",
+        "lost-endings"
       ],
       "nl": [
         "s-z"
       ],
       "de": [
         "t-tz"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     },
     "gender": {

@@ -14,11 +14,11 @@
       "is": "sæti"
     },
     "rules": {
-      "da": [
-        "t-d"
+      "nb": [
+        "lost-endings"
       ],
-      "de": [
-        "t-tz"
+      "is": [
+        "lost-endings"
       ]
     },
     "gender": {
@@ -67,6 +67,14 @@
       "nb": "stasjon",
       "is": "stöð"
     },
+    "rules": {
+      "af": [
+        "tion-sjon"
+      ],
+      "nb": [
+        "tion-sjon"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -112,11 +120,6 @@
       "af": "grens",
       "nb": "grense",
       "is": "landamæri"
-    },
-    "rules": {
-      "de": [
-        "t-z"
-      ]
     },
     "gender": {
       "sv": "c",
@@ -186,6 +189,11 @@
       "af": "wa",
       "nb": "vogn",
       "is": "vagn"
+    },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

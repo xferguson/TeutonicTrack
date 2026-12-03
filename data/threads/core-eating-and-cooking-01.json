@@ -36,6 +36,26 @@
       "nb": "kopp",
       "is": "bolli"
     },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k",
+        "u-o",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k",
+        "u-o"
+      ],
+      "nb": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -61,16 +81,21 @@
     },
     "rules": {
       "sv": [
-        "i-i"
+        "i-i",
+        "kn"
       ],
       "da": [
-        "i-i"
+        "i-i",
+        "kn"
       ],
       "nb": [
-        "i-i"
+        "i-i",
+        "kn"
       ],
       "is": [
-        "i-i-acute"
+        "i-i-acute",
+        "kn",
+        "is-ur"
       ]
     },
     "gender": {
@@ -165,6 +190,23 @@
       "nb": "flaske",
       "is": "flaska"
     },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -187,6 +229,11 @@
       "af": "skottel",
       "nb": "fat",
       "is": "fat"
+    },
+    "rules": {
+      "de": [
+        "short-i-ue"
+      ]
     },
     "gender": {
       "sv": "n",
@@ -271,6 +318,9 @@
       ],
       "de": [
         "t-ss"
+      ],
+      "nb": [
+        "lost-endings"
       ]
     },
     "gender": {

@@ -13,6 +13,18 @@
       "nb": "motorsykkel",
       "is": "mótorhjól"
     },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "nb": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -41,7 +53,11 @@
         "t-d"
       ],
       "de": [
-        "d-t"
+        "d-t",
+        "ee-umlaut"
+      ],
+      "af": [
+        "ee-umlaut"
       ]
     },
     "gender": {
@@ -67,6 +83,23 @@
       "nb": "pumpe",
       "is": "dæla"
     },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "u-o"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "u-o"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -89,6 +122,31 @@
       "af": "koppelaar",
       "nb": "kobling",
       "is": "kúpling"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k",
+        "u-o"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k",
+        "u-o"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -144,6 +202,17 @@
       "nb": "brems",
       "is": "bremsa"
     },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -189,6 +258,12 @@
       "af": "aansitter",
       "nb": "starter",
       "is": "startari"
+    },
+    "rules": {
+      "is": [
+        "lost-endings",
+        "er-are"
+      ]
     },
     "gender": {
       "sv": "c",

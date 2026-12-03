@@ -27,6 +27,11 @@
       "af": "huislik",
       "nb": "huslig",
       "is": "heimilislegur"
+    },
+    "rules": {
+      "nl": [
+        "c-k"
+      ]
     }
   },
   {
@@ -72,6 +77,11 @@
       "af": "broos",
       "nb": "skjør",
       "is": "brothættur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     }
   },
   {
@@ -87,6 +97,11 @@
       "af": "bekoorlik",
       "nb": "sjarmerende",
       "is": "heillandi"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -125,25 +140,31 @@
     },
     "rules": {
       "sv": [
-        "th-t"
+        "th-t",
+        "y-ig"
       ],
       "da": [
-        "th-t"
+        "th-t",
+        "y-ig"
       ],
       "nl": [
-        "th-d"
+        "th-d",
+        "y-ig"
       ],
       "de": [
-        "th-d"
+        "th-d",
+        "y-ig"
       ],
       "af": [
-        "th-d"
+        "th-d",
+        "y-ig"
       ],
       "nb": [
         "th-t"
       ],
       "is": [
-        "th-thorn"
+        "th-thorn",
+        "short-i-y"
       ]
     }
   }

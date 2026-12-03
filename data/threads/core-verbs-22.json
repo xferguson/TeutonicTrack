@@ -30,17 +30,21 @@
     },
     "rules": {
       "sv": [
-        "i-i"
+        "i-i",
+        "lost-endings"
       ],
       "da": [
-        "i-i"
+        "i-i",
+        "lost-endings"
       ],
       "nl": [
-        "i-ij"
+        "i-ij",
+        "lost-endings"
       ],
       "de": [
         "d-t",
-        "i-ei"
+        "i-ei",
+        "lost-endings"
       ],
       "af": [
         "i-y"
@@ -50,7 +54,8 @@
       ],
       "is": [
         "d-eth",
-        "i-i-acute"
+        "i-i-acute",
+        "lost-endings"
       ]
     }
   },
@@ -142,6 +147,14 @@
       "af": "ondersteun",
       "nb": "understøtte",
       "is": "styðja"
+    },
+    "rules": {
+      "nl": [
+        "u-o"
+      ],
+      "af": [
+        "u-o"
+      ]
     }
   }
 ]

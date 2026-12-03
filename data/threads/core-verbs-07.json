@@ -12,6 +12,14 @@
       "af": "gebeur",
       "nb": "skje",
       "is": "gerast"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -92,11 +100,6 @@
       "af": "stem",
       "nb": "stemme",
       "is": "kjósa"
-    },
-    "rules": {
-      "da": [
-        "o-e"
-      ]
     }
   },
   {
@@ -115,10 +118,21 @@
     },
     "rules": {
       "da": [
-        "p-b"
+        "p-b",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
       ],
       "de": [
-        "p-f"
+        "p-f",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },

@@ -36,6 +36,11 @@
       "nb": "akterende",
       "is": "skutur"
     },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -81,6 +86,17 @@
       "af": "roeispaan",
       "nb": "åre",
       "is": "ár"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -152,12 +168,29 @@
       "is": "sjóveiki"
     },
     "rules": {
+      "sv": [
+        "c-k"
+      ],
       "da": [
         "ea-o-umlaut",
         "k-g"
       ],
       "nl": [
+        "c-k",
         "s-z"
+      ],
+      "de": [
+        "c-k",
+        "ness-heit"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
       ]
     },
     "gender": {

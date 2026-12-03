@@ -27,6 +27,15 @@
       "af": "aanvaar",
       "nb": "akseptere",
       "is": "samþykkja"
+    },
+    "rules": {
+      "nb": [
+        "c-k",
+        "latin-verbs"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -57,6 +66,26 @@
       "af": "brand",
       "nb": "brenne",
       "is": "brenna"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -102,6 +131,11 @@
       "af": "stry",
       "nb": "kjempe",
       "is": "streitast"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -117,6 +151,26 @@
       "af": "kla",
       "nb": "klage",
       "is": "kvarta"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
     }
   }
 ]

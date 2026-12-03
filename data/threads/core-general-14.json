@@ -128,6 +128,11 @@
       "nb": "salg",
       "is": "sala"
     },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "n",
@@ -151,11 +156,6 @@
       "nb": "beskyttelse",
       "is": "vernd"
     },
-    "rules": {
-      "de": [
-        "t-tz"
-      ]
-    },
     "gender": {
       "sv": "n",
       "da": "c",
@@ -178,6 +178,26 @@
       "af": "kritiek",
       "nb": "kritikk",
       "is": "gagnrýni"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",

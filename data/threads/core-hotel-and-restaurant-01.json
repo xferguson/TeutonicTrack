@@ -13,6 +13,11 @@
       "nb": "kontor",
       "is": "skrifstofa"
     },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",
@@ -173,6 +178,12 @@
       "af": "hysbak",
       "nb": "heis",
       "is": "lyfta"
+    },
+    "rules": {
+      "is": [
+        "short-i-y",
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

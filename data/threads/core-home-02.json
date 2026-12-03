@@ -36,6 +36,11 @@
       "nb": "etasje",
       "is": "hæð"
     },
+    "rules": {
+      "de": [
+        "st-sht"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -58,6 +63,14 @@
       "af": "venster",
       "nb": "vindu",
       "is": "gluggi"
+    },
+    "rules": {
+      "da": [
+        "w-v"
+      ],
+      "nb": [
+        "w-v"
+      ]
     },
     "gender": {
       "sv": "n",
@@ -162,11 +175,6 @@
       "nb": "nøkkel",
       "is": "lykill"
     },
-    "rules": {
-      "da": [
-        "ay-ag"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -212,6 +220,17 @@
       "af": "wand",
       "nb": "vegg",
       "is": "veggur"
+    },
+    "rules": {
+      "sv": [
+        "w-v"
+      ],
+      "da": [
+        "w-v"
+      ],
+      "nb": [
+        "w-v"
+      ]
     },
     "gender": {
       "sv": "c",

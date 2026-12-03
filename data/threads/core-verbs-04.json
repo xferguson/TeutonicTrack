@@ -27,11 +27,6 @@
       "af": "speel",
       "nb": "leke",
       "is": "leika"
-    },
-    "rules": {
-      "da": [
-        "ay-ag"
-      ]
     }
   },
   {
@@ -64,8 +59,24 @@
       "is": "borða"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
       "de": [
-        "t-ss"
+        "t-ss",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },
@@ -85,10 +96,12 @@
     },
     "rules": {
       "nb": [
-        "i-i"
+        "i-i",
+        "lost-endings"
       ],
       "is": [
-        "i-i-acute"
+        "i-i-acute",
+        "lost-endings"
       ]
     }
   },

@@ -42,6 +42,17 @@
       "af": "verroes",
       "nb": "rusten",
       "is": "ryðgaður"
+    },
+    "rules": {
+      "sv": [
+        "y-ig"
+      ],
+      "nl": [
+        "y-ig"
+      ],
+      "de": [
+        "y-ig"
+      ]
     }
   },
   {

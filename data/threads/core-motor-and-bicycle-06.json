@@ -59,6 +59,17 @@
       "nb": "frontlykt",
       "is": "framljós"
     },
+    "rules": {
+      "sv": [
+        "ee-aa"
+      ],
+      "nl": [
+        "gh-ch"
+      ],
+      "af": [
+        "gh-ch"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -83,8 +94,18 @@
       "is": "gatnamót"
     },
     "rules": {
+      "sv": [
+        "c-k"
+      ],
       "da": [
+        "c-k",
         "o-e"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
       ]
     },
     "gender": {
@@ -110,11 +131,6 @@
       "nb": "støtfanger",
       "is": "stuðari"
     },
-    "rules": {
-      "de": [
-        "umlaut-e-ae"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -138,6 +154,11 @@
       "nb": "forgasser",
       "is": "blöndungur"
     },
+    "rules": {
+      "da": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -160,6 +181,11 @@
       "af": "modderskerm",
       "nb": "skjerm",
       "is": "aurhlíf"
+    },
+    "rules": {
+      "af": [
+        "u-o"
+      ]
     },
     "gender": {
       "sv": "c",

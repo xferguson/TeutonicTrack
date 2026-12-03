@@ -109,6 +109,9 @@
       "is": "spá"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "nl": [
         "f-v"
       ],
@@ -130,6 +133,23 @@
       "af": "leen uit",
       "nb": "låne ut",
       "is": "lána"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   }
 ]

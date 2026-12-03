@@ -64,6 +64,14 @@
       "nb": "nerve",
       "is": "taug"
     },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -141,6 +149,14 @@
       "nb": "albue",
       "is": "olnbogi"
     },
+    "rules": {
+      "af": [
+        "aw-g"
+      ],
+      "is": [
+        "aw-g"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -197,6 +213,20 @@
       "af": "rib",
       "nb": "ribbe",
       "is": "rif"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "n",

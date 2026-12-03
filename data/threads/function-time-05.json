@@ -53,7 +53,8 @@
     },
     "rules": {
       "sv": [
-        "th-d"
+        "th-d",
+        "e-ae"
       ],
       "da": [
         "th-d"

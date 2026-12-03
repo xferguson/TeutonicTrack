@@ -13,6 +13,20 @@
       "nb": "sement",
       "is": "sement"
     },
+    "rules": {
+      "de": [
+        "c-s"
+      ],
+      "af": [
+        "c-s"
+      ],
+      "nb": [
+        "c-s"
+      ],
+      "is": [
+        "c-s"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "c",
@@ -92,6 +106,17 @@
       "nb": "murstein",
       "is": "múrsteinn"
     },
+    "rules": {
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -114,6 +139,22 @@
       "af": "teer",
       "nb": "tjære",
       "is": "tjara"
+    },
+    "rules": {
+      "sv": [
+        "breaking",
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "breaking",
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

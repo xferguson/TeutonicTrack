@@ -16,6 +16,9 @@
     "rules": {
       "da": [
         "t-d"
+      ],
+      "nb": [
+        "tion-sjon"
       ]
     },
     "gender": {
@@ -44,6 +47,12 @@
     "rules": {
       "sv": [
         "i-i"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
       ]
     },
     "gender": {
@@ -92,11 +101,6 @@
       "nb": "beholder",
       "is": "ílát"
     },
-    "rules": {
-      "de": [
-        "umlaut-e-ae"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -125,10 +129,14 @@
         "ea-o-umlaut"
       ],
       "da": [
-        "ea-o-umlaut"
+        "ea-o-umlaut",
+        "lost-endings"
       ],
       "nb": [
         "ea-o-umlaut"
+      ],
+      "is": [
+        "ea-ey"
       ]
     },
     "gender": {
@@ -153,6 +161,11 @@
       "af": "sap",
       "nb": "saft",
       "is": "safi"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

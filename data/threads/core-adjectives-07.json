@@ -12,6 +12,11 @@
       "af": "rond",
       "nb": "rund",
       "is": "kringlóttur"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -29,10 +34,8 @@
       "is": "hreinn"
     },
     "rules": {
-      "nl": [
-        "ea-oo"
-      ],
       "af": [
+        "c-k",
         "ea-oo"
       ]
     }
@@ -65,6 +68,11 @@
       "af": "vinnig",
       "nb": "rask",
       "is": "fljótur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     }
   },
   {
@@ -80,6 +88,11 @@
       "af": "mooi",
       "nb": "pen",
       "is": "snotur"
+    },
+    "rules": {
+      "nl": [
+        "y-ig"
+      ]
     }
   },
   {
@@ -132,6 +145,9 @@
       ],
       "de": [
         "t-ss"
+      ],
+      "is": [
+        "is-ur"
       ]
     }
   }

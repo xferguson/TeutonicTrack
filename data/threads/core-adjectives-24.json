@@ -12,6 +12,11 @@
       "af": "rou",
       "nb": "rå",
       "is": "hrár"
+    },
+    "rules": {
+      "is": [
+        "h-loss"
+      ]
     }
   },
   {
@@ -48,7 +53,8 @@
         "ea-oo"
       ],
       "is": [
-        "ea-au"
+        "ea-au",
+        "is-ur"
       ]
     }
   },
@@ -68,7 +74,8 @@
     },
     "rules": {
       "is": [
-        "th-eth"
+        "th-eth",
+        "is-ur"
       ]
     }
   },
@@ -121,7 +128,8 @@
         "th-d"
       ],
       "is": [
-        "th-eth"
+        "th-eth",
+        "is-ur"
       ]
     }
   },
@@ -140,8 +148,26 @@
       "is": "mállaus"
     },
     "rules": {
+      "sv": [
+        "mb-m"
+      ],
+      "da": [
+        "mb-m"
+      ],
+      "nl": [
+        "u-o",
+        "mb-m"
+      ],
       "de": [
-        "d-t"
+        "d-t",
+        "mb-m"
+      ],
+      "af": [
+        "u-o",
+        "mb-m"
+      ],
+      "nb": [
+        "mb-m"
       ]
     }
   },

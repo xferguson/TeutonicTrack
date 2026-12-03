@@ -13,6 +13,12 @@
       "nb": "forlegger",
       "is": "útgefandi"
     },
+    "rules": {
+      "sv": [
+        "lost-endings",
+        "er-are"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -81,6 +87,11 @@
       "nb": "skredder",
       "is": "klæðskeri"
     },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -103,17 +114,6 @@
       "af": "slagter",
       "nb": "slakter",
       "is": "slátrari"
-    },
-    "rules": {
-      "sv": [
-        "ch-k"
-      ],
-      "de": [
-        "t-tz"
-      ],
-      "nb": [
-        "ch-k"
-      ]
     },
     "gender": {
       "sv": "c",
@@ -169,6 +169,14 @@
       "nb": "kontorist",
       "is": "skrifstofumaður"
     },
+    "rules": {
+      "nl": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -194,12 +202,21 @@
     },
     "rules": {
       "da": [
+        "c-k",
         "oo-o"
       ],
+      "nl": [
+        "c-k"
+      ],
       "de": [
-        "k-ch"
+        "k-ch",
+        "c-k"
+      ],
+      "af": [
+        "c-k"
       ],
       "nb": [
+        "c-k",
         "oo-o"
       ]
     },

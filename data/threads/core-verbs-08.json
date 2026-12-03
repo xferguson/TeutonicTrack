@@ -30,7 +30,8 @@
     },
     "rules": {
       "nl": [
-        "ch-k"
+        "ch-k",
+        "lost-endings"
       ],
       "af": [
         "ch-k"
@@ -123,14 +124,30 @@
       "is": "leita að"
     },
     "rules": {
+      "sv": [
+        "ee-umlaut",
+        "lost-endings"
+      ],
       "da": [
-        "k-g"
+        "ee-umlaut",
+        "k-g",
+        "lost-endings"
       ],
       "nl": [
-        "s-z"
+        "s-z",
+        "ee-umlaut",
+        "lost-endings"
       ],
       "de": [
-        "k-ch"
+        "k-ch",
+        "lost-endings"
+      ],
+      "af": [
+        "ee-umlaut"
+      ],
+      "nb": [
+        "ee-umlaut",
+        "lost-endings"
       ]
     }
   },
@@ -149,8 +166,28 @@
       "is": "sofa"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
       "de": [
-        "p-f"
+        "p-f",
+        "s-sch",
+        "lost-endings"
+      ],
+      "af": [
+        "ee-aa"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   }

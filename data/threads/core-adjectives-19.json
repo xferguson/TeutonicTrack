@@ -72,6 +72,11 @@
       "af": "swanger",
       "nb": "gravid",
       "is": "þunguð"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -90,10 +95,19 @@
     },
     "rules": {
       "sv": [
-        "nk-kk"
+        "nk-kk",
+        "lost-endings"
       ],
       "da": [
-        "nk-kk"
+        "nk-kk",
+        "lost-endings"
+      ],
+      "nl": [
+        "u-o",
+        "lost-endings"
+      ],
+      "af": [
+        "u-o"
       ],
       "is": [
         "nk-kk"

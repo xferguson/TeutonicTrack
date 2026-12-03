@@ -29,8 +29,31 @@
       "is": "skafa"
     },
     "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ],
       "da": [
-        "p-b"
+        "c-k",
+        "p-b",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
       ]
     }
   },
@@ -47,6 +70,11 @@
       "af": "bewe",
       "nb": "skjelve",
       "is": "skjálfa"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -92,6 +120,37 @@
       "af": "kam",
       "nb": "kamme",
       "is": "greiða"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "mb-m",
+        "lost-endings"
+      ],
+      "da": [
+        "c-k",
+        "mb-m",
+        "lost-endings"
+      ],
+      "nl": [
+        "c-k",
+        "mb-m",
+        "lost-endings"
+      ],
+      "de": [
+        "c-k",
+        "mb-m",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k",
+        "mb-m"
+      ],
+      "nb": [
+        "c-k",
+        "mb-m",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -107,6 +166,27 @@
       "af": "stink",
       "nb": "stinke",
       "is": "stinka"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "st-sht",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {

@@ -34,7 +34,7 @@ describe('tagRules on the shipped catalogue', () => {
     ['house', 'huis', 'nl', ['ou-ui']],
     ['thing', 'ting', 'sv', ['th-t']],
     ['that', 'det', 'sv', ['th-d']],
-    ['year', 'år', 'sv', ['j-loss']],
+    ['year', 'år', 'sv', ['ee-aa', 'j-loss']],
     ['book', 'bog', 'da', ['oo-o', 'k-g']],
     ['brother', 'bróðir', 'is', ['th-eth']],
   ])('%s ↔ %s (%s) shows exactly %j', (en, target, lang, expected) => {

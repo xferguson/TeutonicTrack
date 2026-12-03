@@ -83,6 +83,11 @@
       "af": "van hier",
       "nb": "herfra",
       "is": "héðan"
+    },
+    "rules": {
+      "sv": [
+        "e-ae"
+      ]
     }
   },
   {
@@ -128,6 +133,14 @@
       "af": "naby",
       "nb": "nær",
       "is": "nálægt"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "de": [
+        "ee-aa"
+      ]
     }
   },
   {

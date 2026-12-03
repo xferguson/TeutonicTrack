@@ -27,11 +27,6 @@
       "af": "raak",
       "nb": "berøre",
       "is": "snerta"
-    },
-    "rules": {
-      "af": [
-        "ch-k"
-      ]
     }
   },
   {
@@ -77,6 +72,17 @@
       "af": "durf",
       "nb": "tørre",
       "is": "þora"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -112,6 +118,26 @@
       "af": "hang",
       "nb": "henge",
       "is": "hanga"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {

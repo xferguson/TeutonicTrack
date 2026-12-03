@@ -128,11 +128,6 @@
       "nb": "landevei",
       "is": "þjóðvegur"
     },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
-    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -156,6 +151,11 @@
       "nb": "politistasjon",
       "is": "lögreglustöð"
     },
+    "rules": {
+      "nb": [
+        "tion-sjon"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -178,6 +178,23 @@
       "af": "hut",
       "nb": "hytte",
       "is": "kofi"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -205,6 +222,9 @@
     "rules": {
       "sv": [
         "ou-u"
+      ],
+      "nb": [
+        "lost-endings"
       ]
     },
     "gender": {

@@ -12,6 +12,11 @@
       "af": "verkeerd",
       "nb": "gal",
       "is": "rangur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     }
   },
   {
@@ -27,11 +32,6 @@
       "af": "redelik",
       "nb": "fornuftig",
       "is": "skynsamur"
-    },
-    "rules": {
-      "sv": [
-        "ea-o-umlaut"
-      ]
     }
   },
   {
@@ -68,7 +68,8 @@
         "sh-sk"
       ],
       "is": [
-        "sh-sk"
+        "sh-sk",
+        "is-ur"
       ]
     }
   },
@@ -105,7 +106,8 @@
       ],
       "is": [
         "th-thorn",
-        "nk-kk"
+        "nk-kk",
+        "is-ur"
       ]
     }
   },
@@ -128,22 +130,27 @@
         "th-t"
       ],
       "da": [
-        "th-t"
+        "th-t",
+        "short-i-y"
       ],
       "nl": [
-        "th-d"
+        "th-d",
+        "short-i-u"
       ],
       "de": [
-        "th-d"
+        "th-d",
+        "short-i-ue"
       ],
       "af": [
         "th-d"
       ],
       "nb": [
-        "th-t"
+        "th-t",
+        "short-i-y"
       ],
       "is": [
-        "th-thorn"
+        "th-thorn",
+        "is-ur"
       ]
     }
   },
@@ -160,6 +167,21 @@
       "af": "westelik",
       "nb": "vestlig",
       "is": "vestlægur"
+    },
+    "rules": {
+      "sv": [
+        "w-v"
+      ],
+      "da": [
+        "w-v"
+      ],
+      "nb": [
+        "w-v"
+      ],
+      "is": [
+        "w-v",
+        "is-ur"
+      ]
     }
   },
   {
@@ -177,11 +199,25 @@
       "is": "svalur"
     },
     "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
       "nl": [
+        "c-k",
         "oo-oe"
       ],
+      "de": [
+        "c-k"
+      ],
       "af": [
+        "c-k",
         "oo-oe"
+      ],
+      "nb": [
+        "c-k"
       ]
     }
   },

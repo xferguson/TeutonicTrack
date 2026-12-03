@@ -42,6 +42,23 @@
       "af": "stimuleer",
       "nb": "stimulere",
       "is": "örva"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings",
+        "latin-verbs"
+      ],
+      "da": [
+        "lost-endings",
+        "latin-verbs"
+      ],
+      "af": [
+        "latin-verbs"
+      ],
+      "nb": [
+        "lost-endings",
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -57,6 +74,11 @@
       "af": "wreek",
       "nb": "hevne seg",
       "is": "hefna sín"
+    },
+    "rules": {
+      "sv": [
+        "e-ae"
+      ]
     }
   },
   {
@@ -87,6 +109,12 @@
       "af": "besmet",
       "nb": "smitte",
       "is": "smita"
+    },
+    "rules": {
+      "de": [
+        "c-k",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -102,6 +130,11 @@
       "af": "vergiftig",
       "nb": "forgifte",
       "is": "eitra"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {

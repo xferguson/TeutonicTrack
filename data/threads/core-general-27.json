@@ -13,6 +13,11 @@
       "nb": "oppførsel",
       "is": "hegðun"
     },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "c",
@@ -37,6 +42,9 @@
       "is": "skilningarvit"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
       "nl": [
         "s-z"
       ]

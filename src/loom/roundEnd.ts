@@ -17,10 +17,14 @@ export interface WhyNote {
   text: string;
 }
 
-/** The thread's own why text, then one note per distinct tagged rule. Empty means no "Why?" chip. */
-export function whyNotes(thread: Thread, catalogue: RuleCatalogue): WhyNote[] {
+/**
+ * The thread's own why text, then one note per distinct tagged rule. Empty means no "Why?" chip.
+ * Given `langs` (the languages in play), only the rules those languages' forms show are explained.
+ */
+export function whyNotes(thread: Thread, catalogue: RuleCatalogue, langs?: readonly LangCode[]): WhyNote[] {
   const notes: WhyNote[] = thread.why ? [{ text: thread.why }] : [];
-  const ids = new Set(Object.values(thread.rules ?? {}).flat());
+  const shown = Object.entries(thread.rules ?? {}).filter(([lang]) => !langs || langs.includes(lang as LangCode));
+  const ids = new Set(shown.flatMap(([, list]) => list ?? []));
   for (const id of ids) {
     const rule = catalogue.rules.find((r) => r.id === id);
     if (rule) notes.push({ title: rule.title, text: rule.why });

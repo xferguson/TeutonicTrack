@@ -59,6 +59,14 @@
       "nb": "brudd",
       "is": "brot"
     },
+    "rules": {
+      "nl": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",

@@ -42,6 +42,12 @@
       "af": "aanbeveel",
       "nb": "anbefale",
       "is": "mæla með"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -102,6 +108,11 @@
       "af": "druk",
       "nb": "trykke",
       "is": "prenta"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -117,6 +128,11 @@
       "af": "reël",
       "nb": "ordne",
       "is": "skipuleggja"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
     }
   }
 ]

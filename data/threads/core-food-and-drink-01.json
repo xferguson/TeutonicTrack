@@ -14,11 +14,28 @@
       "is": "kaffi"
     },
     "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
       "nl": [
+        "c-k",
         "ee-ie"
       ],
+      "de": [
+        "c-k"
+      ],
       "af": [
+        "c-k",
         "ee-ie"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
       ]
     },
     "gender": {
@@ -53,6 +70,9 @@
       ],
       "af": [
         "ee-ie"
+      ],
+      "is": [
+        "ee-ju"
       ]
     },
     "gender": {
@@ -77,6 +97,14 @@
       "af": "olie",
       "nb": "olje",
       "is": "olía"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -103,9 +131,11 @@
     },
     "rules": {
       "sv": [
+        "w-v",
         "i-i"
       ],
       "da": [
+        "w-v",
         "i-i"
       ],
       "nl": [
@@ -118,9 +148,11 @@
         "i-y"
       ],
       "nb": [
+        "w-v",
         "i-i"
       ],
       "is": [
+        "w-v",
         "i-i-acute"
       ]
     },
@@ -179,6 +211,9 @@
       ],
       "af": [
         "f-v"
+      ],
+      "is": [
+        "lost-endings"
       ]
     },
     "gender": {
@@ -276,6 +311,9 @@
       "is": "mjólk"
     },
     "rules": {
+      "sv": [
+        "breaking"
+      ],
       "de": [
         "k-ch"
       ]
@@ -302,6 +340,11 @@
       "af": "eier",
       "nb": "egg",
       "is": "egg"
+    },
+    "rules": {
+      "sv": [
+        "e-ae"
+      ]
     },
     "gender": {
       "sv": "n",

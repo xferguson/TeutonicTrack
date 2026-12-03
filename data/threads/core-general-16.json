@@ -13,6 +13,11 @@
       "nb": "andel",
       "is": "hlutur"
     },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -36,6 +41,11 @@
       "nb": "bekymring",
       "is": "áhyggja"
     },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -58,6 +68,14 @@
       "af": "gesondheid",
       "nb": "helse",
       "is": "heilsa"
+    },
+    "rules": {
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -83,8 +101,21 @@
       "is": "svefn"
     },
     "rules": {
+      "da": [
+        "ee-umlaut"
+      ],
+      "nl": [
+        "ee-aa"
+      ],
       "de": [
-        "p-f"
+        "p-f",
+        "s-sch"
+      ],
+      "af": [
+        "ee-aa"
+      ],
+      "nb": [
+        "ee-umlaut"
       ]
     },
     "gender": {
@@ -109,6 +140,11 @@
       "af": "reël",
       "nb": "regel",
       "is": "regla"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -178,6 +214,14 @@
       "af": "eienaar",
       "nb": "eier",
       "is": "eigandi"
+    },
+    "rules": {
+      "nl": [
+        "aw-g"
+      ],
+      "de": [
+        "aw-g"
+      ]
     },
     "gender": {
       "sv": "c",

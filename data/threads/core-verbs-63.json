@@ -42,6 +42,24 @@
       "af": "waai",
       "nb": "vinke",
       "is": "veifa"
+    },
+    "rules": {
+      "sv": [
+        "w-v",
+        "lost-endings"
+      ],
+      "da": [
+        "w-v",
+        "lost-endings"
+      ],
+      "nb": [
+        "w-v",
+        "lost-endings"
+      ],
+      "is": [
+        "w-v",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -72,6 +90,31 @@
       "af": "sweer",
       "nb": "sverge",
       "is": "sverja"
+    },
+    "rules": {
+      "sv": [
+        "w-v",
+        "lost-endings"
+      ],
+      "da": [
+        "w-v",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "s-sch",
+        "lost-endings"
+      ],
+      "nb": [
+        "w-v",
+        "lost-endings"
+      ],
+      "is": [
+        "w-v",
+        "lost-endings"
+      ]
     }
   },
   {
@@ -102,6 +145,11 @@
       "af": "mors",
       "nb": "sløse",
       "is": "sóa"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ]
     }
   },
   {

@@ -13,6 +13,12 @@
       "nb": "hell",
       "is": "heppni"
     },
+    "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "n",
@@ -104,6 +110,23 @@
       "af": "lys",
       "nb": "liste",
       "is": "listi"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "af": [
+        "st-s"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

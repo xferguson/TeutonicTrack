@@ -13,6 +13,14 @@
       "nb": "imitasjon",
       "is": "eftirlíking"
     },
+    "rules": {
+      "nl": [
+        "tion-sjon"
+      ],
+      "nb": [
+        "tion-sjon"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "c",
@@ -37,8 +45,23 @@
       "is": "harka"
     },
     "rules": {
+      "sv": [
+        "ness-heit"
+      ],
+      "da": [
+        "ness-heit"
+      ],
+      "nl": [
+        "ness-heit"
+      ],
       "de": [
         "d-t"
+      ],
+      "af": [
+        "ness-heit"
+      ],
+      "nb": [
+        "ness-heit"
       ]
     },
     "gender": {
@@ -93,7 +116,8 @@
         "al-ou"
       ],
       "de": [
-        "d-t"
+        "d-t",
+        "lost-endings"
       ],
       "af": [
         "f-v",
@@ -122,6 +146,26 @@
       "af": "blindheid",
       "nb": "blindhet",
       "is": "blinda"
+    },
+    "rules": {
+      "sv": [
+        "ness-heit"
+      ],
+      "da": [
+        "ness-heit"
+      ],
+      "nl": [
+        "ness-heit"
+      ],
+      "de": [
+        "ness-heit"
+      ],
+      "af": [
+        "ness-heit"
+      ],
+      "nb": [
+        "ness-heit"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -170,11 +214,16 @@
       "is": "rispa"
     },
     "rules": {
-      "da": [
-        "t-d"
+      "sv": [
+        "c-k",
+        "lost-endings"
       ],
-      "de": [
-        "t-tz"
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -199,15 +248,6 @@
       "af": "verwyt",
       "nb": "bebreidelse",
       "is": "ámæli"
-    },
-    "rules": {
-      "sv": [
-        "o-e"
-      ],
-      "da": [
-        "o-e",
-        "p-b"
-      ]
     },
     "gender": {
       "sv": "c",

@@ -95,6 +95,37 @@ describe('looksCognate', () => {
     expect(looksCognate(en, target)).toBe(false);
   });
 
+  // short words can share a skeleton by chance; the first consonant, the steadiest sound, tells them apart
+  it.each([
+    ['put', 'setja'],
+    ['make', 'gøre'],
+    ['fog', 'tåge'],
+    ['goat', 'Ziege'],
+    ['piece', 'stycke'],
+    ['doctor', 'läkare'],
+  ])('rejects %s ↔ %s, which start with different kinds of consonant', (en, target) => {
+    expect(looksCognate(en, target)).toBe(false);
+  });
+
+  it.each([
+    ['year', 'år'],
+    ['word', 'ord'],
+    ['ring', 'hringur'],
+    ['knee', 'hné'],
+    ['yellow', 'gelb'],
+  ])('accepts %s ↔ %s, where one side lost or gained a glide or h', (en, target) => {
+    expect(looksCognate(en, target)).toBe(true);
+  });
+
+  it.each([
+    ['melt', 'schmelzen'],
+    ['melt', 'smälta'],
+    ['sneeze', 'niesen'],
+    ['scratch', 'kratzen'],
+  ])('accepts %s ↔ %s, where one side has an extra s in front', (en, target) => {
+    expect(looksCognate(en, target)).toBe(true);
+  });
+
   it('does not judge a word with no consonants', () => {
     expect(looksCognate('eye', 'Auge')).toBe(true);
   });

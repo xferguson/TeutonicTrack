@@ -444,6 +444,62 @@
       "reviewed": false
     },
     {
+      "id": "sheet-baggage",
+      "gloss": "baggage",
+      "items": [
+        { "lang": "de", "form": "Gepäck" },
+        { "lang": "nl", "form": "bagage" },
+        { "lang": "sv", "form": "bagage" },
+        { "lang": "da", "form": "Bagage" }
+      ],
+      "odd": "de",
+      "reason": "Dutch, Swedish and Danish use forms that look alike (bagage, bagage, Bagage). German Gepäck looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Gepäck, bagage, bagage, Bagage",
+      "reviewed": false
+    },
+    {
+      "id": "sheet-circle",
+      "gloss": "circle",
+      "items": [
+        { "lang": "de", "form": "Kreis" },
+        { "lang": "nl", "form": "cirkel" },
+        { "lang": "sv", "form": "cirkel" },
+        { "lang": "da", "form": "Cirkel" }
+      ],
+      "odd": "de",
+      "reason": "Dutch, Swedish and Danish use forms that look alike (cirkel, cirkel, Cirkel). German Kreis looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Kreis, cirkel, cirkel, Cirkel",
+      "reviewed": false
+    },
+    {
+      "id": "sheet-muscle",
+      "gloss": "muscle",
+      "items": [
+        { "lang": "de", "form": "Muskel" },
+        { "lang": "nl", "form": "spier" },
+        { "lang": "sv", "form": "muskel" },
+        { "lang": "da", "form": "Muskel" }
+      ],
+      "odd": "nl",
+      "reason": "German, Swedish and Danish use forms that look alike (Muskel, muskel, Muskel). Dutch spier looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Muskel, spier, muskel, Muskel",
+      "reviewed": false
+    },
+    {
+      "id": "sheet-stick",
+      "gloss": "stick",
+      "items": [
+        { "lang": "de", "form": "Stock" },
+        { "lang": "nl", "form": "stok" },
+        { "lang": "sv", "form": "käpp" },
+        { "lang": "da", "form": "Stok" }
+      ],
+      "odd": "sv",
+      "reason": "German, Dutch and Danish use forms that look alike (Stock, stok, Stok). Swedish käpp looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Stock, stok, käpp, Stok",
+      "reviewed": false
+    },
+    {
       "id": "sheet-umbrella",
       "gloss": "umbrella",
       "items": [
@@ -486,34 +542,6 @@
       "reviewed": false
     },
     {
-      "id": "sheet-baggage",
-      "gloss": "baggage",
-      "items": [
-        { "lang": "de", "form": "Gepäck" },
-        { "lang": "nl", "form": "bagage" },
-        { "lang": "sv", "form": "bagage" },
-        { "lang": "da", "form": "Bagage" }
-      ],
-      "odd": "de",
-      "reason": "Dutch, Swedish and Danish use forms that look alike (bagage, bagage, Bagage). German Gepäck looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Gepäck, bagage, bagage, Bagage",
-      "reviewed": false
-    },
-    {
-      "id": "sheet-circle",
-      "gloss": "circle",
-      "items": [
-        { "lang": "de", "form": "Kreis" },
-        { "lang": "nl", "form": "cirkel" },
-        { "lang": "sv", "form": "cirkel" },
-        { "lang": "da", "form": "Cirkel" }
-      ],
-      "odd": "de",
-      "reason": "Dutch, Swedish and Danish use forms that look alike (cirkel, cirkel, Cirkel). German Kreis looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Kreis, cirkel, cirkel, Cirkel",
-      "reviewed": false
-    },
-    {
       "id": "sheet-hunger",
       "gloss": "hunger",
       "items": [
@@ -528,31 +556,17 @@
       "reviewed": false
     },
     {
-      "id": "sheet-muscle",
-      "gloss": "muscle",
+      "id": "sheet-steep",
+      "gloss": "steep",
       "items": [
-        { "lang": "de", "form": "Muskel" },
-        { "lang": "nl", "form": "spier" },
-        { "lang": "sv", "form": "muskel" },
-        { "lang": "da", "form": "Muskel" }
+        { "lang": "de", "form": "steil" },
+        { "lang": "nl", "form": "steil" },
+        { "lang": "sv", "form": "brant" },
+        { "lang": "da", "form": "stejl" }
       ],
-      "odd": "nl",
-      "reason": "German, Swedish and Danish use forms that look alike (Muskel, muskel, Muskel). Dutch spier looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Muskel, spier, muskel, Muskel",
-      "reviewed": false
-    },
-    {
-      "id": "sheet-top",
-      "gloss": "top",
-      "items": [
-        { "lang": "en", "form": "top" },
-        { "lang": "de", "form": "Spitze" },
-        { "lang": "nl", "form": "top" },
-        { "lang": "da", "form": "Top" }
-      ],
-      "odd": "de",
-      "reason": "English, Dutch and Danish use forms that look alike (top, top, Top). German Spitze looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: top, Spitze, top, Top",
+      "odd": "sv",
+      "reason": "German, Dutch and Danish use forms that look alike (steil, steil, stejl). Swedish brant looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: steil, steil, brant, stejl",
       "reviewed": false
     },
     {
@@ -598,34 +612,6 @@
       "reviewed": false
     },
     {
-      "id": "sheet-steep",
-      "gloss": "steep",
-      "items": [
-        { "lang": "de", "form": "steil" },
-        { "lang": "nl", "form": "steil" },
-        { "lang": "sv", "form": "brant" },
-        { "lang": "da", "form": "stejl" }
-      ],
-      "odd": "sv",
-      "reason": "German, Dutch and Danish use forms that look alike (steil, steil, stejl). Swedish brant looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: steil, steil, brant, stejl",
-      "reviewed": false
-    },
-    {
-      "id": "sheet-stick",
-      "gloss": "stick",
-      "items": [
-        { "lang": "de", "form": "Stock" },
-        { "lang": "nl", "form": "stok" },
-        { "lang": "sv", "form": "käpp" },
-        { "lang": "da", "form": "Stok" }
-      ],
-      "odd": "sv",
-      "reason": "German, Dutch and Danish use forms that look alike (Stock, stok, Stok). Swedish käpp looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Stock, stok, käpp, Stok",
-      "reviewed": false
-    },
-    {
       "id": "sheet-town",
       "gloss": "town",
       "items": [
@@ -651,6 +637,20 @@
       "odd": "de",
       "reason": "English, Swedish and Danish use forms that look alike (yard, gård, Gård). German Hof looks like a different word.",
       "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: yard, Hof, gård, Gård",
+      "reviewed": false
+    },
+    {
+      "id": "sheet-to-bring",
+      "gloss": "to bring",
+      "items": [
+        { "lang": "de", "form": "bringen" },
+        { "lang": "nl", "form": "brengen" },
+        { "lang": "sv", "form": "hämta" },
+        { "lang": "da", "form": "bringe" }
+      ],
+      "odd": "sv",
+      "reason": "German, Dutch and Danish use forms that look alike (bringen, brengen, bringe). Swedish hämta looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: bringen, brengen, hämta, bringe",
       "reviewed": false
     },
     {
@@ -696,6 +696,20 @@
       "reviewed": false
     },
     {
+      "id": "sheet-list",
+      "gloss": "list",
+      "items": [
+        { "lang": "en", "form": "list" },
+        { "lang": "de", "form": "Verzeichnis" },
+        { "lang": "sv", "form": "lista" },
+        { "lang": "da", "form": "Liste" }
+      ],
+      "odd": "de",
+      "reason": "English, Swedish and Danish use forms that look alike (list, lista, Liste). German Verzeichnis looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: list, Verzeichnis, lista, Liste",
+      "reviewed": false
+    },
+    {
       "id": "sheet-brass",
       "gloss": "brass",
       "items": [
@@ -724,20 +738,6 @@
       "reviewed": false
     },
     {
-      "id": "sheet-to-bring",
-      "gloss": "to bring",
-      "items": [
-        { "lang": "de", "form": "bringen" },
-        { "lang": "nl", "form": "brengen" },
-        { "lang": "sv", "form": "hämta" },
-        { "lang": "da", "form": "bringe" }
-      ],
-      "odd": "sv",
-      "reason": "German, Dutch and Danish use forms that look alike (bringen, brengen, bringe). Swedish hämta looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: bringen, brengen, hämta, bringe",
-      "reviewed": false
-    },
-    {
       "id": "sheet-piston",
       "gloss": "piston",
       "items": [
@@ -749,20 +749,6 @@
       "odd": "da",
       "reason": "English, Dutch and Swedish use forms that look alike (piston, piston, pistong). Danish Stempel looks like a different word.",
       "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: piston, piston, pistong, Stempel",
-      "reviewed": false
-    },
-    {
-      "id": "sheet-list",
-      "gloss": "list",
-      "items": [
-        { "lang": "en", "form": "list" },
-        { "lang": "de", "form": "Verzeichnis" },
-        { "lang": "sv", "form": "lista" },
-        { "lang": "da", "form": "Liste" }
-      ],
-      "odd": "de",
-      "reason": "English, Swedish and Danish use forms that look alike (list, lista, Liste). German Verzeichnis looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: list, Verzeichnis, lista, Liste",
       "reviewed": false
     },
     {
@@ -791,20 +777,6 @@
       "odd": "nl",
       "reason": "German, Swedish and Danish use forms that look alike (Alter, ålder, Alder). Dutch leeftijd looks like a different word.",
       "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Alter, leeftijd, ålder, Alder",
-      "reviewed": false
-    },
-    {
-      "id": "sheet-to-jump",
-      "gloss": "to jump",
-      "items": [
-        { "lang": "de", "form": "springen" },
-        { "lang": "nl", "form": "springen" },
-        { "lang": "sv", "form": "hoppa" },
-        { "lang": "da", "form": "springe" }
-      ],
-      "odd": "sv",
-      "reason": "German, Dutch and Danish use forms that look alike (springen, springen, springe). Swedish hoppa looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: springen, springen, hoppa, springe",
       "reviewed": false
     },
     {
@@ -850,6 +822,20 @@
       "reviewed": false
     },
     {
+      "id": "sheet-snake",
+      "gloss": "snake",
+      "items": [
+        { "lang": "de", "form": "Schlange" },
+        { "lang": "nl", "form": "slang" },
+        { "lang": "sv", "form": "orm" },
+        { "lang": "da", "form": "Slange" }
+      ],
+      "odd": "sv",
+      "reason": "German, Dutch and Danish use forms that look alike (Schlange, slang, Slange). Swedish orm looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Schlange, slang, orm, Slange",
+      "reviewed": false
+    },
+    {
       "id": "sheet-distance",
       "gloss": "distance",
       "items": [
@@ -861,6 +847,34 @@
       "odd": "de",
       "reason": "Dutch, Swedish and Danish use forms that look alike (afstand, avstånd, Afstand). German Entfernung looks like a different word.",
       "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Entfernung, afstand, avstånd, Afstand",
+      "reviewed": false
+    },
+    {
+      "id": "sheet-sock",
+      "gloss": "sock",
+      "items": [
+        { "lang": "en", "form": "sock" },
+        { "lang": "nl", "form": "sok" },
+        { "lang": "sv", "form": "strumpa" },
+        { "lang": "da", "form": "Sok" }
+      ],
+      "odd": "sv",
+      "reason": "English, Dutch and Danish use forms that look alike (sock, sok, Sok). Swedish strumpa looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: sock, sok, strumpa, Sok",
+      "reviewed": false
+    },
+    {
+      "id": "sheet-hungry",
+      "gloss": "hungry",
+      "items": [
+        { "lang": "de", "form": "hungrig" },
+        { "lang": "nl", "form": "hongerig" },
+        { "lang": "sv", "form": "hungrig" },
+        { "lang": "da", "form": "sulten" }
+      ],
+      "odd": "da",
+      "reason": "German, Dutch and Swedish use forms that look alike (hungrig, hongerig, hungrig). Danish sulten looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: hungrig, hongerig, hungrig, sulten",
       "reviewed": false
     },
     {
@@ -889,34 +903,6 @@
       "odd": "nl",
       "reason": "English, Swedish and Danish use forms that look alike (grasshopper, gräshoppa, Græshoppe). Dutch sprinkhaan looks like a different word.",
       "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: grasshopper, sprinkhaan, gräshoppa, Græshoppe",
-      "reviewed": false
-    },
-    {
-      "id": "sheet-snake",
-      "gloss": "snake",
-      "items": [
-        { "lang": "de", "form": "Schlange" },
-        { "lang": "nl", "form": "slang" },
-        { "lang": "sv", "form": "orm" },
-        { "lang": "da", "form": "Slange" }
-      ],
-      "odd": "sv",
-      "reason": "German, Dutch and Danish use forms that look alike (Schlange, slang, Slange). Swedish orm looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Schlange, slang, orm, Slange",
-      "reviewed": false
-    },
-    {
-      "id": "sheet-sock",
-      "gloss": "sock",
-      "items": [
-        { "lang": "en", "form": "sock" },
-        { "lang": "nl", "form": "sok" },
-        { "lang": "sv", "form": "strumpa" },
-        { "lang": "da", "form": "Sok" }
-      ],
-      "odd": "sv",
-      "reason": "English, Dutch and Danish use forms that look alike (sock, sok, Sok). Swedish strumpa looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: sock, sok, strumpa, Sok",
       "reviewed": false
     },
     {
@@ -962,17 +948,17 @@
       "reviewed": false
     },
     {
-      "id": "sheet-hungry",
-      "gloss": "hungry",
+      "id": "sheet-stocking",
+      "gloss": "stocking",
       "items": [
-        { "lang": "de", "form": "hungrig" },
-        { "lang": "nl", "form": "hongerig" },
-        { "lang": "sv", "form": "hungrig" },
-        { "lang": "da", "form": "sulten" }
+        { "lang": "de", "form": "Strumpf" },
+        { "lang": "nl", "form": "kous" },
+        { "lang": "sv", "form": "strumpa" },
+        { "lang": "da", "form": "Strømpe" }
       ],
-      "odd": "da",
-      "reason": "German, Dutch and Swedish use forms that look alike (hungrig, hongerig, hungrig). Danish sulten looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: hungrig, hongerig, hungrig, sulten",
+      "odd": "nl",
+      "reason": "German, Swedish and Danish use forms that look alike (Strumpf, strumpa, Strømpe). Dutch kous looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Strumpf, kous, strumpa, Strømpe",
       "reviewed": false
     },
     {
@@ -987,20 +973,6 @@
       "odd": "nl",
       "reason": "English, German and Danish use forms that look alike (gardener, Gärtner, Gartner). Dutch tuinman looks like a different word.",
       "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: gardener, Gärtner, tuinman, Gartner",
-      "reviewed": false
-    },
-    {
-      "id": "sheet-stocking",
-      "gloss": "stocking",
-      "items": [
-        { "lang": "de", "form": "Strumpf" },
-        { "lang": "nl", "form": "kous" },
-        { "lang": "sv", "form": "strumpa" },
-        { "lang": "da", "form": "Strømpe" }
-      ],
-      "odd": "nl",
-      "reason": "German, Swedish and Danish use forms that look alike (Strumpf, strumpa, Strømpe). Dutch kous looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Strumpf, kous, strumpa, Strømpe",
       "reviewed": false
     },
     {
@@ -1046,17 +1018,17 @@
       "reviewed": false
     },
     {
-      "id": "sheet-promise",
-      "gloss": "promise",
+      "id": "sheet-hen",
+      "gloss": "hen",
       "items": [
-        { "lang": "de", "form": "Versprechen" },
-        { "lang": "nl", "form": "belofte" },
-        { "lang": "sv", "form": "löfte" },
-        { "lang": "da", "form": "Løfte" }
+        { "lang": "en", "form": "hen" },
+        { "lang": "nl", "form": "kip" },
+        { "lang": "sv", "form": "höna" },
+        { "lang": "da", "form": "Høne" }
       ],
-      "odd": "de",
-      "reason": "Dutch, Swedish and Danish use forms that look alike (belofte, löfte, Løfte). German Versprechen looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Versprechen, belofte, löfte, Løfte",
+      "odd": "nl",
+      "reason": "English, Swedish and Danish use forms that look alike (hen, höna, Høne). Dutch kip looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: hen, kip, höna, Høne",
       "reviewed": false
     },
     {
@@ -1074,6 +1046,20 @@
       "reviewed": false
     },
     {
+      "id": "sheet-promise",
+      "gloss": "promise",
+      "items": [
+        { "lang": "de", "form": "Versprechen" },
+        { "lang": "nl", "form": "belofte" },
+        { "lang": "sv", "form": "löfte" },
+        { "lang": "da", "form": "Løfte" }
+      ],
+      "odd": "de",
+      "reason": "Dutch, Swedish and Danish use forms that look alike (belofte, löfte, Løfte). German Versprechen looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Versprechen, belofte, löfte, Løfte",
+      "reviewed": false
+    },
+    {
       "id": "sheet-cock",
       "gloss": "cock",
       "items": [
@@ -1088,20 +1074,6 @@
       "reviewed": false
     },
     {
-      "id": "sheet-hen",
-      "gloss": "hen",
-      "items": [
-        { "lang": "en", "form": "hen" },
-        { "lang": "nl", "form": "kip" },
-        { "lang": "sv", "form": "höna" },
-        { "lang": "da", "form": "Høne" }
-      ],
-      "odd": "nl",
-      "reason": "English, Swedish and Danish use forms that look alike (hen, höna, Høne). Dutch kip looks like a different word.",
-      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: hen, kip, höna, Høne",
-      "reviewed": false
-    },
-    {
       "id": "sheet-square-noun-2",
       "gloss": "square (noun) (2)",
       "items": [
@@ -1113,6 +1085,20 @@
       "odd": "de",
       "reason": "Dutch, Swedish and Danish use forms that look alike (vierkant, fyrkant, Firkant). German Rechteck looks like a different word.",
       "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Rechteck, vierkant, fyrkant, Firkant",
+      "reviewed": false
+    },
+    {
+      "id": "sheet-to-cycle",
+      "gloss": "to cycle",
+      "items": [
+        { "lang": "en", "form": "to cycle" },
+        { "lang": "nl", "form": "fietsen" },
+        { "lang": "sv", "form": "cykla" },
+        { "lang": "da", "form": "cykle" }
+      ],
+      "odd": "nl",
+      "reason": "English, Swedish and Danish use forms that look alike (to cycle, cykla, cykle). Dutch fietsen looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: to cycle, fietsen, cykla, cykle",
       "reviewed": false
     },
     {
@@ -1169,6 +1155,20 @@
       "odd": "nl",
       "reason": "German, Swedish and Danish use forms that look alike (höflich, hövlig, høflig). Dutch beleefd looks like a different word.",
       "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: höflich, beleefd, hövlig, høflig",
+      "reviewed": false
+    },
+    {
+      "id": "sheet-cup",
+      "gloss": "cup",
+      "items": [
+        { "lang": "de", "form": "Tasse" },
+        { "lang": "nl", "form": "kopje" },
+        { "lang": "sv", "form": "kopp" },
+        { "lang": "da", "form": "Kop" }
+      ],
+      "odd": "de",
+      "reason": "Dutch, Swedish and Danish use forms that look alike (kopje, kopp, Kop). German Tasse looks like a different word.",
+      "source": "Word sheet, found by spelling (roots not checked); check against Wiktionary: Tasse, kopje, kopp, Kop",
       "reviewed": false
     },
     {

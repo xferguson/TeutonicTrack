@@ -14,12 +14,22 @@
       "is": "brjóta saman"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
       "de": [
-        "d-t"
+        "d-t",
+        "lost-endings"
       ],
       "af": [
         "f-v",
         "al-ou"
+      ],
+      "nb": [
+        "lost-endings"
       ]
     }
   },
@@ -36,6 +46,26 @@
       "af": "reageer",
       "nb": "reagere",
       "is": "bregðast við"
+    },
+    "rules": {
+      "sv": [
+        "latin-verbs"
+      ],
+      "da": [
+        "latin-verbs"
+      ],
+      "nl": [
+        "latin-verbs"
+      ],
+      "de": [
+        "latin-verbs"
+      ],
+      "af": [
+        "latin-verbs"
+      ],
+      "nb": [
+        "latin-verbs"
+      ]
     }
   },
   {
@@ -51,6 +81,11 @@
       "af": "omverwerp",
       "nb": "velte",
       "is": "velta um koll"
+    },
+    "rules": {
+      "nl": [
+        "u-o"
+      ]
     }
   },
   {
@@ -68,9 +103,25 @@
       "is": "frysta"
     },
     "rules": {
+      "sv": [
+        "ee-ju",
+        "lost-endings"
+      ],
+      "da": [
+        "ee-ju",
+        "lost-endings"
+      ],
       "af": [
         "f-v",
         "ee-ie"
+      ],
+      "nb": [
+        "ee-ju",
+        "lost-endings"
+      ],
+      "is": [
+        "ee-ju",
+        "lost-endings"
       ]
     }
   },

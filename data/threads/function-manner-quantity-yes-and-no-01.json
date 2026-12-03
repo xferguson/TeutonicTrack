@@ -12,6 +12,11 @@
       "af": "nie",
       "nb": "ikke",
       "is": "ekki"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -83,6 +88,11 @@
       "af": "goed",
       "nb": "godt",
       "is": "vel"
+    },
+    "rules": {
+      "is": [
+        "w-v"
+      ]
     }
   },
   {
@@ -143,6 +153,11 @@
       "af": "selfs",
       "nb": "selv",
       "is": "jafnvel"
+    },
+    "rules": {
+      "sv": [
+        "e-ae"
+      ]
     }
   }
 ]

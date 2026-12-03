@@ -82,6 +82,11 @@
       "nb": "konvolutt",
       "is": "umslag"
     },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "c",
@@ -106,8 +111,28 @@
       "is": "póstkort"
     },
     "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
       "de": [
-        "d-t"
+        "d-t",
+        "c-k",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
       ]
     },
     "gender": {
@@ -155,6 +180,11 @@
       "af": "uitveër",
       "nb": "viskelær",
       "is": "strokleður"
+    },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "n",

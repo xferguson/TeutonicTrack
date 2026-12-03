@@ -51,6 +51,14 @@ test('tagged rules show their catalogue note', async ({ page }) => {
   await expect(page.getByText(/German t melted into a hiss/)).toBeVisible();
 });
 
+test('rules for languages outside the round give no Why chip', async ({ page }) => {
+  // "with" is tagged only in Swedish, Norwegian, Danish and Icelandic; the default corners are German and Dutch
+  await openOnThread(page, 'with');
+  await solveRound(page);
+  await expect(knot(page)).toBeVisible();
+  await expect(whyChip(page)).toHaveCount(0);
+});
+
 test('Next closes the note and starts a fresh round', async ({ page }) => {
   const tagged = await withOpeningWhy(page, 'Old little word.');
   await page.goto('#/loom');

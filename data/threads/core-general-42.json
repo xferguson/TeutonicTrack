@@ -36,6 +36,11 @@
       "nb": "knep",
       "is": "bragð"
     },
+    "rules": {
+      "nl": [
+        "short-i-u"
+      ]
+    },
     "gender": {
       "sv": "n",
       "da": "n",
@@ -106,8 +111,31 @@
       "is": "hnútur"
     },
     "rules": {
+      "sv": [
+        "kn"
+      ],
       "da": [
-        "t-d"
+        "kn",
+        "t-d",
+        "lost-endings"
+      ],
+      "nl": [
+        "kn"
+      ],
+      "de": [
+        "kn",
+        "lost-endings"
+      ],
+      "af": [
+        "kn"
+      ],
+      "nb": [
+        "kn",
+        "lost-endings"
+      ],
+      "is": [
+        "kn",
+        "is-ur"
       ]
     },
     "gender": {
@@ -188,6 +216,11 @@
       "af": "gewoonte",
       "nb": "skikk",
       "is": "siður"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",

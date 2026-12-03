@@ -110,6 +110,7 @@
         "ay-ag"
       ],
       "nb": [
+        "w-v",
         "oo-o"
       ]
     },
@@ -137,8 +138,9 @@
       "is": "burðarmaður"
     },
     "rules": {
-      "de": [
-        "umlaut-e-ae"
+      "sv": [
+        "lost-endings",
+        "er-are"
       ]
     },
     "gender": {
@@ -163,6 +165,11 @@
       "af": "kompartement",
       "nb": "kupé",
       "is": "lestarklefi"
+    },
+    "rules": {
+      "af": [
+        "c-k"
+      ]
     },
     "gender": {
       "sv": "c",

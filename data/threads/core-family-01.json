@@ -13,6 +13,11 @@
       "nb": "mann",
       "is": "maður"
     },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
+    },
     "gender": {
       "sv": "c",
       "da": "c",
@@ -167,7 +172,8 @@
       ],
       "is": [
         "th-eth",
-        "ea-au"
+        "ea-au",
+        "lost-endings"
       ]
     },
     "gender": {
@@ -196,6 +202,9 @@
     "rules": {
       "nl": [
         "s-z"
+      ],
+      "is": [
+        "is-ur"
       ]
     },
     "gender": {
@@ -220,6 +229,11 @@
       "af": "ouers",
       "nb": "foreldre",
       "is": "foreldrar"
+    },
+    "rules": {
+      "sv": [
+        "e-ae"
+      ]
     },
     "gender": {
       "sv": "c",
