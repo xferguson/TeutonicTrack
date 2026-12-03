@@ -1,6 +1,6 @@
 # W11 Wider sound rules
 
-Status: in progress
+Status: done (PR #74)
 
 Depends on: W4, W10
 
