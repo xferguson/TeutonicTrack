@@ -4,7 +4,7 @@ import { events } from '../app/events';
 import type { LangCode, Thread } from '../contracts/content';
 import type { RoundState } from '../contracts/round';
 import type { Speaker } from '../contracts/speaker';
-import { genderTile, useGenderTintLoaded } from '../lang/genderView';
+import { GenderLegend, genderTile, useGenderTintLoaded } from '../lang/genderView';
 import { language } from '../lang/languages';
 import { beginDrag, finishDrag, moveDrag, type DragState, type DropTarget } from '../loom/drag';
 import { fitCorners, SLOT, wordScale } from '../loom/geometry';
@@ -214,6 +214,7 @@ export function LoomScreen({ threads, active, speaker }: Props) {
           })}
         </div>
       )}
+      {!done && <GenderLegend langs={round.tray.filter((t) => round.thread.gender?.[t.lang]).map((t) => t.lang)} />}
     </section>
   );
 }

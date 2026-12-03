@@ -109,6 +109,19 @@ describe('buildOddSets', () => {
     expect(() => validateDrift({ pairs: [], oddSets: [s] })).not.toThrow();
   });
 
+  it('carries each noun\'s gender from the word sheet, where its language has one', () => {
+    const [s] = buildOddSets([{ ...CLOUD, gender: { de: 'f', nl: 'c', sv: 'n', da: 'c' } }]);
+    expect(s.items).toEqual([
+      { lang: 'de', form: 'Wolke', gender: 'f' },
+      { lang: 'nl', form: 'wolk', gender: 'c' },
+      { lang: 'sv', form: 'moln', gender: 'n' },
+      { lang: 'da', form: 'Sky', gender: 'c' },
+    ]);
+    const written = mergeOddSets(readFileSync('data/drift/drift.json', 'utf8'), [s]);
+    expect(written).toContain('{ "lang": "de", "form": "Wolke", "gender": "f" }');
+    expect(validateDrift(JSON.parse(written)).oddSets.at(-1)).toEqual(s);
+  });
+
   it('keeps the strongest candidates only, between MIN_SETS and MAX_SETS, and the cut-off is the limits', () => {
     expect(MIN_SETS).toBe(20);
     expect(MAX_SETS).toBeLessThanOrEqual(100);
@@ -129,9 +142,12 @@ describe('mergeOddSets', () => {
   const existing = readFileSync('data/drift/drift.json', 'utf8');
   const sets = buildOddSets(loadAll());
 
-  /** The hand-written part of drift.json (every pair and the first eight odd sets), as it was before W9. */
-  const ORIGINAL_BYTES = 16262;
-  const ORIGINAL_SHA256 = 'b470eb22277af673b40df63a4bdcd069a54ddbad6ef90a4e62f5d48c148d5767';
+  /**
+   * The hand-written part of drift.json (every pair and the first eight odd sets), in characters.
+   * Pinned before W9; re-pinned once, when the pairs' nouns were given their genders.
+   */
+  const ORIGINAL_BYTES = 16502;
+  const ORIGINAL_SHA256 = '87856e9390ec4595b8eb7876236fa2a2f93a734ee45b2de3e4885232284aeb12';
 
   it('keeps the hand-written pairs and sets byte-identical', () => {
     const head = mergeOddSets(existing, sets).slice(0, ORIGINAL_BYTES);

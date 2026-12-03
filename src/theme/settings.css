@@ -3,3 +3,11 @@
 .languages { border: 1px solid var(--border); border-radius: var(--radius); margin: var(--space-4) 0; padding: var(--space-2) var(--space-4); }
 .languages p { margin: 0 0 var(--space-1); font-size: var(--text-small); }
 .languages .code { min-width: 1.75rem; font-size: 0.8rem; letter-spacing: 0.1em; color: var(--muted); }
+.languages .code[data-lang] { color: var(--lang); font-weight: 700; }
+.gender-colours { border: 1px solid var(--border); border-radius: var(--radius); margin: var(--space-4) 0; padding: var(--space-2) var(--space-4); }
+.gender-colours > p { margin: 0 0 var(--space-1); font-size: var(--text-small); }
+.gender-row { display: flex; align-items: center; gap: var(--space-3); margin: var(--space-2) 0; }
+.gender-about { display: flex; flex-direction: column; align-items: flex-start; }
+.gender-row input[type='color'] { flex: none; width: var(--tap); height: var(--tap); padding: 0.15rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); cursor: pointer; }
+.gender-langs { font-size: var(--text-small); }
+.gender-colours .btn { margin: var(--space-2) 0; }

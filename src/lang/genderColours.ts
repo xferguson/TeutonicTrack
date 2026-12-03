@@ -1,4 +1,5 @@
 import type { Gender, LangCode, Thread } from '../contracts/content';
+import { language } from './languages';
 
 /**
  * Grammatical gender as the learner sees it: a tint, a one-letter mark and a spoken name.
@@ -39,11 +40,41 @@ export const GENDER_LANGS: Partial<Record<LangCode, readonly Gender[]>> = {
   da: ['c', 'n', 'pl'],
 };
 
+/** Why `value` cannot be the gender of a noun in `lang`, or null when it can. Shared by every content validator. */
+export function genderProblem(lang: LangCode, value: unknown): string | null {
+  const allowed = GENDER_LANGS[lang];
+  if (allowed === undefined) return `${language(lang).name} has no grammatical gender`;
+  if (typeof value !== 'string' || !(allowed as readonly string[]).includes(value))
+    return `${JSON.stringify(value)} is not one of ${allowed.join(', ')}`;
+  return null;
+}
+
 /** The gender of a thread's form in a language, or null when it has none to show (untinted). */
 export function genderOf(thread: Thread, lang: LangCode): (GenderInfo & { gender: Gender }) | null {
   if (GENDER_LANGS[lang] === undefined) return null;
   const gender = thread.gender?.[lang];
   return gender === undefined ? null : { gender, ...GENDER_INFO[gender] };
+}
+
+/** Colours the learner chose in Settings, by gender; a gender left out keeps its tuned default. */
+export type GenderColours = Partial<Record<Gender, string>>;
+
+const HEX = /^#[0-9a-f]{6}$/i;
+
+/** The inks a gender is drawn in: the learner's own colour in both themes if they chose one, else the defaults. */
+export function genderInks(gender: Gender, own: GenderColours): { light: string; dark: string } {
+  const chosen = own[gender];
+  return chosen ? { light: chosen, dark: chosen } : { light: GENDER_INFO[gender].light, dark: GENDER_INFO[gender].dark };
+}
+
+/** A stored GenderColours with the unusable entries dropped; null when it is not an object at all. */
+export function cleanGenderColours(raw: unknown): GenderColours | null {
+  if (typeof raw !== 'object' || raw === null || Array.isArray(raw)) return null;
+  const out: GenderColours = {};
+  for (const [key, value] of Object.entries(raw)) {
+    if (key in GENDER_INFO && typeof value === 'string' && HEX.test(value)) out[key as Gender] = value.toLowerCase();
+  }
+  return out;
 }
 
 /** How much of the gender ink a tinted tile's background takes. */

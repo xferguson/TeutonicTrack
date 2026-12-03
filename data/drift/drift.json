@@ -4,7 +4,7 @@
       "id": "deer-tier",
       "lang": "de",
       "english": { "form": "deer", "meaning": "a hoofed wild animal with antlers" },
-      "foreign": { "form": "Tier", "meaning": "an animal" },
+      "foreign": { "form": "Tier", "meaning": "an animal", "gender": "n" },
       "ancestor": "Proto-Germanic *deuzą",
       "choices": ["an animal", "a deer", "wild game meat"],
       "history": "The old word simply meant a wild beast, and German still uses it that way. English slowly narrowed it until it named just one kind of animal.",
@@ -26,7 +26,7 @@
       "id": "town-zaun",
       "lang": "de",
       "english": { "form": "town", "meaning": "a settlement larger than a village" },
-      "foreign": { "form": "Zaun", "meaning": "a fence" },
+      "foreign": { "form": "Zaun", "meaning": "a fence", "gender": "m" },
       "ancestor": "Proto-West-Germanic *tūn",
       "choices": ["a fence", "a village", "a courtyard"],
       "history": "The word began as the fence around a farmstead. English let it grow from the fenced place into a whole settlement, while German kept just the fence.",
@@ -37,7 +37,7 @@
       "id": "hound-hund",
       "lang": "de",
       "english": { "form": "hound", "meaning": "a dog bred for hunting" },
-      "foreign": { "form": "Hund", "meaning": "a dog (any kind)" },
+      "foreign": { "form": "Hund", "meaning": "a dog (any kind)", "gender": "m" },
       "ancestor": "Proto-Germanic *hundaz",
       "choices": ["a dog (any kind)", "a hunting dog", "a wolf"],
       "history": "This was once the ordinary word for a dog in English too. Another word, dog, took over the everyday meaning and left hound for the hunting breeds.",
@@ -48,7 +48,7 @@
       "id": "knight-knecht",
       "lang": "de",
       "english": { "form": "knight", "meaning": "a mounted warrior of noble rank" },
-      "foreign": { "form": "Knecht", "meaning": "a servant or farmhand" },
+      "foreign": { "form": "Knecht", "meaning": "a servant or farmhand", "gender": "m" },
       "ancestor": "Proto-West-Germanic *knehtu",
       "choices": ["a servant or farmhand", "a soldier on horseback", "a young nobleman"],
       "history": "Both began as a word for a boy or young man in service. English raised it to a noble rank, while German let it stay at the humble end.",
@@ -59,7 +59,7 @@
       "id": "knight-knaegt",
       "lang": "da",
       "english": { "form": "knight", "meaning": "a mounted warrior of noble rank" },
-      "foreign": { "form": "knægt", "meaning": "a lad or young fellow" },
+      "foreign": { "form": "knægt", "meaning": "a lad or young fellow", "gender": "c" },
       "ancestor": "Proto-West-Germanic *knehtu",
       "choices": ["a lad or young fellow", "a soldier", "a servant girl"],
       "history": "Danish took the word from Low German, where it meant a boy or servant. It now means a young lad, far from the knight of English.",
@@ -70,7 +70,7 @@
       "id": "sky-sky",
       "lang": "nb",
       "english": { "form": "sky", "meaning": "the space above us, where the sun and clouds appear" },
-      "foreign": { "form": "sky", "meaning": "a cloud" },
+      "foreign": { "form": "sky", "meaning": "a cloud", "gender": "c" },
       "ancestor": "Proto-Germanic *skiwją",
       "choices": ["a cloud", "the sky", "fog"],
       "history": "English borrowed this word from Old Norse, where it meant a cloud. In English it came to mean the heavens as a whole, while Norwegian still uses it for a single cloud.",
@@ -81,7 +81,7 @@
       "id": "timber-zimmer",
       "lang": "de",
       "english": { "form": "timber", "meaning": "wood prepared for building" },
-      "foreign": { "form": "Zimmer", "meaning": "a room" },
+      "foreign": { "form": "Zimmer", "meaning": "a room", "gender": "n" },
       "ancestor": "Proto-Germanic *timbrą",
       "choices": ["a room", "building wood", "a wooden house"],
       "history": "The old word meant building material and also a structure built from it. German let the sense slide from the timber building to a room inside it.",
@@ -114,7 +114,7 @@
       "id": "harvest-herbst",
       "lang": "de",
       "english": { "form": "harvest", "meaning": "the gathering of ripe crops" },
-      "foreign": { "form": "Herbst", "meaning": "autumn" },
+      "foreign": { "form": "Herbst", "meaning": "autumn", "gender": "m" },
       "ancestor": "Proto-Germanic *harbistaz",
       "choices": ["autumn", "the gathering of crops", "a feast"],
       "history": "The word named the season when crops are gathered. English kept the activity, and in the end a French word, autumn, took over as the name of the season.",
@@ -125,7 +125,7 @@
       "id": "gift-gift",
       "lang": "de",
       "english": { "form": "gift", "meaning": "a present" },
-      "foreign": { "form": "Gift", "meaning": "poison" },
+      "foreign": { "form": "Gift", "meaning": "poison", "gender": "n" },
       "ancestor": "Proto-Germanic *giftiz",
       "choices": ["poison", "a present", "a talent"],
       "history": "Both come from the idea of something given. English kept the happy sense of a present, while German narrowed it to a harmful dose, so it is a classic false friend.",
@@ -136,7 +136,7 @@
       "id": "stool-stuhl",
       "lang": "de",
       "english": { "form": "stool", "meaning": "a seat with no back" },
-      "foreign": { "form": "Stuhl", "meaning": "a chair" },
+      "foreign": { "form": "Stuhl", "meaning": "a chair", "gender": "m" },
       "ancestor": "Proto-Germanic *stōlaz",
       "choices": ["a chair", "a bench", "a throne"],
       "history": "The word meant a seat of any kind, even a throne. English left it with the simplest seat, while German uses it for the ordinary chair.",
@@ -169,7 +169,7 @@
       "id": "fee-fe",
       "lang": "nb",
       "english": { "form": "fee", "meaning": "a payment charged for a service" },
-      "foreign": { "form": "fe", "meaning": "cattle or livestock" },
+      "foreign": { "form": "fe", "meaning": "cattle or livestock", "gender": "n" },
       "ancestor": "Proto-Germanic *fehu",
       "choices": ["cattle or livestock", "money", "a farm"],
       "history": "In early farming societies livestock was wealth, so the word stood for both animals and property. English followed the money side and Norwegian kept the animals.",
@@ -180,7 +180,7 @@
       "id": "mood-mod",
       "lang": "sv",
       "english": { "form": "mood", "meaning": "a state of mind or feeling" },
-      "foreign": { "form": "mod", "meaning": "courage" },
+      "foreign": { "form": "mod", "meaning": "courage", "gender": "n" },
       "ancestor": "Proto-Germanic *mōdaz",
       "choices": ["courage", "a feeling", "anger"],
       "history": "The old word covered the whole inner spirit, including its boldness. English settled on the changing state of mind, while Swedish kept the brave side.",
@@ -191,7 +191,7 @@
       "id": "board-bord",
       "lang": "is",
       "english": { "form": "board", "meaning": "a flat piece of wood" },
-      "foreign": { "form": "borð", "meaning": "a table" },
+      "foreign": { "form": "borð", "meaning": "a table", "gender": "n" },
       "ancestor": "Proto-Germanic *burdą",
       "choices": ["a table", "a plank", "a shelf"],
       "history": "The word meant a plank, and a table is just planks put to use. English kept the plank, and Icelandic uses the word for the table itself.",
@@ -202,7 +202,7 @@
       "id": "meat-mat",
       "lang": "sv",
       "english": { "form": "meat", "meaning": "the flesh of animals eaten as food" },
-      "foreign": { "form": "mat", "meaning": "food" },
+      "foreign": { "form": "mat", "meaning": "food", "gender": "c" },
       "ancestor": "Proto-Germanic *matiz",
       "choices": ["food", "meat", "a meal"],
       "history": "The word once meant food in general, and Swedish still has that. English narrowed it to the flesh of animals, though a trace of the old sense lives on in sweetmeat.",
@@ -213,7 +213,7 @@
       "id": "thing-thing",
       "lang": "is",
       "english": { "form": "thing", "meaning": "an object or matter of any kind" },
-      "foreign": { "form": "þing", "meaning": "an assembly or parliament" },
+      "foreign": { "form": "þing", "meaning": "an assembly or parliament", "gender": "n" },
       "ancestor": "Proto-Germanic *þingą",
       "choices": ["an assembly or parliament", "an object", "a lawsuit"],
       "history": "The word first meant a meeting where matters were settled. English moved from the matters discussed to any matter or object, while Icelandic kept the meeting, as in the Althing.",
@@ -224,7 +224,7 @@
       "id": "tide-zeit",
       "lang": "de",
       "english": { "form": "tide", "meaning": "the regular rise and fall of the sea" },
-      "foreign": { "form": "Zeit", "meaning": "time" },
+      "foreign": { "form": "Zeit", "meaning": "time", "gender": "f" },
       "ancestor": "Proto-Germanic *tīdiz",
       "choices": ["time", "the sea", "a season"],
       "history": "The word meant a span of time, and English still has it in yuletide and eventide. The sea's rhythm took the name, until tide meant mostly the water.",
@@ -350,9 +350,9 @@
       "gloss": "bark",
       "items": [
         { "lang": "en", "form": "bark" },
-        { "lang": "de", "form": "Rinde" },
-        { "lang": "sv", "form": "bark" },
-        { "lang": "da", "form": "Bark" }
+        { "lang": "de", "form": "Rinde", "gender": "f" },
+        { "lang": "sv", "form": "bark", "gender": "c" },
+        { "lang": "da", "form": "Bark", "gender": "c" }
       ],
       "odd": "de",
       "reason": "English, Swedish and Danish use forms that look alike (bark, bark, Bark). German Rinde looks like a different word.",
@@ -377,10 +377,10 @@
       "id": "sheet-lobster",
       "gloss": "lobster",
       "items": [
-        { "lang": "de", "form": "Hummer" },
-        { "lang": "nl", "form": "kreeft" },
-        { "lang": "sv", "form": "hummer" },
-        { "lang": "da", "form": "Hummer" }
+        { "lang": "de", "form": "Hummer", "gender": "m" },
+        { "lang": "nl", "form": "kreeft", "gender": "c" },
+        { "lang": "sv", "form": "hummer", "gender": "c" },
+        { "lang": "da", "form": "Hummer", "gender": "c" }
       ],
       "odd": "nl",
       "reason": "German, Swedish and Danish use forms that look alike (Hummer, hummer, Hummer). Dutch kreeft looks like a different word.",
@@ -391,10 +391,10 @@
       "id": "sheet-sky",
       "gloss": "sky",
       "items": [
-        { "lang": "de", "form": "Himmel" },
-        { "lang": "nl", "form": "lucht" },
-        { "lang": "sv", "form": "himmel" },
-        { "lang": "da", "form": "Himmel" }
+        { "lang": "de", "form": "Himmel", "gender": "m" },
+        { "lang": "nl", "form": "lucht", "gender": "c" },
+        { "lang": "sv", "form": "himmel", "gender": "c" },
+        { "lang": "da", "form": "Himmel", "gender": "c" }
       ],
       "odd": "nl",
       "reason": "German, Swedish and Danish use forms that look alike (Himmel, himmel, Himmel). Dutch lucht looks like a different word.",
@@ -406,9 +406,9 @@
       "gloss": "stork",
       "items": [
         { "lang": "en", "form": "stork" },
-        { "lang": "nl", "form": "ooievaar" },
-        { "lang": "sv", "form": "stork" },
-        { "lang": "da", "form": "Stork" }
+        { "lang": "nl", "form": "ooievaar", "gender": "c" },
+        { "lang": "sv", "form": "stork", "gender": "c" },
+        { "lang": "da", "form": "Stork", "gender": "c" }
       ],
       "odd": "nl",
       "reason": "English, Swedish and Danish use forms that look alike (stork, stork, Stork). Dutch ooievaar looks like a different word.",
@@ -420,9 +420,9 @@
       "gloss": "wolf",
       "items": [
         { "lang": "en", "form": "wolf" },
-        { "lang": "de", "form": "Wolf" },
-        { "lang": "nl", "form": "wolf" },
-        { "lang": "sv", "form": "varg" }
+        { "lang": "de", "form": "Wolf", "gender": "m" },
+        { "lang": "nl", "form": "wolf", "gender": "c" },
+        { "lang": "sv", "form": "varg", "gender": "c" }
       ],
       "odd": "sv",
       "reason": "English, German and Dutch use forms that look alike (wolf, Wolf, wolf). Swedish varg looks like a different word.",
@@ -433,10 +433,10 @@
       "id": "sheet-chapter",
       "gloss": "chapter",
       "items": [
-        { "lang": "de", "form": "Kapitel" },
-        { "lang": "nl", "form": "hoofdstuk" },
-        { "lang": "sv", "form": "kapitel" },
-        { "lang": "da", "form": "Kapitel" }
+        { "lang": "de", "form": "Kapitel", "gender": "n" },
+        { "lang": "nl", "form": "hoofdstuk", "gender": "n" },
+        { "lang": "sv", "form": "kapitel", "gender": "n" },
+        { "lang": "da", "form": "Kapitel", "gender": "n" }
       ],
       "odd": "nl",
       "reason": "German, Swedish and Danish use forms that look alike (Kapitel, kapitel, Kapitel). Dutch hoofdstuk looks like a different word.",
@@ -447,10 +447,10 @@
       "id": "sheet-baggage",
       "gloss": "baggage",
       "items": [
-        { "lang": "de", "form": "Gepäck" },
-        { "lang": "nl", "form": "bagage" },
-        { "lang": "sv", "form": "bagage" },
-        { "lang": "da", "form": "Bagage" }
+        { "lang": "de", "form": "Gepäck", "gender": "n" },
+        { "lang": "nl", "form": "bagage", "gender": "c" },
+        { "lang": "sv", "form": "bagage", "gender": "n" },
+        { "lang": "da", "form": "Bagage", "gender": "c" }
       ],
       "odd": "de",
       "reason": "Dutch, Swedish and Danish use forms that look alike (bagage, bagage, Bagage). German Gepäck looks like a different word.",
@@ -461,10 +461,10 @@
       "id": "sheet-circle",
       "gloss": "circle",
       "items": [
-        { "lang": "de", "form": "Kreis" },
-        { "lang": "nl", "form": "cirkel" },
-        { "lang": "sv", "form": "cirkel" },
-        { "lang": "da", "form": "Cirkel" }
+        { "lang": "de", "form": "Kreis", "gender": "m" },
+        { "lang": "nl", "form": "cirkel", "gender": "c" },
+        { "lang": "sv", "form": "cirkel", "gender": "c" },
+        { "lang": "da", "form": "Cirkel", "gender": "c" }
       ],
       "odd": "de",
       "reason": "Dutch, Swedish and Danish use forms that look alike (cirkel, cirkel, Cirkel). German Kreis looks like a different word.",
@@ -475,10 +475,10 @@
       "id": "sheet-muscle",
       "gloss": "muscle",
       "items": [
-        { "lang": "de", "form": "Muskel" },
-        { "lang": "nl", "form": "spier" },
-        { "lang": "sv", "form": "muskel" },
-        { "lang": "da", "form": "Muskel" }
+        { "lang": "de", "form": "Muskel", "gender": "m" },
+        { "lang": "nl", "form": "spier", "gender": "c" },
+        { "lang": "sv", "form": "muskel", "gender": "c" },
+        { "lang": "da", "form": "Muskel", "gender": "c" }
       ],
       "odd": "nl",
       "reason": "German, Swedish and Danish use forms that look alike (Muskel, muskel, Muskel). Dutch spier looks like a different word.",
@@ -489,10 +489,10 @@
       "id": "sheet-stick",
       "gloss": "stick",
       "items": [
-        { "lang": "de", "form": "Stock" },
-        { "lang": "nl", "form": "stok" },
-        { "lang": "sv", "form": "käpp" },
-        { "lang": "da", "form": "Stok" }
+        { "lang": "de", "form": "Stock", "gender": "m" },
+        { "lang": "nl", "form": "stok", "gender": "c" },
+        { "lang": "sv", "form": "käpp", "gender": "c" },
+        { "lang": "da", "form": "Stok", "gender": "c" }
       ],
       "odd": "sv",
       "reason": "German, Dutch and Danish use forms that look alike (Stock, stok, Stok). Swedish käpp looks like a different word.",
@@ -503,10 +503,10 @@
       "id": "sheet-umbrella",
       "gloss": "umbrella",
       "items": [
-        { "lang": "de", "form": "Regenschirm" },
-        { "lang": "nl", "form": "paraplu" },
-        { "lang": "sv", "form": "paraply" },
-        { "lang": "da", "form": "Paraply" }
+        { "lang": "de", "form": "Regenschirm", "gender": "m" },
+        { "lang": "nl", "form": "paraplu", "gender": "c" },
+        { "lang": "sv", "form": "paraply", "gender": "n" },
+        { "lang": "da", "form": "Paraply", "gender": "c" }
       ],
       "odd": "de",
       "reason": "Dutch, Swedish and Danish use forms that look alike (paraplu, paraply, Paraply). German Regenschirm looks like a different word.",
@@ -517,10 +517,10 @@
       "id": "sheet-station",
       "gloss": "station",
       "items": [
-        { "lang": "de", "form": "Bahnhof" },
-        { "lang": "nl", "form": "station" },
-        { "lang": "sv", "form": "station" },
-        { "lang": "da", "form": "Station" }
+        { "lang": "de", "form": "Bahnhof", "gender": "m" },
+        { "lang": "nl", "form": "station", "gender": "n" },
+        { "lang": "sv", "form": "station", "gender": "c" },
+        { "lang": "da", "form": "Station", "gender": "c" }
       ],
       "odd": "de",
       "reason": "Dutch, Swedish and Danish use forms that look alike (station, station, Station). German Bahnhof looks like a different word.",
@@ -531,10 +531,10 @@
       "id": "sheet-fever",
       "gloss": "fever",
       "items": [
-        { "lang": "de", "form": "Fieber" },
-        { "lang": "nl", "form": "koorts" },
-        { "lang": "sv", "form": "feber" },
-        { "lang": "da", "form": "Feber" }
+        { "lang": "de", "form": "Fieber", "gender": "n" },
+        { "lang": "nl", "form": "koorts", "gender": "c" },
+        { "lang": "sv", "form": "feber", "gender": "c" },
+        { "lang": "da", "form": "Feber", "gender": "c" }
       ],
       "odd": "nl",
       "reason": "German, Swedish and Danish use forms that look alike (Fieber, feber, Feber). Dutch koorts looks like a different word.",
@@ -546,9 +546,9 @@
       "gloss": "hunger",
       "items": [
         { "lang": "en", "form": "hunger" },
-        { "lang": "de", "form": "Hunger" },
-        { "lang": "sv", "form": "hunger" },
-        { "lang": "da", "form": "Sult" }
+        { "lang": "de", "form": "Hunger", "gender": "m" },
+        { "lang": "sv", "form": "hunger", "gender": "c" },
+        { "lang": "da", "form": "Sult", "gender": "c" }
       ],
       "odd": "da",
       "reason": "English, German and Swedish use forms that look alike (hunger, Hunger, hunger). Danish Sult looks like a different word.",
@@ -588,9 +588,9 @@
       "gloss": "diameter",
       "items": [
         { "lang": "en", "form": "diameter" },
-        { "lang": "nl", "form": "middellijn" },
-        { "lang": "sv", "form": "diameter" },
-        { "lang": "da", "form": "Diameter" }
+        { "lang": "nl", "form": "middellijn", "gender": "c" },
+        { "lang": "sv", "form": "diameter", "gender": "c" },
+        { "lang": "da", "form": "Diameter", "gender": "c" }
       ],
       "odd": "nl",
       "reason": "English, Swedish and Danish use forms that look alike (diameter, diameter, Diameter). Dutch middellijn looks like a different word.",
@@ -602,9 +602,9 @@
       "gloss": "pen",
       "items": [
         { "lang": "en", "form": "pen" },
-        { "lang": "de", "form": "Feder" },
-        { "lang": "nl", "form": "pen" },
-        { "lang": "da", "form": "Pen" }
+        { "lang": "de", "form": "Feder", "gender": "f" },
+        { "lang": "nl", "form": "pen", "gender": "c" },
+        { "lang": "da", "form": "Pen", "gender": "c" }
       ],
       "odd": "de",
       "reason": "English, Dutch and Danish use forms that look alike (pen, pen, Pen). German Feder looks like a different word.",
@@ -615,10 +615,10 @@
       "id": "sheet-town",
       "gloss": "town",
       "items": [
-        { "lang": "de", "form": "Stadt" },
-        { "lang": "nl", "form": "stad" },
-        { "lang": "sv", "form": "stad" },
-        { "lang": "da", "form": "By" }
+        { "lang": "de", "form": "Stadt", "gender": "f" },
+        { "lang": "nl", "form": "stad", "gender": "c" },
+        { "lang": "sv", "form": "stad", "gender": "c" },
+        { "lang": "da", "form": "By", "gender": "c" }
       ],
       "odd": "da",
       "reason": "German, Dutch and Swedish use forms that look alike (Stadt, stad, stad). Danish By looks like a different word.",
@@ -630,9 +630,9 @@
       "gloss": "yard",
       "items": [
         { "lang": "en", "form": "yard" },
-        { "lang": "de", "form": "Hof" },
-        { "lang": "sv", "form": "gård" },
-        { "lang": "da", "form": "Gård" }
+        { "lang": "de", "form": "Hof", "gender": "m" },
+        { "lang": "sv", "form": "gård", "gender": "c" },
+        { "lang": "da", "form": "Gård", "gender": "c" }
       ],
       "odd": "de",
       "reason": "English, Swedish and Danish use forms that look alike (yard, gård, Gård). German Hof looks like a different word.",
@@ -658,9 +658,9 @@
       "gloss": "worm",
       "items": [
         { "lang": "en", "form": "worm" },
-        { "lang": "nl", "form": "worm" },
-        { "lang": "sv", "form": "mask" },
-        { "lang": "da", "form": "Orm" }
+        { "lang": "nl", "form": "worm", "gender": "c" },
+        { "lang": "sv", "form": "mask", "gender": "c" },
+        { "lang": "da", "form": "Orm", "gender": "c" }
       ],
       "odd": "sv",
       "reason": "English, Dutch and Danish use forms that look alike (worm, worm, Orm). Swedish mask looks like a different word.",
@@ -671,10 +671,10 @@
       "id": "sheet-cloakroom",
       "gloss": "cloakroom",
       "items": [
-        { "lang": "de", "form": "Garderobe" },
-        { "lang": "nl", "form": "garderobe" },
-        { "lang": "sv", "form": "garderob" },
-        { "lang": "da", "form": "Toilet" }
+        { "lang": "de", "form": "Garderobe", "gender": "f" },
+        { "lang": "nl", "form": "garderobe", "gender": "c" },
+        { "lang": "sv", "form": "garderob", "gender": "c" },
+        { "lang": "da", "form": "Toilet", "gender": "c" }
       ],
       "odd": "da",
       "reason": "German, Dutch and Swedish use forms that look alike (Garderobe, garderobe, garderob). Danish Toilet looks like a different word.",
@@ -700,9 +700,9 @@
       "gloss": "list",
       "items": [
         { "lang": "en", "form": "list" },
-        { "lang": "de", "form": "Verzeichnis" },
-        { "lang": "sv", "form": "lista" },
-        { "lang": "da", "form": "Liste" }
+        { "lang": "de", "form": "Verzeichnis", "gender": "n" },
+        { "lang": "sv", "form": "lista", "gender": "c" },
+        { "lang": "da", "form": "Liste", "gender": "c" }
       ],
       "odd": "de",
       "reason": "English, Swedish and Danish use forms that look alike (list, lista, Liste). German Verzeichnis looks like a different word.",
@@ -713,10 +713,10 @@
       "id": "sheet-brass",
       "gloss": "brass",
       "items": [
-        { "lang": "de", "form": "Messing" },
-        { "lang": "nl", "form": "geelkoper" },
-        { "lang": "sv", "form": "mässing" },
-        { "lang": "da", "form": "Messing" }
+        { "lang": "de", "form": "Messing", "gender": "n" },
+        { "lang": "nl", "form": "geelkoper", "gender": "n" },
+        { "lang": "sv", "form": "mässing", "gender": "c" },
+        { "lang": "da", "form": "Messing", "gender": "n" }
       ],
       "odd": "nl",
       "reason": "German, Swedish and Danish use forms that look alike (Messing, mässing, Messing). Dutch geelkoper looks like a different word.",
@@ -727,10 +727,10 @@
       "id": "sheet-platform",
       "gloss": "platform",
       "items": [
-        { "lang": "de", "form": "Bahnsteig" },
-        { "lang": "nl", "form": "perron" },
-        { "lang": "sv", "form": "perrong" },
-        { "lang": "da", "form": "Perron" }
+        { "lang": "de", "form": "Bahnsteig", "gender": "m" },
+        { "lang": "nl", "form": "perron", "gender": "n" },
+        { "lang": "sv", "form": "perrong", "gender": "c" },
+        { "lang": "da", "form": "Perron", "gender": "c" }
       ],
       "odd": "de",
       "reason": "Dutch, Swedish and Danish use forms that look alike (perron, perrong, Perron). German Bahnsteig looks like a different word.",
@@ -742,9 +742,9 @@
       "gloss": "piston",
       "items": [
         { "lang": "en", "form": "piston" },
-        { "lang": "nl", "form": "piston" },
-        { "lang": "sv", "form": "pistong" },
-        { "lang": "da", "form": "Stempel" }
+        { "lang": "nl", "form": "piston", "gender": "c" },
+        { "lang": "sv", "form": "pistong", "gender": "c" },
+        { "lang": "da", "form": "Stempel", "gender": "n" }
       ],
       "odd": "da",
       "reason": "English, Dutch and Swedish use forms that look alike (piston, piston, pistong). Danish Stempel looks like a different word.",
@@ -755,10 +755,10 @@
       "id": "sheet-theater",
       "gloss": "theater",
       "items": [
-        { "lang": "de", "form": "Theater" },
-        { "lang": "nl", "form": "schouwburg" },
-        { "lang": "sv", "form": "teater" },
-        { "lang": "da", "form": "Teater" }
+        { "lang": "de", "form": "Theater", "gender": "n" },
+        { "lang": "nl", "form": "schouwburg", "gender": "c" },
+        { "lang": "sv", "form": "teater", "gender": "c" },
+        { "lang": "da", "form": "Teater", "gender": "n" }
       ],
       "odd": "nl",
       "reason": "German, Swedish and Danish use forms that look alike (Theater, teater, Teater). Dutch schouwburg looks like a different word.",
@@ -769,10 +769,10 @@
       "id": "sheet-age",
       "gloss": "age",
       "items": [
-        { "lang": "de", "form": "Alter" },
-        { "lang": "nl", "form": "leeftijd" },
-        { "lang": "sv", "form": "ålder" },
-        { "lang": "da", "form": "Alder" }
+        { "lang": "de", "form": "Alter", "gender": "n" },
+        { "lang": "nl", "form": "leeftijd", "gender": "c" },
+        { "lang": "sv", "form": "ålder", "gender": "c" },
+        { "lang": "da", "form": "Alder", "gender": "c" }
       ],
       "odd": "nl",
       "reason": "German, Swedish and Danish use forms that look alike (Alter, ålder, Alder). Dutch leeftijd looks like a different word.",
@@ -797,10 +797,10 @@
       "id": "sheet-angle",
       "gloss": "angle",
       "items": [
-        { "lang": "de", "form": "Winkel" },
-        { "lang": "nl", "form": "hoek" },
-        { "lang": "sv", "form": "vinkel" },
-        { "lang": "da", "form": "Vinkel" }
+        { "lang": "de", "form": "Winkel", "gender": "m" },
+        { "lang": "nl", "form": "hoek", "gender": "c" },
+        { "lang": "sv", "form": "vinkel", "gender": "c" },
+        { "lang": "da", "form": "Vinkel", "gender": "c" }
       ],
       "odd": "nl",
       "reason": "German, Swedish and Danish use forms that look alike (Winkel, vinkel, Vinkel). Dutch hoek looks like a different word.",
@@ -812,9 +812,9 @@
       "gloss": "kernel",
       "items": [
         { "lang": "en", "form": "kernel" },
-        { "lang": "de", "form": "Kern" },
-        { "lang": "nl", "form": "pit" },
-        { "lang": "da", "form": "Kærne" }
+        { "lang": "de", "form": "Kern", "gender": "m" },
+        { "lang": "nl", "form": "pit", "gender": "c" },
+        { "lang": "da", "form": "Kærne", "gender": "c" }
       ],
       "odd": "nl",
       "reason": "English, German and Danish use forms that look alike (kernel, Kern, Kærne). Dutch pit looks like a different word.",
@@ -825,10 +825,10 @@
       "id": "sheet-snake",
       "gloss": "snake",
       "items": [
-        { "lang": "de", "form": "Schlange" },
-        { "lang": "nl", "form": "slang" },
-        { "lang": "sv", "form": "orm" },
-        { "lang": "da", "form": "Slange" }
+        { "lang": "de", "form": "Schlange", "gender": "f" },
+        { "lang": "nl", "form": "slang", "gender": "c" },
+        { "lang": "sv", "form": "orm", "gender": "c" },
+        { "lang": "da", "form": "Slange", "gender": "c" }
       ],
       "odd": "sv",
       "reason": "German, Dutch and Danish use forms that look alike (Schlange, slang, Slange). Swedish orm looks like a different word.",
@@ -839,10 +839,10 @@
       "id": "sheet-distance",
       "gloss": "distance",
       "items": [
-        { "lang": "de", "form": "Entfernung" },
-        { "lang": "nl", "form": "afstand" },
-        { "lang": "sv", "form": "avstånd" },
-        { "lang": "da", "form": "Afstand" }
+        { "lang": "de", "form": "Entfernung", "gender": "f" },
+        { "lang": "nl", "form": "afstand", "gender": "c" },
+        { "lang": "sv", "form": "avstånd", "gender": "n" },
+        { "lang": "da", "form": "Afstand", "gender": "c" }
       ],
       "odd": "de",
       "reason": "Dutch, Swedish and Danish use forms that look alike (afstand, avstånd, Afstand). German Entfernung looks like a different word.",
@@ -854,9 +854,9 @@
       "gloss": "sock",
       "items": [
         { "lang": "en", "form": "sock" },
-        { "lang": "nl", "form": "sok" },
-        { "lang": "sv", "form": "strumpa" },
-        { "lang": "da", "form": "Sok" }
+        { "lang": "nl", "form": "sok", "gender": "c" },
+        { "lang": "sv", "form": "strumpa", "gender": "c" },
+        { "lang": "da", "form": "Sok", "gender": "c" }
       ],
       "odd": "sv",
       "reason": "English, Dutch and Danish use forms that look alike (sock, sok, Sok). Swedish strumpa looks like a different word.",
@@ -882,9 +882,9 @@
       "gloss": "market",
       "items": [
         { "lang": "en", "form": "market" },
-        { "lang": "de", "form": "Markt" },
-        { "lang": "nl", "form": "markt" },
-        { "lang": "da", "form": "Torv" }
+        { "lang": "de", "form": "Markt", "gender": "m" },
+        { "lang": "nl", "form": "markt", "gender": "c" },
+        { "lang": "da", "form": "Torv", "gender": "n" }
       ],
       "odd": "da",
       "reason": "English, German and Dutch use forms that look alike (market, Markt, markt). Danish Torv looks like a different word.",
@@ -896,9 +896,9 @@
       "gloss": "grasshopper",
       "items": [
         { "lang": "en", "form": "grasshopper" },
-        { "lang": "nl", "form": "sprinkhaan" },
-        { "lang": "sv", "form": "gräshoppa" },
-        { "lang": "da", "form": "Græshoppe" }
+        { "lang": "nl", "form": "sprinkhaan", "gender": "c" },
+        { "lang": "sv", "form": "gräshoppa", "gender": "c" },
+        { "lang": "da", "form": "Græshoppe", "gender": "c" }
       ],
       "odd": "nl",
       "reason": "English, Swedish and Danish use forms that look alike (grasshopper, gräshoppa, Græshoppe). Dutch sprinkhaan looks like a different word.",
@@ -909,10 +909,10 @@
       "id": "sheet-nerve",
       "gloss": "nerve",
       "items": [
-        { "lang": "de", "form": "Nerv" },
-        { "lang": "nl", "form": "zenuw" },
-        { "lang": "sv", "form": "nerv" },
-        { "lang": "da", "form": "Nerve" }
+        { "lang": "de", "form": "Nerv", "gender": "m" },
+        { "lang": "nl", "form": "zenuw", "gender": "c" },
+        { "lang": "sv", "form": "nerv", "gender": "c" },
+        { "lang": "da", "form": "Nerve", "gender": "c" }
       ],
       "odd": "nl",
       "reason": "German, Swedish and Danish use forms that look alike (Nerv, nerv, Nerve). Dutch zenuw looks like a different word.",
@@ -923,10 +923,10 @@
       "id": "sheet-pipe-water-etc",
       "gloss": "pipe (water, etc.)",
       "items": [
-        { "lang": "de", "form": "Röhre" },
-        { "lang": "nl", "form": "buis" },
-        { "lang": "sv", "form": "rör" },
-        { "lang": "da", "form": "Rør" }
+        { "lang": "de", "form": "Röhre", "gender": "f" },
+        { "lang": "nl", "form": "buis", "gender": "c" },
+        { "lang": "sv", "form": "rör", "gender": "n" },
+        { "lang": "da", "form": "Rør", "gender": "n" }
       ],
       "odd": "nl",
       "reason": "German, Swedish and Danish use forms that look alike (Röhre, rör, Rør). Dutch buis looks like a different word.",
@@ -937,10 +937,10 @@
       "id": "sheet-sleeve",
       "gloss": "sleeve",
       "items": [
-        { "lang": "de", "form": "Ärmel" },
-        { "lang": "nl", "form": "mouw" },
-        { "lang": "sv", "form": "ärm" },
-        { "lang": "da", "form": "Ærme" }
+        { "lang": "de", "form": "Ärmel", "gender": "m" },
+        { "lang": "nl", "form": "mouw", "gender": "c" },
+        { "lang": "sv", "form": "ärm", "gender": "c" },
+        { "lang": "da", "form": "Ærme", "gender": "n" }
       ],
       "odd": "nl",
       "reason": "German, Swedish and Danish use forms that look alike (Ärmel, ärm, Ærme). Dutch mouw looks like a different word.",
@@ -951,10 +951,10 @@
       "id": "sheet-stocking",
       "gloss": "stocking",
       "items": [
-        { "lang": "de", "form": "Strumpf" },
-        { "lang": "nl", "form": "kous" },
-        { "lang": "sv", "form": "strumpa" },
-        { "lang": "da", "form": "Strømpe" }
+        { "lang": "de", "form": "Strumpf", "gender": "m" },
+        { "lang": "nl", "form": "kous", "gender": "c" },
+        { "lang": "sv", "form": "strumpa", "gender": "c" },
+        { "lang": "da", "form": "Strømpe", "gender": "c" }
       ],
       "odd": "nl",
       "reason": "German, Swedish and Danish use forms that look alike (Strumpf, strumpa, Strømpe). Dutch kous looks like a different word.",
@@ -966,9 +966,9 @@
       "gloss": "gardener",
       "items": [
         { "lang": "en", "form": "gardener" },
-        { "lang": "de", "form": "Gärtner" },
-        { "lang": "nl", "form": "tuinman" },
-        { "lang": "da", "form": "Gartner" }
+        { "lang": "de", "form": "Gärtner", "gender": "m" },
+        { "lang": "nl", "form": "tuinman", "gender": "c" },
+        { "lang": "da", "form": "Gartner", "gender": "c" }
       ],
       "odd": "nl",
       "reason": "English, German and Danish use forms that look alike (gardener, Gärtner, Gartner). Dutch tuinman looks like a different word.",
@@ -980,9 +980,9 @@
       "gloss": "heel",
       "items": [
         { "lang": "en", "form": "heel" },
-        { "lang": "de", "form": "Ferse" },
-        { "lang": "nl", "form": "hiel" },
-        { "lang": "da", "form": "Hæl" }
+        { "lang": "de", "form": "Ferse", "gender": "f" },
+        { "lang": "nl", "form": "hiel", "gender": "c" },
+        { "lang": "da", "form": "Hæl", "gender": "c" }
       ],
       "odd": "de",
       "reason": "English, Dutch and Danish use forms that look alike (heel, hiel, Hæl). German Ferse looks like a different word.",
@@ -1007,10 +1007,10 @@
       "id": "sheet-office",
       "gloss": "office",
       "items": [
-        { "lang": "de", "form": "Büro" },
-        { "lang": "nl", "form": "Kantoor" },
-        { "lang": "sv", "form": "kontor" },
-        { "lang": "da", "form": "Kontor" }
+        { "lang": "de", "form": "Büro", "gender": "n" },
+        { "lang": "nl", "form": "Kantoor", "gender": "n" },
+        { "lang": "sv", "form": "kontor", "gender": "n" },
+        { "lang": "da", "form": "Kontor", "gender": "n" }
       ],
       "odd": "de",
       "reason": "Dutch, Swedish and Danish use forms that look alike (Kantoor, kontor, Kontor). German Büro looks like a different word.",
@@ -1022,9 +1022,9 @@
       "gloss": "hen",
       "items": [
         { "lang": "en", "form": "hen" },
-        { "lang": "nl", "form": "kip" },
-        { "lang": "sv", "form": "höna" },
-        { "lang": "da", "form": "Høne" }
+        { "lang": "nl", "form": "kip", "gender": "c" },
+        { "lang": "sv", "form": "höna", "gender": "c" },
+        { "lang": "da", "form": "Høne", "gender": "c" }
       ],
       "odd": "nl",
       "reason": "English, Swedish and Danish use forms that look alike (hen, höna, Høne). Dutch kip looks like a different word.",
@@ -1049,10 +1049,10 @@
       "id": "sheet-promise",
       "gloss": "promise",
       "items": [
-        { "lang": "de", "form": "Versprechen" },
-        { "lang": "nl", "form": "belofte" },
-        { "lang": "sv", "form": "löfte" },
-        { "lang": "da", "form": "Løfte" }
+        { "lang": "de", "form": "Versprechen", "gender": "n" },
+        { "lang": "nl", "form": "belofte", "gender": "c" },
+        { "lang": "sv", "form": "löfte", "gender": "n" },
+        { "lang": "da", "form": "Løfte", "gender": "n" }
       ],
       "odd": "de",
       "reason": "Dutch, Swedish and Danish use forms that look alike (belofte, löfte, Løfte). German Versprechen looks like a different word.",
@@ -1063,10 +1063,10 @@
       "id": "sheet-cock",
       "gloss": "cock",
       "items": [
-        { "lang": "de", "form": "Hahn" },
-        { "lang": "nl", "form": "haan" },
-        { "lang": "sv", "form": "tupp" },
-        { "lang": "da", "form": "Hane" }
+        { "lang": "de", "form": "Hahn", "gender": "m" },
+        { "lang": "nl", "form": "haan", "gender": "c" },
+        { "lang": "sv", "form": "tupp", "gender": "c" },
+        { "lang": "da", "form": "Hane", "gender": "c" }
       ],
       "odd": "sv",
       "reason": "German, Dutch and Danish use forms that look alike (Hahn, haan, Hane). Swedish tupp looks like a different word.",
@@ -1077,10 +1077,10 @@
       "id": "sheet-square-noun-2",
       "gloss": "square (noun) (2)",
       "items": [
-        { "lang": "de", "form": "Rechteck" },
-        { "lang": "nl", "form": "vierkant" },
-        { "lang": "sv", "form": "fyrkant" },
-        { "lang": "da", "form": "Firkant" }
+        { "lang": "de", "form": "Rechteck", "gender": "n" },
+        { "lang": "nl", "form": "vierkant", "gender": "n" },
+        { "lang": "sv", "form": "fyrkant", "gender": "c" },
+        { "lang": "da", "form": "Firkant", "gender": "c" }
       ],
       "odd": "de",
       "reason": "Dutch, Swedish and Danish use forms that look alike (vierkant, fyrkant, Firkant). German Rechteck looks like a different word.",
@@ -1105,10 +1105,10 @@
       "id": "sheet-spectacles",
       "gloss": "spectacles",
       "items": [
-        { "lang": "de", "form": "Brille" },
-        { "lang": "nl", "form": "bril" },
-        { "lang": "sv", "form": "glasögonen" },
-        { "lang": "da", "form": "Briller" }
+        { "lang": "de", "form": "Brille", "gender": "f" },
+        { "lang": "nl", "form": "bril", "gender": "c" },
+        { "lang": "sv", "form": "glasögonen", "gender": "pl" },
+        { "lang": "da", "form": "Briller", "gender": "pl" }
       ],
       "odd": "sv",
       "reason": "German, Dutch and Danish use forms that look alike (Brille, bril, Briller). Swedish glasögonen looks like a different word.",
@@ -1134,9 +1134,9 @@
       "gloss": "thunder",
       "items": [
         { "lang": "en", "form": "thunder" },
-        { "lang": "nl", "form": "donder" },
-        { "lang": "sv", "form": "åska" },
-        { "lang": "da", "form": "Torden" }
+        { "lang": "nl", "form": "donder", "gender": "c" },
+        { "lang": "sv", "form": "åska", "gender": "c" },
+        { "lang": "da", "form": "Torden", "gender": "c" }
       ],
       "odd": "sv",
       "reason": "English, Dutch and Danish use forms that look alike (thunder, donder, Torden). Swedish åska looks like a different word.",
@@ -1161,10 +1161,10 @@
       "id": "sheet-cup",
       "gloss": "cup",
       "items": [
-        { "lang": "de", "form": "Tasse" },
-        { "lang": "nl", "form": "kopje" },
-        { "lang": "sv", "form": "kopp" },
-        { "lang": "da", "form": "Kop" }
+        { "lang": "de", "form": "Tasse", "gender": "f" },
+        { "lang": "nl", "form": "kopje", "gender": "n" },
+        { "lang": "sv", "form": "kopp", "gender": "c" },
+        { "lang": "da", "form": "Kop", "gender": "c" }
       ],
       "odd": "de",
       "reason": "Dutch, Swedish and Danish use forms that look alike (kopje, kopp, Kop). German Tasse looks like a different word.",
@@ -1175,10 +1175,10 @@
       "id": "sheet-sheet",
       "gloss": "sheet",
       "items": [
-        { "lang": "de", "form": "Bettuch" },
-        { "lang": "nl", "form": "laken" },
-        { "lang": "sv", "form": "lakan" },
-        { "lang": "da", "form": "Lagen" }
+        { "lang": "de", "form": "Bettuch", "gender": "n" },
+        { "lang": "nl", "form": "laken", "gender": "n" },
+        { "lang": "sv", "form": "lakan", "gender": "n" },
+        { "lang": "da", "form": "Lagen", "gender": "n" }
       ],
       "odd": "de",
       "reason": "Dutch, Swedish and Danish use forms that look alike (laken, lakan, Lagen). German Bettuch looks like a different word.",

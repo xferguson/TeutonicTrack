@@ -1,6 +1,6 @@
 import type { Gender, LangCode, Thread, ThreadTier } from '../contracts/content';
-import { GENDER_LANGS } from '../lang/genderColours';
-import { LANGUAGES, language } from '../lang/languages';
+import { genderProblem } from '../lang/genderColours';
+import { LANGUAGES } from '../lang/languages';
 
 /** Every tier, keyed so the compiler flags a tier added to the contract but not here. */
 const TIER_SET: Record<ThreadTier, true> = { function: true, core: true, drift: true, compound: true, affix: true };
@@ -67,10 +67,8 @@ function validateThread(raw: unknown, index: number): Thread {
   if (raw.gender !== undefined) {
     const gender: Partial<Record<LangCode, Gender>> = {};
     for (const [lang, value] of langKeyed(raw.gender, 'gender', fail)) {
-      const allowed = GENDER_LANGS[lang];
-      if (allowed === undefined) fail(`gender.${lang}: ${language(lang).name} has no grammatical gender`);
-      if (typeof value !== 'string' || !(allowed as readonly string[]).includes(value))
-        fail(`gender.${lang}: ${JSON.stringify(value)} is not one of ${allowed!.join(', ')}`);
+      const problem = genderProblem(lang, value);
+      if (problem !== null) fail(`gender.${lang}: ${problem}`);
       gender[lang] = value as Gender;
     }
     thread.gender = gender;

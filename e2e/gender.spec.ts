@@ -62,7 +62,18 @@ test('Loom tray tiles are tinted by gender, keep their names, and are described 
     await expect(tile).toHaveClass(/gendered/);
     await expect(tile.locator('.gender-mark')).toHaveText(g.mark);
     await expect(tile).toHaveAccessibleDescription(g.name);
+    // a key beside the tray says what the colours and letters mean
+    await expect(loom(page).locator('.gender-legend')).toContainText(g.name);
   }
+});
+
+test('a colour chosen in Settings tints the Loom tiles', async ({ page }) => {
+  await page.goto('#/settings');
+  for (const name of ['masculine', 'feminine', 'neuter', 'common']) await page.getByLabel(`Colour for ${name}`).fill('#123456');
+  await openNounNode(page);
+  const thread = await currentThread(page);
+  const tile = loom(page).getByRole('button', { name: thread.forms.de!, exact: true }).first();
+  await expect(tile).toHaveCSS('border-left-color', 'rgb(18, 52, 86)');
 });
 
 test('the Settings toggle turns the tint off and keeps the marks, and the choice survives a reload', async ({ page }) => {
