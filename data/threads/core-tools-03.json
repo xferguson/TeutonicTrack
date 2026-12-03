@@ -1,0 +1,250 @@
+[
+  {
+    "id": "spade",
+    "tier": "core",
+    "gloss": "spade",
+    "forms": {
+      "en": "spade",
+      "sv": "spade",
+      "da": "Spade",
+      "nl": "spade",
+      "de": "Spaten",
+      "af": "graaf",
+      "nb": "spade",
+      "is": "spaði"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ],
+      "is": [
+        "d-eth"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "screw-driver",
+    "tier": "core",
+    "gloss": "screw driver",
+    "forms": {
+      "en": "screw driver",
+      "sv": "skruvmejsel",
+      "da": "Skruetrækker",
+      "nl": "schroevendraaier",
+      "de": "Schraubenzieher",
+      "af": "skroewedraaier",
+      "nb": "skrutrekker",
+      "is": "skrúfjárn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "hoe",
+    "tier": "core",
+    "gloss": "hoe",
+    "forms": {
+      "en": "hoe",
+      "sv": "hacka",
+      "da": "Hakke",
+      "nl": "schoffel",
+      "de": "Hacke",
+      "af": "skoffel",
+      "nb": "hakke",
+      "is": "hakka"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "line-fishing",
+    "tier": "core",
+    "gloss": "line (fishing)",
+    "forms": {
+      "en": "line (fishing)",
+      "sv": "metrev",
+      "da": "Medesnøre",
+      "nl": "vischlijn",
+      "de": "Angelleine",
+      "af": "vislyn",
+      "nb": "fiskesnøre",
+      "is": "veiðilína"
+    },
+    "rules": {
+      "nb": [
+        "i-i"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "scythe",
+    "tier": "core",
+    "gloss": "scythe",
+    "forms": {
+      "en": "scythe",
+      "sv": "lie",
+      "da": "Le",
+      "nl": "zeis",
+      "de": "Sense",
+      "af": "sekel",
+      "nb": "ljå",
+      "is": "ljár"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "rod",
+    "tier": "core",
+    "gloss": "rod",
+    "forms": {
+      "en": "rod",
+      "sv": "metspö",
+      "da": "Medestang",
+      "nl": "hengel",
+      "de": "Angelrute",
+      "af": "hengel",
+      "nb": "fiskestang",
+      "is": "veiðistöng"
+    },
+    "rules": {
+      "is": [
+        "d-eth"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "hook",
+    "tier": "core",
+    "gloss": "hook",
+    "forms": {
+      "en": "hook",
+      "sv": "metkrok",
+      "da": "Medekrog",
+      "nl": "vischhaak",
+      "de": "Angelhaken",
+      "af": "vishoek",
+      "nb": "fiskekrok",
+      "is": "öngull"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "pincers",
+    "tier": "core",
+    "gloss": "pincers",
+    "forms": {
+      "en": "pincers",
+      "sv": "tång",
+      "da": "Tang",
+      "nl": "nijptang",
+      "de": "Zange",
+      "af": "tang",
+      "nb": "tang",
+      "is": "töng"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "chisel",
+    "tier": "core",
+    "gloss": "chisel",
+    "forms": {
+      "en": "chisel",
+      "sv": "mejsel",
+      "da": "Mejsel",
+      "nl": "beitel",
+      "de": "Meissel",
+      "af": "beitel",
+      "nb": "meisel",
+      "is": "meitill"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "spanner",
+    "tier": "core",
+    "gloss": "spanner",
+    "forms": {
+      "en": "spanner",
+      "sv": "skruvnyckel",
+      "da": "Skruenøgle",
+      "nl": "schroevedraaier",
+      "de": "Schraubenschlüssel",
+      "af": "moersleutel",
+      "nb": "skiftenøkkel",
+      "is": "skiptilykill"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

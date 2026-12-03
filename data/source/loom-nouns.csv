@@ -1,0 +1,1369 @@
+English,Swedish,Danish,Dutch,German,
+air,luft,Luft,lucht,die Luft,climate_scenery
+bank (of river),strand,Bred,oever,das Ufer,climate_scenery
+bay,vik,Bugt,baai,die Bucht,climate_scenery
+beach,strand,Strand,strand (n),der Strand,climate_scenery
+bush,buske,Busk,struik,das Gebüsch,climate_scenery
+cloud,moln (n),Sky,wolk,die Wolke,climate_scenery
+coast,kust,Kyst,kust,die Küste,climate_scenery
+country (not town),land (n),Land (n),platteland (n),das Land,climate_scenery
+current,ström,Strøn,stroom,die Strömung,climate_scenery
+darkness,mörker (n),Mørke (n),duisternis,die Dunkelheit,climate_scenery
+dew,dagg,Dug,dauw,der Tau,climate_scenery
+dust,damm (n),Støv (n),stof (n),der Staub,climate_scenery
+earth,jord,Jord,aarde,die Erda,climate_scenery
+east,öster,Øst,oosten (n),der Osten,climate_scenery
+field,fält,mark,veld (n),das Feld,climate_scenery
+foam,skum (n),Skum (n),schium (n),der Schaum,climate_scenery
+fog,dimma,Tåge,mist,der Nebel,climate_scenery
+forest,skog,Skov,bosch (n),der Wald,climate_scenery
+frost,frost,Frost,vorst,der Frost,climate_scenery
+grass,gräs (n),Græs (n),gras (n),das Gras,climate_scenery
+hail,hagel (n),Hagl,hagel,der Hagel,climate_scenery
+hay,hö (n),Hø (n),hooi (n),das Heu,climate_scenery
+heath,hed,Hede,heide,die Heide,climate_scenery
+high tide,flod,Flod,vloed,die Flut,climate_scenery
+hill,kulle,Bakke,heuvel,der Hügel,climate_scenery
+ice,is,Is,ijs (n),das Eis,climate_scenery
+island,ö,Ø,eiland (n),die Insel,climate_scenery
+lake,sjö,Sø,meer (n),der See,climate_scenery
+light,ljus (n),Lys (n),licht (n),das Licht,climate_scenery
+lightning,blixt,Lyn (n),bliksem,der Blitz,climate_scenery
+low tide,ebb,Ebbe,eb,die Ebbe,climate_scenery
+meadow,äng,Eng,weide,die Wiese,climate_scenery
+moon,måne,Måne,maan,der Mond,climate_scenery
+mountain,berg (n),Bjerg (n),berg,der Berg,climate_scenery
+mud,mudder (n),Dynd (n),slijk (n),der Schlamm,climate_scenery
+nature,natur,Natur,natuur,die Natur,climate_scenery
+north,norr,Nord,noorden (n),der Norden,climate_scenery
+peninsula,halvö,Halvø,schiereiland (n),die Halbinsel,climate_scenery
+plain,slät,Slette,vlakte,die Ebene,climate_scenery
+pond,damm,Dam,vijver,der Teich,climate_scenery
+rain,regn (n),Regn,regen,der Regen,climate_scenery
+rainbow,regnbåge,Regnbue,regenboog,der Regenbogen,climate_scenery
+river,flod,Flod,rivier,der Fluss,climate_scenery
+rock,klippa,Klippe,rots,der Felsen,climate_scenery
+sand,sand,Sand (n),zand (n),der Sand,climate_scenery
+sea,hav (n),Hav (n),zee,"die See
+das Meer",climate_scenery
+"shadow, shade",skugga,Skygge  (n),schaduw,der Schatten,climate_scenery
+sky,himmel,Himmel,lucht,der Himmel,climate_scenery
+snow,snö,Sne,sneeuw,der Schnee,climate_scenery
+south,söder,Syd,zuiden (n),der Süden,climate_scenery
+spring (water),källa,Kilde,bron,die Quelle,climate_scenery
+star,stjärna,Stjerne,ster,der Stern,climate_scenery
+storm,storm,Storm,storm,der Sturm,climate_scenery
+stream,bäck,Bæk,beek,der Bach,climate_scenery
+sun,sol,Sol,zon,die Sonne,climate_scenery
+thaw,töväder (n),Tøvejr (n),dooi,das Tauwetter,climate_scenery
+thunder,åska,Torden,donder,der Donner,climate_scenery
+valley,dal,Dal,vallei,das Tal,climate_scenery
+view,utsikt,Udsigt,uitzicht (n),die Aussicht,climate_scenery
+water,vatten (n),Vand (n),water (n),das Wasser,climate_scenery
+fresh water,sötvatten (n),Ferskvand (n),zoet water (n),das Süsswasser,climate_scenery
+salt water,saltvatten (n),Saltvand (n),zout water (n),das Salzwasser,climate_scenery
+waterfall,vattenfall (n),Vandfald (n),waterval,der Wasserfall,climate_scenery
+wave,bölja,Bølge,golf,die Welle,climate_scenery
+weather,väder (n),Vejr (n),weer (n),das Wetter,climate_scenery
+west,väster,Vest,westen (n),der Westen,climate_scenery
+wind,vind,Vind,wind,der Wind,climate_scenery
+world,värld,Verden,wereld,die Welt,climate_scenery
+arm,arm,Arm,arm,der Arm,human_body
+back,rygg,Ryg,rug,der Rücken,human_body
+beard,skägg (n),Skæg (n),baard,der Bart,human_body
+belly,buk,Bug,buik,der Bauch,human_body
+bladder,blåsa,Blære,blaas,die Blase,human_body
+blood,blod (n),Blod (n),bloed (n),das Blut,human_body
+body,kropp,Legeme (n),lichaam (n),der Körper,human_body
+bone,ben (n),Knokkel,been (n),der Knochen,human_body
+brain,hjärna,Hjerne,hersenen (pl),das Gehirn,human_body
+breath,ande,Ånde,adem,der Atem,human_body
+calf,vad,Læg,kuit,die Wade,human_body
+cheek,kind,Kind,wang,die Wange,human_body
+chest,bröst (n),Bryst (n),borst,die Brust,human_body
+chin,haka,Hage,kin,das Kinn,human_body
+cold,förkylning,Forkølelse,verkoudheid,die Erkältung,human_body
+cough,hosta,Hoste,hoest,der Husten,human_body
+ear,öra (n),Øre (n),oor (n),das Ohr,human_body
+elbow,armbåge,Albue,elleboog,der Ellenbogen,human_body
+eye,öga (n),Øje (n),oog (n),das Auge,human_body
+eyebrow,ögonbryn (n),Øjenbryn (n),wenkbrauw,die Augenbraue,human_body
+eyelid,ögonlock (n),Øjenlåg (n),ooglid (n),das Augenlid,human_body
+face,ansikte (n),Ansigt,gezicht (n),das Gesicht,human_body
+fever,feber,Feber,koorts,das Fieber,human_body
+finger,finger (n),Finger,vinger,der Finger,human_body
+flesh,kött (n),Kød (n),vleesch (n),das Fleisch,human_body
+foot,fot,Fod,voet,der Fuss,human_body
+forehead,panna,Pande,voorhoofd (n),die Stirn,human_body
+gums,tandkött (n),Tandkød (n),tandvleesch (n),das Zahnfleisch,human_body
+hair,hår (n),Hår (n),haar (n),das Haar,human_body
+hand,hand,Hånd,hand,die Hand,human_body
+head,huvud (n),Hoved (n),hoofd (n),der Kopf,human_body
+headache,huvudvärk,Hovedpine,hoofdpijn,die Kopfschmerzen (pl),human_body
+heart,hjärta,Hjerte (n),hart,das Herz,human_body
+heel,häl,Hæl,hiel,die Ferse,human_body
+hip,höft,Hofte,heup,die Hüfte,human_body
+intestines,inelvor (pl),Involde (pl),ingewanden (pl),die Eingeweide (pl),human_body
+jaw,käft,Kæbe,kaak,der Kiefer,human_body
+kidney,njure,Nyre,nier,die Niere,human_body
+knee,knä (n),Knæ (n),knie,das Knie,human_body
+leg,ben (n),Ben (n),been (n),das Bein,human_body
+lip,läpp,Læbe,lip,die Lippe,human_body
+liver,lever,Lever,lever,die Leber,human_body
+lung,lunga,Lunge,long,die Lunge,human_body
+moustache,mustasch,Overskæg (n),snor,der Schnurrbart,human_body
+mouth,mun,Mund,mond,der Mund,human_body
+muscle,muskel,Muskel,spier,der Muskel,human_body
+nail,nagel,Negl,nagel,der Nagel,human_body
+neck,hals,Hals,nek,der Hals,human_body
+nerve,nerv,Nerve,zenuw,der Nerv,human_body
+nose,näsa,Næse,neus,die Nase,human_body
+pain,smärta,Smerte,pijn,der Schmerz,human_body
+rib,revben (n),Ribben (n),rib,die Rippe,human_body
+shoulder,skuldra,Skulder,schouder,die Schulter,human_body
+skin,skinn (n),Skind (n),huid,die Haut,human_body
+sole,fotsula,Fodsål,voetzool,die Fussohle,human_body
+spine,ryggrad,Rygrad,ruggegraat,das Rückgrat,human_body
+stomach,mage,Mave,maag,der Magen,human_body
+tear,tår,Tåre,traan,die Träne,human_body
+thigh,lår (n),Lår (n),dij,der Schenkel,human_body
+throat (internal),strupe,Strube,keel,der Hals die Kehle,human_body
+thumb,tumme,Tommelfinger,duim,der Daumen,human_body
+toe,tå,Tå,teen,die Zehe,human_body
+tongue,tunga,Tunge,tong,die Zunge,human_body
+tooth,tand,Tand,tand,der Zahn,human_body
+toothache,tandvärk,Tandpine,kiespijn,die Zahnschmerzen (pl),human_body
+wound,sår (n),Sår (n),wond,die Wunde,human_body
+wrist,handled,Håndled (n),pols,das Handgelenk,human_body
+animal,djur (n),Dyr (n),dier (n),das Tier,animals
+ant,myra,Myre,mier,die Ameise,animals
+badger,grävling,Grævling,das,der Dachs,animals
+bat,flädermus,Flagermus,vleermuis,die Fledermaus,animals
+beak,näbb,Næb (n),bek,der Schnabel,animals
+bear,björn,Bjørn,beer,der Bär,animals
+bee,bi (n),Bi,bij,die Biene,animals
+beetle,skalbagge,Bille,tor,der Käfer,animals
+bird,fågel,Fugl,vogel,der Vogel,animals
+blackbird,koltrast,Solsort,merel,die Amsel,animals
+bull,tjur,Tyr,stier,"der Stier
+der Bulle",animals
+butterfly,fjäril,Sommerfugl,vlinder,der Schmetterling,animals
+calf,kalv,Kalv,kalf (n),das Kalb,animals
+carp,karp,Karpe,karper,der Karpfen,animals
+cat,katt,Kat,kat,die Katze,animals
+caterpillar,larv,Kålorm,rups,die Raupe,animals
+claw,klo,Klo,klauw,die Klaue,animals
+cock,tupp,Hane,haan,der Hahn,animals
+cod,torsk,Torsk,kabeljauw,der Kabeljau,animals
+cow,ko,Ko,koe,die Kuh,animals
+crab,krabba,Krabbe,krab,die Krabbe,animals
+crayfish,kräfta,Krebs,kreeft,die Krebs,animals
+crow,kråka,Krage,kraai,die Krähe,animals
+cuckoo,gök,Gøg,koekoek,der Kuckuck,animals
+dog,hund,Hund,hond,der Hund,animals
+donkey,åsna,Æsel (n),ezel,der Esel,animals
+duck,anka,And,eend,die Ente,animals
+eagle,örn,Ørn,arend,der Adler,animals
+eel,ål,Ål,aal,der Aal,animals
+feather,fjäder,Fjer,veer,die Feder,animals
+fin,fena,Finne,vin,die Flosse,animals
+fish,fisk,Fisk,visch,der Fisch,animals
+flea,loppa,Loppe,vloo,der Floh,animals
+fly,fluga,Flue,vlieg,die Fliege,animals
+fox,räv,Ræv,vos,der Fuchs,animals
+frog,groda,Frø,kikvorsch,der Frosch,animals
+fur,päls,Pels,pels,der Pelz,animals
+gill,gäl,Gælle,kieuw,die Kiemen,animals
+gnat,mygga,Myg,mug,die Mücke,animals
+goat,get,Ged,geit,die Ziege,animals
+goose,gås,Gås,gans,die Gans,animals
+grasshopper,gräshoppa,Græshoppe,sprinkhaan,der Grashüpfer,animals
+hare,hare,Hare,haas,der Hase,animals
+hen,höna,Høne,"kip
+hen","das Huhn
+die Henne",animals
+heron,häger,Hejre,reiger,der Reiher,animals
+herring,sill,Sild,haring,der Hering,animals
+hoof,hov,Hov,hoef,der Huf,animals
+horn,horn (n),Horn (n),hoorn,das Horn,animals
+horse,häst,Hest,paard (n),das Pferd,animals
+lamb,lamm (n),Lam (n),lam (n),das Lamm,animals
+lion,lejon (n),Løve,leeuw,der Löwe,animals
+lobster,hummer,Hummer,kreeft,der Hummer,animals
+louse,lus,Lus,luis,die Laus,animals
+mackerel,makrill,Makrel,makreel,die Makrele,animals
+mole,mullvad,Muldvarp,mol,der Maulwurf,animals
+monkey,apa,Abe,aap,der Affe,animals
+moth,nattfjäril,Møl (n),mot,die Motte,animals
+mouse,råtta,Mus,muis,die Maus,animals
+owl,uggla,Ugle,uil,die Eule,animals
+ox,oxe,Okse,os,der Ochs,animals
+oyster,ostron (n),Østers,oester,die Auster,animals
+parrot,papegoja,Papegøje,papegaai,der Papagei,animals
+partridge,rapphöna,Agerhøne,patrijs,das Rebhuhn,animals
+paw,tass,Pote,poot,die Pfote,animals
+pig,svin (n),Svin (n),varken (n),das Schwein,animals
+pigeon,duva,Due,duif,die Taube,animals
+pike,gädda,Gedde,snoek,der Hecht,animals
+plaice,flundra,Rødspætte,schol,die Scholle,animals
+rabbit,kanin,Kanin,konijn (n),das Kaninchen,animals
+rat,råtta,Rotte,rat,die Ratte,animals
+salmon,lax,Laks,zalm,der Lachs,animals
+scale,fjäll (n),Skæl (n),schub,die Schuppe,animals
+sea gull,mås,Måge,meeuw,die Möwe,animals
+seal,säl,Sæl,zeehond,der Seehund,animals
+shark,haj,Haj,haai,der Hai,animals
+sheep,får (n),Får (n),schaap (n),die Schaf,animals
+snail,snigel,Snegl,slak,die Schnecke,animals
+snake,orm,Slange,slang,die Schnecke,animals
+sole,sjötunga,Tunge,tong,die Seezunge,animals
+sparrow,sparv,Spurv,musch,der Sperling,animals
+spider,spindel,Edderkop,spin,die Spinne,animals
+starling,stare,Stær,spreeuw,der Star,animals
+stork,stork,Stork,ooievaar,der Storch,animals
+swallow,svala,Svale,zwaluw,die Schwalbe,animals
+tail,svans,Hale,staart,der Schwanz,animals
+toad,padda,Tudse,pad,die Kröte,animals
+trout,forell,Forel,forel,die Forelle,animals
+turkey,kalkon,Kalkun,kalkoen,der Truthahn,animals
+wasp,geting,Hveps,wesp,die Wespe,animals
+weasel,vessla,Væsel,wezel,das Wiesel,animals
+whale,valfisk,Hval,walvisch,der Walfisch,animals
+wing,vinge,Vinge,vleugel,der Flügel,animals
+wolf,varg,Ulv,wolf,der Wolf,animals
+worm,mask,Orm,worm,der Wurm,animals
+apple,äpple (n),Æble (n),appel,der Apfel,fruit_and_trees
+apple tree,äppelträd (n),Æbletræ (n),appelboom,der Apfelbaum,fruit_and_trees
+apricot,aprikos,Abrikos,abrikoos,die Aprikose,fruit_and_trees
+ash,ask,Ask,esch,die Esche,fruit_and_trees
+bark,bark,Bark,schors,die Rinde,fruit_and_trees
+beech,bok,Bøg,beuk,die Buche,fruit_and_trees
+berry,bär (n),Bær (n),bes,die Beere,fruit_and_trees
+birch,björk,Birk,berk,die Birke,fruit_and_trees
+blackberry,björnbär (n),Brombær (n),braam,die Brombeere,fruit_and_trees
+branch,gren,Gren,tak,der Ast,fruit_and_trees
+cherry,körsbär (n),Kirsebær (n),kers,die Kirsche,fruit_and_trees
+chestnut,kastanje,Kastanie,kastanje,die Kastanie,fruit_and_trees
+currant,vinbär (n),Ribs (n),aalbes,Die Johannisbeere,fruit_and_trees
+elm,alm,Elm,olm,die Ulme,fruit_and_trees
+fig,fikon (n),Figen,vijg,die Feige,fruit_and_trees
+fir,gran,Gran,den,die Tanne,fruit_and_trees
+fruit,frukt,Frugt,vrucht,die Frucht,fruit_and_trees
+gooseberry,krusbär (n),Stikkelsbær (n),kruisbes,die Stachelbeere,fruit_and_trees
+grapes,vindruva,Vindrue,druif,die Trauben,fruit_and_trees
+hazelnut,hasselnöt,Hasselnød,hazelnoot,die Haselnuss,fruit_and_trees
+kernel,kärna,Kærne,pit,der Kern,fruit_and_trees
+larch,lärkträd (n),Lærk,lariks,die Lärche,fruit_and_trees
+leaf,blad (n),Blad (n),blad (n),das Blatt,fruit_and_trees
+lemon,citron,Citron,citroen,die Zitrone,fruit_and_trees
+lime tree,lind,Lind,linde,die Linde,fruit_and_trees
+oak,ek,Eg,eik,die Eiche,fruit_and_trees
+orange,apelsin,Appelsin,sinaasappel,"die Orange
+die Apfelsine",fruit_and_trees
+peach,persika,Fersken,perzik,der Pfirsich,fruit_and_trees
+pear,päron (pl),Pære,peer,die Birne,fruit_and_trees
+pine,tall,Fyr,pijnboom,die Kiefer,fruit_and_trees
+pineapple,ananas,Ananas,ananas,die Ananas,fruit_and_trees
+plum,plommon (n),Blomme,pruim,die Pflaume,fruit_and_trees
+poplar,poppel,Poppel,populier,die Pappel,fruit_and_trees
+raspberry,hallon (n),Hindbær (n),framboos,die Himbeere,fruit_and_trees
+root,rot,Rod,wortel,die Wurzel,fruit_and_trees
+strawberry,jordgubbe,Jordbær (n),aardbei,die Erdbeere,fruit_and_trees
+tree,träd (n),Træ (n),boom,der Baum,fruit_and_trees
+tree trunk,stam,Stamme,stam,der Stamm,fruit_and_trees
+vine,vinstockar,Vinstok,wijnstok,der Weinstock,fruit_and_trees
+walnut,valnöt,Valnød,walnoot,die Walnuss,fruit_and_trees
+willow,pil,Pil,wilg,die Weide,fruit_and_trees
+asparagus,sparris,Asparges,asperge,der Spargel,cereals_and_vegetables
+barley,korn (n),Byg,gerst,die Gerste,cereals_and_vegetables
+bean,böna,Bønne,boon,die Bohne,cereals_and_vegetables
+brussels sprouts,brysselkål,Rosenkål,Brusselsch spruitje,Der Rosenkohl,cereals_and_vegetables
+cabbage,kål,Kål,kool,der Kohl,cereals_and_vegetables
+carrot,morot,Gulerod,peen,die Karotte,cereals_and_vegetables
+cauliflower,blomkål,Blomkål,bloemkool,der Blumenkohl,cereals_and_vegetables
+cucumber,gurka,Agurk,komkommer,die Gurke,cereals_and_vegetables
+garlic,vitlök,Hvidløg (n),knoflook (n),der Knoblauch,cereals_and_vegetables
+horse-radish,pepparrot,Peberrod,mierikswortel,der Meerrettich,cereals_and_vegetables
+lentil,lins,Linse,linze,die Linse,cereals_and_vegetables
+lettuce,sallad,Salat,sla,der Kopfsalat,cereals_and_vegetables
+mint,mynta,Mynte,kruizemunt,die Minze,cereals_and_vegetables
+mushroom,svamp,Svamp,paddestoel,der Pilz,cereals_and_vegetables
+oats,havre,Havre,haver,der Hafer,cereals_and_vegetables
+onion,lök,Løg (n),ui,die Zwiebel,cereals_and_vegetables
+parsley,persilja,Persille,peterselie,die Petersilie,cereals_and_vegetables
+pea,ärta,Ært,erwt,die Erbse,cereals_and_vegetables
+potato,potatis,Kartoffel,aardappel,die Kartoffel,cereals_and_vegetables
+radish,rädisa,Radise,radijs,das Radieschen,cereals_and_vegetables
+rice,ris (n),Ris,rijst,der Reis,cereals_and_vegetables
+rye,råg,Rug,rogge,der Roggen,cereals_and_vegetables
+spinach,spenat,Spinat,spinazie,der Spinat,cereals_and_vegetables
+stalk,stjälk,Stilk,"stengel
+steel","der Stengel
+der Stiel",cereals_and_vegetables
+turnip,rova,Roe,knol,die Rübe,cereals_and_vegetables
+wheat,hvete (n),Hvede,tarwe,der Weizen,cereals_and_vegetables
+alloy,legering,Legering,allooi (n),die Legierung,materials
+brass,mässing,Messing (n),geelkoper (n),das Messing,materials
+brick,mursten,Mursten,baksteen,der Backstein,materials
+cement,cement (n),Cement,cement (n),der Zement,materials
+chalk,krita,Kridt (n),krijt (n),die Kreide,materials
+clay,lera,Ler (n),klei,"der Lehm
+der Ton",materials
+coal,kol (n),Kul (n),kool,die Kohle,materials
+concrete,betong,Beton,beton,der Beton,materials
+copper,koppar,Kobber (n),koper (n),das Kupfer,materials
+glass,glas (n),Glas (n),glas (n),das Glas,materials
+gold,guld (n),Guld (n),goud (n),das Gold,materials
+iron,järn (n),Jern (n),ijzer (n),das Eisen,materials
+lead,bly (n),Bly (n),lood (n),das Blei,materials
+leather,läder (n),Læder (n),leer (n),das Leder,materials
+lime,kalk,Kalk,kalk,der Kalk,materials
+marble,marmor,Marmor (n),marmer (n),der Marmor,materials
+mercury,kvicksilver (n),Kviksølv (n),kwikzilver (n),das Quecksilber,materials
+metal,metall,Metal (n),metaal (n),das Metall,materials
+rubber,gummi (n),Gummi,rubber (n),der Gummi,materials
+silver,silver (n),Sølv (n),zilver (n),das Silber,materials
+steel,stål (n),Stål (n),staal (n),der Stahl,materials
+stone,sten,Sten,steen,der Stein,materials
+tar,tjära,Tjære,teer (n),der Teer,materials
+tin,tenn (n),Tin (n),tin (n),das Zinn,materials
+wood,trä (n),Træ (n),hout (n),das Holz,materials
+barn,lada,Lade,schuur,die Scheune,buildings
+barracks,kasern,Kaserne,kazerne,die Kaserne,buildings
+bridge,bro,Bro,brug,die Brücke,buildings
+building,byggnad,Bygning,gebouw (n),das Gebäude,buildings
+castle,slott (n),Slot (n),"slot (n)
+kasteel (n)",das Schloss,buildings
+cathedral,katedral,Katedral,kathedraal,die Kathedrale,buildings
+cemetery,kyrkogård,Kirkegård,kerkhof (n),der Friedhof,buildings
+church,kyrka,Kirke,kerk,die Kirche,buildings
+"cinema, movies",biograf,Biograf,bioscoop,das Kino,buildings
+consulate,konsulat (n),Konsulat (n),consulaat (n),das Konsulat,buildings
+factory,fabrik,Fabrik,fabriek,die Fabrik,buildings
+farm,bondgård,Bondegård,boerderij,der Bauernhof,buildings
+fountain,brunn,Brønd,fontein,der Brunnen,buildings
+hospital,sjukhus (n),Hospital (n),hospitaal (n),das Krankenhaus,buildings
+hut,hydda,Hytte,hut,die Hütte,buildings
+inn,värdshus (n),Kro,herberg,das Wirtshaus,buildings
+lane (town),gränd,Stræde (n),steeg,die Gasse,buildings
+legation,legation,Legation,legatie,die Gesandtschaft,buildings
+library,bibliotek (n),Bibliotek,bibliotheek,die Bibliothek,buildings
+market,marknad,Torv (n),markt,der Markt,buildings
+monument,minnesvård,Monument (n),gedenkteeken (n),das Denkmal,buildings
+path (country),stig,Sti,pad (n),der Pfad,buildings
+pavement (sidewalk),trottoar,Fortov (n),trottoir (n),"das Trottoir
+der Bürgersteig",buildings
+police station,polisstation,Politistation,politiebureau (n),die Polizeiwache,buildings
+port,hamn,Havn,haven,der Hafen,buildings
+prison,fängelse (n),Fængsel (n),gevangenis,das Gefängnis,buildings
+public toilets,toilet,Toilet (n),toilet (n),der Abort,buildings
+road (highway),lands väg,Landevej,landweg,die Landstrasse,buildings
+school,skola,Skole,school,die Schule,buildings
+square,torg (n),Plads,plein (n),der Platz,buildings
+street,gata,Gade,straat,die Strasse,buildings
+suburb,förstad,Forstad,voorstad,die Vorstadt,buildings
+theater,teater,Teater (n),schouwburg,das Theater,buildings
+tower,torn (n),Tårn (n),toren,der Turm,buildings
+town,stad,By,stad,die Stadt,buildings
+town hall,rådshus (n),Rådhus (n),stadhuis (n),das Rathaus,buildings
+university,universitet (n),Universitet (n),universiteit,die Universität,buildings
+village,by,Landsby,dorp,das Dorf,buildings
+birth,födelse,Fødsel,geboorte,die Geburt,family
+boy,gosse,Dreng,jongen,der Junge,family
+brother,broder,Broder,broeder,der Bruder,family
+brothers and sisters,syskon (pl),Søskende (pl),broers en zusters,die Geschwister (pl),family
+child,barn (n),Barn (n),kind (n),das Kind,family
+Christian name,förnamn (n),Fornavn (n),voornaam,der Vorname,family
+cousin,kusin (m & f),"Fætter (male)
+Kusine (female)","neef (male)
+nicht (female)","der Vetter (male)
+die Kusine (female)",family
+daughter,dotter,Datter,dochter,die Tochter,family
+death,död,Død,dood,der Tod,family
+divorce,skilsmässa,Skilsmisse,echtscheiding,die Scheidung,family
+family,familj,Familie,familie,die Familie,family
+father,fader,Fader,vader,der Vater,family
+gentleman,herre,Herre,heer,der Herr,family
+girl,flicka,Pige,meisje (n),das Mädchen,family
+grandfather,"farfar (patern.)
+morfar (matern.)",Bedstefader,grootvader,der Grossvater,family
+grandmother,"mormor (matern.)
+farmor (patern.)",Bedstemoder,grootmoeder,die Grossmutter,family
+husband,man,Mand,man,"der Mann
+der Gatte",family
+lady,dam,Dame,dame,die Dame,family
+man,man,Mand,man,der Mann,family
+marriage,äktenskap (n),Ægteskab (n),huwelijk (n),die Ehe,family
+mother,moder,Moder,moeder,die Mutter,family
+parents,föräldrar,Forældre,ouders,die Eltern,family
+relative,slägting,Slægtning,bloedverwant,der Verwandte,family
+sister,syster,Søster,zuster,die Schwester,family
+son,son,Søn,zoon,der Sohn,family
+surname,tillnamn (n),Efternavn (n),achternaam,der Familienname,family
+twin,tvilling,Tvilling,tweeling,der Zwilling,family
+wife,hustru,Hustru,vrouw,"die Frau
+die Gattin",family
+woman,kvinna,Kvinde,vrouw,die Frau,family
+belt,bälte (n),Bælte (n),ceintuur,der Gürtel,dress_and_toilet
+boot,känga,Støvle,laars,der Stiefel,dress_and_toilet
+braces (suspenders),hängslen (pl),Seler (pl),bretels (pl),die Hosenträger (pl),dress_and_toilet
+brush,borste,Børste,borstel,die Bürste,dress_and_toilet
+button,knapp,Knap,knoop,der Knopf,dress_and_toilet
+cap,mössa,Kasket,pet,die Mütze,dress_and_toilet
+cigar,cigarr,Cigar,sigaar,die Zigarre,dress_and_toilet
+cigarette,cigarett,Cigaret,sigaret,die Zigarette,dress_and_toilet
+clothes,kläder,Klæder,kleeren,die Kleider,dress_and_toilet
+coat,jacka,Jakke,jas,der Rock,dress_and_toilet
+collar,krage,Flip,boord,der Kragen,dress_and_toilet
+comb,kam,Kam,kam,der Kamm,dress_and_toilet
+cotton,bomull,Bomuld (n),katoen (n),die Baumwolle,dress_and_toilet
+cotton wool (absorbent cotton),bomull,Vat (n),watten,die Watte,dress_and_toilet
+dress,klädning,Kjole,jurk,das Kleid,dress_and_toilet
+fashion,mod (n),Mode,mode,die Mode,dress_and_toilet
+glove,handske,Handske,handschoen,der Handschuh,dress_and_toilet
+handkerchief,näsduk,Lommetørklæde (n),zakdoek,das Taschentuch,dress_and_toilet
+hat,hatt,Hat,hoed,der Hut,dress_and_toilet
+knickers,damkalsonger,Damebenklæder,directoire,die Schlupfhose,dress_and_toilet
+match,tändsticka,Tændstik,lucifer,das Streichholz,dress_and_toilet
+needle,nål,Nål,naald,die Nadel,dress_and_toilet
+overcoat,överrock,Frakke,overjas,die Überzieher,dress_and_toilet
+pants (underwear),kalsonger (pl),Underbukser (pl),onderbroek,die Unterhose,dress_and_toilet
+petticoat,underkjol,Underkjole,onderjurk,der Unterrock,dress_and_toilet
+pin,knappnål,Knappenål,speld,die Stechnadel,dress_and_toilet
+pipe,pipa,Pibe,pijp,die Pfeife,dress_and_toilet
+pocket,ficka,Lomme,zak,die Tasche,dress_and_toilet
+safety pin,säkerhetsnål,Sikkerhedsnål,veiligheidsspeld,der Sicherheitsnadel,dress_and_toilet
+shirt,skjorta,Skjorte,overhemd (n),das Hemd,dress_and_toilet
+shoe,sko,Sko,schoen,der Schuh,dress_and_toilet
+shoelace,skoband (n),Skobånd (n),schoenveter,das Schuhband,dress_and_toilet
+silk,silke (n),Silke,zijde,die Seide,dress_and_toilet
+skirt,kjol,Nederdel,rok,der Rock,dress_and_toilet
+sleeve,ärm,Ærme (n),mouw,der Ärmel,dress_and_toilet
+slipper,toffel,Tøffel,pantoffel,der Pantoffel,dress_and_toilet
+soap,tvål,Sæbe,zeep,die Seife,dress_and_toilet
+sock,strumpa,Sok,sok,die Socke,dress_and_toilet
+spectacles,glasögonen (pl),Briller (pl),bril (sg),die Brille (sg),dress_and_toilet
+sponge,svamp,Svamp,spons,der Schwamm,dress_and_toilet
+stick,käpp,Stok,stok,der Stock,dress_and_toilet
+stocking,strumpa,Strømpe,kous,der Strumpf,dress_and_toilet
+thread,tråd,Tråd,garen (n),der Faden,dress_and_toilet
+tie,halsduk,Slips,das,der Schlips,dress_and_toilet
+toothbrush,tandborste,Tandbørste,tandenborstel,die Zahnbürste,dress_and_toilet
+toothpaste,tandpasta,Tandpasta,tandpasta,die Zahnpasta,dress_and_toilet
+trousers,byxor (pl),Bukser (pl),broek,die Hosen (pl),dress_and_toilet
+umbrella,paraply (n),Paraply,paraplu,der Regenschirm,dress_and_toilet
+vest,undertröja,Undertrøje,hemd (n),das Unterhemd,dress_and_toilet
+waistcoat,väst,Vest,vest (n),die Weste,dress_and_toilet
+watch,klocka,Ur (n),horloge (n),die Uhr,dress_and_toilet
+wool,ull,Uld,wol,die Wolle,dress_and_toilet
+alarm clock,väckarklocka,Vækkeur (n),wekker,der Wecker,home
+armchair,länstol,Lænestol,leuningstoel,der Lehnstuhl,home
+ash,aska,Aske,asch,die Asche,home
+ash tray,askopp,Askebæger (n),aschbakje (n),der Aschenbecher,home
+balcony,balkong,Balkon,balkon (n),der Balkon,home
+basket,korg,Kurv,korf,der Korb,home
+bath,bad (n),Bad (n),bad (n),das Bad,home
+bed,säng,Seng,bed (n),das Bett,home
+bedroom,sovrum (n),Sovekammer (n),slaapkamer,das Schlafzimmer,home
+bell (door),ringklocka,Klokke,bel,die Klingel,home
+blanket,filt,Tæppe (n),deken,die Decke,home
+blind (roller),rullgardin,Rullegardin (n),rolgordijn (n),die Rollgardine,home
+box (chest),kista,Kiste,kist,die Kiste,home
+broom,kvast,Kost,bezem,der Besen,home
+bucket,ämbar (n),Spand,emmer,der Eimer,home
+candle,ljus (n),Lys (n),kaars,die Kerze,home
+carpet,matta,Tæppe (n),tapijt (n),der Teppich,home
+ceiling,tak (n),Loft (n),plafond (n),die Decke,home
+cellar,källare,Kælder,kelder,der Keller,home
+chair,stol,Stol,stoel,der Stuhl,home
+chamber pot,nattkärl (n),Natpotte,kamerpot,der Nachttopf,home
+chimney,skorsten,Skorsten,schoorsteen,der Schornstein,home
+corner,hörn (n),Hjørne (n),hoek,die Ecke,home
+cupboard,skåp (n),Skab (n),kast,der Schrank,home
+curtain,gardin,Gardin (n),gordijn (n),"der Vorhang
+die Gardine",home
+cushion,kudde,Pude,kussen (n),das Kissen,home
+door,dörr,Dør,deur,die Tür,home
+drawer,låda,Skuffe,lade,die Schublade,home
+fire,eld,Ild,vuur (n),das Feuer,home
+flame,flamma,Flamme,vlam,die Flamme,home
+flat,våning,Lejlighed,étage-woning,die Wohnung,home
+floor,golv (n),Gulv (n),vloer,der Fussboden,home
+flower,blomma,Blomst,bloem,die Blume,home
+furniture,möbler (pl),Møbler (pl),meubelen (pl),die Möbel (pl),home
+garden,trädgård,Have,tuin,der Garten,home
+ground floor,nedersta våning,Stueetage,gelijkvloers (n),das Erdgeschoss,home
+hearth,eldstad,Arnested (n),haard,der Herd,home
+house,hus (n),Hus (n),huis (n),das Haus,home
+iron (flat),strykjärn (n),Strygejern (n),strijkijzer (n),das Bügeleisen,home
+key,nyckel,Nøgle,sleutel,der Schlüssel,home
+kitchen,kök (n),Køkken (n),keuken,die Küche,home
+lamp,lampa,Lampe,lamp,die Lampe,home
+lavatory (toilet),W.C. (pron. vay-say),Toilet (n),W.C. (pron. vay-say),der Abort,home
+lock,lås (n),Lås,slot (n),das Schloss,home
+mattress,madrass,Madras,matras,die Matratze,home
+methylated spirit,denaturerad sprit,Sprit,brand-spiritus,der Brenn-spiritus,home
+mirror,spegel,Spejl (n),spiegel,der Spiegel,home
+oven,ugn,Ovn,oven,der Ofen,home
+pantry,skafferi (n),Spisekammer (n),provisiekamer,die Speisekammer,home
+paper basket,papperskorg,Papirkurv,prullemand,der Papierkorb,home
+paraffin (kerosene),fotogen (n),Petroleum,petroleum,das Petroleum,home
+picture,tavla,Billede (n),schilderij (n),das Bild,home
+pillow,huvudkudde,Pude,oorkussen (n),das Kopfkissen,home
+"pipe (water, etc.)",rör (n),Rør (n),buis,die Röhre,home
+roof,tak (n),Tag (n),dak (n),das Dach,home
+room,rum (n),Værelse (n),kamer,das Zimmer,home
+scales,våg,Vægt,weegschaal,die Wage,home
+sheet,lakan (n),Lagen (n),laken (n),"das Bettuch
+das Bettlaken",home
+shovel,skyffel,Skovl,schop,die Schaufel,home
+smoke,rök,Røg,rook,der Rauch,home
+stairs,trappa,Trappe,trap,die Treppe,home
+steam,ånga,Damp,stoom,der Dampf,home
+"story, storey",våning,Etage,verdieping,der Stock,home
+table,bord (n),Bord (n),tafel,der Tisch,home
+tap,kran,Hane,kraan,der Hahn,home
+towel,handduk,Håndklæde (n),handdoek,das Handtuch,home
+wall (structure),mur,Mur,muur,die Mauer,home
+wall (partition),vägg,Væg,wand,die Wand,home
+window,fönster (n),Vindue (n),raam (n),das Fenster,home
+yard,gård,Gård,binnenplaats,der Hof,home
+bacon,fläsk (n),Bacon,rookspek (n),der Speck,food_and_drink
+beef,oxkött (n),Oksekød (n),rundvleesch (n),das Rindfleisch,food_and_drink
+beer,öl,Øl (n),bier (n),das Bier,food_and_drink
+beverage,dryck,Drik,drank,das Getränk,food_and_drink
+brandy,konjak,Cognac,cognac,der Kognak,food_and_drink
+bread,bröd (n),Brød (n),brood (n),das Brot,food_and_drink
+breakfast,frukost,Morgenmad,ontbijt (n),das Frühstück,food_and_drink
+butter,smör (n),Smør (n),boter,die Butter,food_and_drink
+cake,kaka,Kage,koek,der Kuchen,food_and_drink
+cheese,ost,Ost,kaas,der Käse,food_and_drink
+chicken,kyckling,Kylling,kip,das Huhn,food_and_drink
+cider,äppelvin (n),Æblevin (n),appelwijn,der Apfelwein,food_and_drink
+coffee,kaffe (n),Kaffe,koffie,der Kaffee,food_and_drink
+cream,grädde,Fløde,room,der Rahm,food_and_drink
+whipped cream,vispadgrädde,Flødeskum (n),slagroom,die Schlagsahne,food_and_drink
+egg,ägg (n),Æg (n),ei (n),das Ei,food_and_drink
+boiled egg,koktaägg,kogt Æg,gekookt ei,gekochtes Ei,food_and_drink
+fried egg,stäkta ägg,Spejlæg,gebakken ei,Spiegelei,food_and_drink
+evening meal,aftonmål,Aftensmad,avondeeten (n),das Abendessen,food_and_drink
+fat,fett (n),Fedt (n),vet (n),das Fett,food_and_drink
+flour,mjöl (n),Mel (n),meel (n),das Mehl,food_and_drink
+ham,skinka,Skinke,ham,der Schinken,food_and_drink
+honey,honing,Honning,honing,der Honig,food_and_drink
+ice cream,glace,Is,roomijs (n),das Eis,food_and_drink
+jam,sylt (n),Syltetøj (n),jam,die Konfitüre,food_and_drink
+meat,kött (n),Kød (n),vleesch (n),das Fleisch,food_and_drink
+midday meal,middag,Middag,middagmaal (n),das Mittagessen,food_and_drink
+milk,mjölk,Mælk,melk,die Milch,food_and_drink
+mustard,senap,Sennep,mosterd,der Senf,food_and_drink
+mutton,fårkött (n),Fårekød (n),schapenvleesch (n),das Hammelfleisch,food_and_drink
+oil,olja,Olie,olie,das Öl,food_and_drink
+pepper,peppar,Peber (n),peper,der Pfeffer,food_and_drink
+pork,fläsk (n),Svinekød (n),varkensvleesch (n),das Schweinefleisch,food_and_drink
+roll,bulle,Rundstykke (n),broodje (n),"das Brötchen
+die Semmel",food_and_drink
+salad,sallad,Salat,salade,der Salat,food_and_drink
+salt,salt (n),Salt (n),zout (n),das Salz,food_and_drink
+sandwich,smörgås,Smørrebrød (n),boterhammetje (n),das belegte Brötchen,food_and_drink
+sauce,sås,Sauce,saus,die Sosse,food_and_drink
+sausage,korv,Pølse,worst,die Wurst,food_and_drink
+soup,soppa,Suppe,soep,die Suppe,food_and_drink
+sugar,socker (n),Sukker (n),suiker,der Zucker,food_and_drink
+tea,te (n),Te,thee,der Tee,food_and_drink
+veal,kalvkött (n),Kalvekød (n),kalfsvleesch (n),das Kalbfleisch,food_and_drink
+vegetables,grönsaker (pl),Grøntsager (pl),groente,das Gemüse,food_and_drink
+vinegar,ättika,Eddike,azijn,der Essig,food_and_drink
+wine,vin (n),Vin (n),wijn,der Wein,food_and_drink
+basin,skål,Kumme,bekken (n),das Becken,eating_and_cooking
+bottle,flaska,Flaske,flesch,die Flasche,eating_and_cooking
+can opener,burköpsnarre,Dåseoplukker,blikopener,der Büchsenöffner,eating_and_cooking
+coffee pot,kaffekanna,Kaffekande,koffiepot,die Kaffeekanne,eating_and_cooking
+corkscrew,korkskruv,Proptrækker,kurkentrekker,der Korkenzieher,eating_and_cooking
+cup,kopp,Kop,kopje (n),die Tasse,eating_and_cooking
+dish,fat (n),Fad (n),schotel,die Schüssel,eating_and_cooking
+fork,gaffel,Gaffel,vork,die Gabel,eating_and_cooking
+frying pan,stekpanna,Stegepande,braadpan,die Bratpfanne,eating_and_cooking
+glass,glas (n),Glas (n),glas (n),das Glas,eating_and_cooking
+jug,kruka,Kande,kruik,der Krug,eating_and_cooking
+kettle,kittel,Kedel,ketel,der Kessel,eating_and_cooking
+knife,kniv,Kniv,mes (n),das Messer,eating_and_cooking
+lid,lock (n),Låg (n),deksel (n),der Deckel,eating_and_cooking
+napkin,servet,Serviet,servet (n),die Serviette,eating_and_cooking
+plate,tallrik,Tallerken,bord (n),der Teller,eating_and_cooking
+saucepan,kastrull,Kasserolle,stoofpan,der Kochtopf,eating_and_cooking
+saucer,tefat (n),Underkop,schoteltje (n),die Untertasse,eating_and_cooking
+spoon,sked,Ske,lepel,der Löffel,eating_and_cooking
+table cloth,borddukk,Borddug,tafellaken (n),das Tischtuch,eating_and_cooking
+teapot,tekanna,Tepotte,theepot,die Teekanne,eating_and_cooking
+tin (can) opener,burköppsnare,Dåseoplukker,blikopener,der Büchsenöffner,eating_and_cooking
+axe,yxa,Økse,bijl,die Axt,tools
+board,bräde (n),Bræt (n),plank,das Brett,tools
+cartridge,patron,Patron,patroon,die Patrone,tools
+chisel,mejsel,Mejsel,beitel,der Meissel,tools
+file,fil,Fil,vijl,die Feile,tools
+gimlet,borr,Bor (n),boor,der Bohrer,tools
+gun,gevär (n),Gevær (n),geweer (n),das Gewehr,tools
+hammer,hammare,Hammer,hamer,der Hammer,tools
+hoe,hacka,Hakke,schoffel,die Hacke,tools
+hook (fishing),metkrok,Medekrog,vischhaak,der Angelhaken,tools
+ladder,stege,Stige,ladder,die Leiter,tools
+line (fishing),metrev,Medesnøre (n),vischlijn,die Angelleine,tools
+nail,spik,Søm (n),spijker,der Nagel,tools
+net,nät (n),Net (n),net (n),das Netz,tools
+nut,mutter,Møtrik,moer,die Mutter,tools
+pincers,tång,Tang,nijptang,die Zange,tools
+plane,hyvel,Høvl,schaaf,der Hobel,tools
+"plow, plough",plog,Plov,ploeg,der Pflug,tools
+rod (fishing),metspö (n),Medestang,hengel,die Angelrute,tools
+saw,såg,Sav,zaag,die Säge,tools
+scissors,sax,Saks,schaar,die Schere,tools
+screw,skruv,Skrue,schroef,die Schraube,tools
+screw driver,skruvmejsel,Skruetrækker,schroevendraaier,der Schraubenzieher,tools
+scythe,lie,Le,zeis,die Sense,tools
+spade,spade,Spade,spade,der Spaten,tools
+"spanner, wrench",skruvnyckel,Skruenøgle,schroevedraaier,der Schraubenschlüssel,tools
+spring,fjäder,Fjeder,veer,die Feder,tools
+string,snöre (n),Snor,koord,die Schnur,tools
+tools,verktyg (n),Værktøj (n),werktuig (n),die Werkzeug,tools
+wire,tråd,Tråd,draad,der Draht,tools
+actor,skådespelare,Skuespiller,tooneelspeler,der Schauspieler,vocations_and_shops
+author,författare,Forfatter,schrijver,der Schriftsteller,vocations_and_shops
+baker,bagare,Bager,bakker,der Bäcker,vocations_and_shops
+bank,bank,Bank,bank,die Bank,vocations_and_shops
+bookseller,bokhandlare,Boghandler,boekhandelaar,der Buchhändler,vocations_and_shops
+bookshop,bokhandel,Boghandel,boekenwinkel,die Buchhandlung,vocations_and_shops
+butcher,slaktare,Slagter,slager,der Metzger,vocations_and_shops
+café,café (n),Kafé,café (n),"das Café
+das Kaffeehaus",vocations_and_shops
+"chemist (pharmacist), druggist",apotekare,Apoteker,apotheker,der Apotheker,vocations_and_shops
+"chemist's shop, drug store",apotek (n),Apotek,apotheek,die Apotheke,vocations_and_shops
+clergyman,präst,Præst,geestelijke,"der Pfarrer
+der Geistliche",vocations_and_shops
+clerk,kontorist,Kontorist,klerk,der Angestellte,vocations_and_shops
+confectionery,konditori (n),Konditori (n),suikerbakkerij,die Konditorei,vocations_and_shops
+cook (female),kokerska,Kokkepige,keukenmeid,die Köchin,vocations_and_shops
+customer,kund,Kunde,klant,der Kunde,vocations_and_shops
+dairy,mjölkbod,Mejeri (n),melkinrichting,das Michgeschäft,vocations_and_shops
+dentist,tandläkare,Tandlæge,tandarts,der Zahnarzt,vocations_and_shops
+doctor,läkare,Læge,dokter,"der Arzt
+der Doktor",vocations_and_shops
+engineer,ingenjör,Ingeniør,ingenieur,der Ingenieur,vocations_and_shops
+gardener,trädgårdsmästare,Gartner,tuinman,der Gärtner,vocations_and_shops
+hairdresser,hårfrisör,Frisør,kapper,der Frisör,vocations_and_shops
+jeweler,juvelerare,Juvelér,juwelier,der Juwelier,vocations_and_shops
+journalist,journalist,Journalist,journalist,der Journalist,vocations_and_shops
+judge,domare,Dommer,rechter,der Richter,vocations_and_shops
+laundry,tvättinrättning,Vaskeri (n),wasscherij,die Waschanstalt,vocations_and_shops
+lawyer,advokat,Sagfører,advocaat,der Rechtsanwalt,vocations_and_shops
+mechanic,montör,Mekaniker,mecanicien,der Mechaniker,vocations_and_shops
+merchant,köpman,Købmand,koopman,der Kaufmann,vocations_and_shops
+milliner,modist,Modehandlerinde,modiste,die Modistin,vocations_and_shops
+musician,musiker,Musiker,muzikant,der Musiker,vocations_and_shops
+notary,notarie,Notar,notaris,der Notar,vocations_and_shops
+nurse (hospital),sjuksköterska,Sygeplejerske,verpleegster,die Krankenschwester,vocations_and_shops
+officer,officer,Officer,officier,der Offizier,vocations_and_shops
+official,ämbetsman,Embedsmand,ambtenaar,der Beamte,vocations_and_shops
+painter,målare,Maler,schilder,der Maler,vocations_and_shops
+peasant,bonde,Bonde,boer,der Bauer,vocations_and_shops
+photographer,fotograf,Fotograf,fotograaf,der Photograph,vocations_and_shops
+policeman,poliskonstapel,Politibetjent,politieagent,"der Schutzmann
+der Schupo",vocations_and_shops
+"postman, mail man",brevbärare,Postbud,postbode,der Briefträger,vocations_and_shops
+publisher,förläggare,Forlægger,uitgever,Der Verleger,vocations_and_shops
+servant,tjänare,Tjener,dienstbode,der Dienstbote,vocations_and_shops
+shoemaker,skomakare,Skomager,schoenmaker,der Schuhmacher,vocations_and_shops
+shop (store),butik,Butik,winkel,der Laden,vocations_and_shops
+singer,sängare,Sanger,zanger,der Sänger,vocations_and_shops
+smith,smed,Smed,smid,der Schmied,vocations_and_shops
+soldier,soldat,Soldat,soldaat,der Soldat,vocations_and_shops
+stationery store,pappershandel,Papirhandel,kantoorboekhandel,die Schreibwarenhandlung,vocations_and_shops
+surgeon,kirurg,Kirurg,chirurg,der Chirurg,vocations_and_shops
+tailor,skräddare,Skrædder,kleermaker,der Schneider,vocations_and_shops
+teacher,lärare,Lærer,onderwijzer,der Lehrer,vocations_and_shops
+traveler,resande,Rejsende,reiziger,der Reisende,vocations_and_shops
+typist (female),maskinskriverska,Maskinskriverske,typiste,die Typistin,vocations_and_shops
+watchmaker,urmakare,Urmager,horlogemaker,der Uhrmacher,vocations_and_shops
+workman,arbetare,Arbejder,arbeider,der Arbeiter,vocations_and_shops
+Africa,Afrika,Afrika,Afrika,Afrika,countries_and_peoples
+America,Amerika,Amerika,Amerika,Amerika,countries_and_peoples
+an American,en amerikan,en Amerikaner,een Amerikaan,ein Amerikaner,countries_and_peoples
+Argentina,Argentina,Argentina,Argentinië,Argentinien,countries_and_peoples
+an Argentine,en Argentinare,En Argentiner,een Argentijn,ein Argentinier,countries_and_peoples
+Asia,Asien,Asien,Azië,Asien,countries_and_peoples
+Austria,Österrike,Østrig,Oostenrijk,Österreich,countries_and_peoples
+Belgium,Belgien,Belgien,België,Belgien,countries_and_peoples
+a Belgian,en belgier,en Belgier,een Belg,ein Belgier,countries_and_peoples
+Brazil,Brasilien,Brasilien,Brazilie,Brasilien,countries_and_peoples
+a Brazilian,en Brasilianare,en Brasilianer,een Braziliaan,ein Brasilianer,countries_and_peoples
+China,Kina,Kina,China,China,countries_and_peoples
+a Chinese,en kines,en Kineser,een Chinees,ein Chinese,countries_and_peoples
+Denmark,Danmark,Danmark,Denemarken,Dänemark,countries_and_peoples
+a Dane,en dansk,en Dansker,een Deen,ein Däne,countries_and_peoples
+England,England,England,Engeland,England,countries_and_peoples
+an Englishman,en engelsman,en Englænder,een Engelschman,ein Engländer,countries_and_peoples
+Europe,Europa,Europa,Europa,Europa,countries_and_peoples
+a European,en europé,en Europæer,een Europeaan,ein Europäer,countries_and_peoples
+France,Frankrike,Frankrig,Frankrijk,Frankreich,countries_and_peoples
+a Frenchman,en fransman,En Franskmand,een Franschman,ein Franzose,countries_and_peoples
+Germany,Tyskland,Tyskland,Duitsland,Deutschland,countries_and_peoples
+a German,en tysk,en Tysker,een Duitscher,ein Deutscher,countries_and_peoples
+Great Britain,Storbritannien,Storbritannien,Groot-Brittannië,Grossbritannien,countries_and_peoples
+Greece,Grekland,Grækenland,Griekenland,Griechenland,countries_and_peoples
+a Greek,en grek,en Græker,een Griek,ein Grieche,countries_and_peoples
+Holland,Holland,Holland,Holland,Holland,countries_and_peoples
+a Dutchman,en holländare,en Hollænder,"een Hollander
+een Nederlander",ein Holländer,countries_and_peoples
+Hungary,Ungern,Ungarn,Hongarije,Ungarn,countries_and_peoples
+India,Indien,Indien,Indië,Indien,countries_and_peoples
+Ireland,Irland,Irland,Ierland,Irland,countries_and_peoples
+an Irishman,en irländare,en Irlænder,een Ier,ein Ire,countries_and_peoples
+an Italian,en italienare,en Italiener,een Italiaan,ein Italiener,countries_and_peoples
+Italy,Italien,Italien,Italië,Italien,countries_and_peoples
+Japan,Japan,Japan,Japan,Japan,countries_and_peoples
+a Japanese,en japanes,en Japaner,een Japanees,ein Japaner,countries_and_peoples
+Norway,Norge,Norge,Noorwegen,Norwegen,countries_and_peoples
+a Norwegian,en norrman,en Nordmand,een Noor,ein Norweger,countries_and_peoples
+Poland,Polen,Polen,Polen,Polen,countries_and_peoples
+a Pole,en polak,en Polak,een Pool,ein Pole,countries_and_peoples
+Portugal,Portugal,Portugal,Portugal,Portugal,countries_and_peoples
+a Portuguese,en portugis,en Portugiser,een Portugees,ein Portugiese,countries_and_peoples
+Russia,Ryssland,Rusland,Rusland,Russland,countries_and_peoples
+a Russian,en ryss,en Russer,een Rus,ein Russe,countries_and_peoples
+Scotland,Skottland,Skotland,Schotland,Schottland,countries_and_peoples
+a Scotsman,en skotte,en Skotte,een Schot,ein Schotte,countries_and_peoples
+Spain,Spanien,Spanien,Spanje,Spanien,countries_and_peoples
+a Spaniard,en spanior,en Spanier,een Spanjaard,ein Spanier,countries_and_peoples
+Sweden,Sverige,Sverrig,Zweden,Schweden,countries_and_peoples
+a Swede,en svensk,en Svensker,een Zweed,ein Schwede,countries_and_peoples
+Switzerland,Schweiz,Svejts,Zwitserland,die Schweiz,countries_and_peoples
+a Swiss,en schweizare,en Svejtser,een Zwitser,ein Schweizer,countries_and_peoples
+Turkey,Turkiet,Tyrkiet,Turkije,die Türkei,countries_and_peoples
+United States,Förenta Staterna,de forenede Stater,de Verenigde Staten,die Vereinigten Staaten,countries_and_peoples
+address,adress,Adresse,adres (n),"die Adresse
+die Anschrift",reading_and_writing
+blotting paper,läskpapper (n),Trækpapier (n),vloeipapier (n),das Löschpapier,reading_and_writing
+book,bok,Bog,boek (n),das Buch,reading_and_writing
+"copy (of book, etc.)",exemplar (n),Eksemplar (n),exemplaar (n),das Exemplar,reading_and_writing
+"copy (of letter, etc.)",kopia,Kopi,copie,die Kopie,reading_and_writing
+date,datum (n),Datum,datum,das Datum,reading_and_writing
+dictionary,ordbok,Ordbog,woordenboek (n),das Wörterbuch,reading_and_writing
+edition,upplaga,Oplag (n),uitgave,die Auflage,reading_and_writing
+envelope,kuvert (n),Konvolut,enveloppe,"das Kuvert
+der Briefumschlag",reading_and_writing
+eraser (rubber),gummi (n),Viskelæder (n),gummi,der Radiergummi,reading_and_writing
+fountain pen,reservoirpenna,Fyldepen,vulpenhouder,die Füllfeder,reading_and_writing
+ink,bläck (n),Blæk (n),inkt,die Tinte,reading_and_writing
+letter,brev (n),Brev (n),brief,der Brief,reading_and_writing
+"mailbox, letter box",brevlåda,Brevkasse,brievenbus,der Briefkasten,reading_and_writing
+map,karta,Landkort (n),landkaart,die Karte,reading_and_writing
+newspaper,tidning,Avis,krant,die Zeitung,reading_and_writing
+novel,roman,Roman,roman,der Roman,reading_and_writing
+page,sida,Side,bladzijde,die Seite,reading_and_writing
+paper,papper (n),Papir (n),papier (n),das Papier,reading_and_writing
+parcel,paket (n),Pakke,pakje (n),das Paket,reading_and_writing
+pen,penna,Pen,pen,die Feder,reading_and_writing
+pencil,blyertspenna,Blyant,potlood (n),der Bleistift,reading_and_writing
+periodical,tidskrift,Tidsskrift (n),tijdschrift (n),die Zeitschrift,reading_and_writing
+postage,porto (n),Porto (n),porto (n),"das Porto
+die Postgebühr",reading_and_writing
+postcard,brevkort (n),Brevkort (n),briefkaart,die Postkarte,reading_and_writing
+post office,postkontor (n),Posthus (n),postkantoor (n),das Postamt,reading_and_writing
+shorthand,stenografi,Stenografi,snelscrift (n),die Kurzschrift,reading_and_writing
+signature,underskrift,Underskrift,handteekening,die Unterschrift,reading_and_writing
+stamp,frimärke (n),Frimærke (n),postzegel,die Briefmarke,reading_and_writing
+typewriter,skrivmaskin,Skrivemaskine,schrijfmachine,die Schreibmaschine,reading_and_writing
+bath,bad (n),Bad (n),bad (n),das Bad,hotel_and_restaurant
+bill,räkning,Regning,rekening,die Rechnung,hotel_and_restaurant
+chambermaid,städerska,Stuepige,kamermeid,das Zimmermädchen,hotel_and_restaurant
+change,småpengar (pl),Småpenge (pl),kleingeld (n),das Kleingeld,hotel_and_restaurant
+cloakroom,garderob,Toilet,garderobe,die Garderobe,hotel_and_restaurant
+dining room,matsal,Spisesal,eetzaal,der Speisesaal,hotel_and_restaurant
+hotel,hotel (n),Hotel (n),hotel (n),das Hotel,hotel_and_restaurant
+"lift, elevator",hiss,Elevator,lift,"der Lift
+der Fahrstuhl",hotel_and_restaurant
+manager,direktör,Bestyrer,directeur,der Direktor,hotel_and_restaurant
+menu,matsedel,Spiseseddel,spijskaart,die Speisekarte,hotel_and_restaurant
+office,kontor (n),Kontor (n),Kantoor (n),das Büro,hotel_and_restaurant
+porter,portier,Portier,portier,der Portier,hotel_and_restaurant
+receipt,kvitto (n),Kvittering,kwitantie,die Quittung,hotel_and_restaurant
+restaurant,restaurant,Restaurant,restaurant (n),das Restaurant,hotel_and_restaurant
+tip,drickspengar (pl),Drikkepenge (pl),fooi,das Trinkgeld,hotel_and_restaurant
+waiter,kypare,Tjener,kellner,der Kellner,hotel_and_restaurant
+arrival,ankomst,Ankomst,aankomst,die Ankunft,train
+baggage,bagage (n),Bagage,bagage,das Gepäck,train
+baggage car,bagagevagn,Bagagevogn,bagagewagen,der Gepäckwagen,train
+booking office,biljettkontor (n),Billetkontor (n),plaatsbureau (n),der Fahrkartenschalter,train
+cloakroom,garderob,Garderobe,bagage-depot (n),die Gepäckabgabe,train
+"coach, car",vagn,Waggon,wagon,der Wagen,train
+compartment,kupé,Kupé,coupé,"das Kupé
+das Abteil",train
+connection,förbindelse,Forbindelse,aansluiting,die Verbindung,train
+customs,tull,Told,douane,der Zollamt,train
+departure,avresa,Afgang,vertrek (n),die Abfahrt,train
+engine,lokomotiv (n),Lokomotiv (n),locomotief,die Lokomotive,train
+entrance,ingång,Indgang,ingang,der Eingang,train
+exit,utgång,Udgang,uitgang,die Ausgang,train
+frontier,gräns,Grænse,grens,die Grenze,train
+guard,konduktör,Konduktør,conducteur,der Schaffner,train
+"information bureau, inquiry office",upplysningskontor (n),Oplysningskontor (n),informatiebureau (n),die Auskunftsstelle,train
+passenger,passagerare,Passager,passagier,der Passagier,train
+passport,pass (n),Pas (n),paspoort (n),der Pass,train
+platform,perrong,Perron,perron (n),der Bahnsteig,train
+porter,bärare,Drager,kruier,der Gepäckträger,train
+railway,järnväg,Jernbane,spoorweg,die Eisenbahn,train
+seat,plats,Plads,plaats,der Platz,train
+signal cord,nödbroms,Nødbremse,noodrem,die Notbremse,train
+sleeping car,sovvagn,Sovevogn,slaapwagen,Die Schlafwagen,train
+smokers,rökare,Rygere,rookcoupé,die Raucherabteil,train
+station,station,Station,station (n),der Bahnhof,train
+station master,stationsinspektor,Stationforstander,stationschef,der Bahnhofsvorsteher,train
+stop,halt,Holdeplads,halte,die Haltestelle,train
+suitcase,kappsäck,Håndkuffert,valies (n),der Handkoffer,train
+ticket,biljett,Billet,kaartje (n),die Fahrkarte,train
+ticket (return),retur,retur,retour,retour,train
+time table,tidtabell,Køreplan,spoorboekje (n),der Fahrplan,train
+train,tåg (n),Tog (n),trein,der Zug,train
+fast train,snelltåg,Iltog Eksprestog,sneltrein,"der Eilzug
+der D-zug",train
+slow train,persontåg,Persontog,boemeltrein,der Personenzug,train
+trunk,koffert,Kuffert,koffer,der Koffer,train
+visa,visa,Visum (n),visum (n),das Visum,train
+waiting room,väntsal,Ventesal,wachtkamer,das Wartesaal,train
+anchor,ankare (n),Anker (n),anker (n),der Anker,ship
+boat,båt,Båd,boot,das Boot,ship
+bow,bog,Bov,boeg,der Bug,ship
+bridge,brygga,Bro,brug,die Brücke,ship
+cabin,kajuta,Kahyt,kajuit,die Kabine,ship
+captain,kapten,Kaptajn (n),kapitein,der Kapitän,ship
+compass,kompass,Kompas (n),kompas (n),der Kompass,ship
+crew,besättning,Mandskab (n),bemanning,die Mannschaft,ship
+deck,däck (n),Dæk (n),dek (n),das Deck,ship
+dock,docka,Dok,dok (n),das Dock,ship
+flag,flagga,Flag (n),vlag,die Flagge,ship
+gangway,landgång,Landgang,loopplank,die Laufplanke,ship
+hold,"lastrum (n)
+köl","Lastrum (n)
+Køl","scheepsruim (n)
+kiel","der Laderaum
+der Kiel",ship
+lifebelt,räddningsbälte (n),Redningsbælte (n),reddingsgordel,der Rettungsgürtel,ship
+lifeboat,räddningsbåt,Redningsbåd,reddingsboot,das Rettungsboot,ship
+lighthouse,fyrtorn (n),Fyrtårn (n),vuurtoren,der Leuchtturm,ship
+mast,mast,Mast,mast,der Mast,ship
+oar,åra,Åre,roeiriem,das Ruder,ship
+propeller,skruv,Skrue,schroef,die Schraube,ship
+purser,intendent,Hovmester,hofmeester,der Zahlmeister,ship
+rope,rep (n),Reb (n),touw (n),das Tau,ship
+rudder,roder (n),Ror (n),roer (n),das Ruder,ship
+sail,segel (n),Sejl (n),zeil (n),das Segel,ship
+sailor,sjöman,Sømand,zeeman,der Seemann,ship
+seasickness,sjösjuka,Søsyge,zeeziekte,die Seekrankheit,ship
+ship,skepp (n),Skib (n),schip (n),das Schiff,ship
+stern,akter,Agterende,achtersteven (n),der Hintersteven,ship
+tug,bogserbåt,Bugserbåd,sleepboot,der Schlepper,ship
+wharf,kaj,Kaj,kaai,der Kai,ship
+axle,axel,Aksel,as,die Achse,motor_and_bicycle
+bearing,lager (n),Leje (n),drager,das Lager,motor_and_bicycle
+"bend, curve (road)",kurva,Sving (n),hoek,die Kurve,motor_and_bicycle
+bicycle,cykel,Cykel,fiets,das Fahrrad,motor_and_bicycle
+bonnet,motorhuv,Motorhjælm,motorkap,die Haube,motor_and_bicycle
+brake,broms,Bremse,rem,die Bremse,motor_and_bicycle
+bulb,lampa,Pære,lamp,die Birne,motor_and_bicycle
+bumper,koffångare,Kofanger,schokbreker,der Stossfänger,motor_and_bicycle
+car (automobile),bil,Bil,auto,"das Auto
+der Wagen",motor_and_bicycle
+carburetor,förgasare,Karburator,carburator,der Vergaser,motor_and_bicycle
+chain,kedja,Kæde,ketting,die Kette,motor_and_bicycle
+clutch,koppling,Kobling,koppeling,die Kupplung,motor_and_bicycle
+crossroad,korsväg,Korsvej,kruispunt (n),die Strassenkreuzung,motor_and_bicycle
+distributor,fördelare,Fordeler,verdeeler,der Verteiler,motor_and_bicycle
+driving license,körkort (n),Koretilladelse,rijbewijs (n),der Führerschein,motor_and_bicycle
+fine,böter (pl),Bøde,boete,die Busse,motor_and_bicycle
+gear,växel,Gear,gier,der Gang,motor_and_bicycle
+grade crossing,järnvägsövergång,Togoverskæring,overweg,der Bahnübergang,motor_and_bicycle
+headlight,strålkastare,Forlygte,koplicht (n),der Scheinwerfer,motor_and_bicycle
+hood,sufflett,Kaleche,kap,das Verdeck,motor_and_bicycle
+horn,signalhorn (n),Signalhorn (n),claxon,die Hupe,motor_and_bicycle
+horsepower,hästkraft,Hestekraft,paardekracht,die Pferdestärke,motor_and_bicycle
+ignition,tändning,Tænding,ontsteking,die Zündung,motor_and_bicycle
+insurance,försäkring,Forsikring,verzekering,die Versicherung,motor_and_bicycle
+jack,domkraft,Donkraft,krik,der Heber,motor_and_bicycle
+license plate,nummerplåt,Nummerplade,numberbord (n),das Nummernschild,motor_and_bicycle
+motorcycle,motorcykel,Motorcykle,motorfiets,das Motorrad,motor_and_bicycle
+mudguard,stänkskärm,Stænkskærm,spatbord (n),der Kotflügel,motor_and_bicycle
+pedal,pedal,Pedal,pedaal (n),das Pedal,motor_and_bicycle
+"petrol, gasoline",bensin,Benzin,benzine,das Benzin,motor_and_bicycle
+piston,pistong,Stempel (n),piston,der Kolben,motor_and_bicycle
+plug,tändstift (n),Tændrør (n),bougie,die Kerze,motor_and_bicycle
+pressure,tryck (n),Tryk (n),druk,der Druck,motor_and_bicycle
+pump,pump,Pumpe,pomp,die Pumpe,motor_and_bicycle
+radiator,kylare,Køler,koeler,der Kühler,motor_and_bicycle
+saddle,sadel,Sadel,zadel (n),der Sattel,motor_and_bicycle
+spark,gnista,Gnist,vonk,der Funke,motor_and_bicycle
+speed,fart,Fart,snelheid,die Geschwindigkeit,motor_and_bicycle
+speed limit,hastighetsbegräns,Hastighedsbegrænse,snelheidsgrens,die Höchstgeschwindigkeit,motor_and_bicycle
+starter,självstartare,Selvstarter,starter,der Anlasser,motor_and_bicycle
+starting handle (crank),startväv,Startsving (n),slinger,die Handkurbel,motor_and_bicycle
+steering wheel,ratt,Rat (n),stuurrad (n),das Steuerrad,motor_and_bicycle
+tank,tank,Tank,reservoir (n),der Behälter,motor_and_bicycle
+truck,lastbil,Lastvogn,vrachtauto,das Lastauto,motor_and_bicycle
+tube,inerring,Slange,binnenband,der Schlauch,motor_and_bicycle
+tire,ring,Dæk (n),band,der Reifen,motor_and_bicycle
+valve,ventil,Ventil,ventiel,das Ventil,motor_and_bicycle
+wheel,hjul (n),Hjul (n),wiel (n),das Rad,motor_and_bicycle
+accident (mishap),olyckshändelse,Ulykkestilfælde (n),ongeval (n),der Unfall,general
+accident (chance event),händelse,Tilfælde (n),toeval (n),der Zufall,general
+account (report),berättelse,Beretning,bericht (n),der Bericht,general
+action,handling,Handling,handeling,die Handlung,general
+advantage,fördel,Fordel,voordeel (n),der Vorteil,general
+advertisement,annons,Annonce,"annonce
+advertentie","die Annonce
+das Inserat",general
+advice,råd (n),Råd (n),raad,der Rat,general
+age (length of life),ålder,Alder,leeftijd,das Alter,general
+allusion,hänsyftning,Hentydning,zinspeling,die Anspielung,general
+amount,belopp (n),Beløb (n),bedrag (n),der Betrag,general
+anger,vrede,Vrede,toorn,"der Ärger
+der Zorn",general
+angle,vinkel,Vinkel,hoek,der Winkel,general
+answer,svar (n),Svar (n),antwoord (n),die Antwort,general
+apology,ursäkt,Undskyldning,verontschuldiging,die Entschuldigung,general
+approval,bifall (n),Bifald (n),bijval,der Beifall,general
+army,armé,Hær,leger (n),"die Armee
+das Heer",general
+art,konst,Kunst,kunst,die Kunst,general
+attack,anfall (n),Angreb (n),aanval,"der Anfall
+der Angriff",general
+attempt,försök (n),Forsøg (n),poging,der Versuch,general
+attraction,dragningskraft,Tiltrækningskraft,aantrekkingskracht,die Anziehungskraft,general
+average,genomsnitt (n),Gennemsnit (n),gemiddelde (n),der Durchschnitt,general
+ball (round thing),bol,Kugle,kogel,die Kugel,general
+battle,slag (n),Slag (n),veldslag,die Schlacht,general
+beauty,skönhet,Skønhed,schoonheid,die Schönheit,general
+beginning,begynnelse,Begyndelse,"begin (n)
+aanvang","der Beginn
+der Anfang",general
+behavior,uppförande (n),Opførsel,gedrag (n),"das Benehmen
+das Betragen",general
+belief,tro,Tro,geloof (n),der Glaube,general
+birth,födelse,Fødsel,geboorte,die Geburt,general
+blindness,blindhet,Blindhed,blindheid,die Blindheit,general
+blot,fläck,Plet,vlek,der Fleck,general
+blow,slag (n),Slag (n),slag,der Schlag,general
+bottom,botten,Grund,bodem,"der Grund
+der Boden",general
+"boundary, limit",gräns,Grænse,grens,die Grenze,general
+bow (arc),båge (ljusbåge),Bue,boog,der Bogen,general
+"breed, race",ras,Race,ras (n),die Rasse,general
+cause (grounds),orsak,Årsag,oorzaak,die Ursache,general
+caution (care),omsorg,Forsigtighed,voorzichtigheid,"die Vorsicht
+die Sorgfalt",general
+center,midt,Midte,midden (n),die Mitte,general
+change (alteration),förändring,Forandring,verandering,die Veränderung,general
+chapter,kapitel (n),Kapitel (n),hoofdstuk (n),das Kapitel,general
+choice,val (n),Valg (n),keus,die Wahl,general
+circle,cirkel,Cirkel,cirkel,der Kreis,general
+circumference,omkrets,Omfang (n),omtrek,der Umfang,general
+collection,samling,Samling,verzameling,die Sammlung,general
+color,färg,"Farve
+Kulør",kleur,die Farbe,general
+combustion,förbränning,Forbrænding,verbranding,die Verbrennung,general
+command (order),befallning,Befaling,bevel (n),der Befehl,general
+committee,kommitté,Komité,comité (n),"das Komitee
+der Ausschuss",general
+comparison,jämförelse,Sammenligning,vergelijking,der Vergleich,general
+competition (business),konkurrens,Konkurrence,concurrentie,"die Konkurrenz
+der Wettbewerb",general
+condition (stipulation),vilkor (n),Betingelse,voorwaarde,die Bedingung,general
+condition (state),tillstånd (n),Tilstand,toestand,"der Zustand
+die Lage",general
+confidence (trust),förtroende (n),Tillid,vertrouwen (n),das Vertrauen,general
+connection,förbindelse,Forbindelse,verbinding,die Verbindung,general
+consequence,följd,Følge,gevolg (n),die Folge,general
+consolation,tröst,Trøst,troost,der Trost,general
+contempt,förakt (n),Foragt,verachting,die Verachtung,general
+contents,innehåll (n),Indhold (n),inhoud,der Inhalt,general
+continuation,fortsättning,Fortsættelse,voortzetting,die Fortsetzung,general
+country (nation),land (n),Land (n),land (n),das Land,general
+courage,mod (n),Mod (n),moed,der Mut,general
+cowardice,feghet,Fejghed,lafheid,die Feigheit,general
+crime,brott (n),Forbrydelse,misdaad,das Verbrechen,general
+criticism,kritik,Kritik,kritiek,die Kritik,general
+cross,kors (n),Kors (n),kruis (n),das Kreuz,general
+crowd,mängd,Mængde,menigte,die Menge,general
+cry (call),rop (n),Råb (n),roep,der Ruf,general
+cube,tärning,Terning,kubus,der Würfel,general
+custom,sedvana,Sædvane,gewoonte,"die Sitte
+die Gewohnheit",general
+cut (incision),snitt (n),Snit (n),snit,der Schnitt,general
+damage,skada,Skade,schade,der Schaden,general
+danger,fara,Fare,gevaar (n),die Gefahr,general
+death,död,Død,dood,der Tod,general
+debt,skuld,Gæld,schuld,die Schuld,general
+decay,förfall (n),Forfald (n),verval (n),der Verfall,general
+decision,beslut,Beslutning,besluit (n),der Beschluss,general
+defeat,nederlag (n),Nederlag (n),nederlaag,die Niederlage,general
+defense,försvar (n),Forsvar (n),verdediging,die Verteidigung,general
+degree (scale),grad,Grad,graad,der Grad,general
+depth,djup (n),Dybde,diepte,die Tiefe,general
+description,beskrivning,Beskrivelse,beschrijving,die Beschreibung,general
+desire,önskan,Ønske (n),wensch,der Wunsch,general
+despair,förtvivlan,Fortvivlelse,wanhoop,die Verzweiflung,general
+destruction,förödelse,Ødelæggelse,vernieling,die Zerstörung,general
+detail,detalj,Enkelthed,detail (n),"die Einzelheit
+das Detail",general
+development,utveckling,Udvikling,ontwikkeling,die Entwicklung,general
+diameter,diameter,Diameter,middellijn,der Durchmesser,general
+digestion,matsmältning,Fordøjelse,spijsvertering,die Verdauung,general
+direction (course),riktning,Retning,richting,die Richtung,general
+discovery,upptäckt,Opdagelse,ontdekking,die Entdeckung,general
+discussion,diskussion,Drøftelse,bespreking,"die Erörterung
+die Diskussion",general
+disease,sjukdom,Sygdom,ziekte,die Krankheit,general
+disgust,"äckel (n)
+",Væmmelse,walging,der Ekel,general
+disk (slice),skiva,Skive,schijf,die Scheibe,general
+distance,avstånd (n),Afstand,afstand,"die Entfernung
+der Abstand",general
+distribution,fördelning,Fordeling,verdeeling,die Verteilung,general
+doubt,tvivel (n),Tvivl,twijfel,der Zweifel,general
+dozen,dussin (n),Dusin (n),dozijn (n),das Dutzend,general
+dryness,torrhet,Tørhed,droogte,die Trockenheit,general
+duty,plikt,Pligt,plicht,die Pflicht,general
+edge (border),rand,Rand,rand,der Rand,general
+education,uppfostran,Opdragelse,opvoeding,die Erziehung,general
+effect,verkning,Virkning,uitwerking,die Wirkung,general
+effort,ansträngning,Anstrengelse,inspanning,"die Anstrengung
+die Anspannung",general
+encounter (meeting),möte (n),Møde (n),ontmoeting,die Begegnung,general
+end,ände,Ende,einde (n),das Ende,general
+enemy,fiende,Fjende,vijand,der Feind,general
+enmity,fiendskap (n),Fjendskab (n),vijandschap,die Feindschaft,general
+entertainment (amusement),underhållning,Underholdning,vermaak (n),die Unterhaltung,general
+environment,omgivning,Omgivelse,omgeving,die Umgebung,general
+envy,avund (n),Misundelse,nijd,der Neid,general
+equilibrium,jämvikt,Ligevægt,evenwicht (n),das Gleichgewicht,general
+event,händelse,Tildragelse,gebeurtenis,das Ereignis,general
+example,exempel (n),Eksempel (n),voorbeeld (n),das Beispiel,general
+exception,undantag (n),Undtagelse,uitzondering,die Ausnahme,general
+exhibition,utställning,Udstilling,tentoonstelling,die Ausstellung,general
+existence,tillvaro,Eksistens,bestaan (n),"das Vorhandensein
+das Bestehen",general
+expansion,utvidgning,Udvidelse,uitzetting,die Ausdehnung,general
+experience,erfarenhet,Erfaring,ondervinding,die Erfahrung,general
+explanation,förklaring,Forklaring,verklaring,die Erklärung,general
+fact (what is true),faktum (n),"Kendsgerning
+Faktum (n)",feit (n),die Tatsache,general
+fall (drop),fall (n),Fald (n),val,"der Fall
+der Sturz",general
+fear,fruktan,Frygt,vrees,"die Furcht
+die Angst",general
+feeling,känsla,Følelse,gevoel (n),das Gefühl,general
+flight (air),flykt,Flugt,vlucht,der Flug,general
+flight (escape),flykt,Flugt,vlucht,die Flucht,general
+fleet,flotta,Flåde,vloot,die Flotte,general
+fold (thing folded),fåll,Fold,vouw,die Falte,general
+food,näring,Næring,voedsel (n),die Nahrung,general
+force,kraft,Kraft,kracht,die Kraft,general
+fracture,brott (n),Brud (n),breuk,der Bruch,general
+freedom,frihet,Frihed,vrijheid,die Freiheit,general
+friend,vän,Ven,vriend,der Freund,general
+friendship,vänskap,Venskab (n),vriendschap,die Freundschaft,general
+fuel,bränsle (n),Brændsel (n),brandstof,der Brennmaterial,general
+future,framtid,Fremtid,toekomst,die Zukunft,general
+game (play),lek,Spil (n),spel (n),das Spiel,general
+gathering,församling,Forsamling,vergadering,die Versammlung,general
+gift (present),gåva,Gave,geschenk (n),"das Geschenk
+die Gabe",general
+government,regering,Regering,regeering,die Regierung,general
+gratitude,tacksamhet,Taknemmelighed,dankbaarheid,die Dankbarkeit,general
+greeting,hälsning,Hilsen,groet,der Gruss,general
+growth,växt,Vækst,groei,das Wachstum,general
+guilt,skuld,Skyld,schuld,die Schuld,general
+half,hälft,Halvdel,helft,die Hälfte,general
+hardness,hårdhet,Hårdhed,hardheid,die Härte,general
+haste,hast,Hast,haast,"die Hast
+die Eile",general
+hate,hat (n),Had (n),haat,der Hass,general
+health,sundhet,Sundhed,gezondheid,die Gesundheit,general
+hearing (sense of),hörsel,Hørelse (n),gehoor (n),das Gehör,general
+heat (physics),värme,Varme,warmte,die Wärme,general
+height,höjd,Højde,hoogte,die Höhe,general
+help,hjälp,Hjælp,hulp,"die Hilfe
+die Unterstützung",general
+history,historia,Historie,geschiedenis,die Geschichte,general
+hole,hål (n),Hul (n),gat (n),das Loch,general
+honor,heder,Ære,eer,die Ehre,general
+hope,hopp (n),Håb (n),hoop,die Hoffnung,general
+hunger,hunger,Sult,honger,der Hunger,general
+idea,idé,Ide,idee (n),die Idee,general
+imitation,efterhärmande (n),Efterligning,imitatie,die Nachahmung,general
+income,inkomst,Indkomst,inkomen (n),das Einkommen,general
+increase,tilltagande (n),Tiltagen (n),toename,"die Zunahme
+die Vermehrung",general
+industry (application),flit,Flid,vlijt,der Fleiss,general
+innocence,oskuld,Uskyld,onschuld,die Unschuld,general
+instruction (teaching),undervisning,Undervisning,onderwijs (n),der Unterricht,general
+intention,avsikt,Hensigt,voornemen (n),die Absicht,general
+interest (attention),intresse (n),Interesse,belangstelling,das Interesse,general
+invention,uppfinning,Opfindelse,uitvinding,die Erfindung,general
+investigation,undersökning,Undersøgelse,onderzoek (n),die Untersuchung,general
+invitation,bjudning,Indbydelse,uitnodiging,die Einladung,general
+jealousy,svartsjuka,Skinsyge,jaloezie,die Eifersucht,general
+journey,resa,Rejse,reis,die Reise,general
+joy,glädje,Glæde,vreugde,die Freude,general
+judgment,dom,Dom,oordeel (n),das Urteil,general
+juice,saft,Saft,sap (n),der Saft,general
+jump,språng (n),Spring (n),sprong,der Sprung,general
+justice,rättfärdighet,Retfærdighed,gerechtigheid,die Gerechtigkeit,general
+kick,spark,Spark (n),"schop
+trap",der Fusstritt,general
+kind (sort),art,Art,"soort
+slag (n)","die Art
+die Sorte",general
+knot,knut,Knude,knoop,der Knoten,general
+knowledge,kunskap,Kundskab,kennis,"die Kenntnis
+das Wissen",general
+language,språk (n),Sprog (n),taal,die Sprache,general
+laughter,skratt (n),Latter,"lach
+gelach (n)","das Lachen
+das Gelächter",general
+law,lag,Lov,wet,das Gesetz,general
+lawsuit,process,Proces,proces (n),der Prozess,general
+laziness,lättja,Dovenskab,luiheid,"die Trägheit
+die Faulheit",general
+lecture,föredrag (n),Foredrag (n),voordracht,Der Vortrag,general
+leisure,ledighet,Fritid,vrije tijd,"die freie Zeit
+die Musse",general
+length,längd,Længde,lengte,die Länge,general
+lesson,lexa,Lektie,les,die Lektion,general
+level,nivå,Niveau (n),niveau (n),das Niveau,general
+lie,lögn,Løgn,leugen,die Lüge,general
+life,liv (n),Liv (n),leven (n),das Leben,general
+line,linie,Linie,lijn (n),die Linie,general
+liquid,vätska,Væske,vloeistof,die Flüssigkeit,general
+list,lista,Liste,lijst,"das Verzeichnis
+die Liste",general
+load,last,Læs (n),last,die Last,general
+look,blick,Blik (n),blik,der Blick,general
+loss,förlust,Tab (n),verlies (n),der Verlust,general
+love,kärlek,Kærlighed,liefde,die Liebe,general
+luck (chance),lycka,Held (n),"geluk (n)
+kans","das Glück
+die Chance",general
+luxury,lyx,Luksus,luxe,der Luxus,general
+man (human being),menniska,Menneske (n),mensch,der Mensch,general
+manager,ledare,Leder,leider,der Leiter,general
+"mark, sign",tecken (n),Tegn (n),teeken (n),das Zeichen,general
+mass,massa,Masse,massa,die Masse,general
+measure,mått (n),Mål (n),maat,das Mass,general
+member,medlem,Medlem (n),lid (n),das Mitglied,general
+memory,minne (n),Hukommelse,geheugen (n),das Gedächtnis,general
+mistake,misstag,Fejl,fout,der Fehler,general
+mixture,blandning,Blanding,mengsel (n),die Mischung,general
+money,pengar (pl),Penge (pl),geld (n),das Geld,general
+mood (temper),lynne (n),"Stemning
+Lune (n)",stemming,"die Stimmung
+die Laune",general
+movement,rörelse,Bevægelse,beweging,die Bewegung,general
+name,namn (n),Navn (n),naam,der Name,general
+necessity,nödvändighet,Nødvendighed,noodzakelijkheid,die Notwendigkeit,general
+news,nyhet,Nyhed,"tijding
+nieuws (n)","die Nachricht
+die Neuigkeit",general
+noise (sound),ljud (n),Støj,geluid (n),das Geräusch,general
+noise (din),buller (n),Larm,geraas (n),der Lärm,general
+number (No.),nummer (n),Nummer (n),nummer (n),die Nummer,general
+number (numeral),tal (n),Tal (n),getal (n),die Zahl,general
+number (amount),antal (n),Antal (n),aantal (n),die Anzahl,general
+observation,iakttagelse,Iagttagelse,opmerking,die Beobachtung,general
+occasion,tillfälle (n),Lejlighed,gelegenheid,die Gelegenheit,general
+occupation (profession),yrke (n),Stilling,beroep (n),der Beruf,general
+opening,öppning,Åbning,opening,die Öffnung,general
+opinion,mening,Mening,meening,"die Meinung
+die Ansicht",general
+order (arrangement),ordning,Ordning,orde,die Ordnung,general
+origin,ursprung (n),Oprindelse,oorsprong,der Ursprung,general
+owner,egare,Ejer,eigenaar,der Eigentümer,general
+pain,smärta,Smerte,pijn,der Schmerz,general
+part (of whole),del,Del,deel (n),der Teil,general
+"part (in play, etc.)",roll,Rolle,rol,die Rolle,general
+party (faction),parti (n),Parti (n),partij,die Partei,general
+past,det förflutna,Fortid,verleden (n),die Vergangenheit,general
+payment,betalning,Betaling,betaling,die Bezahlung,general
+peace,fred,Fred,vrede,der Friede,general
+people (community),folk (n),Folk (n),volk (n),das Volk,general
+permission,tillåtelse,Tilladelse,vergunning,die Erlaubnis,general
+picture,bild,Billede (n),beeld (n),das Bild,general
+piece (fragment),stycke (n),Stykke (n),stuk (n),das Stück,general
+place (spot),ställe,"Sted (n)
+Plads","oord (n)
+plaats","der Ort
+die Stelie
+der Platz",general
+plan (project),plan,Plan,plan (n),der Plan,general
+pleasure,nöje (n),Fornøjelse,vermaak (n),das Vergnügen,general
+point (sharp end),spets,Spids,punt,die Spitza,general
+point (in space or time),punkt,Punkt (n),punt (n),der Punkt,general
+poison,gift (n),Gift,vergif (m),das Gift,general
+politeness,hövlighet,Høflighed,beleefdheid,die Höflichkeit,general
+politics,politik,Politik,politiek,die Politik,general
+practice,övning,Øvelse,oefening,die Ubung,general
+prejudice,fördom,Fordom,vooroordeel (n),das Vorurteil,general
+press,press,Presse,pers,die Presse,general
+pressure,tryck (n),Tryk (n),druk,der Druck,general
+pretext,förevändning,Påskud (n),voorwendsel (n),der Vorwand,general
+"price, prize",pris (n),Pris,prijs,der Preis,general
+product,produkt,Produkt (n),product (n),"das Erzeugnis
+das Produkt",general
+progress,framsteg (n),Fremskridt (n),vordering,der Fortschritt,general
+promise,löfte (n),Løfte (n),belofte,das Versprechen,general
+proof (evidence),bevis (n),Bevis (n),bewijs (n),der Beweis,general
+property (quality),egenskap,Egenskab,eigenschap,die Eigenschaft,general
+property (things owned),egendom,Ejendom,eigendon (n),das Eigentum,general
+protection,beskyld (n),Beskyttelse,bescherming,der Schutz,general
+publicity (advertising),reklam,Reklame,reclame,die Reklame,general
+pull,drag (n),Træk (n),trek,der Zug,general
+punishment,straff (n),Straf,straf,die Strafe,general
+purchase,köp (n),Køb (n),koop,der Kauf,general
+purpose (aim),mål (n),Hensigt,doel (n),"der Zweck
+das Ziel",general
+push,stöt,Stød (n),stoot,der Stoss,general
+question,fråga,Spørgsmål (n),vraag,die Frage,general
+ray,stråle,Stråle,straal,der Strahl,general
+reason (power of thought),förnuft,Fornuft,vernuft (n),die Vernunft,general
+recollection,erinring,Erindring,herinnering,die Erinnerung,general
+relation,förhållande (n),Forhold (n),verhouding,"die Beziehung
+das Verhältnis",general
+remainder,rest,Rest,rest,der Rest,general
+remark,anmärkning,Bemærkning,opmerking,die Bemerkung,general
+"rent (of house, etc.)",hyra,Leje,huur,die Miete,general
+repetition,upprepning,Gentagelse,herhaling,die Wiederholung,general
+reproach,förebråelse,Bebrejdelse,verwijt (n),der Vorwurf,general
+resistance,motstånd (n),Motstand,tegenstand,der Widerstand,general
+respect,aktning,Agtelse,achting,die Achtung,general
+rest (repose),vila,Ro,rust,die Ruhe,general
+revenge,hämnd,Hævn,wraak,die Rache,general
+reward,belöna,Belønne,belooning,die Belohnung,general
+right (just claim),rätt,Ret,recht (n),das Recht,general
+risk,risk,Risiko,risico (n),das Risiko,general
+rule (regulation),regel,Regel,regeling,die Regel,general
+rumor,rykte (n),Rygte (n),gerucht (n),das Gerücht,general
+safety,säkerhet,Sikkerhed,veiligheid,die Sicherheit,general
+sale,försäljning,Salg (n),verkoop,der Verkauf,general
+sample,mönster (n),Monster (n),monster (n),das Muster,general
+science,vetenskap,Videnskab,wetenschap,die Wissenschaft,general
+scratch,skråma,Ridse,schram,"dis Ritze
+die Schramme",general
+screen,skärm,Skærm,scherm (n),der Schirm,general
+seat,säte (n),Sæde (n),zitting,"der Sitz
+der Platz",general
+secret,hemlighet,Hemmelighed,geheim (n),das Geheimnis,general
+sensation (stir),uppseende (n),Røre (n),sensatie,"das Aufsehen
+die Sensation",general
+sense (meaning),betydelse,Betydning,beteekenis,die Bedeutung,general
+"sense (smell, touch, etc.)",sinne,Sans,zintuigen,der Sinn,general
+sentence (group of words),sats,Sætning,volzin,der Satz,general
+sex,kön (n),Køn (n),geslacht (n),das Geschlecht,general
+shape,form,Form,vorm,"die Form
+die Gestalt",general
+share,andel,Andel,aandeel (n),der Anteil,general
+side,sida,Side,zijde,die Seite,general
+size,storlek,Størrelse,grootte,die Grösse,general
+sleep,sömn,Søvn,slaap,der Schlaf,general
+smell,lukt,Lugt,reuk,der Geruch,general
+smile,smålöje (n),Smil (n),glimlach,das Lächeln,general
+society,sällskap (n),Selskab (n),maatschappij,die Gesellschaft,general
+song,sång,Sang,lied (n),das Lied,general
+sound,ljud,Lyd,geluid (n),der Laut,general
+space,rum (n),Rum (n),ruimte,der Raum,general
+speech (address),tal,Tale,redevoering,die Rede,general
+speed,hastighet,Fart,snelheid,die Geschwindigkeit,general
+square,fyrkant,Firkant,vierkant (n),das Rechteck,general
+state,stat,Stat,staat,der Staat,general
+stay (sojourn),uppehåll (n),Ophold (n),verblijf (n),der Aufenthalt,general
+step (pace),steg,Skridt (n),stap,der Schritt,general
+story,berättelse,Fortælling,verhaal (n),"die Erzählung
+die Geschichte",general
+strike,strejk,Strejke,staking,der Streik,general
+struggle,kamp,Kamp,strijd,der Kampf,general
+study,studium (n),Studium (n),studie,das Studium,general
+substance,stoff (n),Stof (n),stof,"der Stoff
+die Substanz",general
+success,framgång,Succes,succes,der Erfolg,general
+suggestion (proposal),förslag (n),Forslag (n),voorstel (n),der Vorschlag,general
+sum,summa,Sum,som,die Summe,general
+surface,yta,Overflade,oppervlakte,die Oberfläche,general
+surprise,överraskning,Overraskelse,verrassing,die Überraschung,general
+suspicion,misstanke,Mistanke,achterdocht,der Verdacht,general
+swindle (fraud),bedrägeri,Bedrag (n),bedrog (n),"der Betrug
+der Schwindel",general
+sympathy (compassion),medlidande (n),Medlidenhed,medelijden (n),das Mitleid,general
+task,syssla,Opgave,taak,die Aufgabe,general
+taste,smak,Smag,smaak,der Geschmack,general
+tax,skatt,Skat,belasting,die Steuer,general
+tendency,tendens,Tendens,neiging,"die Neigung
+die Tendenz",general
+tension,spänning,Spænding,spanning,die Spannung,general
+test,prov (n),Prøve,beproeving,"die Prüfung
+die Probe",general
+thanks,tack,Tak,dank,der Dank,general
+theft,stöld,Tyveri (n),diefstal,der Diebstahl,general
+thing,"ting
+sak","Ting
+Sag","ding (n)
+zaak","das Ding
+die Sache",general
+thirst,törst,Tørst,dorst,der Durst,general
+thought,tänkte,Tankte,gedachte,der Gedanke,general
+tie (bond),band (n),Bånd (n),band,das Band,general
+time,tid,Tid,tijd,die Zeit,general
+top (summit),topp,Top,top,"die Spitze
+der Gipfel",general
+touch (contact),beröring,Berøring,aanraking,die Berührung,general
+trade,handel,Handel,handel,der Handel,general
+trade union,fackförening,Fagforening,vakvereeniging,die Gewerkschaft,general
+translation,översättning,Oversættelse,vertaling,die Übersetzung,general
+treatment,behandlande,Behandling,behandeling,die Behandlung,general
+triangle,trekant,Trekant,driehoek,das Dreieck,general
+trick,knep (n),Kneb (n),truc,der Kniff,general
+trouble (worry),sorg,Sorg,zorg,die Sorge,general
+truth,sanning,Sandhed,waarheid,die Wahrheit,general
+turn,vändning,Vending,wending,"die Wendung
+die Drehung",general
+unemployment,arbetslöshet,Arbejdsløshed,werkloosheid,die Arbeitslosenquote,general
+unit,enhet,Enhed,eenheid,die Einheit,general
+use (application),bruk,Brug,gebruik (n),"der Gebrauch
+die Anwendung",general
+"vacation, holidays",ferier (pl),Ferie,vacantie,die Ferien (pl),general
+value,värde (n),Værd (n),waarde,der Wert,general
+vanity,fåfänga,Tomhed,ijdelheid,die Eitelkeit,general
+vehicle,åkdon,Køretøj (n),voertuig (n),das Fahrzeug,general
+vermin,ohyra,Utøj (n),ongedierte (n),das Ungeziefer,general
+vessel (container),behållare,Beholder,vat (n),"das Gefäss
+der Behälter",general
+victory,seger,Sejr,overwinning,der Sieg,general
+visit,"besök
+visit","Besøg (n)
+Visit","bezoek (n)
+visite","der Besuch
+die Visite",general
+"voice, vote",stämma,Stemme,stem,die Stimme,general
+wages,lön,Løn,loon (n),der Lohn,general
+walk (stroll),spatsergång,Spadseretur,wandeling,der Spaziergang,general
+want (lack),brist,Mangel,gebrek (n),der Mangel,general
+war,krig,Krig,oorlog,der Krieg,general
+warning,varning,Advarsel,waarschuwing,die Warnung,general
+waste,slöseri (n),Ødelæggelse,verkwisting,die Verschwendung,general
+way,väg,Vej,weg,der Weg,general
+wealth,rikedom,Rigdom,rijkdom,der Reichtum,general
+weapon,vapen (n),Våben (n),wapen (n),die Waffe,general
+weight,vikt,Vægt,gewicht (n),das Gewicht,general
+width,bredd,Bredde,breedte,die Breite,general
+will,vilja,Villie,wil,der Wille,general
+wish,önskan,Ønske (n),wensch,der Wunsch,general
+word,ord (n),Ord (n),woord (n),das Wort,general
+work (labor),arbete (n),Arbejde (n),werk (n),die Arbeit,general
+youth,ungdom,Ungdom,jeugd,die Jugend,general
+zeal,iver,Iver,ijver,der Eifer,general

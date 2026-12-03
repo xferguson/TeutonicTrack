@@ -1,0 +1,122 @@
+[
+  {
+    "id": "suddenly",
+    "tier": "function",
+    "gloss": "suddenly",
+    "forms": {
+      "en": "suddenly",
+      "sv": "plötsligt",
+      "da": "pludseligt",
+      "nl": "plotseling",
+      "de": "plötzlich",
+      "af": "skielik",
+      "nb": "plutselig",
+      "is": "skyndilega"
+    }
+  },
+  {
+    "id": "quietly",
+    "tier": "function",
+    "gloss": "quietly",
+    "forms": {
+      "en": "quietly",
+      "sv": "lugnt",
+      "da": "rolig",
+      "nl": "rustig",
+      "de": "ruhig",
+      "af": "rustig",
+      "nb": "rolig",
+      "is": "rólega"
+    }
+  },
+  {
+    "id": "unfortunately",
+    "tier": "function",
+    "gloss": "unfortunately",
+    "forms": {
+      "en": "unfortunately",
+      "sv": "olyckligen",
+      "da": "ulykkeligvis",
+      "nl": "bij ongeluk",
+      "de": "zum Unglück",
+      "af": "ongelukkig",
+      "nb": "dessverre",
+      "is": "því miður"
+    }
+  },
+  {
+    "id": "partly",
+    "tier": "function",
+    "gloss": "partly",
+    "forms": {
+      "en": "partly",
+      "sv": "delvis",
+      "da": "delvis",
+      "nl": "deels",
+      "de": "teilweise",
+      "af": "gedeeltelik",
+      "nb": "delvis",
+      "is": "að hluta"
+    }
+  },
+  {
+    "id": "usually",
+    "tier": "function",
+    "gloss": "usually",
+    "forms": {
+      "en": "usually",
+      "sv": "vanligtvis",
+      "da": "sædvanligvis",
+      "nl": "gewoonlijk",
+      "de": "gewöhnlich",
+      "af": "gewoonlik",
+      "nb": "vanligvis",
+      "is": "venjulega"
+    }
+  },
+  {
+    "id": "extremely",
+    "tier": "function",
+    "gloss": "extremely",
+    "forms": {
+      "en": "extremely",
+      "sv": "ytterst",
+      "da": "yderst",
+      "nl": "uiterst",
+      "de": "höchst",
+      "af": "uiters",
+      "nb": "ytterst",
+      "is": "afar"
+    }
+  },
+  {
+    "id": "exclusively",
+    "tier": "function",
+    "gloss": "exclusively",
+    "forms": {
+      "en": "exclusively",
+      "sv": "uteslutande",
+      "da": "udelukkende",
+      "nl": "uitsluitend",
+      "de": "ausschließlich",
+      "af": "uitsluitlik",
+      "nb": "utelukkende",
+      "is": "eingöngu"
+    }
+  },
+  {
+    "id": "by-chance",
+    "tier": "function",
+    "gloss": "by chance",
+    "forms": {
+      "en": "by chance",
+      "sv": "tillfälligtvis",
+      "da": "tilfældigvis",
+      "nl": "toevallig",
+      "de": "zufällig",
+      "af": "toevallig",
+      "nb": "tilfeldigvis",
+      "is": "fyrir tilviljun"
+    }
+  }
+]

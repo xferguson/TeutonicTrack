@@ -1,0 +1,130 @@
+[
+  {
+    "id": "to-limp",
+    "tier": "core",
+    "gloss": "to limp",
+    "forms": {
+      "en": "to limp",
+      "sv": "halta",
+      "da": "halte",
+      "nl": "hinken",
+      "de": "hinken",
+      "af": "hinkel",
+      "nb": "halte",
+      "is": "haltra"
+    }
+  },
+  {
+    "id": "to-evaporate",
+    "tier": "core",
+    "gloss": "to evaporate",
+    "forms": {
+      "en": "to evaporate",
+      "sv": "avdunsta",
+      "da": "fordampe",
+      "nl": "verdampen",
+      "de": "verdunsten",
+      "af": "verdamp",
+      "nb": "fordampe",
+      "is": "gufa upp"
+    }
+  },
+  {
+    "id": "to-flatter",
+    "tier": "core",
+    "gloss": "to flatter",
+    "forms": {
+      "en": "to flatter",
+      "sv": "smichra",
+      "da": "smigre",
+      "nl": "vleien",
+      "de": "schmeicheln",
+      "af": "vlei",
+      "nb": "smigre",
+      "is": "smjaðra"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "to-snore",
+    "tier": "core",
+    "gloss": "to snore",
+    "forms": {
+      "en": "to snore",
+      "sv": "snarka",
+      "da": "snorke",
+      "nl": "snorken",
+      "de": "schnarchen",
+      "af": "snork",
+      "nb": "snorke",
+      "is": "hrjóta"
+    }
+  },
+  {
+    "id": "to-sob",
+    "tier": "core",
+    "gloss": "to sob",
+    "forms": {
+      "en": "to sob",
+      "sv": "snyfta",
+      "da": "hulke",
+      "nl": "snikken",
+      "de": "schluchzen",
+      "af": "snik",
+      "nb": "hulke",
+      "is": "gráta ákaft"
+    }
+  },
+  {
+    "id": "to-disinfect",
+    "tier": "core",
+    "gloss": "to disinfect",
+    "forms": {
+      "en": "to disinfect",
+      "sv": "desinficiera",
+      "da": "desinficere",
+      "nl": "desinfecteeren",
+      "de": "desinfizieren",
+      "af": "ontsmet",
+      "nb": "desinfisere",
+      "is": "sótthreinsa"
+    }
+  },
+  {
+    "id": "to-grumble",
+    "tier": "core",
+    "gloss": "to grumble",
+    "forms": {
+      "en": "to grumble",
+      "sv": "brumma",
+      "da": "brumme",
+      "nl": "morren",
+      "de": "murren",
+      "af": "brom",
+      "nb": "murre",
+      "is": "nöldra"
+    }
+  },
+  {
+    "id": "to-slander",
+    "tier": "core",
+    "gloss": "to slander",
+    "forms": {
+      "en": "to slander",
+      "sv": "baktala",
+      "da": "bagtale",
+      "nl": "lasteren",
+      "de": "verleumden",
+      "af": "belaster",
+      "nb": "baktale",
+      "is": "rægja"
+    }
+  }
+]

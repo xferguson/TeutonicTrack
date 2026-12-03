@@ -1,0 +1,228 @@
+[
+  {
+    "id": "handkerchief",
+    "tier": "core",
+    "gloss": "handkerchief",
+    "forms": {
+      "en": "handkerchief",
+      "sv": "näsduk",
+      "da": "Lommetørklæde",
+      "nl": "zakdoek",
+      "de": "Taschentuch",
+      "af": "sakdoek",
+      "nb": "lommetørkle",
+      "is": "vasaklútur"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "nl": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "braces",
+    "tier": "core",
+    "gloss": "braces",
+    "forms": {
+      "en": "braces",
+      "sv": "hängslen",
+      "da": "Seler",
+      "nl": "bretels",
+      "de": "Hosenträger",
+      "af": "kruisbande",
+      "nb": "bukseseler",
+      "is": "axlabönd"
+    },
+    "gender": {
+      "sv": "pl",
+      "da": "pl",
+      "nl": "pl",
+      "de": "pl",
+      "nb": "pl",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "safety-pin",
+    "tier": "core",
+    "gloss": "safety pin",
+    "forms": {
+      "en": "safety pin",
+      "sv": "säkerhetsnål",
+      "da": "Sikkerhedsnål",
+      "nl": "veiligheidsspeld",
+      "de": "Sicherheitsnadel",
+      "af": "veiligheidspeld",
+      "nb": "sikkerhetsnål",
+      "is": "öryggisnæla"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "slipper",
+    "tier": "core",
+    "gloss": "slipper",
+    "forms": {
+      "en": "slipper",
+      "sv": "toffel",
+      "da": "Tøffel",
+      "nl": "pantoffel",
+      "de": "Pantoffel",
+      "af": "pantoffel",
+      "nb": "tøffel",
+      "is": "inniskór"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "knickers",
+    "tier": "core",
+    "gloss": "knickers",
+    "forms": {
+      "en": "knickers",
+      "sv": "damkalsonger",
+      "da": "Damebenklæder",
+      "nl": "directoire",
+      "de": "Schlupfhose",
+      "af": "broekie",
+      "nb": "truse",
+      "is": "brækur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "overcoat",
+    "tier": "core",
+    "gloss": "overcoat",
+    "forms": {
+      "en": "overcoat",
+      "sv": "överrock",
+      "da": "Frakke",
+      "nl": "overjas",
+      "de": "Überzieher",
+      "af": "jas",
+      "nb": "overfrakk",
+      "is": "yfirhöfn"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "petticoat",
+    "tier": "core",
+    "gloss": "petticoat",
+    "forms": {
+      "en": "petticoat",
+      "sv": "underkjol",
+      "da": "Underkjole",
+      "nl": "onderjurk",
+      "de": "Unterrock",
+      "af": "onderrok",
+      "nb": "underkjole",
+      "is": "undirpils"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "shoelace",
+    "tier": "core",
+    "gloss": "shoelace",
+    "forms": {
+      "en": "shoelace",
+      "sv": "skoband",
+      "da": "Skobånd",
+      "nl": "schoenveter",
+      "de": "Schuhband",
+      "af": "skoenveter",
+      "nb": "skolisse",
+      "is": "skóreim"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "nl": [
+        "sh-sch"
+      ],
+      "de": [
+        "sh-sch"
+      ],
+      "af": [
+        "sh-sk"
+      ],
+      "nb": [
+        "sh-sk"
+      ],
+      "is": [
+        "sh-sk"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

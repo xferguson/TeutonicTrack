@@ -1,0 +1,186 @@
+[
+  {
+    "id": "gathering",
+    "tier": "core",
+    "gloss": "gathering",
+    "forms": {
+      "en": "gathering",
+      "sv": "församling",
+      "da": "Forsamling",
+      "nl": "vergadering",
+      "de": "Versammlung",
+      "af": "vergadering",
+      "nb": "samling",
+      "is": "samkoma"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "cry",
+    "tier": "core",
+    "gloss": "cry",
+    "forms": {
+      "en": "cry",
+      "sv": "rop",
+      "da": "Råb",
+      "nl": "roep",
+      "de": "Ruf",
+      "af": "roep",
+      "nb": "rop",
+      "is": "kall"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "mixture",
+    "tier": "core",
+    "gloss": "mixture",
+    "forms": {
+      "en": "mixture",
+      "sv": "blandning",
+      "da": "Blanding",
+      "nl": "mengsel",
+      "de": "Mischung",
+      "af": "mengsel",
+      "nb": "blanding",
+      "is": "blanda"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "committee",
+    "tier": "core",
+    "gloss": "committee",
+    "forms": {
+      "en": "committee",
+      "sv": "kommitté",
+      "da": "Komité",
+      "nl": "comité",
+      "de": "Komitee",
+      "af": "komitee",
+      "nb": "komité",
+      "is": "nefnd"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "hunger",
+    "tier": "core",
+    "gloss": "hunger",
+    "forms": {
+      "en": "hunger",
+      "sv": "hunger",
+      "da": "Sult",
+      "nl": "honger",
+      "de": "Hunger",
+      "af": "honger",
+      "nb": "sult",
+      "is": "hungur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "luxury",
+    "tier": "core",
+    "gloss": "luxury",
+    "forms": {
+      "en": "luxury",
+      "sv": "lyx",
+      "da": "Luksus",
+      "nl": "luxe",
+      "de": "Luxus",
+      "af": "luukse",
+      "nb": "luksus",
+      "is": "munaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "existence",
+    "tier": "core",
+    "gloss": "existence",
+    "forms": {
+      "en": "existence",
+      "sv": "tillvaro",
+      "da": "Eksistens",
+      "nl": "bestaan",
+      "de": "Vorhandensein",
+      "af": "bestaan",
+      "nb": "eksistens",
+      "is": "tilvera"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "vehicle",
+    "tier": "core",
+    "gloss": "vehicle",
+    "forms": {
+      "en": "vehicle",
+      "sv": "åkdon",
+      "da": "Køretøj",
+      "nl": "voertuig",
+      "de": "Fahrzeug",
+      "af": "voertuig",
+      "nb": "kjøretøy",
+      "is": "farartæki"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  }
+]

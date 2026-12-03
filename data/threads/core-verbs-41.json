@@ -1,0 +1,152 @@
+[
+  {
+    "id": "to-excuse",
+    "tier": "core",
+    "gloss": "to excuse",
+    "forms": {
+      "en": "to excuse",
+      "sv": "ursäkta",
+      "da": "undskylde",
+      "nl": "verontschuldigen",
+      "de": "entschuldigen",
+      "af": "verskoon",
+      "nb": "unnskylde",
+      "is": "afsaka"
+    }
+  },
+  {
+    "id": "to-refuse-to",
+    "tier": "core",
+    "gloss": "to refuse to",
+    "forms": {
+      "en": "to refuse to",
+      "sv": "vägra att",
+      "da": "nægte at",
+      "nl": "weigeren te",
+      "de": "sich weigern zu",
+      "af": "weier om",
+      "nb": "nekte å",
+      "is": "synja"
+    }
+  },
+  {
+    "id": "to-warn",
+    "tier": "core",
+    "gloss": "to warn",
+    "forms": {
+      "en": "to warn",
+      "sv": "varna",
+      "da": "advare",
+      "nl": "waarschuwen",
+      "de": "warnen",
+      "af": "waarsku",
+      "nb": "advare",
+      "is": "vara við"
+    }
+  },
+  {
+    "id": "to-shake",
+    "tier": "core",
+    "gloss": "to shake",
+    "forms": {
+      "en": "to shake",
+      "sv": "skaka",
+      "da": "ryste",
+      "nl": "schudden",
+      "de": "schütteln",
+      "af": "skud",
+      "nb": "riste",
+      "is": "hrista"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "nl": [
+        "sh-sch"
+      ],
+      "de": [
+        "sh-sch"
+      ],
+      "af": [
+        "sh-sk"
+      ]
+    }
+  },
+  {
+    "id": "to-take-aim-at",
+    "tier": "core",
+    "gloss": "to take aim at",
+    "forms": {
+      "en": "to take aim at",
+      "sv": "sikte på",
+      "da": "sigte på",
+      "nl": "mikken op",
+      "de": "zielen auf",
+      "af": "mik op",
+      "nb": "sikte på",
+      "is": "miða á"
+    }
+  },
+  {
+    "id": "to-connect",
+    "tier": "core",
+    "gloss": "to connect",
+    "forms": {
+      "en": "to connect",
+      "sv": "förbinda",
+      "da": "forbinde",
+      "nl": "verbinden",
+      "de": "verbinden",
+      "af": "verbind",
+      "nb": "forbinde",
+      "is": "tengja"
+    }
+  },
+  {
+    "id": "to-wonder",
+    "tier": "core",
+    "gloss": "to wonder",
+    "forms": {
+      "en": "to wonder",
+      "sv": "undra",
+      "da": "undre sig",
+      "nl": "zich verwonderen",
+      "de": "sich wundern",
+      "af": "wonder",
+      "nb": "undre seg",
+      "is": "undrast"
+    },
+    "rules": {
+      "sv": [
+        "w-loss"
+      ],
+      "is": [
+        "w-loss"
+      ]
+    }
+  },
+  {
+    "id": "to-sink-intrans",
+    "tier": "core",
+    "gloss": "to sink (intrans.)",
+    "forms": {
+      "en": "to sink (intrans.)",
+      "sv": "sjunka",
+      "da": "synke",
+      "nl": "zinken",
+      "de": "sinken",
+      "af": "sink",
+      "nb": "synke",
+      "is": "sökkva"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ],
+      "is": [
+        "nk-kk"
+      ]
+    }
+  }
+]

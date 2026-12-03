@@ -1,0 +1,214 @@
+[
+  {
+    "id": "flower",
+    "tier": "core",
+    "gloss": "flower",
+    "forms": {
+      "en": "flower",
+      "sv": "blomma",
+      "da": "Blomst",
+      "nl": "bloem",
+      "de": "Blume",
+      "af": "blom",
+      "nb": "blomst",
+      "is": "blóm"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "stairs",
+    "tier": "core",
+    "gloss": "stairs",
+    "forms": {
+      "en": "stairs",
+      "sv": "trappa",
+      "da": "Trappe",
+      "nl": "trap",
+      "de": "Treppe",
+      "af": "trap",
+      "nb": "trapp",
+      "is": "tröppur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "flat-noun",
+    "tier": "core",
+    "gloss": "flat (noun)",
+    "forms": {
+      "en": "flat (noun)",
+      "sv": "våning",
+      "da": "Lejlighed",
+      "nl": "étage-woning",
+      "de": "Wohnung",
+      "af": "woonstel",
+      "nb": "leilighet",
+      "is": "íbúð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "blanket",
+    "tier": "core",
+    "gloss": "blanket",
+    "forms": {
+      "en": "blanket",
+      "sv": "filt",
+      "da": "Tæppe",
+      "nl": "deken",
+      "de": "Decke",
+      "af": "kombers",
+      "nb": "pledd",
+      "is": "ábreiða"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "carpet",
+    "tier": "core",
+    "gloss": "carpet",
+    "forms": {
+      "en": "carpet",
+      "sv": "matta",
+      "da": "Tæppe",
+      "nl": "tapijt",
+      "de": "Teppich",
+      "af": "tapyt",
+      "nb": "teppe",
+      "is": "gólfteppi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "ground-floor",
+    "tier": "core",
+    "gloss": "ground floor",
+    "forms": {
+      "en": "ground floor",
+      "sv": "nedersta våning",
+      "da": "Stueetage",
+      "nl": "gelijkvloers",
+      "de": "Erdgeschoss",
+      "af": "gelykvloers",
+      "nb": "første etasje",
+      "is": "jarðhæð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "cellar",
+    "tier": "core",
+    "gloss": "cellar",
+    "forms": {
+      "en": "cellar",
+      "sv": "källare",
+      "da": "Kælder",
+      "nl": "kelder",
+      "de": "Keller",
+      "af": "kelder",
+      "nb": "kjeller",
+      "is": "kjallari"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "cupboard",
+    "tier": "core",
+    "gloss": "cupboard",
+    "forms": {
+      "en": "cupboard",
+      "sv": "skåp",
+      "da": "Skab",
+      "nl": "kast",
+      "de": "Schrank",
+      "af": "kas",
+      "nb": "skap",
+      "is": "skápur"
+    },
+    "rules": {
+      "da": [
+        "p-b"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "scales",
+    "tier": "core",
+    "gloss": "scales",
+    "forms": {
+      "en": "scales",
+      "sv": "våg",
+      "da": "Vægt",
+      "nl": "weegschaal",
+      "de": "Wage",
+      "af": "weegskaal",
+      "nb": "vekt",
+      "is": "vog"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

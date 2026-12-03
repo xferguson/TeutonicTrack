@@ -1,0 +1,274 @@
+[
+  {
+    "id": "foot",
+    "tier": "core",
+    "gloss": "foot",
+    "forms": {
+      "en": "foot",
+      "sv": "fot",
+      "da": "Fod",
+      "nl": "voet",
+      "de": "Fuss",
+      "af": "voet",
+      "nb": "fot",
+      "is": "fótur"
+    },
+    "rules": {
+      "sv": [
+        "oo-o"
+      ],
+      "da": [
+        "oo-o",
+        "t-d"
+      ],
+      "nl": [
+        "f-v",
+        "oo-oe"
+      ],
+      "de": [
+        "t-ss",
+        "oo-u"
+      ],
+      "af": [
+        "f-v",
+        "oo-oe"
+      ],
+      "nb": [
+        "oo-o"
+      ],
+      "is": [
+        "oo-o-acute"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "pain",
+    "tier": "core",
+    "gloss": "pain",
+    "forms": {
+      "en": "pain",
+      "sv": "smärta",
+      "da": "Smerte",
+      "nl": "pijn",
+      "de": "Schmerz",
+      "af": "pyn",
+      "nb": "smerte",
+      "is": "sársauki"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "mouth",
+    "tier": "core",
+    "gloss": "mouth",
+    "forms": {
+      "en": "mouth",
+      "sv": "mun",
+      "da": "Mund",
+      "nl": "mond",
+      "de": "Mund",
+      "af": "mond",
+      "nb": "munn",
+      "is": "munnur"
+    },
+    "rules": {
+      "sv": [
+        "ou-u"
+      ],
+      "da": [
+        "th-d",
+        "ou-u"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "ou-u"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "leg",
+    "tier": "core",
+    "gloss": "leg",
+    "forms": {
+      "en": "leg",
+      "sv": "ben",
+      "da": "Ben",
+      "nl": "been",
+      "de": "Bein",
+      "af": "been",
+      "nb": "bein",
+      "is": "fótleggur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "skin",
+    "tier": "core",
+    "gloss": "skin",
+    "forms": {
+      "en": "skin",
+      "sv": "skinn",
+      "da": "Skind",
+      "nl": "huid",
+      "de": "Haut",
+      "af": "vel",
+      "nb": "hud",
+      "is": "húð"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "arm",
+    "tier": "core",
+    "gloss": "arm",
+    "forms": {
+      "en": "arm",
+      "sv": "arm",
+      "da": "Arm",
+      "nl": "arm",
+      "de": "Arm",
+      "af": "arm",
+      "nb": "arm",
+      "is": "handleggur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "bone",
+    "tier": "core",
+    "gloss": "bone",
+    "forms": {
+      "en": "bone",
+      "sv": "ben",
+      "da": "Knokkel",
+      "nl": "been",
+      "de": "Knochen",
+      "af": "been",
+      "nb": "bein",
+      "is": "bein"
+    },
+    "rules": {
+      "sv": [
+        "o-e"
+      ],
+      "nl": [
+        "o-ee"
+      ],
+      "af": [
+        "o-ee"
+      ],
+      "nb": [
+        "o-ei"
+      ],
+      "is": [
+        "o-ei"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "brain",
+    "tier": "core",
+    "gloss": "brain",
+    "forms": {
+      "en": "brain",
+      "sv": "hjärna",
+      "da": "Hjerne",
+      "nl": "hersenen",
+      "de": "Gehirn",
+      "af": "brein",
+      "nb": "hjerne",
+      "is": "heili"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "pl",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "nose",
+    "tier": "core",
+    "gloss": "nose",
+    "forms": {
+      "en": "nose",
+      "sv": "näsa",
+      "da": "Næse",
+      "nl": "neus",
+      "de": "Nase",
+      "af": "neus",
+      "nb": "nese",
+      "is": "nef"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  }
+]

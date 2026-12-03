@@ -1,0 +1,279 @@
+[
+  {
+    "id": "man",
+    "tier": "core",
+    "gloss": "man",
+    "forms": {
+      "en": "man",
+      "sv": "man",
+      "da": "Mand",
+      "nl": "man",
+      "de": "Mann",
+      "af": "man",
+      "nb": "mann",
+      "is": "maður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "woman",
+    "tier": "core",
+    "gloss": "woman",
+    "forms": {
+      "en": "woman",
+      "sv": "kvinna",
+      "da": "Kvinde",
+      "nl": "vrouw",
+      "de": "Frau",
+      "af": "vrou",
+      "nb": "kvinne",
+      "is": "kona"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "family",
+    "tier": "core",
+    "gloss": "family",
+    "forms": {
+      "en": "family",
+      "sv": "familj",
+      "da": "Familie",
+      "nl": "familie",
+      "de": "Familie",
+      "af": "familie",
+      "nb": "familie",
+      "is": "fjölskylda"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "husband",
+    "tier": "core",
+    "gloss": "husband",
+    "forms": {
+      "en": "husband",
+      "sv": "man",
+      "da": "Mand",
+      "nl": "man",
+      "de": "Mann",
+      "af": "man",
+      "nb": "ektemann",
+      "is": "eiginmaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "child",
+    "tier": "core",
+    "gloss": "child",
+    "forms": {
+      "en": "child",
+      "sv": "barn",
+      "da": "Barn",
+      "nl": "kind",
+      "de": "Kind",
+      "af": "kind",
+      "nb": "barn",
+      "is": "barn"
+    },
+    "rules": {
+      "nl": [
+        "ch-k"
+      ],
+      "de": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "death",
+    "tier": "core",
+    "gloss": "death",
+    "forms": {
+      "en": "death",
+      "sv": "död",
+      "da": "Død",
+      "nl": "dood",
+      "de": "Tod",
+      "af": "dood",
+      "nb": "død",
+      "is": "dauði"
+    },
+    "rules": {
+      "sv": [
+        "th-d",
+        "ea-o-umlaut"
+      ],
+      "da": [
+        "th-d",
+        "ea-o-umlaut"
+      ],
+      "nl": [
+        "th-d",
+        "ea-oo"
+      ],
+      "de": [
+        "d-t",
+        "th-d",
+        "ea-o"
+      ],
+      "af": [
+        "th-d",
+        "ea-oo"
+      ],
+      "nb": [
+        "th-d",
+        "ea-o-umlaut"
+      ],
+      "is": [
+        "th-eth",
+        "ea-au"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "son",
+    "tier": "core",
+    "gloss": "son",
+    "forms": {
+      "en": "son",
+      "sv": "son",
+      "da": "Søn",
+      "nl": "zoon",
+      "de": "Sohn",
+      "af": "seun",
+      "nb": "sønn",
+      "is": "sonur"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "parents",
+    "tier": "core",
+    "gloss": "parents",
+    "forms": {
+      "en": "parents",
+      "sv": "föräldrar",
+      "da": "Forældre",
+      "nl": "ouders",
+      "de": "Eltern",
+      "af": "ouers",
+      "nb": "foreldre",
+      "is": "foreldrar"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "pl",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "girl",
+    "tier": "core",
+    "gloss": "girl",
+    "forms": {
+      "en": "girl",
+      "sv": "flicka",
+      "da": "Pige",
+      "nl": "meisje",
+      "de": "Mädchen",
+      "af": "meisie",
+      "nb": "jente",
+      "is": "stúlka"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "wife",
+    "tier": "core",
+    "gloss": "wife",
+    "forms": {
+      "en": "wife",
+      "sv": "hustru",
+      "da": "Hustru",
+      "nl": "vrouw",
+      "de": "Frau",
+      "af": "vrou",
+      "nb": "kone",
+      "is": "eiginkona"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

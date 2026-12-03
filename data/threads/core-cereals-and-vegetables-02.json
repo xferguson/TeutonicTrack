@@ -1,0 +1,232 @@
+[
+  {
+    "id": "cucumber",
+    "tier": "core",
+    "gloss": "cucumber",
+    "forms": {
+      "en": "cucumber",
+      "sv": "gurka",
+      "da": "Agurk",
+      "nl": "komkommer",
+      "de": "Gurke",
+      "af": "komkommer",
+      "nb": "agurk",
+      "is": "agúrka"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "bean",
+    "tier": "core",
+    "gloss": "bean",
+    "forms": {
+      "en": "bean",
+      "sv": "böna",
+      "da": "Bønne",
+      "nl": "boon",
+      "de": "Bohne",
+      "af": "boontjie",
+      "nb": "bønne",
+      "is": "baun"
+    },
+    "rules": {
+      "sv": [
+        "ea-o-umlaut"
+      ],
+      "da": [
+        "ea-o-umlaut"
+      ],
+      "nl": [
+        "ea-oo"
+      ],
+      "de": [
+        "ea-o"
+      ],
+      "af": [
+        "ea-oo"
+      ],
+      "nb": [
+        "ea-o-umlaut"
+      ],
+      "is": [
+        "ea-au"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "oats",
+    "tier": "core",
+    "gloss": "oats",
+    "forms": {
+      "en": "oats",
+      "sv": "havre",
+      "da": "Havre",
+      "nl": "haver",
+      "de": "Hafer",
+      "af": "hawer",
+      "nb": "havre",
+      "is": "hafrar"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "spinach",
+    "tier": "core",
+    "gloss": "spinach",
+    "forms": {
+      "en": "spinach",
+      "sv": "spenat",
+      "da": "Spinat",
+      "nl": "spinazie",
+      "de": "Spinat",
+      "af": "spinasie",
+      "nb": "spinat",
+      "is": "spínat"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "rye",
+    "tier": "core",
+    "gloss": "rye",
+    "forms": {
+      "en": "rye",
+      "sv": "råg",
+      "da": "Rug",
+      "nl": "rogge",
+      "de": "Roggen",
+      "af": "rog",
+      "nb": "rug",
+      "is": "rúgur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "carrot",
+    "tier": "core",
+    "gloss": "carrot",
+    "forms": {
+      "en": "carrot",
+      "sv": "morot",
+      "da": "Gulerod",
+      "nl": "peen",
+      "de": "Karotte",
+      "af": "wortel",
+      "nb": "gulrot",
+      "is": "gulrót"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "asparagus",
+    "tier": "core",
+    "gloss": "asparagus",
+    "forms": {
+      "en": "asparagus",
+      "sv": "sparris",
+      "da": "Asparges",
+      "nl": "asperge",
+      "de": "Spargel",
+      "af": "aspersie",
+      "nb": "asparges",
+      "is": "spergill"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "cauliflower",
+    "tier": "core",
+    "gloss": "cauliflower",
+    "forms": {
+      "en": "cauliflower",
+      "sv": "blomkål",
+      "da": "Blomkål",
+      "nl": "bloemkool",
+      "de": "Blumenkohl",
+      "af": "blomkool",
+      "nb": "blomkål",
+      "is": "blómkál"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "parsley",
+    "tier": "core",
+    "gloss": "parsley",
+    "forms": {
+      "en": "parsley",
+      "sv": "persilja",
+      "da": "Persille",
+      "nl": "peterselie",
+      "de": "Petersilie",
+      "af": "pietersielie",
+      "nb": "persille",
+      "is": "steinselja"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

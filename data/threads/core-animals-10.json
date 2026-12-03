@@ -1,0 +1,239 @@
+[
+  {
+    "id": "louse",
+    "tier": "core",
+    "gloss": "louse",
+    "forms": {
+      "en": "louse",
+      "sv": "lus",
+      "da": "Lus",
+      "nl": "luis",
+      "de": "Laus",
+      "af": "luis",
+      "nb": "lus",
+      "is": "lús"
+    },
+    "rules": {
+      "sv": [
+        "ou-u"
+      ],
+      "da": [
+        "ou-u"
+      ],
+      "nl": [
+        "ou-ui"
+      ],
+      "de": [
+        "ou-au"
+      ],
+      "af": [
+        "ou-ui"
+      ],
+      "nb": [
+        "ou-u"
+      ],
+      "is": [
+        "ou-u-acute"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "carp",
+    "tier": "core",
+    "gloss": "carp",
+    "forms": {
+      "en": "carp",
+      "sv": "karp",
+      "da": "Karpe",
+      "nl": "karper",
+      "de": "Karpfen",
+      "af": "karp",
+      "nb": "karpe",
+      "is": "karpi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "stork",
+    "tier": "core",
+    "gloss": "stork",
+    "forms": {
+      "en": "stork",
+      "sv": "stork",
+      "da": "Stork",
+      "nl": "ooievaar",
+      "de": "Storch",
+      "af": "ooievaar",
+      "nb": "stork",
+      "is": "storkur"
+    },
+    "rules": {
+      "de": [
+        "k-ch"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "sea-gull",
+    "tier": "core",
+    "gloss": "sea gull",
+    "forms": {
+      "en": "sea gull",
+      "sv": "mås",
+      "da": "Måge",
+      "nl": "meeuw",
+      "de": "Möwe",
+      "af": "seemeeu",
+      "nb": "måke",
+      "is": "mávur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "gnat",
+    "tier": "core",
+    "gloss": "gnat",
+    "forms": {
+      "en": "gnat",
+      "sv": "mygga",
+      "da": "Myg",
+      "nl": "mug",
+      "de": "Mücke",
+      "af": "muggie",
+      "nb": "mygg",
+      "is": "mý"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "cuckoo",
+    "tier": "core",
+    "gloss": "cuckoo",
+    "forms": {
+      "en": "cuckoo",
+      "sv": "gök",
+      "da": "Gøg",
+      "nl": "koekoek",
+      "de": "Kuckuck",
+      "af": "koekoek",
+      "nb": "gjøk",
+      "is": "gaukur"
+    },
+    "rules": {
+      "da": [
+        "k-g"
+      ],
+      "nl": [
+        "oo-oe"
+      ],
+      "de": [
+        "oo-u"
+      ],
+      "af": [
+        "oo-oe"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "weasel",
+    "tier": "core",
+    "gloss": "weasel",
+    "forms": {
+      "en": "weasel",
+      "sv": "vessla",
+      "da": "Væsel",
+      "nl": "wezel",
+      "de": "Wiesel",
+      "af": "wesel",
+      "nb": "væsel",
+      "is": "hreysiköttur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "whale",
+    "tier": "core",
+    "gloss": "whale",
+    "forms": {
+      "en": "whale",
+      "sv": "valfisk",
+      "da": "Hval",
+      "nl": "walvisch",
+      "de": "Walfisch",
+      "af": "walvis",
+      "nb": "hval",
+      "is": "hvalur"
+    },
+    "rules": {
+      "da": [
+        "wh-hv"
+      ],
+      "nb": [
+        "wh-hv"
+      ],
+      "is": [
+        "wh-hv"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

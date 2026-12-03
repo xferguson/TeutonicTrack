@@ -1,0 +1,132 @@
+[
+  {
+    "id": "to-move-shift",
+    "tier": "core",
+    "gloss": "to move (shift)",
+    "forms": {
+      "en": "to move (shift)",
+      "sv": "röra",
+      "da": "rykke",
+      "nl": "verschuiven",
+      "de": "rücken",
+      "af": "skuif",
+      "nb": "flytte",
+      "is": "færa"
+    }
+  },
+  {
+    "id": "to-offer",
+    "tier": "core",
+    "gloss": "to offer",
+    "forms": {
+      "en": "to offer",
+      "sv": "erbjuda",
+      "da": "tilbyde",
+      "nl": "aanbieden",
+      "de": "anbieten",
+      "af": "aanbied",
+      "nb": "tilby",
+      "is": "bjóða"
+    }
+  },
+  {
+    "id": "to-send",
+    "tier": "core",
+    "gloss": "to send",
+    "forms": {
+      "en": "to send",
+      "sv": "sända",
+      "da": "sende",
+      "nl": "zenden",
+      "de": "senden",
+      "af": "stuur",
+      "nb": "sende",
+      "is": "senda"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    }
+  },
+  {
+    "id": "to-lie-down",
+    "tier": "core",
+    "gloss": "to lie down",
+    "forms": {
+      "en": "to lie down",
+      "sv": "lägga sig",
+      "da": "lægge sig",
+      "nl": "gaan liggen",
+      "de": "sich niederlegen",
+      "af": "gaan lê",
+      "nb": "legge seg",
+      "is": "leggjast"
+    },
+    "rules": {
+      "de": [
+        "ee-ie"
+      ]
+    }
+  },
+  {
+    "id": "to-share-with",
+    "tier": "core",
+    "gloss": "to share with",
+    "forms": {
+      "en": "to share with",
+      "sv": "dela med",
+      "da": "dele med",
+      "nl": "deelen met",
+      "de": "teilen mit",
+      "af": "deel met",
+      "nb": "dele med",
+      "is": "deila með"
+    }
+  },
+  {
+    "id": "to-learn",
+    "tier": "core",
+    "gloss": "to learn",
+    "forms": {
+      "en": "to learn",
+      "sv": "lära sig",
+      "da": "lære",
+      "nl": "leeren",
+      "de": "lernen",
+      "af": "leer",
+      "nb": "lære",
+      "is": "læra"
+    }
+  },
+  {
+    "id": "to-grow",
+    "tier": "core",
+    "gloss": "to grow",
+    "forms": {
+      "en": "to grow",
+      "sv": "växa",
+      "da": "vokse",
+      "nl": "groeien",
+      "de": "wachsen",
+      "af": "groei",
+      "nb": "vokse",
+      "is": "vaxa"
+    }
+  },
+  {
+    "id": "to-ring-trans",
+    "tier": "core",
+    "gloss": "to ring (trans.)",
+    "forms": {
+      "en": "to ring (trans.)",
+      "sv": "ringa",
+      "da": "ringe",
+      "nl": "bellen",
+      "de": "klingeln",
+      "af": "lui",
+      "nb": "ringe",
+      "is": "hringja"
+    }
+  }
+]

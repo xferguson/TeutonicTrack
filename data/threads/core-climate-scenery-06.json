@@ -1,0 +1,211 @@
+[
+  {
+    "id": "plain",
+    "tier": "core",
+    "gloss": "plain",
+    "forms": {
+      "en": "plain",
+      "sv": "slät",
+      "da": "Slette",
+      "nl": "vlakte",
+      "de": "Ebene",
+      "af": "vlakte",
+      "nb": "slette",
+      "is": "slétta"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "cloud",
+    "tier": "core",
+    "gloss": "cloud",
+    "forms": {
+      "en": "cloud",
+      "sv": "moln",
+      "da": "Sky",
+      "nl": "wolk",
+      "de": "Wolke",
+      "af": "wolk",
+      "nb": "sky",
+      "is": "ský"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "stream",
+    "tier": "core",
+    "gloss": "stream",
+    "forms": {
+      "en": "stream",
+      "sv": "bäck",
+      "da": "Bæk",
+      "nl": "beek",
+      "de": "Bach",
+      "af": "spruit",
+      "nb": "bekk",
+      "is": "lækur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "fog",
+    "tier": "core",
+    "gloss": "fog",
+    "forms": {
+      "en": "fog",
+      "sv": "dimma",
+      "da": "Tåge",
+      "nl": "mist",
+      "de": "Nebel",
+      "af": "mis",
+      "nb": "tåke",
+      "is": "þoka"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "lightning",
+    "tier": "core",
+    "gloss": "lightning",
+    "forms": {
+      "en": "lightning",
+      "sv": "blixt",
+      "da": "Lyn",
+      "nl": "bliksem",
+      "de": "Blitz",
+      "af": "weerlig",
+      "nb": "lyn",
+      "is": "elding"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "frost",
+    "tier": "core",
+    "gloss": "frost",
+    "forms": {
+      "en": "frost",
+      "sv": "frost",
+      "da": "Frost",
+      "nl": "vorst",
+      "de": "Frost",
+      "af": "ryp",
+      "nb": "frost",
+      "is": "frost"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "heath",
+    "tier": "core",
+    "gloss": "heath",
+    "forms": {
+      "en": "heath",
+      "sv": "hed",
+      "da": "Hede",
+      "nl": "heide",
+      "de": "Heide",
+      "af": "heide",
+      "nb": "hei",
+      "is": "heiði"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "pond",
+    "tier": "core",
+    "gloss": "pond",
+    "forms": {
+      "en": "pond",
+      "sv": "damm",
+      "da": "Dam",
+      "nl": "vijver",
+      "de": "Teich",
+      "af": "dam",
+      "nb": "dam",
+      "is": "tjörn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

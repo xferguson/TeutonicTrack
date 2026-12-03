@@ -1,0 +1,210 @@
+[
+  {
+    "id": "wrist",
+    "tier": "core",
+    "gloss": "wrist",
+    "forms": {
+      "en": "wrist",
+      "sv": "handled",
+      "da": "Håndled",
+      "nl": "pols",
+      "de": "Handgelenk",
+      "af": "pols",
+      "nb": "håndledd",
+      "is": "úlnliður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "bladder",
+    "tier": "core",
+    "gloss": "bladder",
+    "forms": {
+      "en": "bladder",
+      "sv": "blåsa",
+      "da": "Blære",
+      "nl": "blaas",
+      "de": "Blase",
+      "af": "blaas",
+      "nb": "blære",
+      "is": "blaðra"
+    },
+    "rules": {
+      "is": [
+        "d-eth"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "nerve",
+    "tier": "core",
+    "gloss": "nerve",
+    "forms": {
+      "en": "nerve",
+      "sv": "nerv",
+      "da": "Nerve",
+      "nl": "zenuw",
+      "de": "Nerv",
+      "af": "senuwee",
+      "nb": "nerve",
+      "is": "taug"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "kidney",
+    "tier": "core",
+    "gloss": "kidney",
+    "forms": {
+      "en": "kidney",
+      "sv": "njure",
+      "da": "Nyre",
+      "nl": "nier",
+      "de": "Niere",
+      "af": "nier",
+      "nb": "nyre",
+      "is": "nýra"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "thigh",
+    "tier": "core",
+    "gloss": "thigh",
+    "forms": {
+      "en": "thigh",
+      "sv": "lår",
+      "da": "Lår",
+      "nl": "dij",
+      "de": "Schenkel",
+      "af": "dy",
+      "nb": "lår",
+      "is": "læri"
+    },
+    "rules": {
+      "nl": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "elbow",
+    "tier": "core",
+    "gloss": "elbow",
+    "forms": {
+      "en": "elbow",
+      "sv": "armbåge",
+      "da": "Albue",
+      "nl": "elleboog",
+      "de": "Ellenbogen",
+      "af": "elmboog",
+      "nb": "albue",
+      "is": "olnbogi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "moustache",
+    "tier": "core",
+    "gloss": "moustache",
+    "forms": {
+      "en": "moustache",
+      "sv": "mustasch",
+      "da": "Overskæg",
+      "nl": "snor",
+      "de": "Schnurrbart",
+      "af": "snor",
+      "nb": "bart",
+      "is": "yfirskegg"
+    },
+    "rules": {
+      "sv": [
+        "ou-u"
+      ],
+      "da": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "rib",
+    "tier": "core",
+    "gloss": "rib",
+    "forms": {
+      "en": "rib",
+      "sv": "revben",
+      "da": "Ribben",
+      "nl": "rib",
+      "de": "Rippe",
+      "af": "rib",
+      "nb": "ribbe",
+      "is": "rif"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  }
+]

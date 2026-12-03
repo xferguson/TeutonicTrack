@@ -1,0 +1,203 @@
+[
+  {
+    "id": "glove",
+    "tier": "core",
+    "gloss": "glove",
+    "forms": {
+      "en": "glove",
+      "sv": "handske",
+      "da": "Handske",
+      "nl": "handschoen",
+      "de": "Handschuh",
+      "af": "handskoen",
+      "nb": "hanske",
+      "is": "hanski"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "sock",
+    "tier": "core",
+    "gloss": "sock",
+    "forms": {
+      "en": "sock",
+      "sv": "strumpa",
+      "da": "Sok",
+      "nl": "sok",
+      "de": "Socke",
+      "af": "sokkie",
+      "nb": "sokk",
+      "is": "sokkur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "cigar",
+    "tier": "core",
+    "gloss": "cigar",
+    "forms": {
+      "en": "cigar",
+      "sv": "cigarr",
+      "da": "Cigar",
+      "nl": "sigaar",
+      "de": "Zigarre",
+      "af": "sigaar",
+      "nb": "sigar",
+      "is": "vindill"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "pin",
+    "tier": "core",
+    "gloss": "pin",
+    "forms": {
+      "en": "pin",
+      "sv": "knappnål",
+      "da": "Knappenål",
+      "nl": "speld",
+      "de": "Stechnadel",
+      "af": "speld",
+      "nb": "knappenål",
+      "is": "títuprjónn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "cotton-wool",
+    "tier": "core",
+    "gloss": "cotton wool",
+    "forms": {
+      "en": "cotton wool",
+      "sv": "bomull",
+      "da": "Vat",
+      "nl": "watten",
+      "de": "Watte",
+      "af": "watte",
+      "nb": "vatt",
+      "is": "vatt"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "toothpaste",
+    "tier": "core",
+    "gloss": "toothpaste",
+    "forms": {
+      "en": "toothpaste",
+      "sv": "tandpasta",
+      "da": "Tandpasta",
+      "nl": "tandpasta",
+      "de": "Zahnpasta",
+      "af": "tandepasta",
+      "nb": "tannpasta",
+      "is": "tannkrem"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "t-z"
+      ],
+      "af": [
+        "th-d"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "stocking",
+    "tier": "core",
+    "gloss": "stocking",
+    "forms": {
+      "en": "stocking",
+      "sv": "strumpa",
+      "da": "Strømpe",
+      "nl": "kous",
+      "de": "Strumpf",
+      "af": "kous",
+      "nb": "strømpe",
+      "is": "hosa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "vest",
+    "tier": "core",
+    "gloss": "vest",
+    "forms": {
+      "en": "vest",
+      "sv": "undertröja",
+      "da": "Undertrøje",
+      "nl": "hemd",
+      "de": "Unterhemd",
+      "af": "onderhemp",
+      "nb": "undertrøye",
+      "is": "nærskyrta"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

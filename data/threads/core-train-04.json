@@ -1,0 +1,222 @@
+[
+  {
+    "id": "cloakroom-2",
+    "tier": "core",
+    "gloss": "cloakroom (2)",
+    "forms": {
+      "en": "cloakroom (2)",
+      "sv": "garderob",
+      "da": "Garderobe",
+      "nl": "bagage-depot",
+      "de": "Gepäckabgabe",
+      "af": "bagasiebewaarplek",
+      "nb": "oppbevaring",
+      "is": "farangursgeymsla"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "signal-cord",
+    "tier": "core",
+    "gloss": "signal cord",
+    "forms": {
+      "en": "signal cord",
+      "sv": "nödbroms",
+      "da": "Nødbremse",
+      "nl": "noodrem",
+      "de": "Notbremse",
+      "af": "noodrem",
+      "nb": "nødbrems",
+      "is": "neyðarhemill"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "slow-train",
+    "tier": "core",
+    "gloss": "slow train",
+    "forms": {
+      "en": "slow train",
+      "sv": "persontåg",
+      "da": "Persontog",
+      "nl": "boemeltrein",
+      "de": "Personenzug",
+      "af": "stoptrein",
+      "nb": "persontog",
+      "is": "hæglest"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "sleeping-car",
+    "tier": "core",
+    "gloss": "sleeping car",
+    "forms": {
+      "en": "sleeping car",
+      "sv": "sovvagn",
+      "da": "Sovevogn",
+      "nl": "slaapwagen",
+      "de": "Schlafwagen",
+      "af": "slaapwa",
+      "nb": "sovevogn",
+      "is": "svefnvagn"
+    },
+    "rules": {
+      "de": [
+        "p-f"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "smokers",
+    "tier": "core",
+    "gloss": "smokers",
+    "forms": {
+      "en": "smokers",
+      "sv": "rökare",
+      "da": "Rygere",
+      "nl": "rookcoupé",
+      "de": "Raucherabteil",
+      "af": "rookcoupé",
+      "nb": "røykekupé",
+      "is": "reykingaklefi"
+    },
+    "rules": {
+      "da": [
+        "k-g"
+      ],
+      "de": [
+        "k-ch"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "booking-office",
+    "tier": "core",
+    "gloss": "booking office",
+    "forms": {
+      "en": "booking office",
+      "sv": "biljettkontor",
+      "da": "Billetkontor",
+      "nl": "plaatsbureau",
+      "de": "Fahrkartenschalter",
+      "af": "kaartjieskantoor",
+      "nb": "billettkontor",
+      "is": "miðasala"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "information-bureau",
+    "tier": "core",
+    "gloss": "information bureau",
+    "forms": {
+      "en": "information bureau",
+      "sv": "upplysningskontor",
+      "da": "Oplysningskontor",
+      "nl": "informatiebureau",
+      "de": "Auskunftsstelle",
+      "af": "inligtingskantoor",
+      "nb": "opplysningskontor",
+      "is": "upplýsingastofa"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "suitcase",
+    "tier": "core",
+    "gloss": "suitcase",
+    "forms": {
+      "en": "suitcase",
+      "sv": "kappsäck",
+      "da": "Håndkuffert",
+      "nl": "valies",
+      "de": "Handkoffer",
+      "af": "handkoffer",
+      "nb": "håndkoffert",
+      "is": "handtaska"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "baggage-car",
+    "tier": "core",
+    "gloss": "baggage car",
+    "forms": {
+      "en": "baggage car",
+      "sv": "bagagevagn",
+      "da": "Bagagevogn",
+      "nl": "bagagewagen",
+      "de": "Gepäckwagen",
+      "af": "bagasiewa",
+      "nb": "bagasjevogn",
+      "is": "farangursvagn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

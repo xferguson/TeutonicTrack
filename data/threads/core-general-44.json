@@ -1,0 +1,209 @@
+[
+  {
+    "id": "thirst",
+    "tier": "core",
+    "gloss": "thirst",
+    "forms": {
+      "en": "thirst",
+      "sv": "törst",
+      "da": "Tørst",
+      "nl": "dorst",
+      "de": "Durst",
+      "af": "dors",
+      "nb": "tørst",
+      "is": "þorsti"
+    },
+    "rules": {
+      "sv": [
+        "th-t"
+      ],
+      "da": [
+        "th-t"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-t"
+      ],
+      "is": [
+        "th-thorn"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "swindle",
+    "tier": "core",
+    "gloss": "swindle",
+    "forms": {
+      "en": "swindle",
+      "sv": "bedrägeri",
+      "da": "Bedrag",
+      "nl": "bedrog",
+      "de": "Betrug",
+      "af": "bedrog",
+      "nb": "svindel",
+      "is": "svik"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "circumference",
+    "tier": "core",
+    "gloss": "circumference",
+    "forms": {
+      "en": "circumference",
+      "sv": "omkrets",
+      "da": "Omfang",
+      "nl": "omtrek",
+      "de": "Umfang",
+      "af": "omtrek",
+      "nb": "omkrets",
+      "is": "ummál"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "necessity",
+    "tier": "core",
+    "gloss": "necessity",
+    "forms": {
+      "en": "necessity",
+      "sv": "nödvändighet",
+      "da": "Nødvendighed",
+      "nl": "noodzakelijkheid",
+      "de": "Notwendigkeit",
+      "af": "noodsaaklikheid",
+      "nb": "nødvendighet",
+      "is": "nauðsyn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "repetition",
+    "tier": "core",
+    "gloss": "repetition",
+    "forms": {
+      "en": "repetition",
+      "sv": "upprepning",
+      "da": "Gentagelse",
+      "nl": "herhaling",
+      "de": "Wiederholung",
+      "af": "herhaling",
+      "nb": "gjentakelse",
+      "is": "endurtekning"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "blot",
+    "tier": "core",
+    "gloss": "blot",
+    "forms": {
+      "en": "blot",
+      "sv": "fläck",
+      "da": "Plet",
+      "nl": "vlek",
+      "de": "Fleck",
+      "af": "vlek",
+      "nb": "flekk",
+      "is": "blettur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "combustion",
+    "tier": "core",
+    "gloss": "combustion",
+    "forms": {
+      "en": "combustion",
+      "sv": "förbränning",
+      "da": "Forbrænding",
+      "nl": "verbranding",
+      "de": "Verbrennung",
+      "af": "verbranding",
+      "nb": "forbrenning",
+      "is": "bruni"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "attraction",
+    "tier": "core",
+    "gloss": "attraction",
+    "forms": {
+      "en": "attraction",
+      "sv": "dragningskraft",
+      "da": "Tiltrækningskraft",
+      "nl": "aantrekkingskracht",
+      "de": "Anziehungskraft",
+      "af": "aantrekkingskrag",
+      "nb": "tiltrekningskraft",
+      "is": "aðdráttarafl"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  }
+]

@@ -1,0 +1,45 @@
+/* Design tokens: colour, type and spacing. The scholarly manuscript look; see docs/plans/2026-12-01-design-direction.md.
+   The paper and --lang-* inks are generated from pigments.ts at build time (pigmentTokens.ts) where the marker below sits. */
+/* @pigment-tokens */
+:root {
+  color-scheme: light dark;
+
+  /* cream paper and iron-gall ink */
+  --bg: var(--paper);
+  --fg: #1f1a14;
+  --muted: #5e5546;
+  --card: #fbf7ee;
+  --border: #cdbf9f;
+  --accent: var(--lang-en);
+
+  --font-body: 'EB Garamond', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  --text-base: 1.125rem;
+  --text-small: 0.9rem;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --radius: 0.375rem;
+  --tap: 2.75rem;
+}
+
+/* candle-lit vellum: dark parchment, lighter inks */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fg: #eadfc8;
+    --muted: #b0a58f;
+    --card: #26221c;
+    --border: #4d4435;
+  }
+}
+
+/* any element tagged with a language picks up its ink as --lang */
+[data-lang='en'] { --lang: var(--lang-en); }
+[data-lang='de'] { --lang: var(--lang-de); }
+[data-lang='nl'] { --lang: var(--lang-nl); }
+[data-lang='af'] { --lang: var(--lang-af); }
+[data-lang='sv'] { --lang: var(--lang-sv); }
+[data-lang='nb'] { --lang: var(--lang-nb); }
+[data-lang='da'] { --lang: var(--lang-da); }
+[data-lang='is'] { --lang: var(--lang-is); }

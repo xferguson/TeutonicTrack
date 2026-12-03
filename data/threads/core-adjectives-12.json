@@ -1,0 +1,145 @@
+[
+  {
+    "id": "wild",
+    "tier": "core",
+    "gloss": "wild",
+    "forms": {
+      "en": "wild",
+      "sv": "vild",
+      "da": "vild",
+      "nl": "wild",
+      "de": "wild",
+      "af": "wild",
+      "nb": "vill",
+      "is": "villtur"
+    }
+  },
+  {
+    "id": "present",
+    "tier": "core",
+    "gloss": "present",
+    "forms": {
+      "en": "present",
+      "sv": "närvarande",
+      "da": "nærværende",
+      "nl": "tegenwoordig",
+      "de": "gegenwärtig",
+      "af": "teenwoordig",
+      "nb": "nåværende",
+      "is": "viðstaddur"
+    }
+  },
+  {
+    "id": "dark",
+    "tier": "core",
+    "gloss": "dark",
+    "forms": {
+      "en": "dark",
+      "sv": "mörk",
+      "da": "mørk",
+      "nl": "donker",
+      "de": "dunkel",
+      "af": "donker",
+      "nb": "mørk",
+      "is": "dökkur"
+    }
+  },
+  {
+    "id": "brown",
+    "tier": "core",
+    "gloss": "brown",
+    "forms": {
+      "en": "brown",
+      "sv": "brun",
+      "da": "brun",
+      "nl": "bruin",
+      "de": "braun",
+      "af": "bruin",
+      "nb": "brun",
+      "is": "brúnn"
+    },
+    "rules": {
+      "sv": [
+        "ou-u"
+      ],
+      "da": [
+        "ou-u"
+      ],
+      "nl": [
+        "ou-ui"
+      ],
+      "de": [
+        "ou-au"
+      ],
+      "af": [
+        "ou-ui"
+      ],
+      "nb": [
+        "ou-u"
+      ],
+      "is": [
+        "ou-u-acute"
+      ]
+    }
+  },
+  {
+    "id": "human",
+    "tier": "core",
+    "gloss": "human",
+    "forms": {
+      "en": "human",
+      "sv": "mänskliga",
+      "da": "menneskelig",
+      "nl": "menselijk",
+      "de": "menschlich",
+      "af": "menslik",
+      "nb": "menneskelig",
+      "is": "mannlegur"
+    }
+  },
+  {
+    "id": "loose",
+    "tier": "core",
+    "gloss": "loose",
+    "forms": {
+      "en": "loose",
+      "sv": "lös",
+      "da": "løs",
+      "nl": "los",
+      "de": "lose",
+      "af": "los",
+      "nb": "løs",
+      "is": "laus"
+    }
+  },
+  {
+    "id": "slow",
+    "tier": "core",
+    "gloss": "slow",
+    "forms": {
+      "en": "slow",
+      "sv": "långsam",
+      "da": "langsom",
+      "nl": "langzaam",
+      "de": "langsam",
+      "af": "stadig",
+      "nb": "langsom",
+      "is": "hægur"
+    }
+  },
+  {
+    "id": "popular",
+    "tier": "core",
+    "gloss": "popular",
+    "forms": {
+      "en": "popular",
+      "sv": "populär",
+      "da": "populær",
+      "nl": "populair",
+      "de": "populär",
+      "af": "gewild",
+      "nb": "populær",
+      "is": "vinsæll"
+    }
+  }
+]

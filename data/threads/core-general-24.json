@@ -1,0 +1,191 @@
+[
+  {
+    "id": "occupation",
+    "tier": "core",
+    "gloss": "occupation",
+    "forms": {
+      "en": "occupation",
+      "sv": "yrke",
+      "da": "Stilling",
+      "nl": "beroep",
+      "de": "Beruf",
+      "af": "beroep",
+      "nb": "yrke",
+      "is": "starf"
+    },
+    "rules": {
+      "de": [
+        "p-f"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "secret-noun",
+    "tier": "core",
+    "gloss": "secret (noun)",
+    "forms": {
+      "en": "secret (noun)",
+      "sv": "hemlighet",
+      "da": "Hemmelighed",
+      "nl": "geheim",
+      "de": "Geheimnis",
+      "af": "geheim",
+      "nb": "hemmelighet",
+      "is": "leyndarmál"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "gift",
+    "tier": "core",
+    "gloss": "gift",
+    "forms": {
+      "en": "gift",
+      "sv": "gåva",
+      "da": "Gave",
+      "nl": "geschenk",
+      "de": "Geschenk",
+      "af": "geskenk",
+      "nb": "gave",
+      "is": "gjöf"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "accident-chance-event",
+    "tier": "core",
+    "gloss": "accident (chance event)",
+    "forms": {
+      "en": "accident (chance event)",
+      "sv": "händelse",
+      "da": "Tilfælde",
+      "nl": "toeval",
+      "de": "Zufall",
+      "af": "toeval",
+      "nb": "tilfeldighet",
+      "is": "tilviljun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "speech",
+    "tier": "core",
+    "gloss": "speech",
+    "forms": {
+      "en": "speech",
+      "sv": "tal",
+      "da": "Tale",
+      "nl": "redevoering",
+      "de": "Rede",
+      "af": "toespraak",
+      "nb": "tale",
+      "is": "ræða"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "translation",
+    "tier": "core",
+    "gloss": "translation",
+    "forms": {
+      "en": "translation",
+      "sv": "översättning",
+      "da": "Oversættelse",
+      "nl": "vertaling",
+      "de": "Übersetzung",
+      "af": "vertaling",
+      "nb": "oversettelse",
+      "is": "þýðing"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "lie",
+    "tier": "core",
+    "gloss": "lie",
+    "forms": {
+      "en": "lie",
+      "sv": "lögn",
+      "da": "Løgn",
+      "nl": "leugen",
+      "de": "Lüge",
+      "af": "leuen",
+      "nb": "løgn",
+      "is": "lygi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "crime",
+    "tier": "core",
+    "gloss": "crime",
+    "forms": {
+      "en": "crime",
+      "sv": "brott",
+      "da": "Forbrydelse",
+      "nl": "misdaad",
+      "de": "Verbrechen",
+      "af": "misdaad",
+      "nb": "forbrytelse",
+      "is": "glæpur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

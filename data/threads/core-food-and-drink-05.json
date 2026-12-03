@@ -1,0 +1,217 @@
+[
+  {
+    "id": "fried-egg",
+    "tier": "core",
+    "gloss": "fried egg",
+    "forms": {
+      "en": "fried egg",
+      "sv": "stäkta ägg",
+      "da": "Spejlæg",
+      "nl": "gebakken ei",
+      "de": "Spiegelei",
+      "af": "gebakte eier",
+      "nb": "speilegg",
+      "is": "steikt egg"
+    },
+    "rules": {
+      "de": [
+        "ee-ie"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "boiled-egg",
+    "tier": "core",
+    "gloss": "boiled egg",
+    "forms": {
+      "en": "boiled egg",
+      "sv": "koktaägg",
+      "da": "kogt Æg",
+      "nl": "gekookt ei",
+      "de": "gekochtes Ei",
+      "af": "gekookte eier",
+      "nb": "kokt egg",
+      "is": "soðið egg"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "vinegar",
+    "tier": "core",
+    "gloss": "vinegar",
+    "forms": {
+      "en": "vinegar",
+      "sv": "ättika",
+      "da": "Eddike",
+      "nl": "azijn",
+      "de": "Essig",
+      "af": "asyn",
+      "nb": "eddik",
+      "is": "edik"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "whipped-cream",
+    "tier": "core",
+    "gloss": "whipped cream",
+    "forms": {
+      "en": "whipped cream",
+      "sv": "vispadgrädde",
+      "da": "Flødeskum",
+      "nl": "slagroom",
+      "de": "Schlagsahne",
+      "af": "slagroom",
+      "nb": "pisket krem",
+      "is": "þeyttur rjómi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "sandwich",
+    "tier": "core",
+    "gloss": "sandwich",
+    "forms": {
+      "en": "sandwich",
+      "sv": "smörgås",
+      "da": "Smørrebrød",
+      "nl": "boterhammetje",
+      "de": "belegte Brötchen",
+      "af": "toebroodjie",
+      "nb": "smørbrød",
+      "is": "samloka"
+    },
+    "rules": {
+      "is": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "brandy",
+    "tier": "core",
+    "gloss": "brandy",
+    "forms": {
+      "en": "brandy",
+      "sv": "konjak",
+      "da": "Cognac",
+      "nl": "cognac",
+      "de": "Kognak",
+      "af": "brandewyn",
+      "nb": "konjakk",
+      "is": "koníak"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "veal",
+    "tier": "core",
+    "gloss": "veal",
+    "forms": {
+      "en": "veal",
+      "sv": "kalvkött",
+      "da": "Kalvekød",
+      "nl": "kalfsvleesch",
+      "de": "Kalbfleisch",
+      "af": "kalfsvleis",
+      "nb": "kalvekjøtt",
+      "is": "kálfakjöt"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "mutton",
+    "tier": "core",
+    "gloss": "mutton",
+    "forms": {
+      "en": "mutton",
+      "sv": "fårkött",
+      "da": "Fårekød",
+      "nl": "schapenvleesch",
+      "de": "Hammelfleisch",
+      "af": "skaapvleis",
+      "nb": "fårekjøtt",
+      "is": "kindakjöt"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "cider",
+    "tier": "core",
+    "gloss": "cider",
+    "forms": {
+      "en": "cider",
+      "sv": "äppelvin",
+      "da": "Æblevin",
+      "nl": "appelwijn",
+      "de": "Apfelwein",
+      "af": "appelwyn",
+      "nb": "eplevin",
+      "is": "eplavín"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  }
+]

@@ -1,0 +1,174 @@
+[
+  {
+    "id": "to-strike",
+    "tier": "core",
+    "gloss": "to strike",
+    "forms": {
+      "en": "to strike",
+      "sv": "stryka",
+      "da": "strejke",
+      "nl": "staken",
+      "de": "streiken",
+      "af": "staak",
+      "nb": "streike",
+      "is": "fara í verkfall"
+    },
+    "rules": {
+      "de": [
+        "i-ei"
+      ]
+    }
+  },
+  {
+    "id": "to-draw",
+    "tier": "core",
+    "gloss": "to draw",
+    "forms": {
+      "en": "to draw",
+      "sv": "rita",
+      "da": "tegne",
+      "nl": "teekenen",
+      "de": "zeichnen",
+      "af": "teken",
+      "nb": "tegne",
+      "is": "teikna"
+    }
+  },
+  {
+    "id": "to-threaten",
+    "tier": "core",
+    "gloss": "to threaten",
+    "forms": {
+      "en": "to threaten",
+      "sv": "hota",
+      "da": "true",
+      "nl": "bedreigen",
+      "de": "bedrohen",
+      "af": "dreig",
+      "nb": "true",
+      "is": "hóta"
+    },
+    "rules": {
+      "da": [
+        "th-t"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-t"
+      ]
+    }
+  },
+  {
+    "id": "to-finish-complete",
+    "tier": "core",
+    "gloss": "to finish (complete)",
+    "forms": {
+      "en": "to finish (complete)",
+      "sv": "fullända",
+      "da": "fuldende",
+      "nl": "voltooien",
+      "de": "vollenden",
+      "af": "voltooi",
+      "nb": "fullføre",
+      "is": "klára"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "to-smoke",
+    "tier": "core",
+    "gloss": "to smoke",
+    "forms": {
+      "en": "to smoke",
+      "sv": "röka",
+      "da": "ryge",
+      "nl": "rooken",
+      "de": "rauchen",
+      "af": "rook",
+      "nb": "røyke",
+      "is": "reykja"
+    },
+    "rules": {
+      "da": [
+        "k-g"
+      ],
+      "de": [
+        "k-ch"
+      ]
+    }
+  },
+  {
+    "id": "to-bathe",
+    "tier": "core",
+    "gloss": "to bathe",
+    "forms": {
+      "en": "to bathe",
+      "sv": "bada",
+      "da": "bade",
+      "nl": "baden",
+      "de": "baden",
+      "af": "bad",
+      "nb": "bade",
+      "is": "baða sig"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ]
+    }
+  },
+  {
+    "id": "to-leave-behind",
+    "tier": "core",
+    "gloss": "to leave behind",
+    "forms": {
+      "en": "to leave behind",
+      "sv": "lemna efter",
+      "da": "efterlade",
+      "nl": "achterlaten",
+      "de": "zurücklassen",
+      "af": "agterlaat",
+      "nb": "etterlate",
+      "is": "skilja eftir"
+    }
+  },
+  {
+    "id": "to-depart",
+    "tier": "core",
+    "gloss": "to depart",
+    "forms": {
+      "en": "to depart",
+      "sv": "avresa",
+      "da": "afrejse",
+      "nl": "vertrekken",
+      "de": "abreisen",
+      "af": "vertrek",
+      "nb": "reise",
+      "is": "fara"
+    }
+  }
+]

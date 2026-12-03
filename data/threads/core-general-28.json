@@ -1,0 +1,204 @@
+[
+  {
+    "id": "experience",
+    "tier": "core",
+    "gloss": "experience",
+    "forms": {
+      "en": "experience",
+      "sv": "erfarenhet",
+      "da": "Erfaring",
+      "nl": "ondervinding",
+      "de": "Erfahrung",
+      "af": "ondervinding",
+      "nb": "erfaring",
+      "is": "reynsla"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "accident-mishap",
+    "tier": "core",
+    "gloss": "accident (mishap)",
+    "forms": {
+      "en": "accident (mishap)",
+      "sv": "olyckshändelse",
+      "da": "Ulykkestilfælde",
+      "nl": "ongeval",
+      "de": "Unfall",
+      "af": "ongeluk",
+      "nb": "ulykke",
+      "is": "slys"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "fear",
+    "tier": "core",
+    "gloss": "fear",
+    "forms": {
+      "en": "fear",
+      "sv": "fruktan",
+      "da": "Frygt",
+      "nl": "vrees",
+      "de": "Furcht",
+      "af": "vrees",
+      "nb": "frykt",
+      "is": "ótti"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "circle",
+    "tier": "core",
+    "gloss": "circle",
+    "forms": {
+      "en": "circle",
+      "sv": "cirkel",
+      "da": "Cirkel",
+      "nl": "cirkel",
+      "de": "Kreis",
+      "af": "sirkel",
+      "nb": "sirkel",
+      "is": "hringur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "substance",
+    "tier": "core",
+    "gloss": "substance",
+    "forms": {
+      "en": "substance",
+      "sv": "stoff",
+      "da": "Stof",
+      "nl": "stof",
+      "de": "Stoff",
+      "af": "stof",
+      "nb": "stoff",
+      "is": "efni"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "education",
+    "tier": "core",
+    "gloss": "education",
+    "forms": {
+      "en": "education",
+      "sv": "uppfostran",
+      "da": "Opdragelse",
+      "nl": "opvoeding",
+      "de": "Erziehung",
+      "af": "opvoeding",
+      "nb": "oppdragelse",
+      "is": "uppeldi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "mark",
+    "tier": "core",
+    "gloss": "mark",
+    "forms": {
+      "en": "mark",
+      "sv": "tecken",
+      "da": "Tegn",
+      "nl": "teeken",
+      "de": "Zeichen",
+      "af": "teken",
+      "nb": "tegn",
+      "is": "tákn"
+    },
+    "rules": {
+      "de": [
+        "k-ch"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "lawsuit",
+    "tier": "core",
+    "gloss": "lawsuit",
+    "forms": {
+      "en": "lawsuit",
+      "sv": "process",
+      "da": "Proces",
+      "nl": "proces",
+      "de": "Prozess",
+      "af": "regsgeding",
+      "nb": "rettssak",
+      "is": "málsókn"
+    },
+    "rules": {
+      "de": [
+        "t-ss"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

@@ -1,0 +1,243 @@
+[
+  {
+    "id": "jeweler",
+    "tier": "core",
+    "gloss": "jeweler",
+    "forms": {
+      "en": "jeweler",
+      "sv": "juvelerare",
+      "da": "Juvelér",
+      "nl": "juwelier",
+      "de": "Juwelier",
+      "af": "juwelier",
+      "nb": "gullsmed",
+      "is": "gullsmiður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "dairy",
+    "tier": "core",
+    "gloss": "dairy",
+    "forms": {
+      "en": "dairy",
+      "sv": "mjölkbod",
+      "da": "Mejeri",
+      "nl": "melkinrichting",
+      "de": "Michgeschäft",
+      "af": "melkery",
+      "nb": "meieri",
+      "is": "mjólkurbú"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "confectionery",
+    "tier": "core",
+    "gloss": "confectionery",
+    "forms": {
+      "en": "confectionery",
+      "sv": "konditori",
+      "da": "Konditori",
+      "nl": "suikerbakkerij",
+      "de": "Konditorei",
+      "af": "banketbakkery",
+      "nb": "konditori",
+      "is": "kondítorí"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "bookseller",
+    "tier": "core",
+    "gloss": "bookseller",
+    "forms": {
+      "en": "bookseller",
+      "sv": "bokhandlare",
+      "da": "Boghandler",
+      "nl": "boekhandelaar",
+      "de": "Buchhändler",
+      "af": "boekhandelaar",
+      "nb": "bokhandler",
+      "is": "bóksali"
+    },
+    "rules": {
+      "sv": [
+        "oo-o"
+      ],
+      "da": [
+        "oo-o",
+        "k-g"
+      ],
+      "nl": [
+        "oo-oe"
+      ],
+      "de": [
+        "k-ch",
+        "oo-u",
+        "umlaut-e-ae"
+      ],
+      "af": [
+        "oo-oe"
+      ],
+      "nb": [
+        "oo-o"
+      ],
+      "is": [
+        "oo-o-acute"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "laundry",
+    "tier": "core",
+    "gloss": "laundry",
+    "forms": {
+      "en": "laundry",
+      "sv": "tvättinrättning",
+      "da": "Vaskeri",
+      "nl": "wasscherij",
+      "de": "Waschanstalt",
+      "af": "wassery",
+      "nb": "vaskeri",
+      "is": "þvottahús"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "watchmaker",
+    "tier": "core",
+    "gloss": "watchmaker",
+    "forms": {
+      "en": "watchmaker",
+      "sv": "urmakare",
+      "da": "Urmager",
+      "nl": "horlogemaker",
+      "de": "Uhrmacher",
+      "af": "horlosiemaker",
+      "nb": "urmaker",
+      "is": "úrsmiður"
+    },
+    "rules": {
+      "da": [
+        "k-g"
+      ],
+      "de": [
+        "k-ch"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "typist",
+    "tier": "core",
+    "gloss": "typist",
+    "forms": {
+      "en": "typist",
+      "sv": "maskinskriverska",
+      "da": "Maskinskriverske",
+      "nl": "typiste",
+      "de": "Typistin",
+      "af": "tikster",
+      "nb": "maskinskriverske",
+      "is": "vélritari"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "stationery-store",
+    "tier": "core",
+    "gloss": "stationery store",
+    "forms": {
+      "en": "stationery store",
+      "sv": "pappershandel",
+      "da": "Papirhandel",
+      "nl": "kantoorboekhandel",
+      "de": "Schreibwarenhandlung",
+      "af": "skryfbehoeftewinkel",
+      "nb": "papirhandel",
+      "is": "ritfangaverslun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "milliner",
+    "tier": "core",
+    "gloss": "milliner",
+    "forms": {
+      "en": "milliner",
+      "sv": "modist",
+      "da": "Modehandlerinde",
+      "nl": "modiste",
+      "de": "Modistin",
+      "af": "hoedemaker",
+      "nb": "modist",
+      "is": "hattagerðarmaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "to-enjoy",
+    "tier": "core",
+    "gloss": "to enjoy",
+    "forms": {
+      "en": "to enjoy",
+      "sv": "njuta",
+      "da": "nyde",
+      "nl": "genieten",
+      "de": "genießen",
+      "af": "geniet",
+      "nb": "nyte",
+      "is": "njóta"
+    }
+  },
+  {
+    "id": "to-visit",
+    "tier": "core",
+    "gloss": "to visit",
+    "forms": {
+      "en": "to visit",
+      "sv": "besöka",
+      "da": "besøge",
+      "nl": "bezoeken",
+      "de": "besuchen",
+      "af": "besoek",
+      "nb": "besøke",
+      "is": "heimsækja"
+    }
+  },
+  {
+    "id": "to-order",
+    "tier": "core",
+    "gloss": "to order",
+    "forms": {
+      "en": "to order",
+      "sv": "beställa",
+      "da": "bestille",
+      "nl": "bestellen",
+      "de": "bestellen",
+      "af": "bestel",
+      "nb": "bestille",
+      "is": "panta"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "to-keep-retain",
+    "tier": "core",
+    "gloss": "to keep (retain)",
+    "forms": {
+      "en": "to keep (retain)",
+      "sv": "behålla",
+      "da": "beholde",
+      "nl": "behoeden",
+      "de": "behalten",
+      "af": "behou",
+      "nb": "beholde",
+      "is": "halda"
+    }
+  },
+  {
+    "id": "to-study",
+    "tier": "core",
+    "gloss": "to study",
+    "forms": {
+      "en": "to study",
+      "sv": "studera",
+      "da": "studere",
+      "nl": "studeeren",
+      "de": "studieren",
+      "af": "studeer",
+      "nb": "studere",
+      "is": "nema"
+    }
+  },
+  {
+    "id": "to-plan",
+    "tier": "core",
+    "gloss": "to plan",
+    "forms": {
+      "en": "to plan",
+      "sv": "planera",
+      "da": "planere",
+      "nl": "plannen",
+      "de": "planen",
+      "af": "beplan",
+      "nb": "planlegge",
+      "is": "áætla"
+    }
+  },
+  {
+    "id": "to-inquire",
+    "tier": "core",
+    "gloss": "to inquire",
+    "forms": {
+      "en": "to inquire",
+      "sv": "fråga",
+      "da": "spørge",
+      "nl": "vragen",
+      "de": "fragen",
+      "af": "navraag doen",
+      "nb": "spørre",
+      "is": "spyrjast fyrir"
+    }
+  },
+  {
+    "id": "to-suit",
+    "tier": "core",
+    "gloss": "to suit",
+    "forms": {
+      "en": "to suit",
+      "sv": "passa",
+      "da": "passe",
+      "nl": "passen",
+      "de": "passen",
+      "af": "pas",
+      "nb": "passe",
+      "is": "passa"
+    },
+    "rules": {
+      "de": [
+        "t-ss"
+      ]
+    }
+  }
+]

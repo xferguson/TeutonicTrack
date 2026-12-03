@@ -1,0 +1,237 @@
+[
+  {
+    "id": "bow",
+    "tier": "core",
+    "gloss": "bow",
+    "forms": {
+      "en": "bow",
+      "sv": "bog",
+      "da": "Bov",
+      "nl": "boeg",
+      "de": "Bug",
+      "af": "boeg",
+      "nb": "baug",
+      "is": "bógur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "compass",
+    "tier": "core",
+    "gloss": "compass",
+    "forms": {
+      "en": "compass",
+      "sv": "kompass",
+      "da": "Kompas",
+      "nl": "kompas",
+      "de": "Kompass",
+      "af": "kompas",
+      "nb": "kompass",
+      "is": "áttaviti"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "sailor",
+    "tier": "core",
+    "gloss": "sailor",
+    "forms": {
+      "en": "sailor",
+      "sv": "sjöman",
+      "da": "Sømand",
+      "nl": "zeeman",
+      "de": "Seemann",
+      "af": "matroos",
+      "nb": "sjømann",
+      "is": "sjómaður"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "wharf",
+    "tier": "core",
+    "gloss": "wharf",
+    "forms": {
+      "en": "wharf",
+      "sv": "kaj",
+      "da": "Kaj",
+      "nl": "kaai",
+      "de": "Kai",
+      "af": "kaai",
+      "nb": "kai",
+      "is": "bryggja"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "dock",
+    "tier": "core",
+    "gloss": "dock",
+    "forms": {
+      "en": "dock",
+      "sv": "docka",
+      "da": "Dok",
+      "nl": "dok",
+      "de": "Dock",
+      "af": "dok",
+      "nb": "dokk",
+      "is": "dokk"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "rudder",
+    "tier": "core",
+    "gloss": "rudder",
+    "forms": {
+      "en": "rudder",
+      "sv": "roder",
+      "da": "Ror",
+      "nl": "roer",
+      "de": "Ruder",
+      "af": "roer",
+      "nb": "ror",
+      "is": "stýri"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "mast",
+    "tier": "core",
+    "gloss": "mast",
+    "forms": {
+      "en": "mast",
+      "sv": "mast",
+      "da": "Mast",
+      "nl": "mast",
+      "de": "Mast",
+      "af": "mas",
+      "nb": "mast",
+      "is": "mastur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "propeller",
+    "tier": "core",
+    "gloss": "propeller",
+    "forms": {
+      "en": "propeller",
+      "sv": "skruv",
+      "da": "Skrue",
+      "nl": "schroef",
+      "de": "Schraube",
+      "af": "skroef",
+      "nb": "propell",
+      "is": "skrúfa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "lighthouse",
+    "tier": "core",
+    "gloss": "lighthouse",
+    "forms": {
+      "en": "lighthouse",
+      "sv": "fyrtorn",
+      "da": "Fyrtårn",
+      "nl": "vuurtoren",
+      "de": "Leuchtturm",
+      "af": "vuurtoring",
+      "nb": "fyrtårn",
+      "is": "viti"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "cabin",
+    "tier": "core",
+    "gloss": "cabin",
+    "forms": {
+      "en": "cabin",
+      "sv": "kajuta",
+      "da": "Kahyt",
+      "nl": "kajuit",
+      "de": "Kabine",
+      "af": "kajuit",
+      "nb": "lugar",
+      "is": "klefi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

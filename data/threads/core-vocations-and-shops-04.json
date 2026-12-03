@@ -1,0 +1,241 @@
+[
+  {
+    "id": "publisher",
+    "tier": "core",
+    "gloss": "publisher",
+    "forms": {
+      "en": "publisher",
+      "sv": "förläggare",
+      "da": "Forlægger",
+      "nl": "uitgever",
+      "de": "Der Verleger",
+      "af": "uitgewer",
+      "nb": "forlegger",
+      "is": "útgefandi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "merchant",
+    "tier": "core",
+    "gloss": "merchant",
+    "forms": {
+      "en": "merchant",
+      "sv": "köpman",
+      "da": "Købmand",
+      "nl": "koopman",
+      "de": "Kaufmann",
+      "af": "koopman",
+      "nb": "kjøpmann",
+      "is": "kaupmaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "surgeon",
+    "tier": "core",
+    "gloss": "surgeon",
+    "forms": {
+      "en": "surgeon",
+      "sv": "kirurg",
+      "da": "Kirurg",
+      "nl": "chirurg",
+      "de": "Chirurg",
+      "af": "chirurg",
+      "nb": "kirurg",
+      "is": "skurðlæknir"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "tailor",
+    "tier": "core",
+    "gloss": "tailor",
+    "forms": {
+      "en": "tailor",
+      "sv": "skräddare",
+      "da": "Skrædder",
+      "nl": "kleermaker",
+      "de": "Schneider",
+      "af": "kleremaker",
+      "nb": "skredder",
+      "is": "klæðskeri"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "butcher",
+    "tier": "core",
+    "gloss": "butcher",
+    "forms": {
+      "en": "butcher",
+      "sv": "slaktare",
+      "da": "Slagter",
+      "nl": "slager",
+      "de": "Metzger",
+      "af": "slagter",
+      "nb": "slakter",
+      "is": "slátrari"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "de": [
+        "t-tz"
+      ],
+      "nb": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "gardener",
+    "tier": "core",
+    "gloss": "gardener",
+    "forms": {
+      "en": "gardener",
+      "sv": "trädgårdsmästare",
+      "da": "Gartner",
+      "nl": "tuinman",
+      "de": "Gärtner",
+      "af": "tuinier",
+      "nb": "gartner",
+      "is": "garðyrkjumaður"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ],
+      "is": [
+        "d-eth"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "clerk",
+    "tier": "core",
+    "gloss": "clerk",
+    "forms": {
+      "en": "clerk",
+      "sv": "kontorist",
+      "da": "Kontorist",
+      "nl": "klerk",
+      "de": "Angestellte",
+      "af": "klerk",
+      "nb": "kontorist",
+      "is": "skrifstofumaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "cook",
+    "tier": "core",
+    "gloss": "cook",
+    "forms": {
+      "en": "cook",
+      "sv": "kokerska",
+      "da": "Kokkepige",
+      "nl": "keukenmeid",
+      "de": "Köchin",
+      "af": "kokkin",
+      "nb": "kokk",
+      "is": "matreiðslukona"
+    },
+    "rules": {
+      "sv": [
+        "oo-o"
+      ],
+      "da": [
+        "oo-o"
+      ],
+      "de": [
+        "k-ch"
+      ],
+      "nb": [
+        "oo-o"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "chemist",
+    "tier": "core",
+    "gloss": "chemist",
+    "forms": {
+      "en": "chemist",
+      "sv": "apotekare",
+      "da": "Apoteker",
+      "nl": "apotheker",
+      "de": "Apotheker",
+      "af": "apteker",
+      "nb": "apoteker",
+      "is": "lyfsali"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

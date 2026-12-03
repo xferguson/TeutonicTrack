@@ -1,0 +1,278 @@
+[
+  {
+    "id": "sugar",
+    "tier": "core",
+    "gloss": "sugar",
+    "forms": {
+      "en": "sugar",
+      "sv": "socker",
+      "da": "Sukker",
+      "nl": "suiker",
+      "de": "Zucker",
+      "af": "suiker",
+      "nb": "sukker",
+      "is": "sykur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "salt",
+    "tier": "core",
+    "gloss": "salt",
+    "forms": {
+      "en": "salt",
+      "sv": "salt",
+      "da": "Salt",
+      "nl": "zout",
+      "de": "Salz",
+      "af": "sout",
+      "nb": "salt",
+      "is": "salt"
+    },
+    "rules": {
+      "nl": [
+        "s-z",
+        "al-ou"
+      ],
+      "de": [
+        "t-z"
+      ],
+      "af": [
+        "al-ou"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "cheese",
+    "tier": "core",
+    "gloss": "cheese",
+    "forms": {
+      "en": "cheese",
+      "sv": "ost",
+      "da": "Ost",
+      "nl": "kaas",
+      "de": "Käse",
+      "af": "kaas",
+      "nb": "ost",
+      "is": "ostur"
+    },
+    "rules": {
+      "nl": [
+        "ch-k"
+      ],
+      "de": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "chicken",
+    "tier": "core",
+    "gloss": "chicken",
+    "forms": {
+      "en": "chicken",
+      "sv": "kyckling",
+      "da": "Kylling",
+      "nl": "kip",
+      "de": "Huhn",
+      "af": "hoender",
+      "nb": "kylling",
+      "is": "kjúklingur"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "da": [
+        "ch-k"
+      ],
+      "nl": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "cake",
+    "tier": "core",
+    "gloss": "cake",
+    "forms": {
+      "en": "cake",
+      "sv": "kaka",
+      "da": "Kage",
+      "nl": "koek",
+      "de": "Kuchen",
+      "af": "koek",
+      "nb": "kake",
+      "is": "kaka"
+    },
+    "rules": {
+      "da": [
+        "k-g"
+      ],
+      "de": [
+        "k-ch"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "butter",
+    "tier": "core",
+    "gloss": "butter",
+    "forms": {
+      "en": "butter",
+      "sv": "smör",
+      "da": "Smør",
+      "nl": "boter",
+      "de": "Butter",
+      "af": "botter",
+      "nb": "smør",
+      "is": "smjör"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "vegetables",
+    "tier": "core",
+    "gloss": "vegetables",
+    "forms": {
+      "en": "vegetables",
+      "sv": "grönsaker",
+      "da": "Grøntsager",
+      "nl": "groente",
+      "de": "Gemüse",
+      "af": "groente",
+      "nb": "grønnsaker",
+      "is": "grænmeti"
+    },
+    "rules": {
+      "de": [
+        "t-ss"
+      ]
+    },
+    "gender": {
+      "sv": "pl",
+      "da": "pl",
+      "nl": "c",
+      "de": "n",
+      "nb": "pl",
+      "is": "n"
+    }
+  },
+  {
+    "id": "soup",
+    "tier": "core",
+    "gloss": "soup",
+    "forms": {
+      "en": "soup",
+      "sv": "soppa",
+      "da": "Suppe",
+      "nl": "soep",
+      "de": "Suppe",
+      "af": "sop",
+      "nb": "suppe",
+      "is": "súpa"
+    },
+    "rules": {
+      "da": [
+        "ou-u"
+      ],
+      "nb": [
+        "ou-u"
+      ],
+      "is": [
+        "ou-u-acute"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "evening-meal",
+    "tier": "core",
+    "gloss": "evening meal",
+    "forms": {
+      "en": "evening meal",
+      "sv": "aftonmål",
+      "da": "Aftensmad",
+      "nl": "avondeeten",
+      "de": "Abendessen",
+      "af": "aandete",
+      "nb": "kveldsmat",
+      "is": "kvöldmatur"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

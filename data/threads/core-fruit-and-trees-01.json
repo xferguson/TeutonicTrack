@@ -1,0 +1,275 @@
+[
+  {
+    "id": "tree",
+    "tier": "core",
+    "gloss": "tree",
+    "forms": {
+      "en": "tree",
+      "sv": "träd",
+      "da": "Træ",
+      "nl": "boom",
+      "de": "Baum",
+      "af": "boom",
+      "nb": "tre",
+      "is": "tré"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "leaf",
+    "tier": "core",
+    "gloss": "leaf",
+    "forms": {
+      "en": "leaf",
+      "sv": "blad",
+      "da": "Blad",
+      "nl": "blad",
+      "de": "Blatt",
+      "af": "blaar",
+      "nb": "blad",
+      "is": "lauf"
+    },
+    "rules": {
+      "is": [
+        "ea-au"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "apple",
+    "tier": "core",
+    "gloss": "apple",
+    "forms": {
+      "en": "apple",
+      "sv": "äpple",
+      "da": "Æble",
+      "nl": "appel",
+      "de": "Apfel",
+      "af": "appel",
+      "nb": "eple",
+      "is": "epli"
+    },
+    "rules": {
+      "da": [
+        "p-b"
+      ],
+      "de": [
+        "p-pf"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "fruit",
+    "tier": "core",
+    "gloss": "fruit",
+    "forms": {
+      "en": "fruit",
+      "sv": "frukt",
+      "da": "Frugt",
+      "nl": "vrucht",
+      "de": "Frucht",
+      "af": "vrug",
+      "nb": "frukt",
+      "is": "ávöxtur"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "branch",
+    "tier": "core",
+    "gloss": "branch",
+    "forms": {
+      "en": "branch",
+      "sv": "gren",
+      "da": "Gren",
+      "nl": "tak",
+      "de": "Ast",
+      "af": "tak",
+      "nb": "gren",
+      "is": "grein"
+    },
+    "rules": {
+      "nl": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "root",
+    "tier": "core",
+    "gloss": "root",
+    "forms": {
+      "en": "root",
+      "sv": "rot",
+      "da": "Rod",
+      "nl": "wortel",
+      "de": "Wurzel",
+      "af": "wortel",
+      "nb": "rot",
+      "is": "rót"
+    },
+    "rules": {
+      "sv": [
+        "oo-o"
+      ],
+      "da": [
+        "oo-o",
+        "t-d"
+      ],
+      "de": [
+        "oo-u"
+      ],
+      "nb": [
+        "oo-o"
+      ],
+      "is": [
+        "oo-o-acute"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "fir",
+    "tier": "core",
+    "gloss": "fir",
+    "forms": {
+      "en": "fir",
+      "sv": "gran",
+      "da": "Gran",
+      "nl": "den",
+      "de": "Tanne",
+      "af": "spar",
+      "nb": "gran",
+      "is": "greni"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "tree-trunk",
+    "tier": "core",
+    "gloss": "tree trunk",
+    "forms": {
+      "en": "tree trunk",
+      "sv": "stam",
+      "da": "Stamme",
+      "nl": "stam",
+      "de": "Stamm",
+      "af": "stam",
+      "nb": "stamme",
+      "is": "stofn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "oak",
+    "tier": "core",
+    "gloss": "oak",
+    "forms": {
+      "en": "oak",
+      "sv": "ek",
+      "da": "Eg",
+      "nl": "eik",
+      "de": "Eiche",
+      "af": "eik",
+      "nb": "eik",
+      "is": "eik"
+    },
+    "rules": {
+      "sv": [
+        "o-e"
+      ],
+      "da": [
+        "o-e",
+        "k-g"
+      ],
+      "de": [
+        "k-ch",
+        "o-ei"
+      ],
+      "nb": [
+        "o-ei"
+      ],
+      "is": [
+        "o-ei"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

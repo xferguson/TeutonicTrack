@@ -1,0 +1,155 @@
+[
+  {
+    "id": "to-govern",
+    "tier": "core",
+    "gloss": "to govern",
+    "forms": {
+      "en": "to govern",
+      "sv": "regera",
+      "da": "regere",
+      "nl": "regeeren",
+      "de": "regieren",
+      "af": "regeer",
+      "nb": "regjere",
+      "is": "stjórna"
+    }
+  },
+  {
+    "id": "to-scratch",
+    "tier": "core",
+    "gloss": "to scratch",
+    "forms": {
+      "en": "to scratch",
+      "sv": "riva",
+      "da": "kradse",
+      "nl": "schrabben",
+      "de": "kratzen",
+      "af": "krap",
+      "nb": "klø",
+      "is": "klóra"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "de": [
+        "t-tz"
+      ]
+    }
+  },
+  {
+    "id": "to-empty",
+    "tier": "core",
+    "gloss": "to empty",
+    "forms": {
+      "en": "to empty",
+      "sv": "tömma",
+      "da": "tømme",
+      "nl": "ledigen",
+      "de": "leeren",
+      "af": "leegmaak",
+      "nb": "tømme",
+      "is": "tæma"
+    }
+  },
+  {
+    "id": "to-publish",
+    "tier": "core",
+    "gloss": "to publish",
+    "forms": {
+      "en": "to publish",
+      "sv": "förlägga",
+      "da": "udgive",
+      "nl": "uitgeven",
+      "de": "herausgeben",
+      "af": "uitgee",
+      "nb": "utgi",
+      "is": "gefa út"
+    }
+  },
+  {
+    "id": "to-bore-tire",
+    "tier": "core",
+    "gloss": "to bore (tire)",
+    "forms": {
+      "en": "to bore (tire)",
+      "sv": "uttråka",
+      "da": "kede",
+      "nl": "vervelen",
+      "de": "langweilen",
+      "af": "verveel",
+      "nb": "kjede",
+      "is": "þreyta"
+    },
+    "rules": {
+      "da": [
+        "o-e"
+      ]
+    }
+  },
+  {
+    "id": "to-concern",
+    "tier": "core",
+    "gloss": "to concern",
+    "forms": {
+      "en": "to concern",
+      "sv": "angå",
+      "da": "angå",
+      "nl": "betreffen",
+      "de": "betreffen",
+      "af": "aangaan",
+      "nb": "angå",
+      "is": "varða"
+    }
+  },
+  {
+    "id": "to-reveal",
+    "tier": "core",
+    "gloss": "to reveal",
+    "forms": {
+      "en": "to reveal",
+      "sv": "uppenbara",
+      "da": "åbenbare",
+      "nl": "openbaren",
+      "de": "enthüllen",
+      "af": "openbaar",
+      "nb": "avsløre",
+      "is": "afhjúpa"
+    },
+    "rules": {
+      "nb": [
+        "ea-o-umlaut"
+      ]
+    }
+  },
+  {
+    "id": "to-stroke",
+    "tier": "core",
+    "gloss": "to stroke",
+    "forms": {
+      "en": "to stroke",
+      "sv": "strejka",
+      "da": "stryge",
+      "nl": "strijken",
+      "de": "streicheln",
+      "af": "streel",
+      "nb": "stryke",
+      "is": "strjúka"
+    },
+    "rules": {
+      "sv": [
+        "o-e"
+      ],
+      "da": [
+        "k-g"
+      ],
+      "de": [
+        "k-ch",
+        "o-ei"
+      ],
+      "af": [
+        "o-ee"
+      ]
+    }
+  }
+]

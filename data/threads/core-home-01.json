@@ -1,0 +1,286 @@
+[
+  {
+    "id": "house",
+    "tier": "core",
+    "gloss": "house",
+    "forms": {
+      "en": "house",
+      "sv": "hus",
+      "da": "Hus",
+      "nl": "huis",
+      "de": "Haus",
+      "af": "huis",
+      "nb": "hus",
+      "is": "hús"
+    },
+    "rules": {
+      "sv": [
+        "ou-u"
+      ],
+      "da": [
+        "ou-u"
+      ],
+      "nl": [
+        "ou-ui"
+      ],
+      "de": [
+        "ou-au"
+      ],
+      "af": [
+        "ou-ui"
+      ],
+      "nb": [
+        "ou-u"
+      ],
+      "is": [
+        "ou-u-acute"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "room",
+    "tier": "core",
+    "gloss": "room",
+    "forms": {
+      "en": "room",
+      "sv": "rum",
+      "da": "Værelse",
+      "nl": "kamer",
+      "de": "Zimmer",
+      "af": "kamer",
+      "nb": "rom",
+      "is": "herbergi"
+    },
+    "rules": {
+      "nb": [
+        "oo-o"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "picture",
+    "tier": "core",
+    "gloss": "picture",
+    "forms": {
+      "en": "picture",
+      "sv": "tavla",
+      "da": "Billede",
+      "nl": "schilderij",
+      "de": "Bild",
+      "af": "prent",
+      "nb": "bilde",
+      "is": "mynd"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "bed",
+    "tier": "core",
+    "gloss": "bed",
+    "forms": {
+      "en": "bed",
+      "sv": "säng",
+      "da": "Seng",
+      "nl": "bed",
+      "de": "Bett",
+      "af": "bed",
+      "nb": "seng",
+      "is": "rúm"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "door",
+    "tier": "core",
+    "gloss": "door",
+    "forms": {
+      "en": "door",
+      "sv": "dörr",
+      "da": "Dør",
+      "nl": "deur",
+      "de": "Tür",
+      "af": "deur",
+      "nb": "dør",
+      "is": "hurð"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "table",
+    "tier": "core",
+    "gloss": "table",
+    "forms": {
+      "en": "table",
+      "sv": "bord",
+      "da": "Bord",
+      "nl": "tafel",
+      "de": "Tisch",
+      "af": "tafel",
+      "nb": "bord",
+      "is": "borð"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "fire",
+    "tier": "core",
+    "gloss": "fire",
+    "forms": {
+      "en": "fire",
+      "sv": "eld",
+      "da": "Ild",
+      "nl": "vuur",
+      "de": "Feuer",
+      "af": "vuur",
+      "nb": "ild",
+      "is": "eldur"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "bath",
+    "tier": "core",
+    "gloss": "bath",
+    "forms": {
+      "en": "bath",
+      "sv": "bad",
+      "da": "Bad",
+      "nl": "bad",
+      "de": "Bad",
+      "af": "bad",
+      "nb": "bad",
+      "is": "bað"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "garden",
+    "tier": "core",
+    "gloss": "garden",
+    "forms": {
+      "en": "garden",
+      "sv": "trädgård",
+      "da": "Have",
+      "nl": "tuin",
+      "de": "Garten",
+      "af": "tuin",
+      "nb": "hage",
+      "is": "garður"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ],
+      "is": [
+        "d-eth"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

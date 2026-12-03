@@ -1,0 +1,127 @@
+[
+  {
+    "id": "to-swing",
+    "tier": "core",
+    "gloss": "to swing",
+    "forms": {
+      "en": "to swing",
+      "sv": "svänga",
+      "da": "svinge",
+      "nl": "schommelen",
+      "de": "schwingen",
+      "af": "swaai",
+      "nb": "svinge",
+      "is": "sveifla"
+    }
+  },
+  {
+    "id": "to-broadcast",
+    "tier": "core",
+    "gloss": "to broadcast",
+    "forms": {
+      "en": "to broadcast",
+      "sv": "utsända",
+      "da": "udsende",
+      "nl": "uitzenden",
+      "de": "rundfunken",
+      "af": "uitsaai",
+      "nb": "kringkaste",
+      "is": "útvarpa"
+    }
+  },
+  {
+    "id": "to-melt",
+    "tier": "core",
+    "gloss": "to melt",
+    "forms": {
+      "en": "to melt",
+      "sv": "smälta",
+      "da": "smelte",
+      "nl": "smelten",
+      "de": "schmelzen",
+      "af": "smelt",
+      "nb": "smelte",
+      "is": "bráðna"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    }
+  },
+  {
+    "id": "to-praise",
+    "tier": "core",
+    "gloss": "to praise",
+    "forms": {
+      "en": "to praise",
+      "sv": "berömma",
+      "da": "rose",
+      "nl": "roemen",
+      "de": "loben",
+      "af": "prys",
+      "nb": "rose",
+      "is": "hrósa"
+    }
+  },
+  {
+    "id": "to-add-to",
+    "tier": "core",
+    "gloss": "to add to",
+    "forms": {
+      "en": "to add to",
+      "sv": "tillfoga",
+      "da": "tilføje",
+      "nl": "bijvoegen",
+      "de": "hinzufügen",
+      "af": "byvoeg",
+      "nb": "tilføye",
+      "is": "bæta við"
+    }
+  },
+  {
+    "id": "to-confess",
+    "tier": "core",
+    "gloss": "to confess",
+    "forms": {
+      "en": "to confess",
+      "sv": "erkänna",
+      "da": "bekende",
+      "nl": "bekennen",
+      "de": "gestehen",
+      "af": "bely",
+      "nb": "tilstå",
+      "is": "játa"
+    }
+  },
+  {
+    "id": "to-deceive-intrans",
+    "tier": "core",
+    "gloss": "to deceive (intrans.)",
+    "forms": {
+      "en": "to deceive (intrans.)",
+      "sv": "besluta",
+      "da": "beslutte",
+      "nl": "beslissen",
+      "de": "beschliessen",
+      "af": "besluit",
+      "nb": "beslutte",
+      "is": "ákveða"
+    }
+  },
+  {
+    "id": "to-depend-upon",
+    "tier": "core",
+    "gloss": "to depend upon",
+    "forms": {
+      "en": "to depend upon",
+      "sv": "bero av",
+      "da": "afhænge af",
+      "nl": "afhangen van",
+      "de": "abhängen von",
+      "af": "afhang van",
+      "nb": "avhenge av",
+      "is": "velta á"
+    }
+  }
+]

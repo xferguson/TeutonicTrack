@@ -1,0 +1,234 @@
+[
+  {
+    "id": "spine",
+    "tier": "core",
+    "gloss": "spine",
+    "forms": {
+      "en": "spine",
+      "sv": "ryggrad",
+      "da": "Rygrad",
+      "nl": "ruggegraat",
+      "de": "Rückgrat",
+      "af": "ruggraat",
+      "nb": "ryggrad",
+      "is": "hryggur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "heel",
+    "tier": "core",
+    "gloss": "heel",
+    "forms": {
+      "en": "heel",
+      "sv": "häl",
+      "da": "Hæl",
+      "nl": "hiel",
+      "de": "Ferse",
+      "af": "hak",
+      "nb": "hæl",
+      "is": "hæll"
+    },
+    "rules": {
+      "nl": [
+        "ee-ie"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "eyebrow",
+    "tier": "core",
+    "gloss": "eyebrow",
+    "forms": {
+      "en": "eyebrow",
+      "sv": "ögonbryn",
+      "da": "Øjenbryn",
+      "nl": "wenkbrauw",
+      "de": "Augenbraue",
+      "af": "wenkbrou",
+      "nb": "øyenbryn",
+      "is": "augabrún"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "de": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "intestines",
+    "tier": "core",
+    "gloss": "intestines",
+    "forms": {
+      "en": "intestines",
+      "sv": "inelvor",
+      "da": "Involde",
+      "nl": "ingewanden",
+      "de": "Eingeweide",
+      "af": "ingewande",
+      "nb": "tarmer",
+      "is": "innyfli"
+    },
+    "gender": {
+      "sv": "pl",
+      "da": "pl",
+      "nl": "pl",
+      "de": "pl",
+      "nb": "pl",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "gums",
+    "tier": "core",
+    "gloss": "gums",
+    "forms": {
+      "en": "gums",
+      "sv": "tandkött",
+      "da": "Tandkød",
+      "nl": "tandvleesch",
+      "de": "Zahnfleisch",
+      "af": "tandvleis",
+      "nb": "tannkjøtt",
+      "is": "tannhold"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "sole",
+    "tier": "core",
+    "gloss": "sole",
+    "forms": {
+      "en": "sole",
+      "sv": "fotsula",
+      "da": "Fodsål",
+      "nl": "voetzool",
+      "de": "Fussohle",
+      "af": "voetsool",
+      "nb": "fotsåle",
+      "is": "il"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "eyelid",
+    "tier": "core",
+    "gloss": "eyelid",
+    "forms": {
+      "en": "eyelid",
+      "sv": "ögonlock",
+      "da": "Øjenlåg",
+      "nl": "ooglid",
+      "de": "Augenlid",
+      "af": "ooglid",
+      "nb": "øyelokk",
+      "is": "augnlok"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "nl": [
+        "ay-ag"
+      ],
+      "de": [
+        "ay-ag"
+      ],
+      "af": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "toothache",
+    "tier": "core",
+    "gloss": "toothache",
+    "forms": {
+      "en": "toothache",
+      "sv": "tandvärk",
+      "da": "Tandpine",
+      "nl": "kiespijn",
+      "de": "Zahnschmerzen",
+      "af": "tandpyn",
+      "nb": "tannpine",
+      "is": "tannpína"
+    },
+    "rules": {
+      "sv": [
+        "th-d",
+        "ch-k"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "de": [
+        "t-z"
+      ],
+      "af": [
+        "th-d"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "pl",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

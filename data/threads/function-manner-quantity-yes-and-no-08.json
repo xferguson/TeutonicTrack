@@ -1,0 +1,127 @@
+[
+  {
+    "id": "on-the-contrary",
+    "tier": "function",
+    "gloss": "on the contrary",
+    "forms": {
+      "en": "on the contrary",
+      "sv": "tvärtom",
+      "da": "tværtimod",
+      "nl": "integendeel",
+      "de": "im Gegenteil",
+      "af": "inteendeel",
+      "nb": "tvert imot",
+      "is": "þvert á móti"
+    }
+  },
+  {
+    "id": "chiefly",
+    "tier": "function",
+    "gloss": "chiefly",
+    "forms": {
+      "en": "chiefly",
+      "sv": "havudsakligen",
+      "da": "hovedsagelig",
+      "nl": "voornamelijk",
+      "de": "hauptsächlich",
+      "af": "hoofsaaklik",
+      "nb": "hovedsakelig",
+      "is": "aðallega"
+    },
+    "rules": {
+      "de": [
+        "umlaut-e-ae"
+      ]
+    }
+  },
+  {
+    "id": "voluntarily",
+    "tier": "function",
+    "gloss": "voluntarily",
+    "forms": {
+      "en": "voluntarily",
+      "sv": "frivilligt",
+      "da": "frivillig",
+      "nl": "vrijwillig",
+      "de": "freiwillig",
+      "af": "vrywillig",
+      "nb": "frivillig",
+      "is": "sjálfviljugt"
+    }
+  },
+  {
+    "id": "by-the-way",
+    "tier": "function",
+    "gloss": "by the way",
+    "forms": {
+      "en": "by the way",
+      "sv": "i förbigående",
+      "da": "apropos for Resten",
+      "nl": "à propos",
+      "de": "beiläufig gesagt",
+      "af": "terloops",
+      "nb": "forresten",
+      "is": "í framhjáhlaupi"
+    }
+  },
+  {
+    "id": "deliberately",
+    "tier": "function",
+    "gloss": "deliberately",
+    "forms": {
+      "en": "deliberately",
+      "sv": "avsiktligt",
+      "da": "forsætligt",
+      "nl": "opzettelijk",
+      "de": "absichtlich",
+      "af": "opsetlik",
+      "nb": "med vilje",
+      "is": "viljandi"
+    }
+  },
+  {
+    "id": "extraordinarily",
+    "tier": "function",
+    "gloss": "extraordinarily",
+    "forms": {
+      "en": "extraordinarily",
+      "sv": "utomordentlig",
+      "da": "overordentlig",
+      "nl": "buitengewoon",
+      "de": "ungewöhnlich",
+      "af": "buitengewoon",
+      "nb": "usedvanlig",
+      "is": "óvenjulega"
+    }
+  },
+  {
+    "id": "in-vain",
+    "tier": "function",
+    "gloss": "in vain",
+    "forms": {
+      "en": "in vain",
+      "sv": "förgäves",
+      "da": "forgæves",
+      "nl": "tevergeefs",
+      "de": "vergebens",
+      "af": "tevergeefs",
+      "nb": "forgjeves",
+      "is": "árangurslaust"
+    }
+  },
+  {
+    "id": "gradually",
+    "tier": "function",
+    "gloss": "gradually",
+    "forms": {
+      "en": "gradually",
+      "sv": "småningom",
+      "da": "gradvis",
+      "nl": "trapsgewijze",
+      "de": "allmählich",
+      "af": "geleidelik",
+      "nb": "gradvis",
+      "is": "smám saman"
+    }
+  }
+]

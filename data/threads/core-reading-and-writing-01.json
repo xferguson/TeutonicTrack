@@ -1,0 +1,257 @@
+[
+  {
+    "id": "book",
+    "tier": "core",
+    "gloss": "book",
+    "forms": {
+      "en": "book",
+      "sv": "bok",
+      "da": "Bog",
+      "nl": "boek",
+      "de": "Buch",
+      "af": "boek",
+      "nb": "bok",
+      "is": "bók"
+    },
+    "rules": {
+      "sv": [
+        "oo-o"
+      ],
+      "da": [
+        "oo-o",
+        "k-g"
+      ],
+      "nl": [
+        "oo-oe"
+      ],
+      "de": [
+        "k-ch",
+        "oo-u"
+      ],
+      "af": [
+        "oo-oe"
+      ],
+      "nb": [
+        "oo-o"
+      ],
+      "is": [
+        "oo-o-acute"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "page",
+    "tier": "core",
+    "gloss": "page",
+    "forms": {
+      "en": "page",
+      "sv": "sida",
+      "da": "Side",
+      "nl": "bladzijde",
+      "de": "Seite",
+      "af": "bladsy",
+      "nb": "side",
+      "is": "blaðsíða"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "letter",
+    "tier": "core",
+    "gloss": "letter",
+    "forms": {
+      "en": "letter",
+      "sv": "brev",
+      "da": "Brev",
+      "nl": "brief",
+      "de": "Brief",
+      "af": "brief",
+      "nb": "brev",
+      "is": "bréf"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "date",
+    "tier": "core",
+    "gloss": "date",
+    "forms": {
+      "en": "date",
+      "sv": "datum",
+      "da": "Datum",
+      "nl": "datum",
+      "de": "Datum",
+      "af": "datum",
+      "nb": "dato",
+      "is": "dagsetning"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "paper",
+    "tier": "core",
+    "gloss": "paper",
+    "forms": {
+      "en": "paper",
+      "sv": "papper",
+      "da": "Papir",
+      "nl": "papier",
+      "de": "Papier",
+      "af": "papier",
+      "nb": "papir",
+      "is": "pappír"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "newspaper",
+    "tier": "core",
+    "gloss": "newspaper",
+    "forms": {
+      "en": "newspaper",
+      "sv": "tidning",
+      "da": "Avis",
+      "nl": "krant",
+      "de": "Zeitung",
+      "af": "koerant",
+      "nb": "avis",
+      "is": "dagblað"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "address",
+    "tier": "core",
+    "gloss": "address",
+    "forms": {
+      "en": "address",
+      "sv": "adress",
+      "da": "Adresse",
+      "nl": "adres",
+      "de": "Adresse",
+      "af": "adres",
+      "nb": "adresse",
+      "is": "heimilisfang"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "novel",
+    "tier": "core",
+    "gloss": "novel",
+    "forms": {
+      "en": "novel",
+      "sv": "roman",
+      "da": "Roman",
+      "nl": "roman",
+      "de": "Roman",
+      "af": "roman",
+      "nb": "roman",
+      "is": "skáldsaga"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "edition",
+    "tier": "core",
+    "gloss": "edition",
+    "forms": {
+      "en": "edition",
+      "sv": "upplaga",
+      "da": "Oplag",
+      "nl": "uitgave",
+      "de": "Auflage",
+      "af": "uitgawe",
+      "nb": "utgave",
+      "is": "útgáfa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "copy-of-book-etc",
+    "tier": "core",
+    "gloss": "copy (of book, etc.)",
+    "forms": {
+      "en": "copy (of book, etc.)",
+      "sv": "exemplar",
+      "da": "Eksemplar",
+      "nl": "exemplaar",
+      "de": "Exemplar",
+      "af": "eksemplaar",
+      "nb": "eksemplar",
+      "is": "eintak"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  }
+]

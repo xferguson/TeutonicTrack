@@ -1,0 +1,132 @@
+[
+  {
+    "id": "to-save-money",
+    "tier": "core",
+    "gloss": "to save (money)",
+    "forms": {
+      "en": "to save (money)",
+      "sv": "spara",
+      "da": "spare",
+      "nl": "sparen",
+      "de": "sparen",
+      "af": "spaar",
+      "nb": "spare",
+      "is": "spara"
+    }
+  },
+  {
+    "id": "to-keep-preserve",
+    "tier": "core",
+    "gloss": "to keep (preserve)",
+    "forms": {
+      "en": "to keep (preserve)",
+      "sv": "bevara",
+      "da": "bevare",
+      "nl": "bewaren",
+      "de": "(auf) bewahren",
+      "af": "bewaar",
+      "nb": "bevare",
+      "is": "varðveita"
+    }
+  },
+  {
+    "id": "to-pull",
+    "tier": "core",
+    "gloss": "to pull",
+    "forms": {
+      "en": "to pull",
+      "sv": "draga",
+      "da": "trække",
+      "nl": "trekken",
+      "de": "ziehen",
+      "af": "trek",
+      "nb": "trekke",
+      "is": "toga"
+    }
+  },
+  {
+    "id": "to-imagine",
+    "tier": "core",
+    "gloss": "to imagine",
+    "forms": {
+      "en": "to imagine",
+      "sv": "föreställa sig",
+      "da": "forestille",
+      "nl": "zich voorstellen",
+      "de": "sich vorstellen",
+      "af": "voorstel",
+      "nb": "forestille seg",
+      "is": "ímynda sér"
+    },
+    "rules": {
+      "da": [
+        "i-i"
+      ]
+    }
+  },
+  {
+    "id": "to-rely-on",
+    "tier": "core",
+    "gloss": "to rely on",
+    "forms": {
+      "en": "to rely on",
+      "sv": "lita på",
+      "da": "stole på",
+      "nl": "vertrouwen op",
+      "de": "sich verlassen auf",
+      "af": "staatmaak op",
+      "nb": "stole på",
+      "is": "treysta á"
+    }
+  },
+  {
+    "id": "to-laugh",
+    "tier": "core",
+    "gloss": "to laugh",
+    "forms": {
+      "en": "to laugh",
+      "sv": "skratta",
+      "da": "le",
+      "nl": "lachen",
+      "de": "lachen",
+      "af": "lag",
+      "nb": "le",
+      "is": "hlæja"
+    }
+  },
+  {
+    "id": "to-stop-cause-to-stop",
+    "tier": "core",
+    "gloss": "to stop (cause to stop)",
+    "forms": {
+      "en": "to stop (cause to stop)",
+      "sv": "stoppa",
+      "da": "stoppe",
+      "nl": "aanhouden",
+      "de": "anhalten",
+      "af": "stop",
+      "nb": "stoppe",
+      "is": "stöðva"
+    }
+  },
+  {
+    "id": "to-love",
+    "tier": "core",
+    "gloss": "to love",
+    "forms": {
+      "en": "to love",
+      "sv": "älska",
+      "da": "elske",
+      "nl": "beminnen",
+      "de": "lieben",
+      "af": "bemin",
+      "nb": "elske",
+      "is": "elska"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
+    }
+  }
+]

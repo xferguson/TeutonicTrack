@@ -1,0 +1,154 @@
+[
+  {
+    "id": "to-sail",
+    "tier": "core",
+    "gloss": "to sail",
+    "forms": {
+      "en": "to sail",
+      "sv": "segla",
+      "da": "sejle",
+      "nl": "zeilen",
+      "de": "segeln",
+      "af": "seil",
+      "nb": "seile",
+      "is": "sigla"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "nl": [
+        "s-z"
+      ],
+      "de": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
+    }
+  },
+  {
+    "id": "to-dive",
+    "tier": "core",
+    "gloss": "to dive",
+    "forms": {
+      "en": "to dive",
+      "sv": "dyka",
+      "da": "dykke",
+      "nl": "duiken",
+      "de": "tauchen",
+      "af": "duik",
+      "nb": "dykke",
+      "is": "kafa"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "to-spread-out",
+    "tier": "core",
+    "gloss": "to spread out",
+    "forms": {
+      "en": "to spread out",
+      "sv": "utbreda",
+      "da": "sprede",
+      "nl": "uitbreiden",
+      "de": "ausbreiten",
+      "af": "uitsprei",
+      "nb": "spre",
+      "is": "breiða út"
+    },
+    "rules": {
+      "de": [
+        "ea-au"
+      ]
+    }
+  },
+  {
+    "id": "to-rejoice",
+    "tier": "core",
+    "gloss": "to rejoice",
+    "forms": {
+      "en": "to rejoice",
+      "sv": "glädja sig",
+      "da": "glæde sig",
+      "nl": "zich verheugen",
+      "de": "sich freuen",
+      "af": "bly wees",
+      "nb": "glede seg",
+      "is": "gleðjast"
+    }
+  },
+  {
+    "id": "to-climb",
+    "tier": "core",
+    "gloss": "to climb",
+    "forms": {
+      "en": "to climb",
+      "sv": "klättra",
+      "da": "klatre",
+      "nl": "klimmen",
+      "de": "klettern",
+      "af": "klim",
+      "nb": "klatre",
+      "is": "klifra"
+    }
+  },
+  {
+    "id": "to-suck",
+    "tier": "core",
+    "gloss": "to suck",
+    "forms": {
+      "en": "to suck",
+      "sv": "suga",
+      "da": "suge",
+      "nl": "zuigen",
+      "de": "saugen",
+      "af": "suig",
+      "nb": "suge",
+      "is": "sjúga"
+    },
+    "rules": {
+      "da": [
+        "k-g"
+      ],
+      "nl": [
+        "s-z"
+      ]
+    }
+  },
+  {
+    "id": "to-pronounce",
+    "tier": "core",
+    "gloss": "to pronounce",
+    "forms": {
+      "en": "to pronounce",
+      "sv": "uttala",
+      "da": "udtale",
+      "nl": "uitspreken",
+      "de": "aussprechen",
+      "af": "uitspreek",
+      "nb": "uttale",
+      "is": "bera fram"
+    }
+  },
+  {
+    "id": "to-arrive",
+    "tier": "core",
+    "gloss": "to arrive",
+    "forms": {
+      "en": "to arrive",
+      "sv": "ankomma",
+      "da": "ankomme",
+      "nl": "aankomen",
+      "de": "ankommen",
+      "af": "aankom",
+      "nb": "ankomme",
+      "is": "koma"
+    }
+  }
+]

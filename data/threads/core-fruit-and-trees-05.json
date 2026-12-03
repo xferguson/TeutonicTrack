@@ -1,0 +1,262 @@
+[
+  {
+    "id": "chestnut",
+    "tier": "core",
+    "gloss": "chestnut",
+    "forms": {
+      "en": "chestnut",
+      "sv": "kastanje",
+      "da": "Kastanie",
+      "nl": "kastanje",
+      "de": "Kastanie",
+      "af": "kastaiing",
+      "nb": "kastanje",
+      "is": "kastanía"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "da": [
+        "ch-k"
+      ],
+      "nl": [
+        "ch-k"
+      ],
+      "de": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "vine",
+    "tier": "core",
+    "gloss": "vine",
+    "forms": {
+      "en": "vine",
+      "sv": "vinstockar",
+      "da": "Vinstok",
+      "nl": "wijnstok",
+      "de": "Weinstock",
+      "af": "wynstok",
+      "nb": "vinranke",
+      "is": "vínviður"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nl": [
+        "i-ij"
+      ],
+      "de": [
+        "i-ei"
+      ],
+      "af": [
+        "i-y"
+      ],
+      "nb": [
+        "i-i"
+      ],
+      "is": [
+        "i-i-acute"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "poplar",
+    "tier": "core",
+    "gloss": "poplar",
+    "forms": {
+      "en": "poplar",
+      "sv": "poppel",
+      "da": "Poppel",
+      "nl": "populier",
+      "de": "Pappel",
+      "af": "populier",
+      "nb": "poppel",
+      "is": "ösp"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "apricot",
+    "tier": "core",
+    "gloss": "apricot",
+    "forms": {
+      "en": "apricot",
+      "sv": "aprikos",
+      "da": "Abrikos",
+      "nl": "abrikoos",
+      "de": "Aprikose",
+      "af": "appelkoos",
+      "nb": "aprikos",
+      "is": "apríkósa"
+    },
+    "rules": {
+      "da": [
+        "p-b"
+      ],
+      "de": [
+        "t-ss"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "hazelnut",
+    "tier": "core",
+    "gloss": "hazelnut",
+    "forms": {
+      "en": "hazelnut",
+      "sv": "hasselnöt",
+      "da": "Hasselnød",
+      "nl": "hazelnoot",
+      "de": "Haselnuss",
+      "af": "haselneut",
+      "nb": "hasselnøtt",
+      "is": "heslihneta"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "de": [
+        "t-ss"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "larch",
+    "tier": "core",
+    "gloss": "larch",
+    "forms": {
+      "en": "larch",
+      "sv": "lärkträd",
+      "da": "Lærk",
+      "nl": "lariks",
+      "de": "Lärche",
+      "af": "lariks",
+      "nb": "lerk",
+      "is": "lerki"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "da": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "currant",
+    "tier": "core",
+    "gloss": "currant",
+    "forms": {
+      "en": "currant",
+      "sv": "vinbär",
+      "da": "Ribs",
+      "nl": "aalbes",
+      "de": "Johannisbeere",
+      "af": "aalbessie",
+      "nb": "ribs",
+      "is": "rifsber"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "gooseberry",
+    "tier": "core",
+    "gloss": "gooseberry",
+    "forms": {
+      "en": "gooseberry",
+      "sv": "krusbär",
+      "da": "Stikkelsbær",
+      "nl": "kruisbes",
+      "de": "Stachelbeere",
+      "af": "kruisbessie",
+      "nb": "stikkelsbær",
+      "is": "stikilsber"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  }
+]

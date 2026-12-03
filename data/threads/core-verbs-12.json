@@ -1,0 +1,127 @@
+[
+  {
+    "id": "to-support-prop-up",
+    "tier": "core",
+    "gloss": "to support (prop up)",
+    "forms": {
+      "en": "to support (prop up)",
+      "sv": "stötta",
+      "da": "støtte",
+      "nl": "steunen",
+      "de": "stützen",
+      "af": "stut",
+      "nb": "støtte",
+      "is": "styðja við"
+    }
+  },
+  {
+    "id": "to-run",
+    "tier": "core",
+    "gloss": "to run",
+    "forms": {
+      "en": "to run",
+      "sv": "löpa",
+      "da": "løbe",
+      "nl": "rennen",
+      "de": "rennen",
+      "af": "hardloop",
+      "nb": "løpe",
+      "is": "hlaupa"
+    }
+  },
+  {
+    "id": "to-explain",
+    "tier": "core",
+    "gloss": "to explain",
+    "forms": {
+      "en": "to explain",
+      "sv": "förklara",
+      "da": "forklare",
+      "nl": "uitleggen",
+      "de": "erklären",
+      "af": "verduidelik",
+      "nb": "forklare",
+      "is": "útskýra"
+    },
+    "rules": {
+      "nl": [
+        "ay-ag"
+      ]
+    }
+  },
+  {
+    "id": "to-test",
+    "tier": "core",
+    "gloss": "to test",
+    "forms": {
+      "en": "to test",
+      "sv": "prova",
+      "da": "prøve",
+      "nl": "toetsen",
+      "de": "prüfen",
+      "af": "toets",
+      "nb": "prøve",
+      "is": "prófa"
+    }
+  },
+  {
+    "id": "to-move-budge",
+    "tier": "core",
+    "gloss": "to move (budge)",
+    "forms": {
+      "en": "to move (budge)",
+      "sv": "röra sig",
+      "da": "røre sig",
+      "nl": "zich bewegen",
+      "de": "sich bewegen",
+      "af": "beweeg",
+      "nb": "bevege seg",
+      "is": "hreyfa sig"
+    }
+  },
+  {
+    "id": "to-move-change-residence",
+    "tier": "core",
+    "gloss": "to move (change residence)",
+    "forms": {
+      "en": "to move (change residence)",
+      "sv": "flytta",
+      "da": "flytte",
+      "nl": "verhuizen",
+      "de": "umziehen",
+      "af": "verhuis",
+      "nb": "flytte",
+      "is": "flytja"
+    }
+  },
+  {
+    "id": "to-make-a-mistake",
+    "tier": "core",
+    "gloss": "to make a mistake",
+    "forms": {
+      "en": "to make a mistake",
+      "sv": "taga fel",
+      "da": "tage Fejl",
+      "nl": "een fout maken",
+      "de": "einen Fehler machen",
+      "af": "'n fout maak",
+      "nb": "gjøre en feil",
+      "is": "gera mistök"
+    }
+  },
+  {
+    "id": "to-trade",
+    "tier": "core",
+    "gloss": "to trade",
+    "forms": {
+      "en": "to trade",
+      "sv": "handla",
+      "da": "handle",
+      "nl": "handelen",
+      "de": "handeln",
+      "af": "handel dryf",
+      "nb": "handle",
+      "is": "versla"
+    }
+  }
+]

@@ -1,0 +1,225 @@
+[
+  {
+    "id": "kernel",
+    "tier": "core",
+    "gloss": "kernel",
+    "forms": {
+      "en": "kernel",
+      "sv": "kärna",
+      "da": "Kærne",
+      "nl": "pit",
+      "de": "Kern",
+      "af": "pit",
+      "nb": "kjerne",
+      "is": "kjarni"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "orange",
+    "tier": "core",
+    "gloss": "orange",
+    "forms": {
+      "en": "orange",
+      "sv": "apelsin",
+      "da": "Appelsin",
+      "nl": "sinaasappel",
+      "de": "Orange",
+      "af": "lemoen",
+      "nb": "appelsin",
+      "is": "appelsína"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "berry",
+    "tier": "core",
+    "gloss": "berry",
+    "forms": {
+      "en": "berry",
+      "sv": "bär",
+      "da": "Bær",
+      "nl": "bes",
+      "de": "Beere",
+      "af": "bessie",
+      "nb": "bær",
+      "is": "ber"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "lemon",
+    "tier": "core",
+    "gloss": "lemon",
+    "forms": {
+      "en": "lemon",
+      "sv": "citron",
+      "da": "Citron",
+      "nl": "citroen",
+      "de": "Zitrone",
+      "af": "suurlemoen",
+      "nb": "sitron",
+      "is": "sítróna"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "lime-tree",
+    "tier": "core",
+    "gloss": "lime tree",
+    "forms": {
+      "en": "lime tree",
+      "sv": "lind",
+      "da": "Lind",
+      "nl": "linde",
+      "de": "Linde",
+      "af": "linde",
+      "nb": "lind",
+      "is": "linditré"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "pine",
+    "tier": "core",
+    "gloss": "pine",
+    "forms": {
+      "en": "pine",
+      "sv": "tall",
+      "da": "Fyr",
+      "nl": "pijnboom",
+      "de": "Kiefer",
+      "af": "den",
+      "nb": "furu",
+      "is": "fura"
+    },
+    "rules": {
+      "nl": [
+        "i-ij"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "ash",
+    "tier": "core",
+    "gloss": "ash",
+    "forms": {
+      "en": "ash",
+      "sv": "ask",
+      "da": "Ask",
+      "nl": "esch",
+      "de": "Esche",
+      "af": "es",
+      "nb": "ask",
+      "is": "askur"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "de": [
+        "sh-sch"
+      ],
+      "nb": [
+        "sh-sk"
+      ],
+      "is": [
+        "sh-sk"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "beech",
+    "tier": "core",
+    "gloss": "beech",
+    "forms": {
+      "en": "beech",
+      "sv": "bok",
+      "da": "Bøg",
+      "nl": "beuk",
+      "de": "Buche",
+      "af": "beuk",
+      "nb": "bøk",
+      "is": "beyki"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "nl": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  }
+]

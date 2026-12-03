@@ -1,0 +1,230 @@
+[
+  {
+    "id": "japan",
+    "tier": "core",
+    "gloss": "Japan",
+    "forms": {
+      "en": "Japan",
+      "sv": "Japan",
+      "da": "Japan",
+      "nl": "Japan",
+      "de": "Japan",
+      "af": "Japan",
+      "nb": "Japan",
+      "is": "Japan"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "italy",
+    "tier": "core",
+    "gloss": "Italy",
+    "forms": {
+      "en": "Italy",
+      "sv": "Italien",
+      "da": "Italien",
+      "nl": "Italië",
+      "de": "Italien",
+      "af": "Italië",
+      "nb": "Italia",
+      "is": "Ítalía"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "spain",
+    "tier": "core",
+    "gloss": "Spain",
+    "forms": {
+      "en": "Spain",
+      "sv": "Spanien",
+      "da": "Spanien",
+      "nl": "Spanje",
+      "de": "Spanien",
+      "af": "Spanje",
+      "nb": "Spania",
+      "is": "Spánn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "turkey-2",
+    "tier": "core",
+    "gloss": "Turkey (2)",
+    "forms": {
+      "en": "Turkey (2)",
+      "sv": "Turkiet",
+      "da": "Tyrkiet",
+      "nl": "Turkije",
+      "de": "Türkei",
+      "af": "Turkye",
+      "nb": "Tyrkia",
+      "is": "Tyrkland"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "norway",
+    "tier": "core",
+    "gloss": "Norway",
+    "forms": {
+      "en": "Norway",
+      "sv": "Norge",
+      "da": "Norge",
+      "nl": "Noorwegen",
+      "de": "Norwegen",
+      "af": "Noorweë",
+      "nb": "Norge",
+      "is": "Noregur"
+    },
+    "rules": {
+      "nl": [
+        "ay-ag"
+      ],
+      "de": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "united-states",
+    "tier": "core",
+    "gloss": "United States",
+    "forms": {
+      "en": "United States",
+      "sv": "Förenta Staterna",
+      "da": "de forenede Stater",
+      "nl": "de Verenigde Staten",
+      "de": "Vereinigten Staaten",
+      "af": "Verenigde State",
+      "nb": "Forente stater",
+      "is": "Bandaríkin"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "pl",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "denmark",
+    "tier": "core",
+    "gloss": "Denmark",
+    "forms": {
+      "en": "Denmark",
+      "sv": "Danmark",
+      "da": "Danmark",
+      "nl": "Denemarken",
+      "de": "Dänemark",
+      "af": "Denemarke",
+      "nb": "Danmark",
+      "is": "Danmörk"
+    },
+    "rules": {
+      "de": [
+        "umlaut-e-ae"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "great-britain",
+    "tier": "core",
+    "gloss": "Great Britain",
+    "forms": {
+      "en": "Great Britain",
+      "sv": "Storbritannien",
+      "da": "Storbritannien",
+      "nl": "Groot-Brittannië",
+      "de": "Grossbritannien",
+      "af": "Groot-Brittanje",
+      "nb": "Storbritannia",
+      "is": "Bretland"
+    },
+    "rules": {
+      "nl": [
+        "ea-oo"
+      ],
+      "de": [
+        "t-ss",
+        "ea-o"
+      ],
+      "af": [
+        "ea-oo"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "india",
+    "tier": "core",
+    "gloss": "India",
+    "forms": {
+      "en": "India",
+      "sv": "Indien",
+      "da": "Indien",
+      "nl": "Indië",
+      "de": "Indien",
+      "af": "Indië",
+      "nb": "India",
+      "is": "Indland"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
+    }
+  }
+]

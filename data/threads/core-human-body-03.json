@@ -1,0 +1,269 @@
+[
+  {
+    "id": "liver",
+    "tier": "core",
+    "gloss": "liver",
+    "forms": {
+      "en": "liver",
+      "sv": "lever",
+      "da": "Lever",
+      "nl": "lever",
+      "de": "Leber",
+      "af": "lewer",
+      "nb": "lever",
+      "is": "lifur"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "finger",
+    "tier": "core",
+    "gloss": "finger",
+    "forms": {
+      "en": "finger",
+      "sv": "finger",
+      "da": "Finger",
+      "nl": "vinger",
+      "de": "Finger",
+      "af": "vinger",
+      "nb": "finger",
+      "is": "fingur"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "chest",
+    "tier": "core",
+    "gloss": "chest",
+    "forms": {
+      "en": "chest",
+      "sv": "bröst",
+      "da": "Bryst",
+      "nl": "borst",
+      "de": "Brust",
+      "af": "bors",
+      "nb": "bryst",
+      "is": "brjóst"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "neck",
+    "tier": "core",
+    "gloss": "neck",
+    "forms": {
+      "en": "neck",
+      "sv": "hals",
+      "da": "Hals",
+      "nl": "nek",
+      "de": "Hals",
+      "af": "nek",
+      "nb": "nakke",
+      "is": "háls"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "tongue",
+    "tier": "core",
+    "gloss": "tongue",
+    "forms": {
+      "en": "tongue",
+      "sv": "tunga",
+      "da": "Tunge",
+      "nl": "tong",
+      "de": "Zunge",
+      "af": "tong",
+      "nb": "tunge",
+      "is": "tunga"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "ear",
+    "tier": "core",
+    "gloss": "ear",
+    "forms": {
+      "en": "ear",
+      "sv": "öra",
+      "da": "Øre",
+      "nl": "oor",
+      "de": "Ohr",
+      "af": "oor",
+      "nb": "øre",
+      "is": "eyra"
+    },
+    "rules": {
+      "sv": [
+        "ea-o-umlaut"
+      ],
+      "da": [
+        "ea-o-umlaut"
+      ],
+      "nl": [
+        "ea-oo"
+      ],
+      "de": [
+        "ea-o"
+      ],
+      "af": [
+        "ea-oo"
+      ],
+      "nb": [
+        "ea-o-umlaut"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "stomach",
+    "tier": "core",
+    "gloss": "stomach",
+    "forms": {
+      "en": "stomach",
+      "sv": "mage",
+      "da": "Mave",
+      "nl": "maag",
+      "de": "Magen",
+      "af": "maag",
+      "nb": "mage",
+      "is": "magi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "knee",
+    "tier": "core",
+    "gloss": "knee",
+    "forms": {
+      "en": "knee",
+      "sv": "knä",
+      "da": "Knæ",
+      "nl": "knie",
+      "de": "Knie",
+      "af": "knie",
+      "nb": "kne",
+      "is": "hné"
+    },
+    "rules": {
+      "nl": [
+        "ee-ie"
+      ],
+      "de": [
+        "ee-ie"
+      ],
+      "af": [
+        "ee-ie"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "breath",
+    "tier": "core",
+    "gloss": "breath",
+    "forms": {
+      "en": "breath",
+      "sv": "ande",
+      "da": "Ånde",
+      "nl": "adem",
+      "de": "Atem",
+      "af": "asem",
+      "nb": "pust",
+      "is": "andardráttur"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

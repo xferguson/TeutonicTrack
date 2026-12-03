@@ -1,0 +1,250 @@
+[
+  {
+    "id": "pencil",
+    "tier": "core",
+    "gloss": "pencil",
+    "forms": {
+      "en": "pencil",
+      "sv": "blyertspenna",
+      "da": "Blyant",
+      "nl": "potlood",
+      "de": "Bleistift",
+      "af": "potlood",
+      "nb": "blyant",
+      "is": "blýantur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "mailbox",
+    "tier": "core",
+    "gloss": "mailbox",
+    "forms": {
+      "en": "mailbox",
+      "sv": "brevlåda",
+      "da": "Brevkasse",
+      "nl": "brievenbus",
+      "de": "Briefkasten",
+      "af": "posbus",
+      "nb": "postkasse",
+      "is": "bréfakassi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "stamp",
+    "tier": "core",
+    "gloss": "stamp",
+    "forms": {
+      "en": "stamp",
+      "sv": "frimärke",
+      "da": "Frimærke",
+      "nl": "postzegel",
+      "de": "Briefmarke",
+      "af": "seël",
+      "nb": "frimerke",
+      "is": "frímerki"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "envelope",
+    "tier": "core",
+    "gloss": "envelope",
+    "forms": {
+      "en": "envelope",
+      "sv": "kuvert",
+      "da": "Konvolut",
+      "nl": "enveloppe",
+      "de": "Kuvert",
+      "af": "koevert",
+      "nb": "konvolutt",
+      "is": "umslag"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "postcard",
+    "tier": "core",
+    "gloss": "postcard",
+    "forms": {
+      "en": "postcard",
+      "sv": "brevkort",
+      "da": "Brevkort",
+      "nl": "briefkaart",
+      "de": "Postkarte",
+      "af": "poskaart",
+      "nb": "postkort",
+      "is": "póstkort"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "typewriter",
+    "tier": "core",
+    "gloss": "typewriter",
+    "forms": {
+      "en": "typewriter",
+      "sv": "skrivmaskin",
+      "da": "Skrivemaskine",
+      "nl": "schrijfmachine",
+      "de": "Schreibmaschine",
+      "af": "tikmasjien",
+      "nb": "skrivemaskin",
+      "is": "ritvél"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "eraser",
+    "tier": "core",
+    "gloss": "eraser",
+    "forms": {
+      "en": "eraser",
+      "sv": "gummi",
+      "da": "Viskelæder",
+      "nl": "gummi",
+      "de": "Radiergummi",
+      "af": "uitveër",
+      "nb": "viskelær",
+      "is": "strokleður"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "fountain-pen",
+    "tier": "core",
+    "gloss": "fountain pen",
+    "forms": {
+      "en": "fountain pen",
+      "sv": "reservoirpenna",
+      "da": "Fyldepen",
+      "nl": "vulpenhouder",
+      "de": "Füllfeder",
+      "af": "vulpen",
+      "nb": "fyllepenn",
+      "is": "sjálfblekungur"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "shorthand",
+    "tier": "core",
+    "gloss": "shorthand",
+    "forms": {
+      "en": "shorthand",
+      "sv": "stenografi",
+      "da": "Stenografi",
+      "nl": "snelscrift",
+      "de": "Kurzschrift",
+      "af": "snelskrif",
+      "nb": "stenografi",
+      "is": "hraðritun"
+    },
+    "rules": {
+      "is": [
+        "th-eth"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "blotting-paper",
+    "tier": "core",
+    "gloss": "blotting paper",
+    "forms": {
+      "en": "blotting paper",
+      "sv": "läskpapper",
+      "da": "Trækpapier",
+      "nl": "vloeipapier",
+      "de": "Löschpapier",
+      "af": "vloeipapier",
+      "nb": "trekkpapir",
+      "is": "þerripappír"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "m"
+    }
+  }
+]

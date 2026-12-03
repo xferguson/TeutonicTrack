@@ -1,0 +1,201 @@
+[
+  {
+    "id": "triangle",
+    "tier": "core",
+    "gloss": "triangle",
+    "forms": {
+      "en": "triangle",
+      "sv": "trekant",
+      "da": "Trekant",
+      "nl": "driehoek",
+      "de": "Dreieck",
+      "af": "driehoek",
+      "nb": "trekant",
+      "is": "þríhyrningur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "trick",
+    "tier": "core",
+    "gloss": "trick",
+    "forms": {
+      "en": "trick",
+      "sv": "knep",
+      "da": "Kneb",
+      "nl": "truc",
+      "de": "Kniff",
+      "af": "kuns",
+      "nb": "knep",
+      "is": "bragð"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "waste",
+    "tier": "core",
+    "gloss": "waste",
+    "forms": {
+      "en": "waste",
+      "sv": "slöseri",
+      "da": "Ødelæggelse",
+      "nl": "verkwisting",
+      "de": "Verschwendung",
+      "af": "vermorsing",
+      "nb": "sløsing",
+      "is": "sóun"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "decay",
+    "tier": "core",
+    "gloss": "decay",
+    "forms": {
+      "en": "decay",
+      "sv": "förfall",
+      "da": "Forfald",
+      "nl": "verval",
+      "de": "Verfall",
+      "af": "verval",
+      "nb": "forfall",
+      "is": "hnignun"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "knot",
+    "tier": "core",
+    "gloss": "knot",
+    "forms": {
+      "en": "knot",
+      "sv": "knut",
+      "da": "Knude",
+      "nl": "knoop",
+      "de": "Knoten",
+      "af": "knoop",
+      "nb": "knute",
+      "is": "hnútur"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "diameter",
+    "tier": "core",
+    "gloss": "diameter",
+    "forms": {
+      "en": "diameter",
+      "sv": "diameter",
+      "da": "Diameter",
+      "nl": "middellijn",
+      "de": "Durchmesser",
+      "af": "deursnee",
+      "nb": "diameter",
+      "is": "þvermál"
+    },
+    "rules": {
+      "de": [
+        "t-ss"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "approval",
+    "tier": "core",
+    "gloss": "approval",
+    "forms": {
+      "en": "approval",
+      "sv": "bifall",
+      "da": "Bifald",
+      "nl": "bijval",
+      "de": "Beifall",
+      "af": "goedkeuring",
+      "nb": "bifall",
+      "is": "samþykki"
+    },
+    "rules": {
+      "de": [
+        "p-f"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "custom",
+    "tier": "core",
+    "gloss": "custom",
+    "forms": {
+      "en": "custom",
+      "sv": "sedvana",
+      "da": "Sædvane",
+      "nl": "gewoonte",
+      "de": "Sitte",
+      "af": "gewoonte",
+      "nb": "skikk",
+      "is": "siður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

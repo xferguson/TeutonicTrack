@@ -1,0 +1,209 @@
+[
+  {
+    "id": "inn",
+    "tier": "core",
+    "gloss": "inn",
+    "forms": {
+      "en": "inn",
+      "sv": "värdshus",
+      "da": "Kro",
+      "nl": "herberg",
+      "de": "Wirtshaus",
+      "af": "herberg",
+      "nb": "vertshus",
+      "is": "gistihús"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "cathedral",
+    "tier": "core",
+    "gloss": "cathedral",
+    "forms": {
+      "en": "cathedral",
+      "sv": "katedral",
+      "da": "Katedral",
+      "nl": "kathedraal",
+      "de": "Kathedrale",
+      "af": "katedraal",
+      "nb": "katedral",
+      "is": "dómkirkja"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "public-toilets",
+    "tier": "core",
+    "gloss": "public toilets",
+    "forms": {
+      "en": "public toilets",
+      "sv": "toilet",
+      "da": "Toilet",
+      "nl": "toilet",
+      "de": "Abort",
+      "af": "openbare toilet",
+      "nb": "offentlig toalett",
+      "is": "almenningssalerni"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "barracks",
+    "tier": "core",
+    "gloss": "barracks",
+    "forms": {
+      "en": "barracks",
+      "sv": "kasern",
+      "da": "Kaserne",
+      "nl": "kazerne",
+      "de": "Kaserne",
+      "af": "kaserne",
+      "nb": "kaserne",
+      "is": "herbúðir"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "consulate",
+    "tier": "core",
+    "gloss": "consulate",
+    "forms": {
+      "en": "consulate",
+      "sv": "konsulat",
+      "da": "Konsulat",
+      "nl": "consulaat",
+      "de": "Konsulat",
+      "af": "konsulaat",
+      "nb": "konsulat",
+      "is": "ræðismannsskrifstofa"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "suburb",
+    "tier": "core",
+    "gloss": "suburb",
+    "forms": {
+      "en": "suburb",
+      "sv": "förstad",
+      "da": "Forstad",
+      "nl": "voorstad",
+      "de": "Vorstadt",
+      "af": "voorstad",
+      "nb": "forstad",
+      "is": "úthverfi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "pavement",
+    "tier": "core",
+    "gloss": "pavement",
+    "forms": {
+      "en": "pavement",
+      "sv": "trottoar",
+      "da": "Fortov",
+      "nl": "trottoir",
+      "de": "Trottoir",
+      "af": "sypaadjie",
+      "nb": "fortau",
+      "is": "gangstétt"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "monument",
+    "tier": "core",
+    "gloss": "monument",
+    "forms": {
+      "en": "monument",
+      "sv": "minnesvård",
+      "da": "Monument",
+      "nl": "gedenkteeken",
+      "de": "Denkmal",
+      "af": "gedenkteken",
+      "nb": "monument",
+      "is": "minnismerki"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "legation",
+    "tier": "core",
+    "gloss": "legation",
+    "forms": {
+      "en": "legation",
+      "sv": "legation",
+      "da": "Legation",
+      "nl": "legatie",
+      "de": "Gesandtschaft",
+      "af": "gesantskap",
+      "nb": "legasjon",
+      "is": "sendiráð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  }
+]

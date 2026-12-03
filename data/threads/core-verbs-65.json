@@ -1,0 +1,158 @@
+[
+  {
+    "id": "to-urinate",
+    "tier": "core",
+    "gloss": "to urinate",
+    "forms": {
+      "en": "to urinate",
+      "sv": "kasta vatten",
+      "da": "lade Vandet",
+      "nl": "urinieren",
+      "de": "urinieren",
+      "af": "urineer",
+      "nb": "late vann",
+      "is": "pissa"
+    }
+  },
+  {
+    "id": "to-fasten",
+    "tier": "core",
+    "gloss": "to fasten",
+    "forms": {
+      "en": "to fasten",
+      "sv": "fästa",
+      "da": "gøre fast",
+      "nl": "vastmaken",
+      "de": "befestigen",
+      "af": "vasmaak",
+      "nb": "feste",
+      "is": "festa"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "to-choke-intrans",
+    "tier": "core",
+    "gloss": "to choke (intrans)",
+    "forms": {
+      "en": "to choke (intrans)",
+      "sv": "kvävas",
+      "da": "kvæles",
+      "nl": "stikken",
+      "de": "ersticken",
+      "af": "stik",
+      "nb": "kveles",
+      "is": "kafna"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "da": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    }
+  },
+  {
+    "id": "to-manufacture",
+    "tier": "core",
+    "gloss": "to manufacture",
+    "forms": {
+      "en": "to manufacture",
+      "sv": "fabricera",
+      "da": "fabrikere",
+      "nl": "fabriceeren",
+      "de": "fabrizieren",
+      "af": "vervaardig",
+      "nb": "produsere",
+      "is": "framleiða"
+    }
+  },
+  {
+    "id": "to-digest",
+    "tier": "core",
+    "gloss": "to digest",
+    "forms": {
+      "en": "to digest",
+      "sv": "smälta",
+      "da": "fordøje",
+      "nl": "verteeren",
+      "de": "verdauen",
+      "af": "verteer",
+      "nb": "fordøye",
+      "is": "melta"
+    }
+  },
+  {
+    "id": "to-choke",
+    "tier": "core",
+    "gloss": "to choke",
+    "forms": {
+      "en": "to choke",
+      "sv": "kväva",
+      "da": "kvæle",
+      "nl": "worgen",
+      "de": "würgen",
+      "af": "verwurg",
+      "nb": "kvele",
+      "is": "kæfa"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "da": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    }
+  },
+  {
+    "id": "to-weep",
+    "tier": "core",
+    "gloss": "to weep",
+    "forms": {
+      "en": "to weep",
+      "sv": "gråta",
+      "da": "græde",
+      "nl": "weenen",
+      "de": "weinen",
+      "af": "huil",
+      "nb": "gråte",
+      "is": "gráta"
+    }
+  },
+  {
+    "id": "to-blow-one-s-nose",
+    "tier": "core",
+    "gloss": "to blow one's nose",
+    "forms": {
+      "en": "to blow one's nose",
+      "sv": "snyta sig",
+      "da": "pudse sin Næse",
+      "nl": "zijn neus snuiten",
+      "de": "sich die Nase putzen",
+      "af": "snuit",
+      "nb": "pusse nesen",
+      "is": "snýta sér"
+    }
+  }
+]

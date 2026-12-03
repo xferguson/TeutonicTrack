@@ -1,0 +1,267 @@
+[
+  {
+    "id": "nail-2",
+    "tier": "core",
+    "gloss": "nail (2)",
+    "forms": {
+      "en": "nail (2)",
+      "sv": "spik",
+      "da": "Søm",
+      "nl": "spijker",
+      "de": "Nagel",
+      "af": "spyker",
+      "nb": "spiker",
+      "is": "nagli"
+    },
+    "rules": {
+      "de": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "screw",
+    "tier": "core",
+    "gloss": "screw",
+    "forms": {
+      "en": "screw",
+      "sv": "skruv",
+      "da": "Skrue",
+      "nl": "schroef",
+      "de": "Schraube",
+      "af": "skroef",
+      "nb": "skrue",
+      "is": "skrúfa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "axe",
+    "tier": "core",
+    "gloss": "axe",
+    "forms": {
+      "en": "axe",
+      "sv": "yxa",
+      "da": "Økse",
+      "nl": "bijl",
+      "de": "Axt",
+      "af": "byl",
+      "nb": "øks",
+      "is": "öxi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "scissors",
+    "tier": "core",
+    "gloss": "scissors",
+    "forms": {
+      "en": "scissors",
+      "sv": "sax",
+      "da": "Saks",
+      "nl": "schaar",
+      "de": "Schere",
+      "af": "skêr",
+      "nb": "saks",
+      "is": "skæri"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "file",
+    "tier": "core",
+    "gloss": "file",
+    "forms": {
+      "en": "file",
+      "sv": "fil",
+      "da": "Fil",
+      "nl": "vijl",
+      "de": "Feile",
+      "af": "vyl",
+      "nb": "fil",
+      "is": "þjöl"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nl": [
+        "f-v",
+        "i-ij"
+      ],
+      "de": [
+        "i-ei"
+      ],
+      "af": [
+        "f-v",
+        "i-y"
+      ],
+      "nb": [
+        "i-i"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "string",
+    "tier": "core",
+    "gloss": "string",
+    "forms": {
+      "en": "string",
+      "sv": "snöre",
+      "da": "Snor",
+      "nl": "koord",
+      "de": "Schnur",
+      "af": "tou",
+      "nb": "hyssing",
+      "is": "snæri"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "cartridge",
+    "tier": "core",
+    "gloss": "cartridge",
+    "forms": {
+      "en": "cartridge",
+      "sv": "patron",
+      "da": "Patron",
+      "nl": "patroon",
+      "de": "Patrone",
+      "af": "patroon",
+      "nb": "patron",
+      "is": "skothylki"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "plane",
+    "tier": "core",
+    "gloss": "plane",
+    "forms": {
+      "en": "plane",
+      "sv": "hyvel",
+      "da": "Høvl",
+      "nl": "schaaf",
+      "de": "Hobel",
+      "af": "skaaf",
+      "nb": "høvel",
+      "is": "hefill"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "gimlet",
+    "tier": "core",
+    "gloss": "gimlet",
+    "forms": {
+      "en": "gimlet",
+      "sv": "borr",
+      "da": "Bor",
+      "nl": "boor",
+      "de": "Bohrer",
+      "af": "boor",
+      "nb": "bor",
+      "is": "bor"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "plow",
+    "tier": "core",
+    "gloss": "plow",
+    "forms": {
+      "en": "plow",
+      "sv": "plog",
+      "da": "Plov",
+      "nl": "ploeg",
+      "de": "Pflug",
+      "af": "ploeg",
+      "nb": "plog",
+      "is": "plógur"
+    },
+    "rules": {
+      "de": [
+        "p-pf"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

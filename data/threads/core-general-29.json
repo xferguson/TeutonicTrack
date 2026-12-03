@@ -1,0 +1,186 @@
+[
+  {
+    "id": "permission",
+    "tier": "core",
+    "gloss": "permission",
+    "forms": {
+      "en": "permission",
+      "sv": "tillåtelse",
+      "da": "Tilladelse",
+      "nl": "vergunning",
+      "de": "Erlaubnis",
+      "af": "toestemming",
+      "nb": "tillatelse",
+      "is": "leyfi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "battle",
+    "tier": "core",
+    "gloss": "battle",
+    "forms": {
+      "en": "battle",
+      "sv": "slag",
+      "da": "Slag",
+      "nl": "veldslag",
+      "de": "Schlacht",
+      "af": "slag",
+      "nb": "slag",
+      "is": "orrusta"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "remainder",
+    "tier": "core",
+    "gloss": "remainder",
+    "forms": {
+      "en": "remainder",
+      "sv": "rest",
+      "da": "Rest",
+      "nl": "rest",
+      "de": "Rest",
+      "af": "res",
+      "nb": "rest",
+      "is": "afgangur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "resistance",
+    "tier": "core",
+    "gloss": "resistance",
+    "forms": {
+      "en": "resistance",
+      "sv": "motstånd",
+      "da": "Motstand",
+      "nl": "tegenstand",
+      "de": "Widerstand",
+      "af": "weerstand",
+      "nb": "motstand",
+      "is": "mótstaða"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "enemy",
+    "tier": "core",
+    "gloss": "enemy",
+    "forms": {
+      "en": "enemy",
+      "sv": "fiende",
+      "da": "Fjende",
+      "nl": "vijand",
+      "de": "Feind",
+      "af": "vyand",
+      "nb": "fiende",
+      "is": "óvinur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "edge",
+    "tier": "core",
+    "gloss": "edge",
+    "forms": {
+      "en": "edge",
+      "sv": "rand",
+      "da": "Rand",
+      "nl": "rand",
+      "de": "Rand",
+      "af": "rand",
+      "nb": "kant",
+      "is": "brún"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "warning",
+    "tier": "core",
+    "gloss": "warning",
+    "forms": {
+      "en": "warning",
+      "sv": "varning",
+      "da": "Advarsel",
+      "nl": "waarschuwing",
+      "de": "Warnung",
+      "af": "waarskuwing",
+      "nb": "advarsel",
+      "is": "viðvörun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "origin",
+    "tier": "core",
+    "gloss": "origin",
+    "forms": {
+      "en": "origin",
+      "sv": "ursprung",
+      "da": "Oprindelse",
+      "nl": "oorsprong",
+      "de": "Ursprung",
+      "af": "oorsprong",
+      "nb": "opprinnelse",
+      "is": "uppruni"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

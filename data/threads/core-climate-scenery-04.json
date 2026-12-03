@@ -1,0 +1,214 @@
+[
+  {
+    "id": "forest",
+    "tier": "core",
+    "gloss": "forest",
+    "forms": {
+      "en": "forest",
+      "sv": "skog",
+      "da": "Skov",
+      "nl": "bosch",
+      "de": "Wald",
+      "af": "bos",
+      "nb": "skog",
+      "is": "skógur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "current",
+    "tier": "core",
+    "gloss": "current",
+    "forms": {
+      "en": "current",
+      "sv": "ström",
+      "da": "Strøm",
+      "nl": "stroom",
+      "de": "Strömung",
+      "af": "stroom",
+      "nb": "strøm",
+      "is": "straumur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "snow",
+    "tier": "core",
+    "gloss": "snow",
+    "forms": {
+      "en": "snow",
+      "sv": "snö",
+      "da": "Sne",
+      "nl": "sneeuw",
+      "de": "Schnee",
+      "af": "sneeu",
+      "nb": "snø",
+      "is": "snjór"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "storm",
+    "tier": "core",
+    "gloss": "storm",
+    "forms": {
+      "en": "storm",
+      "sv": "storm",
+      "da": "Storm",
+      "nl": "storm",
+      "de": "Sturm",
+      "af": "storm",
+      "nb": "storm",
+      "is": "stormur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "coast",
+    "tier": "core",
+    "gloss": "coast",
+    "forms": {
+      "en": "coast",
+      "sv": "kust",
+      "da": "Kyst",
+      "nl": "kust",
+      "de": "Küste",
+      "af": "kus",
+      "nb": "kyst",
+      "is": "strandlengja"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "hill",
+    "tier": "core",
+    "gloss": "hill",
+    "forms": {
+      "en": "hill",
+      "sv": "kulle",
+      "da": "Bakke",
+      "nl": "heuvel",
+      "de": "Hügel",
+      "af": "heuwel",
+      "nb": "ås",
+      "is": "hæð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "sand",
+    "tier": "core",
+    "gloss": "sand",
+    "forms": {
+      "en": "sand",
+      "sv": "sand",
+      "da": "Sand",
+      "nl": "zand",
+      "de": "Sand",
+      "af": "sand",
+      "nb": "sand",
+      "is": "sandur"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "grass",
+    "tier": "core",
+    "gloss": "grass",
+    "forms": {
+      "en": "grass",
+      "sv": "gräs",
+      "da": "Græs",
+      "nl": "gras",
+      "de": "Gras",
+      "af": "gras",
+      "nb": "gress",
+      "is": "gras"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "rock",
+    "tier": "core",
+    "gloss": "rock",
+    "forms": {
+      "en": "rock",
+      "sv": "klippa",
+      "da": "Klippe",
+      "nl": "rots",
+      "de": "Felsen",
+      "af": "rots",
+      "nb": "klippe",
+      "is": "klettur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

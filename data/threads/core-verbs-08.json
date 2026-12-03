@@ -1,0 +1,160 @@
+[
+  {
+    "id": "to-get-up",
+    "tier": "core",
+    "gloss": "to get up",
+    "forms": {
+      "en": "to get up",
+      "sv": "stiga upp",
+      "da": "stå op",
+      "nl": "opstaan",
+      "de": "aufstehen",
+      "af": "opstaan",
+      "nb": "stå opp",
+      "is": "standa upp"
+    }
+  },
+  {
+    "id": "to-choose",
+    "tier": "core",
+    "gloss": "to choose",
+    "forms": {
+      "en": "to choose",
+      "sv": "välja",
+      "da": "vælge",
+      "nl": "kiezen",
+      "de": "wählen",
+      "af": "kies",
+      "nb": "velge",
+      "is": "velja"
+    },
+    "rules": {
+      "da": [
+        "o-e"
+      ],
+      "nl": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ]
+    }
+  },
+  {
+    "id": "to-change-alter",
+    "tier": "core",
+    "gloss": "to change (alter)",
+    "forms": {
+      "en": "to change (alter)",
+      "sv": "förändra",
+      "da": "forandre",
+      "nl": "veranderen",
+      "de": "ändern",
+      "af": "verander",
+      "nb": "endre",
+      "is": "breyta"
+    }
+  },
+  {
+    "id": "to-act-upon",
+    "tier": "core",
+    "gloss": "to act upon",
+    "forms": {
+      "en": "to act upon",
+      "sv": "verka på",
+      "da": "virke på",
+      "nl": "werken op",
+      "de": "wirken auf",
+      "af": "inwerk op",
+      "nb": "virke på",
+      "is": "hafa áhrif á"
+    }
+  },
+  {
+    "id": "to-forget",
+    "tier": "core",
+    "gloss": "to forget",
+    "forms": {
+      "en": "to forget",
+      "sv": "glömma",
+      "da": "glemme",
+      "nl": "vergeten",
+      "de": "vergessen",
+      "af": "vergeet",
+      "nb": "glemme",
+      "is": "gleyma"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "de": [
+        "t-ss"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "to-build",
+    "tier": "core",
+    "gloss": "to build",
+    "forms": {
+      "en": "to build",
+      "sv": "bygga",
+      "da": "bygge",
+      "nl": "bouwen",
+      "de": "bauen",
+      "af": "bou",
+      "nb": "bygge",
+      "is": "byggja"
+    }
+  },
+  {
+    "id": "to-seek",
+    "tier": "core",
+    "gloss": "to seek",
+    "forms": {
+      "en": "to seek",
+      "sv": "söka",
+      "da": "søge",
+      "nl": "zoeken",
+      "de": "suchen",
+      "af": "soek",
+      "nb": "søke",
+      "is": "leita að"
+    },
+    "rules": {
+      "da": [
+        "k-g"
+      ],
+      "nl": [
+        "s-z"
+      ],
+      "de": [
+        "k-ch"
+      ]
+    }
+  },
+  {
+    "id": "to-sleep",
+    "tier": "core",
+    "gloss": "to sleep",
+    "forms": {
+      "en": "to sleep",
+      "sv": "sova",
+      "da": "sove",
+      "nl": "slapen",
+      "de": "schlafen",
+      "af": "slaap",
+      "nb": "sove",
+      "is": "sofa"
+    },
+    "rules": {
+      "de": [
+        "p-f"
+      ]
+    }
+  }
+]

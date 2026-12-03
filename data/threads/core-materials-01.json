@@ -1,0 +1,264 @@
+[
+  {
+    "id": "gold",
+    "tier": "core",
+    "gloss": "gold",
+    "forms": {
+      "en": "gold",
+      "sv": "guld",
+      "da": "Guld",
+      "nl": "goud",
+      "de": "Gold",
+      "af": "goud",
+      "nb": "gull",
+      "is": "gull"
+    },
+    "rules": {
+      "nl": [
+        "al-ou"
+      ],
+      "af": [
+        "al-ou"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "wood",
+    "tier": "core",
+    "gloss": "wood",
+    "forms": {
+      "en": "wood",
+      "sv": "trä",
+      "da": "Træ",
+      "nl": "hout",
+      "de": "Holz",
+      "af": "hout",
+      "nb": "tre",
+      "is": "viður"
+    },
+    "rules": {
+      "is": [
+        "d-eth"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "stone",
+    "tier": "core",
+    "gloss": "stone",
+    "forms": {
+      "en": "stone",
+      "sv": "sten",
+      "da": "Sten",
+      "nl": "steen",
+      "de": "Stein",
+      "af": "klip",
+      "nb": "stein",
+      "is": "steinn"
+    },
+    "rules": {
+      "sv": [
+        "o-e"
+      ],
+      "da": [
+        "o-e"
+      ],
+      "nl": [
+        "o-ee"
+      ],
+      "de": [
+        "o-ei"
+      ],
+      "nb": [
+        "o-ei"
+      ],
+      "is": [
+        "o-ei"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "glass",
+    "tier": "core",
+    "gloss": "glass",
+    "forms": {
+      "en": "glass",
+      "sv": "glas",
+      "da": "Glas",
+      "nl": "glas",
+      "de": "Glas",
+      "af": "glas",
+      "nb": "glass",
+      "is": "gler"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "silver",
+    "tier": "core",
+    "gloss": "silver",
+    "forms": {
+      "en": "silver",
+      "sv": "silver",
+      "da": "Sølv",
+      "nl": "zilver",
+      "de": "Silber",
+      "af": "silwer",
+      "nb": "sølv",
+      "is": "silfur"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ],
+      "de": [
+        "v-b"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "steel",
+    "tier": "core",
+    "gloss": "steel",
+    "forms": {
+      "en": "steel",
+      "sv": "stål",
+      "da": "Stål",
+      "nl": "staal",
+      "de": "Stahl",
+      "af": "staal",
+      "nb": "stål",
+      "is": "stál"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "metal",
+    "tier": "core",
+    "gloss": "metal",
+    "forms": {
+      "en": "metal",
+      "sv": "metall",
+      "da": "Metal",
+      "nl": "metaal",
+      "de": "Metall",
+      "af": "metaal",
+      "nb": "metall",
+      "is": "málmur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "iron",
+    "tier": "core",
+    "gloss": "iron",
+    "forms": {
+      "en": "iron",
+      "sv": "järn",
+      "da": "Jern",
+      "nl": "ijzer",
+      "de": "Eisen",
+      "af": "yster",
+      "nb": "jern",
+      "is": "járn"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "leather",
+    "tier": "core",
+    "gloss": "leather",
+    "forms": {
+      "en": "leather",
+      "sv": "läder",
+      "da": "Læder",
+      "nl": "leer",
+      "de": "Leder",
+      "af": "leer",
+      "nb": "lær",
+      "is": "leður"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  }
+]

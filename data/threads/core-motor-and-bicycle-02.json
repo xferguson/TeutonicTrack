@@ -1,0 +1,217 @@
+[
+  {
+    "id": "gear",
+    "tier": "core",
+    "gloss": "gear",
+    "forms": {
+      "en": "gear",
+      "sv": "växel",
+      "da": "Gear",
+      "nl": "gier",
+      "de": "Gang",
+      "af": "rat",
+      "nb": "gir",
+      "is": "gír"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "bearing",
+    "tier": "core",
+    "gloss": "bearing",
+    "forms": {
+      "en": "bearing",
+      "sv": "lager",
+      "da": "Leje",
+      "nl": "drager",
+      "de": "Lager",
+      "af": "laer",
+      "nb": "lager",
+      "is": "legur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "wheel",
+    "tier": "core",
+    "gloss": "wheel",
+    "forms": {
+      "en": "wheel",
+      "sv": "hjul",
+      "da": "Hjul",
+      "nl": "wiel",
+      "de": "Rad",
+      "af": "wiel",
+      "nb": "hjul",
+      "is": "hjól"
+    },
+    "rules": {
+      "nl": [
+        "ee-ie"
+      ],
+      "af": [
+        "ee-ie"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "chain",
+    "tier": "core",
+    "gloss": "chain",
+    "forms": {
+      "en": "chain",
+      "sv": "kedja",
+      "da": "Kæde",
+      "nl": "ketting",
+      "de": "Kette",
+      "af": "ketting",
+      "nb": "kjede",
+      "is": "keðja"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "da": [
+        "ch-k"
+      ],
+      "nl": [
+        "ch-k"
+      ],
+      "de": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "bend",
+    "tier": "core",
+    "gloss": "bend",
+    "forms": {
+      "en": "bend",
+      "sv": "kurva",
+      "da": "Sving",
+      "nl": "hoek",
+      "de": "Kurve",
+      "af": "draai",
+      "nb": "sving",
+      "is": "beygja"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "petrol",
+    "tier": "core",
+    "gloss": "petrol",
+    "forms": {
+      "en": "petrol",
+      "sv": "bensin",
+      "da": "Benzin",
+      "nl": "benzine",
+      "de": "Benzin",
+      "af": "petrol",
+      "nb": "bensin",
+      "is": "bensín"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "tank",
+    "tier": "core",
+    "gloss": "tank",
+    "forms": {
+      "en": "tank",
+      "sv": "tank",
+      "da": "Tank",
+      "nl": "reservoir",
+      "de": "Behälter",
+      "af": "tenk",
+      "nb": "tank",
+      "is": "tankur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "axle",
+    "tier": "core",
+    "gloss": "axle",
+    "forms": {
+      "en": "axle",
+      "sv": "axel",
+      "da": "Aksel",
+      "nl": "as",
+      "de": "Achse",
+      "af": "as",
+      "nb": "aksel",
+      "is": "öxull"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

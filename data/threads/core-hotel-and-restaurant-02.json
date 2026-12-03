@@ -1,0 +1,194 @@
+[
+  {
+    "id": "tip",
+    "tier": "core",
+    "gloss": "tip",
+    "forms": {
+      "en": "tip",
+      "sv": "drickspengar",
+      "da": "Drikkepenge",
+      "nl": "fooi",
+      "de": "Trinkgeld",
+      "af": "fooitjie",
+      "nb": "driks",
+      "is": "þjórfé"
+    },
+    "gender": {
+      "sv": "pl",
+      "da": "pl",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "receipt",
+    "tier": "core",
+    "gloss": "receipt",
+    "forms": {
+      "en": "receipt",
+      "sv": "kvitto",
+      "da": "Kvittering",
+      "nl": "kwitantie",
+      "de": "Quittung",
+      "af": "kwitansie",
+      "nb": "kvittering",
+      "is": "kvittun"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "dining-room",
+    "tier": "core",
+    "gloss": "dining room",
+    "forms": {
+      "en": "dining room",
+      "sv": "matsal",
+      "da": "Spisesal",
+      "nl": "eetzaal",
+      "de": "Speisesaal",
+      "af": "eetkamer",
+      "nb": "spisesal",
+      "is": "borðstofa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "waiter",
+    "tier": "core",
+    "gloss": "waiter",
+    "forms": {
+      "en": "waiter",
+      "sv": "kypare",
+      "da": "Tjener",
+      "nl": "kellner",
+      "de": "Kellner",
+      "af": "kelner",
+      "nb": "kelner",
+      "is": "þjónn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "cloakroom",
+    "tier": "core",
+    "gloss": "cloakroom",
+    "forms": {
+      "en": "cloakroom",
+      "sv": "garderob",
+      "da": "Toilet",
+      "nl": "garderobe",
+      "de": "Garderobe",
+      "af": "garderobe",
+      "nb": "garderobe",
+      "is": "fatahengi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "porter",
+    "tier": "core",
+    "gloss": "porter",
+    "forms": {
+      "en": "porter",
+      "sv": "portier",
+      "da": "Portier",
+      "nl": "portier",
+      "de": "Portier",
+      "af": "portier",
+      "nb": "portner",
+      "is": "dyravörður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "menu",
+    "tier": "core",
+    "gloss": "menu",
+    "forms": {
+      "en": "menu",
+      "sv": "matsedel",
+      "da": "Spiseseddel",
+      "nl": "spijskaart",
+      "de": "Speisekarte",
+      "af": "spyskaart",
+      "nb": "meny",
+      "is": "matseðill"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "chambermaid",
+    "tier": "core",
+    "gloss": "chambermaid",
+    "forms": {
+      "en": "chambermaid",
+      "sv": "städerska",
+      "da": "Stuepige",
+      "nl": "kamermeid",
+      "de": "Zimmermädchen",
+      "af": "kamermeisie",
+      "nb": "stuepike",
+      "is": "herbergisþerna"
+    },
+    "rules": {
+      "nl": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

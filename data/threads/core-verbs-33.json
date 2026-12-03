@@ -1,0 +1,127 @@
+[
+  {
+    "id": "to-dig",
+    "tier": "core",
+    "gloss": "to dig",
+    "forms": {
+      "en": "to dig",
+      "sv": "gräva",
+      "da": "grave",
+      "nl": "graven",
+      "de": "graben",
+      "af": "grawe",
+      "nb": "grave",
+      "is": "grafa"
+    }
+  },
+  {
+    "id": "to-lift",
+    "tier": "core",
+    "gloss": "to lift",
+    "forms": {
+      "en": "to lift",
+      "sv": "lyfta",
+      "da": "løfte",
+      "nl": "tillen",
+      "de": "heben",
+      "af": "lig",
+      "nb": "løfte",
+      "is": "lyfta"
+    }
+  },
+  {
+    "id": "to-accompany",
+    "tier": "core",
+    "gloss": "to accompany",
+    "forms": {
+      "en": "to accompany",
+      "sv": "följa",
+      "da": "ledsage",
+      "nl": "begeleiden",
+      "de": "begleiten",
+      "af": "vergesel",
+      "nb": "følge",
+      "is": "fylgja"
+    }
+  },
+  {
+    "id": "to-bet",
+    "tier": "core",
+    "gloss": "to bet",
+    "forms": {
+      "en": "to bet",
+      "sv": "slå vad",
+      "da": "vædde",
+      "nl": "wedden",
+      "de": "wetten",
+      "af": "wed",
+      "nb": "vedde",
+      "is": "veðja"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ]
+    }
+  },
+  {
+    "id": "to-yield",
+    "tier": "core",
+    "gloss": "to yield",
+    "forms": {
+      "en": "to yield",
+      "sv": "giva efter för",
+      "da": "give efter",
+      "nl": "toegeven",
+      "de": "nachgeben",
+      "af": "toegee",
+      "nb": "gi etter",
+      "is": "láta undan"
+    }
+  },
+  {
+    "id": "to-row",
+    "tier": "core",
+    "gloss": "to row",
+    "forms": {
+      "en": "to row",
+      "sv": "ro",
+      "da": "ro",
+      "nl": "roeien",
+      "de": "rudern",
+      "af": "roei",
+      "nb": "ro",
+      "is": "róa"
+    }
+  },
+  {
+    "id": "to-serve-meals",
+    "tier": "core",
+    "gloss": "to serve (meals)",
+    "forms": {
+      "en": "to serve (meals)",
+      "sv": "servera",
+      "da": "servere",
+      "nl": "serveeren",
+      "de": "servieren",
+      "af": "bedien",
+      "nb": "servere",
+      "is": "framreiða"
+    }
+  },
+  {
+    "id": "to-cycle",
+    "tier": "core",
+    "gloss": "to cycle",
+    "forms": {
+      "en": "to cycle",
+      "sv": "cykla",
+      "da": "cykle",
+      "nl": "fietsen",
+      "de": "radeln",
+      "af": "fietsry",
+      "nb": "sykle",
+      "is": "hjóla"
+    }
+  }
+]

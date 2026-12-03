@@ -1,0 +1,242 @@
+[
+  {
+    "id": "dog",
+    "tier": "core",
+    "gloss": "dog",
+    "forms": {
+      "en": "dog",
+      "sv": "hund",
+      "da": "Hund",
+      "nl": "hond",
+      "de": "Hund",
+      "af": "hond",
+      "nb": "hund",
+      "is": "hundur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "animal",
+    "tier": "core",
+    "gloss": "animal",
+    "forms": {
+      "en": "animal",
+      "sv": "djur",
+      "da": "Dyr",
+      "nl": "dier",
+      "de": "Tier",
+      "af": "dier",
+      "nb": "dyr",
+      "is": "dýr"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "horse",
+    "tier": "core",
+    "gloss": "horse",
+    "forms": {
+      "en": "horse",
+      "sv": "häst",
+      "da": "Hest",
+      "nl": "paard",
+      "de": "Pferd",
+      "af": "perd",
+      "nb": "hest",
+      "is": "hestur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "cat",
+    "tier": "core",
+    "gloss": "cat",
+    "forms": {
+      "en": "cat",
+      "sv": "katt",
+      "da": "Kat",
+      "nl": "kat",
+      "de": "Katze",
+      "af": "kat",
+      "nb": "katt",
+      "is": "köttur"
+    },
+    "rules": {
+      "de": [
+        "t-tz"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "bear",
+    "tier": "core",
+    "gloss": "bear",
+    "forms": {
+      "en": "bear",
+      "sv": "björn",
+      "da": "Bjørn",
+      "nl": "beer",
+      "de": "Bär",
+      "af": "beer",
+      "nb": "bjørn",
+      "is": "björn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "bird",
+    "tier": "core",
+    "gloss": "bird",
+    "forms": {
+      "en": "bird",
+      "sv": "fågel",
+      "da": "Fugl",
+      "nl": "vogel",
+      "de": "Vogel",
+      "af": "voël",
+      "nb": "fugl",
+      "is": "fugl"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "sheep",
+    "tier": "core",
+    "gloss": "sheep",
+    "forms": {
+      "en": "sheep",
+      "sv": "får",
+      "da": "Får",
+      "nl": "schaap",
+      "de": "Schaf",
+      "af": "skaap",
+      "nb": "sau",
+      "is": "kind"
+    },
+    "rules": {
+      "nl": [
+        "sh-sch"
+      ],
+      "de": [
+        "p-f",
+        "sh-sch"
+      ],
+      "af": [
+        "sh-sk"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "bee",
+    "tier": "core",
+    "gloss": "bee",
+    "forms": {
+      "en": "bee",
+      "sv": "bi",
+      "da": "Bi",
+      "nl": "bij",
+      "de": "Biene",
+      "af": "by",
+      "nb": "bie",
+      "is": "býfluga"
+    },
+    "rules": {
+      "de": [
+        "ee-ie"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "wolf",
+    "tier": "core",
+    "gloss": "wolf",
+    "forms": {
+      "en": "wolf",
+      "sv": "varg",
+      "da": "Ulv",
+      "nl": "wolf",
+      "de": "Wolf",
+      "af": "wolf",
+      "nb": "ulv",
+      "is": "úlfur"
+    },
+    "rules": {
+      "da": [
+        "w-loss"
+      ],
+      "nb": [
+        "w-loss"
+      ],
+      "is": [
+        "w-loss"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

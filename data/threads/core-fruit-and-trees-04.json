@@ -1,0 +1,232 @@
+[
+  {
+    "id": "fig",
+    "tier": "core",
+    "gloss": "fig",
+    "forms": {
+      "en": "fig",
+      "sv": "fikon",
+      "da": "Figen",
+      "nl": "vijg",
+      "de": "Feige",
+      "af": "vyg",
+      "nb": "fiken",
+      "is": "fíkja"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "peach",
+    "tier": "core",
+    "gloss": "peach",
+    "forms": {
+      "en": "peach",
+      "sv": "persika",
+      "da": "Fersken",
+      "nl": "perzik",
+      "de": "Pfirsich",
+      "af": "perske",
+      "nb": "fersken",
+      "is": "ferskja"
+    },
+    "rules": {
+      "da": [
+        "ch-k"
+      ],
+      "de": [
+        "p-pf"
+      ],
+      "af": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "apple-tree",
+    "tier": "core",
+    "gloss": "apple tree",
+    "forms": {
+      "en": "apple tree",
+      "sv": "äppelträd",
+      "da": "Æbletræ",
+      "nl": "appelboom",
+      "de": "Apfelbaum",
+      "af": "appelboom",
+      "nb": "epletre",
+      "is": "eplatré"
+    },
+    "rules": {
+      "da": [
+        "p-b"
+      ],
+      "de": [
+        "p-pf"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "raspberry",
+    "tier": "core",
+    "gloss": "raspberry",
+    "forms": {
+      "en": "raspberry",
+      "sv": "hallon",
+      "da": "Hindbær",
+      "nl": "framboos",
+      "de": "Himbeere",
+      "af": "framboos",
+      "nb": "bringebær",
+      "is": "hindber"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "plum",
+    "tier": "core",
+    "gloss": "plum",
+    "forms": {
+      "en": "plum",
+      "sv": "plommon",
+      "da": "Blomme",
+      "nl": "pruim",
+      "de": "Pflaume",
+      "af": "pruim",
+      "nb": "plomme",
+      "is": "plóma"
+    },
+    "rules": {
+      "de": [
+        "p-pf"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "walnut",
+    "tier": "core",
+    "gloss": "walnut",
+    "forms": {
+      "en": "walnut",
+      "sv": "valnöt",
+      "da": "Valnød",
+      "nl": "walnoot",
+      "de": "Walnuss",
+      "af": "okkerneut",
+      "nb": "valnøtt",
+      "is": "valhneta"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "de": [
+        "t-ss"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "blackberry",
+    "tier": "core",
+    "gloss": "blackberry",
+    "forms": {
+      "en": "blackberry",
+      "sv": "björnbär",
+      "da": "Brombær",
+      "nl": "braam",
+      "de": "Brombeere",
+      "af": "braambessie",
+      "nb": "bjørnebær",
+      "is": "brómber"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "elm",
+    "tier": "core",
+    "gloss": "elm",
+    "forms": {
+      "en": "elm",
+      "sv": "alm",
+      "da": "Elm",
+      "nl": "olm",
+      "de": "Ulme",
+      "af": "olm",
+      "nb": "alm",
+      "is": "álmur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

@@ -1,0 +1,167 @@
+[
+  {
+    "id": "to-imitate",
+    "tier": "core",
+    "gloss": "to imitate",
+    "forms": {
+      "en": "to imitate",
+      "sv": "efterhärma",
+      "da": "efterligne",
+      "nl": "nabootsen",
+      "de": "nachahmen",
+      "af": "namaak",
+      "nb": "imitere",
+      "is": "herma eftir"
+    }
+  },
+  {
+    "id": "to-neglect",
+    "tier": "core",
+    "gloss": "to neglect",
+    "forms": {
+      "en": "to neglect",
+      "sv": "försumma",
+      "da": "forsømme",
+      "nl": "veronachtzamen",
+      "de": "vernachlässigen",
+      "af": "verwaarloos",
+      "nb": "forsømme",
+      "is": "vanrækja"
+    }
+  },
+  {
+    "id": "to-soil",
+    "tier": "core",
+    "gloss": "to soil",
+    "forms": {
+      "en": "to soil",
+      "sv": "smutsa",
+      "da": "tilsøle",
+      "nl": "bezoedelen",
+      "de": "beschmutzen",
+      "af": "bevuil",
+      "nb": "tilsmusse",
+      "is": "óhreinka"
+    }
+  },
+  {
+    "id": "to-despair-of",
+    "tier": "core",
+    "gloss": "to despair of",
+    "forms": {
+      "en": "to despair of",
+      "sv": "förtvivla om",
+      "da": "fortvivle over",
+      "nl": "wanhopen aan",
+      "de": "verzeifeln an",
+      "af": "wanhoop",
+      "nb": "fortvile",
+      "is": "örvænta"
+    }
+  },
+  {
+    "id": "to-sympathize",
+    "tier": "core",
+    "gloss": "to sympathize",
+    "forms": {
+      "en": "to sympathize",
+      "sv": "sympatisera",
+      "da": "sympatisere",
+      "nl": "medevoelen",
+      "de": "mitfühlen",
+      "af": "simpatiseer",
+      "nb": "sympatisere",
+      "is": "hafa samúð"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nb": [
+        "i-i"
+      ]
+    }
+  },
+  {
+    "id": "to-yawn",
+    "tier": "core",
+    "gloss": "to yawn",
+    "forms": {
+      "en": "to yawn",
+      "sv": "gäspa",
+      "da": "gabe",
+      "nl": "gapen",
+      "de": "gähnen",
+      "af": "gaap",
+      "nb": "gjespe",
+      "is": "geispa"
+    },
+    "rules": {
+      "sv": [
+        "y-g"
+      ],
+      "da": [
+        "y-g"
+      ],
+      "nl": [
+        "y-g"
+      ],
+      "de": [
+        "y-g"
+      ],
+      "af": [
+        "y-g"
+      ],
+      "nb": [
+        "y-g"
+      ],
+      "is": [
+        "y-g"
+      ]
+    }
+  },
+  {
+    "id": "to-extinguish",
+    "tier": "core",
+    "gloss": "to extinguish",
+    "forms": {
+      "en": "to extinguish",
+      "sv": "utsläcka",
+      "da": "udslukke",
+      "nl": "uitdooven",
+      "de": "auslöschen",
+      "af": "blus",
+      "nb": "slokke",
+      "is": "slökkva"
+    }
+  },
+  {
+    "id": "to-recite",
+    "tier": "core",
+    "gloss": "to recite",
+    "forms": {
+      "en": "to recite",
+      "sv": "recitera",
+      "da": "recitere",
+      "nl": "reciteeren",
+      "de": "rezitieren",
+      "af": "opsê",
+      "nb": "resitere",
+      "is": "þylja"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nb": [
+        "i-i"
+      ]
+    }
+  }
+]

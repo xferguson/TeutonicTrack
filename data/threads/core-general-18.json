@@ -1,0 +1,239 @@
+[
+  {
+    "id": "proof",
+    "tier": "core",
+    "gloss": "proof",
+    "forms": {
+      "en": "proof",
+      "sv": "bevis",
+      "da": "Bevis",
+      "nl": "bewijs",
+      "de": "Beweis",
+      "af": "bewys",
+      "nb": "bevis",
+      "is": "sönnun"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "property-things-owned",
+    "tier": "core",
+    "gloss": "property (things owned)",
+    "forms": {
+      "en": "property (things owned)",
+      "sv": "egendom",
+      "da": "Ejendom",
+      "nl": "eigendon",
+      "de": "Eigentum",
+      "af": "eiendom",
+      "nb": "eiendom",
+      "is": "eign"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "line",
+    "tier": "core",
+    "gloss": "line",
+    "forms": {
+      "en": "line",
+      "sv": "linie",
+      "da": "Linie",
+      "nl": "lijn",
+      "de": "Linie",
+      "af": "lyn",
+      "nb": "linje",
+      "is": "lína"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nl": [
+        "i-ij"
+      ],
+      "af": [
+        "i-y"
+      ],
+      "nb": [
+        "i-i"
+      ],
+      "is": [
+        "i-i-acute"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "youth",
+    "tier": "core",
+    "gloss": "youth",
+    "forms": {
+      "en": "youth",
+      "sv": "ungdom",
+      "da": "Ungdom",
+      "nl": "jeugd",
+      "de": "Jugend",
+      "af": "jeug",
+      "nb": "ungdom",
+      "is": "æska"
+    },
+    "rules": {
+      "sv": [
+        "th-d",
+        "ou-u",
+        "j-loss"
+      ],
+      "da": [
+        "th-d",
+        "ou-u",
+        "j-loss"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d",
+        "ou-u",
+        "j-loss"
+      ],
+      "is": [
+        "j-loss"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "treatment",
+    "tier": "core",
+    "gloss": "treatment",
+    "forms": {
+      "en": "treatment",
+      "sv": "behandlande",
+      "da": "Behandling",
+      "nl": "behandeling",
+      "de": "Behandlung",
+      "af": "behandeling",
+      "nb": "behandling",
+      "is": "meðferð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "advantage",
+    "tier": "core",
+    "gloss": "advantage",
+    "forms": {
+      "en": "advantage",
+      "sv": "fördel",
+      "da": "Fordel",
+      "nl": "voordeel",
+      "de": "Vorteil",
+      "af": "voordeel",
+      "nb": "fordel",
+      "is": "kostur"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "knowledge",
+    "tier": "core",
+    "gloss": "knowledge",
+    "forms": {
+      "en": "knowledge",
+      "sv": "kunskap",
+      "da": "Kundskab",
+      "nl": "kennis",
+      "de": "Kenntnis",
+      "af": "kennis",
+      "nb": "kunnskap",
+      "is": "þekking"
+    },
+    "rules": {
+      "is": [
+        "dge-gg"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "blow",
+    "tier": "core",
+    "gloss": "blow",
+    "forms": {
+      "en": "blow",
+      "sv": "slag",
+      "da": "Slag",
+      "nl": "slag",
+      "de": "Schlag",
+      "af": "slag",
+      "nb": "slag",
+      "is": "högg"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  }
+]

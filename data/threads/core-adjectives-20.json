@@ -1,0 +1,207 @@
+[
+  {
+    "id": "wrong",
+    "tier": "core",
+    "gloss": "wrong",
+    "forms": {
+      "en": "wrong",
+      "sv": "oriktig",
+      "da": "urigtig",
+      "nl": "verkeerd",
+      "de": "unrichtig",
+      "af": "verkeerd",
+      "nb": "gal",
+      "is": "rangur"
+    }
+  },
+  {
+    "id": "reasonable",
+    "tier": "core",
+    "gloss": "reasonable",
+    "forms": {
+      "en": "reasonable",
+      "sv": "förnuftig",
+      "da": "fornuftig",
+      "nl": "verstandig",
+      "de": "vernünftig",
+      "af": "redelik",
+      "nb": "fornuftig",
+      "is": "skynsamur"
+    },
+    "rules": {
+      "sv": [
+        "ea-o-umlaut"
+      ]
+    }
+  },
+  {
+    "id": "fresh",
+    "tier": "core",
+    "gloss": "fresh",
+    "forms": {
+      "en": "fresh",
+      "sv": "frisk",
+      "da": "frisk",
+      "nl": "versch",
+      "de": "frisch",
+      "af": "vars",
+      "nb": "frisk",
+      "is": "ferskur"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "nl": [
+        "f-v"
+      ],
+      "de": [
+        "sh-sch"
+      ],
+      "af": [
+        "f-v"
+      ],
+      "nb": [
+        "sh-sk"
+      ],
+      "is": [
+        "sh-sk"
+      ]
+    }
+  },
+  {
+    "id": "thankful",
+    "tier": "core",
+    "gloss": "thankful",
+    "forms": {
+      "en": "thankful",
+      "sv": "tacksam",
+      "da": "taknemmelig",
+      "nl": "dankbaar",
+      "de": "dankbar",
+      "af": "dankbaar",
+      "nb": "takknemlig",
+      "is": "þakklátur"
+    },
+    "rules": {
+      "sv": [
+        "th-t",
+        "nk-kk"
+      ],
+      "da": [
+        "th-t"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-t",
+        "nk-kk"
+      ],
+      "is": [
+        "th-thorn",
+        "nk-kk"
+      ]
+    }
+  },
+  {
+    "id": "thin",
+    "tier": "core",
+    "gloss": "thin",
+    "forms": {
+      "en": "thin",
+      "sv": "tunn",
+      "da": "tynd",
+      "nl": "dun",
+      "de": "dünn",
+      "af": "dun",
+      "nb": "tynn",
+      "is": "þunnur"
+    },
+    "rules": {
+      "sv": [
+        "th-t"
+      ],
+      "da": [
+        "th-t"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-t"
+      ],
+      "is": [
+        "th-thorn"
+      ]
+    }
+  },
+  {
+    "id": "western",
+    "tier": "core",
+    "gloss": "western",
+    "forms": {
+      "en": "western",
+      "sv": "vesterlig",
+      "da": "vestlig",
+      "nl": "westelijk",
+      "de": "westlich",
+      "af": "westelik",
+      "nb": "vestlig",
+      "is": "vestlægur"
+    }
+  },
+  {
+    "id": "cool",
+    "tier": "core",
+    "gloss": "cool",
+    "forms": {
+      "en": "cool",
+      "sv": "kylig",
+      "da": "kølig",
+      "nl": "koel",
+      "de": "kühl",
+      "af": "koel",
+      "nb": "kjølig",
+      "is": "svalur"
+    },
+    "rules": {
+      "nl": [
+        "oo-oe"
+      ],
+      "af": [
+        "oo-oe"
+      ]
+    }
+  },
+  {
+    "id": "innocent",
+    "tier": "core",
+    "gloss": "innocent",
+    "forms": {
+      "en": "innocent",
+      "sv": "oskyldig",
+      "da": "uskyldig",
+      "nl": "onschuldig",
+      "de": "unschuldig",
+      "af": "onskuldig",
+      "nb": "uskyldig",
+      "is": "saklaus"
+    }
+  }
+]

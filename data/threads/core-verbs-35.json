@@ -1,0 +1,132 @@
+[
+  {
+    "id": "to-pray",
+    "tier": "core",
+    "gloss": "to pray",
+    "forms": {
+      "en": "to pray",
+      "sv": "bedja",
+      "da": "bede",
+      "nl": "bidden",
+      "de": "beten",
+      "af": "bid",
+      "nb": "be",
+      "is": "biðjast fyrir"
+    }
+  },
+  {
+    "id": "to-touch",
+    "tier": "core",
+    "gloss": "to touch",
+    "forms": {
+      "en": "to touch",
+      "sv": "vidröra",
+      "da": "berøre",
+      "nl": "(aan)raken",
+      "de": "berühren",
+      "af": "raak",
+      "nb": "berøre",
+      "is": "snerta"
+    },
+    "rules": {
+      "af": [
+        "ch-k"
+      ]
+    }
+  },
+  {
+    "id": "to-light",
+    "tier": "core",
+    "gloss": "to light",
+    "forms": {
+      "en": "to light",
+      "sv": "tända",
+      "da": "tænde",
+      "nl": "aansteken",
+      "de": "anzünden",
+      "af": "aansteek",
+      "nb": "tenne",
+      "is": "kveikja"
+    }
+  },
+  {
+    "id": "to-blow",
+    "tier": "core",
+    "gloss": "to blow",
+    "forms": {
+      "en": "to blow",
+      "sv": "blåsa",
+      "da": "blæse",
+      "nl": "blazen",
+      "de": "blasen",
+      "af": "waai",
+      "nb": "blåse",
+      "is": "blása"
+    }
+  },
+  {
+    "id": "to-dare",
+    "tier": "core",
+    "gloss": "to dare",
+    "forms": {
+      "en": "to dare",
+      "sv": "vaga",
+      "da": "vove",
+      "nl": "durven",
+      "de": "wagen",
+      "af": "durf",
+      "nb": "tørre",
+      "is": "þora"
+    }
+  },
+  {
+    "id": "to-estimate",
+    "tier": "core",
+    "gloss": "to estimate",
+    "forms": {
+      "en": "to estimate",
+      "sv": "uppskatta",
+      "da": "vurdere",
+      "nl": "schatten",
+      "de": "schätzen",
+      "af": "skat",
+      "nb": "anslå",
+      "is": "meta"
+    },
+    "rules": {
+      "de": [
+        "umlaut-e-ae"
+      ]
+    }
+  },
+  {
+    "id": "to-hang-intrans",
+    "tier": "core",
+    "gloss": "to hang (intrans.)",
+    "forms": {
+      "en": "to hang (intrans.)",
+      "sv": "hänga",
+      "da": "hænge",
+      "nl": "hangen",
+      "de": "hangen",
+      "af": "hang",
+      "nb": "henge",
+      "is": "hanga"
+    }
+  },
+  {
+    "id": "to-damage",
+    "tier": "core",
+    "gloss": "to damage",
+    "forms": {
+      "en": "to damage",
+      "sv": "skada",
+      "da": "beskadige",
+      "nl": "beschadigen",
+      "de": "beschädigen",
+      "af": "beskadig",
+      "nb": "skade",
+      "is": "skemma"
+    }
+  }
+]

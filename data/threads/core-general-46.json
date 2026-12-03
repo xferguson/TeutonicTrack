@@ -1,0 +1,224 @@
+[
+  {
+    "id": "imitation",
+    "tier": "core",
+    "gloss": "imitation",
+    "forms": {
+      "en": "imitation",
+      "sv": "efterhärmande",
+      "da": "Efterligning",
+      "nl": "imitatie",
+      "de": "Nachahmung",
+      "af": "nabootsing",
+      "nb": "imitasjon",
+      "is": "eftirlíking"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "hardness",
+    "tier": "core",
+    "gloss": "hardness",
+    "forms": {
+      "en": "hardness",
+      "sv": "hårdhet",
+      "da": "Hårdhed",
+      "nl": "hardheid",
+      "de": "Härte",
+      "af": "hardheid",
+      "nb": "hardhet",
+      "is": "harka"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "advertisement",
+    "tier": "core",
+    "gloss": "advertisement",
+    "forms": {
+      "en": "advertisement",
+      "sv": "annons",
+      "da": "Annonce",
+      "nl": "annonce",
+      "de": "Annonce",
+      "af": "advertensie",
+      "nb": "annonse",
+      "is": "auglýsing"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "fold",
+    "tier": "core",
+    "gloss": "fold",
+    "forms": {
+      "en": "fold",
+      "sv": "fåll",
+      "da": "Fold",
+      "nl": "vouw",
+      "de": "Falte",
+      "af": "vou",
+      "nb": "fold",
+      "is": "felling"
+    },
+    "rules": {
+      "nl": [
+        "f-v",
+        "al-ou"
+      ],
+      "de": [
+        "d-t"
+      ],
+      "af": [
+        "f-v",
+        "al-ou"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "blindness",
+    "tier": "core",
+    "gloss": "blindness",
+    "forms": {
+      "en": "blindness",
+      "sv": "blindhet",
+      "da": "Blindhed",
+      "nl": "blindheid",
+      "de": "Blindheit",
+      "af": "blindheid",
+      "nb": "blindhet",
+      "is": "blinda"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "pretext",
+    "tier": "core",
+    "gloss": "pretext",
+    "forms": {
+      "en": "pretext",
+      "sv": "förevändning",
+      "da": "Påskud",
+      "nl": "voorwendsel",
+      "de": "Vorwand",
+      "af": "voorwendsel",
+      "nb": "påskudd",
+      "is": "átylla"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "scratch",
+    "tier": "core",
+    "gloss": "scratch",
+    "forms": {
+      "en": "scratch",
+      "sv": "skråma",
+      "da": "Ridse",
+      "nl": "schram",
+      "de": "Ritze",
+      "af": "skraap",
+      "nb": "skramme",
+      "is": "rispa"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "de": [
+        "t-tz"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "reproach",
+    "tier": "core",
+    "gloss": "reproach",
+    "forms": {
+      "en": "reproach",
+      "sv": "förebråelse",
+      "da": "Bebrejdelse",
+      "nl": "verwijt",
+      "de": "Vorwurf",
+      "af": "verwyt",
+      "nb": "bebreidelse",
+      "is": "ámæli"
+    },
+    "rules": {
+      "sv": [
+        "o-e"
+      ],
+      "da": [
+        "o-e",
+        "p-b"
+      ],
+      "nb": [
+        "o-ei"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  }
+]

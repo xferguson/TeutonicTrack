@@ -1,0 +1,127 @@
+[
+  {
+    "id": "to-manage",
+    "tier": "core",
+    "gloss": "to manage",
+    "forms": {
+      "en": "to manage",
+      "sv": "sköta",
+      "da": "lede",
+      "nl": "besturen",
+      "de": "leiten",
+      "af": "bestuur",
+      "nb": "lede",
+      "is": "stýra"
+    }
+  },
+  {
+    "id": "to-accept",
+    "tier": "core",
+    "gloss": "to accept",
+    "forms": {
+      "en": "to accept",
+      "sv": "mottaga",
+      "da": "modtage",
+      "nl": "aannemen",
+      "de": "annehmen",
+      "af": "aanvaar",
+      "nb": "akseptere",
+      "is": "samþykkja"
+    }
+  },
+  {
+    "id": "to-divide",
+    "tier": "core",
+    "gloss": "to divide",
+    "forms": {
+      "en": "to divide",
+      "sv": "dela",
+      "da": "dele",
+      "nl": "deelen",
+      "de": "teilen",
+      "af": "deel",
+      "nb": "dele",
+      "is": "skipta"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "to-burn",
+    "tier": "core",
+    "gloss": "to burn",
+    "forms": {
+      "en": "to burn",
+      "sv": "bränna",
+      "da": "brænde",
+      "nl": "branden",
+      "de": "brennen",
+      "af": "brand",
+      "nb": "brenne",
+      "is": "brenna"
+    }
+  },
+  {
+    "id": "to-disappear",
+    "tier": "core",
+    "gloss": "to disappear",
+    "forms": {
+      "en": "to disappear",
+      "sv": "försvinna",
+      "da": "forsvinde",
+      "nl": "verdwijnen",
+      "de": "verschwinden",
+      "af": "verdwyn",
+      "nb": "forsvinne",
+      "is": "hverfa"
+    }
+  },
+  {
+    "id": "to-measure",
+    "tier": "core",
+    "gloss": "to measure",
+    "forms": {
+      "en": "to measure",
+      "sv": "mäta",
+      "da": "måle",
+      "nl": "meten",
+      "de": "messen",
+      "af": "meet",
+      "nb": "måle",
+      "is": "mæla"
+    }
+  },
+  {
+    "id": "to-struggle",
+    "tier": "core",
+    "gloss": "to struggle",
+    "forms": {
+      "en": "to struggle",
+      "sv": "streta",
+      "da": "kæmpe",
+      "nl": "vechten",
+      "de": "ringen",
+      "af": "stry",
+      "nb": "kjempe",
+      "is": "streitast"
+    }
+  },
+  {
+    "id": "to-complain",
+    "tier": "core",
+    "gloss": "to complain",
+    "forms": {
+      "en": "to complain",
+      "sv": "klaga",
+      "da": "klage",
+      "nl": "klagen",
+      "de": "klagen",
+      "af": "kla",
+      "nb": "klage",
+      "is": "kvarta"
+    }
+  }
+]

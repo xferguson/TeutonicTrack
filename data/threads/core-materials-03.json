@@ -1,0 +1,214 @@
+[
+  {
+    "id": "cement",
+    "tier": "core",
+    "gloss": "cement",
+    "forms": {
+      "en": "cement",
+      "sv": "cement",
+      "da": "Cement",
+      "nl": "cement",
+      "de": "Zement",
+      "af": "sement",
+      "nb": "sement",
+      "is": "sement"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "chalk",
+    "tier": "core",
+    "gloss": "chalk",
+    "forms": {
+      "en": "chalk",
+      "sv": "krita",
+      "da": "Kridt",
+      "nl": "krijt",
+      "de": "Kreide",
+      "af": "kryt",
+      "nb": "kritt",
+      "is": "krít"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "da": [
+        "ch-k"
+      ],
+      "nl": [
+        "ch-k"
+      ],
+      "de": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "tin",
+    "tier": "core",
+    "gloss": "tin",
+    "forms": {
+      "en": "tin",
+      "sv": "tenn",
+      "da": "Tin",
+      "nl": "tin",
+      "de": "Zinn",
+      "af": "tin",
+      "nb": "tinn",
+      "is": "tin"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "brick",
+    "tier": "core",
+    "gloss": "brick",
+    "forms": {
+      "en": "brick",
+      "sv": "mursten",
+      "da": "Mursten",
+      "nl": "baksteen",
+      "de": "Backstein",
+      "af": "baksteen",
+      "nb": "murstein",
+      "is": "múrsteinn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "tar",
+    "tier": "core",
+    "gloss": "tar",
+    "forms": {
+      "en": "tar",
+      "sv": "tjära",
+      "da": "Tjære",
+      "nl": "teer",
+      "de": "Teer",
+      "af": "teer",
+      "nb": "tjære",
+      "is": "tjara"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "mercury",
+    "tier": "core",
+    "gloss": "mercury",
+    "forms": {
+      "en": "mercury",
+      "sv": "kvicksilver",
+      "da": "Kviksølv",
+      "nl": "kwikzilver",
+      "de": "Quecksilber",
+      "af": "kwik",
+      "nb": "kvikksølv",
+      "is": "kvikasilfur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "brass",
+    "tier": "core",
+    "gloss": "brass",
+    "forms": {
+      "en": "brass",
+      "sv": "mässing",
+      "da": "Messing",
+      "nl": "geelkoper",
+      "de": "Messing",
+      "af": "geelkoper",
+      "nb": "messing",
+      "is": "messing"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "alloy",
+    "tier": "core",
+    "gloss": "alloy",
+    "forms": {
+      "en": "alloy",
+      "sv": "legering",
+      "da": "Legering",
+      "nl": "allooi",
+      "de": "Legierung",
+      "af": "legering",
+      "nb": "legering",
+      "is": "málmblanda"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

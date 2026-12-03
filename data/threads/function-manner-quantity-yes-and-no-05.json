@@ -1,0 +1,127 @@
+[
+  {
+    "id": "hardly",
+    "tier": "function",
+    "gloss": "hardly",
+    "forms": {
+      "en": "hardly",
+      "sv": "knappast",
+      "da": "næppe",
+      "nl": "nauwelijks",
+      "de": "kaum",
+      "af": "skaars",
+      "nb": "knapt",
+      "is": "varla"
+    }
+  },
+  {
+    "id": "slowly",
+    "tier": "function",
+    "gloss": "slowly",
+    "forms": {
+      "en": "slowly",
+      "sv": "långsamt",
+      "da": "langsomt",
+      "nl": "langzaam",
+      "de": "langsam",
+      "af": "stadig",
+      "nb": "sakte",
+      "is": "hægt"
+    }
+  },
+  {
+    "id": "specially",
+    "tier": "function",
+    "gloss": "specially",
+    "forms": {
+      "en": "specially",
+      "sv": "särskilt",
+      "da": "særskilt",
+      "nl": "bijzonder",
+      "de": "besonders",
+      "af": "spesiaal",
+      "nb": "spesielt",
+      "is": "sérstaklega"
+    }
+  },
+  {
+    "id": "obviously",
+    "tier": "function",
+    "gloss": "obviously",
+    "forms": {
+      "en": "obviously",
+      "sv": "påtagligen",
+      "da": "øjensynlig",
+      "nl": "blijkbaar",
+      "de": "offensichtlich",
+      "af": "klaarblyklik",
+      "nb": "åpenbart",
+      "is": "augljóslega"
+    }
+  },
+  {
+    "id": "completely",
+    "tier": "function",
+    "gloss": "completely",
+    "forms": {
+      "en": "completely",
+      "sv": "fullständigt",
+      "da": "fulstændig",
+      "nl": "volkomen",
+      "de": "vollkommen",
+      "af": "heeltemal",
+      "nb": "fullstendig",
+      "is": "alveg"
+    }
+  },
+  {
+    "id": "at-most",
+    "tier": "function",
+    "gloss": "at most",
+    "forms": {
+      "en": "at most",
+      "sv": "på det högsta",
+      "da": "i det højeste",
+      "nl": "hoogstens",
+      "de": "höchstens",
+      "af": "hoogstens",
+      "nb": "høyst",
+      "is": "í mesta lagi"
+    }
+  },
+  {
+    "id": "besides",
+    "tier": "function",
+    "gloss": "besides",
+    "forms": {
+      "en": "besides",
+      "sv": "dessutom",
+      "da": "desuden",
+      "nl": "bovendien",
+      "de": "überdies",
+      "af": "boonop",
+      "nb": "dessuten",
+      "is": "þar að auki"
+    }
+  },
+  {
+    "id": "preferably",
+    "tier": "function",
+    "gloss": "preferably",
+    "forms": {
+      "en": "preferably",
+      "sv": "hellre",
+      "da": "hellere",
+      "nl": "liever",
+      "de": "lieber",
+      "af": "liewer",
+      "nb": "helst",
+      "is": "helst"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
+    }
+  }
+]

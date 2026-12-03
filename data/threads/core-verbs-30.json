@@ -1,0 +1,122 @@
+[
+  {
+    "id": "to-convince",
+    "tier": "core",
+    "gloss": "to convince",
+    "forms": {
+      "en": "to convince",
+      "sv": "övertyga",
+      "da": "overtyde",
+      "nl": "overtuigen",
+      "de": "überzeugen",
+      "af": "oortuig",
+      "nb": "overbevise",
+      "is": "sannfæra"
+    }
+  },
+  {
+    "id": "to-hide-intrans-from",
+    "tier": "core",
+    "gloss": "to hide (intrans.; from)",
+    "forms": {
+      "en": "to hide (intrans.; from)",
+      "sv": "gömma sig",
+      "da": "skjule sig",
+      "nl": "zich verbergen",
+      "de": "sich verbergen",
+      "af": "wegkruip",
+      "nb": "gjemme seg",
+      "is": "fela sig"
+    }
+  },
+  {
+    "id": "to-be-quiet",
+    "tier": "core",
+    "gloss": "to be quiet",
+    "forms": {
+      "en": "to be quiet",
+      "sv": "vara tyst",
+      "da": "tie",
+      "nl": "zwijgen",
+      "de": "schweigen",
+      "af": "swyg",
+      "nb": "tie",
+      "is": "þegja"
+    }
+  },
+  {
+    "id": "to-taste-of",
+    "tier": "core",
+    "gloss": "to taste of",
+    "forms": {
+      "en": "to taste of",
+      "sv": "smaka på",
+      "da": "smage af",
+      "nl": "smaken naar",
+      "de": "schmecken nach",
+      "af": "smaak na",
+      "nb": "smake av",
+      "is": "bragðast af"
+    }
+  },
+  {
+    "id": "to-hire",
+    "tier": "core",
+    "gloss": "to hire",
+    "forms": {
+      "en": "to hire",
+      "sv": "hyra",
+      "da": "hyre",
+      "nl": "huren",
+      "de": "mieten",
+      "af": "huur",
+      "nb": "leie",
+      "is": "leigja"
+    }
+  },
+  {
+    "id": "to-deserve",
+    "tier": "core",
+    "gloss": "to deserve",
+    "forms": {
+      "en": "to deserve",
+      "sv": "förtjäna",
+      "da": "fortjene",
+      "nl": "verdienen",
+      "de": "verdienen",
+      "af": "verdien",
+      "nb": "fortjene",
+      "is": "verðskulda"
+    }
+  },
+  {
+    "id": "to-demand",
+    "tier": "core",
+    "gloss": "to demand",
+    "forms": {
+      "en": "to demand",
+      "sv": "fordra",
+      "da": "fordre",
+      "nl": "verlangen",
+      "de": "fordern",
+      "af": "eis",
+      "nb": "kreve",
+      "is": "krefjast"
+    }
+  },
+  {
+    "id": "to-associate-with",
+    "tier": "core",
+    "gloss": "to associate with",
+    "forms": {
+      "en": "to associate with",
+      "sv": "umgås med",
+      "da": "omgås med",
+      "nl": "omgaan met",
+      "de": "umgehen mit",
+      "af": "omgaan met",
+      "nb": "omgås",
+      "is": "umgangast"
+    }
+  }
+]

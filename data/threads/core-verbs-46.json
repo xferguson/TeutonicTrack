@@ -1,0 +1,142 @@
+[
+  {
+    "id": "to-apologize",
+    "tier": "core",
+    "gloss": "to apologize",
+    "forms": {
+      "en": "to apologize",
+      "sv": "ursäkta sig",
+      "da": "undskylde sig",
+      "nl": "zich verontschuldigen",
+      "de": "sich entschuldigen",
+      "af": "verskoning vra",
+      "nb": "beklage",
+      "is": "afsaka sig"
+    }
+  },
+  {
+    "id": "to-dream",
+    "tier": "core",
+    "gloss": "to dream",
+    "forms": {
+      "en": "to dream",
+      "sv": "drömma",
+      "da": "drømme",
+      "nl": "droomen",
+      "de": "träumen",
+      "af": "droom",
+      "nb": "drømme",
+      "is": "dreyma"
+    },
+    "rules": {
+      "sv": [
+        "ea-o-umlaut"
+      ],
+      "da": [
+        "ea-o-umlaut"
+      ],
+      "nl": [
+        "ea-oo"
+      ],
+      "de": [
+        "d-t"
+      ],
+      "af": [
+        "ea-oo"
+      ],
+      "nb": [
+        "ea-o-umlaut"
+      ]
+    }
+  },
+  {
+    "id": "to-lean-on",
+    "tier": "core",
+    "gloss": "to lean on",
+    "forms": {
+      "en": "to lean on",
+      "sv": "luta på",
+      "da": "leane sig til",
+      "nl": "leunen op",
+      "de": "sich lehnen an",
+      "af": "leun op",
+      "nb": "lene seg på",
+      "is": "halla sér að"
+    }
+  },
+  {
+    "id": "to-assure",
+    "tier": "core",
+    "gloss": "to assure",
+    "forms": {
+      "en": "to assure",
+      "sv": "försäkra",
+      "da": "forsikre",
+      "nl": "verzekeren",
+      "de": "versichern",
+      "af": "verseker",
+      "nb": "forsikre",
+      "is": "fullvissa"
+    }
+  },
+  {
+    "id": "to-gather-pick",
+    "tier": "core",
+    "gloss": "to gather (pick)",
+    "forms": {
+      "en": "to gather (pick)",
+      "sv": "plocka",
+      "da": "plukke",
+      "nl": "plukken",
+      "de": "pflücken",
+      "af": "pluk",
+      "nb": "plukke",
+      "is": "tína"
+    }
+  },
+  {
+    "id": "to-pump-water",
+    "tier": "core",
+    "gloss": "to pump (water)",
+    "forms": {
+      "en": "to pump (water)",
+      "sv": "pumpa",
+      "da": "pumpe",
+      "nl": "pompen",
+      "de": "pumpen",
+      "af": "pomp",
+      "nb": "pumpe",
+      "is": "dæla"
+    }
+  },
+  {
+    "id": "to-illuminate",
+    "tier": "core",
+    "gloss": "to illuminate",
+    "forms": {
+      "en": "to illuminate",
+      "sv": "upplysa",
+      "da": "oplyse",
+      "nl": "verlichten",
+      "de": "Licht machen",
+      "af": "verlig",
+      "nb": "belyse",
+      "is": "lýsa upp"
+    }
+  },
+  {
+    "id": "to-condemn",
+    "tier": "core",
+    "gloss": "to condemn",
+    "forms": {
+      "en": "to condemn",
+      "sv": "döma",
+      "da": "dømme",
+      "nl": "veroordeelen",
+      "de": "verurteilen",
+      "af": "veroordeel",
+      "nb": "dømme",
+      "is": "fordæma"
+    }
+  }
+]

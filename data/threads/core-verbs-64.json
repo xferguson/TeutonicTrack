@@ -1,0 +1,133 @@
+[
+  {
+    "id": "to-invent",
+    "tier": "core",
+    "gloss": "to invent",
+    "forms": {
+      "en": "to invent",
+      "sv": "uppfinna",
+      "da": "opfinde",
+      "nl": "uitvinden",
+      "de": "erfinden",
+      "af": "uitvind",
+      "nb": "oppfinne",
+      "is": "finna upp"
+    }
+  },
+  {
+    "id": "to-chew",
+    "tier": "core",
+    "gloss": "to chew",
+    "forms": {
+      "en": "to chew",
+      "sv": "tugga",
+      "da": "tygge",
+      "nl": "kauwen",
+      "de": "kauen",
+      "af": "kou",
+      "nb": "tygge",
+      "is": "tyggja"
+    },
+    "rules": {
+      "nl": [
+        "ch-k"
+      ],
+      "de": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ]
+    }
+  },
+  {
+    "id": "to-surround",
+    "tier": "core",
+    "gloss": "to surround",
+    "forms": {
+      "en": "to surround",
+      "sv": "omgiva",
+      "da": "omgive",
+      "nl": "omringen",
+      "de": "umgeben",
+      "af": "omring",
+      "nb": "omgi",
+      "is": "umkringja"
+    }
+  },
+  {
+    "id": "to-crush",
+    "tier": "core",
+    "gloss": "to crush",
+    "forms": {
+      "en": "to crush",
+      "sv": "krossa",
+      "da": "knuse",
+      "nl": "verpletteren",
+      "de": "zerdrücken",
+      "af": "vergruis",
+      "nb": "knuse",
+      "is": "mylja"
+    }
+  },
+  {
+    "id": "to-brush",
+    "tier": "core",
+    "gloss": "to brush",
+    "forms": {
+      "en": "to brush",
+      "sv": "borsta",
+      "da": "børste",
+      "nl": "borstelen",
+      "de": "bürsten",
+      "af": "borsel",
+      "nb": "børste",
+      "is": "bursta"
+    }
+  },
+  {
+    "id": "to-annoy",
+    "tier": "core",
+    "gloss": "to annoy",
+    "forms": {
+      "en": "to annoy",
+      "sv": "plåga",
+      "da": "plage",
+      "nl": "ergeren",
+      "de": "ärgern",
+      "af": "irriteer",
+      "nb": "irritere",
+      "is": "pirra"
+    }
+  },
+  {
+    "id": "to-skate",
+    "tier": "core",
+    "gloss": "to skate",
+    "forms": {
+      "en": "to skate",
+      "sv": "åka skridskor",
+      "da": "løbe på Skøjter",
+      "nl": "schaatsen rijden",
+      "de": "Schlittschuh laufen",
+      "af": "skaats",
+      "nb": "gå på skøyter",
+      "is": "skauta"
+    }
+  },
+  {
+    "id": "to-pity",
+    "tier": "core",
+    "gloss": "to pity",
+    "forms": {
+      "en": "to pity",
+      "sv": "ömka",
+      "da": "ynke",
+      "nl": "medelijden hebben met",
+      "de": "bemitleiden",
+      "af": "jammer wees vir",
+      "nb": "synes synd på",
+      "is": "vorkenna"
+    }
+  }
+]

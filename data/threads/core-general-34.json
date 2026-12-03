@@ -1,0 +1,211 @@
+[
+  {
+    "id": "reason",
+    "tier": "core",
+    "gloss": "reason",
+    "forms": {
+      "en": "reason",
+      "sv": "förnuft",
+      "da": "Fornuft",
+      "nl": "vernuft",
+      "de": "Vernunft",
+      "af": "rede",
+      "nb": "fornuft",
+      "is": "skynsemi"
+    },
+    "rules": {
+      "sv": [
+        "ea-o-umlaut"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "cut",
+    "tier": "core",
+    "gloss": "cut",
+    "forms": {
+      "en": "cut",
+      "sv": "snitt",
+      "da": "Snit",
+      "nl": "snit",
+      "de": "Schnitt",
+      "af": "snit",
+      "nb": "snitt",
+      "is": "skurður"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "breed",
+    "tier": "core",
+    "gloss": "breed",
+    "forms": {
+      "en": "breed",
+      "sv": "ras",
+      "da": "Race",
+      "nl": "ras",
+      "de": "Rasse",
+      "af": "ras",
+      "nb": "rase",
+      "is": "kyn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "sum",
+    "tier": "core",
+    "gloss": "sum",
+    "forms": {
+      "en": "sum",
+      "sv": "summa",
+      "da": "Sum",
+      "nl": "som",
+      "de": "Summe",
+      "af": "som",
+      "nb": "sum",
+      "is": "summa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "progress",
+    "tier": "core",
+    "gloss": "progress",
+    "forms": {
+      "en": "progress",
+      "sv": "framsteg",
+      "da": "Fremskridt",
+      "nl": "vordering",
+      "de": "Fortschritt",
+      "af": "vooruitgang",
+      "nb": "fremgang",
+      "is": "framfarir"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "width",
+    "tier": "core",
+    "gloss": "width",
+    "forms": {
+      "en": "width",
+      "sv": "bredd",
+      "da": "Bredde",
+      "nl": "breedte",
+      "de": "Breite",
+      "af": "breedte",
+      "nb": "bredde",
+      "is": "breidd"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "d-t"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "command",
+    "tier": "core",
+    "gloss": "command",
+    "forms": {
+      "en": "command",
+      "sv": "befallning",
+      "da": "Befaling",
+      "nl": "bevel",
+      "de": "Befehl",
+      "af": "bevel",
+      "nb": "befaling",
+      "is": "skipun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "poison",
+    "tier": "core",
+    "gloss": "poison",
+    "forms": {
+      "en": "poison",
+      "sv": "gift",
+      "da": "Gift",
+      "nl": "vergif",
+      "de": "Gift",
+      "af": "gif",
+      "nb": "gift",
+      "is": "eitur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  }
+]

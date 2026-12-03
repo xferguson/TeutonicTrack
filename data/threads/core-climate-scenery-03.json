@@ -1,0 +1,237 @@
+[
+  {
+    "id": "field",
+    "tier": "core",
+    "gloss": "field",
+    "forms": {
+      "en": "field",
+      "sv": "fält",
+      "da": "mark",
+      "nl": "veld",
+      "de": "Feld",
+      "af": "veld",
+      "nb": "mark",
+      "is": "völlur"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "star",
+    "tier": "core",
+    "gloss": "star",
+    "forms": {
+      "en": "star",
+      "sv": "stjärna",
+      "da": "Stjerne",
+      "nl": "ster",
+      "de": "Stern",
+      "af": "ster",
+      "nb": "stjerne",
+      "is": "stjarna"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "river",
+    "tier": "core",
+    "gloss": "river",
+    "forms": {
+      "en": "river",
+      "sv": "flod",
+      "da": "Flod",
+      "nl": "rivier",
+      "de": "Fluss",
+      "af": "rivier",
+      "nb": "elv",
+      "is": "á"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "wind",
+    "tier": "core",
+    "gloss": "wind",
+    "forms": {
+      "en": "wind",
+      "sv": "vind",
+      "da": "Vind",
+      "nl": "wind",
+      "de": "Wind",
+      "af": "wind",
+      "nb": "vind",
+      "is": "vindur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "beach",
+    "tier": "core",
+    "gloss": "beach",
+    "forms": {
+      "en": "beach",
+      "sv": "strand",
+      "da": "Strand",
+      "nl": "strand",
+      "de": "Strand",
+      "af": "strand",
+      "nb": "strand",
+      "is": "strönd"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "mountain",
+    "tier": "core",
+    "gloss": "mountain",
+    "forms": {
+      "en": "mountain",
+      "sv": "berg",
+      "da": "Bjerg",
+      "nl": "berg",
+      "de": "Berg",
+      "af": "berg",
+      "nb": "fjell",
+      "is": "fjall"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "sky",
+    "tier": "core",
+    "gloss": "sky",
+    "forms": {
+      "en": "sky",
+      "sv": "himmel",
+      "da": "Himmel",
+      "nl": "lucht",
+      "de": "Himmel",
+      "af": "lug",
+      "nb": "himmel",
+      "is": "himinn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "view",
+    "tier": "core",
+    "gloss": "view",
+    "forms": {
+      "en": "view",
+      "sv": "utsikt",
+      "da": "Udsigt",
+      "nl": "uitzicht",
+      "de": "Aussicht",
+      "af": "uitsig",
+      "nb": "utsikt",
+      "is": "útsýni"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "rain",
+    "tier": "core",
+    "gloss": "rain",
+    "forms": {
+      "en": "rain",
+      "sv": "regn",
+      "da": "Regn",
+      "nl": "regen",
+      "de": "Regen",
+      "af": "reën",
+      "nb": "regn",
+      "is": "rigning"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "da": [
+        "ay-ag"
+      ],
+      "nl": [
+        "ay-ag"
+      ],
+      "de": [
+        "ay-ag"
+      ],
+      "nb": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
+    }
+  }
+]

@@ -1,0 +1,139 @@
+[
+  {
+    "id": "to-wish",
+    "tier": "core",
+    "gloss": "to wish",
+    "forms": {
+      "en": "to wish",
+      "sv": "önska",
+      "da": "ønske",
+      "nl": "wenschen",
+      "de": "wünschen",
+      "af": "wens",
+      "nb": "ønske",
+      "is": "óska"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "de": [
+        "sh-sch"
+      ],
+      "nb": [
+        "sh-sk"
+      ],
+      "is": [
+        "sh-sk"
+      ]
+    }
+  },
+  {
+    "id": "to-teach",
+    "tier": "core",
+    "gloss": "to teach",
+    "forms": {
+      "en": "to teach",
+      "sv": "lära",
+      "da": "undervise",
+      "nl": "onderwijzen",
+      "de": "lehren",
+      "af": "leer",
+      "nb": "undervise",
+      "is": "kenna"
+    }
+  },
+  {
+    "id": "to-mix",
+    "tier": "core",
+    "gloss": "to mix",
+    "forms": {
+      "en": "to mix",
+      "sv": "blanda",
+      "da": "blande",
+      "nl": "mengen",
+      "de": "mischen",
+      "af": "meng",
+      "nb": "blande",
+      "is": "blanda"
+    }
+  },
+  {
+    "id": "to-profit",
+    "tier": "core",
+    "gloss": "to profit",
+    "forms": {
+      "en": "to profit",
+      "sv": "draga fördel",
+      "da": "profitere",
+      "nl": "profiteeren",
+      "de": "profitieren",
+      "af": "baat vind by",
+      "nb": "tjene på",
+      "is": "hagnast"
+    }
+  },
+  {
+    "id": "to-kill",
+    "tier": "core",
+    "gloss": "to kill",
+    "forms": {
+      "en": "to kill",
+      "sv": "döda",
+      "da": "dræbe",
+      "nl": "dooden",
+      "de": "töten",
+      "af": "doodmaak",
+      "nb": "drepe",
+      "is": "drepa"
+    }
+  },
+  {
+    "id": "to-wake-trans",
+    "tier": "core",
+    "gloss": "to wake (trans.)",
+    "forms": {
+      "en": "to wake (trans.)",
+      "sv": "väcka",
+      "da": "vække",
+      "nl": "wekken",
+      "de": "wecken",
+      "af": "wakker maak",
+      "nb": "vekke",
+      "is": "vekja"
+    }
+  },
+  {
+    "id": "to-divorce",
+    "tier": "core",
+    "gloss": "to divorce",
+    "forms": {
+      "en": "to divorce",
+      "sv": "skilja sig",
+      "da": "skille fra",
+      "nl": "scheiden",
+      "de": "sich scheiden",
+      "af": "skei",
+      "nb": "skille seg",
+      "is": "skilja"
+    }
+  },
+  {
+    "id": "to-contribute",
+    "tier": "core",
+    "gloss": "to contribute",
+    "forms": {
+      "en": "to contribute",
+      "sv": "bidraga",
+      "da": "bidrage",
+      "nl": "bijdragen",
+      "de": "beitragen",
+      "af": "bydra",
+      "nb": "bidra",
+      "is": "leggja til"
+    }
+  }
+]

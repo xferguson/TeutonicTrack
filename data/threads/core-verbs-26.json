@@ -1,0 +1,170 @@
+[
+  {
+    "id": "to-allow",
+    "tier": "core",
+    "gloss": "to allow",
+    "forms": {
+      "en": "to allow",
+      "sv": "tillåta",
+      "da": "tillade",
+      "nl": "veroorloven",
+      "de": "erlauben",
+      "af": "toelaat",
+      "nb": "tillate",
+      "is": "leyfa"
+    }
+  },
+  {
+    "id": "to-describe",
+    "tier": "core",
+    "gloss": "to describe",
+    "forms": {
+      "en": "to describe",
+      "sv": "beskriva",
+      "da": "beskrive",
+      "nl": "beschrijven",
+      "de": "beschreiben",
+      "af": "beskryf",
+      "nb": "beskrive",
+      "is": "lýsa"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nl": [
+        "i-ij"
+      ],
+      "de": [
+        "i-ei"
+      ],
+      "af": [
+        "i-y"
+      ],
+      "nb": [
+        "i-i"
+      ]
+    }
+  },
+  {
+    "id": "to-interest",
+    "tier": "core",
+    "gloss": "to interest",
+    "forms": {
+      "en": "to interest",
+      "sv": "intressera",
+      "da": "interessere",
+      "nl": "belangstellen",
+      "de": "interessieren",
+      "af": "interesseer",
+      "nb": "interessere",
+      "is": "vekja áhuga"
+    }
+  },
+  {
+    "id": "to-break",
+    "tier": "core",
+    "gloss": "to break",
+    "forms": {
+      "en": "to break",
+      "sv": "bryta",
+      "da": "brække",
+      "nl": "breken",
+      "de": "zerbrechen",
+      "af": "breek",
+      "nb": "brekke",
+      "is": "brjóta"
+    }
+  },
+  {
+    "id": "to-examine",
+    "tier": "core",
+    "gloss": "to examine",
+    "forms": {
+      "en": "to examine",
+      "sv": "undersöka",
+      "da": "undersøge",
+      "nl": "onderzoeken",
+      "de": "untersuchen",
+      "af": "ondersoek",
+      "nb": "undersøke",
+      "is": "rannsaka"
+    }
+  },
+  {
+    "id": "to-control",
+    "tier": "core",
+    "gloss": "to control",
+    "forms": {
+      "en": "to control",
+      "sv": "kontrolera",
+      "da": "kontrolere",
+      "nl": "controleeren",
+      "de": "kontrollieren",
+      "af": "beheer",
+      "nb": "kontrollere",
+      "is": "stjórna"
+    }
+  },
+  {
+    "id": "to-rain",
+    "tier": "core",
+    "gloss": "to rain",
+    "forms": {
+      "en": "to rain",
+      "sv": "regna",
+      "da": "regne",
+      "nl": "regenen",
+      "de": "regen",
+      "af": "reën",
+      "nb": "regne",
+      "is": "rigna"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "da": [
+        "ay-ag"
+      ],
+      "nl": [
+        "ay-ag"
+      ],
+      "de": [
+        "ay-ag"
+      ],
+      "nb": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
+    }
+  },
+  {
+    "id": "to-clean",
+    "tier": "core",
+    "gloss": "to clean",
+    "forms": {
+      "en": "to clean",
+      "sv": "göra ren",
+      "da": "gøre ren",
+      "nl": "schoonmaken",
+      "de": "reinigen",
+      "af": "skoonmaak",
+      "nb": "rengjøre",
+      "is": "hreinsa"
+    },
+    "rules": {
+      "nl": [
+        "ea-oo"
+      ],
+      "af": [
+        "ea-oo"
+      ]
+    }
+  }
+]

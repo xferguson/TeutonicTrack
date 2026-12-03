@@ -1,0 +1,138 @@
+[
+  {
+    "id": "to-frighten",
+    "tier": "core",
+    "gloss": "to frighten",
+    "forms": {
+      "en": "to frighten",
+      "sv": "skrämma",
+      "da": "forskrække",
+      "nl": "verschrikken",
+      "de": "erschrecken",
+      "af": "skrikmaak",
+      "nb": "skremme",
+      "is": "hræða"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "to-tickle",
+    "tier": "core",
+    "gloss": "to tickle",
+    "forms": {
+      "en": "to tickle",
+      "sv": "kittla",
+      "da": "kildre",
+      "nl": "kittelen",
+      "de": "kitzeln",
+      "af": "kielie",
+      "nb": "kile",
+      "is": "kitla"
+    }
+  },
+  {
+    "id": "to-advertise",
+    "tier": "core",
+    "gloss": "to advertise",
+    "forms": {
+      "en": "to advertise",
+      "sv": "annonsera",
+      "da": "avertere",
+      "nl": "adverteeren",
+      "de": "annoncieren",
+      "af": "adverteer",
+      "nb": "annonsere",
+      "is": "auglýsa"
+    }
+  },
+  {
+    "id": "to-soak",
+    "tier": "core",
+    "gloss": "to soak",
+    "forms": {
+      "en": "to soak",
+      "sv": "blöta",
+      "da": "bløde",
+      "nl": "weeken",
+      "de": "einweichen",
+      "af": "week",
+      "nb": "bløtlegge",
+      "is": "leggja í bleyti"
+    },
+    "rules": {
+      "nl": [
+        "o-ee"
+      ],
+      "de": [
+        "o-ei"
+      ],
+      "af": [
+        "o-ee"
+      ]
+    }
+  },
+  {
+    "id": "to-secrete",
+    "tier": "core",
+    "gloss": "to secrete",
+    "forms": {
+      "en": "to secrete",
+      "sv": "avsöndra",
+      "da": "afsondre",
+      "nl": "afscheiden",
+      "de": "ausscheiden",
+      "af": "afskei",
+      "nb": "skille ut",
+      "is": "seyta"
+    }
+  },
+  {
+    "id": "to-dazzle",
+    "tier": "core",
+    "gloss": "to dazzle",
+    "forms": {
+      "en": "to dazzle",
+      "sv": "blända",
+      "da": "blænde",
+      "nl": "verblinden",
+      "de": "blenden",
+      "af": "verblind",
+      "nb": "blende",
+      "is": "blinda"
+    }
+  },
+  {
+    "id": "to-vaccinate",
+    "tier": "core",
+    "gloss": "to vaccinate",
+    "forms": {
+      "en": "to vaccinate",
+      "sv": "vaccinera",
+      "da": "vaccinere",
+      "nl": "inenten",
+      "de": "impfen",
+      "af": "inent",
+      "nb": "vaksinere",
+      "is": "bólusetja"
+    }
+  },
+  {
+    "id": "to-wander-about",
+    "tier": "core",
+    "gloss": "to wander about",
+    "forms": {
+      "en": "to wander about",
+      "sv": "fara omkring",
+      "da": "strejfe om",
+      "nl": "omzwerven",
+      "de": "umherschweifen",
+      "af": "rondswerf",
+      "nb": "streife omkring",
+      "is": "ráfa um"
+    }
+  }
+]

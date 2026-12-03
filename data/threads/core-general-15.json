@@ -1,0 +1,194 @@
+[
+  {
+    "id": "confidence",
+    "tier": "core",
+    "gloss": "confidence",
+    "forms": {
+      "en": "confidence",
+      "sv": "förtroende",
+      "da": "Tillid",
+      "nl": "vertrouwen",
+      "de": "Vertrauen",
+      "af": "vertroue",
+      "nb": "tillit",
+      "is": "traust"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "press",
+    "tier": "core",
+    "gloss": "press",
+    "forms": {
+      "en": "press",
+      "sv": "press",
+      "da": "Presse",
+      "nl": "pers",
+      "de": "Presse",
+      "af": "pers",
+      "nb": "presse",
+      "is": "fjölmiðlar"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "tax",
+    "tier": "core",
+    "gloss": "tax",
+    "forms": {
+      "en": "tax",
+      "sv": "skatt",
+      "da": "Skat",
+      "nl": "belasting",
+      "de": "Steuer",
+      "af": "belasting",
+      "nb": "skatt",
+      "is": "skattur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "courage",
+    "tier": "core",
+    "gloss": "courage",
+    "forms": {
+      "en": "courage",
+      "sv": "mod",
+      "da": "Mod",
+      "nl": "moed",
+      "de": "Mut",
+      "af": "moed",
+      "nb": "mot",
+      "is": "hugrekki"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "hate",
+    "tier": "core",
+    "gloss": "hate",
+    "forms": {
+      "en": "hate",
+      "sv": "hat",
+      "da": "Had",
+      "nl": "haat",
+      "de": "Hass",
+      "af": "haat",
+      "nb": "hat",
+      "is": "hatur"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "de": [
+        "t-ss"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "disease",
+    "tier": "core",
+    "gloss": "disease",
+    "forms": {
+      "en": "disease",
+      "sv": "sjukdom",
+      "da": "Sygdom",
+      "nl": "ziekte",
+      "de": "Krankheit",
+      "af": "siekte",
+      "nb": "sykdom",
+      "is": "sjúkdómur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "weight",
+    "tier": "core",
+    "gloss": "weight",
+    "forms": {
+      "en": "weight",
+      "sv": "vikt",
+      "da": "Vægt",
+      "nl": "gewicht",
+      "de": "Gewicht",
+      "af": "gewig",
+      "nb": "vekt",
+      "is": "þyngd"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "distance",
+    "tier": "core",
+    "gloss": "distance",
+    "forms": {
+      "en": "distance",
+      "sv": "avstånd",
+      "da": "Afstand",
+      "nl": "afstand",
+      "de": "Entfernung",
+      "af": "afstand",
+      "nb": "avstand",
+      "is": "fjarlægð"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

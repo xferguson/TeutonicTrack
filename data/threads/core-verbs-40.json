@@ -1,0 +1,154 @@
+[
+  {
+    "id": "to-advise",
+    "tier": "core",
+    "gloss": "to advise",
+    "forms": {
+      "en": "to advise",
+      "sv": "råda",
+      "da": "råde",
+      "nl": "raden",
+      "de": "raten",
+      "af": "raai",
+      "nb": "råde",
+      "is": "ráðleggja"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ],
+      "is": [
+        "d-eth"
+      ]
+    }
+  },
+  {
+    "id": "to-organize",
+    "tier": "core",
+    "gloss": "to organize",
+    "forms": {
+      "en": "to organize",
+      "sv": "organisera",
+      "da": "organisere",
+      "nl": "organiseeren",
+      "de": "organisieren",
+      "af": "organiseer",
+      "nb": "organisere",
+      "is": "skipa til"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nb": [
+        "i-i"
+      ]
+    }
+  },
+  {
+    "id": "to-shoot-dead",
+    "tier": "core",
+    "gloss": "to shoot dead",
+    "forms": {
+      "en": "to shoot dead",
+      "sv": "skjuta ihjäl",
+      "da": "ihjelskyde",
+      "nl": "doodschieten",
+      "de": "erschießen",
+      "af": "doodskiet",
+      "nb": "skyte ned",
+      "is": "skjóta til bana"
+    }
+  },
+  {
+    "id": "to-let",
+    "tier": "core",
+    "gloss": "to let",
+    "forms": {
+      "en": "to let",
+      "sv": "uthyra",
+      "da": "udleje",
+      "nl": "verhuren",
+      "de": "vermieten",
+      "af": "verhuur",
+      "nb": "leie ut",
+      "is": "leigja út"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ]
+    }
+  },
+  {
+    "id": "to-punish",
+    "tier": "core",
+    "gloss": "to punish",
+    "forms": {
+      "en": "to punish",
+      "sv": "straffa",
+      "da": "straffe",
+      "nl": "straffen",
+      "de": "(be)strafen",
+      "af": "straf",
+      "nb": "straffe",
+      "is": "refsa"
+    }
+  },
+  {
+    "id": "to-possess",
+    "tier": "core",
+    "gloss": "to possess",
+    "forms": {
+      "en": "to possess",
+      "sv": "besitte",
+      "da": "besidde",
+      "nl": "bezitten",
+      "de": "besitzen",
+      "af": "besit",
+      "nb": "besitte",
+      "is": "eiga"
+    }
+  },
+  {
+    "id": "to-be-ashamed-of",
+    "tier": "core",
+    "gloss": "to be ashamed of",
+    "forms": {
+      "en": "to be ashamed of",
+      "sv": "skämmas för",
+      "da": "skamme sig over",
+      "nl": "zich schamen over",
+      "de": "sich schämen",
+      "af": "skaam wees oor",
+      "nb": "skamme seg over",
+      "is": "skammast sín fyrir"
+    }
+  },
+  {
+    "id": "to-flow",
+    "tier": "core",
+    "gloss": "to flow",
+    "forms": {
+      "en": "to flow",
+      "sv": "flyta",
+      "da": "flyde",
+      "nl": "vloeien",
+      "de": "fließen",
+      "af": "vloei",
+      "nb": "flyte",
+      "is": "renna"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  }
+]

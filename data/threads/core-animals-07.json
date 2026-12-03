@@ -1,0 +1,201 @@
+[
+  {
+    "id": "seal",
+    "tier": "core",
+    "gloss": "seal",
+    "forms": {
+      "en": "seal",
+      "sv": "säl",
+      "da": "Sæl",
+      "nl": "zeehond",
+      "de": "Seehund",
+      "af": "rob",
+      "nb": "sel",
+      "is": "selur"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "pike",
+    "tier": "core",
+    "gloss": "pike",
+    "forms": {
+      "en": "pike",
+      "sv": "gädda",
+      "da": "Gedde",
+      "nl": "snoek",
+      "de": "Hecht",
+      "af": "snoek",
+      "nb": "gjedde",
+      "is": "gedda"
+    },
+    "rules": {
+      "de": [
+        "k-ch"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "toad",
+    "tier": "core",
+    "gloss": "toad",
+    "forms": {
+      "en": "toad",
+      "sv": "padda",
+      "da": "Tudse",
+      "nl": "pad",
+      "de": "Kröte",
+      "af": "padda",
+      "nb": "padde",
+      "is": "padda"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "mole",
+    "tier": "core",
+    "gloss": "mole",
+    "forms": {
+      "en": "mole",
+      "sv": "mullvad",
+      "da": "Muldvarp",
+      "nl": "mol",
+      "de": "Maulwurf",
+      "af": "mol",
+      "nb": "muldvarp",
+      "is": "moldvarpa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "ox",
+    "tier": "core",
+    "gloss": "ox",
+    "forms": {
+      "en": "ox",
+      "sv": "oxe",
+      "da": "Okse",
+      "nl": "os",
+      "de": "Ochs",
+      "af": "os",
+      "nb": "okse",
+      "is": "uxi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "scale",
+    "tier": "core",
+    "gloss": "scale",
+    "forms": {
+      "en": "scale",
+      "sv": "fjäll",
+      "da": "Skæl",
+      "nl": "schub",
+      "de": "Schuppe",
+      "af": "skub",
+      "nb": "skjell",
+      "is": "hreistur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "cod",
+    "tier": "core",
+    "gloss": "cod",
+    "forms": {
+      "en": "cod",
+      "sv": "torsk",
+      "da": "Torsk",
+      "nl": "kabeljauw",
+      "de": "Kabeljau",
+      "af": "kabeljou",
+      "nb": "torsk",
+      "is": "þorskur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "ant",
+    "tier": "core",
+    "gloss": "ant",
+    "forms": {
+      "en": "ant",
+      "sv": "myra",
+      "da": "Myre",
+      "nl": "mier",
+      "de": "Ameise",
+      "af": "mier",
+      "nb": "maur",
+      "is": "maur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

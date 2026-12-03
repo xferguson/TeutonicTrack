@@ -1,0 +1,276 @@
+[
+  {
+    "id": "name",
+    "tier": "core",
+    "gloss": "name",
+    "forms": {
+      "en": "name",
+      "sv": "namn",
+      "da": "Navn",
+      "nl": "naam",
+      "de": "Name",
+      "af": "naam",
+      "nb": "navn",
+      "is": "nafn"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "country-nation",
+    "tier": "core",
+    "gloss": "country (nation)",
+    "forms": {
+      "en": "country (nation)",
+      "sv": "land",
+      "da": "Land",
+      "nl": "land",
+      "de": "Land",
+      "af": "land",
+      "nb": "land",
+      "is": "land"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "question",
+    "tier": "core",
+    "gloss": "question",
+    "forms": {
+      "en": "question",
+      "sv": "fråga",
+      "da": "Spørgsmål",
+      "nl": "vraag",
+      "de": "Frage",
+      "af": "vraag",
+      "nb": "spørsmål",
+      "is": "spurning"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "help",
+    "tier": "core",
+    "gloss": "help",
+    "forms": {
+      "en": "help",
+      "sv": "hjälp",
+      "da": "Hjælp",
+      "nl": "hulp",
+      "de": "Hilfe",
+      "af": "hulp",
+      "nb": "hjelp",
+      "is": "hjálp"
+    },
+    "rules": {
+      "de": [
+        "p-f"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "thanks",
+    "tier": "core",
+    "gloss": "thanks",
+    "forms": {
+      "en": "thanks",
+      "sv": "tack",
+      "da": "Tak",
+      "nl": "dank",
+      "de": "Dank",
+      "af": "dank",
+      "nb": "takk",
+      "is": "þökk"
+    },
+    "rules": {
+      "sv": [
+        "th-t",
+        "nk-kk"
+      ],
+      "da": [
+        "th-t"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-t",
+        "nk-kk"
+      ],
+      "is": [
+        "th-thorn",
+        "nk-kk"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "love",
+    "tier": "core",
+    "gloss": "love",
+    "forms": {
+      "en": "love",
+      "sv": "kärlek",
+      "da": "Kærlighed",
+      "nl": "liefde",
+      "de": "Liebe",
+      "af": "liefde",
+      "nb": "kjærlighet",
+      "is": "ást"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "number-amount",
+    "tier": "core",
+    "gloss": "number (amount)",
+    "forms": {
+      "en": "number (amount)",
+      "sv": "antal",
+      "da": "Antal",
+      "nl": "aantal",
+      "de": "Anzahl",
+      "af": "aantal",
+      "nb": "antall",
+      "is": "fjöldi"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "f",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "death-2",
+    "tier": "core",
+    "gloss": "death (2)",
+    "forms": {
+      "en": "death (2)",
+      "sv": "död",
+      "da": "Død",
+      "nl": "dood",
+      "de": "Tod",
+      "af": "dood",
+      "nb": "død",
+      "is": "dauði"
+    },
+    "rules": {
+      "sv": [
+        "th-d",
+        "ea-o-umlaut"
+      ],
+      "da": [
+        "th-d",
+        "ea-o-umlaut"
+      ],
+      "nl": [
+        "th-d",
+        "ea-oo"
+      ],
+      "de": [
+        "d-t",
+        "th-d",
+        "ea-o"
+      ],
+      "af": [
+        "th-d",
+        "ea-oo"
+      ],
+      "nb": [
+        "th-d",
+        "ea-o-umlaut"
+      ],
+      "is": [
+        "th-eth",
+        "ea-au"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "part-in-play-etc",
+    "tier": "core",
+    "gloss": "part (in play, etc.)",
+    "forms": {
+      "en": "part (in play, etc.)",
+      "sv": "roll",
+      "da": "Rolle",
+      "nl": "rol",
+      "de": "Rolle",
+      "af": "rol",
+      "nb": "rolle",
+      "is": "hlutverk"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  }
+]

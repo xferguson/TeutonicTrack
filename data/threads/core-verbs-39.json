@@ -1,0 +1,122 @@
+[
+  {
+    "id": "to-kick",
+    "tier": "core",
+    "gloss": "to kick",
+    "forms": {
+      "en": "to kick",
+      "sv": "sparka",
+      "da": "sparke",
+      "nl": "schoppen",
+      "de": "mit dem Fusse stossen",
+      "af": "skop",
+      "nb": "sparke",
+      "is": "sparka"
+    }
+  },
+  {
+    "id": "to-risk",
+    "tier": "core",
+    "gloss": "to risk",
+    "forms": {
+      "en": "to risk",
+      "sv": "riskera",
+      "da": "risikere",
+      "nl": "gevaar loopen",
+      "de": "Gefahr laufen",
+      "af": "waag",
+      "nb": "risikere",
+      "is": "hætta á"
+    }
+  },
+  {
+    "id": "to-import",
+    "tier": "core",
+    "gloss": "to import",
+    "forms": {
+      "en": "to import",
+      "sv": "införa",
+      "da": "indføre",
+      "nl": "invoeren",
+      "de": "einführen",
+      "af": "invoer",
+      "nb": "importere",
+      "is": "flytja inn"
+    }
+  },
+  {
+    "id": "to-escape",
+    "tier": "core",
+    "gloss": "to escape",
+    "forms": {
+      "en": "to escape",
+      "sv": "undvika",
+      "da": "undvige",
+      "nl": "ontvluchten",
+      "de": "entkommen",
+      "af": "ontvlug",
+      "nb": "unnslippe",
+      "is": "komast undan"
+    }
+  },
+  {
+    "id": "to-march",
+    "tier": "core",
+    "gloss": "to march",
+    "forms": {
+      "en": "to march",
+      "sv": "marschera",
+      "da": "marchere",
+      "nl": "marcheeren",
+      "de": "marschieren",
+      "af": "marsjeer",
+      "nb": "marsjere",
+      "is": "ganga fylktu liði"
+    }
+  },
+  {
+    "id": "to-smell",
+    "tier": "core",
+    "gloss": "to smell",
+    "forms": {
+      "en": "to smell",
+      "sv": "lukta",
+      "da": "lugte",
+      "nl": "ruiken",
+      "de": "riechen",
+      "af": "ruik",
+      "nb": "lukte",
+      "is": "finna lykt af"
+    }
+  },
+  {
+    "id": "to-tread-on",
+    "tier": "core",
+    "gloss": "to tread on",
+    "forms": {
+      "en": "to tread on",
+      "sv": "träda på",
+      "da": "træde på",
+      "nl": "treden op",
+      "de": "treten auf",
+      "af": "trap op",
+      "nb": "tråkke på",
+      "is": "stíga á"
+    }
+  },
+  {
+    "id": "to-knock",
+    "tier": "core",
+    "gloss": "to knock",
+    "forms": {
+      "en": "to knock",
+      "sv": "knacka",
+      "da": "banke",
+      "nl": "kloppen",
+      "de": "klopfen",
+      "af": "klop",
+      "nb": "banke",
+      "is": "banka"
+    }
+  }
+]

@@ -1,0 +1,191 @@
+[
+  {
+    "id": "decision",
+    "tier": "core",
+    "gloss": "decision",
+    "forms": {
+      "en": "decision",
+      "sv": "beslut",
+      "da": "Beslutning",
+      "nl": "besluit",
+      "de": "Beschluss",
+      "af": "besluit",
+      "nb": "beslutning",
+      "is": "ákvörðun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "danger",
+    "tier": "core",
+    "gloss": "danger",
+    "forms": {
+      "en": "danger",
+      "sv": "fara",
+      "da": "Fare",
+      "nl": "gevaar",
+      "de": "Gefahr",
+      "af": "gevaar",
+      "nb": "fare",
+      "is": "hætta"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "account",
+    "tier": "core",
+    "gloss": "account",
+    "forms": {
+      "en": "account",
+      "sv": "berättelse",
+      "da": "Beretning",
+      "nl": "bericht",
+      "de": "Bericht",
+      "af": "verslag",
+      "nb": "beretning",
+      "is": "frásögn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "trade",
+    "tier": "core",
+    "gloss": "trade",
+    "forms": {
+      "en": "trade",
+      "sv": "handel",
+      "da": "Handel",
+      "nl": "handel",
+      "de": "Handel",
+      "af": "handel",
+      "nb": "handel",
+      "is": "verslun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "cause",
+    "tier": "core",
+    "gloss": "cause",
+    "forms": {
+      "en": "cause",
+      "sv": "orsak",
+      "da": "Årsag",
+      "nl": "oorzaak",
+      "de": "Ursache",
+      "af": "oorsaak",
+      "nb": "årsak",
+      "is": "orsök"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "sale",
+    "tier": "core",
+    "gloss": "sale",
+    "forms": {
+      "en": "sale",
+      "sv": "försäljning",
+      "da": "Salg",
+      "nl": "verkoop",
+      "de": "Verkauf",
+      "af": "verkoop",
+      "nb": "salg",
+      "is": "sala"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "protection",
+    "tier": "core",
+    "gloss": "protection",
+    "forms": {
+      "en": "protection",
+      "sv": "beskyld",
+      "da": "Beskyttelse",
+      "nl": "bescherming",
+      "de": "Schutz",
+      "af": "beskerming",
+      "nb": "beskyttelse",
+      "is": "vernd"
+    },
+    "rules": {
+      "de": [
+        "t-tz"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "criticism",
+    "tier": "core",
+    "gloss": "criticism",
+    "forms": {
+      "en": "criticism",
+      "sv": "kritik",
+      "da": "Kritik",
+      "nl": "kritiek",
+      "de": "Kritik",
+      "af": "kritiek",
+      "nb": "kritikk",
+      "is": "gagnrýni"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

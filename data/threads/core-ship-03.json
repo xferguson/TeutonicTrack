@@ -1,0 +1,223 @@
+[
+  {
+    "id": "hold",
+    "tier": "core",
+    "gloss": "hold",
+    "forms": {
+      "en": "hold",
+      "sv": "lastrum",
+      "da": "Lastrum",
+      "nl": "scheepsruim",
+      "de": "Laderaum",
+      "af": "ruim",
+      "nb": "lasterom",
+      "is": "lestarrúm"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "stern",
+    "tier": "core",
+    "gloss": "stern",
+    "forms": {
+      "en": "stern",
+      "sv": "akter",
+      "da": "Agterende",
+      "nl": "achtersteven",
+      "de": "Hintersteven",
+      "af": "agterstewe",
+      "nb": "akterende",
+      "is": "skutur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "tug",
+    "tier": "core",
+    "gloss": "tug",
+    "forms": {
+      "en": "tug",
+      "sv": "bogserbåt",
+      "da": "Bugserbåd",
+      "nl": "sleepboot",
+      "de": "Schlepper",
+      "af": "sleepboot",
+      "nb": "slepebåt",
+      "is": "dráttarbátur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "oar",
+    "tier": "core",
+    "gloss": "oar",
+    "forms": {
+      "en": "oar",
+      "sv": "åra",
+      "da": "Åre",
+      "nl": "roeiriem",
+      "de": "Ruder",
+      "af": "roeispaan",
+      "nb": "åre",
+      "is": "ár"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "lifeboat",
+    "tier": "core",
+    "gloss": "lifeboat",
+    "forms": {
+      "en": "lifeboat",
+      "sv": "räddningsbåt",
+      "da": "Redningsbåd",
+      "nl": "reddingsboot",
+      "de": "Rettungsboot",
+      "af": "reddingsboot",
+      "nb": "redningsbåt",
+      "is": "björgunarbátur"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "purser",
+    "tier": "core",
+    "gloss": "purser",
+    "forms": {
+      "en": "purser",
+      "sv": "intendent",
+      "da": "Hovmester",
+      "nl": "hofmeester",
+      "de": "Zahlmeister",
+      "af": "purser",
+      "nb": "purser",
+      "is": "bryti"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "seasickness",
+    "tier": "core",
+    "gloss": "seasickness",
+    "forms": {
+      "en": "seasickness",
+      "sv": "sjösjuka",
+      "da": "Søsyge",
+      "nl": "zeeziekte",
+      "de": "Seekrankheit",
+      "af": "seesiekte",
+      "nb": "sjøsyke",
+      "is": "sjóveiki"
+    },
+    "rules": {
+      "da": [
+        "ea-o-umlaut",
+        "k-g"
+      ],
+      "nl": [
+        "s-z"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "gangway",
+    "tier": "core",
+    "gloss": "gangway",
+    "forms": {
+      "en": "gangway",
+      "sv": "landgång",
+      "da": "Landgang",
+      "nl": "loopplank",
+      "de": "Laufplanke",
+      "af": "loopplank",
+      "nb": "landgang",
+      "is": "landgangur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "lifebelt",
+    "tier": "core",
+    "gloss": "lifebelt",
+    "forms": {
+      "en": "lifebelt",
+      "sv": "räddningsbälte",
+      "da": "Redningsbælte",
+      "nl": "reddingsgordel",
+      "de": "Rettungsgürtel",
+      "af": "reddingsgordel",
+      "nb": "redningsbelte",
+      "is": "bjargbelti"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  }
+]

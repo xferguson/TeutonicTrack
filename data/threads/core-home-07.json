@@ -1,0 +1,245 @@
+[
+  {
+    "id": "broom",
+    "tier": "core",
+    "gloss": "broom",
+    "forms": {
+      "en": "broom",
+      "sv": "kvast",
+      "da": "Kost",
+      "nl": "bezem",
+      "de": "Besen",
+      "af": "besem",
+      "nb": "kost",
+      "is": "kústur"
+    },
+    "rules": {
+      "da": [
+        "oo-o"
+      ],
+      "nb": [
+        "oo-o"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "iron-flat",
+    "tier": "core",
+    "gloss": "iron (flat)",
+    "forms": {
+      "en": "iron (flat)",
+      "sv": "strykjärn",
+      "da": "Strygejern",
+      "nl": "strijkijzer",
+      "de": "Bügeleisen",
+      "af": "strykyster",
+      "nb": "strykejern",
+      "is": "straujárn"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "shovel",
+    "tier": "core",
+    "gloss": "shovel",
+    "forms": {
+      "en": "shovel",
+      "sv": "skyffel",
+      "da": "Skovl",
+      "nl": "schop",
+      "de": "Schaufel",
+      "af": "skop",
+      "nb": "spade",
+      "is": "skófla"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "nl": [
+        "sh-sch"
+      ],
+      "de": [
+        "sh-sch"
+      ],
+      "af": [
+        "sh-sk"
+      ],
+      "is": [
+        "sh-sk"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "chimney",
+    "tier": "core",
+    "gloss": "chimney",
+    "forms": {
+      "en": "chimney",
+      "sv": "skorsten",
+      "da": "Skorsten",
+      "nl": "schoorsteen",
+      "de": "Schornstein",
+      "af": "skoorsteen",
+      "nb": "skorstein",
+      "is": "strompur"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "da": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "paper-basket",
+    "tier": "core",
+    "gloss": "paper basket",
+    "forms": {
+      "en": "paper basket",
+      "sv": "papperskorg",
+      "da": "Papirkurv",
+      "nl": "prullemand",
+      "de": "Papierkorb",
+      "af": "snippermandjie",
+      "nb": "papirkurv",
+      "is": "ruslakarfa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "hearth",
+    "tier": "core",
+    "gloss": "hearth",
+    "forms": {
+      "en": "hearth",
+      "sv": "eldstad",
+      "da": "Arnested",
+      "nl": "haard",
+      "de": "Herd",
+      "af": "haard",
+      "nb": "ildsted",
+      "is": "arinn"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "sheet",
+    "tier": "core",
+    "gloss": "sheet",
+    "forms": {
+      "en": "sheet",
+      "sv": "lakan",
+      "da": "Lagen",
+      "nl": "laken",
+      "de": "Bettuch",
+      "af": "laken",
+      "nb": "laken",
+      "is": "lak"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "blind-roller",
+    "tier": "core",
+    "gloss": "blind (roller)",
+    "forms": {
+      "en": "blind (roller)",
+      "sv": "rullgardin",
+      "da": "Rullegardin",
+      "nl": "rolgordijn",
+      "de": "Rollgardine",
+      "af": "rolgordyn",
+      "nb": "rullegardin",
+      "is": "rúllugardína"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "to-tolerate",
+    "tier": "core",
+    "gloss": "to tolerate",
+    "forms": {
+      "en": "to tolerate",
+      "sv": "tåla",
+      "da": "tåle",
+      "nl": "dulden",
+      "de": "dulden",
+      "af": "verdra",
+      "nb": "tåle",
+      "is": "umbera"
+    }
+  },
+  {
+    "id": "to-milk",
+    "tier": "core",
+    "gloss": "to milk",
+    "forms": {
+      "en": "to milk",
+      "sv": "mjölka",
+      "da": "malke",
+      "nl": "melken",
+      "de": "melken",
+      "af": "melk",
+      "nb": "melke",
+      "is": "mjólka"
+    }
+  },
+  {
+    "id": "to-reflect",
+    "tier": "core",
+    "gloss": "to reflect",
+    "forms": {
+      "en": "to reflect",
+      "sv": "reflektera",
+      "da": "kaste tilbage",
+      "nl": "reflecteren",
+      "de": "zurückwerfen",
+      "af": "weerkaats",
+      "nb": "reflektere",
+      "is": "endurspegla"
+    }
+  },
+  {
+    "id": "to-bend-down",
+    "tier": "core",
+    "gloss": "to bend down",
+    "forms": {
+      "en": "to bend down",
+      "sv": "böja sig",
+      "da": "bøje sig",
+      "nl": "zich bukken",
+      "de": "sich bücken",
+      "af": "buk",
+      "nb": "bøye seg",
+      "is": "beygja sig"
+    }
+  },
+  {
+    "id": "to-smell-of",
+    "tier": "core",
+    "gloss": "to smell of",
+    "forms": {
+      "en": "to smell of",
+      "sv": "lukta av",
+      "da": "lugte af",
+      "nl": "rieken naar",
+      "de": "riechen nach",
+      "af": "ruik na",
+      "nb": "lukte av",
+      "is": "lykta af"
+    }
+  },
+  {
+    "id": "to-embrace",
+    "tier": "core",
+    "gloss": "to embrace",
+    "forms": {
+      "en": "to embrace",
+      "sv": "omfamna",
+      "da": "omfavne",
+      "nl": "omarmen",
+      "de": "umarmen",
+      "af": "omhels",
+      "nb": "omfavne",
+      "is": "faðma"
+    }
+  },
+  {
+    "id": "to-accuse",
+    "tier": "core",
+    "gloss": "to accuse",
+    "forms": {
+      "en": "to accuse",
+      "sv": "anklaga",
+      "da": "anklage",
+      "nl": "aanklagen",
+      "de": "anklagen",
+      "af": "beskuldig",
+      "nb": "anklage",
+      "is": "ákæra"
+    }
+  },
+  {
+    "id": "to-gather-come-together",
+    "tier": "core",
+    "gloss": "to gather (come together)",
+    "forms": {
+      "en": "to gather (come together)",
+      "sv": "församla sig",
+      "da": "forsamles",
+      "nl": "vergaderen",
+      "de": "sich versammeln",
+      "af": "vergader",
+      "nb": "samles",
+      "is": "safnast saman"
+    }
+  }
+]

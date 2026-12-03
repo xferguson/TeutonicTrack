@@ -1,0 +1,186 @@
+[
+  {
+    "id": "risk",
+    "tier": "core",
+    "gloss": "risk",
+    "forms": {
+      "en": "risk",
+      "sv": "risk",
+      "da": "Risiko",
+      "nl": "risico",
+      "de": "Risiko",
+      "af": "risiko",
+      "nb": "risiko",
+      "is": "áhætta"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "connection-2",
+    "tier": "core",
+    "gloss": "connection (2)",
+    "forms": {
+      "en": "connection (2)",
+      "sv": "förbindelse",
+      "da": "Forbindelse",
+      "nl": "verbinding",
+      "de": "Verbindung",
+      "af": "verbinding",
+      "nb": "forbindelse",
+      "is": "samband"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "purchase",
+    "tier": "core",
+    "gloss": "purchase",
+    "forms": {
+      "en": "purchase",
+      "sv": "köp",
+      "da": "Køb",
+      "nl": "koop",
+      "de": "Kauf",
+      "af": "koop",
+      "nb": "kjøp",
+      "is": "kaup"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "consequence",
+    "tier": "core",
+    "gloss": "consequence",
+    "forms": {
+      "en": "consequence",
+      "sv": "följd",
+      "da": "Følge",
+      "nl": "gevolg",
+      "de": "Folge",
+      "af": "gevolg",
+      "nb": "følge",
+      "is": "afleiðing"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "movement",
+    "tier": "core",
+    "gloss": "movement",
+    "forms": {
+      "en": "movement",
+      "sv": "rörelse",
+      "da": "Bevægelse",
+      "nl": "beweging",
+      "de": "Bewegung",
+      "af": "beweging",
+      "nb": "bevegelse",
+      "is": "hreyfing"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "mass",
+    "tier": "core",
+    "gloss": "mass",
+    "forms": {
+      "en": "mass",
+      "sv": "massa",
+      "da": "Masse",
+      "nl": "massa",
+      "de": "Masse",
+      "af": "massa",
+      "nb": "masse",
+      "is": "massi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "loss",
+    "tier": "core",
+    "gloss": "loss",
+    "forms": {
+      "en": "loss",
+      "sv": "förlust",
+      "da": "Tab",
+      "nl": "verlies",
+      "de": "Verlust",
+      "af": "verlies",
+      "nb": "tap",
+      "is": "tap"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "past-noun",
+    "tier": "core",
+    "gloss": "past (noun)",
+    "forms": {
+      "en": "past (noun)",
+      "sv": "det förflutna",
+      "da": "Fortid",
+      "nl": "verleden",
+      "de": "Vergangenheit",
+      "af": "verlede",
+      "nb": "fortid",
+      "is": "fortíð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

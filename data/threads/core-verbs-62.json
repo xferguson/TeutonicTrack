@@ -1,0 +1,132 @@
+[
+  {
+    "id": "to-rub",
+    "tier": "core",
+    "gloss": "to rub",
+    "forms": {
+      "en": "to rub",
+      "sv": "gnida",
+      "da": "gnide",
+      "nl": "wrijven",
+      "de": "reiben",
+      "af": "vryf",
+      "nb": "gni",
+      "is": "nudda"
+    }
+  },
+  {
+    "id": "to-breed-rear",
+    "tier": "core",
+    "gloss": "to breed (rear)",
+    "forms": {
+      "en": "to breed (rear)",
+      "sv": "avla",
+      "da": "avle",
+      "nl": "fokken",
+      "de": "züchten",
+      "af": "teel",
+      "nb": "avle",
+      "is": "rækta"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "to-precede",
+    "tier": "core",
+    "gloss": "to precede",
+    "forms": {
+      "en": "to precede",
+      "sv": "gå förut",
+      "da": "gå foran",
+      "nl": "voorafgaan",
+      "de": "vorangehen",
+      "af": "voorafgaan",
+      "nb": "gå foran",
+      "is": "fara á undan"
+    }
+  },
+  {
+    "id": "to-hesitate",
+    "tier": "core",
+    "gloss": "to hesitate",
+    "forms": {
+      "en": "to hesitate",
+      "sv": "tveka",
+      "da": "tøve",
+      "nl": "aarzelen",
+      "de": "zögern",
+      "af": "aarsel",
+      "nb": "nøle",
+      "is": "hika"
+    }
+  },
+  {
+    "id": "to-signify",
+    "tier": "core",
+    "gloss": "to signify",
+    "forms": {
+      "en": "to signify",
+      "sv": "betyda",
+      "da": "betyde",
+      "nl": "beduiden",
+      "de": "bedeuten",
+      "af": "beteken",
+      "nb": "bety",
+      "is": "merkja"
+    }
+  },
+  {
+    "id": "to-persecute",
+    "tier": "core",
+    "gloss": "to persecute",
+    "forms": {
+      "en": "to persecute",
+      "sv": "förfölja",
+      "da": "forfølge",
+      "nl": "vervolgen",
+      "de": "verfolgen",
+      "af": "vervolg",
+      "nb": "forfølge",
+      "is": "ofsækja"
+    }
+  },
+  {
+    "id": "to-rot",
+    "tier": "core",
+    "gloss": "to rot",
+    "forms": {
+      "en": "to rot",
+      "sv": "ruttna",
+      "da": "rådne",
+      "nl": "rotten",
+      "de": "faulen",
+      "af": "vrot",
+      "nb": "råtne",
+      "is": "rotna"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ]
+    }
+  },
+  {
+    "id": "to-whistle",
+    "tier": "core",
+    "gloss": "to whistle",
+    "forms": {
+      "en": "to whistle",
+      "sv": "vissla",
+      "da": "fløjte",
+      "nl": "fluiten",
+      "de": "pfeifen",
+      "af": "fluit",
+      "nb": "plystre",
+      "is": "flauta"
+    }
+  }
+]

@@ -1,0 +1,141 @@
+[
+  {
+    "id": "to-be-called",
+    "tier": "core",
+    "gloss": "to be called",
+    "forms": {
+      "en": "to be called",
+      "sv": "heta",
+      "da": "hedde",
+      "nl": "heeten",
+      "de": "heissen",
+      "af": "heet",
+      "nb": "hete",
+      "is": "heita"
+    }
+  },
+  {
+    "id": "to-hate",
+    "tier": "core",
+    "gloss": "to hate",
+    "forms": {
+      "en": "to hate",
+      "sv": "hata",
+      "da": "hade",
+      "nl": "haten",
+      "de": "hassen",
+      "af": "haat",
+      "nb": "hate",
+      "is": "hata"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "de": [
+        "t-ss"
+      ]
+    }
+  },
+  {
+    "id": "to-plant",
+    "tier": "core",
+    "gloss": "to plant",
+    "forms": {
+      "en": "to plant",
+      "sv": "plantera",
+      "da": "plante",
+      "nl": "planten",
+      "de": "pflanzen",
+      "af": "plant",
+      "nb": "plante",
+      "is": "planta"
+    },
+    "rules": {
+      "de": [
+        "t-z",
+        "p-pf"
+      ]
+    }
+  },
+  {
+    "id": "to-protect",
+    "tier": "core",
+    "gloss": "to protect",
+    "forms": {
+      "en": "to protect",
+      "sv": "beskydda",
+      "da": "beskytte",
+      "nl": "beschermen",
+      "de": "beschützen",
+      "af": "beskerm",
+      "nb": "beskytte",
+      "is": "vernda"
+    }
+  },
+  {
+    "id": "to-separate",
+    "tier": "core",
+    "gloss": "to separate",
+    "forms": {
+      "en": "to separate",
+      "sv": "skilja",
+      "da": "skille",
+      "nl": "separeeren",
+      "de": "trennen",
+      "af": "skei",
+      "nb": "skille",
+      "is": "aðskilja"
+    }
+  },
+  {
+    "id": "to-attack",
+    "tier": "core",
+    "gloss": "to attack",
+    "forms": {
+      "en": "to attack",
+      "sv": "angripa",
+      "da": "angribe",
+      "nl": "aanvallen",
+      "de": "angreifen",
+      "af": "aanval",
+      "nb": "angripe",
+      "is": "ráðast á"
+    }
+  },
+  {
+    "id": "to-practice",
+    "tier": "core",
+    "gloss": "to practice",
+    "forms": {
+      "en": "to practice",
+      "sv": "praktisera",
+      "da": "øve",
+      "nl": "oefenen",
+      "de": "üben",
+      "af": "oefen",
+      "nb": "øve",
+      "is": "æfa"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ]
+    }
+  },
+  {
+    "id": "to-spend-time",
+    "tier": "core",
+    "gloss": "to spend (time)",
+    "forms": {
+      "en": "to spend (time)",
+      "sv": "tillbringa",
+      "da": "tilbringe",
+      "nl": "besteden",
+      "de": "verbringen",
+      "af": "deurbring",
+      "nb": "tilbringe",
+      "is": "verja"
+    }
+  }
+]

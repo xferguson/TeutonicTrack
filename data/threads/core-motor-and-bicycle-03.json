@@ -1,0 +1,202 @@
+[
+  {
+    "id": "motorcycle",
+    "tier": "core",
+    "gloss": "motorcycle",
+    "forms": {
+      "en": "motorcycle",
+      "sv": "motorcykel",
+      "da": "Motorcykle",
+      "nl": "motorfiets",
+      "de": "Motorrad",
+      "af": "motorfiets",
+      "nb": "motorsykkel",
+      "is": "mótorhjól"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "speed-limit",
+    "tier": "core",
+    "gloss": "speed limit",
+    "forms": {
+      "en": "speed limit",
+      "sv": "hastighetsbegräns",
+      "da": "Hastighedsbegrænse",
+      "nl": "snelheidsgrens",
+      "de": "Höchstgeschwindigkeit",
+      "af": "spoedgrens",
+      "nb": "fartsgrense",
+      "is": "hámarkshraði"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "de": [
+        "d-t"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "pump",
+    "tier": "core",
+    "gloss": "pump",
+    "forms": {
+      "en": "pump",
+      "sv": "pump",
+      "da": "Pumpe",
+      "nl": "pomp",
+      "de": "Pumpe",
+      "af": "pomp",
+      "nb": "pumpe",
+      "is": "dæla"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "clutch",
+    "tier": "core",
+    "gloss": "clutch",
+    "forms": {
+      "en": "clutch",
+      "sv": "koppling",
+      "da": "Kobling",
+      "nl": "koppeling",
+      "de": "Kupplung",
+      "af": "koppelaar",
+      "nb": "kobling",
+      "is": "kúpling"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "saddle",
+    "tier": "core",
+    "gloss": "saddle",
+    "forms": {
+      "en": "saddle",
+      "sv": "sadel",
+      "da": "Sadel",
+      "nl": "zadel",
+      "de": "Sattel",
+      "af": "saal",
+      "nb": "sal",
+      "is": "hnakkur"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ],
+      "de": [
+        "d-t"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "brake",
+    "tier": "core",
+    "gloss": "brake",
+    "forms": {
+      "en": "brake",
+      "sv": "broms",
+      "da": "Bremse",
+      "nl": "rem",
+      "de": "Bremse",
+      "af": "rem",
+      "nb": "brems",
+      "is": "bremsa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "bulb",
+    "tier": "core",
+    "gloss": "bulb",
+    "forms": {
+      "en": "bulb",
+      "sv": "lampa",
+      "da": "Pære",
+      "nl": "lamp",
+      "de": "Birne",
+      "af": "gloeilamp",
+      "nb": "pære",
+      "is": "pera"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "starter",
+    "tier": "core",
+    "gloss": "starter",
+    "forms": {
+      "en": "starter",
+      "sv": "självstartare",
+      "da": "Selvstarter",
+      "nl": "starter",
+      "de": "Anlasser",
+      "af": "aansitter",
+      "nb": "starter",
+      "is": "startari"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

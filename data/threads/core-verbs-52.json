@@ -1,0 +1,135 @@
+[
+  {
+    "id": "to-vomit",
+    "tier": "core",
+    "gloss": "to vomit",
+    "forms": {
+      "en": "to vomit",
+      "sv": "kräkas",
+      "da": "kaste op",
+      "nl": "braken",
+      "de": "sich erbrechen",
+      "af": "opgooi",
+      "nb": "kaste opp",
+      "is": "æla"
+    }
+  },
+  {
+    "id": "to-reserve",
+    "tier": "core",
+    "gloss": "to reserve",
+    "forms": {
+      "en": "to reserve",
+      "sv": "reservera",
+      "da": "reservere",
+      "nl": "reserveeren",
+      "de": "reservieren",
+      "af": "bespreek",
+      "nb": "reservere",
+      "is": "bóka"
+    }
+  },
+  {
+    "id": "to-pour",
+    "tier": "core",
+    "gloss": "to pour",
+    "forms": {
+      "en": "to pour",
+      "sv": "gjuta",
+      "da": "øse",
+      "nl": "gieten",
+      "de": "gießen",
+      "af": "gooi",
+      "nb": "helle",
+      "is": "hella"
+    },
+    "rules": {
+      "sv": [
+        "ou-u"
+      ]
+    }
+  },
+  {
+    "id": "to-belong-to",
+    "tier": "core",
+    "gloss": "to belong to",
+    "forms": {
+      "en": "to belong to",
+      "sv": "tillhöra",
+      "da": "tilhøre",
+      "nl": "behooren",
+      "de": "gehören",
+      "af": "behoort aan",
+      "nb": "tilhøre",
+      "is": "tilheyra"
+    }
+  },
+  {
+    "id": "to-cough",
+    "tier": "core",
+    "gloss": "to cough",
+    "forms": {
+      "en": "to cough",
+      "sv": "hosta",
+      "da": "hoste",
+      "nl": "hoesten",
+      "de": "husten",
+      "af": "hoes",
+      "nb": "hoste",
+      "is": "hósta"
+    }
+  },
+  {
+    "id": "to-shave",
+    "tier": "core",
+    "gloss": "to shave",
+    "forms": {
+      "en": "to shave",
+      "sv": "raka sig",
+      "da": "barbere sig",
+      "nl": "zich scheren",
+      "de": "sich rasieren",
+      "af": "skeer",
+      "nb": "barbere seg",
+      "is": "raka sig"
+    },
+    "rules": {
+      "nl": [
+        "sh-sch"
+      ],
+      "af": [
+        "sh-sk"
+      ]
+    }
+  },
+  {
+    "id": "to-snow",
+    "tier": "core",
+    "gloss": "to snow",
+    "forms": {
+      "en": "to snow",
+      "sv": "snöa",
+      "da": "sne",
+      "nl": "sneeuwen",
+      "de": "schneien",
+      "af": "sneeu",
+      "nb": "snø",
+      "is": "snjóa"
+    }
+  },
+  {
+    "id": "to-revolt",
+    "tier": "core",
+    "gloss": "to revolt",
+    "forms": {
+      "en": "to revolt",
+      "sv": "uppresa sig",
+      "da": "ejse sig",
+      "nl": "opstaan",
+      "de": "sich erheben",
+      "af": "opstaan",
+      "nb": "gjøre opprør",
+      "is": "gera uppreisn"
+    }
+  }
+]

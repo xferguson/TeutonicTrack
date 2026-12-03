@@ -1,0 +1,266 @@
+[
+  {
+    "id": "bridge",
+    "tier": "core",
+    "gloss": "bridge",
+    "forms": {
+      "en": "bridge",
+      "sv": "bro",
+      "da": "Bro",
+      "nl": "brug",
+      "de": "Brücke",
+      "af": "brug",
+      "nb": "bro",
+      "is": "brú"
+    },
+    "rules": {
+      "nl": [
+        "dge-gg"
+      ],
+      "de": [
+        "dge-ck"
+      ],
+      "af": [
+        "dge-gg"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "hospital",
+    "tier": "core",
+    "gloss": "hospital",
+    "forms": {
+      "en": "hospital",
+      "sv": "sjukhus",
+      "da": "Hospital",
+      "nl": "hospitaal",
+      "de": "Krankenhaus",
+      "af": "hospitaal",
+      "nb": "sykehus",
+      "is": "sjúkrahús"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "library",
+    "tier": "core",
+    "gloss": "library",
+    "forms": {
+      "en": "library",
+      "sv": "bibliotek",
+      "da": "Bibliotek",
+      "nl": "bibliotheek",
+      "de": "Bibliothek",
+      "af": "biblioteek",
+      "nb": "bibliotek",
+      "is": "bókasafn"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "port",
+    "tier": "core",
+    "gloss": "port",
+    "forms": {
+      "en": "port",
+      "sv": "hamn",
+      "da": "Havn",
+      "nl": "haven",
+      "de": "Hafen",
+      "af": "hawe",
+      "nb": "havn",
+      "is": "höfn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "castle",
+    "tier": "core",
+    "gloss": "castle",
+    "forms": {
+      "en": "castle",
+      "sv": "slott",
+      "da": "Slot",
+      "nl": "slot",
+      "de": "Schloss",
+      "af": "kasteel",
+      "nb": "slott",
+      "is": "kastali"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "path",
+    "tier": "core",
+    "gloss": "path",
+    "forms": {
+      "en": "path",
+      "sv": "stig",
+      "da": "Sti",
+      "nl": "pad",
+      "de": "Pfad",
+      "af": "pad",
+      "nb": "sti",
+      "is": "stígur"
+    },
+    "rules": {
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "p-pf",
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "theater",
+    "tier": "core",
+    "gloss": "theater",
+    "forms": {
+      "en": "theater",
+      "sv": "teater",
+      "da": "Teater",
+      "nl": "schouwburg",
+      "de": "Theater",
+      "af": "teater",
+      "nb": "teater",
+      "is": "leikhús"
+    },
+    "rules": {
+      "sv": [
+        "th-t"
+      ],
+      "da": [
+        "th-t"
+      ],
+      "nb": [
+        "th-t"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "town-hall",
+    "tier": "core",
+    "gloss": "town hall",
+    "forms": {
+      "en": "town hall",
+      "sv": "rådshus",
+      "da": "Rådhus",
+      "nl": "stadhuis",
+      "de": "Rathaus",
+      "af": "stadsaal",
+      "nb": "rådhus",
+      "is": "ráðhús"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "factory",
+    "tier": "core",
+    "gloss": "factory",
+    "forms": {
+      "en": "factory",
+      "sv": "fabrik",
+      "da": "Fabrik",
+      "nl": "fabriek",
+      "de": "Fabrik",
+      "af": "fabriek",
+      "nb": "fabrikk",
+      "is": "verksmiðja"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "tower",
+    "tier": "core",
+    "gloss": "tower",
+    "forms": {
+      "en": "tower",
+      "sv": "torn",
+      "da": "Tårn",
+      "nl": "toren",
+      "de": "Turm",
+      "af": "toring",
+      "nb": "tårn",
+      "is": "turn"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
+    }
+  }
+]

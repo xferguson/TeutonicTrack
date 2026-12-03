@@ -1,0 +1,132 @@
+[
+  {
+    "id": "to-design",
+    "tier": "core",
+    "gloss": "to design",
+    "forms": {
+      "en": "to design",
+      "sv": "planlägga",
+      "da": "planlægge",
+      "nl": "ontwerpen",
+      "de": "entwerfen",
+      "af": "ontwerp",
+      "nb": "utforme",
+      "is": "hanna"
+    }
+  },
+  {
+    "id": "to-tie",
+    "tier": "core",
+    "gloss": "to tie",
+    "forms": {
+      "en": "to tie",
+      "sv": "binda",
+      "da": "binde",
+      "nl": "binden",
+      "de": "binden",
+      "af": "bind",
+      "nb": "binde",
+      "is": "binda"
+    }
+  },
+  {
+    "id": "to-join",
+    "tier": "core",
+    "gloss": "to join",
+    "forms": {
+      "en": "to join",
+      "sv": "förena",
+      "da": "forene",
+      "nl": "vereenigen",
+      "de": "vereinigen",
+      "af": "verenig",
+      "nb": "forene",
+      "is": "sameina"
+    }
+  },
+  {
+    "id": "to-marry",
+    "tier": "core",
+    "gloss": "to marry",
+    "forms": {
+      "en": "to marry",
+      "sv": "gifta sig med",
+      "da": "gifte sig med",
+      "nl": "huwen",
+      "de": "heiraten",
+      "af": "trou",
+      "nb": "gifte seg",
+      "is": "giftast"
+    }
+  },
+  {
+    "id": "to-greet",
+    "tier": "core",
+    "gloss": "to greet",
+    "forms": {
+      "en": "to greet",
+      "sv": "hälsa",
+      "da": "hilse",
+      "nl": "groeten",
+      "de": "grüßen",
+      "af": "groet",
+      "nb": "hilse",
+      "is": "heilsa"
+    },
+    "rules": {
+      "de": [
+        "t-ss"
+      ]
+    }
+  },
+  {
+    "id": "to-weigh",
+    "tier": "core",
+    "gloss": "to weigh",
+    "forms": {
+      "en": "to weigh",
+      "sv": "väga",
+      "da": "vejer",
+      "nl": "wegen",
+      "de": "wiegen",
+      "af": "weeg",
+      "nb": "veie",
+      "is": "vega"
+    }
+  },
+  {
+    "id": "to-cease",
+    "tier": "core",
+    "gloss": "to cease",
+    "forms": {
+      "en": "to cease",
+      "sv": "upphöra",
+      "da": "ophøre",
+      "nl": "ophouden",
+      "de": "aufhören",
+      "af": "ophou",
+      "nb": "opphøre",
+      "is": "hætta"
+    },
+    "rules": {
+      "de": [
+        "ea-au"
+      ]
+    }
+  },
+  {
+    "id": "to-wrap-up",
+    "tier": "core",
+    "gloss": "to wrap up",
+    "forms": {
+      "en": "to wrap up",
+      "sv": "inpacka",
+      "da": "pakke ind",
+      "nl": "inpakken",
+      "de": "einpacken",
+      "af": "toedraai",
+      "nb": "pakke inn",
+      "is": "pakka inn"
+    }
+  }
+]

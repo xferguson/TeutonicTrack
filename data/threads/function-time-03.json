@@ -1,0 +1,164 @@
+[
+  {
+    "id": "early-adv",
+    "tier": "function",
+    "gloss": "early (adverb)",
+    "forms": {
+      "en": "early (adverb)",
+      "sv": "tidigt",
+      "da": "tidligt",
+      "nl": "vroeg",
+      "de": "früh",
+      "af": "vroeg",
+      "nb": "tidlig",
+      "is": "snemma"
+    }
+  },
+  {
+    "id": "late-adv",
+    "tier": "function",
+    "gloss": "late (adverb)",
+    "forms": {
+      "en": "late (adverb)",
+      "sv": "sent",
+      "da": "sent",
+      "nl": "laat",
+      "de": "spät",
+      "af": "laat",
+      "nb": "sent",
+      "is": "seint"
+    }
+  },
+  {
+    "id": "often",
+    "tier": "function",
+    "gloss": "often",
+    "forms": {
+      "en": "often",
+      "sv": "ofta",
+      "da": "ofte",
+      "nl": "dikwijls",
+      "de": "oft",
+      "af": "dikwels",
+      "nb": "ofte",
+      "is": "oft"
+    }
+  },
+  {
+    "id": "tomorrow",
+    "tier": "function",
+    "gloss": "tomorrow",
+    "forms": {
+      "en": "tomorrow",
+      "sv": "i morgon",
+      "da": "imorgen",
+      "nl": "morgen",
+      "de": "morgen",
+      "af": "môre",
+      "nb": "i morgen",
+      "is": "á morgun"
+    },
+    "rules": {
+      "da": [
+        "ow-g"
+      ]
+    }
+  },
+  {
+    "id": "last-week",
+    "tier": "function",
+    "gloss": "last week",
+    "forms": {
+      "en": "last week",
+      "sv": "förra veckan",
+      "da": "sidste Uge",
+      "nl": "verleden week",
+      "de": "letzte Woche",
+      "af": "verlede week",
+      "nb": "forrige uke",
+      "is": "í síðustu viku"
+    }
+  },
+  {
+    "id": "soon",
+    "tier": "function",
+    "gloss": "soon",
+    "forms": {
+      "en": "soon",
+      "sv": "snart",
+      "da": "snart",
+      "nl": "spoedig",
+      "de": "bald",
+      "af": "gou",
+      "nb": "snart",
+      "is": "bráðum"
+    },
+    "rules": {
+      "nl": [
+        "oo-oe"
+      ]
+    }
+  },
+  {
+    "id": "yesterday",
+    "tier": "function",
+    "gloss": "yesterday",
+    "forms": {
+      "en": "yesterday",
+      "sv": "igår",
+      "da": "igår",
+      "nl": "gisteren",
+      "de": "gestern",
+      "af": "gister",
+      "nb": "i går",
+      "is": "í gær"
+    },
+    "rules": {
+      "sv": [
+        "j-loss"
+      ],
+      "da": [
+        "j-loss"
+      ],
+      "nl": [
+        "y-g"
+      ],
+      "de": [
+        "y-g"
+      ],
+      "af": [
+        "y-g"
+      ]
+    }
+  },
+  {
+    "id": "last-night",
+    "tier": "function",
+    "gloss": "last night",
+    "forms": {
+      "en": "last night",
+      "sv": "i går kväll",
+      "da": "sidste Nat",
+      "nl": "gisteravond",
+      "de": "gestern abend",
+      "af": "gisteraand",
+      "nb": "i går kveld",
+      "is": "í gærkvöldi"
+    }
+  },
+  {
+    "id": "at-first",
+    "tier": "function",
+    "gloss": "at first",
+    "forms": {
+      "en": "at first",
+      "sv": "först",
+      "da": "først",
+      "nl": "vooreerst",
+      "de": "zuerst",
+      "af": "eers",
+      "nb": "først",
+      "is": "fyrst"
+    }
+  }
+]

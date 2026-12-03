@@ -1,0 +1,259 @@
+[
+  {
+    "id": "seat",
+    "tier": "core",
+    "gloss": "seat",
+    "forms": {
+      "en": "seat",
+      "sv": "plats",
+      "da": "Plads",
+      "nl": "plaats",
+      "de": "Platz",
+      "af": "sitplek",
+      "nb": "sete",
+      "is": "sæti"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "de": [
+        "t-tz"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "train",
+    "tier": "core",
+    "gloss": "train",
+    "forms": {
+      "en": "train",
+      "sv": "tåg",
+      "da": "Tog",
+      "nl": "trein",
+      "de": "Zug",
+      "af": "trein",
+      "nb": "tog",
+      "is": "lest"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "da": [
+        "ay-ag"
+      ],
+      "de": [
+        "ay-ag"
+      ],
+      "nb": [
+        "ay-ag"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "station",
+    "tier": "core",
+    "gloss": "station",
+    "forms": {
+      "en": "station",
+      "sv": "station",
+      "da": "Station",
+      "nl": "station",
+      "de": "Bahnhof",
+      "af": "stasie",
+      "nb": "stasjon",
+      "is": "stöð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "connection",
+    "tier": "core",
+    "gloss": "connection",
+    "forms": {
+      "en": "connection",
+      "sv": "förbindelse",
+      "da": "Forbindelse",
+      "nl": "aansluiting",
+      "de": "Verbindung",
+      "af": "aansluiting",
+      "nb": "forbindelse",
+      "is": "tenging"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "frontier",
+    "tier": "core",
+    "gloss": "frontier",
+    "forms": {
+      "en": "frontier",
+      "sv": "gräns",
+      "da": "Grænse",
+      "nl": "grens",
+      "de": "Grenze",
+      "af": "grens",
+      "nb": "grense",
+      "is": "landamæri"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "passport",
+    "tier": "core",
+    "gloss": "passport",
+    "forms": {
+      "en": "passport",
+      "sv": "pass",
+      "da": "Pas",
+      "nl": "paspoort",
+      "de": "Pass",
+      "af": "paspoort",
+      "nb": "pass",
+      "is": "vegabréf"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "stop",
+    "tier": "core",
+    "gloss": "stop",
+    "forms": {
+      "en": "stop",
+      "sv": "halt",
+      "da": "Holdeplads",
+      "nl": "halte",
+      "de": "Haltestelle",
+      "af": "halte",
+      "nb": "holdeplass",
+      "is": "stoppistöð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "coach",
+    "tier": "core",
+    "gloss": "coach",
+    "forms": {
+      "en": "coach",
+      "sv": "vagn",
+      "da": "Waggon",
+      "nl": "wagon",
+      "de": "Wagen",
+      "af": "wa",
+      "nb": "vogn",
+      "is": "vagn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "arrival",
+    "tier": "core",
+    "gloss": "arrival",
+    "forms": {
+      "en": "arrival",
+      "sv": "ankomst",
+      "da": "Ankomst",
+      "nl": "aankomst",
+      "de": "Ankunft",
+      "af": "aankoms",
+      "nb": "ankomst",
+      "is": "koma"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "entrance",
+    "tier": "core",
+    "gloss": "entrance",
+    "forms": {
+      "en": "entrance",
+      "sv": "ingång",
+      "da": "Indgang",
+      "nl": "ingang",
+      "de": "Eingang",
+      "af": "ingang",
+      "nb": "inngang",
+      "is": "inngangur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

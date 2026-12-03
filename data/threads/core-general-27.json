@@ -1,0 +1,222 @@
+[
+  {
+    "id": "behavior",
+    "tier": "core",
+    "gloss": "behavior",
+    "forms": {
+      "en": "behavior",
+      "sv": "uppförande",
+      "da": "Opførsel",
+      "nl": "gedrag",
+      "de": "Benehmen",
+      "af": "gedrag",
+      "nb": "oppførsel",
+      "is": "hegðun"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "sense-smell-touch-etc",
+    "tier": "core",
+    "gloss": "sense (smell, touch, etc.)",
+    "forms": {
+      "en": "sense (smell, touch, etc.)",
+      "sv": "sinne",
+      "da": "Sans",
+      "nl": "zintuigen",
+      "de": "Sinn",
+      "af": "sintuig",
+      "nb": "sans",
+      "is": "skilningarvit"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "noise-sound",
+    "tier": "core",
+    "gloss": "noise (sound)",
+    "forms": {
+      "en": "noise (sound)",
+      "sv": "ljud",
+      "da": "Støj",
+      "nl": "geluid",
+      "de": "Geräusch",
+      "af": "geluid",
+      "nb": "lyd",
+      "is": "hljóð"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "exhibition",
+    "tier": "core",
+    "gloss": "exhibition",
+    "forms": {
+      "en": "exhibition",
+      "sv": "utställning",
+      "da": "Udstilling",
+      "nl": "tentoonstelling",
+      "de": "Ausstellung",
+      "af": "tentoonstelling",
+      "nb": "utstilling",
+      "is": "sýning"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "promise",
+    "tier": "core",
+    "gloss": "promise",
+    "forms": {
+      "en": "promise",
+      "sv": "löfte",
+      "da": "Løfte",
+      "nl": "belofte",
+      "de": "Versprechen",
+      "af": "belofte",
+      "nb": "løfte",
+      "is": "loforð"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "chapter",
+    "tier": "core",
+    "gloss": "chapter",
+    "forms": {
+      "en": "chapter",
+      "sv": "kapitel",
+      "da": "Kapitel",
+      "nl": "hoofdstuk",
+      "de": "Kapitel",
+      "af": "hoofstuk",
+      "nb": "kapittel",
+      "is": "kafli"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "da": [
+        "ch-k"
+      ],
+      "de": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "sample",
+    "tier": "core",
+    "gloss": "sample",
+    "forms": {
+      "en": "sample",
+      "sv": "mönster",
+      "da": "Monster",
+      "nl": "monster",
+      "de": "Muster",
+      "af": "monster",
+      "nb": "prøve",
+      "is": "sýnishorn"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "birth-2",
+    "tier": "core",
+    "gloss": "birth (2)",
+    "forms": {
+      "en": "birth (2)",
+      "sv": "födelse",
+      "da": "Fødsel",
+      "nl": "geboorte",
+      "de": "Geburt",
+      "af": "geboorte",
+      "nb": "fødsel",
+      "is": "fæðing"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

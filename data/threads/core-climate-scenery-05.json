@@ -1,0 +1,225 @@
+[
+  {
+    "id": "moon",
+    "tier": "core",
+    "gloss": "moon",
+    "forms": {
+      "en": "moon",
+      "sv": "måne",
+      "da": "Måne",
+      "nl": "maan",
+      "de": "Mond",
+      "af": "maan",
+      "nb": "måne",
+      "is": "tungl"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "shadow",
+    "tier": "core",
+    "gloss": "shadow",
+    "forms": {
+      "en": "shadow",
+      "sv": "skugga",
+      "da": "Skygge",
+      "nl": "schaduw",
+      "de": "Schatten",
+      "af": "skaduwee",
+      "nb": "skygge",
+      "is": "skuggi"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "nl": [
+        "sh-sch"
+      ],
+      "de": [
+        "d-t",
+        "sh-sch"
+      ],
+      "af": [
+        "sh-sk"
+      ],
+      "nb": [
+        "sh-sk"
+      ],
+      "is": [
+        "sh-sk"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "dust",
+    "tier": "core",
+    "gloss": "dust",
+    "forms": {
+      "en": "dust",
+      "sv": "damm",
+      "da": "Støv",
+      "nl": "stof",
+      "de": "Staub",
+      "af": "stof",
+      "nb": "støv",
+      "is": "ryk"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "valley",
+    "tier": "core",
+    "gloss": "valley",
+    "forms": {
+      "en": "valley",
+      "sv": "dal",
+      "da": "Dal",
+      "nl": "vallei",
+      "de": "Tal",
+      "af": "vallei",
+      "nb": "dal",
+      "is": "dalur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "bank-of-river",
+    "tier": "core",
+    "gloss": "bank (of river)",
+    "forms": {
+      "en": "bank (of river)",
+      "sv": "strand",
+      "da": "Bred",
+      "nl": "oever",
+      "de": "Ufer",
+      "af": "oewer",
+      "nb": "elvebredd",
+      "is": "bakki"
+    },
+    "rules": {
+      "is": [
+        "nk-kk"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "darkness",
+    "tier": "core",
+    "gloss": "darkness",
+    "forms": {
+      "en": "darkness",
+      "sv": "mörker",
+      "da": "Mørke",
+      "nl": "duisternis",
+      "de": "Dunkelheit",
+      "af": "duisternis",
+      "nb": "mørke",
+      "is": "myrkur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "wave",
+    "tier": "core",
+    "gloss": "wave",
+    "forms": {
+      "en": "wave",
+      "sv": "bölja",
+      "da": "Bølge",
+      "nl": "golf",
+      "de": "Welle",
+      "af": "golf",
+      "nb": "bølge",
+      "is": "alda"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "bay",
+    "tier": "core",
+    "gloss": "bay",
+    "forms": {
+      "en": "bay",
+      "sv": "vik",
+      "da": "Bugt",
+      "nl": "baai",
+      "de": "Bucht",
+      "af": "baai",
+      "nb": "bukt",
+      "is": "vík"
+    },
+    "rules": {
+      "da": [
+        "ay-ag"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

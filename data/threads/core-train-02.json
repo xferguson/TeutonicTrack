@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ticket",
+    "tier": "core",
+    "gloss": "ticket",
+    "forms": {
+      "en": "ticket",
+      "sv": "biljett",
+      "da": "Billet",
+      "nl": "kaartje",
+      "de": "Fahrkarte",
+      "af": "kaartjie",
+      "nb": "billett",
+      "is": "miði"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "departure",
+    "tier": "core",
+    "gloss": "departure",
+    "forms": {
+      "en": "departure",
+      "sv": "avresa",
+      "da": "Afgang",
+      "nl": "vertrek",
+      "de": "Abfahrt",
+      "af": "vertrek",
+      "nb": "avgang",
+      "is": "brottför"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "exit",
+    "tier": "core",
+    "gloss": "exit",
+    "forms": {
+      "en": "exit",
+      "sv": "utgång",
+      "da": "Udgang",
+      "nl": "uitgang",
+      "de": "Ausgang",
+      "af": "uitgang",
+      "nb": "utgang",
+      "is": "útgangur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "railway",
+    "tier": "core",
+    "gloss": "railway",
+    "forms": {
+      "en": "railway",
+      "sv": "järnväg",
+      "da": "Jernbane",
+      "nl": "spoorweg",
+      "de": "Eisenbahn",
+      "af": "spoorweg",
+      "nb": "jernbane",
+      "is": "járnbraut"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "nl": [
+        "ay-ag"
+      ],
+      "af": [
+        "ay-ag"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "visa",
+    "tier": "core",
+    "gloss": "visa",
+    "forms": {
+      "en": "visa",
+      "sv": "visa",
+      "da": "Visum",
+      "nl": "visum",
+      "de": "Visum",
+      "af": "visum",
+      "nb": "visum",
+      "is": "vegabréfsáritun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "passenger",
+    "tier": "core",
+    "gloss": "passenger",
+    "forms": {
+      "en": "passenger",
+      "sv": "passagerare",
+      "da": "Passager",
+      "nl": "passagier",
+      "de": "Passagier",
+      "af": "passasier",
+      "nb": "passasjer",
+      "is": "farþegi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "baggage",
+    "tier": "core",
+    "gloss": "baggage",
+    "forms": {
+      "en": "baggage",
+      "sv": "bagage",
+      "da": "Bagage",
+      "nl": "bagage",
+      "de": "Gepäck",
+      "af": "bagasie",
+      "nb": "bagasje",
+      "is": "farangur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "platform",
+    "tier": "core",
+    "gloss": "platform",
+    "forms": {
+      "en": "platform",
+      "sv": "perrong",
+      "da": "Perron",
+      "nl": "perron",
+      "de": "Bahnsteig",
+      "af": "perron",
+      "nb": "plattform",
+      "is": "brautarpallur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "trunk",
+    "tier": "core",
+    "gloss": "trunk",
+    "forms": {
+      "en": "trunk",
+      "sv": "koffert",
+      "da": "Kuffert",
+      "nl": "koffer",
+      "de": "Koffer",
+      "af": "koffer",
+      "nb": "koffert",
+      "is": "koffort"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "ticket-return",
+    "tier": "core",
+    "gloss": "ticket (return)",
+    "forms": {
+      "en": "ticket (return)",
+      "sv": "retur",
+      "da": "retur",
+      "nl": "retour",
+      "de": "retour",
+      "af": "retoerkaartjie",
+      "nb": "returbillett",
+      "is": "farmiði fram og til baka"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

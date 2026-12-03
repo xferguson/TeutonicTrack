@@ -1,0 +1,230 @@
+[
+  {
+    "id": "lawyer",
+    "tier": "core",
+    "gloss": "lawyer",
+    "forms": {
+      "en": "lawyer",
+      "sv": "advokat",
+      "da": "Sagfører",
+      "nl": "advocaat",
+      "de": "Rechtsanwalt",
+      "af": "prokureur",
+      "nb": "advokat",
+      "is": "lögfræðingur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "singer",
+    "tier": "core",
+    "gloss": "singer",
+    "forms": {
+      "en": "singer",
+      "sv": "sängare",
+      "da": "Sanger",
+      "nl": "zanger",
+      "de": "Sänger",
+      "af": "sanger",
+      "nb": "sanger",
+      "is": "söngvari"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "officer",
+    "tier": "core",
+    "gloss": "officer",
+    "forms": {
+      "en": "officer",
+      "sv": "officer",
+      "da": "Officer",
+      "nl": "officier",
+      "de": "Offizier",
+      "af": "offisier",
+      "nb": "offiser",
+      "is": "liðsforingi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "soldier",
+    "tier": "core",
+    "gloss": "soldier",
+    "forms": {
+      "en": "soldier",
+      "sv": "soldat",
+      "da": "Soldat",
+      "nl": "soldaat",
+      "de": "Soldat",
+      "af": "soldaat",
+      "nb": "soldat",
+      "is": "hermaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "engineer",
+    "tier": "core",
+    "gloss": "engineer",
+    "forms": {
+      "en": "engineer",
+      "sv": "ingenjör",
+      "da": "Ingeniør",
+      "nl": "ingenieur",
+      "de": "Ingenieur",
+      "af": "ingenieur",
+      "nb": "ingeniør",
+      "is": "verkfræðingur"
+    },
+    "rules": {
+      "nl": [
+        "ee-ie"
+      ],
+      "de": [
+        "ee-ie"
+      ],
+      "af": [
+        "ee-ie"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "nurse",
+    "tier": "core",
+    "gloss": "nurse",
+    "forms": {
+      "en": "nurse",
+      "sv": "sjuksköterska",
+      "da": "Sygeplejerske",
+      "nl": "verpleegster",
+      "de": "Krankenschwester",
+      "af": "verpleegster",
+      "nb": "sykepleier",
+      "is": "hjúkrunarfræðingur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "official",
+    "tier": "core",
+    "gloss": "official",
+    "forms": {
+      "en": "official",
+      "sv": "ämbetsman",
+      "da": "Embedsmand",
+      "nl": "ambtenaar",
+      "de": "Beamte",
+      "af": "amptenaar",
+      "nb": "embetsmann",
+      "is": "embættismaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "peasant",
+    "tier": "core",
+    "gloss": "peasant",
+    "forms": {
+      "en": "peasant",
+      "sv": "bonde",
+      "da": "Bonde",
+      "nl": "boer",
+      "de": "Bauer",
+      "af": "boer",
+      "nb": "bonde",
+      "is": "bóndi"
+    },
+    "rules": {
+      "de": [
+        "ea-au"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "caf",
+    "tier": "core",
+    "gloss": "café",
+    "forms": {
+      "en": "café",
+      "sv": "café",
+      "da": "Kafé",
+      "nl": "café",
+      "de": "Café",
+      "af": "kafee",
+      "nb": "kafé",
+      "is": "kaffihús"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
+    }
+  }
+]

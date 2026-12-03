@@ -1,0 +1,167 @@
+[
+  {
+    "id": "to-astonish",
+    "tier": "core",
+    "gloss": "to astonish",
+    "forms": {
+      "en": "to astonish",
+      "sv": "förvåna",
+      "da": "forbavse",
+      "nl": "verbazen",
+      "de": "überraschen",
+      "af": "verbaas",
+      "nb": "forbause",
+      "is": "undra"
+    },
+    "rules": {
+      "de": [
+        "sh-sch"
+      ]
+    }
+  },
+  {
+    "id": "to-plow",
+    "tier": "core",
+    "gloss": "to plow",
+    "forms": {
+      "en": "to plow",
+      "sv": "plöja",
+      "da": "pløje",
+      "nl": "ploegen",
+      "de": "pflügen",
+      "af": "ploeg",
+      "nb": "pløye",
+      "is": "plægja"
+    },
+    "rules": {
+      "de": [
+        "p-pf"
+      ]
+    }
+  },
+  {
+    "id": "to-sigh",
+    "tier": "core",
+    "gloss": "to sigh",
+    "forms": {
+      "en": "to sigh",
+      "sv": "sucka",
+      "da": "sukke",
+      "nl": "zuchten",
+      "de": "seufzen",
+      "af": "sug",
+      "nb": "sukke",
+      "is": "andvarpa"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    }
+  },
+  {
+    "id": "to-inflate",
+    "tier": "core",
+    "gloss": "to inflate",
+    "forms": {
+      "en": "to inflate",
+      "sv": "uppblåsa",
+      "da": "opblæse",
+      "nl": "opblazen",
+      "de": "aufblasen",
+      "af": "opblaas",
+      "nb": "blåse opp",
+      "is": "blása upp"
+    },
+    "rules": {
+      "de": [
+        "t-ss"
+      ]
+    }
+  },
+  {
+    "id": "to-quarrel",
+    "tier": "core",
+    "gloss": "to quarrel",
+    "forms": {
+      "en": "to quarrel",
+      "sv": "gräla",
+      "da": "skændes",
+      "nl": "twisten",
+      "de": "zanken",
+      "af": "twis",
+      "nb": "krangle",
+      "is": "rífast"
+    }
+  },
+  {
+    "id": "to-omit",
+    "tier": "core",
+    "gloss": "to omit",
+    "forms": {
+      "en": "to omit",
+      "sv": "utelemna",
+      "da": "udelade",
+      "nl": "weglaten",
+      "de": "auslassen",
+      "af": "weglaat",
+      "nb": "utelate",
+      "is": "fella niður"
+    },
+    "rules": {
+      "de": [
+        "t-ss"
+      ]
+    }
+  },
+  {
+    "id": "to-thunder",
+    "tier": "core",
+    "gloss": "to thunder",
+    "forms": {
+      "en": "to thunder",
+      "sv": "åska",
+      "da": "tordne",
+      "nl": "donderen",
+      "de": "donnern",
+      "af": "donder",
+      "nb": "tordne",
+      "is": "þruma"
+    },
+    "rules": {
+      "da": [
+        "th-t"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-t"
+      ],
+      "is": [
+        "th-thorn"
+      ]
+    }
+  },
+  {
+    "id": "to-excite",
+    "tier": "core",
+    "gloss": "to excite",
+    "forms": {
+      "en": "to excite",
+      "sv": "uppega",
+      "da": "pirre",
+      "nl": "opwinden",
+      "de": "aufregen",
+      "af": "opwin",
+      "nb": "begeistre",
+      "is": "æsa"
+    }
+  }
+]

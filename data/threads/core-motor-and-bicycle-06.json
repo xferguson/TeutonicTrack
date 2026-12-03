@@ -1,0 +1,201 @@
+[
+  {
+    "id": "license-plate",
+    "tier": "core",
+    "gloss": "license plate",
+    "forms": {
+      "en": "license plate",
+      "sv": "nummerplåt",
+      "da": "Nummerplade",
+      "nl": "nummerbord",
+      "de": "Nummernschild",
+      "af": "nommerplaat",
+      "nb": "registreringsskilt",
+      "is": "númeraplata"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "piston",
+    "tier": "core",
+    "gloss": "piston",
+    "forms": {
+      "en": "piston",
+      "sv": "pistong",
+      "da": "Stempel",
+      "nl": "piston",
+      "de": "Kolben",
+      "af": "suier",
+      "nb": "stempel",
+      "is": "stimpill"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "headlight",
+    "tier": "core",
+    "gloss": "headlight",
+    "forms": {
+      "en": "headlight",
+      "sv": "strålkastare",
+      "da": "Forlygte",
+      "nl": "koplicht",
+      "de": "Scheinwerfer",
+      "af": "koplig",
+      "nb": "frontlykt",
+      "is": "framljós"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "crossroad",
+    "tier": "core",
+    "gloss": "crossroad",
+    "forms": {
+      "en": "crossroad",
+      "sv": "korsväg",
+      "da": "Korsvej",
+      "nl": "kruispunt",
+      "de": "Strassenkreuzung",
+      "af": "kruispad",
+      "nb": "veikryss",
+      "is": "gatnamót"
+    },
+    "rules": {
+      "da": [
+        "o-e"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "n",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "bumper",
+    "tier": "core",
+    "gloss": "bumper",
+    "forms": {
+      "en": "bumper",
+      "sv": "koffångare",
+      "da": "Kofanger",
+      "nl": "schokbreker",
+      "de": "Stossfänger",
+      "af": "stootskraper",
+      "nb": "støtfanger",
+      "is": "stuðari"
+    },
+    "rules": {
+      "de": [
+        "umlaut-e-ae"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "carburetor",
+    "tier": "core",
+    "gloss": "carburetor",
+    "forms": {
+      "en": "carburetor",
+      "sv": "förgasare",
+      "da": "Karburator",
+      "nl": "carburator",
+      "de": "Vergaser",
+      "af": "vergasser",
+      "nb": "forgasser",
+      "is": "blöndungur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "mudguard",
+    "tier": "core",
+    "gloss": "mudguard",
+    "forms": {
+      "en": "mudguard",
+      "sv": "stänkskärm",
+      "da": "Stænkskærm",
+      "nl": "spatbord",
+      "de": "Kotflügel",
+      "af": "modderskerm",
+      "nb": "skjerm",
+      "is": "aurhlíf"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "horsepower",
+    "tier": "core",
+    "gloss": "horsepower",
+    "forms": {
+      "en": "horsepower",
+      "sv": "hästkraft",
+      "da": "Hestekraft",
+      "nl": "paardekracht",
+      "de": "Pferdestärke",
+      "af": "perdekrag",
+      "nb": "hestekraft",
+      "is": "hestafl"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  }
+]

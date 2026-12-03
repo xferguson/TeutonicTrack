@@ -1,0 +1,220 @@
+[
+  {
+    "id": "bat",
+    "tier": "core",
+    "gloss": "bat",
+    "forms": {
+      "en": "bat",
+      "sv": "flädermus",
+      "da": "Flagermus",
+      "nl": "vleermuis",
+      "de": "Fledermaus",
+      "af": "vlermuis",
+      "nb": "flaggermus",
+      "is": "leðurblaka"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "fur",
+    "tier": "core",
+    "gloss": "fur",
+    "forms": {
+      "en": "fur",
+      "sv": "päls",
+      "da": "Pels",
+      "nl": "pels",
+      "de": "Pelz",
+      "af": "pels",
+      "nb": "pels",
+      "is": "feldur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "hare",
+    "tier": "core",
+    "gloss": "hare",
+    "forms": {
+      "en": "hare",
+      "sv": "hare",
+      "da": "Hare",
+      "nl": "haas",
+      "de": "Hase",
+      "af": "haas",
+      "nb": "hare",
+      "is": "héri"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "donkey",
+    "tier": "core",
+    "gloss": "donkey",
+    "forms": {
+      "en": "donkey",
+      "sv": "åsna",
+      "da": "Æsel",
+      "nl": "ezel",
+      "de": "Esel",
+      "af": "donkie",
+      "nb": "esel",
+      "is": "asni"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "worm",
+    "tier": "core",
+    "gloss": "worm",
+    "forms": {
+      "en": "worm",
+      "sv": "mask",
+      "da": "Orm",
+      "nl": "worm",
+      "de": "Wurm",
+      "af": "wurm",
+      "nb": "orm",
+      "is": "ormur"
+    },
+    "rules": {
+      "da": [
+        "w-loss"
+      ],
+      "nb": [
+        "w-loss"
+      ],
+      "is": [
+        "w-loss"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "sole-2",
+    "tier": "core",
+    "gloss": "sole (2)",
+    "forms": {
+      "en": "sole (2)",
+      "sv": "sjötunga",
+      "da": "Tunge",
+      "nl": "tong",
+      "de": "Seezunge",
+      "af": "tongvis",
+      "nb": "tunge",
+      "is": "sólflúra"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "goose",
+    "tier": "core",
+    "gloss": "goose",
+    "forms": {
+      "en": "goose",
+      "sv": "gås",
+      "da": "Gås",
+      "nl": "gans",
+      "de": "Gans",
+      "af": "gans",
+      "nb": "gås",
+      "is": "gæs"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "pigeon",
+    "tier": "core",
+    "gloss": "pigeon",
+    "forms": {
+      "en": "pigeon",
+      "sv": "duva",
+      "da": "Due",
+      "nl": "duif",
+      "de": "Taube",
+      "af": "duif",
+      "nb": "due",
+      "is": "dúfa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "owl",
+    "tier": "core",
+    "gloss": "owl",
+    "forms": {
+      "en": "owl",
+      "sv": "uggla",
+      "da": "Ugle",
+      "nl": "uil",
+      "de": "Eule",
+      "af": "uil",
+      "nb": "ugle",
+      "is": "ugla"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

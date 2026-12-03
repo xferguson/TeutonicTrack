@@ -1,0 +1,217 @@
+[
+  {
+    "id": "bank",
+    "tier": "core",
+    "gloss": "bank",
+    "forms": {
+      "en": "bank",
+      "sv": "bank",
+      "da": "Bank",
+      "nl": "bank",
+      "de": "Bank",
+      "af": "bank",
+      "nb": "bank",
+      "is": "banki"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "doctor",
+    "tier": "core",
+    "gloss": "doctor",
+    "forms": {
+      "en": "doctor",
+      "sv": "läkare",
+      "da": "Læge",
+      "nl": "dokter",
+      "de": "Arzt",
+      "af": "dokter",
+      "nb": "lege",
+      "is": "læknir"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "judge",
+    "tier": "core",
+    "gloss": "judge",
+    "forms": {
+      "en": "judge",
+      "sv": "domare",
+      "da": "Dommer",
+      "nl": "rechter",
+      "de": "Richter",
+      "af": "regter",
+      "nb": "dommer",
+      "is": "dómari"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ],
+      "af": [
+        "dge-gg"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "shop",
+    "tier": "core",
+    "gloss": "shop",
+    "forms": {
+      "en": "shop",
+      "sv": "butik",
+      "da": "Butik",
+      "nl": "winkel",
+      "de": "Laden",
+      "af": "winkel",
+      "nb": "butikk",
+      "is": "verslun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "author",
+    "tier": "core",
+    "gloss": "author",
+    "forms": {
+      "en": "author",
+      "sv": "författare",
+      "da": "Forfatter",
+      "nl": "schrijver",
+      "de": "Schriftsteller",
+      "af": "skrywer",
+      "nb": "forfatter",
+      "is": "rithöfundur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "teacher",
+    "tier": "core",
+    "gloss": "teacher",
+    "forms": {
+      "en": "teacher",
+      "sv": "lärare",
+      "da": "Lærer",
+      "nl": "onderwijzer",
+      "de": "Lehrer",
+      "af": "onderwyser",
+      "nb": "lærer",
+      "is": "kennari"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "actor",
+    "tier": "core",
+    "gloss": "actor",
+    "forms": {
+      "en": "actor",
+      "sv": "skådespelare",
+      "da": "Skuespiller",
+      "nl": "tooneelspeler",
+      "de": "Schauspieler",
+      "af": "akteur",
+      "nb": "skuespiller",
+      "is": "leikari"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "customer",
+    "tier": "core",
+    "gloss": "customer",
+    "forms": {
+      "en": "customer",
+      "sv": "kund",
+      "da": "Kunde",
+      "nl": "klant",
+      "de": "Kunde",
+      "af": "klant",
+      "nb": "kunde",
+      "is": "viðskiptavinur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "journalist",
+    "tier": "core",
+    "gloss": "journalist",
+    "forms": {
+      "en": "journalist",
+      "sv": "journalist",
+      "da": "Journalist",
+      "nl": "journalist",
+      "de": "Journalist",
+      "af": "joernalis",
+      "nb": "journalist",
+      "is": "blaðamaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

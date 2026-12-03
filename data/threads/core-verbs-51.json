@@ -1,0 +1,122 @@
+[
+  {
+    "id": "to-restrict",
+    "tier": "core",
+    "gloss": "to restrict",
+    "forms": {
+      "en": "to restrict",
+      "sv": "inskränka",
+      "da": "indskrænke",
+      "nl": "beperken",
+      "de": "einschränken",
+      "af": "beperk",
+      "nb": "begrense",
+      "is": "takmarka"
+    }
+  },
+  {
+    "id": "to-nurse",
+    "tier": "core",
+    "gloss": "to nurse",
+    "forms": {
+      "en": "to nurse",
+      "sv": "sköta",
+      "da": "pleje",
+      "nl": "verplegen",
+      "de": "pflegen",
+      "af": "verpleeg",
+      "nb": "pleie",
+      "is": "hjúkra"
+    }
+  },
+  {
+    "id": "to-swear-curse",
+    "tier": "core",
+    "gloss": "to swear (curse)",
+    "forms": {
+      "en": "to swear (curse)",
+      "sv": "svära",
+      "da": "bande",
+      "nl": "vloeken",
+      "de": "fluchen",
+      "af": "vloek",
+      "nb": "banne",
+      "is": "blóta"
+    }
+  },
+  {
+    "id": "to-discharge",
+    "tier": "core",
+    "gloss": "to discharge",
+    "forms": {
+      "en": "to discharge",
+      "sv": "afskeda",
+      "da": "afskedige",
+      "nl": "ontslaan",
+      "de": "entlassen",
+      "af": "ontslaan",
+      "nb": "avskjedige",
+      "is": "reka"
+    }
+  },
+  {
+    "id": "to-educate",
+    "tier": "core",
+    "gloss": "to educate",
+    "forms": {
+      "en": "to educate",
+      "sv": "uppfostra",
+      "da": "opdrage",
+      "nl": "opvoeden",
+      "de": "erziehen",
+      "af": "opvoed",
+      "nb": "oppdra",
+      "is": "ala upp"
+    }
+  },
+  {
+    "id": "to-insure",
+    "tier": "core",
+    "gloss": "to insure",
+    "forms": {
+      "en": "to insure",
+      "sv": "försäkra",
+      "da": "forsikre",
+      "nl": "verzekeren",
+      "de": "versichern",
+      "af": "verseker",
+      "nb": "forsikre",
+      "is": "tryggja"
+    }
+  },
+  {
+    "id": "to-reward",
+    "tier": "core",
+    "gloss": "to reward",
+    "forms": {
+      "en": "to reward",
+      "sv": "belöna",
+      "da": "belønne",
+      "nl": "beloonen",
+      "de": "belohnen",
+      "af": "beloon",
+      "nb": "belønne",
+      "is": "verðlauna"
+    }
+  },
+  {
+    "id": "to-unpack",
+    "tier": "core",
+    "gloss": "to unpack",
+    "forms": {
+      "en": "to unpack",
+      "sv": "packa upp",
+      "da": "pakke ud",
+      "nl": "uitpakken",
+      "de": "auspacken",
+      "af": "uitpak",
+      "nb": "pakke ut",
+      "is": "taka upp úr"
+    }
+  }
+]

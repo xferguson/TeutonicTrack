@@ -1,0 +1,237 @@
+[
+  {
+    "id": "clergyman",
+    "tier": "core",
+    "gloss": "clergyman",
+    "forms": {
+      "en": "clergyman",
+      "sv": "präst",
+      "da": "Præst",
+      "nl": "geestelijke",
+      "de": "Pfarrer",
+      "af": "predikant",
+      "nb": "prest",
+      "is": "prestur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "musician",
+    "tier": "core",
+    "gloss": "musician",
+    "forms": {
+      "en": "musician",
+      "sv": "musiker",
+      "da": "Musiker",
+      "nl": "muzikant",
+      "de": "Musiker",
+      "af": "musikant",
+      "nb": "musiker",
+      "is": "tónlistarmaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "painter",
+    "tier": "core",
+    "gloss": "painter",
+    "forms": {
+      "en": "painter",
+      "sv": "målare",
+      "da": "Maler",
+      "nl": "schilder",
+      "de": "Maler",
+      "af": "skilder",
+      "nb": "maler",
+      "is": "málari"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "baker",
+    "tier": "core",
+    "gloss": "baker",
+    "forms": {
+      "en": "baker",
+      "sv": "bagare",
+      "da": "Bager",
+      "nl": "bakker",
+      "de": "Bäcker",
+      "af": "bakker",
+      "nb": "baker",
+      "is": "bakari"
+    },
+    "rules": {
+      "da": [
+        "k-g"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "photographer",
+    "tier": "core",
+    "gloss": "photographer",
+    "forms": {
+      "en": "photographer",
+      "sv": "fotograf",
+      "da": "Fotograf",
+      "nl": "fotograaf",
+      "de": "Photograph",
+      "af": "fotograaf",
+      "nb": "fotograf",
+      "is": "ljósmyndari"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "smith",
+    "tier": "core",
+    "gloss": "smith",
+    "forms": {
+      "en": "smith",
+      "sv": "smed",
+      "da": "Smed",
+      "nl": "smid",
+      "de": "Schmied",
+      "af": "smid",
+      "nb": "smed",
+      "is": "smiður"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "workman",
+    "tier": "core",
+    "gloss": "workman",
+    "forms": {
+      "en": "workman",
+      "sv": "arbetare",
+      "da": "Arbejder",
+      "nl": "arbeider",
+      "de": "Arbeiter",
+      "af": "werker",
+      "nb": "arbeider",
+      "is": "verkamaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "dentist",
+    "tier": "core",
+    "gloss": "dentist",
+    "forms": {
+      "en": "dentist",
+      "sv": "tandläkare",
+      "da": "Tandlæge",
+      "nl": "tandarts",
+      "de": "Zahnarzt",
+      "af": "tandarts",
+      "nb": "tannlege",
+      "is": "tannlæknir"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "traveler",
+    "tier": "core",
+    "gloss": "traveler",
+    "forms": {
+      "en": "traveler",
+      "sv": "resande",
+      "da": "Rejsende",
+      "nl": "reiziger",
+      "de": "Reisende",
+      "af": "reisiger",
+      "nb": "reisende",
+      "is": "ferðamaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

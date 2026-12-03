@@ -1,0 +1,238 @@
+[
+  {
+    "id": "ice-cream",
+    "tier": "core",
+    "gloss": "ice cream",
+    "forms": {
+      "en": "ice cream",
+      "sv": "glace",
+      "da": "Is",
+      "nl": "roomijs",
+      "de": "Eis",
+      "af": "roomys",
+      "nb": "iskrem",
+      "is": "ís"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "ham",
+    "tier": "core",
+    "gloss": "ham",
+    "forms": {
+      "en": "ham",
+      "sv": "skinka",
+      "da": "Skinke",
+      "nl": "ham",
+      "de": "Schinken",
+      "af": "ham",
+      "nb": "skinke",
+      "is": "skinka"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "flour",
+    "tier": "core",
+    "gloss": "flour",
+    "forms": {
+      "en": "flour",
+      "sv": "mjöl",
+      "da": "Mel",
+      "nl": "meel",
+      "de": "Mehl",
+      "af": "meel",
+      "nb": "mel",
+      "is": "mjöl"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "honey",
+    "tier": "core",
+    "gloss": "honey",
+    "forms": {
+      "en": "honey",
+      "sv": "honing",
+      "da": "Honning",
+      "nl": "honing",
+      "de": "Honig",
+      "af": "heuning",
+      "nb": "honning",
+      "is": "hunang"
+    },
+    "rules": {
+      "de": [
+        "ay-ag"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "midday-meal",
+    "tier": "core",
+    "gloss": "midday meal",
+    "forms": {
+      "en": "midday meal",
+      "sv": "middag",
+      "da": "Middag",
+      "nl": "middagmaal",
+      "de": "Mittagessen",
+      "af": "middagete",
+      "nb": "middag",
+      "is": "hádegismatur"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "da": [
+        "ay-ag"
+      ],
+      "nl": [
+        "ay-ag"
+      ],
+      "de": [
+        "d-t",
+        "ay-ag"
+      ],
+      "af": [
+        "ay-ag"
+      ],
+      "nb": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "pork",
+    "tier": "core",
+    "gloss": "pork",
+    "forms": {
+      "en": "pork",
+      "sv": "fläsk",
+      "da": "Svinekød",
+      "nl": "varkensvleesch",
+      "de": "Schweinefleisch",
+      "af": "varkvleis",
+      "nb": "svinekjøtt",
+      "is": "svínakjöt"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "mustard",
+    "tier": "core",
+    "gloss": "mustard",
+    "forms": {
+      "en": "mustard",
+      "sv": "senap",
+      "da": "Sennep",
+      "nl": "mosterd",
+      "de": "Senf",
+      "af": "mosterd",
+      "nb": "sennep",
+      "is": "sinnep"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "jam",
+    "tier": "core",
+    "gloss": "jam",
+    "forms": {
+      "en": "jam",
+      "sv": "sylt",
+      "da": "Syltetøj",
+      "nl": "jam",
+      "de": "Konfitüre",
+      "af": "konfyt",
+      "nb": "syltetøy",
+      "is": "sulta"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "beef",
+    "tier": "core",
+    "gloss": "beef",
+    "forms": {
+      "en": "beef",
+      "sv": "oxkött",
+      "da": "Oksekød",
+      "nl": "rundvleesch",
+      "de": "Rindfleisch",
+      "af": "beesvleis",
+      "nb": "oksekjøtt",
+      "is": "nautakjöt"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  }
+]

@@ -1,0 +1,245 @@
+[
+  {
+    "id": "beetle",
+    "tier": "core",
+    "gloss": "beetle",
+    "forms": {
+      "en": "beetle",
+      "sv": "skalbagge",
+      "da": "Bille",
+      "nl": "tor",
+      "de": "Käfer",
+      "af": "kewer",
+      "nb": "bille",
+      "is": "bjalla"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "turkey",
+    "tier": "core",
+    "gloss": "turkey",
+    "forms": {
+      "en": "turkey",
+      "sv": "kalkon",
+      "da": "Kalkun",
+      "nl": "kalkoen",
+      "de": "Truthahn",
+      "af": "kalkoen",
+      "nb": "kalkun",
+      "is": "kalkúnn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "herring",
+    "tier": "core",
+    "gloss": "herring",
+    "forms": {
+      "en": "herring",
+      "sv": "sill",
+      "da": "Sild",
+      "nl": "haring",
+      "de": "Hering",
+      "af": "haring",
+      "nb": "sild",
+      "is": "síld"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "fin",
+    "tier": "core",
+    "gloss": "fin",
+    "forms": {
+      "en": "fin",
+      "sv": "fena",
+      "da": "Finne",
+      "nl": "vin",
+      "de": "Flosse",
+      "af": "vin",
+      "nb": "finne",
+      "is": "ugga"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "hoof",
+    "tier": "core",
+    "gloss": "hoof",
+    "forms": {
+      "en": "hoof",
+      "sv": "hov",
+      "da": "Hov",
+      "nl": "hoef",
+      "de": "Huf",
+      "af": "hoef",
+      "nb": "hov",
+      "is": "hófur"
+    },
+    "rules": {
+      "sv": [
+        "oo-o"
+      ],
+      "da": [
+        "oo-o"
+      ],
+      "nl": [
+        "oo-oe"
+      ],
+      "de": [
+        "oo-u"
+      ],
+      "af": [
+        "oo-oe"
+      ],
+      "nb": [
+        "oo-o"
+      ],
+      "is": [
+        "oo-o-acute"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "beak",
+    "tier": "core",
+    "gloss": "beak",
+    "forms": {
+      "en": "beak",
+      "sv": "näbb",
+      "da": "Næb",
+      "nl": "bek",
+      "de": "Schnabel",
+      "af": "snawel",
+      "nb": "nebb",
+      "is": "goggur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "calf-2",
+    "tier": "core",
+    "gloss": "calf (2)",
+    "forms": {
+      "en": "calf (2)",
+      "sv": "kalv",
+      "da": "Kalv",
+      "nl": "kalf",
+      "de": "Kalb",
+      "af": "kalf",
+      "nb": "kalv",
+      "is": "kálfur"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "badger",
+    "tier": "core",
+    "gloss": "badger",
+    "forms": {
+      "en": "badger",
+      "sv": "grävling",
+      "da": "Grævling",
+      "nl": "das",
+      "de": "Dachs",
+      "af": "ratel",
+      "nb": "grevling",
+      "is": "greifingi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "lobster",
+    "tier": "core",
+    "gloss": "lobster",
+    "forms": {
+      "en": "lobster",
+      "sv": "hummer",
+      "da": "Hummer",
+      "nl": "kreeft",
+      "de": "Hummer",
+      "af": "kreef",
+      "nb": "hummer",
+      "is": "humar"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

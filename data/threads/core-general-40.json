@@ -1,0 +1,203 @@
+[
+  {
+    "id": "detail",
+    "tier": "core",
+    "gloss": "detail",
+    "forms": {
+      "en": "detail",
+      "sv": "detalj",
+      "da": "Enkelthed",
+      "nl": "detail",
+      "de": "Einzelheit",
+      "af": "detail",
+      "nb": "detalj",
+      "is": "smáatriði"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "expansion",
+    "tier": "core",
+    "gloss": "expansion",
+    "forms": {
+      "en": "expansion",
+      "sv": "utvidgning",
+      "da": "Udvidelse",
+      "nl": "uitzetting",
+      "de": "Ausdehnung",
+      "af": "uitbreiding",
+      "nb": "utvidelse",
+      "is": "útþensla"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "lesson",
+    "tier": "core",
+    "gloss": "lesson",
+    "forms": {
+      "en": "lesson",
+      "sv": "lexa",
+      "da": "Lektie",
+      "nl": "les",
+      "de": "Lektion",
+      "af": "les",
+      "nb": "leksjon",
+      "is": "kennslustund"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "invention",
+    "tier": "core",
+    "gloss": "invention",
+    "forms": {
+      "en": "invention",
+      "sv": "uppfinning",
+      "da": "Opfindelse",
+      "nl": "uitvinding",
+      "de": "Erfindung",
+      "af": "uitvinding",
+      "nb": "oppfinnelse",
+      "is": "uppfinning"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "ray",
+    "tier": "core",
+    "gloss": "ray",
+    "forms": {
+      "en": "ray",
+      "sv": "stråle",
+      "da": "Stråle",
+      "nl": "straal",
+      "de": "Strahl",
+      "af": "straal",
+      "nb": "stråle",
+      "is": "geisli"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "sympathy",
+    "tier": "core",
+    "gloss": "sympathy",
+    "forms": {
+      "en": "sympathy",
+      "sv": "medlidande",
+      "da": "Medlidenhed",
+      "nl": "medelijden",
+      "de": "Mitleid",
+      "af": "medelye",
+      "nb": "medlidenhet",
+      "is": "samúð"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ],
+      "is": [
+        "th-eth"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "suspicion",
+    "tier": "core",
+    "gloss": "suspicion",
+    "forms": {
+      "en": "suspicion",
+      "sv": "misstanke",
+      "da": "Mistanke",
+      "nl": "achterdocht",
+      "de": "Verdacht",
+      "af": "agterdog",
+      "nb": "mistanke",
+      "is": "grunur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "recollection",
+    "tier": "core",
+    "gloss": "recollection",
+    "forms": {
+      "en": "recollection",
+      "sv": "erinring",
+      "da": "Erindring",
+      "nl": "herinnering",
+      "de": "Erinnerung",
+      "af": "herinnering",
+      "nb": "erindring",
+      "is": "minning"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

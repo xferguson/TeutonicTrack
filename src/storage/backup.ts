@@ -1,7 +1,7 @@
 import { DB_VERSION, getDB, type StoreName } from './db';
 
 /** Every store included in backups. Keep in sync with TeutonicDB. */
-const STORES: StoreName[] = ['settings'];
+const STORES: StoreName[] = ['settings', 'cards', 'journey', 'tapestry', 'ruleExposure', 'rulebook', 'drift'];
 
 export interface Backup {
   app: 'teutonictrack';
@@ -46,4 +46,9 @@ export async function requestPersistentStorage(): Promise<boolean> {
   if (!navigator.storage?.persist) return false;
   if (await navigator.storage.persisted()) return true;
   return navigator.storage.persist();
+}
+
+/** Whether the browser has granted persistent storage (does not prompt). */
+export async function isStoragePersisted(): Promise<boolean> {
+  return (await navigator.storage?.persisted?.()) ?? false;
 }

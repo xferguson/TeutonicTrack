@@ -1,0 +1,196 @@
+[
+  {
+    "id": "laziness",
+    "tier": "core",
+    "gloss": "laziness",
+    "forms": {
+      "en": "laziness",
+      "sv": "lättja",
+      "da": "Dovenskab",
+      "nl": "luiheid",
+      "de": "Trägheit",
+      "af": "luiheid",
+      "nb": "latskap",
+      "is": "leti"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "politeness",
+    "tier": "core",
+    "gloss": "politeness",
+    "forms": {
+      "en": "politeness",
+      "sv": "hövlighet",
+      "da": "Høflighed",
+      "nl": "beleefdheid",
+      "de": "Höflichkeit",
+      "af": "beleefdheid",
+      "nb": "høflighet",
+      "is": "kurteisi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "digestion",
+    "tier": "core",
+    "gloss": "digestion",
+    "forms": {
+      "en": "digestion",
+      "sv": "matsmältning",
+      "da": "Fordøjelse",
+      "nl": "spijsvertering",
+      "de": "Verdauung",
+      "af": "spysvertering",
+      "nb": "fordøyelse",
+      "is": "melting"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "vermin",
+    "tier": "core",
+    "gloss": "vermin",
+    "forms": {
+      "en": "vermin",
+      "sv": "ohyra",
+      "da": "Utøj",
+      "nl": "ongedierte",
+      "de": "Ungeziefer",
+      "af": "ongedierte",
+      "nb": "utøy",
+      "is": "meindýr"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "cowardice",
+    "tier": "core",
+    "gloss": "cowardice",
+    "forms": {
+      "en": "cowardice",
+      "sv": "feghet",
+      "da": "Fejghed",
+      "nl": "lafheid",
+      "de": "Feigheit",
+      "af": "lafhartigheid",
+      "nb": "feighet",
+      "is": "hugleysi"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "dryness",
+    "tier": "core",
+    "gloss": "dryness",
+    "forms": {
+      "en": "dryness",
+      "sv": "torrhet",
+      "da": "Tørhed",
+      "nl": "droogte",
+      "de": "Trockenheit",
+      "af": "droogte",
+      "nb": "tørrhet",
+      "is": "þurrkur"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "enmity",
+    "tier": "core",
+    "gloss": "enmity",
+    "forms": {
+      "en": "enmity",
+      "sv": "fiendskap",
+      "da": "Fjendskab",
+      "nl": "vijandschap",
+      "de": "Feindschaft",
+      "af": "vyandskap",
+      "nb": "fiendskap",
+      "is": "fjandskapur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "allusion",
+    "tier": "core",
+    "gloss": "allusion",
+    "forms": {
+      "en": "allusion",
+      "sv": "hänsyftning",
+      "da": "Hentydning",
+      "nl": "zinspeling",
+      "de": "Anspielung",
+      "af": "toespeling",
+      "nb": "antydning",
+      "is": "vísun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

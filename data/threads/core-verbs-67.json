@@ -1,0 +1,132 @@
+[
+  {
+    "id": "to-spit",
+    "tier": "core",
+    "gloss": "to spit",
+    "forms": {
+      "en": "to spit",
+      "sv": "spotta",
+      "da": "spytte",
+      "nl": "spuwen",
+      "de": "spucken",
+      "af": "spoeg",
+      "nb": "spytte",
+      "is": "spýta"
+    }
+  },
+  {
+    "id": "to-borrow",
+    "tier": "core",
+    "gloss": "to borrow",
+    "forms": {
+      "en": "to borrow",
+      "sv": "låna",
+      "da": "lanne",
+      "nl": "leenen",
+      "de": "borgen",
+      "af": "leen",
+      "nb": "låne",
+      "is": "fá lánað"
+    },
+    "rules": {
+      "de": [
+        "ow-g"
+      ]
+    }
+  },
+  {
+    "id": "to-pump-inflate",
+    "tier": "core",
+    "gloss": "to pump (inflate)",
+    "forms": {
+      "en": "to pump (inflate)",
+      "sv": "pumpa upp",
+      "da": "oppumpe",
+      "nl": "oppompen",
+      "de": "aufpumpen",
+      "af": "oppomp",
+      "nb": "pumpe opp",
+      "is": "pumpa upp"
+    }
+  },
+  {
+    "id": "to-faint",
+    "tier": "core",
+    "gloss": "to faint",
+    "forms": {
+      "en": "to faint",
+      "sv": "svimma",
+      "da": "besvime",
+      "nl": "in onmacht vallen",
+      "de": "in Ohnmacht fallen",
+      "af": "flou val",
+      "nb": "besvime",
+      "is": "falla í yfirlið"
+    }
+  },
+  {
+    "id": "to-groan",
+    "tier": "core",
+    "gloss": "to groan",
+    "forms": {
+      "en": "to groan",
+      "sv": "stöna",
+      "da": "stønne",
+      "nl": "steunen",
+      "de": "stöhnen",
+      "af": "kreun",
+      "nb": "stønne",
+      "is": "stynja"
+    }
+  },
+  {
+    "id": "to-joke",
+    "tier": "core",
+    "gloss": "to joke",
+    "forms": {
+      "en": "to joke",
+      "sv": "skämta",
+      "da": "spøge",
+      "nl": "schertsen",
+      "de": "scherzen",
+      "af": "grap maak",
+      "nb": "spøke",
+      "is": "grínast"
+    },
+    "rules": {
+      "da": [
+        "k-g"
+      ]
+    }
+  },
+  {
+    "id": "to-subtract",
+    "tier": "core",
+    "gloss": "to subtract",
+    "forms": {
+      "en": "to subtract",
+      "sv": "afdraga",
+      "da": "fradrage",
+      "nl": "aftrekken",
+      "de": "abziehen",
+      "af": "aftrek",
+      "nb": "subtrahere",
+      "is": "draga frá"
+    }
+  },
+  {
+    "id": "to-oppress",
+    "tier": "core",
+    "gloss": "to oppress",
+    "forms": {
+      "en": "to oppress",
+      "sv": "förtrycka",
+      "da": "undertrykke",
+      "nl": "onderdrukken",
+      "de": "unterdrücken",
+      "af": "onderdruk",
+      "nb": "undertrykke",
+      "is": "kúga"
+    }
+  }
+]

@@ -1,0 +1,144 @@
+[
+  {
+    "id": "to-cost",
+    "tier": "core",
+    "gloss": "to cost",
+    "forms": {
+      "en": "to cost",
+      "sv": "kosta",
+      "da": "koste",
+      "nl": "kosten",
+      "de": "kosten",
+      "af": "kos",
+      "nb": "koste",
+      "is": "kosta"
+    }
+  },
+  {
+    "id": "to-beat",
+    "tier": "core",
+    "gloss": "to beat",
+    "forms": {
+      "en": "to beat",
+      "sv": "slå",
+      "da": "slå",
+      "nl": "slaan",
+      "de": "schlagen",
+      "af": "slaan",
+      "nb": "slå",
+      "is": "berja"
+    }
+  },
+  {
+    "id": "to-change-intrans",
+    "tier": "core",
+    "gloss": "to change (intrans.)",
+    "forms": {
+      "en": "to change (intrans.)",
+      "sv": "förändras",
+      "da": "forandre sig",
+      "nl": "veranderen",
+      "de": "sich verändern",
+      "af": "verander",
+      "nb": "endre seg",
+      "is": "breytast"
+    }
+  },
+  {
+    "id": "to-hit",
+    "tier": "core",
+    "gloss": "to hit",
+    "forms": {
+      "en": "to hit",
+      "sv": "träffa",
+      "da": "træffe",
+      "nl": "treffen",
+      "de": "treffen",
+      "af": "tref",
+      "nb": "treffe",
+      "is": "slá"
+    }
+  },
+  {
+    "id": "to-carry",
+    "tier": "core",
+    "gloss": "to carry",
+    "forms": {
+      "en": "to carry",
+      "sv": "bära",
+      "da": "bære",
+      "nl": "dragen",
+      "de": "tragen",
+      "af": "dra",
+      "nb": "bære",
+      "is": "bera"
+    }
+  },
+  {
+    "id": "drink",
+    "tier": "core",
+    "gloss": "to drink",
+    "forms": {
+      "en": "to drink",
+      "sv": "dricka",
+      "da": "drikke",
+      "nl": "drinken",
+      "de": "trinken",
+      "af": "drink",
+      "nb": "drikke",
+      "is": "drekka"
+    },
+    "rules": {
+      "sv": [
+        "nk-kk"
+      ],
+      "da": [
+        "nk-kk"
+      ],
+      "de": [
+        "d-t"
+      ],
+      "nb": [
+        "nk-kk"
+      ],
+      "is": [
+        "nk-kk"
+      ]
+    }
+  },
+  {
+    "id": "to-show",
+    "tier": "core",
+    "gloss": "to show",
+    "forms": {
+      "en": "to show",
+      "sv": "visa",
+      "da": "vise",
+      "nl": "toonen",
+      "de": "zeigen",
+      "af": "wys",
+      "nb": "vise",
+      "is": "sýna"
+    }
+  },
+  {
+    "id": "to-meet",
+    "tier": "core",
+    "gloss": "to meet",
+    "forms": {
+      "en": "to meet",
+      "sv": "möta",
+      "da": "møde",
+      "nl": "ontmoeten",
+      "de": "begegnen",
+      "af": "ontmoet",
+      "nb": "møte",
+      "is": "hitta"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ]
+    }
+  }
+]

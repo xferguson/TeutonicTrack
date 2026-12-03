@@ -1,0 +1,263 @@
+[
+  {
+    "id": "jug",
+    "tier": "core",
+    "gloss": "jug",
+    "forms": {
+      "en": "jug",
+      "sv": "kruka",
+      "da": "Kande",
+      "nl": "kruik",
+      "de": "Krug",
+      "af": "kan",
+      "nb": "mugge",
+      "is": "kanna"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "table-cloth",
+    "tier": "core",
+    "gloss": "table cloth",
+    "forms": {
+      "en": "table cloth",
+      "sv": "borddukk",
+      "da": "Borddug",
+      "nl": "tafellaken",
+      "de": "Tischtuch",
+      "af": "tafeldoek",
+      "nb": "duk",
+      "is": "dúkur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "frying-pan",
+    "tier": "core",
+    "gloss": "frying pan",
+    "forms": {
+      "en": "frying pan",
+      "sv": "stekpanna",
+      "da": "Stegepande",
+      "nl": "braadpan",
+      "de": "Bratpfanne",
+      "af": "braaipan",
+      "nb": "stekepanne",
+      "is": "steikarpanna"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "napkin",
+    "tier": "core",
+    "gloss": "napkin",
+    "forms": {
+      "en": "napkin",
+      "sv": "servet",
+      "da": "Serviet",
+      "nl": "servet",
+      "de": "Serviette",
+      "af": "servet",
+      "nb": "serviett",
+      "is": "servíetta"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "coffee-pot",
+    "tier": "core",
+    "gloss": "coffee pot",
+    "forms": {
+      "en": "coffee pot",
+      "sv": "kaffekanna",
+      "da": "Kaffekande",
+      "nl": "koffiepot",
+      "de": "Kaffeekanne",
+      "af": "koffiepot",
+      "nb": "kaffekanne",
+      "is": "kaffikanna"
+    },
+    "rules": {
+      "nl": [
+        "ee-ie"
+      ],
+      "af": [
+        "ee-ie"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "saucer",
+    "tier": "core",
+    "gloss": "saucer",
+    "forms": {
+      "en": "saucer",
+      "sv": "tefat",
+      "da": "Underkop",
+      "nl": "schoteltje",
+      "de": "Untertasse",
+      "af": "piering",
+      "nb": "skål",
+      "is": "undirskál"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "teapot",
+    "tier": "core",
+    "gloss": "teapot",
+    "forms": {
+      "en": "teapot",
+      "sv": "tekanna",
+      "da": "Tepotte",
+      "nl": "theepot",
+      "de": "Teekanne",
+      "af": "teepot",
+      "nb": "tekanne",
+      "is": "tekanna"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "tin-opener",
+    "tier": "core",
+    "gloss": "tin opener",
+    "forms": {
+      "en": "tin opener",
+      "sv": "burköppsnare",
+      "da": "Dåseoplukker",
+      "nl": "blikopener",
+      "de": "Büchsenöffner",
+      "af": "blikoopmaker",
+      "nb": "hermetikkåpner",
+      "is": "dósahnífur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "can-opener",
+    "tier": "core",
+    "gloss": "can opener",
+    "forms": {
+      "en": "can opener",
+      "sv": "burköpsnarre",
+      "da": "Dåseoplukker",
+      "nl": "blikopener",
+      "de": "Büchsenöffner",
+      "af": "blikopener",
+      "nb": "boksåpner",
+      "is": "dósaopnari"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "saucepan",
+    "tier": "core",
+    "gloss": "saucepan",
+    "forms": {
+      "en": "saucepan",
+      "sv": "kastrull",
+      "da": "Kasserolle",
+      "nl": "stoofpan",
+      "de": "Kochtopf",
+      "af": "kastrol",
+      "nb": "kasserolle",
+      "is": "pottur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "corkscrew",
+    "tier": "core",
+    "gloss": "corkscrew",
+    "forms": {
+      "en": "corkscrew",
+      "sv": "korkskruv",
+      "da": "Proptrækker",
+      "nl": "kurkentrekker",
+      "de": "Korkenzieher",
+      "af": "kurktrekker",
+      "nb": "korketrekker",
+      "is": "tappatogari"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

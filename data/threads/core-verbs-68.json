@@ -1,0 +1,154 @@
+[
+  {
+    "id": "to-underline",
+    "tier": "core",
+    "gloss": "to underline",
+    "forms": {
+      "en": "to underline",
+      "sv": "understryka",
+      "da": "understrege",
+      "nl": "onderstreepen",
+      "de": "unterstreichen",
+      "af": "onderstreep",
+      "nb": "understreke",
+      "is": "undirstrika"
+    },
+    "rules": {
+      "de": [
+        "i-ei"
+      ]
+    }
+  },
+  {
+    "id": "to-pretend",
+    "tier": "core",
+    "gloss": "to pretend",
+    "forms": {
+      "en": "to pretend",
+      "sv": "föregiva",
+      "da": "foregive",
+      "nl": "voorgeven",
+      "de": "vorgeben",
+      "af": "voorgee",
+      "nb": "late som",
+      "is": "þykjast"
+    }
+  },
+  {
+    "id": "to-become-engaged-to",
+    "tier": "core",
+    "gloss": "to become engaged to",
+    "forms": {
+      "en": "to become engaged to",
+      "sv": "förlovat sig med",
+      "da": "forlove sig med",
+      "nl": "zich verloven met",
+      "de": "sich berloben mit",
+      "af": "verloof",
+      "nb": "forlove seg",
+      "is": "trúlofast"
+    }
+  },
+  {
+    "id": "to-revise",
+    "tier": "core",
+    "gloss": "to revise",
+    "forms": {
+      "en": "to revise",
+      "sv": "revidera",
+      "da": "revidere",
+      "nl": "herzien",
+      "de": "revidieren",
+      "af": "hersien",
+      "nb": "revidere",
+      "is": "endurskoða"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nb": [
+        "i-i"
+      ]
+    }
+  },
+  {
+    "id": "to-absorb",
+    "tier": "core",
+    "gloss": "to absorb",
+    "forms": {
+      "en": "to absorb",
+      "sv": "insuga",
+      "da": "indsuge",
+      "nl": "opzuigen",
+      "de": "absorbieren",
+      "af": "absorbeer",
+      "nb": "absorbere",
+      "is": "draga í sig"
+    }
+  },
+  {
+    "id": "to-sin",
+    "tier": "core",
+    "gloss": "to sin",
+    "forms": {
+      "en": "to sin",
+      "sv": "synda",
+      "da": "synde",
+      "nl": "zondigen",
+      "de": "sündigen",
+      "af": "sondig",
+      "nb": "synde",
+      "is": "syndga"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    }
+  },
+  {
+    "id": "to-scatter",
+    "tier": "core",
+    "gloss": "to scatter",
+    "forms": {
+      "en": "to scatter",
+      "sv": "strö",
+      "da": "strø",
+      "nl": "strooien",
+      "de": "streuen",
+      "af": "strooi",
+      "nb": "strø",
+      "is": "strá"
+    }
+  },
+  {
+    "id": "to-whisper",
+    "tier": "core",
+    "gloss": "to whisper",
+    "forms": {
+      "en": "to whisper",
+      "sv": "viska",
+      "da": "hviske",
+      "nl": "fluisteren",
+      "de": "flüstern",
+      "af": "fluister",
+      "nb": "hviske",
+      "is": "hvísla"
+    },
+    "rules": {
+      "da": [
+        "wh-hv"
+      ],
+      "nb": [
+        "wh-hv"
+      ],
+      "is": [
+        "wh-hv"
+      ]
+    }
+  }
+]

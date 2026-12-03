@@ -1,0 +1,149 @@
+[
+  {
+    "id": "to-be-born",
+    "tier": "core",
+    "gloss": "to be born",
+    "forms": {
+      "en": "to be born",
+      "sv": "vara född",
+      "da": "være født",
+      "nl": "geboren zijn",
+      "de": "geboren werden",
+      "af": "gebore wees",
+      "nb": "bli født",
+      "is": "fæðast"
+    }
+  },
+  {
+    "id": "to-lead",
+    "tier": "core",
+    "gloss": "to lead",
+    "forms": {
+      "en": "to lead",
+      "sv": "föra",
+      "da": "føre",
+      "nl": "voeren",
+      "de": "führen",
+      "af": "lei",
+      "nb": "lede",
+      "is": "leiða"
+    },
+    "rules": {
+      "sv": [
+        "ea-o-umlaut"
+      ],
+      "da": [
+        "ea-o-umlaut"
+      ],
+      "is": [
+        "d-eth"
+      ]
+    }
+  },
+  {
+    "id": "to-be-worth",
+    "tier": "core",
+    "gloss": "to be worth",
+    "forms": {
+      "en": "to be worth",
+      "sv": "vara värd",
+      "da": "være værd",
+      "nl": "waard zijn",
+      "de": "wert sein",
+      "af": "werd wees",
+      "nb": "være verd",
+      "is": "vera þess virði"
+    }
+  },
+  {
+    "id": "to-travel",
+    "tier": "core",
+    "gloss": "to travel",
+    "forms": {
+      "en": "to travel",
+      "sv": "resa",
+      "da": "rejse",
+      "nl": "reizen",
+      "de": "reisen",
+      "af": "reis",
+      "nb": "reise",
+      "is": "ferðast"
+    }
+  },
+  {
+    "id": "to-fall",
+    "tier": "core",
+    "gloss": "to fall",
+    "forms": {
+      "en": "to fall",
+      "sv": "falla",
+      "da": "falde",
+      "nl": "vallen",
+      "de": "fallen",
+      "af": "val",
+      "nb": "falle",
+      "is": "falla"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "to-answer",
+    "tier": "core",
+    "gloss": "to answer",
+    "forms": {
+      "en": "to answer",
+      "sv": "svara",
+      "da": "svare",
+      "nl": "antwoorden",
+      "de": "antworten",
+      "af": "antwoord",
+      "nb": "svare",
+      "is": "svara"
+    }
+  },
+  {
+    "id": "to-fight",
+    "tier": "core",
+    "gloss": "to fight",
+    "forms": {
+      "en": "to fight",
+      "sv": "kämpa",
+      "da": "kæmpe",
+      "nl": "vechten",
+      "de": "kämpfen",
+      "af": "veg",
+      "nb": "kjempe",
+      "is": "berjast"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "to-remember",
+    "tier": "core",
+    "gloss": "to remember",
+    "forms": {
+      "en": "to remember",
+      "sv": "komma ihåg",
+      "da": "mindes",
+      "nl": "zich herinneren",
+      "de": "sich erinnern",
+      "af": "onthou",
+      "nb": "huske",
+      "is": "muna"
+    }
+  }
+]

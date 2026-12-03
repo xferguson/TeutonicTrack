@@ -1,0 +1,228 @@
+[
+  {
+    "id": "fever",
+    "tier": "core",
+    "gloss": "fever",
+    "forms": {
+      "en": "fever",
+      "sv": "feber",
+      "da": "Feber",
+      "nl": "koorts",
+      "de": "Fieber",
+      "af": "koors",
+      "nb": "feber",
+      "is": "hiti"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "shoulder",
+    "tier": "core",
+    "gloss": "shoulder",
+    "forms": {
+      "en": "shoulder",
+      "sv": "skuldra",
+      "da": "Skulder",
+      "nl": "schouder",
+      "de": "Schulter",
+      "af": "skouer",
+      "nb": "skulder",
+      "is": "öxl"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "nl": [
+        "sh-sch"
+      ],
+      "de": [
+        "d-t",
+        "sh-sch"
+      ],
+      "af": [
+        "sh-sk"
+      ],
+      "nb": [
+        "sh-sk"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "wound",
+    "tier": "core",
+    "gloss": "wound",
+    "forms": {
+      "en": "wound",
+      "sv": "sår",
+      "da": "Sår",
+      "nl": "wond",
+      "de": "Wunde",
+      "af": "wond",
+      "nb": "sår",
+      "is": "sár"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "beard",
+    "tier": "core",
+    "gloss": "beard",
+    "forms": {
+      "en": "beard",
+      "sv": "skägg",
+      "da": "Skæg",
+      "nl": "baard",
+      "de": "Bart",
+      "af": "baard",
+      "nb": "skjegg",
+      "is": "skegg"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "headache",
+    "tier": "core",
+    "gloss": "headache",
+    "forms": {
+      "en": "headache",
+      "sv": "huvudvärk",
+      "da": "Hovedpine",
+      "nl": "hoofdpijn",
+      "de": "Kopfschmerzen",
+      "af": "hoofpyn",
+      "nb": "hodepine",
+      "is": "höfuðverkur"
+    },
+    "rules": {
+      "nl": [
+        "ea-oo"
+      ],
+      "de": [
+        "ea-o"
+      ],
+      "af": [
+        "ea-oo"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "pl",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "belly",
+    "tier": "core",
+    "gloss": "belly",
+    "forms": {
+      "en": "belly",
+      "sv": "buk",
+      "da": "Bug",
+      "nl": "buik",
+      "de": "Bauch",
+      "af": "buik",
+      "nb": "mage",
+      "is": "kviður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "cold-noun",
+    "tier": "core",
+    "gloss": "cold (noun)",
+    "forms": {
+      "en": "cold (noun)",
+      "sv": "förkylning",
+      "da": "Forkølelse",
+      "nl": "verkoudheid",
+      "de": "Erkältung",
+      "af": "verkoue",
+      "nb": "forkjølelse",
+      "is": "kvef"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "calf",
+    "tier": "core",
+    "gloss": "calf",
+    "forms": {
+      "en": "calf",
+      "sv": "vad",
+      "da": "Læg",
+      "nl": "kuit",
+      "de": "Wade",
+      "af": "kuit",
+      "nb": "legg",
+      "is": "kálfi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

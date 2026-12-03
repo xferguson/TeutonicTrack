@@ -1,0 +1,205 @@
+[
+  {
+    "id": "swallow",
+    "tier": "core",
+    "gloss": "swallow",
+    "forms": {
+      "en": "swallow",
+      "sv": "svala",
+      "da": "Svale",
+      "nl": "zwaluw",
+      "de": "Schwalbe",
+      "af": "swaeltjie",
+      "nb": "svale",
+      "is": "svala"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "crab",
+    "tier": "core",
+    "gloss": "crab",
+    "forms": {
+      "en": "crab",
+      "sv": "krabba",
+      "da": "Krabbe",
+      "nl": "krab",
+      "de": "Krabbe",
+      "af": "krap",
+      "nb": "krabbe",
+      "is": "krabbi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "snail",
+    "tier": "core",
+    "gloss": "snail",
+    "forms": {
+      "en": "snail",
+      "sv": "snigel",
+      "da": "Snegl",
+      "nl": "slak",
+      "de": "Schnecke",
+      "af": "slak",
+      "nb": "snegle",
+      "is": "snigill"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "da": [
+        "ay-ag"
+      ],
+      "nb": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "crayfish",
+    "tier": "core",
+    "gloss": "crayfish",
+    "forms": {
+      "en": "crayfish",
+      "sv": "kräfta",
+      "da": "Krebs",
+      "nl": "kreeft",
+      "de": "Krebs",
+      "af": "kreef",
+      "nb": "kreps",
+      "is": "vatnahumar"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "crow",
+    "tier": "core",
+    "gloss": "crow",
+    "forms": {
+      "en": "crow",
+      "sv": "kråka",
+      "da": "Krage",
+      "nl": "kraai",
+      "de": "Krähe",
+      "af": "kraai",
+      "nb": "kråke",
+      "is": "kráka"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "caterpillar",
+    "tier": "core",
+    "gloss": "caterpillar",
+    "forms": {
+      "en": "caterpillar",
+      "sv": "larv",
+      "da": "Kålorm",
+      "nl": "rups",
+      "de": "Raupe",
+      "af": "ruspe",
+      "nb": "larve",
+      "is": "lirfa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "trout",
+    "tier": "core",
+    "gloss": "trout",
+    "forms": {
+      "en": "trout",
+      "sv": "forell",
+      "da": "Forel",
+      "nl": "forel",
+      "de": "Forelle",
+      "af": "forel",
+      "nb": "ørret",
+      "is": "silungur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "starling",
+    "tier": "core",
+    "gloss": "starling",
+    "forms": {
+      "en": "starling",
+      "sv": "stare",
+      "da": "Stær",
+      "nl": "spreeuw",
+      "de": "Star",
+      "af": "spreeu",
+      "nb": "stær",
+      "is": "starri"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

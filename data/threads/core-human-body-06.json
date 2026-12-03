@@ -1,0 +1,232 @@
+[
+  {
+    "id": "hip",
+    "tier": "core",
+    "gloss": "hip",
+    "forms": {
+      "en": "hip",
+      "sv": "höft",
+      "da": "Hofte",
+      "nl": "heup",
+      "de": "Hüfte",
+      "af": "heup",
+      "nb": "hofte",
+      "is": "mjöðm"
+    },
+    "rules": {
+      "de": [
+        "p-f"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "cough",
+    "tier": "core",
+    "gloss": "cough",
+    "forms": {
+      "en": "cough",
+      "sv": "hosta",
+      "da": "Hoste",
+      "nl": "hoest",
+      "de": "Husten",
+      "af": "hoes",
+      "nb": "hoste",
+      "is": "hósti"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "jaw",
+    "tier": "core",
+    "gloss": "jaw",
+    "forms": {
+      "en": "jaw",
+      "sv": "käft",
+      "da": "Kæbe",
+      "nl": "kaak",
+      "de": "Kiefer",
+      "af": "kaak",
+      "nb": "kjeve",
+      "is": "kjálki"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "toe",
+    "tier": "core",
+    "gloss": "toe",
+    "forms": {
+      "en": "toe",
+      "sv": "tå",
+      "da": "Tå",
+      "nl": "teen",
+      "de": "Zehe",
+      "af": "toon",
+      "nb": "tå",
+      "is": "tá"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "chin",
+    "tier": "core",
+    "gloss": "chin",
+    "forms": {
+      "en": "chin",
+      "sv": "haka",
+      "da": "Hage",
+      "nl": "kin",
+      "de": "Kinn",
+      "af": "ken",
+      "nb": "hake",
+      "is": "haka"
+    },
+    "rules": {
+      "nl": [
+        "ch-k"
+      ],
+      "de": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "tear",
+    "tier": "core",
+    "gloss": "tear",
+    "forms": {
+      "en": "tear",
+      "sv": "tår",
+      "da": "Tåre",
+      "nl": "traan",
+      "de": "Träne",
+      "af": "traan",
+      "nb": "tåre",
+      "is": "tár"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "lip",
+    "tier": "core",
+    "gloss": "lip",
+    "forms": {
+      "en": "lip",
+      "sv": "läpp",
+      "da": "Læbe",
+      "nl": "lip",
+      "de": "Lippe",
+      "af": "lip",
+      "nb": "leppe",
+      "is": "vör"
+    },
+    "rules": {
+      "da": [
+        "p-b"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "nail",
+    "tier": "core",
+    "gloss": "nail",
+    "forms": {
+      "en": "nail",
+      "sv": "nagel",
+      "da": "Negl",
+      "nl": "nagel",
+      "de": "Nagel",
+      "af": "nael",
+      "nb": "negl",
+      "is": "nögl"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "da": [
+        "ay-ag"
+      ],
+      "nl": [
+        "ay-ag"
+      ],
+      "de": [
+        "ay-ag"
+      ],
+      "nb": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

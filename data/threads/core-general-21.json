@@ -1,0 +1,199 @@
+[
+  {
+    "id": "peace",
+    "tier": "core",
+    "gloss": "peace",
+    "forms": {
+      "en": "peace",
+      "sv": "fred",
+      "da": "Fred",
+      "nl": "vrede",
+      "de": "Friede",
+      "af": "vrede",
+      "nb": "fred",
+      "is": "friður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "pull",
+    "tier": "core",
+    "gloss": "pull",
+    "forms": {
+      "en": "pull",
+      "sv": "drag",
+      "da": "Træk",
+      "nl": "trek",
+      "de": "Zug",
+      "af": "trek",
+      "nb": "drag",
+      "is": "tog"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "taste",
+    "tier": "core",
+    "gloss": "taste",
+    "forms": {
+      "en": "taste",
+      "sv": "smak",
+      "da": "Smag",
+      "nl": "smaak",
+      "de": "Geschmack",
+      "af": "smaak",
+      "nb": "smak",
+      "is": "bragð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "government",
+    "tier": "core",
+    "gloss": "government",
+    "forms": {
+      "en": "government",
+      "sv": "regering",
+      "da": "Regering",
+      "nl": "regeering",
+      "de": "Regierung",
+      "af": "regering",
+      "nb": "regjering",
+      "is": "ríkisstjórn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "average",
+    "tier": "core",
+    "gloss": "average",
+    "forms": {
+      "en": "average",
+      "sv": "genomsnitt",
+      "da": "Gennemsnit",
+      "nl": "gemiddelde",
+      "de": "Durchschnitt",
+      "af": "gemiddelde",
+      "nb": "gjennomsnitt",
+      "is": "meðaltal"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "flight-air",
+    "tier": "core",
+    "gloss": "flight (air)",
+    "forms": {
+      "en": "flight (air)",
+      "sv": "flykt",
+      "da": "Flugt",
+      "nl": "vlucht",
+      "de": "Flug",
+      "af": "vlug",
+      "nb": "flukt",
+      "is": "flug"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "competition",
+    "tier": "core",
+    "gloss": "competition",
+    "forms": {
+      "en": "competition",
+      "sv": "konkurrens",
+      "da": "Konkurrence",
+      "nl": "concurrentie",
+      "de": "Konkurrenz",
+      "af": "mededinging",
+      "nb": "konkurranse",
+      "is": "samkeppni"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "judgment",
+    "tier": "core",
+    "gloss": "judgment",
+    "forms": {
+      "en": "judgment",
+      "sv": "dom",
+      "da": "Dom",
+      "nl": "oordeel",
+      "de": "Urteil",
+      "af": "oordeel",
+      "nb": "dom",
+      "is": "dómur"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

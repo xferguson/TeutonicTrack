@@ -1,0 +1,122 @@
+[
+  {
+    "id": "to-mate",
+    "tier": "core",
+    "gloss": "to mate",
+    "forms": {
+      "en": "to mate",
+      "sv": "para",
+      "da": "parre sig",
+      "nl": "paren",
+      "de": "paaren",
+      "af": "paar",
+      "nb": "pare seg",
+      "is": "para sig"
+    }
+  },
+  {
+    "id": "to-express-oneself",
+    "tier": "core",
+    "gloss": "to express oneself",
+    "forms": {
+      "en": "to express oneself",
+      "sv": "uttrycka sig",
+      "da": "udtrykke sig",
+      "nl": "zich uitdrukken",
+      "de": "sich ausdrücken",
+      "af": "uitdruk",
+      "nb": "uttrykke seg",
+      "is": "tjá sig"
+    }
+  },
+  {
+    "id": "to-calculate",
+    "tier": "core",
+    "gloss": "to calculate",
+    "forms": {
+      "en": "to calculate",
+      "sv": "beräkna",
+      "da": "beregne",
+      "nl": "berekenen",
+      "de": "berechnen",
+      "af": "bereken",
+      "nb": "beregne",
+      "is": "reikna"
+    }
+  },
+  {
+    "id": "to-grind",
+    "tier": "core",
+    "gloss": "to grind",
+    "forms": {
+      "en": "to grind",
+      "sv": "mala",
+      "da": "male",
+      "nl": "malen",
+      "de": "mahlen",
+      "af": "maal",
+      "nb": "male",
+      "is": "mala"
+    }
+  },
+  {
+    "id": "to-shut-in",
+    "tier": "core",
+    "gloss": "to shut in",
+    "forms": {
+      "en": "to shut in",
+      "sv": "instängd",
+      "da": "indelukke",
+      "nl": "insluiten",
+      "de": "einschliessen",
+      "af": "toesluit",
+      "nb": "stenge inne",
+      "is": "loka inni"
+    }
+  },
+  {
+    "id": "to-worship",
+    "tier": "core",
+    "gloss": "to worship",
+    "forms": {
+      "en": "to worship",
+      "sv": "dyrka",
+      "da": "dyrke",
+      "nl": "vereeren",
+      "de": "verehren",
+      "af": "aanbid",
+      "nb": "dyrke",
+      "is": "tilbiðja"
+    }
+  },
+  {
+    "id": "to-mend",
+    "tier": "core",
+    "gloss": "to mend",
+    "forms": {
+      "en": "to mend",
+      "sv": "reparera",
+      "da": "reparere",
+      "nl": "repareeren",
+      "de": "reparieren",
+      "af": "herstel",
+      "nb": "reparere",
+      "is": "gera við"
+    }
+  },
+  {
+    "id": "to-search",
+    "tier": "core",
+    "gloss": "to search",
+    "forms": {
+      "en": "to search",
+      "sv": "ransaka",
+      "da": "ransage",
+      "nl": "fouilleeren",
+      "de": "durchsuchen",
+      "af": "deursoek",
+      "nb": "gjennomsøke",
+      "is": "leita"
+    }
+  }
+]

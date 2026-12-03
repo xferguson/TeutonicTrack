@@ -1,0 +1,248 @@
+[
+  {
+    "id": "hay",
+    "tier": "core",
+    "gloss": "hay",
+    "forms": {
+      "en": "hay",
+      "sv": "hö",
+      "da": "Hø",
+      "nl": "hooi",
+      "de": "Heu",
+      "af": "hooi",
+      "nb": "høy",
+      "is": "hey"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "salt-water",
+    "tier": "core",
+    "gloss": "salt water",
+    "forms": {
+      "en": "salt water",
+      "sv": "saltvatten",
+      "da": "Saltvand",
+      "nl": "zout water",
+      "de": "Salzwasser",
+      "af": "soutwater",
+      "nb": "saltvann",
+      "is": "saltvatn"
+    },
+    "rules": {
+      "de": [
+        "t-z",
+        "t-ss"
+      ],
+      "af": [
+        "al-ou"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "thunder",
+    "tier": "core",
+    "gloss": "thunder",
+    "forms": {
+      "en": "thunder",
+      "sv": "åska",
+      "da": "Torden",
+      "nl": "donder",
+      "de": "Donner",
+      "af": "donder",
+      "nb": "torden",
+      "is": "þruma"
+    },
+    "rules": {
+      "da": [
+        "th-t"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-t"
+      ],
+      "is": [
+        "th-thorn"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "high-tide",
+    "tier": "core",
+    "gloss": "high tide",
+    "forms": {
+      "en": "high tide",
+      "sv": "flod",
+      "da": "Flod",
+      "nl": "vloed",
+      "de": "Flut",
+      "af": "vloed",
+      "nb": "flo",
+      "is": "flóð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "bush",
+    "tier": "core",
+    "gloss": "bush",
+    "forms": {
+      "en": "bush",
+      "sv": "buske",
+      "da": "Busk",
+      "nl": "struik",
+      "de": "Gebüsch",
+      "af": "bos",
+      "nb": "busk",
+      "is": "runni"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "nb": [
+        "sh-sk"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "fresh-water",
+    "tier": "core",
+    "gloss": "fresh water",
+    "forms": {
+      "en": "fresh water",
+      "sv": "sötvatten",
+      "da": "Ferskvand",
+      "nl": "zoet water",
+      "de": "Süsswasser",
+      "af": "varswater",
+      "nb": "ferskvann",
+      "is": "ferskvatn"
+    },
+    "rules": {
+      "da": [
+        "sh-sk"
+      ],
+      "de": [
+        "t-ss"
+      ],
+      "af": [
+        "f-v"
+      ],
+      "nb": [
+        "sh-sk"
+      ],
+      "is": [
+        "sh-sk"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "waterfall",
+    "tier": "core",
+    "gloss": "waterfall",
+    "forms": {
+      "en": "waterfall",
+      "sv": "vattenfall",
+      "da": "Vandfald",
+      "nl": "waterval",
+      "de": "Wasserfall",
+      "af": "waterval",
+      "nb": "foss",
+      "is": "foss"
+    },
+    "rules": {
+      "de": [
+        "t-ss"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "meadow",
+    "tier": "core",
+    "gloss": "meadow",
+    "forms": {
+      "en": "meadow",
+      "sv": "äng",
+      "da": "Eng",
+      "nl": "weide",
+      "de": "Wiese",
+      "af": "weiland",
+      "nb": "eng",
+      "is": "engi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  }
+]

@@ -1,0 +1,195 @@
+[
+  {
+    "id": "stalk",
+    "tier": "core",
+    "gloss": "stalk",
+    "forms": {
+      "en": "stalk",
+      "sv": "stjälk",
+      "da": "Stilk",
+      "nl": "stengel",
+      "de": "Stengel",
+      "af": "stingel",
+      "nb": "stilk",
+      "is": "stilkur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "pea",
+    "tier": "core",
+    "gloss": "pea",
+    "forms": {
+      "en": "pea",
+      "sv": "ärta",
+      "da": "Ært",
+      "nl": "erwt",
+      "de": "Erbse",
+      "af": "ertjie",
+      "nb": "ert",
+      "is": "erta"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "brussels-sprouts",
+    "tier": "core",
+    "gloss": "brussels sprouts",
+    "forms": {
+      "en": "brussels sprouts",
+      "sv": "brysselkål",
+      "da": "Rosenkål",
+      "nl": "Brusselsch spruitje",
+      "de": "Der Rosenkohl",
+      "af": "spruitjies",
+      "nb": "rosenkål",
+      "is": "rósakál"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "mint",
+    "tier": "core",
+    "gloss": "mint",
+    "forms": {
+      "en": "mint",
+      "sv": "mynta",
+      "da": "Mynte",
+      "nl": "kruizemunt",
+      "de": "Minze",
+      "af": "kruisement",
+      "nb": "mynte",
+      "is": "minta"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "turnip",
+    "tier": "core",
+    "gloss": "turnip",
+    "forms": {
+      "en": "turnip",
+      "sv": "rova",
+      "da": "Roe",
+      "nl": "knol",
+      "de": "Rübe",
+      "af": "raap",
+      "nb": "nepe",
+      "is": "næpa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "lentil",
+    "tier": "core",
+    "gloss": "lentil",
+    "forms": {
+      "en": "lentil",
+      "sv": "lins",
+      "da": "Linse",
+      "nl": "linze",
+      "de": "Linse",
+      "af": "lensie",
+      "nb": "linse",
+      "is": "linsa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "radish",
+    "tier": "core",
+    "gloss": "radish",
+    "forms": {
+      "en": "radish",
+      "sv": "rädisa",
+      "da": "Radise",
+      "nl": "radijs",
+      "de": "Radieschen",
+      "af": "radys",
+      "nb": "reddik",
+      "is": "radísa"
+    },
+    "rules": {
+      "de": [
+        "sh-sch"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "horse-radish",
+    "tier": "core",
+    "gloss": "horse-radish",
+    "forms": {
+      "en": "horse-radish",
+      "sv": "pepparrot",
+      "da": "Peberrod",
+      "nl": "mierikswortel",
+      "de": "Meerrettich",
+      "af": "peperwortel",
+      "nb": "pepperrot",
+      "is": "piparrót"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

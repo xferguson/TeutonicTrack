@@ -1,0 +1,199 @@
+[
+  {
+    "id": "smile",
+    "tier": "core",
+    "gloss": "smile",
+    "forms": {
+      "en": "smile",
+      "sv": "smålöje",
+      "da": "Smil",
+      "nl": "glimlach",
+      "de": "Lächeln",
+      "af": "glimlag",
+      "nb": "smil",
+      "is": "bros"
+    },
+    "rules": {
+      "da": [
+        "i-i"
+      ],
+      "nb": [
+        "i-i"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "surprise",
+    "tier": "core",
+    "gloss": "surprise",
+    "forms": {
+      "en": "surprise",
+      "sv": "överraskning",
+      "da": "Overraskelse",
+      "nl": "verrassing",
+      "de": "Überraschung",
+      "af": "verrassing",
+      "nb": "overraskelse",
+      "is": "undrun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "heat",
+    "tier": "core",
+    "gloss": "heat",
+    "forms": {
+      "en": "heat",
+      "sv": "värme",
+      "da": "Varme",
+      "nl": "warmte",
+      "de": "Wärme",
+      "af": "hitte",
+      "nb": "varme",
+      "is": "varmi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "exception",
+    "tier": "core",
+    "gloss": "exception",
+    "forms": {
+      "en": "exception",
+      "sv": "undantag",
+      "da": "Undtagelse",
+      "nl": "uitzondering",
+      "de": "Ausnahme",
+      "af": "uitsondering",
+      "nb": "unntak",
+      "is": "undantekning"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "punishment",
+    "tier": "core",
+    "gloss": "punishment",
+    "forms": {
+      "en": "punishment",
+      "sv": "straff",
+      "da": "Straf",
+      "nl": "straf",
+      "de": "Strafe",
+      "af": "straf",
+      "nb": "straff",
+      "is": "refsing"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "wages",
+    "tier": "core",
+    "gloss": "wages",
+    "forms": {
+      "en": "wages",
+      "sv": "lön",
+      "da": "Løn",
+      "nl": "loon",
+      "de": "Lohn",
+      "af": "loon",
+      "nb": "lønn",
+      "is": "laun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "beauty",
+    "tier": "core",
+    "gloss": "beauty",
+    "forms": {
+      "en": "beauty",
+      "sv": "skönhet",
+      "da": "Skønhed",
+      "nl": "schoonheid",
+      "de": "Schönheit",
+      "af": "skoonheid",
+      "nb": "skjønnhet",
+      "is": "fegurð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "surface",
+    "tier": "core",
+    "gloss": "surface",
+    "forms": {
+      "en": "surface",
+      "sv": "yta",
+      "da": "Overflade",
+      "nl": "oppervlakte",
+      "de": "Oberfläche",
+      "af": "oppervlak",
+      "nb": "overflate",
+      "is": "yfirborð"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  }
+]

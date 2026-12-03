@@ -1,0 +1,157 @@
+[
+  {
+    "id": "to-judge",
+    "tier": "core",
+    "gloss": "to judge",
+    "forms": {
+      "en": "to judge",
+      "sv": "döma",
+      "da": "dømme",
+      "nl": "beoordeelen",
+      "de": "beurteilen",
+      "af": "beoordeel",
+      "nb": "dømme",
+      "is": "dæma"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "to-ride",
+    "tier": "core",
+    "gloss": "to ride",
+    "forms": {
+      "en": "to ride",
+      "sv": "rida",
+      "da": "ride",
+      "nl": "rijden",
+      "de": "reiten",
+      "af": "ry",
+      "nb": "ri",
+      "is": "ríða"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nl": [
+        "i-ij"
+      ],
+      "de": [
+        "d-t",
+        "i-ei"
+      ],
+      "af": [
+        "i-y"
+      ],
+      "nb": [
+        "i-i"
+      ],
+      "is": [
+        "d-eth",
+        "i-i-acute"
+      ]
+    }
+  },
+  {
+    "id": "to-change-money",
+    "tier": "core",
+    "gloss": "to change (money)",
+    "forms": {
+      "en": "to change (money)",
+      "sv": "växla",
+      "da": "veksle",
+      "nl": "wisselen",
+      "de": "wechseln",
+      "af": "wissel",
+      "nb": "veksle",
+      "is": "skipta"
+    },
+    "rules": {
+      "is": [
+        "ch-k"
+      ]
+    }
+  },
+  {
+    "id": "to-contain",
+    "tier": "core",
+    "gloss": "to contain",
+    "forms": {
+      "en": "to contain",
+      "sv": "innehålla",
+      "da": "indeholder",
+      "nl": "bevatten",
+      "de": "enthalten",
+      "af": "bevat",
+      "nb": "inneholde",
+      "is": "innihalda"
+    }
+  },
+  {
+    "id": "to-be-wrong",
+    "tier": "core",
+    "gloss": "to be wrong",
+    "forms": {
+      "en": "to be wrong",
+      "sv": "hava orätt",
+      "da": "have Uret",
+      "nl": "ongelijk hebben",
+      "de": "Unrecht haben",
+      "af": "ongelyk hê",
+      "nb": "ta feil",
+      "is": "hafa rangt fyrir sér"
+    }
+  },
+  {
+    "id": "to-collect",
+    "tier": "core",
+    "gloss": "to collect",
+    "forms": {
+      "en": "to collect",
+      "sv": "samla",
+      "da": "samle",
+      "nl": "verzamelen",
+      "de": "sammeln",
+      "af": "versamel",
+      "nb": "samle",
+      "is": "safna"
+    }
+  },
+  {
+    "id": "to-promise",
+    "tier": "core",
+    "gloss": "to promise",
+    "forms": {
+      "en": "to promise",
+      "sv": "lova",
+      "da": "love",
+      "nl": "beloven",
+      "de": "versprechen",
+      "af": "belowe",
+      "nb": "love",
+      "is": "lofa"
+    }
+  },
+  {
+    "id": "to-support-back-up",
+    "tier": "core",
+    "gloss": "to support (back up)",
+    "forms": {
+      "en": "to support (back up)",
+      "sv": "understödja",
+      "da": "understøtte",
+      "nl": "ondersteunen",
+      "de": "unterstützen",
+      "af": "ondersteun",
+      "nb": "understøtte",
+      "is": "styðja"
+    }
+  }
+]

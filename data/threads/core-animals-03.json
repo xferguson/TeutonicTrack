@@ -1,0 +1,225 @@
+[
+  {
+    "id": "lion",
+    "tier": "core",
+    "gloss": "lion",
+    "forms": {
+      "en": "lion",
+      "sv": "lejon",
+      "da": "Løve",
+      "nl": "leeuw",
+      "de": "Löwe",
+      "af": "leeu",
+      "nb": "løve",
+      "is": "ljón"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "wing",
+    "tier": "core",
+    "gloss": "wing",
+    "forms": {
+      "en": "wing",
+      "sv": "vinge",
+      "da": "Vinge",
+      "nl": "vleugel",
+      "de": "Flügel",
+      "af": "vleuel",
+      "nb": "vinge",
+      "is": "vængur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "snake",
+    "tier": "core",
+    "gloss": "snake",
+    "forms": {
+      "en": "snake",
+      "sv": "orm",
+      "da": "Slange",
+      "nl": "slang",
+      "de": "Schlange",
+      "af": "slang",
+      "nb": "slange",
+      "is": "snákur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "eagle",
+    "tier": "core",
+    "gloss": "eagle",
+    "forms": {
+      "en": "eagle",
+      "sv": "örn",
+      "da": "Ørn",
+      "nl": "arend",
+      "de": "Adler",
+      "af": "arend",
+      "nb": "ørn",
+      "is": "örn"
+    },
+    "rules": {
+      "sv": [
+        "ea-o-umlaut"
+      ],
+      "da": [
+        "ea-o-umlaut"
+      ],
+      "nb": [
+        "ea-o-umlaut"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "rabbit",
+    "tier": "core",
+    "gloss": "rabbit",
+    "forms": {
+      "en": "rabbit",
+      "sv": "kanin",
+      "da": "Kanin",
+      "nl": "konijn",
+      "de": "Kaninchen",
+      "af": "konyn",
+      "nb": "kanin",
+      "is": "kanína"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "lamb",
+    "tier": "core",
+    "gloss": "lamb",
+    "forms": {
+      "en": "lamb",
+      "sv": "lamm",
+      "da": "Lam",
+      "nl": "lam",
+      "de": "Lamm",
+      "af": "lam",
+      "nb": "lam",
+      "is": "lamb"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "salmon",
+    "tier": "core",
+    "gloss": "salmon",
+    "forms": {
+      "en": "salmon",
+      "sv": "lax",
+      "da": "Laks",
+      "nl": "zalm",
+      "de": "Lachs",
+      "af": "salm",
+      "nb": "laks",
+      "is": "lax"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "cock",
+    "tier": "core",
+    "gloss": "cock",
+    "forms": {
+      "en": "cock",
+      "sv": "tupp",
+      "da": "Hane",
+      "nl": "haan",
+      "de": "Hahn",
+      "af": "haan",
+      "nb": "hane",
+      "is": "hani"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "monkey",
+    "tier": "core",
+    "gloss": "monkey",
+    "forms": {
+      "en": "monkey",
+      "sv": "apa",
+      "da": "Abe",
+      "nl": "aap",
+      "de": "Affe",
+      "af": "aap",
+      "nb": "ape",
+      "is": "api"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

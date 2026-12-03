@@ -1,0 +1,240 @@
+[
+  {
+    "id": "pear",
+    "tier": "core",
+    "gloss": "pear",
+    "forms": {
+      "en": "pear",
+      "sv": "päron",
+      "da": "Pære",
+      "nl": "peer",
+      "de": "Birne",
+      "af": "peer",
+      "nb": "pære",
+      "is": "pera"
+    },
+    "gender": {
+      "sv": "pl",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "willow",
+    "tier": "core",
+    "gloss": "willow",
+    "forms": {
+      "en": "willow",
+      "sv": "pil",
+      "da": "Pil",
+      "nl": "wilg",
+      "de": "Weide",
+      "af": "wilger",
+      "nb": "pil",
+      "is": "víðir"
+    },
+    "rules": {
+      "nl": [
+        "ow-g"
+      ],
+      "af": [
+        "ow-g"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "cherry",
+    "tier": "core",
+    "gloss": "cherry",
+    "forms": {
+      "en": "cherry",
+      "sv": "körsbär",
+      "da": "Kirsebær",
+      "nl": "kers",
+      "de": "Kirsche",
+      "af": "kersie",
+      "nb": "kirsebær",
+      "is": "kirsuber"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "da": [
+        "ch-k"
+      ],
+      "nl": [
+        "ch-k"
+      ],
+      "de": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "pineapple",
+    "tier": "core",
+    "gloss": "pineapple",
+    "forms": {
+      "en": "pineapple",
+      "sv": "ananas",
+      "da": "Ananas",
+      "nl": "ananas",
+      "de": "Ananas",
+      "af": "pynappel",
+      "nb": "ananas",
+      "is": "ananas"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "bark",
+    "tier": "core",
+    "gloss": "bark",
+    "forms": {
+      "en": "bark",
+      "sv": "bark",
+      "da": "Bark",
+      "nl": "schors",
+      "de": "Rinde",
+      "af": "bas",
+      "nb": "bark",
+      "is": "börkur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "grapes",
+    "tier": "core",
+    "gloss": "grapes",
+    "forms": {
+      "en": "grapes",
+      "sv": "vindruva",
+      "da": "Vindrue",
+      "nl": "druif",
+      "de": "Trauben",
+      "af": "druiwe",
+      "nb": "druer",
+      "is": "vínber"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "pl",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "birch",
+    "tier": "core",
+    "gloss": "birch",
+    "forms": {
+      "en": "birch",
+      "sv": "björk",
+      "da": "Birk",
+      "nl": "berk",
+      "de": "Birke",
+      "af": "berk",
+      "nb": "bjørk",
+      "is": "birki"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "da": [
+        "ch-k"
+      ],
+      "nl": [
+        "ch-k"
+      ],
+      "de": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "strawberry",
+    "tier": "core",
+    "gloss": "strawberry",
+    "forms": {
+      "en": "strawberry",
+      "sv": "jordgubbe",
+      "da": "Jordbær",
+      "nl": "aardbei",
+      "de": "Erdbeere",
+      "af": "aarbei",
+      "nb": "jordbær",
+      "is": "jarðarber"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  }
+]

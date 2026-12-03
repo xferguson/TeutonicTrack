@@ -1,0 +1,127 @@
+[
+  {
+    "id": "to-dress-oneself",
+    "tier": "core",
+    "gloss": "to dress oneself",
+    "forms": {
+      "en": "to dress oneself",
+      "sv": "kläda sig",
+      "da": "klæde sig",
+      "nl": "zich aankleeden",
+      "de": "sich ankleiden",
+      "af": "aantrek",
+      "nb": "kle på seg",
+      "is": "klæða sig"
+    }
+  },
+  {
+    "id": "to-scrape",
+    "tier": "core",
+    "gloss": "to scrape",
+    "forms": {
+      "en": "to scrape",
+      "sv": "skrapa",
+      "da": "skrabe",
+      "nl": "schrapen",
+      "de": "schaben",
+      "af": "skraap",
+      "nb": "skrape",
+      "is": "skafa"
+    },
+    "rules": {
+      "da": [
+        "p-b"
+      ]
+    }
+  },
+  {
+    "id": "to-tremble",
+    "tier": "core",
+    "gloss": "to tremble",
+    "forms": {
+      "en": "to tremble",
+      "sv": "darra",
+      "da": "ryste",
+      "nl": "beven",
+      "de": "zittern",
+      "af": "bewe",
+      "nb": "skjelve",
+      "is": "skjálfa"
+    }
+  },
+  {
+    "id": "to-deceive-trans",
+    "tier": "core",
+    "gloss": "to deceive (trans.)",
+    "forms": {
+      "en": "to deceive (trans.)",
+      "sv": "bedraga",
+      "da": "bedrage",
+      "nl": "bedriegen",
+      "de": "betrügen",
+      "af": "bedrieg",
+      "nb": "bedra",
+      "is": "blekkja"
+    }
+  },
+  {
+    "id": "to-slip",
+    "tier": "core",
+    "gloss": "to slip",
+    "forms": {
+      "en": "to slip",
+      "sv": "halka",
+      "da": "glide ud",
+      "nl": "uitglijden",
+      "de": "ausgleiten",
+      "af": "gly",
+      "nb": "gli",
+      "is": "renna til"
+    }
+  },
+  {
+    "id": "to-comb",
+    "tier": "core",
+    "gloss": "to comb",
+    "forms": {
+      "en": "to comb",
+      "sv": "kamma",
+      "da": "kæmme",
+      "nl": "kammen",
+      "de": "kämmen",
+      "af": "kam",
+      "nb": "kamme",
+      "is": "greiða"
+    }
+  },
+  {
+    "id": "to-stink",
+    "tier": "core",
+    "gloss": "to stink",
+    "forms": {
+      "en": "to stink",
+      "sv": "stinka",
+      "da": "stinke",
+      "nl": "stinken",
+      "de": "stinken",
+      "af": "stink",
+      "nb": "stinke",
+      "is": "stinka"
+    }
+  },
+  {
+    "id": "to-multiply",
+    "tier": "core",
+    "gloss": "to multiply",
+    "forms": {
+      "en": "to multiply",
+      "sv": "multiplicera",
+      "da": "multiplicere",
+      "nl": "vermenigvuldigen",
+      "de": "multiplizieren",
+      "af": "vermenigvuldig",
+      "nb": "multiplisere",
+      "is": "margfalda"
+    }
+  }
+]

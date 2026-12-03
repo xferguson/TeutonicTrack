@@ -1,0 +1,122 @@
+[
+  {
+    "id": "to-inherit",
+    "tier": "core",
+    "gloss": "to inherit",
+    "forms": {
+      "en": "to inherit",
+      "sv": "ärva",
+      "da": "arve",
+      "nl": "erven",
+      "de": "erben",
+      "af": "erf",
+      "nb": "arve",
+      "is": "erfa"
+    }
+  },
+  {
+    "id": "to-peel",
+    "tier": "core",
+    "gloss": "to peel",
+    "forms": {
+      "en": "to peel",
+      "sv": "skala",
+      "da": "skrælle",
+      "nl": "schilderen",
+      "de": "schälen",
+      "af": "skil",
+      "nb": "skrelle",
+      "is": "flysja"
+    }
+  },
+  {
+    "id": "to-admire",
+    "tier": "core",
+    "gloss": "to admire",
+    "forms": {
+      "en": "to admire",
+      "sv": "beundra",
+      "da": "beundre",
+      "nl": "bewonderen",
+      "de": "bewundern",
+      "af": "bewonder",
+      "nb": "beundre",
+      "is": "dást að"
+    }
+  },
+  {
+    "id": "to-congratulate",
+    "tier": "core",
+    "gloss": "to congratulate",
+    "forms": {
+      "en": "to congratulate",
+      "sv": "gratulera",
+      "da": "gratulere",
+      "nl": "gelukwenschen",
+      "de": "gratulieren",
+      "af": "gelukwens",
+      "nb": "gratulere",
+      "is": "óska til hamingju"
+    }
+  },
+  {
+    "id": "to-hurry",
+    "tier": "core",
+    "gloss": "to hurry",
+    "forms": {
+      "en": "to hurry",
+      "sv": "skynda sig",
+      "da": "skynde sig",
+      "nl": "zich haasten",
+      "de": "sich beeilen",
+      "af": "haas maak",
+      "nb": "skynde seg",
+      "is": "flýta sér"
+    }
+  },
+  {
+    "id": "to-prefer",
+    "tier": "core",
+    "gloss": "to prefer",
+    "forms": {
+      "en": "to prefer",
+      "sv": "föredraga",
+      "da": "foretrække",
+      "nl": "verkiezen",
+      "de": "vorziehen",
+      "af": "verkies",
+      "nb": "foretrekke",
+      "is": "kjósa"
+    }
+  },
+  {
+    "id": "to-exploit",
+    "tier": "core",
+    "gloss": "to exploit",
+    "forms": {
+      "en": "to exploit",
+      "sv": "utnyta",
+      "da": "udbytte",
+      "nl": "uitbuiten",
+      "de": "ausbeuten",
+      "af": "uitbuit",
+      "nb": "utnytte",
+      "is": "nýta"
+    }
+  },
+  {
+    "id": "to-blame",
+    "tier": "core",
+    "gloss": "to blame",
+    "forms": {
+      "en": "to blame",
+      "sv": "tadla",
+      "da": "dadle",
+      "nl": "laken",
+      "de": "tadeln",
+      "af": "blameer",
+      "nb": "klandre",
+      "is": "ásaka"
+    }
+  }
+]

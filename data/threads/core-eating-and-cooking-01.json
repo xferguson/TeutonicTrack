@@ -1,0 +1,285 @@
+[
+  {
+    "id": "glass-2",
+    "tier": "core",
+    "gloss": "glass (2)",
+    "forms": {
+      "en": "glass (2)",
+      "sv": "glas",
+      "da": "Glas",
+      "nl": "glas",
+      "de": "Glas",
+      "af": "glas",
+      "nb": "glass",
+      "is": "glas"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "cup",
+    "tier": "core",
+    "gloss": "cup",
+    "forms": {
+      "en": "cup",
+      "sv": "kopp",
+      "da": "Kop",
+      "nl": "kopje",
+      "de": "Tasse",
+      "af": "koppie",
+      "nb": "kopp",
+      "is": "bolli"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "knife",
+    "tier": "core",
+    "gloss": "knife",
+    "forms": {
+      "en": "knife",
+      "sv": "kniv",
+      "da": "Kniv",
+      "nl": "mes",
+      "de": "Messer",
+      "af": "mes",
+      "nb": "kniv",
+      "is": "hnífur"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i"
+      ],
+      "nb": [
+        "i-i"
+      ],
+      "is": [
+        "i-i-acute"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "plate",
+    "tier": "core",
+    "gloss": "plate",
+    "forms": {
+      "en": "plate",
+      "sv": "tallrik",
+      "da": "Tallerken",
+      "nl": "bord",
+      "de": "Teller",
+      "af": "bord",
+      "nb": "tallerken",
+      "is": "diskur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "spoon",
+    "tier": "core",
+    "gloss": "spoon",
+    "forms": {
+      "en": "spoon",
+      "sv": "sked",
+      "da": "Ske",
+      "nl": "lepel",
+      "de": "Löffel",
+      "af": "lepel",
+      "nb": "skje",
+      "is": "skeið"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "basin",
+    "tier": "core",
+    "gloss": "basin",
+    "forms": {
+      "en": "basin",
+      "sv": "skål",
+      "da": "Kumme",
+      "nl": "bekken",
+      "de": "Becken",
+      "af": "wasbak",
+      "nb": "vask",
+      "is": "vaskur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "bottle",
+    "tier": "core",
+    "gloss": "bottle",
+    "forms": {
+      "en": "bottle",
+      "sv": "flaska",
+      "da": "Flaske",
+      "nl": "flesch",
+      "de": "Flasche",
+      "af": "bottel",
+      "nb": "flaske",
+      "is": "flaska"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "dish",
+    "tier": "core",
+    "gloss": "dish",
+    "forms": {
+      "en": "dish",
+      "sv": "fat",
+      "da": "Fad",
+      "nl": "schotel",
+      "de": "Schüssel",
+      "af": "skottel",
+      "nb": "fat",
+      "is": "fat"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "lid",
+    "tier": "core",
+    "gloss": "lid",
+    "forms": {
+      "en": "lid",
+      "sv": "lock",
+      "da": "Låg",
+      "nl": "deksel",
+      "de": "Deckel",
+      "af": "deksel",
+      "nb": "lokk",
+      "is": "lok"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "fork",
+    "tier": "core",
+    "gloss": "fork",
+    "forms": {
+      "en": "fork",
+      "sv": "gaffel",
+      "da": "Gaffel",
+      "nl": "vork",
+      "de": "Gabel",
+      "af": "vurk",
+      "nb": "gaffel",
+      "is": "gaffall"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "kettle",
+    "tier": "core",
+    "gloss": "kettle",
+    "forms": {
+      "en": "kettle",
+      "sv": "kittel",
+      "da": "Kedel",
+      "nl": "ketel",
+      "de": "Kessel",
+      "af": "ketel",
+      "nb": "kjele",
+      "is": "ketill"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "de": [
+        "t-ss"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

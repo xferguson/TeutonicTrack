@@ -1,0 +1,269 @@
+[
+  {
+    "id": "hand",
+    "tier": "core",
+    "gloss": "hand",
+    "forms": {
+      "en": "hand",
+      "sv": "hand",
+      "da": "Hånd",
+      "nl": "hand",
+      "de": "Hand",
+      "af": "hand",
+      "nb": "hånd",
+      "is": "hönd"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "head",
+    "tier": "core",
+    "gloss": "head",
+    "forms": {
+      "en": "head",
+      "sv": "huvud",
+      "da": "Hoved",
+      "nl": "hoofd",
+      "de": "Kopf",
+      "af": "kop",
+      "nb": "hode",
+      "is": "höfuð"
+    },
+    "rules": {
+      "nl": [
+        "ea-oo"
+      ],
+      "de": [
+        "ea-o"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "hair",
+    "tier": "core",
+    "gloss": "hair",
+    "forms": {
+      "en": "hair",
+      "sv": "hår",
+      "da": "Hår",
+      "nl": "haar",
+      "de": "Haar",
+      "af": "hare",
+      "nb": "hår",
+      "is": "hár"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "heart",
+    "tier": "core",
+    "gloss": "heart",
+    "forms": {
+      "en": "heart",
+      "sv": "hjärta",
+      "da": "Hjerte",
+      "nl": "hart",
+      "de": "Herz",
+      "af": "hart",
+      "nb": "hjerte",
+      "is": "hjarta"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "back-noun",
+    "tier": "core",
+    "gloss": "back (noun)",
+    "forms": {
+      "en": "back (noun)",
+      "sv": "rygg",
+      "da": "Ryg",
+      "nl": "rug",
+      "de": "Rücken",
+      "af": "rug",
+      "nb": "rygg",
+      "is": "bak"
+    },
+    "rules": {
+      "da": [
+        "k-g"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "face",
+    "tier": "core",
+    "gloss": "face",
+    "forms": {
+      "en": "face",
+      "sv": "ansikte",
+      "da": "Ansigt",
+      "nl": "gezicht",
+      "de": "Gesicht",
+      "af": "gesig",
+      "nb": "ansikt",
+      "is": "andlit"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "body",
+    "tier": "core",
+    "gloss": "body",
+    "forms": {
+      "en": "body",
+      "sv": "kropp",
+      "da": "Legeme",
+      "nl": "lichaam",
+      "de": "Körper",
+      "af": "liggaam",
+      "nb": "kropp",
+      "is": "líkami"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "eye",
+    "tier": "core",
+    "gloss": "eye",
+    "forms": {
+      "en": "eye",
+      "sv": "öga",
+      "da": "Øje",
+      "nl": "oog",
+      "de": "Auge",
+      "af": "oog",
+      "nb": "øye",
+      "is": "auga"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "nl": [
+        "ay-ag"
+      ],
+      "de": [
+        "ay-ag"
+      ],
+      "af": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "blood",
+    "tier": "core",
+    "gloss": "blood",
+    "forms": {
+      "en": "blood",
+      "sv": "blod",
+      "da": "Blod",
+      "nl": "bloed",
+      "de": "Blut",
+      "af": "bloed",
+      "nb": "blod",
+      "is": "blóð"
+    },
+    "rules": {
+      "sv": [
+        "oo-o"
+      ],
+      "da": [
+        "oo-o"
+      ],
+      "nl": [
+        "oo-oe"
+      ],
+      "de": [
+        "d-t",
+        "oo-u"
+      ],
+      "af": [
+        "oo-oe"
+      ],
+      "nb": [
+        "oo-o"
+      ],
+      "is": [
+        "d-eth",
+        "oo-o-acute"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  }
+]

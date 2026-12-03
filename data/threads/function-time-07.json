@@ -1,0 +1,143 @@
+[
+  {
+    "id": "it-is-a-quarter-past-five",
+    "tier": "function",
+    "gloss": "it is a quarter past five",
+    "forms": {
+      "en": "it is a quarter past five",
+      "sv": "klockan är en kvart över fem",
+      "da": "Klokken er et kvarter over fem",
+      "nl": "het is kwart over vijven",
+      "de": "es ist ein Viertel nach fünf Uhr",
+      "af": "dit is kwart oor vyf",
+      "nb": "klokka er kvart over fem",
+      "is": "klukkan er korter yfir fimm"
+    }
+  },
+  {
+    "id": "weekly",
+    "tier": "function",
+    "gloss": "weekly",
+    "forms": {
+      "en": "weekly",
+      "sv": "engång i veckan",
+      "da": "ugentlig",
+      "nl": "wekelijks",
+      "de": "wöchentlich",
+      "af": "weekliks",
+      "nb": "ukentlig",
+      "is": "vikulega"
+    },
+    "rules": {
+      "da": [
+        "k-g"
+      ],
+      "de": [
+        "k-ch"
+      ]
+    }
+  },
+  {
+    "id": "it-is-twenty-minutes-to-five",
+    "tier": "function",
+    "gloss": "it is twenty minutes to five",
+    "forms": {
+      "en": "it is twenty minutes to five",
+      "sv": "klockan är tjugo minuter i fem",
+      "da": "Klokken er tyve minuter i fem",
+      "nl": "het is twintig minuten voor vijven",
+      "de": "es ist zwanzig Minuten vor fünf Uhr",
+      "af": "dit is twintig voor vyf",
+      "nb": "klokka er tjue på fem",
+      "is": "klukkan er tuttugu mínútur í fimm"
+    }
+  },
+  {
+    "id": "meanwhile",
+    "tier": "function",
+    "gloss": "meanwhile",
+    "forms": {
+      "en": "meanwhile",
+      "sv": "emellertid",
+      "da": "imitlertid",
+      "nl": "intusschen",
+      "de": "inzwischen",
+      "af": "intussen",
+      "nb": "i mellomtiden",
+      "is": "á meðan"
+    },
+    "rules": {
+      "da": [
+        "i-i"
+      ]
+    }
+  },
+  {
+    "id": "it-is-twenty-minutes-past-five",
+    "tier": "function",
+    "gloss": "it is twenty minutes past five",
+    "forms": {
+      "en": "it is twenty minutes past five",
+      "sv": "klockan är tjugo minuter över fem",
+      "da": "Klokken er tyve minuter over fem",
+      "nl": "het is twintig minuten over vijven",
+      "de": "es ist zwanzig Minuten nach fünf Uhr",
+      "af": "dit is twintig oor vyf",
+      "nb": "klokka er tjue over fem",
+      "is": "klukkan er tuttugu mínútur yfir fimm"
+    }
+  },
+  {
+    "id": "monthly",
+    "tier": "function",
+    "gloss": "monthly",
+    "forms": {
+      "en": "monthly",
+      "sv": "månatligen",
+      "da": "månedlig",
+      "nl": "maandelijks",
+      "de": "monatlich",
+      "af": "maandeliks",
+      "nb": "månedlig",
+      "is": "mánaðarlega"
+    },
+    "rules": {
+      "nl": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ]
+    }
+  },
+  {
+    "id": "the-day-after-tomorrow",
+    "tier": "function",
+    "gloss": "the day after tomorrow",
+    "forms": {
+      "en": "the day after tomorrow",
+      "sv": "i övermorgon",
+      "da": "i overmorgen",
+      "nl": "overmorgen",
+      "de": "übermorgen",
+      "af": "oormôre",
+      "nb": "i overmorgen",
+      "is": "hinn daginn"
+    }
+  },
+  {
+    "id": "the-day-before-yesterday",
+    "tier": "function",
+    "gloss": "the day before yesterday",
+    "forms": {
+      "en": "the day before yesterday",
+      "sv": "i förgår",
+      "da": "i forgårs",
+      "nl": "eergisteren",
+      "de": "vorgestern",
+      "af": "eergister",
+      "nb": "i forgårs",
+      "is": "í fyrradag"
+    }
+  }
+]

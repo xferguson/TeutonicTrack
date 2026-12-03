@@ -1,0 +1,214 @@
+[
+  {
+    "id": "germany",
+    "tier": "core",
+    "gloss": "Germany",
+    "forms": {
+      "en": "Germany",
+      "sv": "Tyskland",
+      "da": "Tyskland",
+      "nl": "Duitsland",
+      "de": "Deutschland",
+      "af": "Duitsland",
+      "nb": "Tyskland",
+      "is": "Þýskaland"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "europe",
+    "tier": "core",
+    "gloss": "Europe",
+    "forms": {
+      "en": "Europe",
+      "sv": "Europa",
+      "da": "Europa",
+      "nl": "Europa",
+      "de": "Europa",
+      "af": "Europa",
+      "nb": "Europa",
+      "is": "Evrópa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "china",
+    "tier": "core",
+    "gloss": "China",
+    "forms": {
+      "en": "China",
+      "sv": "Kina",
+      "da": "Kina",
+      "nl": "China",
+      "de": "China",
+      "af": "China",
+      "nb": "Kina",
+      "is": "Kína"
+    },
+    "rules": {
+      "sv": [
+        "ch-k"
+      ],
+      "da": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "russia",
+    "tier": "core",
+    "gloss": "Russia",
+    "forms": {
+      "en": "Russia",
+      "sv": "Ryssland",
+      "da": "Rusland",
+      "nl": "Rusland",
+      "de": "Russland",
+      "af": "Rusland",
+      "nb": "Russland",
+      "is": "Rússland"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "france",
+    "tier": "core",
+    "gloss": "France",
+    "forms": {
+      "en": "France",
+      "sv": "Frankrike",
+      "da": "Frankrig",
+      "nl": "Frankrijk",
+      "de": "Frankreich",
+      "af": "Frankryk",
+      "nb": "Frankrike",
+      "is": "Frakkland"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "sweden",
+    "tier": "core",
+    "gloss": "Sweden",
+    "forms": {
+      "en": "Sweden",
+      "sv": "Sverige",
+      "da": "Sverige",
+      "nl": "Zweden",
+      "de": "Schweden",
+      "af": "Swede",
+      "nb": "Sverige",
+      "is": "Svíþjóð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "america",
+    "tier": "core",
+    "gloss": "America",
+    "forms": {
+      "en": "America",
+      "sv": "Amerika",
+      "da": "Amerika",
+      "nl": "Amerika",
+      "de": "Amerika",
+      "af": "Amerika",
+      "nb": "Amerika",
+      "is": "Ameríka"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "england",
+    "tier": "core",
+    "gloss": "England",
+    "forms": {
+      "en": "England",
+      "sv": "England",
+      "da": "England",
+      "nl": "Engeland",
+      "de": "England",
+      "af": "Engeland",
+      "nb": "England",
+      "is": "England"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "africa",
+    "tier": "core",
+    "gloss": "Africa",
+    "forms": {
+      "en": "Africa",
+      "sv": "Afrika",
+      "da": "Afrika",
+      "nl": "Afrika",
+      "de": "Afrika",
+      "af": "Afrika",
+      "nb": "Afrika",
+      "is": "Afríka"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

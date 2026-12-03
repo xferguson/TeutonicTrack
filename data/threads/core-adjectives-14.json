@@ -1,0 +1,185 @@
+[
+  {
+    "id": "broad",
+    "tier": "core",
+    "gloss": "broad",
+    "forms": {
+      "en": "broad",
+      "sv": "bred",
+      "da": "bred",
+      "nl": "breed",
+      "de": "breit",
+      "af": "breed",
+      "nb": "bred",
+      "is": "breiður"
+    },
+    "rules": {
+      "sv": [
+        "o-e"
+      ],
+      "da": [
+        "o-e"
+      ],
+      "nl": [
+        "o-ee"
+      ],
+      "de": [
+        "d-t",
+        "o-ei"
+      ],
+      "af": [
+        "o-ee"
+      ],
+      "is": [
+        "d-eth",
+        "o-ei"
+      ]
+    }
+  },
+  {
+    "id": "alive",
+    "tier": "core",
+    "gloss": "alive",
+    "forms": {
+      "en": "alive",
+      "sv": "levande",
+      "da": "levende",
+      "nl": "levend",
+      "de": "lebend",
+      "af": "lewendig",
+      "nb": "levende",
+      "is": "lifandi"
+    }
+  },
+  {
+    "id": "yellow",
+    "tier": "core",
+    "gloss": "yellow",
+    "forms": {
+      "en": "yellow",
+      "sv": "gul",
+      "da": "gul",
+      "nl": "geel",
+      "de": "gelb",
+      "af": "geel",
+      "nb": "gul",
+      "is": "gulur"
+    },
+    "rules": {
+      "sv": [
+        "y-g"
+      ],
+      "da": [
+        "y-g"
+      ],
+      "nl": [
+        "y-g"
+      ],
+      "de": [
+        "y-g"
+      ],
+      "af": [
+        "y-g"
+      ],
+      "nb": [
+        "y-g"
+      ],
+      "is": [
+        "y-g"
+      ]
+    }
+  },
+  {
+    "id": "weak",
+    "tier": "core",
+    "gloss": "weak",
+    "forms": {
+      "en": "weak",
+      "sv": "svag",
+      "da": "svag",
+      "nl": "zwak",
+      "de": "schwach",
+      "af": "swak",
+      "nb": "svak",
+      "is": "veikburða"
+    },
+    "rules": {
+      "da": [
+        "k-g"
+      ],
+      "de": [
+        "k-ch"
+      ]
+    }
+  },
+  {
+    "id": "special",
+    "tier": "core",
+    "gloss": "special",
+    "forms": {
+      "en": "special",
+      "sv": "särskild",
+      "da": "særegen",
+      "nl": "bijzonder",
+      "de": "besonder",
+      "af": "spesiaal",
+      "nb": "spesiell",
+      "is": "sérstakur"
+    }
+  },
+  {
+    "id": "past-adj",
+    "tier": "core",
+    "gloss": "past (adjective)",
+    "forms": {
+      "en": "past (adjective)",
+      "sv": "förgangen",
+      "da": "forbigangen",
+      "nl": "verleden",
+      "de": "vergangen",
+      "af": "verby",
+      "nb": "forgangen",
+      "is": "liðinn"
+    }
+  },
+  {
+    "id": "extreme",
+    "tier": "core",
+    "gloss": "extreme",
+    "forms": {
+      "en": "extreme",
+      "sv": "ytterst",
+      "da": "yderst",
+      "nl": "uiterste",
+      "de": "äusserst",
+      "af": "uiterste",
+      "nb": "ytterst",
+      "is": "öfgafullur"
+    }
+  },
+  {
+    "id": "friendly",
+    "tier": "core",
+    "gloss": "friendly",
+    "forms": {
+      "en": "friendly",
+      "sv": "vänlig",
+      "da": "venlig",
+      "nl": "vriendelijk",
+      "de": "freundlich",
+      "af": "vriendelik",
+      "nb": "vennlig",
+      "is": "vingjarnlegur"
+    },
+    "rules": {
+      "nl": [
+        "f-v",
+        "ee-ie"
+      ],
+      "af": [
+        "f-v",
+        "ee-ie"
+      ]
+    }
+  }
+]

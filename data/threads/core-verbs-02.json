@@ -1,0 +1,193 @@
+[
+  {
+    "id": "to-become",
+    "tier": "core",
+    "gloss": "to become",
+    "forms": {
+      "en": "to become",
+      "sv": "bliva",
+      "da": "blive",
+      "nl": "worden",
+      "de": "werden",
+      "af": "word",
+      "nb": "bli",
+      "is": "verða"
+    },
+    "rules": {
+      "da": [
+        "o-e"
+      ]
+    }
+  },
+  {
+    "id": "to-find",
+    "tier": "core",
+    "gloss": "to find",
+    "forms": {
+      "en": "to find",
+      "sv": "finna",
+      "da": "finde",
+      "nl": "vinden",
+      "de": "finden",
+      "af": "vind",
+      "nb": "finne",
+      "is": "finna"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "to-think-believe",
+    "tier": "core",
+    "gloss": "to think (believe)",
+    "forms": {
+      "en": "to think (believe)",
+      "sv": "tänka",
+      "da": "tænke",
+      "nl": "denken",
+      "de": "glauben",
+      "af": "dink",
+      "nb": "tenke",
+      "is": "halda"
+    },
+    "rules": {
+      "sv": [
+        "th-t"
+      ],
+      "da": [
+        "th-t"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-t"
+      ]
+    }
+  },
+  {
+    "id": "to-live-be-alive",
+    "tier": "core",
+    "gloss": "to live (be alive)",
+    "forms": {
+      "en": "to live (be alive)",
+      "sv": "leva",
+      "da": "leve",
+      "nl": "leven",
+      "de": "leben",
+      "af": "leef",
+      "nb": "leve",
+      "is": "lifa"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
+    }
+  },
+  {
+    "id": "to-work",
+    "tier": "core",
+    "gloss": "to work",
+    "forms": {
+      "en": "to work",
+      "sv": "arbeta",
+      "da": "arbejde",
+      "nl": "werken",
+      "de": "arbeiten",
+      "af": "werk",
+      "nb": "arbeide",
+      "is": "vinna"
+    }
+  },
+  {
+    "id": "to-take",
+    "tier": "core",
+    "gloss": "to take",
+    "forms": {
+      "en": "to take",
+      "sv": "taga",
+      "da": "tage",
+      "nl": "nemen",
+      "de": "nehmen",
+      "af": "neem",
+      "nb": "ta",
+      "is": "taka"
+    },
+    "rules": {
+      "da": [
+        "k-g"
+      ]
+    }
+  },
+  {
+    "id": "to-help",
+    "tier": "core",
+    "gloss": "to help",
+    "forms": {
+      "en": "to help",
+      "sv": "hjälpa",
+      "da": "hjælp",
+      "nl": "helpen",
+      "de": "helfen",
+      "af": "help",
+      "nb": "hjelpe",
+      "is": "hjálpa"
+    },
+    "rules": {
+      "de": [
+        "p-f"
+      ]
+    }
+  },
+  {
+    "id": "to-hold",
+    "tier": "core",
+    "gloss": "to hold",
+    "forms": {
+      "en": "to hold",
+      "sv": "hålla",
+      "da": "holde",
+      "nl": "houden",
+      "de": "halten",
+      "af": "hou",
+      "nb": "holde",
+      "is": "halda"
+    },
+    "rules": {
+      "nl": [
+        "al-ou"
+      ],
+      "de": [
+        "d-t"
+      ],
+      "af": [
+        "al-ou"
+      ]
+    }
+  },
+  {
+    "id": "to-play-instrument",
+    "tier": "core",
+    "gloss": "to play (instrument)",
+    "forms": {
+      "en": "to play (instrument)",
+      "sv": "spela",
+      "da": "spille",
+      "nl": "spelen",
+      "de": "spielen",
+      "af": "speel",
+      "nb": "spille",
+      "is": "spila"
+    }
+  }
+]

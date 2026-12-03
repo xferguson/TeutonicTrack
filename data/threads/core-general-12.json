@@ -1,0 +1,186 @@
+[
+  {
+    "id": "change-alteration",
+    "tier": "core",
+    "gloss": "change (alteration)",
+    "forms": {
+      "en": "change (alteration)",
+      "sv": "förändring",
+      "da": "Forandring",
+      "nl": "verandering",
+      "de": "Veränderung",
+      "af": "verandering",
+      "nb": "endring",
+      "is": "breyting"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "degree",
+    "tier": "core",
+    "gloss": "degree",
+    "forms": {
+      "en": "degree",
+      "sv": "grad",
+      "da": "Grad",
+      "nl": "graad",
+      "de": "Grad",
+      "af": "graad",
+      "nb": "grad",
+      "is": "stig"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "story-2",
+    "tier": "core",
+    "gloss": "story (2)",
+    "forms": {
+      "en": "story (2)",
+      "sv": "berättelse",
+      "da": "Fortælling",
+      "nl": "verhaal",
+      "de": "Erzählung",
+      "af": "verhaal",
+      "nb": "fortelling",
+      "is": "saga"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "half",
+    "tier": "core",
+    "gloss": "half",
+    "forms": {
+      "en": "half",
+      "sv": "hälft",
+      "da": "Halvdel",
+      "nl": "helft",
+      "de": "Hälfte",
+      "af": "helfte",
+      "nb": "halvdel",
+      "is": "helmingur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "victory",
+    "tier": "core",
+    "gloss": "victory",
+    "forms": {
+      "en": "victory",
+      "sv": "seger",
+      "da": "Sejr",
+      "nl": "overwinning",
+      "de": "Sieg",
+      "af": "oorwinning",
+      "nb": "seier",
+      "is": "sigur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "point-sharp-end",
+    "tier": "core",
+    "gloss": "point (sharp end)",
+    "forms": {
+      "en": "point (sharp end)",
+      "sv": "spets",
+      "da": "Spids",
+      "nl": "punt",
+      "de": "Spitza",
+      "af": "punt",
+      "nb": "spiss",
+      "is": "oddur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "size",
+    "tier": "core",
+    "gloss": "size",
+    "forms": {
+      "en": "size",
+      "sv": "storlek",
+      "da": "Størrelse",
+      "nl": "grootte",
+      "de": "Grösse",
+      "af": "grootte",
+      "nb": "størrelse",
+      "is": "stærð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "truth",
+    "tier": "core",
+    "gloss": "truth",
+    "forms": {
+      "en": "truth",
+      "sv": "sanning",
+      "da": "Sandhed",
+      "nl": "waarheid",
+      "de": "Wahrheit",
+      "af": "waarheid",
+      "nb": "sannhet",
+      "is": "sannleikur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

@@ -1,0 +1,207 @@
+[
+  {
+    "id": "coal",
+    "tier": "core",
+    "gloss": "coal",
+    "forms": {
+      "en": "coal",
+      "sv": "kol",
+      "da": "Kul",
+      "nl": "kool",
+      "de": "Kohle",
+      "af": "steenkool",
+      "nb": "kull",
+      "is": "kol"
+    },
+    "rules": {
+      "af": [
+        "o-ee"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "lead",
+    "tier": "core",
+    "gloss": "lead",
+    "forms": {
+      "en": "lead",
+      "sv": "bly",
+      "da": "Bly",
+      "nl": "lood",
+      "de": "Blei",
+      "af": "lood",
+      "nb": "bly",
+      "is": "blý"
+    },
+    "rules": {
+      "nl": [
+        "ea-oo"
+      ],
+      "af": [
+        "ea-oo"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "concrete",
+    "tier": "core",
+    "gloss": "concrete",
+    "forms": {
+      "en": "concrete",
+      "sv": "betong",
+      "da": "Beton",
+      "nl": "beton",
+      "de": "Beton",
+      "af": "beton",
+      "nb": "betong",
+      "is": "steinsteypa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "copper",
+    "tier": "core",
+    "gloss": "copper",
+    "forms": {
+      "en": "copper",
+      "sv": "koppar",
+      "da": "Kobber",
+      "nl": "koper",
+      "de": "Kupfer",
+      "af": "koper",
+      "nb": "kobber",
+      "is": "kopar"
+    },
+    "rules": {
+      "da": [
+        "p-b"
+      ],
+      "de": [
+        "p-pf"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "clay",
+    "tier": "core",
+    "gloss": "clay",
+    "forms": {
+      "en": "clay",
+      "sv": "lera",
+      "da": "Ler",
+      "nl": "klei",
+      "de": "Lehm",
+      "af": "klei",
+      "nb": "leire",
+      "is": "leir"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "rubber",
+    "tier": "core",
+    "gloss": "rubber",
+    "forms": {
+      "en": "rubber",
+      "sv": "gummi",
+      "da": "Gummi",
+      "nl": "rubber",
+      "de": "Gummi",
+      "af": "rubber",
+      "nb": "gummi",
+      "is": "gúmmí"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "marble",
+    "tier": "core",
+    "gloss": "marble",
+    "forms": {
+      "en": "marble",
+      "sv": "marmor",
+      "da": "Marmor",
+      "nl": "marmer",
+      "de": "Marmor",
+      "af": "marmer",
+      "nb": "marmor",
+      "is": "marmari"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "lime",
+    "tier": "core",
+    "gloss": "lime",
+    "forms": {
+      "en": "lime",
+      "sv": "kalk",
+      "da": "Kalk",
+      "nl": "kalk",
+      "de": "Kalk",
+      "af": "kalk",
+      "nb": "kalk",
+      "is": "kalk"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  }
+]

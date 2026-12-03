@@ -1,0 +1,197 @@
+[
+  {
+    "id": "reward",
+    "tier": "core",
+    "gloss": "reward",
+    "forms": {
+      "en": "reward",
+      "sv": "belöna",
+      "da": "Belønne",
+      "nl": "belooning",
+      "de": "Belohnung",
+      "af": "beloning",
+      "nb": "belønning",
+      "is": "verðlaun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "cube",
+    "tier": "core",
+    "gloss": "cube",
+    "forms": {
+      "en": "cube",
+      "sv": "tärning",
+      "da": "Terning",
+      "nl": "kubus",
+      "de": "Würfel",
+      "af": "kubus",
+      "nb": "kube",
+      "is": "teningur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "envy",
+    "tier": "core",
+    "gloss": "envy",
+    "forms": {
+      "en": "envy",
+      "sv": "avund",
+      "da": "Misundelse",
+      "nl": "nijd",
+      "de": "Neid",
+      "af": "afguns",
+      "nb": "misunnelse",
+      "is": "öfund"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "contempt",
+    "tier": "core",
+    "gloss": "contempt",
+    "forms": {
+      "en": "contempt",
+      "sv": "förakt",
+      "da": "Foragt",
+      "nl": "verachting",
+      "de": "Verachtung",
+      "af": "minagting",
+      "nb": "forakt",
+      "is": "fyrirlitning"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "disgust",
+    "tier": "core",
+    "gloss": "disgust",
+    "forms": {
+      "en": "disgust",
+      "sv": "äckel",
+      "da": "Væmmelse",
+      "nl": "walging",
+      "de": "Ekel",
+      "af": "afkeer",
+      "nb": "avsky",
+      "is": "viðbjóður"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "prejudice",
+    "tier": "core",
+    "gloss": "prejudice",
+    "forms": {
+      "en": "prejudice",
+      "sv": "fördom",
+      "da": "Fordom",
+      "nl": "vooroordeel",
+      "de": "Vorurteil",
+      "af": "vooroordeel",
+      "nb": "fordom",
+      "is": "fordómur"
+    },
+    "rules": {
+      "de": [
+        "d-t",
+        "i-ei"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "zeal",
+    "tier": "core",
+    "gloss": "zeal",
+    "forms": {
+      "en": "zeal",
+      "sv": "iver",
+      "da": "Iver",
+      "nl": "ijver",
+      "de": "Eifer",
+      "af": "ywer",
+      "nb": "iver",
+      "is": "ákafi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "vanity",
+    "tier": "core",
+    "gloss": "vanity",
+    "forms": {
+      "en": "vanity",
+      "sv": "fåfänga",
+      "da": "Tomhed",
+      "nl": "ijdelheid",
+      "de": "Eitelkeit",
+      "af": "ydelheid",
+      "nb": "forfengelighet",
+      "is": "hégómi"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

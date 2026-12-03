@@ -1,0 +1,186 @@
+[
+  {
+    "id": "tension",
+    "tier": "core",
+    "gloss": "tension",
+    "forms": {
+      "en": "tension",
+      "sv": "spänning",
+      "da": "Spænding",
+      "nl": "spanning",
+      "de": "Spannung",
+      "af": "spanning",
+      "nb": "spenning",
+      "is": "spenna"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "product",
+    "tier": "core",
+    "gloss": "product",
+    "forms": {
+      "en": "product",
+      "sv": "produkt",
+      "da": "Produkt",
+      "nl": "product",
+      "de": "Erzeugnis",
+      "af": "produk",
+      "nb": "produkt",
+      "is": "vara"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "justice",
+    "tier": "core",
+    "gloss": "justice",
+    "forms": {
+      "en": "justice",
+      "sv": "rättfärdighet",
+      "da": "Retfærdighed",
+      "nl": "gerechtigheid",
+      "de": "Gerechtigkeit",
+      "af": "geregtigheid",
+      "nb": "rettferdighet",
+      "is": "réttlæti"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "news",
+    "tier": "core",
+    "gloss": "news",
+    "forms": {
+      "en": "news",
+      "sv": "nyhet",
+      "da": "Nyhed",
+      "nl": "tijding",
+      "de": "Nachricht",
+      "af": "nuus",
+      "nb": "nyhet",
+      "is": "frétt"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "screen",
+    "tier": "core",
+    "gloss": "screen",
+    "forms": {
+      "en": "screen",
+      "sv": "skärm",
+      "da": "Skærm",
+      "nl": "scherm",
+      "de": "Schirm",
+      "af": "skerm",
+      "nb": "skjerm",
+      "is": "skjár"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "defeat",
+    "tier": "core",
+    "gloss": "defeat",
+    "forms": {
+      "en": "defeat",
+      "sv": "nederlag",
+      "da": "Nederlag",
+      "nl": "nederlaag",
+      "de": "Niederlage",
+      "af": "nederlaag",
+      "nb": "nederlag",
+      "is": "ósigur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "jump",
+    "tier": "core",
+    "gloss": "jump",
+    "forms": {
+      "en": "jump",
+      "sv": "språng",
+      "da": "Spring",
+      "nl": "sprong",
+      "de": "Sprung",
+      "af": "sprong",
+      "nb": "hopp",
+      "is": "stökk"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "property-quality",
+    "tier": "core",
+    "gloss": "property (quality)",
+    "forms": {
+      "en": "property (quality)",
+      "sv": "egenskap",
+      "da": "Egenskab",
+      "nl": "eigenschap",
+      "de": "Eigenschaft",
+      "af": "eienskap",
+      "nb": "egenskap",
+      "is": "eiginleiki"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

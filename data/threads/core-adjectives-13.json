@@ -1,0 +1,146 @@
+[
+  {
+    "id": "different",
+    "tier": "core",
+    "gloss": "different",
+    "forms": {
+      "en": "different",
+      "sv": "olik",
+      "da": "forskellig",
+      "nl": "verschillend",
+      "de": "verschieden",
+      "af": "verskillend",
+      "nb": "forskjellig",
+      "is": "ólíkur"
+    }
+  },
+  {
+    "id": "rare",
+    "tier": "core",
+    "gloss": "rare",
+    "forms": {
+      "en": "rare",
+      "sv": "sällsynt",
+      "da": "sjælden",
+      "nl": "zeldzaam",
+      "de": "selten",
+      "af": "seldsaam",
+      "nb": "sjelden",
+      "is": "sjaldgæfur"
+    }
+  },
+  {
+    "id": "fat-of-meat",
+    "tier": "core",
+    "gloss": "fat (of meat)",
+    "forms": {
+      "en": "fat (of meat)",
+      "sv": "fet",
+      "da": "fed",
+      "nl": "vet",
+      "de": "fett",
+      "af": "vet",
+      "nb": "fet",
+      "is": "feitur"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "similar",
+    "tier": "core",
+    "gloss": "similar",
+    "forms": {
+      "en": "similar",
+      "sv": "likartad",
+      "da": "lignende",
+      "nl": "soortgelijk",
+      "de": "ähnlich",
+      "af": "soortgelyk",
+      "nb": "lignende",
+      "is": "líkur"
+    }
+  },
+  {
+    "id": "cheap",
+    "tier": "core",
+    "gloss": "cheap",
+    "forms": {
+      "en": "cheap",
+      "sv": "billig",
+      "da": "billig",
+      "nl": "goedkoop",
+      "de": "billig",
+      "af": "goedkoop",
+      "nb": "billig",
+      "is": "ódýr"
+    }
+  },
+  {
+    "id": "regular",
+    "tier": "core",
+    "gloss": "regular",
+    "forms": {
+      "en": "regular",
+      "sv": "regelbunden",
+      "da": "regelmæssig",
+      "nl": "regelmatig",
+      "de": "regelmässig",
+      "af": "gereeld",
+      "nb": "regelmessig",
+      "is": "reglulegur"
+    }
+  },
+  {
+    "id": "healthy",
+    "tier": "core",
+    "gloss": "healthy",
+    "forms": {
+      "en": "healthy",
+      "sv": "sund",
+      "da": "sund",
+      "nl": "gezond",
+      "de": "gesund",
+      "af": "gesond",
+      "nb": "sunn",
+      "is": "heilbrigður"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ]
+    }
+  },
+  {
+    "id": "dry",
+    "tier": "core",
+    "gloss": "dry",
+    "forms": {
+      "en": "dry",
+      "sv": "torr",
+      "da": "tør",
+      "nl": "droog",
+      "de": "trocken",
+      "af": "droog",
+      "nb": "tørr",
+      "is": "þurr"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  }
+]

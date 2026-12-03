@@ -1,0 +1,239 @@
+[
+  {
+    "id": "flame",
+    "tier": "core",
+    "gloss": "flame",
+    "forms": {
+      "en": "flame",
+      "sv": "flamma",
+      "da": "Flamme",
+      "nl": "vlam",
+      "de": "Flamme",
+      "af": "vlam",
+      "nb": "flamme",
+      "is": "logi"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "towel",
+    "tier": "core",
+    "gloss": "towel",
+    "forms": {
+      "en": "towel",
+      "sv": "handduk",
+      "da": "Håndklæde",
+      "nl": "handdoek",
+      "de": "Handtuch",
+      "af": "handdoek",
+      "nb": "håndkle",
+      "is": "handklæði"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "drawer",
+    "tier": "core",
+    "gloss": "drawer",
+    "forms": {
+      "en": "drawer",
+      "sv": "låda",
+      "da": "Skuffe",
+      "nl": "lade",
+      "de": "Schublade",
+      "af": "laai",
+      "nb": "skuff",
+      "is": "skúffa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "ash-2",
+    "tier": "core",
+    "gloss": "ash (2)",
+    "forms": {
+      "en": "ash (2)",
+      "sv": "aska",
+      "da": "Aske",
+      "nl": "asch",
+      "de": "Asche",
+      "af": "as",
+      "nb": "aske",
+      "is": "aska"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "de": [
+        "sh-sch"
+      ],
+      "nb": [
+        "sh-sk"
+      ],
+      "is": [
+        "sh-sk"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "basket",
+    "tier": "core",
+    "gloss": "basket",
+    "forms": {
+      "en": "basket",
+      "sv": "korg",
+      "da": "Kurv",
+      "nl": "korf",
+      "de": "Korb",
+      "af": "mandjie",
+      "nb": "kurv",
+      "is": "karfa"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "alarm-clock",
+    "tier": "core",
+    "gloss": "alarm clock",
+    "forms": {
+      "en": "alarm clock",
+      "sv": "väckarklocka",
+      "da": "Vækkeur",
+      "nl": "wekker",
+      "de": "Wecker",
+      "af": "wekker",
+      "nb": "vekkerklokke",
+      "is": "vekjaraklukka"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "bucket",
+    "tier": "core",
+    "gloss": "bucket",
+    "forms": {
+      "en": "bucket",
+      "sv": "ämbar",
+      "da": "Spand",
+      "nl": "emmer",
+      "de": "Eimer",
+      "af": "emmer",
+      "nb": "bøtte",
+      "is": "fata"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "mattress",
+    "tier": "core",
+    "gloss": "mattress",
+    "forms": {
+      "en": "mattress",
+      "sv": "madrass",
+      "da": "Madras",
+      "nl": "matras",
+      "de": "Matratze",
+      "af": "matras",
+      "nb": "madrass",
+      "is": "dýna"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "curtain",
+    "tier": "core",
+    "gloss": "curtain",
+    "forms": {
+      "en": "curtain",
+      "sv": "gardin",
+      "da": "Gardin",
+      "nl": "gordijn",
+      "de": "Vorhang",
+      "af": "gordyn",
+      "nb": "gardin",
+      "is": "gluggatjald"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  }
+]

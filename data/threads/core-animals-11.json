@@ -1,0 +1,191 @@
+[
+  {
+    "id": "mackerel",
+    "tier": "core",
+    "gloss": "mackerel",
+    "forms": {
+      "en": "mackerel",
+      "sv": "makrill",
+      "da": "Makrel",
+      "nl": "makreel",
+      "de": "Makrele",
+      "af": "makriel",
+      "nb": "makrell",
+      "is": "makríll"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "blackbird",
+    "tier": "core",
+    "gloss": "blackbird",
+    "forms": {
+      "en": "blackbird",
+      "sv": "koltrast",
+      "da": "Solsort",
+      "nl": "merel",
+      "de": "Amsel",
+      "af": "swartlyster",
+      "nb": "svarttrost",
+      "is": "svartþröstur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "heron",
+    "tier": "core",
+    "gloss": "heron",
+    "forms": {
+      "en": "heron",
+      "sv": "häger",
+      "da": "Hejre",
+      "nl": "reiger",
+      "de": "Reiher",
+      "af": "reier",
+      "nb": "hegre",
+      "is": "hegri"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "sparrow",
+    "tier": "core",
+    "gloss": "sparrow",
+    "forms": {
+      "en": "sparrow",
+      "sv": "sparv",
+      "da": "Spurv",
+      "nl": "musch",
+      "de": "Sperling",
+      "af": "mossie",
+      "nb": "spurv",
+      "is": "spörvi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "grasshopper",
+    "tier": "core",
+    "gloss": "grasshopper",
+    "forms": {
+      "en": "grasshopper",
+      "sv": "gräshoppa",
+      "da": "Græshoppe",
+      "nl": "sprinkhaan",
+      "de": "Grashüpfer",
+      "af": "sprinkaan",
+      "nb": "gresshoppe",
+      "is": "grashoppa"
+    },
+    "rules": {
+      "de": [
+        "p-pf"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "partridge",
+    "tier": "core",
+    "gloss": "partridge",
+    "forms": {
+      "en": "partridge",
+      "sv": "rapphöna",
+      "da": "Agerhøne",
+      "nl": "patrijs",
+      "de": "Rebhuhn",
+      "af": "patrys",
+      "nb": "rapphøne",
+      "is": "akurhæna"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "gill",
+    "tier": "core",
+    "gloss": "gill",
+    "forms": {
+      "en": "gill",
+      "sv": "gäl",
+      "da": "Gælle",
+      "nl": "kieuw",
+      "de": "Kiemen",
+      "af": "kieu",
+      "nb": "gjelle",
+      "is": "tálkn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "plaice",
+    "tier": "core",
+    "gloss": "plaice",
+    "forms": {
+      "en": "plaice",
+      "sv": "flundra",
+      "da": "Rødspætte",
+      "nl": "schol",
+      "de": "Scholle",
+      "af": "skol",
+      "nb": "rødspette",
+      "is": "rauðspretta"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  }
+]

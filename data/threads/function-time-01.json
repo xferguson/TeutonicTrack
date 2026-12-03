@@ -1,0 +1,154 @@
+[
+  {
+    "id": "then",
+    "tier": "function",
+    "gloss": "then",
+    "forms": {
+      "en": "then",
+      "sv": "då",
+      "da": "da",
+      "nl": "toen",
+      "de": "dann",
+      "af": "toe",
+      "nb": "da",
+      "is": "þá"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "de": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ],
+      "is": [
+        "th-thorn"
+      ]
+    }
+  },
+  {
+    "id": "now",
+    "tier": "function",
+    "gloss": "now",
+    "forms": {
+      "en": "now",
+      "sv": "nu",
+      "da": "nu",
+      "nl": "nu",
+      "de": "nun",
+      "af": "nou",
+      "nb": "nå",
+      "is": "núna"
+    }
+  },
+  {
+    "id": "still",
+    "tier": "function",
+    "gloss": "still",
+    "forms": {
+      "en": "still",
+      "sv": "ännu",
+      "da": "endnu",
+      "nl": "nog",
+      "de": "noch",
+      "af": "nog",
+      "nb": "ennå",
+      "is": "enn"
+    }
+  },
+  {
+    "id": "always",
+    "tier": "function",
+    "gloss": "always",
+    "forms": {
+      "en": "always",
+      "sv": "alltid",
+      "da": "altid",
+      "nl": "altijd",
+      "de": "immer",
+      "af": "altyd",
+      "nb": "alltid",
+      "is": "alltaf"
+    }
+  },
+  {
+    "id": "from-time-to-time",
+    "tier": "function",
+    "gloss": "from time to time",
+    "forms": {
+      "en": "from time to time",
+      "sv": "tid eften annan",
+      "da": "fra Tid til anden",
+      "nl": "nu en dan",
+      "de": "von Zeit zu Zeit",
+      "af": "van tyd tot tyd",
+      "nb": "fra tid til annen",
+      "is": "af og til"
+    }
+  },
+  {
+    "id": "never",
+    "tier": "function",
+    "gloss": "never",
+    "forms": {
+      "en": "never",
+      "sv": "aldrig",
+      "da": "aldrig",
+      "nl": "nooit",
+      "de": "nie",
+      "af": "nooit",
+      "nb": "aldri",
+      "is": "aldrei"
+    }
+  },
+  {
+    "id": "ago",
+    "tier": "function",
+    "gloss": "ago",
+    "forms": {
+      "en": "ago",
+      "sv": "för ... sedan",
+      "da": "for ... siden",
+      "nl": "geleden",
+      "de": "vor",
+      "af": "gelede",
+      "nb": "siden",
+      "is": "síðan"
+    }
+  },
+  {
+    "id": "not-yet",
+    "tier": "function",
+    "gloss": "not yet",
+    "forms": {
+      "en": "not yet",
+      "sv": "ännu icke",
+      "da": "endnu ikke",
+      "nl": "nog niet",
+      "de": "noch nicht",
+      "af": "nog nie",
+      "nb": "ikke ennå",
+      "is": "ekki enn"
+    }
+  },
+  {
+    "id": "already",
+    "tier": "function",
+    "gloss": "already",
+    "forms": {
+      "en": "already",
+      "sv": "redan",
+      "da": "allerede",
+      "nl": "reeds",
+      "de": "schon",
+      "af": "reeds",
+      "nb": "allerede",
+      "is": "þegar"
+    }
+  }
+]

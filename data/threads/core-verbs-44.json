@@ -1,0 +1,185 @@
+[
+  {
+    "id": "to-scream",
+    "tier": "core",
+    "gloss": "to scream",
+    "forms": {
+      "en": "to scream",
+      "sv": "skrika",
+      "da": "skrige",
+      "nl": "gillen",
+      "de": "schreien",
+      "af": "skree",
+      "nb": "skrike",
+      "is": "öskra"
+    }
+  },
+  {
+    "id": "to-bite",
+    "tier": "core",
+    "gloss": "to bite",
+    "forms": {
+      "en": "to bite",
+      "sv": "bita",
+      "da": "bide",
+      "nl": "bijten",
+      "de": "beißen",
+      "af": "byt",
+      "nb": "bite",
+      "is": "bíta"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i",
+        "t-d"
+      ],
+      "nl": [
+        "i-ij"
+      ],
+      "de": [
+        "t-ss",
+        "i-ei"
+      ],
+      "af": [
+        "i-y"
+      ],
+      "nb": [
+        "i-i"
+      ],
+      "is": [
+        "i-i-acute"
+      ]
+    }
+  },
+  {
+    "id": "to-shine",
+    "tier": "core",
+    "gloss": "to shine",
+    "forms": {
+      "en": "to shine",
+      "sv": "skina",
+      "da": "skinne",
+      "nl": "schijnen",
+      "de": "scheinen",
+      "af": "skyn",
+      "nb": "skinne",
+      "is": "skína"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk",
+        "i-i"
+      ],
+      "da": [
+        "sh-sk",
+        "i-i"
+      ],
+      "nl": [
+        "sh-sch",
+        "i-ij"
+      ],
+      "de": [
+        "sh-sch",
+        "i-ei"
+      ],
+      "af": [
+        "sh-sk",
+        "i-y"
+      ],
+      "nb": [
+        "sh-sk",
+        "i-i"
+      ],
+      "is": [
+        "sh-sk",
+        "i-i-acute"
+      ]
+    }
+  },
+  {
+    "id": "to-smile",
+    "tier": "core",
+    "gloss": "to smile",
+    "forms": {
+      "en": "to smile",
+      "sv": "småle",
+      "da": "smile",
+      "nl": "glimlachen",
+      "de": "lächeln",
+      "af": "glimlag",
+      "nb": "smile",
+      "is": "brosa"
+    },
+    "rules": {
+      "da": [
+        "i-i"
+      ],
+      "nb": [
+        "i-i"
+      ]
+    }
+  },
+  {
+    "id": "to-include",
+    "tier": "core",
+    "gloss": "to include",
+    "forms": {
+      "en": "to include",
+      "sv": "inneslutta",
+      "da": "indeslutte",
+      "nl": "insluiten",
+      "de": "einschliessen",
+      "af": "insluit",
+      "nb": "inkludere",
+      "is": "innifela"
+    }
+  },
+  {
+    "id": "to-distribute",
+    "tier": "core",
+    "gloss": "to distribute",
+    "forms": {
+      "en": "to distribute",
+      "sv": "fördela",
+      "da": "fordele",
+      "nl": "verdeelen",
+      "de": "verteilen",
+      "af": "versprei",
+      "nb": "fordele",
+      "is": "dreifa"
+    }
+  },
+  {
+    "id": "to-bother-oneself-about",
+    "tier": "core",
+    "gloss": "to bother oneself about",
+    "forms": {
+      "en": "to bother oneself about",
+      "sv": "bry sig om",
+      "da": "bryde sig om",
+      "nl": "sich bekommeren om",
+      "de": "sich kümmern um",
+      "af": "bekommer hom oor",
+      "nb": "bry seg om",
+      "is": "skipta sér af"
+    }
+  },
+  {
+    "id": "to-deduce",
+    "tier": "core",
+    "gloss": "to deduce",
+    "forms": {
+      "en": "to deduce",
+      "sv": "sluta",
+      "da": "slutte",
+      "nl": "besluiten",
+      "de": "schliessen",
+      "af": "aflei",
+      "nb": "utlede",
+      "is": "álykta"
+    }
+  }
+]

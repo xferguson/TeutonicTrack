@@ -1,0 +1,227 @@
+[
+  {
+    "id": "ash-tray",
+    "tier": "core",
+    "gloss": "ash tray",
+    "forms": {
+      "en": "ash tray",
+      "sv": "askopp",
+      "da": "Askebæger",
+      "nl": "aschbakje",
+      "de": "Aschenbecher",
+      "af": "asbak",
+      "nb": "askebeger",
+      "is": "öskubakki"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "de": [
+        "sh-sch"
+      ],
+      "nb": [
+        "sh-sk"
+      ],
+      "is": [
+        "sh-sk"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "chamber-pot",
+    "tier": "core",
+    "gloss": "chamber pot",
+    "forms": {
+      "en": "chamber pot",
+      "sv": "nattkärl",
+      "da": "Natpotte",
+      "nl": "kamerpot",
+      "de": "Nachttopf",
+      "af": "kamerpot",
+      "nb": "nattpotte",
+      "is": "koppur"
+    },
+    "rules": {
+      "nl": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ],
+      "is": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "lavatory",
+    "tier": "core",
+    "gloss": "lavatory",
+    "forms": {
+      "en": "lavatory",
+      "sv": "W.C.",
+      "da": "Toilet",
+      "nl": "W.C.",
+      "de": "Abort",
+      "af": "toilet",
+      "nb": "toalett",
+      "is": "salerni"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "paraffin",
+    "tier": "core",
+    "gloss": "paraffin",
+    "forms": {
+      "en": "paraffin",
+      "sv": "fotogen",
+      "da": "Petroleum",
+      "nl": "petroleum",
+      "de": "Petroleum",
+      "af": "paraffien",
+      "nb": "parafin",
+      "is": "steinolía"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "pillow",
+    "tier": "core",
+    "gloss": "pillow",
+    "forms": {
+      "en": "pillow",
+      "sv": "huvudkudde",
+      "da": "Pude",
+      "nl": "oorkussen",
+      "de": "Kopfkissen",
+      "af": "kopkussing",
+      "nb": "hodepute",
+      "is": "koddi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "pantry",
+    "tier": "core",
+    "gloss": "pantry",
+    "forms": {
+      "en": "pantry",
+      "sv": "skafferi",
+      "da": "Spisekammer",
+      "nl": "provisiekamer",
+      "de": "Speisekammer",
+      "af": "spens",
+      "nb": "spiskammer",
+      "is": "búr"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "armchair",
+    "tier": "core",
+    "gloss": "armchair",
+    "forms": {
+      "en": "armchair",
+      "sv": "länstol",
+      "da": "Lænestol",
+      "nl": "leuningstoel",
+      "de": "Lehnstuhl",
+      "af": "leunstoel",
+      "nb": "lenestol",
+      "is": "hægindastóll"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "methylated-spirit",
+    "tier": "core",
+    "gloss": "methylated spirit",
+    "forms": {
+      "en": "methylated spirit",
+      "sv": "denaturerad sprit",
+      "da": "Sprit",
+      "nl": "brand-spiritus",
+      "de": "Brenn-spiritus",
+      "af": "spiritus",
+      "nb": "rødsprit",
+      "is": "spritt"
+    },
+    "rules": {
+      "nl": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  }
+]

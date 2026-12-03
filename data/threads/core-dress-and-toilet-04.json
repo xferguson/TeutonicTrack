@@ -1,0 +1,226 @@
+[
+  {
+    "id": "boot",
+    "tier": "core",
+    "gloss": "boot",
+    "forms": {
+      "en": "boot",
+      "sv": "känga",
+      "da": "Støvle",
+      "nl": "laars",
+      "de": "Stiefel",
+      "af": "stewel",
+      "nb": "støvel",
+      "is": "stígvél"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "pants",
+    "tier": "core",
+    "gloss": "pants",
+    "forms": {
+      "en": "pants",
+      "sv": "kalsonger",
+      "da": "Underbukser",
+      "nl": "onderbroek",
+      "de": "Unterhose",
+      "af": "onderbroek",
+      "nb": "underbukse",
+      "is": "nærbuxur"
+    },
+    "gender": {
+      "sv": "pl",
+      "da": "pl",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "comb",
+    "tier": "core",
+    "gloss": "comb",
+    "forms": {
+      "en": "comb",
+      "sv": "kam",
+      "da": "Kam",
+      "nl": "kam",
+      "de": "Kamm",
+      "af": "kam",
+      "nb": "kam",
+      "is": "kambur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "match",
+    "tier": "core",
+    "gloss": "match",
+    "forms": {
+      "en": "match",
+      "sv": "tändsticka",
+      "da": "Tændstik",
+      "nl": "lucifer",
+      "de": "Streichholz",
+      "af": "vuurhoutjie",
+      "nb": "fyrstikk",
+      "is": "eldspýta"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "umbrella",
+    "tier": "core",
+    "gloss": "umbrella",
+    "forms": {
+      "en": "umbrella",
+      "sv": "paraply",
+      "da": "Paraply",
+      "nl": "paraplu",
+      "de": "Regenschirm",
+      "af": "sambreel",
+      "nb": "paraply",
+      "is": "regnhlíf"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "brush",
+    "tier": "core",
+    "gloss": "brush",
+    "forms": {
+      "en": "brush",
+      "sv": "borste",
+      "da": "Børste",
+      "nl": "borstel",
+      "de": "Bürste",
+      "af": "borsel",
+      "nb": "børste",
+      "is": "bursti"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "sponge",
+    "tier": "core",
+    "gloss": "sponge",
+    "forms": {
+      "en": "sponge",
+      "sv": "svamp",
+      "da": "Svamp",
+      "nl": "spons",
+      "de": "Schwamm",
+      "af": "spons",
+      "nb": "svamp",
+      "is": "svampur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "sleeve",
+    "tier": "core",
+    "gloss": "sleeve",
+    "forms": {
+      "en": "sleeve",
+      "sv": "ärm",
+      "da": "Ærme",
+      "nl": "mouw",
+      "de": "Ärmel",
+      "af": "mou",
+      "nb": "erme",
+      "is": "ermi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "toothbrush",
+    "tier": "core",
+    "gloss": "toothbrush",
+    "forms": {
+      "en": "toothbrush",
+      "sv": "tandborste",
+      "da": "Tandbørste",
+      "nl": "tandenborstel",
+      "de": "Zahnbürste",
+      "af": "tandeborsel",
+      "nb": "tannbørste",
+      "is": "tannbursti"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nl": [
+        "th-d"
+      ],
+      "de": [
+        "t-z"
+      ],
+      "af": [
+        "th-d"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

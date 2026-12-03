@@ -1,0 +1,191 @@
+[
+  {
+    "id": "collection",
+    "tier": "core",
+    "gloss": "collection",
+    "forms": {
+      "en": "collection",
+      "sv": "samling",
+      "da": "Samling",
+      "nl": "verzameling",
+      "de": "Sammlung",
+      "af": "versameling",
+      "nb": "samling",
+      "is": "safn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "stay",
+    "tier": "core",
+    "gloss": "stay",
+    "forms": {
+      "en": "stay",
+      "sv": "uppehåll",
+      "da": "Ophold",
+      "nl": "verblijf",
+      "de": "Aufenthalt",
+      "af": "verblyf",
+      "nb": "opphold",
+      "is": "dvöl"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "defense",
+    "tier": "core",
+    "gloss": "defense",
+    "forms": {
+      "en": "defense",
+      "sv": "försvar",
+      "da": "Forsvar",
+      "nl": "verdediging",
+      "de": "Verteidigung",
+      "af": "verdediging",
+      "nb": "forsvar",
+      "is": "vörn"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "description",
+    "tier": "core",
+    "gloss": "description",
+    "forms": {
+      "en": "description",
+      "sv": "beskrivning",
+      "da": "Beskrivelse",
+      "nl": "beschrijving",
+      "de": "Beschreibung",
+      "af": "beskrywing",
+      "nb": "beskrivelse",
+      "is": "lýsing"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "hole",
+    "tier": "core",
+    "gloss": "hole",
+    "forms": {
+      "en": "hole",
+      "sv": "hål",
+      "da": "Hul",
+      "nl": "gat",
+      "de": "Loch",
+      "af": "gat",
+      "nb": "hull",
+      "is": "gat"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "suggestion",
+    "tier": "core",
+    "gloss": "suggestion",
+    "forms": {
+      "en": "suggestion",
+      "sv": "förslag",
+      "da": "Forslag",
+      "nl": "voorstel",
+      "de": "Vorschlag",
+      "af": "voorstel",
+      "nb": "forslag",
+      "is": "tillaga"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "speed-2",
+    "tier": "core",
+    "gloss": "speed (2)",
+    "forms": {
+      "en": "speed (2)",
+      "sv": "hastighet",
+      "da": "Fart",
+      "nl": "snelheid",
+      "de": "Geschwindigkeit",
+      "af": "spoed",
+      "nb": "hastighet",
+      "is": "hraði"
+    },
+    "rules": {
+      "is": [
+        "d-eth"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "test",
+    "tier": "core",
+    "gloss": "test",
+    "forms": {
+      "en": "test",
+      "sv": "prov",
+      "da": "Prøve",
+      "nl": "beproeving",
+      "de": "Prüfung",
+      "af": "toets",
+      "nb": "prøve",
+      "is": "próf"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  }
+]

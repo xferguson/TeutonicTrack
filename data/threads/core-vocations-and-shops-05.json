@@ -1,0 +1,270 @@
+[
+  {
+    "id": "servant",
+    "tier": "core",
+    "gloss": "servant",
+    "forms": {
+      "en": "servant",
+      "sv": "tjänare",
+      "da": "Tjener",
+      "nl": "dienstbode",
+      "de": "Dienstbote",
+      "af": "bediende",
+      "nb": "tjener",
+      "is": "þjónn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "policeman",
+    "tier": "core",
+    "gloss": "policeman",
+    "forms": {
+      "en": "policeman",
+      "sv": "poliskonstapel",
+      "da": "Politibetjent",
+      "nl": "politieagent",
+      "de": "Schutzmann",
+      "af": "polisieman",
+      "nb": "politimann",
+      "is": "lögreglumaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "chemist-s-shop",
+    "tier": "core",
+    "gloss": "chemist's shop",
+    "forms": {
+      "en": "chemist's shop",
+      "sv": "apotek",
+      "da": "Apotek",
+      "nl": "apotheek",
+      "de": "Apotheke",
+      "af": "apteek",
+      "nb": "apotek",
+      "is": "apótek"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "bookshop",
+    "tier": "core",
+    "gloss": "bookshop",
+    "forms": {
+      "en": "bookshop",
+      "sv": "bokhandel",
+      "da": "Boghandel",
+      "nl": "boekenwinkel",
+      "de": "Buchhandlung",
+      "af": "boekwinkel",
+      "nb": "bokhandel",
+      "is": "bókabúð"
+    },
+    "rules": {
+      "sv": [
+        "oo-o"
+      ],
+      "da": [
+        "oo-o",
+        "k-g"
+      ],
+      "nl": [
+        "oo-oe"
+      ],
+      "de": [
+        "k-ch",
+        "oo-u"
+      ],
+      "af": [
+        "oo-oe"
+      ],
+      "nb": [
+        "oo-o"
+      ],
+      "is": [
+        "oo-o-acute"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "notary",
+    "tier": "core",
+    "gloss": "notary",
+    "forms": {
+      "en": "notary",
+      "sv": "notarie",
+      "da": "Notar",
+      "nl": "notaris",
+      "de": "Notar",
+      "af": "notaris",
+      "nb": "notarius",
+      "is": "lögbókandi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "hairdresser",
+    "tier": "core",
+    "gloss": "hairdresser",
+    "forms": {
+      "en": "hairdresser",
+      "sv": "hårfrisör",
+      "da": "Frisør",
+      "nl": "kapper",
+      "de": "Frisör",
+      "af": "haarkapper",
+      "nb": "frisør",
+      "is": "hárgreiðslumaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "mechanic",
+    "tier": "core",
+    "gloss": "mechanic",
+    "forms": {
+      "en": "mechanic",
+      "sv": "montör",
+      "da": "Mekaniker",
+      "nl": "mecanicien",
+      "de": "Mechaniker",
+      "af": "werktuigkundige",
+      "nb": "mekaniker",
+      "is": "vélvirki"
+    },
+    "rules": {
+      "da": [
+        "ch-k"
+      ],
+      "af": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "postman",
+    "tier": "core",
+    "gloss": "postman",
+    "forms": {
+      "en": "postman",
+      "sv": "brevbärare",
+      "da": "Postbud",
+      "nl": "postbode",
+      "de": "Briefträger",
+      "af": "posbode",
+      "nb": "postbud",
+      "is": "póstburðarmaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "shoemaker",
+    "tier": "core",
+    "gloss": "shoemaker",
+    "forms": {
+      "en": "shoemaker",
+      "sv": "skomakare",
+      "da": "Skomager",
+      "nl": "schoenmaker",
+      "de": "Schuhmacher",
+      "af": "skoenmaker",
+      "nb": "skomaker",
+      "is": "skósmiður"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk",
+        "k-g"
+      ],
+      "nl": [
+        "sh-sch"
+      ],
+      "de": [
+        "k-ch",
+        "sh-sch"
+      ],
+      "af": [
+        "sh-sk"
+      ],
+      "nb": [
+        "sh-sk"
+      ],
+      "is": [
+        "sh-sk"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

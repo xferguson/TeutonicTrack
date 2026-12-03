@@ -1,0 +1,217 @@
+[
+  {
+    "id": "furniture",
+    "tier": "core",
+    "gloss": "furniture",
+    "forms": {
+      "en": "furniture",
+      "sv": "möbler",
+      "da": "Møbler",
+      "nl": "meubelen",
+      "de": "Möbel",
+      "af": "meubels",
+      "nb": "møbler",
+      "is": "húsgögn"
+    },
+    "gender": {
+      "sv": "pl",
+      "da": "pl",
+      "nl": "pl",
+      "de": "pl",
+      "nb": "pl",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "candle",
+    "tier": "core",
+    "gloss": "candle",
+    "forms": {
+      "en": "candle",
+      "sv": "ljus",
+      "da": "Lys",
+      "nl": "kaars",
+      "de": "Kerze",
+      "af": "kers",
+      "nb": "stearinlys",
+      "is": "kerti"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "steam",
+    "tier": "core",
+    "gloss": "steam",
+    "forms": {
+      "en": "steam",
+      "sv": "ånga",
+      "da": "Damp",
+      "nl": "stoom",
+      "de": "Dampf",
+      "af": "stoom",
+      "nb": "damp",
+      "is": "gufa"
+    },
+    "rules": {
+      "nl": [
+        "ea-oo"
+      ],
+      "af": [
+        "ea-oo"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "tap",
+    "tier": "core",
+    "gloss": "tap",
+    "forms": {
+      "en": "tap",
+      "sv": "kran",
+      "da": "Hane",
+      "nl": "kraan",
+      "de": "Hahn",
+      "af": "kraan",
+      "nb": "kran",
+      "is": "krani"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "oven",
+    "tier": "core",
+    "gloss": "oven",
+    "forms": {
+      "en": "oven",
+      "sv": "ugn",
+      "da": "Ovn",
+      "nl": "oven",
+      "de": "Ofen",
+      "af": "oond",
+      "nb": "ovn",
+      "is": "ofn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "lamp",
+    "tier": "core",
+    "gloss": "lamp",
+    "forms": {
+      "en": "lamp",
+      "sv": "lampa",
+      "da": "Lampe",
+      "nl": "lamp",
+      "de": "Lampe",
+      "af": "lamp",
+      "nb": "lampe",
+      "is": "lampi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "balcony",
+    "tier": "core",
+    "gloss": "balcony",
+    "forms": {
+      "en": "balcony",
+      "sv": "balkong",
+      "da": "Balkon",
+      "nl": "balkon",
+      "de": "Balkon",
+      "af": "balkon",
+      "nb": "balkong",
+      "is": "svalir"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "bell",
+    "tier": "core",
+    "gloss": "bell",
+    "forms": {
+      "en": "bell",
+      "sv": "ringklocka",
+      "da": "Klokke",
+      "nl": "bel",
+      "de": "Klingel",
+      "af": "deurklokkie",
+      "nb": "dørklokke",
+      "is": "dyrabjalla"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "cushion",
+    "tier": "core",
+    "gloss": "cushion",
+    "forms": {
+      "en": "cushion",
+      "sv": "kudde",
+      "da": "Pude",
+      "nl": "kussen",
+      "de": "Kissen",
+      "af": "kussing",
+      "nb": "pute",
+      "is": "púði"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

@@ -1,0 +1,192 @@
+[
+  {
+    "id": "short",
+    "tier": "core",
+    "gloss": "short",
+    "forms": {
+      "en": "short",
+      "sv": "kort",
+      "da": "kort",
+      "nl": "kort",
+      "de": "kurz",
+      "af": "kort",
+      "nb": "kort",
+      "is": "stuttur"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    }
+  },
+  {
+    "id": "equal",
+    "tier": "core",
+    "gloss": "equal",
+    "forms": {
+      "en": "equal",
+      "sv": "lika",
+      "da": "lige",
+      "nl": "gelijk",
+      "de": "gleich",
+      "af": "gelyk",
+      "nb": "lik",
+      "is": "jafn"
+    }
+  },
+  {
+    "id": "real",
+    "tier": "core",
+    "gloss": "real",
+    "forms": {
+      "en": "real",
+      "sv": "verklig",
+      "da": "virkelig",
+      "nl": "werkelijk",
+      "de": "wirklich",
+      "af": "werklik",
+      "nb": "virkelig",
+      "is": "raunverulegur"
+    },
+    "rules": {
+      "is": [
+        "ea-au"
+      ]
+    }
+  },
+  {
+    "id": "bad",
+    "tier": "core",
+    "gloss": "bad",
+    "forms": {
+      "en": "bad",
+      "sv": "dålig",
+      "da": "dårlig",
+      "nl": "slecht",
+      "de": "schlecht",
+      "af": "sleg",
+      "nb": "dårlig",
+      "is": "slæmur"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "white",
+    "tier": "core",
+    "gloss": "white",
+    "forms": {
+      "en": "white",
+      "sv": "vit",
+      "da": "hvid",
+      "nl": "wit",
+      "de": "weiss",
+      "af": "wit",
+      "nb": "hvit",
+      "is": "hvítur"
+    },
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "i-i",
+        "wh-hv",
+        "t-d"
+      ],
+      "de": [
+        "t-ss",
+        "i-ei"
+      ],
+      "nb": [
+        "i-i",
+        "wh-hv"
+      ],
+      "is": [
+        "i-i-acute",
+        "wh-hv"
+      ]
+    }
+  },
+  {
+    "id": "dead",
+    "tier": "core",
+    "gloss": "dead",
+    "forms": {
+      "en": "dead",
+      "sv": "död",
+      "da": "død",
+      "nl": "dood",
+      "de": "tot",
+      "af": "dood",
+      "nb": "død",
+      "is": "dauður"
+    },
+    "rules": {
+      "sv": [
+        "ea-o-umlaut"
+      ],
+      "da": [
+        "ea-o-umlaut"
+      ],
+      "nl": [
+        "ea-oo"
+      ],
+      "de": [
+        "d-t",
+        "ea-o"
+      ],
+      "af": [
+        "ea-oo"
+      ],
+      "nb": [
+        "ea-o-umlaut"
+      ],
+      "is": [
+        "d-eth",
+        "ea-au"
+      ]
+    }
+  },
+  {
+    "id": "light-in-weight",
+    "tier": "core",
+    "gloss": "light (in weight)",
+    "forms": {
+      "en": "light (in weight)",
+      "sv": "lätt",
+      "da": "let",
+      "nl": "licht",
+      "de": "leicht",
+      "af": "lig",
+      "nb": "lett",
+      "is": "léttur"
+    }
+  },
+  {
+    "id": "open",
+    "tier": "core",
+    "gloss": "open",
+    "forms": {
+      "en": "open",
+      "sv": "öppen",
+      "da": "åben",
+      "nl": "open",
+      "de": "offen",
+      "af": "oop",
+      "nb": "åpen",
+      "is": "opinn"
+    },
+    "rules": {
+      "da": [
+        "p-b"
+      ],
+      "de": [
+        "p-f"
+      ]
+    }
+  }
+]

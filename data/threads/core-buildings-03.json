@@ -1,0 +1,222 @@
+[
+  {
+    "id": "farm",
+    "tier": "core",
+    "gloss": "farm",
+    "forms": {
+      "en": "farm",
+      "sv": "bondgård",
+      "da": "Bondegård",
+      "nl": "boerderij",
+      "de": "Bauernhof",
+      "af": "plaas",
+      "nb": "gård",
+      "is": "bóndabær"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "cinema",
+    "tier": "core",
+    "gloss": "cinema",
+    "forms": {
+      "en": "cinema",
+      "sv": "biograf",
+      "da": "Biograf",
+      "nl": "bioscoop",
+      "de": "Kino",
+      "af": "bioskoop",
+      "nb": "kino",
+      "is": "kvikmyndahús"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "cemetery",
+    "tier": "core",
+    "gloss": "cemetery",
+    "forms": {
+      "en": "cemetery",
+      "sv": "kyrkogård",
+      "da": "Kirkegård",
+      "nl": "kerkhof",
+      "de": "Friedhof",
+      "af": "begraafplaas",
+      "nb": "kirkegård",
+      "is": "kirkjugarður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "barn",
+    "tier": "core",
+    "gloss": "barn",
+    "forms": {
+      "en": "barn",
+      "sv": "lada",
+      "da": "Lade",
+      "nl": "schuur",
+      "de": "Scheune",
+      "af": "skuur",
+      "nb": "låve",
+      "is": "hlaða"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "lane",
+    "tier": "core",
+    "gloss": "lane",
+    "forms": {
+      "en": "lane",
+      "sv": "gränd",
+      "da": "Stræde",
+      "nl": "steeg",
+      "de": "Gasse",
+      "af": "steeg",
+      "nb": "smug",
+      "is": "sund"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "road",
+    "tier": "core",
+    "gloss": "road",
+    "forms": {
+      "en": "road",
+      "sv": "lands väg",
+      "da": "Landevej",
+      "nl": "landweg",
+      "de": "Landstrasse",
+      "af": "grootpad",
+      "nb": "landevei",
+      "is": "þjóðvegur"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ],
+      "is": [
+        "d-eth"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "police-station",
+    "tier": "core",
+    "gloss": "police station",
+    "forms": {
+      "en": "police station",
+      "sv": "polisstation",
+      "da": "Politistation",
+      "nl": "politiebureau",
+      "de": "Polizeiwache",
+      "af": "polisiekantoor",
+      "nb": "politistasjon",
+      "is": "lögreglustöð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "hut",
+    "tier": "core",
+    "gloss": "hut",
+    "forms": {
+      "en": "hut",
+      "sv": "hydda",
+      "da": "Hytte",
+      "nl": "hut",
+      "de": "Hütte",
+      "af": "hut",
+      "nb": "hytte",
+      "is": "kofi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "fountain",
+    "tier": "core",
+    "gloss": "fountain",
+    "forms": {
+      "en": "fountain",
+      "sv": "brunn",
+      "da": "Brønd",
+      "nl": "fontein",
+      "de": "Brunnen",
+      "af": "fontein",
+      "nb": "fontene",
+      "is": "gosbrunnur"
+    },
+    "rules": {
+      "sv": [
+        "ou-u"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  }
+]

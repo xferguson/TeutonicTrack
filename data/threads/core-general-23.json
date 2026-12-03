@@ -1,0 +1,194 @@
+[
+  {
+    "id": "flight-escape",
+    "tier": "core",
+    "gloss": "flight (escape)",
+    "forms": {
+      "en": "flight (escape)",
+      "sv": "flykt",
+      "da": "Flugt",
+      "nl": "vlucht",
+      "de": "Flucht",
+      "af": "vlug",
+      "nb": "flukt",
+      "is": "flótti"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "environment",
+    "tier": "core",
+    "gloss": "environment",
+    "forms": {
+      "en": "environment",
+      "sv": "omgivning",
+      "da": "Omgivelse",
+      "nl": "omgeving",
+      "de": "Umgebung",
+      "af": "omgewing",
+      "nb": "omgivelse",
+      "is": "umhverfi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "amount",
+    "tier": "core",
+    "gloss": "amount",
+    "forms": {
+      "en": "amount",
+      "sv": "belopp",
+      "da": "Beløb",
+      "nl": "bedrag",
+      "de": "Betrag",
+      "af": "bedrag",
+      "nb": "beløp",
+      "is": "upphæð"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "honor",
+    "tier": "core",
+    "gloss": "honor",
+    "forms": {
+      "en": "honor",
+      "sv": "heder",
+      "da": "Ære",
+      "nl": "eer",
+      "de": "Ehre",
+      "af": "eer",
+      "nb": "ære",
+      "is": "heiður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "instruction",
+    "tier": "core",
+    "gloss": "instruction",
+    "forms": {
+      "en": "instruction",
+      "sv": "undervisning",
+      "da": "Undervisning",
+      "nl": "onderwijs",
+      "de": "Unterricht",
+      "af": "onderwys",
+      "nb": "undervisning",
+      "is": "kennsla"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "boundary",
+    "tier": "core",
+    "gloss": "boundary",
+    "forms": {
+      "en": "boundary",
+      "sv": "gräns",
+      "da": "Grænse",
+      "nl": "grens",
+      "de": "Grenze",
+      "af": "grens",
+      "nb": "grense",
+      "is": "mörk"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "explanation",
+    "tier": "core",
+    "gloss": "explanation",
+    "forms": {
+      "en": "explanation",
+      "sv": "förklaring",
+      "da": "Forklaring",
+      "nl": "verklaring",
+      "de": "Erklärung",
+      "af": "verduideliking",
+      "nb": "forklaring",
+      "is": "útskýring"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "man-human-being",
+    "tier": "core",
+    "gloss": "man (human being)",
+    "forms": {
+      "en": "man (human being)",
+      "sv": "menniska",
+      "da": "Menneske",
+      "nl": "mensch",
+      "de": "Mensch",
+      "af": "mens",
+      "nb": "menneske",
+      "is": "manneskja"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
+    }
+  }
+]

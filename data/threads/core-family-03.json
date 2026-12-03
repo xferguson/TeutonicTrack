@@ -1,0 +1,229 @@
+[
+  {
+    "id": "cousin",
+    "tier": "core",
+    "gloss": "cousin",
+    "forms": {
+      "en": "cousin",
+      "sv": "kusin",
+      "da": "Fætter",
+      "nl": "neef",
+      "de": "Vetter",
+      "af": "neef",
+      "nb": "fetter",
+      "is": "frændi"
+    },
+    "rules": {
+      "sv": [
+        "ou-u"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "grandfather",
+    "tier": "core",
+    "gloss": "grandfather",
+    "forms": {
+      "en": "grandfather",
+      "sv": "farfar",
+      "da": "Bedstefader",
+      "nl": "grootvader",
+      "de": "Grossvater",
+      "af": "oupa",
+      "nb": "bestefar",
+      "is": "afi"
+    },
+    "rules": {
+      "nl": [
+        "th-d"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "grandmother",
+    "tier": "core",
+    "gloss": "grandmother",
+    "forms": {
+      "en": "grandmother",
+      "sv": "mormor",
+      "da": "Bedstemoder",
+      "nl": "grootmoeder",
+      "de": "Grossmutter",
+      "af": "ouma",
+      "nb": "bestemor",
+      "is": "amma"
+    },
+    "rules": {
+      "nl": [
+        "th-d"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "brothers-and-sisters",
+    "tier": "core",
+    "gloss": "brothers and sisters",
+    "forms": {
+      "en": "brothers and sisters",
+      "sv": "syskon",
+      "da": "Søskende",
+      "nl": "broers en zusters",
+      "de": "Geschwister",
+      "af": "broers en susters",
+      "nb": "søsken",
+      "is": "systkini"
+    },
+    "gender": {
+      "sv": "pl",
+      "da": "pl",
+      "nl": "c",
+      "de": "pl",
+      "nb": "pl",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "christian-name",
+    "tier": "core",
+    "gloss": "Christian name",
+    "forms": {
+      "en": "Christian name",
+      "sv": "förnamn",
+      "da": "Fornavn",
+      "nl": "voornaam",
+      "de": "Vorname",
+      "af": "voornaam",
+      "nb": "fornavn",
+      "is": "skírnarnafn"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "divorce",
+    "tier": "core",
+    "gloss": "divorce",
+    "forms": {
+      "en": "divorce",
+      "sv": "skilsmässa",
+      "da": "Skilsmisse",
+      "nl": "echtscheiding",
+      "de": "Scheidung",
+      "af": "egskeiding",
+      "nb": "skilsmisse",
+      "is": "skilnaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "relative",
+    "tier": "core",
+    "gloss": "relative",
+    "forms": {
+      "en": "relative",
+      "sv": "slägting",
+      "da": "Slægtning",
+      "nl": "bloedverwant",
+      "de": "Verwandte",
+      "af": "familielid",
+      "nb": "slektning",
+      "is": "ættingi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "twin",
+    "tier": "core",
+    "gloss": "twin",
+    "forms": {
+      "en": "twin",
+      "sv": "tvilling",
+      "da": "Tvilling",
+      "nl": "tweeling",
+      "de": "Zwilling",
+      "af": "tweeling",
+      "nb": "tvilling",
+      "is": "tvíburi"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "surname",
+    "tier": "core",
+    "gloss": "surname",
+    "forms": {
+      "en": "surname",
+      "sv": "tillnamn",
+      "da": "Efternavn",
+      "nl": "achternaam",
+      "de": "Familienname",
+      "af": "van",
+      "nb": "etternavn",
+      "is": "eftirnafn"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  }
+]
