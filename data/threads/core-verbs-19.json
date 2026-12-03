@@ -1,150 +1,180 @@
 [
   {
-    "id": "to-continue",
+    "id": "to-save-money",
     "tier": "core",
-    "gloss": "to continue",
+    "gloss": "to save (money)",
     "forms": {
-      "en": "to continue",
-      "sv": "fortsätta",
-      "da": "fortsætte",
-      "nl": "voortzetten",
-      "de": "fortsetzen",
-      "af": "voortgaan",
-      "nb": "fortsette",
-      "is": "halda áfram"
-    }
-  },
-  {
-    "id": "to-count",
-    "tier": "core",
-    "gloss": "to count",
-    "forms": {
-      "en": "to count",
-      "sv": "räkna",
-      "da": "tælle",
-      "nl": "tellen",
-      "de": "zählen",
-      "af": "tel",
-      "nb": "telle",
-      "is": "telja"
-    }
-  },
-  {
-    "id": "to-press",
-    "tier": "core",
-    "gloss": "to press",
-    "forms": {
-      "en": "to press",
-      "sv": "trycka",
-      "da": "trykke",
-      "nl": "drukken",
-      "de": "drücken",
-      "af": "druk",
-      "nb": "trykke",
-      "is": "þrýsta"
-    }
-  },
-  {
-    "id": "to-hear",
-    "tier": "core",
-    "gloss": "to hear",
-    "forms": {
-      "en": "to hear",
-      "sv": "höra",
-      "da": "høre",
-      "nl": "hooren",
-      "de": "hören",
-      "af": "hoor",
-      "nb": "høre",
-      "is": "heyra"
+      "en": "to save (money)",
+      "sv": "spara",
+      "da": "spare",
+      "nl": "sparen",
+      "de": "sparen",
+      "af": "spaar",
+      "nb": "spare",
+      "is": "spara"
     },
     "rules": {
       "sv": [
-        "ea-o-umlaut",
         "lost-endings"
       ],
       "da": [
-        "ea-o-umlaut",
         "lost-endings"
       ],
       "nl": [
-        "ea-oo",
         "lost-endings"
       ],
       "de": [
         "lost-endings"
       ],
-      "af": [
-        "ea-oo"
-      ],
       "nb": [
-        "ea-o-umlaut",
         "lost-endings"
       ],
       "is": [
-        "ea-ey",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-introduce",
+    "id": "to-keep-preserve",
     "tier": "core",
-    "gloss": "to introduce",
+    "gloss": "to keep (preserve)",
     "forms": {
-      "en": "to introduce",
-      "sv": "föreställa",
+      "en": "to keep (preserve)",
+      "sv": "bevara",
+      "da": "bevare",
+      "nl": "bewaren",
+      "de": "(auf) bewahren",
+      "af": "bewaar",
+      "nb": "bevare",
+      "is": "varðveita"
+    }
+  },
+  {
+    "id": "to-imagine",
+    "tier": "core",
+    "gloss": "to imagine",
+    "forms": {
+      "en": "to imagine",
+      "sv": "föreställa sig",
       "da": "forestille",
-      "nl": "voorstellen",
-      "de": "vorstellen",
+      "nl": "zich voorstellen",
+      "de": "sich vorstellen",
       "af": "voorstel",
-      "nb": "presentere",
-      "is": "kynna"
+      "nb": "forestille seg",
+      "is": "ímynda sér"
+    }
+  },
+  {
+    "id": "to-rely-on",
+    "tier": "core",
+    "gloss": "to rely on",
+    "forms": {
+      "en": "to rely on",
+      "sv": "lita på",
+      "da": "stole på",
+      "nl": "vertrouwen op",
+      "de": "sich verlassen auf",
+      "af": "staatmaak op",
+      "nb": "stole på",
+      "is": "treysta á"
+    }
+  },
+  {
+    "id": "to-laugh",
+    "tier": "core",
+    "gloss": "to laugh",
+    "forms": {
+      "en": "to laugh",
+      "sv": "skratta",
+      "da": "le",
+      "nl": "lachen",
+      "de": "lachen",
+      "af": "lag",
+      "nb": "le",
+      "is": "hlæja"
     },
     "rules": {
-      "sv": [
+      "nl": [
+        "gh-ch",
         "lost-endings"
       ],
-      "nb": [
+      "de": [
+        "gh-ch",
+        "lost-endings"
+      ],
+      "af": [
+        "gh-ch"
+      ],
+      "is": [
+        "h-loss",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-prove",
+    "id": "to-stop-cause-to-stop",
     "tier": "core",
-    "gloss": "to prove",
+    "gloss": "to stop (cause to stop)",
     "forms": {
-      "en": "to prove",
-      "sv": "bevisa",
-      "da": "bevise",
-      "nl": "bewijzen",
-      "de": "beweisen",
-      "af": "bewys",
-      "nb": "bevise",
-      "is": "sanna"
-    }
-  },
-  {
-    "id": "to-sing",
-    "tier": "core",
-    "gloss": "to sing",
-    "forms": {
-      "en": "to sing",
-      "sv": "sjunga",
-      "da": "synge",
-      "nl": "zingen",
-      "de": "singen",
-      "af": "sing",
-      "nb": "synge",
-      "is": "syngja"
+      "en": "to stop (cause to stop)",
+      "sv": "stoppa",
+      "da": "stoppe",
+      "nl": "aanhouden",
+      "de": "anhalten",
+      "af": "stop",
+      "nb": "stoppe",
+      "is": "stöðva"
     },
     "rules": {
       "sv": [
         "lost-endings"
       ],
       "da": [
-        "short-i-y",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-offer",
+    "tier": "core",
+    "gloss": "to offer",
+    "forms": {
+      "en": "to offer",
+      "sv": "erbjuda",
+      "da": "tilbyde",
+      "nl": "aanbieden",
+      "de": "anbieten",
+      "af": "aanbied",
+      "nb": "tilby",
+      "is": "bjóða"
+    }
+  },
+  {
+    "id": "to-send",
+    "tier": "core",
+    "gloss": "to send",
+    "forms": {
+      "en": "to send",
+      "sv": "sända",
+      "da": "sende",
+      "nl": "zenden",
+      "de": "senden",
+      "af": "stuur",
+      "nb": "sende",
+      "is": "senda"
+    },
+    "rules": {
+      "sv": [
+        "e-ae",
+        "lost-endings"
+      ],
+      "da": [
         "lost-endings"
       ],
       "nl": [
@@ -155,58 +185,9 @@
         "lost-endings"
       ],
       "nb": [
-        "short-i-y",
         "lost-endings"
       ],
       "is": [
-        "short-i-y",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-shoot",
-    "tier": "core",
-    "gloss": "to shoot",
-    "forms": {
-      "en": "to shoot",
-      "sv": "skjuta",
-      "da": "skyde",
-      "nl": "schieten",
-      "de": "schießen",
-      "af": "skiet",
-      "nb": "skyte",
-      "is": "skjóta"
-    },
-    "rules": {
-      "sv": [
-        "sh-sk",
-        "lost-endings"
-      ],
-      "da": [
-        "sh-sk",
-        "t-d",
-        "lost-endings"
-      ],
-      "nl": [
-        "sh-sch",
-        "lost-endings"
-      ],
-      "de": [
-        "t-ss",
-        "sh-sch",
-        "lost-endings"
-      ],
-      "af": [
-        "sh-sk"
-      ],
-      "nb": [
-        "sh-sk",
-        "lost-endings"
-      ],
-      "is": [
-        "sh-sk",
-        "oo-o-acute",
         "lost-endings"
       ]
     }

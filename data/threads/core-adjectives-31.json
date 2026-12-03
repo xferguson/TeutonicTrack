@@ -1,28 +1,5 @@
 [
   {
-    "id": "fertile",
-    "tier": "core",
-    "gloss": "fertile",
-    "forms": {
-      "en": "fertile",
-      "sv": "fruktbar",
-      "da": "frugtbar",
-      "nl": "vruchtbaar",
-      "de": "fruchtbar",
-      "af": "vrugbaar",
-      "nb": "fruktbar",
-      "is": "frjósamur"
-    },
-    "rules": {
-      "nl": [
-        "f-v"
-      ],
-      "is": [
-        "is-ur"
-      ]
-    }
-  },
-  {
     "id": "continual",
     "tier": "core",
     "gloss": "continual",
@@ -109,7 +86,7 @@
       "sv": "flitig",
       "da": "flittig",
       "nl": "vlijtig",
-      "de": "fleissig",
+      "de": "fleißig",
       "af": "vlytig",
       "nb": "flittig",
       "is": "duglegur"
@@ -146,6 +123,21 @@
       "is": [
         "ee-ju"
       ]
+    }
+  },
+  {
+    "id": "vain",
+    "tier": "core",
+    "gloss": "vain",
+    "forms": {
+      "en": "vain",
+      "sv": "fåfäng",
+      "da": "forfængelig",
+      "nl": "ijdel",
+      "de": "eitel",
+      "af": "ydel",
+      "nb": "forfengelig",
+      "is": "hégómlegur"
     }
   },
   {

@@ -1,71 +1,86 @@
 [
   {
-    "id": "discussion",
+    "id": "cut",
     "tier": "core",
-    "gloss": "discussion",
+    "gloss": "cut",
     "forms": {
-      "en": "discussion",
-      "sv": "diskussion",
-      "da": "Drøftelse",
-      "nl": "bespreking",
-      "de": "Erörterung",
-      "af": "bespreking",
-      "nb": "diskusjon",
-      "is": "umræða"
+      "en": "cut",
+      "sv": "snitt",
+      "da": "Snit",
+      "nl": "snit",
+      "de": "Schnitt",
+      "af": "snit",
+      "nb": "snitt",
+      "is": "skurður"
     },
     "rules": {
-      "sv": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k"
+      "is": [
+        "c-k",
+        "is-ur"
       ]
     },
     "gender": {
-      "sv": "c",
-      "da": "c",
+      "sv": "n",
+      "da": "n",
       "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
+      "de": "m",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
-    "id": "trade-union",
+    "id": "breed",
     "tier": "core",
-    "gloss": "trade union",
+    "gloss": "breed",
     "forms": {
-      "en": "trade union",
-      "sv": "fackförening",
-      "da": "Fagforening",
-      "nl": "vakvereeniging",
-      "de": "Gewerkschaft",
-      "af": "vakbond",
-      "nb": "fagforening",
-      "is": "verkalýðsfélag"
+      "en": "breed",
+      "sv": "ras",
+      "da": "Race",
+      "nl": "ras",
+      "de": "Rasse",
+      "af": "ras",
+      "nb": "rase",
+      "is": "kyn"
     },
     "gender": {
       "sv": "c",
       "da": "c",
-      "nl": "c",
+      "nl": "n",
       "de": "f",
       "nb": "c",
       "is": "n"
     }
   },
   {
-    "id": "turn",
+    "id": "sum",
     "tier": "core",
-    "gloss": "turn",
+    "gloss": "sum",
     "forms": {
-      "en": "turn",
-      "sv": "vändning",
-      "da": "Vending",
-      "nl": "wending",
-      "de": "Wendung",
-      "af": "draai",
-      "nb": "sving",
-      "is": "snúningur"
+      "en": "sum",
+      "sv": "summa",
+      "da": "Sum",
+      "nl": "som",
+      "de": "Summe",
+      "af": "som",
+      "nb": "sum",
+      "is": "summa"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "nl": [
+        "u-o"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "u-o"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -73,135 +88,44 @@
       "nl": "c",
       "de": "f",
       "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "theft",
-    "tier": "core",
-    "gloss": "theft",
-    "forms": {
-      "en": "theft",
-      "sv": "stöld",
-      "da": "Tyveri",
-      "nl": "diefstal",
-      "de": "Diebstahl",
-      "af": "diefstal",
-      "nb": "tyveri",
-      "is": "þjófnaður"
-    },
-    "rules": {
-      "da": [
-        "th-t"
-      ],
-      "nl": [
-        "th-d"
-      ],
-      "de": [
-        "th-d"
-      ],
-      "af": [
-        "th-d"
-      ],
-      "nb": [
-        "th-t"
-      ],
-      "is": [
-        "th-thorn"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "m"
-    }
-  },
-  {
-    "id": "desire",
-    "tier": "core",
-    "gloss": "desire",
-    "forms": {
-      "en": "desire",
-      "sv": "önskan",
-      "da": "Ønske",
-      "nl": "wensch",
-      "de": "Wunsch",
-      "af": "begeerte",
-      "nb": "ønske",
-      "is": "ósk"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
       "is": "f"
     }
   },
   {
-    "id": "publicity",
+    "id": "width",
     "tier": "core",
-    "gloss": "publicity",
+    "gloss": "width",
     "forms": {
-      "en": "publicity",
-      "sv": "reklam",
-      "da": "Reklame",
-      "nl": "reclame",
-      "de": "Reklame",
-      "af": "reklame",
-      "nb": "reklame",
-      "is": "auglýsingar"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "pl"
-    }
-  },
-  {
-    "id": "fleet",
-    "tier": "core",
-    "gloss": "fleet",
-    "forms": {
-      "en": "fleet",
-      "sv": "flotta",
-      "da": "Flåde",
-      "nl": "vloot",
-      "de": "Flotte",
-      "af": "vloot",
-      "nb": "flåte",
-      "is": "floti"
+      "en": "width",
+      "sv": "bredd",
+      "da": "Bredde",
+      "nl": "breedte",
+      "de": "Breite",
+      "af": "breedte",
+      "nb": "bredde",
+      "is": "breidd"
     },
     "rules": {
       "sv": [
-        "lost-endings"
+        "th-d"
       ],
       "da": [
-        "ee-aa",
-        "t-d",
+        "th-d",
         "lost-endings"
       ],
       "nl": [
-        "f-v"
+        "th-d",
+        "lost-endings"
       ],
       "de": [
+        "d-t",
         "lost-endings"
       ],
       "af": [
-        "f-v"
+        "th-d"
       ],
       "nb": [
-        "ee-aa",
-        "lost-endings"
-      ],
-      "is": [
+        "th-d",
         "lost-endings"
       ]
     },
@@ -210,40 +134,105 @@
       "da": "c",
       "nl": "c",
       "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "command",
+    "tier": "core",
+    "gloss": "command",
+    "forms": {
+      "en": "command",
+      "sv": "befallning",
+      "da": "Befaling",
+      "nl": "bevel",
+      "de": "Befehl",
+      "af": "bevel",
+      "nb": "befaling",
+      "is": "skipun"
+    },
+    "rules": {
+      "is": [
+        "c-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "wealth",
+    "tier": "core",
+    "gloss": "wealth",
+    "forms": {
+      "en": "wealth",
+      "sv": "rikedom",
+      "da": "Rigdom",
+      "nl": "rijkdom",
+      "de": "Reichtum",
+      "af": "rykdom",
+      "nb": "rikdom",
+      "is": "auður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
       "nb": "c",
       "is": "m"
     }
   },
   {
-    "id": "disk",
+    "id": "fracture",
     "tier": "core",
-    "gloss": "disk",
+    "gloss": "fracture",
     "forms": {
-      "en": "disk",
-      "sv": "skiva",
-      "da": "Skive",
-      "nl": "schijf",
-      "de": "Scheibe",
-      "af": "skyf",
-      "nb": "skive",
-      "is": "skífa"
+      "en": "fracture",
+      "sv": "brott",
+      "da": "Brud",
+      "nl": "breuk",
+      "de": "Bruch",
+      "af": "breuk",
+      "nb": "brudd",
+      "is": "brot"
     },
     "rules": {
-      "sv": [
-        "lost-endings"
+      "nl": [
+        "c-k"
       ],
-      "da": [
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
+      "af": [
+        "c-k"
       ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "revenge",
+    "tier": "core",
+    "gloss": "revenge",
+    "forms": {
+      "en": "revenge",
+      "sv": "hämnd",
+      "da": "Hævn",
+      "nl": "wraak",
+      "de": "Rache",
+      "af": "wraak",
+      "nb": "hevn",
+      "is": "hefnd"
     },
     "gender": {
       "sv": "c",

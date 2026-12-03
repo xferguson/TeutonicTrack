@@ -1,17 +1,17 @@
 [
   {
-    "id": "continuation",
+    "id": "destruction",
     "tier": "core",
-    "gloss": "continuation",
+    "gloss": "destruction",
     "forms": {
-      "en": "continuation",
-      "sv": "fortsättning",
-      "da": "Fortsættelse",
-      "nl": "voortzetting",
-      "de": "Fortsetzung",
-      "af": "voortsetting",
-      "nb": "fortsettelse",
-      "is": "framhald"
+      "en": "destruction",
+      "sv": "förödelse",
+      "da": "Ødelæggelse",
+      "nl": "vernieling",
+      "de": "Zerstörung",
+      "af": "vernietiging",
+      "nb": "ødeleggelse",
+      "is": "eyðilegging"
     },
     "gender": {
       "sv": "c",
@@ -19,7 +19,30 @@
       "nl": "c",
       "de": "f",
       "nb": "c",
-      "is": "n"
+      "is": "f"
+    }
+  },
+  {
+    "id": "dozen",
+    "tier": "core",
+    "gloss": "dozen",
+    "forms": {
+      "en": "dozen",
+      "sv": "dussin",
+      "da": "Dusin",
+      "nl": "dozijn",
+      "de": "Dutzend",
+      "af": "dosyn",
+      "nb": "dusin",
+      "is": "tylft"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -31,7 +54,7 @@
       "sv": "fyrkant",
       "da": "Firkant",
       "nl": "vierkant",
-      "de": "Rechteck",
+      "de": "Quadrat",
       "af": "vierkant",
       "nb": "firkant",
       "is": "ferhyrningur"
@@ -46,73 +69,49 @@
     }
   },
   {
-    "id": "caution",
+    "id": "expansion",
     "tier": "core",
-    "gloss": "caution",
+    "gloss": "expansion",
     "forms": {
-      "en": "caution",
-      "sv": "omsorg",
-      "da": "Forsigtighed",
-      "nl": "voorzichtigheid",
-      "de": "Vorsicht",
-      "af": "versigtigheid",
-      "nb": "forsiktighet",
-      "is": "varúð"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "vacation",
-    "tier": "core",
-    "gloss": "vacation",
-    "forms": {
-      "en": "vacation",
-      "sv": "ferier",
-      "da": "Ferie",
-      "nl": "vacantie",
-      "de": "Ferien",
-      "af": "vakansie",
-      "nb": "ferie",
-      "is": "frí"
+      "en": "expansion",
+      "sv": "utvidgning",
+      "da": "Udvidelse",
+      "nl": "uitzetting",
+      "de": "Ausdehnung",
+      "af": "uitbreiding",
+      "nb": "utvidelse",
+      "is": "útþensla"
     },
     "rules": {
-      "nl": [
-        "tion-sjon"
+      "da": [
+        "lost-endings"
       ],
-      "af": [
-        "c-k",
-        "tion-sjon"
+      "nb": [
+        "lost-endings"
       ]
     },
     "gender": {
-      "sv": "pl",
+      "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "pl",
+      "de": "f",
       "nb": "c",
-      "is": "n"
+      "is": "f"
     }
   },
   {
-    "id": "gratitude",
+    "id": "invention",
     "tier": "core",
-    "gloss": "gratitude",
+    "gloss": "invention",
     "forms": {
-      "en": "gratitude",
-      "sv": "tacksamhet",
-      "da": "Taknemmelighed",
-      "nl": "dankbaarheid",
-      "de": "Dankbarkeit",
-      "af": "dankbaarheid",
-      "nb": "takknemlighet",
-      "is": "þakklæti"
+      "en": "invention",
+      "sv": "uppfinning",
+      "da": "Opfindelse",
+      "nl": "uitvinding",
+      "de": "Erfindung",
+      "af": "uitvinding",
+      "nb": "oppfinnelse",
+      "is": "uppfinning"
     },
     "gender": {
       "sv": "c",
@@ -120,22 +119,22 @@
       "nl": "c",
       "de": "f",
       "nb": "c",
-      "is": "n"
+      "is": "f"
     }
   },
   {
-    "id": "consolation",
+    "id": "ray",
     "tier": "core",
-    "gloss": "consolation",
+    "gloss": "ray",
     "forms": {
-      "en": "consolation",
-      "sv": "tröst",
-      "da": "Trøst",
-      "nl": "troost",
-      "de": "Trost",
-      "af": "troos",
-      "nb": "trøst",
-      "is": "huggun"
+      "en": "ray",
+      "sv": "stråle",
+      "da": "Stråle",
+      "nl": "straal",
+      "de": "Strahl",
+      "af": "straal",
+      "nb": "stråle",
+      "is": "geisli"
     },
     "gender": {
       "sv": "c",
@@ -143,45 +142,50 @@
       "nl": "c",
       "de": "m",
       "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "sympathy",
+    "tier": "core",
+    "gloss": "sympathy",
+    "forms": {
+      "en": "sympathy",
+      "sv": "medlidande",
+      "da": "Medlidenhed",
+      "nl": "medelijden",
+      "de": "Mitleid",
+      "af": "medelye",
+      "nb": "medlidenhet",
+      "is": "samúð"
+    },
+    "rules": {
+      "is": [
+        "th-eth"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
       "is": "f"
     }
   },
   {
-    "id": "kick",
+    "id": "suspicion",
     "tier": "core",
-    "gloss": "kick",
+    "gloss": "suspicion",
     "forms": {
-      "en": "kick",
-      "sv": "spark",
-      "da": "Spark",
-      "nl": "schop",
-      "de": "Fusstritt",
-      "af": "skop",
-      "nb": "spark",
-      "is": "spark"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
-    "id": "industry",
-    "tier": "core",
-    "gloss": "industry",
-    "forms": {
-      "en": "industry",
-      "sv": "flit",
-      "da": "Flid",
-      "nl": "vlijt",
-      "de": "Fleiss",
-      "af": "vlyt",
-      "nb": "flid",
-      "is": "iðni"
+      "en": "suspicion",
+      "sv": "misstanke",
+      "da": "Mistanke",
+      "nl": "achterdocht",
+      "de": "Verdacht",
+      "af": "agterdog",
+      "nb": "mistanke",
+      "is": "grunur"
     },
     "gender": {
       "sv": "c",
@@ -189,7 +193,7 @@
       "nl": "c",
       "de": "m",
       "nb": "c",
-      "is": "f"
+      "is": "m"
     }
   }
 ]

@@ -1,5 +1,35 @@
 [
   {
+    "id": "preferably",
+    "tier": "function",
+    "gloss": "preferably",
+    "forms": {
+      "en": "preferably",
+      "sv": "hellre",
+      "da": "hellere",
+      "nl": "liever",
+      "de": "lieber",
+      "af": "liewer",
+      "nb": "helst",
+      "is": "helst"
+    }
+  },
+  {
+    "id": "slowly",
+    "tier": "function",
+    "gloss": "slowly",
+    "forms": {
+      "en": "slowly",
+      "sv": "långsamt",
+      "da": "langsomt",
+      "nl": "langzaam",
+      "de": "langsam",
+      "af": "stadig",
+      "nb": "langsomt",
+      "is": "hægt"
+    }
+  },
+  {
     "id": "suddenly",
     "tier": "function",
     "gloss": "suddenly",
@@ -35,21 +65,6 @@
     }
   },
   {
-    "id": "unfortunately",
-    "tier": "function",
-    "gloss": "unfortunately",
-    "forms": {
-      "en": "unfortunately",
-      "sv": "olyckligen",
-      "da": "ulykkeligvis",
-      "nl": "bij ongeluk",
-      "de": "zum Unglück",
-      "af": "ongelukkig",
-      "nb": "dessverre",
-      "is": "því miður"
-    }
-  },
-  {
     "id": "partly",
     "tier": "function",
     "gloss": "partly",
@@ -80,6 +95,21 @@
     }
   },
   {
+    "id": "apparently",
+    "tier": "function",
+    "gloss": "apparently",
+    "forms": {
+      "en": "apparently",
+      "sv": "tydligen",
+      "da": "tilsyneladende",
+      "nl": "schijnbaar",
+      "de": "scheinbar",
+      "af": "blykbaar",
+      "nb": "tilsynelatende",
+      "is": "að því er virðist"
+    }
+  },
+  {
     "id": "extremely",
     "tier": "function",
     "gloss": "extremely",
@@ -92,36 +122,6 @@
       "af": "uiters",
       "nb": "ytterst",
       "is": "afar"
-    }
-  },
-  {
-    "id": "exclusively",
-    "tier": "function",
-    "gloss": "exclusively",
-    "forms": {
-      "en": "exclusively",
-      "sv": "uteslutande",
-      "da": "udelukkende",
-      "nl": "uitsluitend",
-      "de": "ausschließlich",
-      "af": "uitsluitlik",
-      "nb": "utelukkende",
-      "is": "eingöngu"
-    }
-  },
-  {
-    "id": "by-chance",
-    "tier": "function",
-    "gloss": "by chance",
-    "forms": {
-      "en": "by chance",
-      "sv": "tillfälligtvis",
-      "da": "tilfældigvis",
-      "nl": "toevallig",
-      "de": "zufällig",
-      "af": "toevallig",
-      "nb": "tilfeldigvis",
-      "is": "fyrir tilviljun"
     }
   }
 ]

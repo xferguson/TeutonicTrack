@@ -109,29 +109,6 @@
     }
   },
   {
-    "id": "line-fishing",
-    "tier": "core",
-    "gloss": "line (fishing)",
-    "forms": {
-      "en": "line (fishing)",
-      "sv": "metrev",
-      "da": "Medesnøre",
-      "nl": "vischlijn",
-      "de": "Angelleine",
-      "af": "vislyn",
-      "nb": "fiskesnøre",
-      "is": "veiðilína"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "c",
-      "de": "f",
-      "nb": "n",
-      "is": "f"
-    }
-  },
-  {
     "id": "scythe",
     "tier": "core",
     "gloss": "scythe",
@@ -183,26 +160,26 @@
     }
   },
   {
-    "id": "hook",
+    "id": "line-fishing",
     "tier": "core",
-    "gloss": "hook",
+    "gloss": "line (fishing)",
     "forms": {
-      "en": "hook",
-      "sv": "metkrok",
-      "da": "Medekrog",
-      "nl": "vischhaak",
-      "de": "Angelhaken",
-      "af": "vishoek",
-      "nb": "fiskekrok",
-      "is": "öngull"
+      "en": "line (fishing)",
+      "sv": "metrev",
+      "da": "Medesnøre",
+      "nl": "vislijn",
+      "de": "Angelleine",
+      "af": "vislyn",
+      "nb": "fiskesnøre",
+      "is": "veiðilína"
     },
     "gender": {
       "sv": "c",
-      "da": "c",
+      "da": "n",
       "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
+      "de": "f",
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -229,6 +206,29 @@
     }
   },
   {
+    "id": "hook",
+    "tier": "core",
+    "gloss": "hook",
+    "forms": {
+      "en": "hook",
+      "sv": "metkrok",
+      "da": "Medekrog",
+      "nl": "vishaak",
+      "de": "Angelhaken",
+      "af": "vishoek",
+      "nb": "fiskekrok",
+      "is": "öngull"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "chisel",
     "tier": "core",
     "gloss": "chisel",
@@ -237,7 +237,7 @@
       "sv": "mejsel",
       "da": "Mejsel",
       "nl": "beitel",
-      "de": "Meissel",
+      "de": "Meißel",
       "af": "beitel",
       "nb": "meisel",
       "is": "meitill"
@@ -259,7 +259,7 @@
       "en": "spanner",
       "sv": "skruvnyckel",
       "da": "Skruenøgle",
-      "nl": "schroevedraaier",
+      "nl": "moersleutel",
       "de": "Schraubenschlüssel",
       "af": "moersleutel",
       "nb": "skiftenøkkel",

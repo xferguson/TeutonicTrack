@@ -1,27 +1,79 @@
 [
   {
-    "id": "greeting",
+    "id": "touch",
     "tier": "core",
-    "gloss": "greeting",
+    "gloss": "touch",
     "forms": {
-      "en": "greeting",
-      "sv": "hälsning",
-      "da": "Hilsen",
-      "nl": "groet",
-      "de": "Gruss",
-      "af": "groet",
-      "nb": "hilsen",
-      "is": "kveðja"
+      "en": "touch",
+      "sv": "beröring",
+      "da": "Berøring",
+      "nl": "aanraking",
+      "de": "Berührung",
+      "af": "aanraking",
+      "nb": "berøring",
+      "is": "snerting"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "haste",
+    "tier": "core",
+    "gloss": "haste",
+    "forms": {
+      "en": "haste",
+      "sv": "hast",
+      "da": "Hast",
+      "nl": "haast",
+      "de": "Hast",
+      "af": "haas",
+      "nb": "hast",
+      "is": "flýtir"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "bow-arc",
+    "tier": "core",
+    "gloss": "bow (arc)",
+    "forms": {
+      "en": "bow (arc)",
+      "sv": "båge",
+      "da": "Bue",
+      "nl": "boog",
+      "de": "Bogen",
+      "af": "boog",
+      "nb": "bue",
+      "is": "bogi"
     },
     "rules": {
+      "sv": [
+        "aw-g"
+      ],
       "nl": [
-        "ee-umlaut"
+        "aw-g"
       ],
       "de": [
-        "t-ss"
+        "aw-g"
       ],
       "af": [
-        "ee-umlaut"
+        "aw-g"
+      ],
+      "is": [
+        "aw-g"
       ]
     },
     "gender": {
@@ -30,192 +82,126 @@
       "nl": "c",
       "de": "m",
       "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "observation",
-    "tier": "core",
-    "gloss": "observation",
-    "forms": {
-      "en": "observation",
-      "sv": "iakttagelse",
-      "da": "Iagttagelse",
-      "nl": "opmerking",
-      "de": "Beobachtung",
-      "af": "waarneming",
-      "nb": "observasjon",
-      "is": "athugun"
-    },
-    "rules": {
-      "nb": [
-        "tion-sjon"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "effort",
-    "tier": "core",
-    "gloss": "effort",
-    "forms": {
-      "en": "effort",
-      "sv": "ansträngning",
-      "da": "Anstrengelse",
-      "nl": "inspanning",
-      "de": "Anstrengung",
-      "af": "inspanning",
-      "nb": "anstrengelse",
-      "is": "áreynsla"
-    },
-    "rules": {
-      "is": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "rumor",
-    "tier": "core",
-    "gloss": "rumor",
-    "forms": {
-      "en": "rumor",
-      "sv": "rykte",
-      "da": "Rygte",
-      "nl": "gerucht",
-      "de": "Gerücht",
-      "af": "gerug",
-      "nb": "rykte",
-      "is": "orðrómur"
-    },
-    "rules": {
-      "is": [
-        "is-ur"
-      ]
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "n",
-      "de": "n",
-      "nb": "n",
       "is": "m"
     }
   },
   {
-    "id": "destruction",
+    "id": "push",
     "tier": "core",
-    "gloss": "destruction",
+    "gloss": "push",
     "forms": {
-      "en": "destruction",
-      "sv": "förödelse",
-      "da": "Ødelæggelse",
-      "nl": "vernieling",
-      "de": "Zerstörung",
-      "af": "vernietiging",
-      "nb": "ødeleggelse",
-      "is": "eyðilegging"
+      "en": "push",
+      "sv": "stöt",
+      "da": "Stød",
+      "nl": "stoot",
+      "de": "Stoß",
+      "af": "stoot",
+      "nb": "støt",
+      "is": "ýting"
     },
     "gender": {
       "sv": "c",
-      "da": "c",
+      "da": "n",
       "nl": "c",
-      "de": "f",
-      "nb": "c",
+      "de": "m",
+      "nb": "n",
       "is": "f"
     }
   },
   {
-    "id": "unemployment",
+    "id": "diameter",
     "tier": "core",
-    "gloss": "unemployment",
+    "gloss": "diameter",
     "forms": {
-      "en": "unemployment",
-      "sv": "arbetslöshet",
-      "da": "Arbejdsløshed",
-      "nl": "werkloosheid",
-      "de": "Arbeitslosenquote",
-      "af": "werkloosheid",
-      "nb": "arbeidsløshet",
-      "is": "atvinnuleysi"
+      "en": "diameter",
+      "sv": "diameter",
+      "da": "Diameter",
+      "nl": "diameter",
+      "de": "Durchmesser",
+      "af": "deursnee",
+      "nb": "diameter",
+      "is": "þvermál"
     },
     "rules": {
-      "is": [
-        "lost-endings"
+      "de": [
+        "t-ss"
       ]
     },
     "gender": {
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "f",
+      "de": "m",
       "nb": "c",
       "is": "n"
     }
   },
   {
-    "id": "dozen",
+    "id": "noise-din",
     "tier": "core",
-    "gloss": "dozen",
+    "gloss": "noise (din)",
     "forms": {
-      "en": "dozen",
-      "sv": "dussin",
-      "da": "Dusin",
-      "nl": "dozijn",
-      "de": "Dutzend",
-      "af": "dosyn",
-      "nb": "dusin",
-      "is": "tylft"
+      "en": "noise (din)",
+      "sv": "buller",
+      "da": "Larm",
+      "nl": "lawaai",
+      "de": "Lärm",
+      "af": "lawaai",
+      "nb": "larm",
+      "is": "hávaði"
     },
     "gender": {
       "sv": "n",
-      "da": "n",
-      "nl": "n",
-      "de": "n",
-      "nb": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "apology",
+    "tier": "core",
+    "gloss": "apology",
+    "forms": {
+      "en": "apology",
+      "sv": "ursäkt",
+      "da": "Undskyldning",
+      "nl": "verontschuldiging",
+      "de": "Entschuldigung",
+      "af": "verskoning",
+      "nb": "unnskyldning",
+      "is": "afsökun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
       "is": "f"
     }
   },
   {
-    "id": "fuel",
+    "id": "vessel",
     "tier": "core",
-    "gloss": "fuel",
+    "gloss": "vessel",
     "forms": {
-      "en": "fuel",
-      "sv": "bränsle",
-      "da": "Brændsel",
-      "nl": "brandstof",
-      "de": "Brennmaterial",
-      "af": "brandstof",
-      "nb": "brensel",
-      "is": "eldsneyti"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ]
+      "en": "vessel",
+      "sv": "behållare",
+      "da": "Beholder",
+      "nl": "vat",
+      "de": "Gefäß",
+      "af": "houer",
+      "nb": "beholder",
+      "is": "ílát"
     },
     "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
       "is": "n"
     }
   }

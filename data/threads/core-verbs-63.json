@@ -1,80 +1,138 @@
 [
   {
-    "id": "to-deny",
+    "id": "to-precede",
     "tier": "core",
-    "gloss": "to deny",
+    "gloss": "to precede",
     "forms": {
-      "en": "to deny",
-      "sv": "förneka",
-      "da": "benægte",
-      "nl": "loochenen",
-      "de": "leugnen",
-      "af": "ontken",
-      "nb": "benekte",
-      "is": "neita"
+      "en": "to precede",
+      "sv": "gå förut",
+      "da": "gå foran",
+      "nl": "voorafgaan",
+      "de": "vorangehen",
+      "af": "voorafgaan",
+      "nb": "gå foran",
+      "is": "fara á undan"
     }
   },
   {
-    "id": "to-regret",
+    "id": "to-hesitate",
     "tier": "core",
-    "gloss": "to regret",
+    "gloss": "to hesitate",
     "forms": {
-      "en": "to regret",
-      "sv": "beklaga",
-      "da": "beklage",
-      "nl": "spijten",
-      "de": "bedauern",
-      "af": "spyt wees",
-      "nb": "angre",
-      "is": "sjá eftir"
+      "en": "to hesitate",
+      "sv": "tveka",
+      "da": "tøve",
+      "nl": "aarzelen",
+      "de": "zögern",
+      "af": "aarsel",
+      "nb": "nøle",
+      "is": "hika"
     }
   },
   {
-    "id": "to-wave",
+    "id": "to-persecute",
     "tier": "core",
-    "gloss": "to wave",
+    "gloss": "to persecute",
     "forms": {
-      "en": "to wave",
-      "sv": "vinka",
-      "da": "vinke",
-      "nl": "wenken",
-      "de": "winken",
-      "af": "waai",
-      "nb": "vinke",
-      "is": "veifa"
+      "en": "to persecute",
+      "sv": "förfölja",
+      "da": "forfølge",
+      "nl": "vervolgen",
+      "de": "verfolgen",
+      "af": "vervolg",
+      "nb": "forfølge",
+      "is": "ofsækja"
+    },
+    "rules": {
+      "is": [
+        "c-k"
+      ]
+    }
+  },
+  {
+    "id": "to-extinguish",
+    "tier": "core",
+    "gloss": "to extinguish",
+    "forms": {
+      "en": "to extinguish",
+      "sv": "släcka",
+      "da": "slukke",
+      "nl": "blussen",
+      "de": "löschen",
+      "af": "blus",
+      "nb": "slokke",
+      "is": "slökkva"
     },
     "rules": {
       "sv": [
-        "w-v",
+        "e-ae"
+      ]
+    }
+  },
+  {
+    "id": "to-rot",
+    "tier": "core",
+    "gloss": "to rot",
+    "forms": {
+      "en": "to rot",
+      "sv": "ruttna",
+      "da": "rådne",
+      "nl": "rotten",
+      "de": "faulen",
+      "af": "vrot",
+      "nb": "råtne",
+      "is": "rotna"
+    },
+    "rules": {
+      "sv": [
         "lost-endings"
       ],
       "da": [
-        "w-v",
+        "t-d",
+        "lost-endings"
+      ],
+      "nl": [
         "lost-endings"
       ],
       "nb": [
-        "w-v",
         "lost-endings"
       ],
       "is": [
-        "w-v",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-exhibit",
+    "id": "to-whistle",
     "tier": "core",
-    "gloss": "to exhibit",
+    "gloss": "to whistle",
     "forms": {
-      "en": "to exhibit",
-      "sv": "utställa",
-      "da": "udstille",
-      "nl": "tentoonstellen",
-      "de": "ausstellen",
-      "af": "uitstal",
-      "nb": "stille ut",
-      "is": "hafa til sýnis"
+      "en": "to whistle",
+      "sv": "vissla",
+      "da": "fløjte",
+      "nl": "fluiten",
+      "de": "pfeifen",
+      "af": "fluit",
+      "nb": "plystre",
+      "is": "flauta"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "nb": [
+        "short-i-y",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -118,21 +176,6 @@
     }
   },
   {
-    "id": "to-offend",
-    "tier": "core",
-    "gloss": "to offend",
-    "forms": {
-      "en": "to offend",
-      "sv": "förolämpa",
-      "da": "fornærme",
-      "nl": "beleedigen",
-      "de": "beleidigen",
-      "af": "aanstoot gee",
-      "nb": "fornærme",
-      "is": "særa"
-    }
-  },
-  {
     "id": "to-waste",
     "tier": "core",
     "gloss": "to waste",
@@ -150,21 +193,6 @@
       "da": [
         "lost-endings"
       ]
-    }
-  },
-  {
-    "id": "to-surpass",
-    "tier": "core",
-    "gloss": "to surpass",
-    "forms": {
-      "en": "to surpass",
-      "sv": "överträffa",
-      "da": "overgå",
-      "nl": "overtreffen",
-      "de": "übertreffen",
-      "af": "oortref",
-      "nb": "overgå",
-      "is": "fara fram úr"
     }
   }
 ]

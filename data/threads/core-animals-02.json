@@ -1,39 +1,27 @@
 [
   {
-    "id": "fish",
+    "id": "wolf",
     "tier": "core",
-    "gloss": "fish",
+    "gloss": "wolf",
     "forms": {
-      "en": "fish",
-      "sv": "fisk",
-      "da": "Fisk",
-      "nl": "visch",
-      "de": "Fisch",
-      "af": "vis",
-      "nb": "fisk",
-      "is": "fiskur"
+      "en": "wolf",
+      "sv": "varg",
+      "da": "Ulv",
+      "nl": "wolf",
+      "de": "Wolf",
+      "af": "wolf",
+      "nb": "ulv",
+      "is": "úlfur"
     },
     "rules": {
-      "sv": [
-        "sh-sk"
-      ],
       "da": [
-        "sh-sk"
-      ],
-      "nl": [
-        "f-v"
-      ],
-      "de": [
-        "sh-sch"
-      ],
-      "af": [
-        "f-v"
+        "w-loss"
       ],
       "nb": [
-        "sh-sk"
+        "w-loss"
       ],
       "is": [
-        "sh-sk",
+        "w-loss",
         "is-ur"
       ]
     },
@@ -166,7 +154,7 @@
     "gloss": "mouse",
     "forms": {
       "en": "mouse",
-      "sv": "råtta",
+      "sv": "mus",
       "da": "Mus",
       "nl": "muis",
       "de": "Maus",
@@ -175,6 +163,9 @@
       "is": "mús"
     },
     "rules": {
+      "sv": [
+        "ou-u"
+      ],
       "da": [
         "ou-u"
       ],

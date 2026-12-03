@@ -1,234 +1,138 @@
 [
   {
-    "id": "broad",
+    "id": "false",
     "tier": "core",
-    "gloss": "broad",
+    "gloss": "false",
     "forms": {
-      "en": "broad",
-      "sv": "bred",
-      "da": "bred",
-      "nl": "breed",
-      "de": "breit",
-      "af": "breed",
-      "nb": "bred",
-      "is": "breiður"
+      "en": "false",
+      "sv": "falsk",
+      "da": "falsk",
+      "nl": "vals",
+      "de": "falsch",
+      "af": "vals",
+      "nb": "falsk",
+      "is": "falskur"
     },
     "rules": {
-      "sv": [
-        "o-e"
-      ],
-      "da": [
-        "o-e"
-      ],
       "nl": [
-        "o-ee"
-      ],
-      "de": [
-        "d-t",
-        "o-ei"
+        "f-v"
       ],
       "af": [
-        "o-ee"
+        "f-v"
       ],
       "is": [
-        "d-eth",
-        "o-ei",
         "is-ur"
       ]
     }
   },
   {
-    "id": "alive",
+    "id": "sudden",
     "tier": "core",
-    "gloss": "alive",
+    "gloss": "sudden",
     "forms": {
-      "en": "alive",
-      "sv": "levande",
-      "da": "levende",
-      "nl": "levend",
-      "de": "lebend",
-      "af": "lewendig",
-      "nb": "levende",
-      "is": "lifandi"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
+      "en": "sudden",
+      "sv": "plötslig",
+      "da": "pludselig",
+      "nl": "plotseling",
+      "de": "plötzlich",
+      "af": "skielik",
+      "nb": "plutselig",
+      "is": "skyndilegur"
     }
   },
   {
-    "id": "yellow",
+    "id": "able",
     "tier": "core",
-    "gloss": "yellow",
+    "gloss": "able",
     "forms": {
-      "en": "yellow",
-      "sv": "gul",
-      "da": "gul",
-      "nl": "geel",
-      "de": "gelb",
-      "af": "geel",
-      "nb": "gul",
-      "is": "gulur"
+      "en": "able",
+      "sv": "duktig",
+      "da": "dygtig",
+      "nl": "bekwaam",
+      "de": "fähig",
+      "af": "bekwaam",
+      "nb": "dyktig",
+      "is": "fær"
+    }
+  },
+  {
+    "id": "loose",
+    "tier": "core",
+    "gloss": "loose",
+    "forms": {
+      "en": "loose",
+      "sv": "lös",
+      "da": "løs",
+      "nl": "los",
+      "de": "lose",
+      "af": "los",
+      "nb": "løs",
+      "is": "laus"
     },
     "rules": {
-      "sv": [
-        "y-g"
-      ],
-      "da": [
-        "y-g"
-      ],
-      "nl": [
-        "y-g"
-      ],
       "de": [
-        "y-g"
-      ],
-      "af": [
-        "y-g"
-      ],
-      "nb": [
-        "y-g"
-      ],
-      "is": [
-        "y-g"
+        "lost-endings"
       ]
     }
   },
   {
-    "id": "weak",
+    "id": "slow",
     "tier": "core",
-    "gloss": "weak",
+    "gloss": "slow",
     "forms": {
-      "en": "weak",
-      "sv": "svag",
-      "da": "svag",
-      "nl": "zwak",
-      "de": "schwach",
-      "af": "swak",
-      "nb": "svak",
-      "is": "veikburða"
-    },
-    "rules": {
-      "sv": [
-        "w-v"
-      ],
-      "da": [
-        "w-v",
-        "k-g"
-      ],
-      "de": [
-        "k-ch"
-      ],
-      "nb": [
-        "w-v"
-      ],
-      "is": [
-        "w-v"
-      ]
+      "en": "slow",
+      "sv": "långsam",
+      "da": "langsom",
+      "nl": "langzaam",
+      "de": "langsam",
+      "af": "stadig",
+      "nb": "langsom",
+      "is": "hægur"
     }
   },
   {
-    "id": "special",
+    "id": "popular",
     "tier": "core",
-    "gloss": "special",
+    "gloss": "popular",
     "forms": {
-      "en": "special",
-      "sv": "särskild",
-      "da": "særegen",
-      "nl": "bijzonder",
-      "de": "besonder",
-      "af": "spesiaal",
-      "nb": "spesiell",
-      "is": "sérstakur"
-    },
-    "rules": {
-      "sv": [
-        "c-s",
-        "e-ae"
-      ],
-      "af": [
-        "c-s"
-      ],
-      "nb": [
-        "c-s"
-      ]
+      "en": "popular",
+      "sv": "populär",
+      "da": "populær",
+      "nl": "populair",
+      "de": "populär",
+      "af": "gewild",
+      "nb": "populær",
+      "is": "vinsæll"
     }
   },
   {
-    "id": "past-adj",
+    "id": "different",
     "tier": "core",
-    "gloss": "past (adjective)",
+    "gloss": "different",
     "forms": {
-      "en": "past (adjective)",
-      "sv": "förgangen",
-      "da": "forbigangen",
-      "nl": "verleden",
-      "de": "vergangen",
-      "af": "verby",
-      "nb": "forgangen",
-      "is": "liðinn"
+      "en": "different",
+      "sv": "olik",
+      "da": "forskellig",
+      "nl": "verschillend",
+      "de": "verschieden",
+      "af": "verskillend",
+      "nb": "forskjellig",
+      "is": "ólíkur"
     }
   },
   {
-    "id": "extreme",
+    "id": "rare",
     "tier": "core",
-    "gloss": "extreme",
+    "gloss": "rare",
     "forms": {
-      "en": "extreme",
-      "sv": "ytterst",
-      "da": "yderst",
-      "nl": "uiterste",
-      "de": "äusserst",
-      "af": "uiterste",
-      "nb": "ytterst",
-      "is": "öfgafullur"
-    }
-  },
-  {
-    "id": "friendly",
-    "tier": "core",
-    "gloss": "friendly",
-    "forms": {
-      "en": "friendly",
-      "sv": "vänlig",
-      "da": "venlig",
-      "nl": "vriendelijk",
-      "de": "freundlich",
-      "af": "vriendelik",
-      "nb": "vennlig",
-      "is": "vingjarnlegur"
-    },
-    "rules": {
-      "sv": [
-        "ly-lich"
-      ],
-      "da": [
-        "ly-lich"
-      ],
-      "nl": [
-        "f-v",
-        "ee-ie"
-      ],
-      "de": [
-        "ly-lich"
-      ],
-      "af": [
-        "f-v",
-        "ee-ie"
-      ],
-      "nb": [
-        "ly-lich"
-      ]
+      "en": "rare",
+      "sv": "sällsynt",
+      "da": "sjælden",
+      "nl": "zeldzaam",
+      "de": "selten",
+      "af": "seldsaam",
+      "nb": "sjelden",
+      "is": "sjaldgæfur"
     }
   }
 ]

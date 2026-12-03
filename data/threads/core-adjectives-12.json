@@ -1,47 +1,32 @@
 [
   {
-    "id": "wild",
+    "id": "satisfied",
     "tier": "core",
-    "gloss": "wild",
+    "gloss": "satisfied",
     "forms": {
-      "en": "wild",
-      "sv": "vild",
-      "da": "vild",
-      "nl": "wild",
-      "de": "wild",
-      "af": "wild",
-      "nb": "vill",
-      "is": "villtur"
-    },
-    "rules": {
-      "sv": [
-        "w-v"
-      ],
-      "da": [
-        "w-v"
-      ],
-      "nb": [
-        "w-v"
-      ],
-      "is": [
-        "w-v",
-        "is-ur"
-      ]
+      "en": "satisfied",
+      "sv": "nöjd",
+      "da": "tilfreds",
+      "nl": "tevreden",
+      "de": "zufrieden",
+      "af": "tevrede",
+      "nb": "fornøyd",
+      "is": "ánægður"
     }
   },
   {
-    "id": "present",
+    "id": "bright",
     "tier": "core",
-    "gloss": "present",
+    "gloss": "bright",
     "forms": {
-      "en": "present",
-      "sv": "närvarande",
-      "da": "nærværende",
-      "nl": "tegenwoordig",
-      "de": "gegenwärtig",
-      "af": "teenwoordig",
-      "nb": "nåværende",
-      "is": "viðstaddur"
+      "en": "bright",
+      "sv": "ljus",
+      "da": "lys",
+      "nl": "helder",
+      "de": "hell",
+      "af": "helder",
+      "nb": "lys",
+      "is": "bjartur"
     },
     "rules": {
       "is": [
@@ -50,127 +35,136 @@
     }
   },
   {
-    "id": "dark",
+    "id": "impossible",
     "tier": "core",
-    "gloss": "dark",
+    "gloss": "impossible",
     "forms": {
-      "en": "dark",
-      "sv": "mörk",
-      "da": "mørk",
-      "nl": "donker",
-      "de": "dunkel",
-      "af": "donker",
-      "nb": "mørk",
-      "is": "dökkur"
-    },
-    "rules": {
-      "is": [
-        "is-ur"
-      ]
+      "en": "impossible",
+      "sv": "omöjlig",
+      "da": "umulig",
+      "nl": "onmogelijk",
+      "de": "unmöglich",
+      "af": "onmoontlik",
+      "nb": "umulig",
+      "is": "ómögulegur"
     }
   },
   {
-    "id": "brown",
+    "id": "loud-adj",
     "tier": "core",
-    "gloss": "brown",
+    "gloss": "loud (adjective)",
     "forms": {
-      "en": "brown",
-      "sv": "brun",
-      "da": "brun",
-      "nl": "bruin",
-      "de": "braun",
-      "af": "bruin",
-      "nb": "brun",
-      "is": "brúnn"
+      "en": "loud (adjective)",
+      "sv": "högljudd",
+      "da": "høj",
+      "nl": "luid",
+      "de": "laut",
+      "af": "hard",
+      "nb": "høy",
+      "is": "hávær"
     },
     "rules": {
-      "sv": [
-        "ou-u"
-      ],
-      "da": [
-        "ou-u"
-      ],
       "nl": [
         "ou-ui"
       ],
       "de": [
+        "d-t",
         "ou-au"
+      ]
+    }
+  },
+  {
+    "id": "poor",
+    "tier": "core",
+    "gloss": "poor",
+    "forms": {
+      "en": "poor",
+      "sv": "fattig",
+      "da": "fattig",
+      "nl": "arm",
+      "de": "arm",
+      "af": "arm",
+      "nb": "fattig",
+      "is": "fátækur"
+    }
+  },
+  {
+    "id": "fresh",
+    "tier": "core",
+    "gloss": "fresh",
+    "forms": {
+      "en": "fresh",
+      "sv": "frisk",
+      "da": "frisk",
+      "nl": "vers",
+      "de": "frisch",
+      "af": "vars",
+      "nb": "frisk",
+      "is": "ferskur"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "nl": [
+        "f-v"
+      ],
+      "de": [
+        "sh-sch"
       ],
       "af": [
-        "ou-ui"
+        "f-v"
       ],
       "nb": [
-        "ou-u"
+        "sh-sk"
       ],
       "is": [
-        "ou-u-acute",
+        "sh-sk",
         "is-ur"
       ]
     }
   },
   {
-    "id": "human",
+    "id": "original",
     "tier": "core",
-    "gloss": "human",
+    "gloss": "original",
     "forms": {
-      "en": "human",
-      "sv": "mänskliga",
-      "da": "menneskelig",
-      "nl": "menselijk",
-      "de": "menschlich",
-      "af": "menslik",
-      "nb": "menneskelig",
-      "is": "mannlegur"
-    }
-  },
-  {
-    "id": "loose",
-    "tier": "core",
-    "gloss": "loose",
-    "forms": {
-      "en": "loose",
-      "sv": "lös",
-      "da": "løs",
-      "nl": "los",
-      "de": "lose",
-      "af": "los",
-      "nb": "løs",
-      "is": "laus"
+      "en": "original",
+      "sv": "ursprunglig",
+      "da": "oprindelig",
+      "nl": "oorspronkelijk",
+      "de": "ursprünglich",
+      "af": "oorspronklik",
+      "nb": "opprinnelig",
+      "is": "upprunalegur"
     },
     "rules": {
-      "de": [
-        "lost-endings"
+      "is": [
+        "is-ur"
       ]
     }
   },
   {
-    "id": "slow",
+    "id": "double",
     "tier": "core",
-    "gloss": "slow",
+    "gloss": "double",
     "forms": {
-      "en": "slow",
-      "sv": "långsam",
-      "da": "langsom",
-      "nl": "langzaam",
-      "de": "langsam",
-      "af": "stadig",
-      "nb": "langsom",
-      "is": "hægur"
-    }
-  },
-  {
-    "id": "popular",
-    "tier": "core",
-    "gloss": "popular",
-    "forms": {
-      "en": "popular",
-      "sv": "populär",
-      "da": "populær",
-      "nl": "populair",
-      "de": "populär",
-      "af": "gewild",
-      "nb": "populær",
-      "is": "vinsæll"
+      "en": "double",
+      "sv": "dubbel",
+      "da": "dobbelt",
+      "nl": "dubbel",
+      "de": "doppelt",
+      "af": "dubbel",
+      "nb": "dobbel",
+      "is": "tvöfaldur"
+    },
+    "rules": {
+      "sv": [
+        "ou-u"
+      ]
     }
   }
 ]

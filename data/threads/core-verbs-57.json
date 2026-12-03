@@ -1,34 +1,70 @@
 [
   {
-    "id": "to-inherit",
+    "id": "to-harvest",
     "tier": "core",
-    "gloss": "to inherit",
+    "gloss": "to harvest",
     "forms": {
-      "en": "to inherit",
-      "sv": "ärva",
-      "da": "arve",
-      "nl": "erven",
-      "de": "erben",
-      "af": "erf",
-      "nb": "arve",
-      "is": "erfa"
+      "en": "to harvest",
+      "sv": "skörda",
+      "da": "høste",
+      "nl": "oogsten",
+      "de": "ernten",
+      "af": "oes",
+      "nb": "høste",
+      "is": "uppskera"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
     }
   },
   {
-    "id": "to-peel",
+    "id": "to-dissolve",
     "tier": "core",
-    "gloss": "to peel",
+    "gloss": "to dissolve",
     "forms": {
-      "en": "to peel",
-      "sv": "skala",
-      "da": "skrælle",
-      "nl": "schilderen",
-      "de": "schälen",
-      "af": "skil",
-      "nb": "skrelle",
-      "is": "flysja"
+      "en": "to dissolve",
+      "sv": "upplösa",
+      "da": "opløse",
+      "nl": "oplossen",
+      "de": "auflösen",
+      "af": "oplos",
+      "nb": "oppløse",
+      "is": "leysa upp"
+    }
+  },
+  {
+    "id": "to-freeze-trans",
+    "tier": "core",
+    "gloss": "to freeze (trans.)",
+    "forms": {
+      "en": "to freeze (trans.)",
+      "sv": "frysa",
+      "da": "fryse",
+      "nl": "bevriezen",
+      "de": "einfrieren",
+      "af": "vries",
+      "nb": "fryse",
+      "is": "frysta"
     },
     "rules": {
+      "sv": [
+        "ee-ju",
+        "lost-endings"
+      ],
+      "da": [
+        "ee-ju",
+        "lost-endings"
+      ],
+      "af": [
+        "f-v",
+        "ee-ie"
+      ],
+      "nb": [
+        "ee-ju",
+        "lost-endings"
+      ],
       "is": [
         "ee-ju",
         "lost-endings"
@@ -36,78 +72,18 @@
     }
   },
   {
-    "id": "to-admire",
+    "id": "to-bore-drill",
     "tier": "core",
-    "gloss": "to admire",
+    "gloss": "to bore (drill)",
     "forms": {
-      "en": "to admire",
-      "sv": "beundra",
-      "da": "beundre",
-      "nl": "bewonderen",
-      "de": "bewundern",
-      "af": "bewonder",
-      "nb": "beundre",
-      "is": "dást að"
-    }
-  },
-  {
-    "id": "to-congratulate",
-    "tier": "core",
-    "gloss": "to congratulate",
-    "forms": {
-      "en": "to congratulate",
-      "sv": "gratulera",
-      "da": "gratulere",
-      "nl": "gelukwenschen",
-      "de": "gratulieren",
-      "af": "gelukwens",
-      "nb": "gratulere",
-      "is": "óska til hamingju"
-    }
-  },
-  {
-    "id": "to-hurry",
-    "tier": "core",
-    "gloss": "to hurry",
-    "forms": {
-      "en": "to hurry",
-      "sv": "skynda sig",
-      "da": "skynde sig",
-      "nl": "zich haasten",
-      "de": "sich beeilen",
-      "af": "haas maak",
-      "nb": "skynde seg",
-      "is": "flýta sér"
-    }
-  },
-  {
-    "id": "to-prefer",
-    "tier": "core",
-    "gloss": "to prefer",
-    "forms": {
-      "en": "to prefer",
-      "sv": "föredraga",
-      "da": "foretrække",
-      "nl": "verkiezen",
-      "de": "vorziehen",
-      "af": "verkies",
-      "nb": "foretrekke",
-      "is": "kjósa"
-    }
-  },
-  {
-    "id": "to-exploit",
-    "tier": "core",
-    "gloss": "to exploit",
-    "forms": {
-      "en": "to exploit",
-      "sv": "utnyta",
-      "da": "udbytte",
-      "nl": "uitbuiten",
-      "de": "ausbeuten",
-      "af": "uitbuit",
-      "nb": "utnytte",
-      "is": "nýta"
+      "en": "to bore (drill)",
+      "sv": "borra",
+      "da": "bore",
+      "nl": "boren",
+      "de": "bohren",
+      "af": "boor",
+      "nb": "bore",
+      "is": "bora"
     },
     "rules": {
       "sv": [
@@ -116,28 +92,85 @@
       "da": [
         "lost-endings"
       ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
       "nb": [
+        "lost-endings"
+      ],
+      "is": [
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-blame",
+    "id": "to-correspond-to",
     "tier": "core",
-    "gloss": "to blame",
+    "gloss": "to correspond to",
     "forms": {
-      "en": "to blame",
-      "sv": "tadla",
-      "da": "dadle",
-      "nl": "laken",
-      "de": "tadeln",
-      "af": "blameer",
-      "nb": "klandre",
-      "is": "ásaka"
+      "en": "to correspond to",
+      "sv": "motsvara",
+      "da": "svare til",
+      "nl": "overeenkomen met",
+      "de": "entsprechen",
+      "af": "ooreenstem met",
+      "nb": "tilsvare",
+      "is": "samsvara"
+    }
+  },
+  {
+    "id": "to-mourn",
+    "tier": "core",
+    "gloss": "to mourn",
+    "forms": {
+      "en": "to mourn",
+      "sv": "sörja",
+      "da": "sørge",
+      "nl": "rouwen",
+      "de": "trauern",
+      "af": "beween",
+      "nb": "sørge",
+      "is": "syrgja"
+    }
+  },
+  {
+    "id": "to-persuade",
+    "tier": "core",
+    "gloss": "to persuade",
+    "forms": {
+      "en": "to persuade",
+      "sv": "övertala",
+      "da": "overtale",
+      "nl": "overreden",
+      "de": "überreden",
+      "af": "oorreed",
+      "nb": "overtale",
+      "is": "telja á"
+    }
+  },
+  {
+    "id": "to-wind-around",
+    "tier": "core",
+    "gloss": "to wind around",
+    "forms": {
+      "en": "to wind around",
+      "sv": "vinda",
+      "da": "vinde",
+      "nl": "winden",
+      "de": "winden",
+      "af": "wikkel",
+      "nb": "vikle",
+      "is": "vefja"
     },
     "rules": {
-      "af": [
-        "latin-verbs"
+      "sv": [
+        "w-v"
+      ],
+      "da": [
+        "w-v"
       ]
     }
   }

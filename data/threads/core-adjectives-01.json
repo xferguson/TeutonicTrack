@@ -64,7 +64,7 @@
       "sv": "stor",
       "da": "stor",
       "nl": "groot",
-      "de": "gross",
+      "de": "groß",
       "af": "groot",
       "nb": "stor",
       "is": "stór"
@@ -92,12 +92,15 @@
       "da": "rigtig",
       "nl": "juist",
       "de": "richtig",
-      "af": "korrek",
+      "af": "reg",
       "nb": "riktig",
       "is": "réttur"
     },
     "rules": {
       "de": [
+        "gh-ch"
+      ],
+      "af": [
         "gh-ch"
       ],
       "is": [
@@ -165,28 +168,34 @@
     }
   },
   {
-    "id": "right-hand",
+    "id": "whole",
     "tier": "core",
-    "gloss": "right (hand)",
+    "gloss": "whole",
     "forms": {
-      "en": "right (hand)",
-      "sv": "höger",
-      "da": "højre",
-      "nl": "rechter",
-      "de": "recht",
-      "af": "regter",
-      "nb": "høyre",
-      "is": "hægri"
+      "en": "whole",
+      "sv": "hel",
+      "da": "hel",
+      "nl": "heel",
+      "de": "ganz",
+      "af": "heel",
+      "nb": "hel",
+      "is": "heill"
     },
     "rules": {
-      "nl": [
-        "gh-ch"
+      "sv": [
+        "o-e"
       ],
-      "de": [
-        "gh-ch"
+      "da": [
+        "o-e"
+      ],
+      "nl": [
+        "o-ee"
       ],
       "af": [
-        "gh-ch"
+        "o-ee"
+      ],
+      "is": [
+        "o-ei"
       ]
     }
   },

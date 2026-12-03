@@ -54,7 +54,7 @@
     "gloss": "vine",
     "forms": {
       "en": "vine",
-      "sv": "vinstockar",
+      "sv": "vinranka",
       "da": "Vinstok",
       "nl": "wijnstok",
       "de": "Weinstock",
@@ -207,7 +207,7 @@
     "gloss": "larch",
     "forms": {
       "en": "larch",
-      "sv": "lärkträd",
+      "sv": "lärk",
       "da": "Lærk",
       "nl": "lariks",
       "de": "Lärche",
@@ -234,7 +234,7 @@
       ]
     },
     "gender": {
-      "sv": "n",
+      "sv": "c",
       "da": "c",
       "nl": "c",
       "de": "f",
@@ -253,7 +253,7 @@
       "nl": "aalbes",
       "de": "Johannisbeere",
       "af": "aalbessie",
-      "nb": "ribs",
+      "nb": "rips",
       "is": "rifsber"
     },
     "gender": {

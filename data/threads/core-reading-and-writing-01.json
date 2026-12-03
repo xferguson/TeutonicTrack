@@ -100,7 +100,7 @@
     "forms": {
       "en": "date",
       "sv": "datum",
-      "da": "Datum",
+      "da": "Dato",
       "nl": "datum",
       "de": "Datum",
       "af": "datum",
@@ -243,25 +243,45 @@
     }
   },
   {
-    "id": "copy-of-book-etc",
+    "id": "copy-of-letter-etc",
     "tier": "core",
-    "gloss": "copy (of book, etc.)",
+    "gloss": "copy (of letter, etc.)",
     "forms": {
-      "en": "copy (of book, etc.)",
-      "sv": "exemplar",
-      "da": "Eksemplar",
-      "nl": "exemplaar",
-      "de": "Exemplar",
-      "af": "eksemplaar",
-      "nb": "eksemplar",
-      "is": "eintak"
+      "en": "copy (of letter, etc.)",
+      "sv": "kopia",
+      "da": "Kopi",
+      "nl": "kopie",
+      "de": "Kopie",
+      "af": "kopie",
+      "nb": "kopi",
+      "is": "afrit"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
     },
     "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "n",
-      "de": "n",
-      "nb": "n",
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
       "is": "n"
     }
   }

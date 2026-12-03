@@ -1,5 +1,62 @@
 [
   {
+    "id": "equilibrium",
+    "tier": "core",
+    "gloss": "equilibrium",
+    "forms": {
+      "en": "equilibrium",
+      "sv": "jämvikt",
+      "da": "Ligevægt",
+      "nl": "evenwicht",
+      "de": "Gleichgewicht",
+      "af": "ewewig",
+      "nb": "likevekt",
+      "is": "jafnvægi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "sensation",
+    "tier": "core",
+    "gloss": "sensation",
+    "forms": {
+      "en": "sensation",
+      "sv": "uppseende",
+      "da": "Røre",
+      "nl": "sensatie",
+      "de": "Aufsehen",
+      "af": "sensasie",
+      "nb": "sensasjon",
+      "is": "uppnám"
+    },
+    "rules": {
+      "nl": [
+        "tion-sjon"
+      ],
+      "af": [
+        "tion-sjon"
+      ],
+      "nb": [
+        "tion-sjon"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
     "id": "thirst",
     "tier": "core",
     "gloss": "thirst",
@@ -70,40 +127,9 @@
       ]
     },
     "gender": {
-      "sv": "c",
+      "sv": "n",
       "da": "n",
       "nl": "n",
-      "de": "m",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "circumference",
-    "tier": "core",
-    "gloss": "circumference",
-    "forms": {
-      "en": "circumference",
-      "sv": "omkrets",
-      "da": "Omfang",
-      "nl": "omtrek",
-      "de": "Umfang",
-      "af": "omtrek",
-      "nb": "omkrets",
-      "is": "ummál"
-    },
-    "rules": {
-      "sv": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "c",
       "de": "m",
       "nb": "c",
       "is": "n"
@@ -195,50 +221,27 @@
     }
   },
   {
-    "id": "combustion",
+    "id": "circumference",
     "tier": "core",
-    "gloss": "combustion",
+    "gloss": "circumference",
     "forms": {
-      "en": "combustion",
-      "sv": "förbränning",
-      "da": "Forbrænding",
-      "nl": "verbranding",
-      "de": "Verbrennung",
-      "af": "verbranding",
-      "nb": "forbrenning",
-      "is": "bruni"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "attraction",
-    "tier": "core",
-    "gloss": "attraction",
-    "forms": {
-      "en": "attraction",
-      "sv": "dragningskraft",
-      "da": "Tiltrækningskraft",
-      "nl": "aantrekkingskracht",
-      "de": "Anziehungskraft",
-      "af": "aantrekkingskrag",
-      "nb": "tiltrekningskraft",
-      "is": "aðdráttarafl"
+      "en": "circumference",
+      "sv": "omkrets",
+      "da": "Omkreds",
+      "nl": "omtrek",
+      "de": "Umfang",
+      "af": "omtrek",
+      "nb": "omkrets",
+      "is": "ummál"
     },
     "rules": {
       "sv": [
         "c-k"
       ],
-      "nl": [
+      "da": [
         "c-k"
       ],
-      "af": [
+      "nb": [
         "c-k"
       ]
     },
@@ -246,7 +249,7 @@
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "f",
+      "de": "m",
       "nb": "c",
       "is": "n"
     }

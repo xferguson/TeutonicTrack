@@ -41,6 +41,26 @@
     }
   },
   {
+    "id": "so",
+    "tier": "function",
+    "gloss": "so",
+    "forms": {
+      "en": "so",
+      "sv": "så",
+      "da": "så",
+      "nl": "zo",
+      "de": "so",
+      "af": "so",
+      "nb": "så",
+      "is": "svo"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
+    }
+  },
+  {
     "id": "also",
     "tier": "function",
     "gloss": "also",
@@ -56,23 +76,18 @@
     }
   },
   {
-    "id": "so",
+    "id": "only-adv",
     "tier": "function",
-    "gloss": "so",
+    "gloss": "only (adverb)",
     "forms": {
-      "en": "so",
-      "sv": "så",
-      "da": "så",
-      "nl": "zoo",
-      "de": "so",
-      "af": "so",
-      "nb": "så",
-      "is": "svo"
-    },
-    "rules": {
-      "nl": [
-        "s-z"
-      ]
+      "en": "only (adverb)",
+      "sv": "bara",
+      "da": "kun",
+      "nl": "alleen",
+      "de": "nur",
+      "af": "slegs",
+      "nb": "bare",
+      "is": "aðeins"
     }
   },
   {
@@ -93,21 +108,6 @@
       "is": [
         "w-v"
       ]
-    }
-  },
-  {
-    "id": "only-adv",
-    "tier": "function",
-    "gloss": "only (adverb)",
-    "forms": {
-      "en": "only (adverb)",
-      "sv": "bara",
-      "da": "kun",
-      "nl": "slechts",
-      "de": "nur",
-      "af": "slegs",
-      "nb": "bare",
-      "is": "aðeins"
     }
   },
   {

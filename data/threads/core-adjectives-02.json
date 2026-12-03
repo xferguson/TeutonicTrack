@@ -26,42 +26,6 @@
     }
   },
   {
-    "id": "clear",
-    "tier": "core",
-    "gloss": "clear",
-    "forms": {
-      "en": "clear",
-      "sv": "klar",
-      "da": "klar",
-      "nl": "klaar",
-      "de": "klar",
-      "af": "helder",
-      "nb": "klar",
-      "is": "skýr"
-    },
-    "rules": {
-      "sv": [
-        "c-k"
-      ],
-      "da": [
-        "c-k"
-      ],
-      "nl": [
-        "c-k",
-        "ee-aa"
-      ],
-      "de": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k"
-      ],
-      "is": [
-        "c-k"
-      ]
-    }
-  },
-  {
     "id": "free",
     "tier": "core",
     "gloss": "free",
@@ -125,6 +89,33 @@
     }
   },
   {
+    "id": "right-hand",
+    "tier": "core",
+    "gloss": "right (hand)",
+    "forms": {
+      "en": "right (hand)",
+      "sv": "höger",
+      "da": "højre",
+      "nl": "rechter",
+      "de": "rechte",
+      "af": "regter",
+      "nb": "høyre",
+      "is": "hægri"
+    },
+    "rules": {
+      "nl": [
+        "gh-ch"
+      ],
+      "de": [
+        "gh-ch",
+        "lost-endings"
+      ],
+      "af": [
+        "gh-ch"
+      ]
+    }
+  },
+  {
     "id": "important",
     "tier": "core",
     "gloss": "important",
@@ -173,6 +164,21 @@
     }
   },
   {
+    "id": "only-adj",
+    "tier": "core",
+    "gloss": "only (adjective)",
+    "forms": {
+      "en": "only (adjective)",
+      "sv": "enda",
+      "da": "eneste",
+      "nl": "enig",
+      "de": "einzig",
+      "af": "enigste",
+      "nb": "eneste",
+      "is": "eini"
+    }
+  },
+  {
     "id": "straight",
     "tier": "core",
     "gloss": "straight",
@@ -185,35 +191,6 @@
       "af": "reguit",
       "nb": "rett",
       "is": "beinn"
-    }
-  },
-  {
-    "id": "whole",
-    "tier": "core",
-    "gloss": "whole",
-    "forms": {
-      "en": "whole",
-      "sv": "hel",
-      "da": "hel",
-      "nl": "geheel",
-      "de": "ganz",
-      "af": "heel",
-      "nb": "hel",
-      "is": "heill"
-    },
-    "rules": {
-      "sv": [
-        "o-e"
-      ],
-      "da": [
-        "o-e"
-      ],
-      "af": [
-        "o-ee"
-      ],
-      "is": [
-        "o-ei"
-      ]
     }
   }
 ]

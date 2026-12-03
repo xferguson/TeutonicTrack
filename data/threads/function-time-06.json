@@ -1,5 +1,35 @@
 [
   {
+    "id": "this-afternoon",
+    "tier": "function",
+    "gloss": "this afternoon",
+    "forms": {
+      "en": "this afternoon",
+      "sv": "i eftermiddag",
+      "da": "i Eftermiddag",
+      "nl": "vanmiddag",
+      "de": "heute nachmittag",
+      "af": "vanmiddag",
+      "nb": "i ettermiddag",
+      "is": "í dag eftir hádegi"
+    }
+  },
+  {
+    "id": "tomorrow-morning",
+    "tier": "function",
+    "gloss": "tomorrow morning",
+    "forms": {
+      "en": "tomorrow morning",
+      "sv": "i morgon bittida",
+      "da": "i Morgen tidlig",
+      "nl": "morgen ochtend",
+      "de": "morgen früh",
+      "af": "môreoggend",
+      "nb": "i morgen tidlig",
+      "is": "á morgun snemma"
+    }
+  },
+  {
     "id": "seldom",
     "tier": "function",
     "gloss": "seldom",
@@ -101,27 +131,12 @@
     }
   },
   {
-    "id": "in-future",
-    "tier": "function",
-    "gloss": "in future",
-    "forms": {
-      "en": "in future",
-      "sv": "framdeles",
-      "da": "i Fremtiden",
-      "nl": "toekomstig",
-      "de": "zukünftig",
-      "af": "in die toekoms",
-      "nb": "i fremtiden",
-      "is": "í framtíðinni"
-    }
-  },
-  {
     "id": "repeatedly",
     "tier": "function",
     "gloss": "repeatedly",
     "forms": {
       "en": "repeatedly",
-      "sv": "gång pa gång",
+      "sv": "gång på gång",
       "da": "gentagne Gange",
       "nl": "herhaaldelijk",
       "de": "wiederholt",
@@ -142,33 +157,30 @@
     }
   },
   {
-    "id": "constantly",
+    "id": "weekly",
     "tier": "function",
-    "gloss": "constantly",
+    "gloss": "weekly",
     "forms": {
-      "en": "constantly",
-      "sv": "beständig",
-      "da": "bestandig",
-      "nl": "voortdurend",
-      "de": "beständig",
-      "af": "voortdurend",
-      "nb": "stadig",
-      "is": "stöðugt"
-    }
-  },
-  {
-    "id": "it-is-a-quarter-to-five",
-    "tier": "function",
-    "gloss": "it is a quarter to five",
-    "forms": {
-      "en": "it is a quarter to five",
-      "sv": "klockan är en kvart i fem",
-      "da": "Klokken er et kvarter i fem",
-      "nl": "het is kwart voor vijven",
-      "de": "es ist ein Viertel vor fünf Uhr",
-      "af": "dit is kwart voor vyf",
-      "nb": "klokka er kvart på fem",
-      "is": "klukkan er korter í fimm"
+      "en": "weekly",
+      "sv": "en gång i veckan",
+      "da": "ugentlig",
+      "nl": "wekelijks",
+      "de": "wöchentlich",
+      "af": "weekliks",
+      "nb": "ukentlig",
+      "is": "vikulega"
+    },
+    "rules": {
+      "da": [
+        "k-g"
+      ],
+      "de": [
+        "k-ch",
+        "ee-umlaut"
+      ],
+      "is": [
+        "w-v"
+      ]
     }
   }
 ]

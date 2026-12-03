@@ -1,11 +1,31 @@
 [
   {
+    "id": "everywhere",
+    "tier": "function",
+    "gloss": "everywhere",
+    "forms": {
+      "en": "everywhere",
+      "sv": "överallt",
+      "da": "overalt",
+      "nl": "overal",
+      "de": "überall",
+      "af": "oral",
+      "nb": "overalt",
+      "is": "alls staðar"
+    },
+    "rules": {
+      "de": [
+        "v-b"
+      ]
+    }
+  },
+  {
     "id": "upward",
     "tier": "function",
     "gloss": "upward",
     "forms": {
       "en": "upward",
-      "sv": "uppät",
+      "sv": "uppåt",
       "da": "opad",
       "nl": "op",
       "de": "hinauf",
@@ -64,21 +84,6 @@
     }
   },
   {
-    "id": "somewhere",
-    "tier": "function",
-    "gloss": "somewhere",
-    "forms": {
-      "en": "somewhere",
-      "sv": "någonstädes",
-      "da": "nogensteds",
-      "nl": "ergens",
-      "de": "irgendwo",
-      "af": "êrens",
-      "nb": "et sted",
-      "is": "einhvers staðar"
-    }
-  },
-  {
     "id": "thence",
     "tier": "function",
     "gloss": "thence",
@@ -108,13 +113,28 @@
     "gloss": "elsewhere",
     "forms": {
       "en": "elsewhere",
-      "sv": "annorstädes",
-      "da": "andetstets",
+      "sv": "annanstans",
+      "da": "andetsteds",
       "nl": "elders",
       "de": "anderswo",
       "af": "elders",
       "nb": "andre steder",
       "is": "annars staðar"
+    }
+  },
+  {
+    "id": "nowhere",
+    "tier": "function",
+    "gloss": "nowhere",
+    "forms": {
+      "en": "nowhere",
+      "sv": "ingenstans",
+      "da": "intetsteds",
+      "nl": "nergens",
+      "de": "nirgends",
+      "af": "nêrens",
+      "nb": "ingensteds",
+      "is": "hvergi"
     }
   },
   {
@@ -130,26 +150,6 @@
       "af": "daaronder",
       "nb": "under",
       "is": "undir"
-    }
-  },
-  {
-    "id": "nowhere",
-    "tier": "function",
-    "gloss": "nowhere",
-    "forms": {
-      "en": "nowhere",
-      "sv": "ingenstädes",
-      "da": "intetsteds",
-      "nl": "nergens",
-      "de": "nirgends",
-      "af": "nêrens",
-      "nb": "ingensteds",
-      "is": "hvergi"
-    },
-    "rules": {
-      "sv": [
-        "e-ae"
-      ]
     }
   },
   {

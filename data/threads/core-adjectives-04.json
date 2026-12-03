@@ -1,35 +1,5 @@
 [
   {
-    "id": "beautiful",
-    "tier": "core",
-    "gloss": "beautiful",
-    "forms": {
-      "en": "beautiful",
-      "sv": "skön",
-      "da": "smuk",
-      "nl": "mooi",
-      "de": "schön",
-      "af": "mooi",
-      "nb": "vakker",
-      "is": "fallegur"
-    }
-  },
-  {
-    "id": "ready",
-    "tier": "core",
-    "gloss": "ready",
-    "forms": {
-      "en": "ready",
-      "sv": "färdig",
-      "da": "færdig",
-      "nl": "klaar",
-      "de": "bereit",
-      "af": "gereed",
-      "nb": "ferdig",
-      "is": "tilbúinn"
-    }
-  },
-  {
     "id": "next",
     "tier": "core",
     "gloss": "next",
@@ -37,7 +7,7 @@
       "en": "next",
       "sv": "näst",
       "da": "næst",
-      "nl": "naast",
+      "nl": "volgende",
       "de": "nächste",
       "af": "volgende",
       "nb": "neste",
@@ -57,6 +27,111 @@
       "is": [
         "is-ur"
       ]
+    }
+  },
+  {
+    "id": "open",
+    "tier": "core",
+    "gloss": "open",
+    "forms": {
+      "en": "open",
+      "sv": "öppen",
+      "da": "åben",
+      "nl": "open",
+      "de": "offen",
+      "af": "oop",
+      "nb": "åpen",
+      "is": "opinn"
+    },
+    "rules": {
+      "da": [
+        "p-b"
+      ],
+      "de": [
+        "p-f"
+      ]
+    }
+  },
+  {
+    "id": "beautiful",
+    "tier": "core",
+    "gloss": "beautiful",
+    "forms": {
+      "en": "beautiful",
+      "sv": "vacker",
+      "da": "smuk",
+      "nl": "mooi",
+      "de": "schön",
+      "af": "mooi",
+      "nb": "vakker",
+      "is": "fallegur"
+    }
+  },
+  {
+    "id": "fast-speedy",
+    "tier": "core",
+    "gloss": "fast (speedy)",
+    "forms": {
+      "en": "fast (speedy)",
+      "sv": "snabb",
+      "da": "hurtig",
+      "nl": "snel",
+      "de": "schnell",
+      "af": "vinnig",
+      "nb": "rask",
+      "is": "fljótur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
+    }
+  },
+  {
+    "id": "clear",
+    "tier": "core",
+    "gloss": "clear",
+    "forms": {
+      "en": "clear",
+      "sv": "klar",
+      "da": "klar",
+      "nl": "helder",
+      "de": "klar",
+      "af": "helder",
+      "nb": "klar",
+      "is": "skýr"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "de": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
+    }
+  },
+  {
+    "id": "ready",
+    "tier": "core",
+    "gloss": "ready",
+    "forms": {
+      "en": "ready",
+      "sv": "färdig",
+      "da": "færdig",
+      "nl": "klaar",
+      "de": "bereit",
+      "af": "gereed",
+      "nb": "ferdig",
+      "is": "tilbúinn"
     }
   },
   {
@@ -87,59 +162,6 @@
       "af": "vas",
       "nb": "fast",
       "is": "fastur"
-    }
-  },
-  {
-    "id": "black",
-    "tier": "core",
-    "gloss": "black",
-    "forms": {
-      "en": "black",
-      "sv": "svart",
-      "da": "sort",
-      "nl": "zwart",
-      "de": "schwarz",
-      "af": "swart",
-      "nb": "svart",
-      "is": "svartur"
-    }
-  },
-  {
-    "id": "early-adj",
-    "tier": "core",
-    "gloss": "early (adjective)",
-    "forms": {
-      "en": "early (adjective)",
-      "sv": "tidig",
-      "da": "tidlig",
-      "nl": "vroeg",
-      "de": "früh",
-      "af": "vroeg",
-      "nb": "tidlig",
-      "is": "snemmbúinn"
-    }
-  },
-  {
-    "id": "strong",
-    "tier": "core",
-    "gloss": "strong",
-    "forms": {
-      "en": "strong",
-      "sv": "stark",
-      "da": "stærk",
-      "nl": "sterk",
-      "de": "stark",
-      "af": "sterk",
-      "nb": "sterk",
-      "is": "sterkur"
-    },
-    "rules": {
-      "de": [
-        "st-sht"
-      ],
-      "is": [
-        "is-ur"
-      ]
     }
   }
 ]

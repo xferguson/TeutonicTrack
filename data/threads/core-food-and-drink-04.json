@@ -1,28 +1,32 @@
 [
   {
-    "id": "ice-cream",
+    "id": "pepper",
     "tier": "core",
-    "gloss": "ice cream",
+    "gloss": "pepper",
     "forms": {
-      "en": "ice cream",
-      "sv": "glace",
-      "da": "Is",
-      "nl": "roomijs",
-      "de": "Eis",
-      "af": "roomys",
-      "nb": "iskrem",
-      "is": "ís"
+      "en": "pepper",
+      "sv": "peppar",
+      "da": "Peber",
+      "nl": "peper",
+      "de": "Pfeffer",
+      "af": "peper",
+      "nb": "pepper",
+      "is": "pipar"
     },
     "rules": {
-      "nb": [
-        "c-s"
+      "da": [
+        "p-b"
+      ],
+      "de": [
+        "p-pf",
+        "p-f"
       ]
     },
     "gender": {
       "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
       "nb": "c",
       "is": "m"
     }
@@ -119,6 +123,29 @@
     }
   },
   {
+    "id": "jam",
+    "tier": "core",
+    "gloss": "jam",
+    "forms": {
+      "en": "jam",
+      "sv": "sylt",
+      "da": "Syltetøj",
+      "nl": "jam",
+      "de": "Marmelade",
+      "af": "konfyt",
+      "nb": "syltetøy",
+      "is": "sulta"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
     "id": "midday-meal",
     "tier": "core",
     "gloss": "midday meal",
@@ -126,7 +153,7 @@
       "en": "midday meal",
       "sv": "middag",
       "da": "Middag",
-      "nl": "middagmaal",
+      "nl": "middageten",
       "de": "Mittagessen",
       "af": "middagete",
       "nb": "middag",
@@ -140,7 +167,8 @@
         "ay-ag"
       ],
       "nl": [
-        "ay-ag"
+        "ay-ag",
+        "lost-endings"
       ],
       "de": [
         "d-t",
@@ -163,6 +191,35 @@
     }
   },
   {
+    "id": "sandwich",
+    "tier": "core",
+    "gloss": "sandwich",
+    "forms": {
+      "en": "sandwich",
+      "sv": "smörgås",
+      "da": "Smørrebrød",
+      "nl": "boterham",
+      "de": "belegte Brötchen",
+      "af": "toebroodjie",
+      "nb": "smørbrød",
+      "is": "samloka"
+    },
+    "rules": {
+      "is": [
+        "ch-k",
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
     "id": "pork",
     "tier": "core",
     "gloss": "pork",
@@ -170,7 +227,7 @@
       "en": "pork",
       "sv": "fläsk",
       "da": "Svinekød",
-      "nl": "varkensvleesch",
+      "nl": "varkensvlees",
       "de": "Schweinefleisch",
       "af": "varkvleis",
       "nb": "svinekjøtt",
@@ -186,68 +243,14 @@
     }
   },
   {
-    "id": "mustard",
-    "tier": "core",
-    "gloss": "mustard",
-    "forms": {
-      "en": "mustard",
-      "sv": "senap",
-      "da": "Sennep",
-      "nl": "mosterd",
-      "de": "Senf",
-      "af": "mosterd",
-      "nb": "sennep",
-      "is": "sinnep"
-    },
-    "rules": {
-      "nl": [
-        "u-o"
-      ],
-      "af": [
-        "u-o"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "jam",
-    "tier": "core",
-    "gloss": "jam",
-    "forms": {
-      "en": "jam",
-      "sv": "sylt",
-      "da": "Syltetøj",
-      "nl": "jam",
-      "de": "Konfitüre",
-      "af": "konfyt",
-      "nb": "syltetøy",
-      "is": "sulta"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "f",
-      "nb": "n",
-      "is": "f"
-    }
-  },
-  {
     "id": "beef",
     "tier": "core",
     "gloss": "beef",
     "forms": {
       "en": "beef",
-      "sv": "oxkött",
+      "sv": "nötkött",
       "da": "Oksekød",
-      "nl": "rundvleesch",
+      "nl": "rundvlees",
       "de": "Rindfleisch",
       "af": "beesvleis",
       "nb": "oksekjøtt",

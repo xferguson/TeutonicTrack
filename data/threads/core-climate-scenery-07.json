@@ -1,5 +1,28 @@
 [
   {
+    "id": "pond",
+    "tier": "core",
+    "gloss": "pond",
+    "forms": {
+      "en": "pond",
+      "sv": "damm",
+      "da": "Dam",
+      "nl": "vijver",
+      "de": "Teich",
+      "af": "dam",
+      "nb": "dam",
+      "is": "tjörn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
     "id": "hay",
     "tier": "core",
     "gloss": "hay",
@@ -128,44 +151,6 @@
     }
   },
   {
-    "id": "bush",
-    "tier": "core",
-    "gloss": "bush",
-    "forms": {
-      "en": "bush",
-      "sv": "buske",
-      "da": "Busk",
-      "nl": "struik",
-      "de": "Gebüsch",
-      "af": "bos",
-      "nb": "busk",
-      "is": "runni"
-    },
-    "rules": {
-      "sv": [
-        "sh-sk",
-        "lost-endings"
-      ],
-      "da": [
-        "sh-sk"
-      ],
-      "af": [
-        "u-o"
-      ],
-      "nb": [
-        "sh-sk"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "n",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
     "id": "fresh-water",
     "tier": "core",
     "gloss": "fresh water",
@@ -174,7 +159,7 @@
       "sv": "sötvatten",
       "da": "Ferskvand",
       "nl": "zoet water",
-      "de": "Süsswasser",
+      "de": "Süßwasser",
       "af": "varswater",
       "nb": "ferskvann",
       "is": "ferskvatn"

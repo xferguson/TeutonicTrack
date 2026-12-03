@@ -1,5 +1,52 @@
 [
   {
+    "id": "to-scatter",
+    "tier": "core",
+    "gloss": "to scatter",
+    "forms": {
+      "en": "to scatter",
+      "sv": "strö",
+      "da": "strø",
+      "nl": "strooien",
+      "de": "streuen",
+      "af": "strooi",
+      "nb": "strø",
+      "is": "strá"
+    }
+  },
+  {
+    "id": "to-whisper",
+    "tier": "core",
+    "gloss": "to whisper",
+    "forms": {
+      "en": "to whisper",
+      "sv": "viska",
+      "da": "hviske",
+      "nl": "fluisteren",
+      "de": "flüstern",
+      "af": "fluister",
+      "nb": "hviske",
+      "is": "hvísla"
+    },
+    "rules": {
+      "da": [
+        "wh-hv"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "short-i-ue"
+      ],
+      "nb": [
+        "wh-hv"
+      ],
+      "is": [
+        "wh-hv"
+      ]
+    }
+  },
+  {
     "id": "to-defy",
     "tier": "core",
     "gloss": "to defy",
@@ -35,26 +82,6 @@
     }
   },
   {
-    "id": "to-breed-intrans",
-    "tier": "core",
-    "gloss": "to breed (intrans.)",
-    "forms": {
-      "en": "to breed (intrans.)",
-      "sv": "avla",
-      "da": "yngle",
-      "nl": "voortbrengen",
-      "de": "sich vernehren",
-      "af": "broei",
-      "nb": "yngle",
-      "is": "fjölga sér"
-    },
-    "rules": {
-      "af": [
-        "ee-umlaut"
-      ]
-    }
-  },
-  {
     "id": "to-undress",
     "tier": "core",
     "gloss": "to undress",
@@ -62,37 +89,11 @@
       "en": "to undress",
       "sv": "kläda av sig",
       "da": "klæde sig af",
-      "nl": "ontkleeden",
+      "nl": "zich uitkleden",
       "de": "sich ausziehen",
       "af": "uittrek",
       "nb": "kle av seg",
       "is": "afklæðast"
-    },
-    "rules": {
-      "nl": [
-        "u-o"
-      ]
-    }
-  },
-  {
-    "id": "to-converge",
-    "tier": "core",
-    "gloss": "to converge",
-    "forms": {
-      "en": "to converge",
-      "sv": "löpa samman",
-      "da": "løbe sammen",
-      "nl": "samenloopen",
-      "de": "zusammenlaufen",
-      "af": "saamloop",
-      "nb": "konvergere",
-      "is": "renna saman"
-    },
-    "rules": {
-      "nb": [
-        "c-k",
-        "latin-verbs"
-      ]
     }
   },
   {
@@ -111,38 +112,6 @@
     }
   },
   {
-    "id": "to-compete",
-    "tier": "core",
-    "gloss": "to compete",
-    "forms": {
-      "en": "to compete",
-      "sv": "konkurera",
-      "da": "konkurrere",
-      "nl": "mededingen",
-      "de": "konkurrieren",
-      "af": "meeding",
-      "nb": "konkurrere",
-      "is": "keppa"
-    },
-    "rules": {
-      "sv": [
-        "c-k",
-        "latin-verbs"
-      ],
-      "da": [
-        "c-k",
-        "latin-verbs"
-      ],
-      "nb": [
-        "c-k",
-        "latin-verbs"
-      ],
-      "is": [
-        "c-k"
-      ]
-    }
-  },
-  {
     "id": "to-contradict",
     "tier": "core",
     "gloss": "to contradict",
@@ -158,6 +127,45 @@
     },
     "rules": {
       "de": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-underline",
+    "tier": "core",
+    "gloss": "to underline",
+    "forms": {
+      "en": "to underline",
+      "sv": "understryka",
+      "da": "understrege",
+      "nl": "onderstrepen",
+      "de": "unterstreichen",
+      "af": "onderstreep",
+      "nb": "understreke",
+      "is": "undirstrika"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "u-o",
+        "lost-endings"
+      ],
+      "de": [
+        "i-ei"
+      ],
+      "af": [
+        "u-o"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
         "lost-endings"
       ]
     }

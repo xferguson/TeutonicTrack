@@ -1,5 +1,172 @@
 [
   {
+    "id": "visit",
+    "tier": "core",
+    "gloss": "visit",
+    "forms": {
+      "en": "visit",
+      "sv": "besök",
+      "da": "Besøg",
+      "nl": "bezoek",
+      "de": "Besuch",
+      "af": "besoek",
+      "nb": "besøk",
+      "is": "heimsókn"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "success",
+    "tier": "core",
+    "gloss": "success",
+    "forms": {
+      "en": "success",
+      "sv": "framgång",
+      "da": "Succes",
+      "nl": "succes",
+      "de": "Erfolg",
+      "af": "sukses",
+      "nb": "suksess",
+      "is": "árangur"
+    },
+    "rules": {
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "feeling",
+    "tier": "core",
+    "gloss": "feeling",
+    "forms": {
+      "en": "feeling",
+      "sv": "känsla",
+      "da": "Følelse",
+      "nl": "gevoel",
+      "de": "Gefühl",
+      "af": "gevoel",
+      "nb": "følelse",
+      "is": "tilfinning"
+    },
+    "rules": {
+      "da": [
+        "ee-umlaut",
+        "lost-endings"
+      ],
+      "nb": [
+        "ee-umlaut",
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "health",
+    "tier": "core",
+    "gloss": "health",
+    "forms": {
+      "en": "health",
+      "sv": "hälsa",
+      "da": "Sundhed",
+      "nl": "gezondheid",
+      "de": "Gesundheit",
+      "af": "gesondheid",
+      "nb": "helse",
+      "is": "heilsa"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "news",
+    "tier": "core",
+    "gloss": "news",
+    "forms": {
+      "en": "news",
+      "sv": "nyhet",
+      "da": "Nyhed",
+      "nl": "nieuws",
+      "de": "Nachricht",
+      "af": "nuus",
+      "nb": "nyhet",
+      "is": "frétt"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "mistake",
+    "tier": "core",
+    "gloss": "mistake",
+    "forms": {
+      "en": "mistake",
+      "sv": "misstag",
+      "da": "Fejl",
+      "nl": "fout",
+      "de": "Fehler",
+      "af": "fout",
+      "nb": "feil",
+      "is": "mistök"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "pl"
+    }
+  },
+  {
     "id": "advice",
     "tier": "core",
     "gloss": "advice",
@@ -43,144 +210,6 @@
       "de": "f",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "force",
-    "tier": "core",
-    "gloss": "force",
-    "forms": {
-      "en": "force",
-      "sv": "kraft",
-      "da": "Kraft",
-      "nl": "kracht",
-      "de": "Kraft",
-      "af": "krag",
-      "nb": "kraft",
-      "is": "kraftur"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "look",
-    "tier": "core",
-    "gloss": "look",
-    "forms": {
-      "en": "look",
-      "sv": "blick",
-      "da": "Blik",
-      "nl": "blik",
-      "de": "Blick",
-      "af": "blik",
-      "nb": "blikk",
-      "is": "augnaráð"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
-    "id": "voice",
-    "tier": "core",
-    "gloss": "voice",
-    "forms": {
-      "en": "voice",
-      "sv": "stämma",
-      "da": "Stemme",
-      "nl": "stem",
-      "de": "Stimme",
-      "af": "stem",
-      "nb": "stemme",
-      "is": "rödd"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "safety",
-    "tier": "core",
-    "gloss": "safety",
-    "forms": {
-      "en": "safety",
-      "sv": "säkerhet",
-      "da": "Sikkerhed",
-      "nl": "veiligheid",
-      "de": "Sicherheit",
-      "af": "veiligheid",
-      "nb": "sikkerhet",
-      "is": "öryggi"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "step",
-    "tier": "core",
-    "gloss": "step",
-    "forms": {
-      "en": "step",
-      "sv": "steg",
-      "da": "Skridt",
-      "nl": "stap",
-      "de": "Schritt",
-      "af": "tree",
-      "nb": "skritt",
-      "is": "skref"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
-    "id": "pressure-2",
-    "tier": "core",
-    "gloss": "pressure (2)",
-    "forms": {
-      "en": "pressure (2)",
-      "sv": "tryck",
-      "da": "Tryk",
-      "nl": "druk",
-      "de": "Druck",
-      "af": "druk",
-      "nb": "trykk",
-      "is": "þrýstingur"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "m"
     }
   }
 ]

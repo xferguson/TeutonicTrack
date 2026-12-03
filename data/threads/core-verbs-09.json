@@ -1,34 +1,28 @@
 [
   {
-    "id": "to-be-born",
-    "tier": "core",
-    "gloss": "to be born",
-    "forms": {
-      "en": "to be born",
-      "sv": "vara född",
-      "da": "være født",
-      "nl": "geboren zijn",
-      "de": "geboren werden",
-      "af": "gebore wees",
-      "nb": "bli født",
-      "is": "fæðast"
-    }
-  },
-  {
     "id": "to-lead",
     "tier": "core",
     "gloss": "to lead",
     "forms": {
       "en": "to lead",
-      "sv": "föra",
-      "da": "føre",
-      "nl": "voeren",
+      "sv": "leda",
+      "da": "lede",
+      "nl": "leiden",
       "de": "führen",
       "af": "lei",
       "nb": "lede",
       "is": "leiða"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
       "nb": [
         "lost-endings"
       ],
@@ -39,48 +33,151 @@
     }
   },
   {
-    "id": "to-be-worth",
+    "id": "to-change-alter",
     "tier": "core",
-    "gloss": "to be worth",
+    "gloss": "to change (alter)",
     "forms": {
-      "en": "to be worth",
-      "sv": "vara värd",
-      "da": "være værd",
-      "nl": "waard zijn",
-      "de": "wert sein",
-      "af": "werd wees",
-      "nb": "være verd",
-      "is": "vera þess virði"
+      "en": "to change (alter)",
+      "sv": "förändra",
+      "da": "forandre",
+      "nl": "veranderen",
+      "de": "ändern",
+      "af": "verander",
+      "nb": "endre",
+      "is": "breyta"
     }
   },
   {
-    "id": "to-travel",
+    "id": "to-attempt",
     "tier": "core",
-    "gloss": "to travel",
+    "gloss": "to attempt",
     "forms": {
-      "en": "to travel",
-      "sv": "resa",
-      "da": "rejse",
-      "nl": "reizen",
-      "de": "reisen",
-      "af": "reis",
-      "nb": "reise",
-      "is": "ferðast"
+      "en": "to attempt",
+      "sv": "försöka",
+      "da": "forsøge",
+      "nl": "proberen",
+      "de": "versuchen",
+      "af": "probeer",
+      "nb": "forsøke",
+      "is": "reyna"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
     }
   },
   {
-    "id": "to-fall",
+    "id": "to-act-upon",
     "tier": "core",
-    "gloss": "to fall",
+    "gloss": "to act upon",
     "forms": {
-      "en": "to fall",
-      "sv": "falla",
-      "da": "falde",
-      "nl": "vallen",
-      "de": "fallen",
-      "af": "val",
-      "nb": "falle",
-      "is": "falla"
+      "en": "to act upon",
+      "sv": "verka på",
+      "da": "virke på",
+      "nl": "werken op",
+      "de": "wirken auf",
+      "af": "inwerk op",
+      "nb": "virke på",
+      "is": "hafa áhrif á"
+    }
+  },
+  {
+    "id": "to-forget",
+    "tier": "core",
+    "gloss": "to forget",
+    "forms": {
+      "en": "to forget",
+      "sv": "glömma",
+      "da": "glemme",
+      "nl": "vergeten",
+      "de": "vergessen",
+      "af": "vergeet",
+      "nb": "glemme",
+      "is": "gleyma"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "de": [
+        "t-ss"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "to-build",
+    "tier": "core",
+    "gloss": "to build",
+    "forms": {
+      "en": "to build",
+      "sv": "bygga",
+      "da": "bygge",
+      "nl": "bouwen",
+      "de": "bauen",
+      "af": "bou",
+      "nb": "bygge",
+      "is": "byggja"
+    }
+  },
+  {
+    "id": "to-seek",
+    "tier": "core",
+    "gloss": "to seek",
+    "forms": {
+      "en": "to seek",
+      "sv": "söka",
+      "da": "søge",
+      "nl": "zoeken",
+      "de": "suchen",
+      "af": "soek",
+      "nb": "søke",
+      "is": "leita að"
+    },
+    "rules": {
+      "sv": [
+        "ee-umlaut",
+        "lost-endings"
+      ],
+      "da": [
+        "ee-umlaut",
+        "k-g",
+        "lost-endings"
+      ],
+      "nl": [
+        "s-z",
+        "ee-umlaut",
+        "lost-endings"
+      ],
+      "de": [
+        "k-ch",
+        "lost-endings"
+      ],
+      "af": [
+        "ee-umlaut"
+      ],
+      "nb": [
+        "ee-umlaut",
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-sleep",
+    "tier": "core",
+    "gloss": "to sleep",
+    "forms": {
+      "en": "to sleep",
+      "sv": "sova",
+      "da": "sove",
+      "nl": "slapen",
+      "de": "schlafen",
+      "af": "slaap",
+      "nb": "sove",
+      "is": "sofa"
     },
     "rules": {
       "sv": [
@@ -90,14 +187,15 @@
         "lost-endings"
       ],
       "nl": [
-        "f-v",
         "lost-endings"
       ],
       "de": [
+        "p-f",
+        "s-sch",
         "lost-endings"
       ],
       "af": [
-        "f-v"
+        "ee-aa"
       ],
       "nb": [
         "lost-endings"
@@ -105,70 +203,6 @@
       "is": [
         "lost-endings"
       ]
-    }
-  },
-  {
-    "id": "to-answer",
-    "tier": "core",
-    "gloss": "to answer",
-    "forms": {
-      "en": "to answer",
-      "sv": "svara",
-      "da": "svare",
-      "nl": "antwoorden",
-      "de": "antworten",
-      "af": "antwoord",
-      "nb": "svare",
-      "is": "svara"
-    },
-    "rules": {
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-fight",
-    "tier": "core",
-    "gloss": "to fight",
-    "forms": {
-      "en": "to fight",
-      "sv": "kämpa",
-      "da": "kæmpe",
-      "nl": "vechten",
-      "de": "kämpfen",
-      "af": "veg",
-      "nb": "kjempe",
-      "is": "berjast"
-    },
-    "rules": {
-      "nl": [
-        "f-v",
-        "gh-ch",
-        "lost-endings"
-      ],
-      "af": [
-        "f-v",
-        "gh-ch"
-      ]
-    }
-  },
-  {
-    "id": "to-remember",
-    "tier": "core",
-    "gloss": "to remember",
-    "forms": {
-      "en": "to remember",
-      "sv": "komma ihåg",
-      "da": "mindes",
-      "nl": "zich herinneren",
-      "de": "sich erinnern",
-      "af": "onthou",
-      "nb": "huske",
-      "is": "muna"
     }
   }
 ]

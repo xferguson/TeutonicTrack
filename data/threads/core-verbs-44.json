@@ -1,242 +1,213 @@
 [
   {
-    "id": "to-scream",
+    "id": "to-warn",
     "tier": "core",
-    "gloss": "to scream",
+    "gloss": "to warn",
     "forms": {
-      "en": "to scream",
-      "sv": "skrika",
-      "da": "skrige",
-      "nl": "gillen",
-      "de": "schreien",
-      "af": "skree",
-      "nb": "skrike",
-      "is": "öskra"
+      "en": "to warn",
+      "sv": "varna",
+      "da": "advare",
+      "nl": "waarschuwen",
+      "de": "warnen",
+      "af": "waarsku",
+      "nb": "advare",
+      "is": "vara við"
     },
     "rules": {
       "sv": [
-        "c-k",
-        "lost-endings"
-      ],
-      "da": [
-        "c-k",
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "af": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k",
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-bite",
-    "tier": "core",
-    "gloss": "to bite",
-    "forms": {
-      "en": "to bite",
-      "sv": "bita",
-      "da": "bide",
-      "nl": "bijten",
-      "de": "beißen",
-      "af": "byt",
-      "nb": "bite",
-      "is": "bíta"
-    },
-    "rules": {
-      "sv": [
-        "i-i",
-        "lost-endings"
-      ],
-      "da": [
-        "i-i",
-        "t-d",
-        "lost-endings"
-      ],
-      "nl": [
-        "i-ij",
+        "w-v",
         "lost-endings"
       ],
       "de": [
-        "t-ss",
-        "i-ei",
-        "lost-endings"
-      ],
-      "af": [
-        "i-y"
-      ],
-      "nb": [
-        "i-i",
-        "lost-endings"
-      ],
-      "is": [
-        "i-i-acute",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-shine",
+    "id": "to-shake",
     "tier": "core",
-    "gloss": "to shine",
+    "gloss": "to shake",
     "forms": {
-      "en": "to shine",
-      "sv": "skina",
-      "da": "skinne",
-      "nl": "schijnen",
-      "de": "scheinen",
-      "af": "skyn",
-      "nb": "skinne",
-      "is": "skína"
+      "en": "to shake",
+      "sv": "skaka",
+      "da": "ryste",
+      "nl": "schudden",
+      "de": "schütteln",
+      "af": "skud",
+      "nb": "riste",
+      "is": "hrista"
     },
     "rules": {
       "sv": [
         "sh-sk",
-        "i-i",
-        "lost-endings"
-      ],
-      "da": [
-        "sh-sk",
-        "i-i",
         "lost-endings"
       ],
       "nl": [
         "sh-sch",
-        "i-ij",
         "lost-endings"
       ],
       "de": [
-        "sh-sch",
-        "i-ei",
-        "lost-endings"
+        "sh-sch"
       ],
       "af": [
-        "sh-sk",
-        "i-y"
-      ],
-      "nb": [
-        "sh-sk",
-        "i-i",
-        "lost-endings"
-      ],
-      "is": [
-        "sh-sk",
-        "i-i-acute",
-        "lost-endings"
+        "sh-sk"
       ]
     }
   },
   {
-    "id": "to-smile",
+    "id": "to-connect",
     "tier": "core",
-    "gloss": "to smile",
+    "gloss": "to connect",
     "forms": {
-      "en": "to smile",
-      "sv": "småle",
-      "da": "smile",
-      "nl": "glimlachen",
-      "de": "lächeln",
-      "af": "glimlag",
-      "nb": "smile",
-      "is": "brosa"
+      "en": "to connect",
+      "sv": "förbinda",
+      "da": "forbinde",
+      "nl": "verbinden",
+      "de": "verbinden",
+      "af": "verbind",
+      "nb": "forbinde",
+      "is": "tengja"
+    }
+  },
+  {
+    "id": "to-wonder",
+    "tier": "core",
+    "gloss": "to wonder",
+    "forms": {
+      "en": "to wonder",
+      "sv": "undra",
+      "da": "undre sig",
+      "nl": "zich verwonderen",
+      "de": "sich wundern",
+      "af": "wonder",
+      "nb": "undre seg",
+      "is": "undrast"
+    },
+    "rules": {
+      "sv": [
+        "w-loss"
+      ],
+      "is": [
+        "w-loss"
+      ]
+    }
+  },
+  {
+    "id": "to-sink-intrans",
+    "tier": "core",
+    "gloss": "to sink (intrans.)",
+    "forms": {
+      "en": "to sink (intrans.)",
+      "sv": "sjunka",
+      "da": "synke",
+      "nl": "zinken",
+      "de": "sinken",
+      "af": "sink",
+      "nb": "synke",
+      "is": "sökkva"
     },
     "rules": {
       "sv": [
         "lost-endings"
       ],
       "da": [
-        "i-i",
+        "short-i-y",
         "lost-endings"
       ],
-      "nb": [
-        "i-i",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-include",
-    "tier": "core",
-    "gloss": "to include",
-    "forms": {
-      "en": "to include",
-      "sv": "inneslutta",
-      "da": "indeslutte",
-      "nl": "insluiten",
-      "de": "einschliessen",
-      "af": "insluit",
-      "nb": "inkludere",
-      "is": "innifela"
-    },
-    "rules": {
       "nl": [
+        "s-z",
+        "lost-endings"
+      ],
+      "de": [
         "lost-endings"
       ],
       "nb": [
-        "c-k",
-        "latin-verbs"
+        "short-i-y",
+        "lost-endings"
+      ],
+      "is": [
+        "nk-kk",
+        "lost-endings"
       ]
     }
   },
   {
-    "id": "to-distribute",
+    "id": "to-sail",
     "tier": "core",
-    "gloss": "to distribute",
+    "gloss": "to sail",
     "forms": {
-      "en": "to distribute",
-      "sv": "fördela",
-      "da": "fordele",
-      "nl": "verdeelen",
-      "de": "verteilen",
-      "af": "versprei",
-      "nb": "fordele",
-      "is": "dreifa"
-    }
-  },
-  {
-    "id": "to-bother-oneself-about",
-    "tier": "core",
-    "gloss": "to bother oneself about",
-    "forms": {
-      "en": "to bother oneself about",
-      "sv": "bry sig om",
-      "da": "bryde sig om",
-      "nl": "sich bekommeren om",
-      "de": "sich kümmern um",
-      "af": "bekommer hom oor",
-      "nb": "bry seg om",
-      "is": "skipta sér af"
-    }
-  },
-  {
-    "id": "to-deduce",
-    "tier": "core",
-    "gloss": "to deduce",
-    "forms": {
-      "en": "to deduce",
-      "sv": "sluta",
-      "da": "slutte",
-      "nl": "besluiten",
-      "de": "schliessen",
-      "af": "aflei",
-      "nb": "utlede",
-      "is": "álykta"
+      "en": "to sail",
+      "sv": "segla",
+      "da": "sejle",
+      "nl": "zeilen",
+      "de": "segeln",
+      "af": "seil",
+      "nb": "seile",
+      "is": "sigla"
     },
     "rules": {
+      "sv": [
+        "ay-ag",
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "s-z",
+        "lost-endings"
+      ],
+      "de": [
+        "ay-ag"
+      ],
       "nb": [
         "lost-endings"
       ],
       "is": [
+        "ay-ag",
         "lost-endings"
       ]
+    }
+  },
+  {
+    "id": "to-dive",
+    "tier": "core",
+    "gloss": "to dive",
+    "forms": {
+      "en": "to dive",
+      "sv": "dyka",
+      "da": "dykke",
+      "nl": "duiken",
+      "de": "tauchen",
+      "af": "duik",
+      "nb": "dykke",
+      "is": "kafa"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-rejoice",
+    "tier": "core",
+    "gloss": "to rejoice",
+    "forms": {
+      "en": "to rejoice",
+      "sv": "glädja sig",
+      "da": "glæde sig",
+      "nl": "zich verheugen",
+      "de": "sich freuen",
+      "af": "bly wees",
+      "nb": "glede seg",
+      "is": "gleðjast"
     }
   }
 ]

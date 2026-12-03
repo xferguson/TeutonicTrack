@@ -1,20 +1,5 @@
 [
   {
-    "id": "to-astonish",
-    "tier": "core",
-    "gloss": "to astonish",
-    "forms": {
-      "en": "to astonish",
-      "sv": "förvåna",
-      "da": "forbavse",
-      "nl": "verbazen",
-      "de": "überraschen",
-      "af": "verbaas",
-      "nb": "forbause",
-      "is": "undra"
-    }
-  },
-  {
     "id": "to-plow",
     "tier": "core",
     "gloss": "to plow",
@@ -107,21 +92,6 @@
     }
   },
   {
-    "id": "to-omit",
-    "tier": "core",
-    "gloss": "to omit",
-    "forms": {
-      "en": "to omit",
-      "sv": "utelemna",
-      "da": "udelade",
-      "nl": "weglaten",
-      "de": "auslassen",
-      "af": "weglaat",
-      "nb": "utelate",
-      "is": "fella niður"
-    }
-  },
-  {
     "id": "to-thunder",
     "tier": "core",
     "gloss": "to thunder",
@@ -165,13 +135,48 @@
     "gloss": "to excite",
     "forms": {
       "en": "to excite",
-      "sv": "uppega",
+      "sv": "upphetsa",
       "da": "pirre",
       "nl": "opwinden",
       "de": "aufregen",
       "af": "opwin",
       "nb": "begeistre",
       "is": "æsa"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-upset",
+    "tier": "core",
+    "gloss": "to upset",
+    "forms": {
+      "en": "to upset",
+      "sv": "välta",
+      "da": "støde om",
+      "nl": "omstoten",
+      "de": "umstoßen",
+      "af": "omverwerp",
+      "nb": "velte",
+      "is": "velta um koll"
+    }
+  },
+  {
+    "id": "to-omit",
+    "tier": "core",
+    "gloss": "to omit",
+    "forms": {
+      "en": "to omit",
+      "sv": "utelämna",
+      "da": "udelade",
+      "nl": "weglaten",
+      "de": "auslassen",
+      "af": "weglaat",
+      "nb": "utelate",
+      "is": "fella niður"
     }
   }
 ]

@@ -1,5 +1,39 @@
 [
   {
+    "id": "yard",
+    "tier": "core",
+    "gloss": "yard",
+    "forms": {
+      "en": "yard",
+      "sv": "gård",
+      "da": "Gård",
+      "nl": "binnenplaats",
+      "de": "Hof",
+      "af": "erf",
+      "nb": "gårdsplass",
+      "is": "húsagarður"
+    },
+    "rules": {
+      "sv": [
+        "y-g"
+      ],
+      "da": [
+        "y-g"
+      ],
+      "nb": [
+        "y-g"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "flower",
     "tier": "core",
     "gloss": "flower",
@@ -60,18 +94,40 @@
     }
   },
   {
-    "id": "flat-noun",
+    "id": "ash-2",
     "tier": "core",
-    "gloss": "flat (noun)",
+    "gloss": "ash (2)",
     "forms": {
-      "en": "flat (noun)",
-      "sv": "våning",
-      "da": "Lejlighed",
-      "nl": "étage-woning",
-      "de": "Wohnung",
-      "af": "woonstel",
-      "nb": "leilighet",
-      "is": "íbúð"
+      "en": "ash (2)",
+      "sv": "aska",
+      "da": "Aske",
+      "nl": "as",
+      "de": "Asche",
+      "af": "as",
+      "nb": "aske",
+      "is": "aska"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk",
+        "lost-endings"
+      ],
+      "da": [
+        "sh-sk",
+        "lost-endings"
+      ],
+      "de": [
+        "sh-sch",
+        "lost-endings"
+      ],
+      "nb": [
+        "sh-sk",
+        "lost-endings"
+      ],
+      "is": [
+        "sh-sk",
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -80,6 +136,29 @@
       "de": "f",
       "nb": "c",
       "is": "f"
+    }
+  },
+  {
+    "id": "furniture",
+    "tier": "core",
+    "gloss": "furniture",
+    "forms": {
+      "en": "furniture",
+      "sv": "möbler",
+      "da": "Møbler",
+      "nl": "meubels",
+      "de": "Möbel",
+      "af": "meubels",
+      "nb": "møbler",
+      "is": "húsgögn"
+    },
+    "gender": {
+      "sv": "pl",
+      "da": "pl",
+      "nl": "pl",
+      "de": "pl",
+      "nb": "pl",
+      "is": "pl"
     }
   },
   {
@@ -107,6 +186,29 @@
       "nl": "c",
       "de": "f",
       "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "ground-floor",
+    "tier": "core",
+    "gloss": "ground floor",
+    "forms": {
+      "en": "ground floor",
+      "sv": "bottenvåning",
+      "da": "Stueetage",
+      "nl": "begane grond",
+      "de": "Erdgeschoss",
+      "af": "gelykvloers",
+      "nb": "første etasje",
+      "is": "jarðhæð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
       "is": "f"
     }
   },
@@ -139,29 +241,6 @@
     }
   },
   {
-    "id": "ground-floor",
-    "tier": "core",
-    "gloss": "ground floor",
-    "forms": {
-      "en": "ground floor",
-      "sv": "nedersta våning",
-      "da": "Stueetage",
-      "nl": "gelijkvloers",
-      "de": "Erdgeschoss",
-      "af": "gelykvloers",
-      "nb": "første etasje",
-      "is": "jarðhæð"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "n",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
     "id": "cellar",
     "tier": "core",
     "gloss": "cellar",
@@ -182,73 +261,6 @@
       "de": "m",
       "nb": "c",
       "is": "m"
-    }
-  },
-  {
-    "id": "cupboard",
-    "tier": "core",
-    "gloss": "cupboard",
-    "forms": {
-      "en": "cupboard",
-      "sv": "skåp",
-      "da": "Skab",
-      "nl": "kast",
-      "de": "Schrank",
-      "af": "kas",
-      "nb": "skap",
-      "is": "skápur"
-    },
-    "rules": {
-      "sv": [
-        "c-k"
-      ],
-      "da": [
-        "c-k",
-        "p-b"
-      ],
-      "nl": [
-        "c-k"
-      ],
-      "af": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k"
-      ],
-      "is": [
-        "c-k"
-      ]
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "m"
-    }
-  },
-  {
-    "id": "scales",
-    "tier": "core",
-    "gloss": "scales",
-    "forms": {
-      "en": "scales",
-      "sv": "våg",
-      "da": "Vægt",
-      "nl": "weegschaal",
-      "de": "Wage",
-      "af": "weegskaal",
-      "nb": "vekt",
-      "is": "vog"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
     }
   }
 ]

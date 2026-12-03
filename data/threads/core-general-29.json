@@ -1,162 +1,244 @@
 [
   {
-    "id": "permission",
+    "id": "behavior",
     "tier": "core",
-    "gloss": "permission",
+    "gloss": "behavior",
     "forms": {
-      "en": "permission",
-      "sv": "tillåtelse",
-      "da": "Tilladelse",
-      "nl": "vergunning",
-      "de": "Erlaubnis",
-      "af": "toestemming",
-      "nb": "tillatelse",
-      "is": "leyfi"
+      "en": "behavior",
+      "sv": "uppförande",
+      "da": "Opførsel",
+      "nl": "gedrag",
+      "de": "Benehmen",
+      "af": "gedrag",
+      "nb": "oppførsel",
+      "is": "hegðun"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "exhibition",
+    "tier": "core",
+    "gloss": "exhibition",
+    "forms": {
+      "en": "exhibition",
+      "sv": "utställning",
+      "da": "Udstilling",
+      "nl": "tentoonstelling",
+      "de": "Ausstellung",
+      "af": "tentoonstelling",
+      "nb": "utstilling",
+      "is": "sýning"
     },
     "gender": {
       "sv": "c",
       "da": "c",
       "nl": "c",
       "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "accident-chance-event",
+    "tier": "core",
+    "gloss": "accident (chance event)",
+    "forms": {
+      "en": "accident (chance event)",
+      "sv": "tillfällighet",
+      "da": "Tilfælde",
+      "nl": "toeval",
+      "de": "Zufall",
+      "af": "toeval",
+      "nb": "tilfeldighet",
+      "is": "tilviljun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "flight-air",
+    "tier": "core",
+    "gloss": "flight (air)",
+    "forms": {
+      "en": "flight (air)",
+      "sv": "flygning",
+      "da": "Flyvning",
+      "nl": "vlucht",
+      "de": "Flug",
+      "af": "vlug",
+      "nb": "flytur",
+      "is": "flug"
+    },
+    "rules": {
+      "sv": [
+        "ee-ju"
+      ],
+      "da": [
+        "ee-ju"
+      ],
+      "nl": [
+        "f-v",
+        "gh-ch"
+      ],
+      "de": [
+        "gh-ch"
+      ],
+      "af": [
+        "f-v",
+        "gh-ch"
+      ],
+      "nb": [
+        "ee-ju",
+        "ght-tt"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
       "nb": "c",
       "is": "n"
     }
   },
   {
-    "id": "battle",
+    "id": "promise",
     "tier": "core",
-    "gloss": "battle",
+    "gloss": "promise",
     "forms": {
-      "en": "battle",
-      "sv": "slag",
-      "da": "Slag",
-      "nl": "veldslag",
-      "de": "Schlacht",
-      "af": "slag",
-      "nb": "slag",
-      "is": "orrusta"
+      "en": "promise",
+      "sv": "löfte",
+      "da": "Løfte",
+      "nl": "belofte",
+      "de": "Versprechen",
+      "af": "belofte",
+      "nb": "løfte",
+      "is": "loforð"
     },
     "gender": {
       "sv": "n",
       "da": "n",
       "nl": "c",
-      "de": "f",
+      "de": "n",
       "nb": "n",
-      "is": "f"
+      "is": "n"
     }
   },
   {
-    "id": "remainder",
+    "id": "chapter",
     "tier": "core",
-    "gloss": "remainder",
+    "gloss": "chapter",
     "forms": {
-      "en": "remainder",
-      "sv": "rest",
-      "da": "Rest",
-      "nl": "rest",
-      "de": "Rest",
-      "af": "res",
-      "nb": "rest",
-      "is": "afgangur"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "resistance",
-    "tier": "core",
-    "gloss": "resistance",
-    "forms": {
-      "en": "resistance",
-      "sv": "motstånd",
-      "da": "Motstand",
-      "nl": "tegenstand",
-      "de": "Widerstand",
-      "af": "weerstand",
-      "nb": "motstand",
-      "is": "mótstaða"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "enemy",
-    "tier": "core",
-    "gloss": "enemy",
-    "forms": {
-      "en": "enemy",
-      "sv": "fiende",
-      "da": "Fjende",
-      "nl": "vijand",
-      "de": "Feind",
-      "af": "vyand",
-      "nb": "fiende",
-      "is": "óvinur"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "edge",
-    "tier": "core",
-    "gloss": "edge",
-    "forms": {
-      "en": "edge",
-      "sv": "rand",
-      "da": "Rand",
-      "nl": "rand",
-      "de": "Rand",
-      "af": "rand",
-      "nb": "kant",
-      "is": "brún"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "warning",
-    "tier": "core",
-    "gloss": "warning",
-    "forms": {
-      "en": "warning",
-      "sv": "varning",
-      "da": "Advarsel",
-      "nl": "waarschuwing",
-      "de": "Warnung",
-      "af": "waarskuwing",
-      "nb": "advarsel",
-      "is": "viðvörun"
+      "en": "chapter",
+      "sv": "kapitel",
+      "da": "Kapitel",
+      "nl": "hoofdstuk",
+      "de": "Kapitel",
+      "af": "hoofstuk",
+      "nb": "kapittel",
+      "is": "kafli"
     },
     "rules": {
       "sv": [
-        "w-v"
+        "ch-k"
+      ],
+      "da": [
+        "ch-k"
+      ],
+      "de": [
+        "ch-k"
+      ],
+      "nb": [
+        "ch-k"
       ],
       "is": [
-        "w-v"
+        "ch-k"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "existence",
+    "tier": "core",
+    "gloss": "existence",
+    "forms": {
+      "en": "existence",
+      "sv": "tillvaro",
+      "da": "Eksistens",
+      "nl": "bestaan",
+      "de": "Existenz",
+      "af": "bestaan",
+      "nb": "eksistens",
+      "is": "tilvera"
+    },
+    "rules": {
+      "da": [
+        "x-ks"
+      ],
+      "nb": [
+        "x-ks"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "birth-2",
+    "tier": "core",
+    "gloss": "birth (2)",
+    "forms": {
+      "en": "birth (2)",
+      "sv": "födelse",
+      "da": "Fødsel",
+      "nl": "geboorte",
+      "de": "Geburt",
+      "af": "geboorte",
+      "nb": "fødsel",
+      "is": "fæðing"
+    },
+    "rules": {
+      "sv": [
+        "th-d"
+      ],
+      "da": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d"
+      ],
+      "is": [
+        "th-eth"
       ]
     },
     "gender": {
@@ -166,29 +248,6 @@
       "de": "f",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "origin",
-    "tier": "core",
-    "gloss": "origin",
-    "forms": {
-      "en": "origin",
-      "sv": "ursprung",
-      "da": "Oprindelse",
-      "nl": "oorsprong",
-      "de": "Ursprung",
-      "af": "oorsprong",
-      "nb": "opprinnelse",
-      "is": "uppruni"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
     }
   }
 ]

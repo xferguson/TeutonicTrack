@@ -1,5 +1,35 @@
 [
   {
+    "id": "exclusively",
+    "tier": "function",
+    "gloss": "exclusively",
+    "forms": {
+      "en": "exclusively",
+      "sv": "uteslutande",
+      "da": "udelukkende",
+      "nl": "uitsluitend",
+      "de": "ausschließlich",
+      "af": "uitsluitlik",
+      "nb": "utelukkende",
+      "is": "eingöngu"
+    }
+  },
+  {
+    "id": "by-chance",
+    "tier": "function",
+    "gloss": "by chance",
+    "forms": {
+      "en": "by chance",
+      "sv": "tillfälligtvis",
+      "da": "tilfældigvis",
+      "nl": "toevallig",
+      "de": "zufällig",
+      "af": "toevallig",
+      "nb": "tilfeldigvis",
+      "is": "fyrir tilviljun"
+    }
+  },
+  {
     "id": "fortunately",
     "tier": "function",
     "gloss": "fortunately",
@@ -95,41 +125,6 @@
       "af": [
         "u-o"
       ]
-    }
-  },
-  {
-    "id": "by-no-means",
-    "tier": "function",
-    "gloss": "by no means",
-    "forms": {
-      "en": "by no means",
-      "sv": "ingalunda",
-      "da": "ingenlunde",
-      "nl": "geenszins",
-      "de": "keineswegs",
-      "af": "geensins",
-      "nb": "på ingen måte",
-      "is": "á engan hátt"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "apparently",
-    "tier": "function",
-    "gloss": "apparently",
-    "forms": {
-      "en": "apparently",
-      "sv": "synbarligen",
-      "da": "tilsyneladende",
-      "nl": "schijnbaar",
-      "de": "scheinbar",
-      "af": "blykbaar",
-      "nb": "tilsynelatende",
-      "is": "að því er virðist"
     }
   }
 ]

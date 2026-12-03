@@ -1,5 +1,20 @@
 [
   {
+    "id": "to-look",
+    "tier": "core",
+    "gloss": "to look",
+    "forms": {
+      "en": "to look",
+      "sv": "se ut",
+      "da": "se ud",
+      "nl": "uitzien",
+      "de": "aussehen",
+      "af": "lyk",
+      "nb": "se ut",
+      "is": "líta út"
+    }
+  },
+  {
     "id": "to-know",
     "tier": "core",
     "gloss": "to know",
@@ -12,6 +27,70 @@
       "af": "ken",
       "nb": "kjenne",
       "is": "þekkja"
+    }
+  },
+  {
+    "id": "to-buy",
+    "tier": "core",
+    "gloss": "to buy",
+    "forms": {
+      "en": "to buy",
+      "sv": "köpa",
+      "da": "købe",
+      "nl": "kopen",
+      "de": "kaufen",
+      "af": "koop",
+      "nb": "kjøpe",
+      "is": "kaupa"
+    }
+  },
+  {
+    "id": "to-show",
+    "tier": "core",
+    "gloss": "to show",
+    "forms": {
+      "en": "to show",
+      "sv": "visa",
+      "da": "vise",
+      "nl": "tonen",
+      "de": "zeigen",
+      "af": "wys",
+      "nb": "vise",
+      "is": "sýna"
+    },
+    "rules": {
+      "de": [
+        "aw-g"
+      ]
+    }
+  },
+  {
+    "id": "to-bring",
+    "tier": "core",
+    "gloss": "to bring",
+    "forms": {
+      "en": "to bring",
+      "sv": "ta med",
+      "da": "bringe",
+      "nl": "brengen",
+      "de": "bringen",
+      "af": "bring",
+      "nb": "bringe",
+      "is": "koma með"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -30,6 +109,48 @@
     }
   },
   {
+    "id": "to-hear",
+    "tier": "core",
+    "gloss": "to hear",
+    "forms": {
+      "en": "to hear",
+      "sv": "höra",
+      "da": "høre",
+      "nl": "horen",
+      "de": "hören",
+      "af": "hoor",
+      "nb": "høre",
+      "is": "heyra"
+    },
+    "rules": {
+      "sv": [
+        "ea-o-umlaut",
+        "lost-endings"
+      ],
+      "da": [
+        "ea-o-umlaut",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "ea-oo"
+      ],
+      "nb": [
+        "ea-o-umlaut",
+        "lost-endings"
+      ],
+      "is": [
+        "ea-ey",
+        "lost-endings"
+      ]
+    }
+  },
+  {
     "id": "to-believe",
     "tier": "core",
     "gloss": "to believe",
@@ -42,134 +163,6 @@
       "af": "glo",
       "nb": "tro",
       "is": "trúa"
-    }
-  },
-  {
-    "id": "to-eat-of-man",
-    "tier": "core",
-    "gloss": "to eat (of man)",
-    "forms": {
-      "en": "to eat (of man)",
-      "sv": "äta",
-      "da": "spise",
-      "nl": "eten",
-      "de": "essen",
-      "af": "eet",
-      "nb": "spise",
-      "is": "borða"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "t-ss",
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-like",
-    "tier": "core",
-    "gloss": "to like",
-    "forms": {
-      "en": "to like",
-      "sv": "tycka om",
-      "da": "synes om",
-      "nl": "gaarne hebben",
-      "de": "gern haben",
-      "af": "hou van",
-      "nb": "like",
-      "is": "líka"
-    },
-    "rules": {
-      "nb": [
-        "i-i",
-        "lost-endings"
-      ],
-      "is": [
-        "i-i-acute",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-follow",
-    "tier": "core",
-    "gloss": "to follow",
-    "forms": {
-      "en": "to follow",
-      "sv": "följa",
-      "da": "følge",
-      "nl": "volgen",
-      "de": "folgen",
-      "af": "volg",
-      "nb": "følge",
-      "is": "fylgja"
-    },
-    "rules": {
-      "da": [
-        "ow-g"
-      ],
-      "nl": [
-        "ow-g",
-        "f-v"
-      ],
-      "de": [
-        "ow-g"
-      ],
-      "af": [
-        "ow-g",
-        "f-v"
-      ],
-      "nb": [
-        "ow-g"
-      ],
-      "is": [
-        "ow-g"
-      ]
-    }
-  },
-  {
-    "id": "to-think-ponder",
-    "tier": "core",
-    "gloss": "to think (ponder)",
-    "forms": {
-      "en": "to think (ponder)",
-      "sv": "tänka efter",
-      "da": "tænke efter",
-      "nl": "nadenken",
-      "de": "nachdenken",
-      "af": "nadink",
-      "nb": "tenke etter",
-      "is": "hugsa"
-    }
-  },
-  {
-    "id": "to-tell",
-    "tier": "core",
-    "gloss": "to tell",
-    "forms": {
-      "en": "to tell",
-      "sv": "berätta",
-      "da": "fortælle",
-      "nl": "vertellen",
-      "de": "erzählen",
-      "af": "vertel",
-      "nb": "fortelle",
-      "is": "segja frá"
     }
   }
 ]

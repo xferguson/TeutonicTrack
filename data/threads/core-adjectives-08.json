@@ -1,5 +1,111 @@
 [
   {
+    "id": "proud",
+    "tier": "core",
+    "gloss": "proud",
+    "forms": {
+      "en": "proud",
+      "sv": "stolt",
+      "da": "stolt",
+      "nl": "trots",
+      "de": "stolz",
+      "af": "trots",
+      "nb": "stolt",
+      "is": "stoltur"
+    }
+  },
+  {
+    "id": "married",
+    "tier": "core",
+    "gloss": "married",
+    "forms": {
+      "en": "married",
+      "sv": "gift",
+      "da": "gift",
+      "nl": "getrouwd",
+      "de": "verheiratet",
+      "af": "getroud",
+      "nb": "gift",
+      "is": "giftur"
+    }
+  },
+  {
+    "id": "low",
+    "tier": "core",
+    "gloss": "low",
+    "forms": {
+      "en": "low",
+      "sv": "låg",
+      "da": "lav",
+      "nl": "laag",
+      "de": "niedrig",
+      "af": "laag",
+      "nb": "lav",
+      "is": "lágur"
+    }
+  },
+  {
+    "id": "serious",
+    "tier": "core",
+    "gloss": "serious",
+    "forms": {
+      "en": "serious",
+      "sv": "allvarlig",
+      "da": "alvorlig",
+      "nl": "ernstig",
+      "de": "ernst",
+      "af": "ernstig",
+      "nb": "alvorlig",
+      "is": "alvarlegur"
+    }
+  },
+  {
+    "id": "hot",
+    "tier": "core",
+    "gloss": "hot",
+    "forms": {
+      "en": "hot",
+      "sv": "het",
+      "da": "hed",
+      "nl": "heet",
+      "de": "heiß",
+      "af": "heet",
+      "nb": "het",
+      "is": "heitur"
+    },
+    "rules": {
+      "da": [
+        "t-d"
+      ],
+      "de": [
+        "t-ss"
+      ],
+      "is": [
+        "is-ur"
+      ]
+    }
+  },
+  {
+    "id": "inner",
+    "tier": "core",
+    "gloss": "inner",
+    "forms": {
+      "en": "inner",
+      "sv": "inre",
+      "da": "indre",
+      "nl": "binnen",
+      "de": "innere",
+      "af": "binneste",
+      "nb": "indre",
+      "is": "innri"
+    },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
     "id": "green",
     "tier": "core",
     "gloss": "green",
@@ -39,21 +145,6 @@
     }
   },
   {
-    "id": "proud",
-    "tier": "core",
-    "gloss": "proud",
-    "forms": {
-      "en": "proud",
-      "sv": "stolt",
-      "da": "stolt",
-      "nl": "trotsch",
-      "de": "stolz",
-      "af": "trots",
-      "nb": "stolt",
-      "is": "stoltur"
-    }
-  },
-  {
     "id": "heavy",
     "tier": "core",
     "gloss": "heavy",
@@ -66,99 +157,6 @@
       "af": "swaar",
       "nb": "tung",
       "is": "þungur"
-    }
-  },
-  {
-    "id": "ill",
-    "tier": "core",
-    "gloss": "ill",
-    "forms": {
-      "en": "ill",
-      "sv": "sjuk",
-      "da": "syg",
-      "nl": "ziek",
-      "de": "krank",
-      "af": "siek",
-      "nb": "syk",
-      "is": "veikur"
-    }
-  },
-  {
-    "id": "responsible",
-    "tier": "core",
-    "gloss": "responsible",
-    "forms": {
-      "en": "responsible",
-      "sv": "ansvarig",
-      "da": "ansvarlig",
-      "nl": "verantwoordelijk",
-      "de": "verantwortlich",
-      "af": "verantwoordelik",
-      "nb": "ansvarlig",
-      "is": "ábyrgur"
-    }
-  },
-  {
-    "id": "only-adj",
-    "tier": "core",
-    "gloss": "only (adjective)",
-    "forms": {
-      "en": "only (adjective)",
-      "sv": "endast",
-      "da": "eneste",
-      "nl": "eenig",
-      "de": "einzig",
-      "af": "enigste",
-      "nb": "eneste",
-      "is": "eini"
-    }
-  },
-  {
-    "id": "rich",
-    "tier": "core",
-    "gloss": "rich",
-    "forms": {
-      "en": "rich",
-      "sv": "rik",
-      "da": "rig",
-      "nl": "rijk",
-      "de": "reich",
-      "af": "ryk",
-      "nb": "rik",
-      "is": "ríkur"
-    },
-    "rules": {
-      "sv": [
-        "ch-k"
-      ],
-      "nl": [
-        "ch-k"
-      ],
-      "af": [
-        "ch-k"
-      ],
-      "nb": [
-        "ch-k"
-      ],
-      "is": [
-        "ch-k",
-        "is-ur"
-      ]
-    }
-  },
-  {
-    "id": "quiet",
-    "tier": "core",
-    "gloss": "quiet",
-    "forms": {
-      "en": "quiet",
-      "sv": "lugn",
-      "da": "rolig",
-      "nl": "rustig",
-      "de": "ruhig",
-      "af": "rustig",
-      "nb": "rolig",
-      "is": "rólegur"
     }
   }
 ]

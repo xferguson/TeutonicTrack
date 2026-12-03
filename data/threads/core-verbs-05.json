@@ -1,5 +1,155 @@
 [
   {
+    "id": "to-eat-of-man",
+    "tier": "core",
+    "gloss": "to eat (of man)",
+    "forms": {
+      "en": "to eat (of man)",
+      "sv": "äta",
+      "da": "spise",
+      "nl": "eten",
+      "de": "essen",
+      "af": "eet",
+      "nb": "spise",
+      "is": "borða"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "t-ss",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-learn",
+    "tier": "core",
+    "gloss": "to learn",
+    "forms": {
+      "en": "to learn",
+      "sv": "lära sig",
+      "da": "lære",
+      "nl": "leren",
+      "de": "lernen",
+      "af": "leer",
+      "nb": "lære",
+      "is": "læra"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-follow",
+    "tier": "core",
+    "gloss": "to follow",
+    "forms": {
+      "en": "to follow",
+      "sv": "följa",
+      "da": "følge",
+      "nl": "volgen",
+      "de": "folgen",
+      "af": "volg",
+      "nb": "følge",
+      "is": "fylgja"
+    },
+    "rules": {
+      "da": [
+        "ow-g"
+      ],
+      "nl": [
+        "ow-g",
+        "f-v"
+      ],
+      "de": [
+        "ow-g"
+      ],
+      "af": [
+        "ow-g",
+        "f-v"
+      ],
+      "nb": [
+        "ow-g"
+      ],
+      "is": [
+        "ow-g"
+      ]
+    }
+  },
+  {
+    "id": "to-need",
+    "tier": "core",
+    "gloss": "to need",
+    "forms": {
+      "en": "to need",
+      "sv": "behöva",
+      "da": "behøve",
+      "nl": "nodig hebben",
+      "de": "brauchen",
+      "af": "nodig hê",
+      "nb": "trenge",
+      "is": "þurfa"
+    }
+  },
+  {
+    "id": "to-think-ponder",
+    "tier": "core",
+    "gloss": "to think (ponder)",
+    "forms": {
+      "en": "to think (ponder)",
+      "sv": "tänka efter",
+      "da": "tænke efter",
+      "nl": "nadenken",
+      "de": "nachdenken",
+      "af": "nadink",
+      "nb": "tenke etter",
+      "is": "hugsa"
+    }
+  },
+  {
+    "id": "to-tell",
+    "tier": "core",
+    "gloss": "to tell",
+    "forms": {
+      "en": "to tell",
+      "sv": "berätta",
+      "da": "fortælle",
+      "nl": "vertellen",
+      "de": "erzählen",
+      "af": "vertel",
+      "nb": "fortelle",
+      "is": "segja frá"
+    }
+  },
+  {
     "id": "to-use",
     "tier": "core",
     "gloss": "to use",
@@ -56,128 +206,6 @@
         "lost-endings"
       ],
       "is": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-side-with",
-    "tier": "core",
-    "gloss": "to side with",
-    "forms": {
-      "en": "to side with",
-      "sv": "hålla med",
-      "da": "holde med",
-      "nl": "partij kiezen voor",
-      "de": "Partei nehmen für",
-      "af": "kant kies met",
-      "nb": "ta parti for",
-      "is": "taka afstöðu með"
-    }
-  },
-  {
-    "id": "to-pay",
-    "tier": "core",
-    "gloss": "to pay",
-    "forms": {
-      "en": "to pay",
-      "sv": "betala",
-      "da": "betale",
-      "nl": "betalen",
-      "de": "bezahlen",
-      "af": "betaal",
-      "nb": "betale",
-      "is": "borga"
-    }
-  },
-  {
-    "id": "to-live-dwell",
-    "tier": "core",
-    "gloss": "to live (dwell)",
-    "forms": {
-      "en": "to live (dwell)",
-      "sv": "bo",
-      "da": "bo",
-      "nl": "wonen",
-      "de": "wohnen",
-      "af": "woon",
-      "nb": "bo",
-      "is": "búa"
-    },
-    "rules": {
-      "nl": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-write",
-    "tier": "core",
-    "gloss": "to write",
-    "forms": {
-      "en": "to write",
-      "sv": "skriva",
-      "da": "skrive",
-      "nl": "schrijven",
-      "de": "schreiben",
-      "af": "skryf",
-      "nb": "skrive",
-      "is": "skrifa"
-    }
-  },
-  {
-    "id": "to-speak",
-    "tier": "core",
-    "gloss": "to speak",
-    "forms": {
-      "en": "to speak",
-      "sv": "tala",
-      "da": "tale",
-      "nl": "spreken",
-      "de": "sprechen",
-      "af": "praat",
-      "nb": "snakke",
-      "is": "tala"
-    },
-    "rules": {
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "k-ch",
-        "st-sht",
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-bring",
-    "tier": "core",
-    "gloss": "to bring",
-    "forms": {
-      "en": "to bring",
-      "sv": "hämta",
-      "da": "bringe",
-      "nl": "brengen",
-      "de": "bringen",
-      "af": "bring",
-      "nb": "bringe",
-      "is": "koma með"
-    },
-    "rules": {
-      "da": [
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "nb": [
         "lost-endings"
       ]
     }

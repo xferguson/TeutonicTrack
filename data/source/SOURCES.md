@@ -21,6 +21,17 @@ Nouns carry a marker: `(n)` for neuter in Norwegian, `(m)`, `(f)` or `(n)` in Ic
 Afrikaans has no grammatical gender.
 Icelandic adjectives are in the masculine nominative singular, and verbs are infinitives without "að".
 
+## Corrections and alignment
+
+Files: `corrections.csv`, `alignment.csv`.
+Both have the columns `sheet,row,lang,value,note` and replace one cell each; the sheets above stay unchanged.
+`corrections.csv` is applied first and fixes slips in the sheet (wrong letters, wrong words).
+`alignment.csv` is applied second.
+It chooses, for each set, the word that best shows how the languages are related without teaching a word people don't use, as `docs/adr/2026-12-03-cognate-alignment.md` describes.
+It also modernises spelling (German ß, Dutch after 1947, Swedish after 1906), fixes noun genders, and corrects meanings that did not match the English.
+Every row's `note` starts with its reason (`usage`, `cognate`, `meaning`, `spelling`, `form`, `gender` or `slip`), then says why.
+Like the drafted translations, these choices have not been checked by a native speaker.
+
 ## Frequencies
 
 `data/words/frequency.json` comes from the `wordfreq` Python package, whose data is licensed CC BY-SA 4.0.

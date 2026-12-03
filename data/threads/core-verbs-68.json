@@ -1,76 +1,96 @@
 [
   {
-    "id": "to-underline",
+    "id": "to-faint",
     "tier": "core",
-    "gloss": "to underline",
+    "gloss": "to faint",
     "forms": {
-      "en": "to underline",
-      "sv": "understryka",
-      "da": "understrege",
-      "nl": "onderstreepen",
-      "de": "unterstreichen",
-      "af": "onderstreep",
-      "nb": "understreke",
-      "is": "undirstrika"
+      "en": "to faint",
+      "sv": "svimma",
+      "da": "besvime",
+      "nl": "in onmacht vallen",
+      "de": "in Ohnmacht fallen",
+      "af": "flou val",
+      "nb": "besvime",
+      "is": "falla í yfirlið"
     },
     "rules": {
       "sv": [
         "lost-endings"
-      ],
+      ]
+    }
+  },
+  {
+    "id": "to-manufacture",
+    "tier": "core",
+    "gloss": "to manufacture",
+    "forms": {
+      "en": "to manufacture",
+      "sv": "fabricera",
+      "da": "fabrikere",
+      "nl": "fabriceren",
+      "de": "fabrizieren",
+      "af": "vervaardig",
+      "nb": "produsere",
+      "is": "framleiða"
+    }
+  },
+  {
+    "id": "to-groan",
+    "tier": "core",
+    "gloss": "to groan",
+    "forms": {
+      "en": "to groan",
+      "sv": "stöna",
+      "da": "stønne",
+      "nl": "steunen",
+      "de": "stöhnen",
+      "af": "kreun",
+      "nb": "stønne",
+      "is": "stynja"
+    }
+  },
+  {
+    "id": "to-joke",
+    "tier": "core",
+    "gloss": "to joke",
+    "forms": {
+      "en": "to joke",
+      "sv": "skämta",
+      "da": "spøge",
+      "nl": "schertsen",
+      "de": "scherzen",
+      "af": "grap maak",
+      "nb": "spøke",
+      "is": "grínast"
+    },
+    "rules": {
       "da": [
+        "k-g",
         "lost-endings"
-      ],
-      "nl": [
-        "u-o",
-        "lost-endings"
-      ],
-      "de": [
-        "i-ei"
-      ],
-      "af": [
-        "u-o"
       ],
       "nb": [
         "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
       ]
     }
   },
   {
-    "id": "to-pretend",
+    "id": "to-oppress",
     "tier": "core",
-    "gloss": "to pretend",
+    "gloss": "to oppress",
     "forms": {
-      "en": "to pretend",
-      "sv": "föregiva",
-      "da": "foregive",
-      "nl": "voorgeven",
-      "de": "vorgeben",
-      "af": "voorgee",
-      "nb": "late som",
-      "is": "þykjast"
+      "en": "to oppress",
+      "sv": "förtrycka",
+      "da": "undertrykke",
+      "nl": "onderdrukken",
+      "de": "unterdrücken",
+      "af": "onderdruk",
+      "nb": "undertrykke",
+      "is": "kúga"
     },
     "rules": {
-      "nl": [
+      "sv": [
         "lost-endings"
       ]
-    }
-  },
-  {
-    "id": "to-become-engaged-to",
-    "tier": "core",
-    "gloss": "to become engaged to",
-    "forms": {
-      "en": "to become engaged to",
-      "sv": "förlovat sig med",
-      "da": "forlove sig med",
-      "nl": "zich verloven met",
-      "de": "sich berloben mit",
-      "af": "verloof",
-      "nb": "forlove seg",
-      "is": "trúlofast"
     }
   },
   {
@@ -161,53 +181,6 @@
       "is": [
         "short-i-y",
         "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-scatter",
-    "tier": "core",
-    "gloss": "to scatter",
-    "forms": {
-      "en": "to scatter",
-      "sv": "strö",
-      "da": "strø",
-      "nl": "strooien",
-      "de": "streuen",
-      "af": "strooi",
-      "nb": "strø",
-      "is": "strá"
-    }
-  },
-  {
-    "id": "to-whisper",
-    "tier": "core",
-    "gloss": "to whisper",
-    "forms": {
-      "en": "to whisper",
-      "sv": "viska",
-      "da": "hviske",
-      "nl": "fluisteren",
-      "de": "flüstern",
-      "af": "fluister",
-      "nb": "hviske",
-      "is": "hvísla"
-    },
-    "rules": {
-      "da": [
-        "wh-hv"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "short-i-ue"
-      ],
-      "nb": [
-        "wh-hv"
-      ],
-      "is": [
-        "wh-hv"
       ]
     }
   }

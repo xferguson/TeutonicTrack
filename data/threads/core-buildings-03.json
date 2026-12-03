@@ -1,28 +1,5 @@
 [
   {
-    "id": "farm",
-    "tier": "core",
-    "gloss": "farm",
-    "forms": {
-      "en": "farm",
-      "sv": "bondgård",
-      "da": "Bondegård",
-      "nl": "boerderij",
-      "de": "Bauernhof",
-      "af": "plaas",
-      "nb": "gård",
-      "is": "bóndabær"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
     "id": "cinema",
     "tier": "core",
     "gloss": "cinema",
@@ -42,6 +19,52 @@
       "nl": "c",
       "de": "n",
       "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "town-hall",
+    "tier": "core",
+    "gloss": "town hall",
+    "forms": {
+      "en": "town hall",
+      "sv": "rådhus",
+      "da": "Rådhus",
+      "nl": "stadhuis",
+      "de": "Rathaus",
+      "af": "stadsaal",
+      "nb": "rådhus",
+      "is": "ráðhús"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "public-toilets",
+    "tier": "core",
+    "gloss": "public toilets",
+    "forms": {
+      "en": "public toilets",
+      "sv": "offentlig toalett",
+      "da": "Toilet",
+      "nl": "toilet",
+      "de": "öffentliche Toilette",
+      "af": "openbare toilet",
+      "nb": "offentlig toalett",
+      "is": "almenningssalerni"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "f",
+      "nb": "n",
       "is": "n"
     }
   },
@@ -115,15 +138,43 @@
     }
   },
   {
+    "id": "monument",
+    "tier": "core",
+    "gloss": "monument",
+    "forms": {
+      "en": "monument",
+      "sv": "monument",
+      "da": "Monument",
+      "nl": "monument",
+      "de": "Denkmal",
+      "af": "gedenkteken",
+      "nb": "monument",
+      "is": "minnismerki"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
     "id": "road",
     "tier": "core",
     "gloss": "road",
     "forms": {
       "en": "road",
-      "sv": "lands väg",
+      "sv": "landsväg",
       "da": "Landevej",
       "nl": "landweg",
-      "de": "Landstrasse",
+      "de": "Landstraße",
       "af": "grootpad",
       "nb": "landevei",
       "is": "þjóðvegur"
@@ -163,77 +214,6 @@
       "de": "f",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "hut",
-    "tier": "core",
-    "gloss": "hut",
-    "forms": {
-      "en": "hut",
-      "sv": "hydda",
-      "da": "Hytte",
-      "nl": "hut",
-      "de": "Hütte",
-      "af": "hut",
-      "nb": "hytte",
-      "is": "kofi"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "fountain",
-    "tier": "core",
-    "gloss": "fountain",
-    "forms": {
-      "en": "fountain",
-      "sv": "brunn",
-      "da": "Brønd",
-      "nl": "fontein",
-      "de": "Brunnen",
-      "af": "fontein",
-      "nb": "fontene",
-      "is": "gosbrunnur"
-    },
-    "rules": {
-      "sv": [
-        "ou-u"
-      ],
-      "nb": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
     }
   }
 ]

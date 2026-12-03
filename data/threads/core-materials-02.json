@@ -1,49 +1,5 @@
 [
   {
-    "id": "coal",
-    "tier": "core",
-    "gloss": "coal",
-    "forms": {
-      "en": "coal",
-      "sv": "kol",
-      "da": "Kul",
-      "nl": "kool",
-      "de": "Kohle",
-      "af": "steenkool",
-      "nb": "kull",
-      "is": "kol"
-    },
-    "rules": {
-      "sv": [
-        "c-k"
-      ],
-      "da": [
-        "c-k"
-      ],
-      "nl": [
-        "c-k"
-      ],
-      "de": [
-        "c-k",
-        "lost-endings"
-      ],
-      "nb": [
-        "c-k"
-      ],
-      "is": [
-        "c-k"
-      ]
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "f",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
     "id": "lead",
     "tier": "core",
     "gloss": "lead",
@@ -70,6 +26,47 @@
       "da": "n",
       "nl": "n",
       "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "coal",
+    "tier": "core",
+    "gloss": "coal",
+    "forms": {
+      "en": "coal",
+      "sv": "kol",
+      "da": "Kul",
+      "nl": "steenkool",
+      "de": "Kohle",
+      "af": "steenkool",
+      "nb": "kull",
+      "is": "kol"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "de": [
+        "c-k",
+        "lost-endings"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
       "nb": "n",
       "is": "n"
     }

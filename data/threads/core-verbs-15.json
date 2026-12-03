@@ -1,192 +1,151 @@
 [
   {
-    "id": "to-thank",
+    "id": "to-trade",
     "tier": "core",
-    "gloss": "to thank",
+    "gloss": "to trade",
     "forms": {
-      "en": "to thank",
-      "sv": "tacka",
-      "da": "takke",
-      "nl": "danken",
-      "de": "danken",
-      "af": "bedank",
-      "nb": "takke",
-      "is": "þakka"
+      "en": "to trade",
+      "sv": "handla",
+      "da": "handle",
+      "nl": "handelen",
+      "de": "handeln",
+      "af": "handel dryf",
+      "nb": "handle",
+      "is": "versla"
+    }
+  },
+  {
+    "id": "to-enjoy",
+    "tier": "core",
+    "gloss": "to enjoy",
+    "forms": {
+      "en": "to enjoy",
+      "sv": "njuta",
+      "da": "nyde",
+      "nl": "genieten",
+      "de": "genießen",
+      "af": "geniet",
+      "nb": "nyte",
+      "is": "njóta"
+    }
+  },
+  {
+    "id": "to-visit",
+    "tier": "core",
+    "gloss": "to visit",
+    "forms": {
+      "en": "to visit",
+      "sv": "besöka",
+      "da": "besøge",
+      "nl": "bezoeken",
+      "de": "besuchen",
+      "af": "besoek",
+      "nb": "besøke",
+      "is": "heimsækja"
+    }
+  },
+  {
+    "id": "to-order",
+    "tier": "core",
+    "gloss": "to order",
+    "forms": {
+      "en": "to order",
+      "sv": "beställa",
+      "da": "bestille",
+      "nl": "bestellen",
+      "de": "bestellen",
+      "af": "bestel",
+      "nb": "bestille",
+      "is": "panta"
+    }
+  },
+  {
+    "id": "to-be-afraid-of",
+    "tier": "core",
+    "gloss": "to be afraid of",
+    "forms": {
+      "en": "to be afraid of",
+      "sv": "vara rädd för",
+      "da": "være bange for",
+      "nl": "bang zijn voor",
+      "de": "sich fürchten vor",
+      "af": "bang wees vir",
+      "nb": "være redd for",
+      "is": "vera hræddur við"
+    }
+  },
+  {
+    "id": "to-listen-to",
+    "tier": "core",
+    "gloss": "to listen to",
+    "forms": {
+      "en": "to listen to",
+      "sv": "lyssna på",
+      "da": "lytte til",
+      "nl": "luisteren",
+      "de": "zuhören",
+      "af": "luister",
+      "nb": "lytte",
+      "is": "hlusta"
     },
     "rules": {
-      "sv": [
-        "th-t",
-        "nk-kk",
-        "lost-endings"
-      ],
-      "da": [
-        "th-t",
-        "nk-kk",
-        "lost-endings"
-      ],
-      "nl": [
-        "th-d",
-        "lost-endings"
-      ],
-      "de": [
-        "th-d",
-        "lost-endings"
-      ],
       "nb": [
-        "th-t",
-        "nk-kk",
-        "lost-endings"
+        "short-i-y"
       ],
       "is": [
-        "th-thorn",
-        "nk-kk",
-        "lost-endings"
+        "h-loss"
       ]
     }
   },
   {
-    "id": "to-finish-conclude",
+    "id": "to-be-called",
     "tier": "core",
-    "gloss": "to finish (conclude)",
+    "gloss": "to be called",
     "forms": {
-      "en": "to finish (conclude)",
-      "sv": "sluta",
-      "da": "slutte",
-      "nl": "besluiten",
-      "de": "schliessen",
-      "af": "beëindig",
-      "nb": "avslutte",
-      "is": "ljúka"
-    },
-    "rules": {
-      "nb": [
-        "lost-endings"
-      ]
+      "en": "to be called",
+      "sv": "heta",
+      "da": "hedde",
+      "nl": "heten",
+      "de": "heißen",
+      "af": "heet",
+      "nb": "hete",
+      "is": "heita"
     }
   },
   {
-    "id": "to-seem",
+    "id": "to-control",
     "tier": "core",
-    "gloss": "to seem",
+    "gloss": "to control",
     "forms": {
-      "en": "to seem",
-      "sv": "tyckas",
-      "da": "synes",
-      "nl": "schijnen",
-      "de": "scheinen",
-      "af": "lyk",
-      "nb": "synes",
-      "is": "virðast"
-    },
-    "rules": {
-      "da": [
-        "ee-ju"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "nb": [
-        "ee-ju"
-      ]
-    }
-  },
-  {
-    "id": "to-develop-trans",
-    "tier": "core",
-    "gloss": "to develop (trans.)",
-    "forms": {
-      "en": "to develop (trans.)",
-      "sv": "utveckla",
-      "da": "udvikle",
-      "nl": "ontwikkelen",
-      "de": "entwickeln",
-      "af": "ontwikkel",
-      "nb": "utvikle",
-      "is": "þróa"
-    }
-  },
-  {
-    "id": "to-exist",
-    "tier": "core",
-    "gloss": "to exist",
-    "forms": {
-      "en": "to exist",
-      "sv": "existera",
-      "da": "eksistere",
-      "nl": "bestaan",
-      "de": "bestehen",
-      "af": "bestaan",
-      "nb": "eksistere",
-      "is": "vera til"
+      "en": "to control",
+      "sv": "kontrollera",
+      "da": "kontrollere",
+      "nl": "controleren",
+      "de": "kontrollieren",
+      "af": "beheer",
+      "nb": "kontrollere",
+      "is": "stjórna"
     },
     "rules": {
       "sv": [
+        "c-k",
         "latin-verbs"
       ],
       "da": [
-        "x-ks",
+        "c-k",
+        "latin-verbs"
+      ],
+      "nl": [
+        "latin-verbs"
+      ],
+      "de": [
+        "c-k",
         "latin-verbs"
       ],
       "nb": [
-        "x-ks",
+        "c-k",
         "latin-verbs"
       ]
-    }
-  },
-  {
-    "id": "to-develop-intrans",
-    "tier": "core",
-    "gloss": "to develop (intrans.)",
-    "forms": {
-      "en": "to develop (intrans.)",
-      "sv": "utveckla sig",
-      "da": "udvikle sig",
-      "nl": "zich ontwikkelen",
-      "de": "sich entwickeln",
-      "af": "ontwikkel",
-      "nb": "utvikle seg",
-      "is": "þróast"
-    }
-  },
-  {
-    "id": "to-fly",
-    "tier": "core",
-    "gloss": "to fly",
-    "forms": {
-      "en": "to fly",
-      "sv": "flyga",
-      "da": "flyve",
-      "nl": "vliegen",
-      "de": "fliegen",
-      "af": "vlieg",
-      "nb": "fly",
-      "is": "fljúga"
-    },
-    "rules": {
-      "nl": [
-        "f-v"
-      ],
-      "af": [
-        "f-v"
-      ]
-    }
-  },
-  {
-    "id": "to-avoid",
-    "tier": "core",
-    "gloss": "to avoid",
-    "forms": {
-      "en": "to avoid",
-      "sv": "undvika",
-      "da": "undgå",
-      "nl": "vermijden",
-      "de": "vermeiden",
-      "af": "vermy",
-      "nb": "unngå",
-      "is": "forðast"
     }
   }
 ]

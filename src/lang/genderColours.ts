@@ -1,5 +1,5 @@
 import type { Gender, LangCode, Thread } from '../contracts/content';
-import { language } from './languages';
+import { language } from './languages.ts';
 
 /**
  * Grammatical gender as the learner sees it: a tint, a one-letter mark and a spoken name.

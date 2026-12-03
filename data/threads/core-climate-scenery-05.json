@@ -1,5 +1,28 @@
 [
   {
+    "id": "rock",
+    "tier": "core",
+    "gloss": "rock",
+    "forms": {
+      "en": "rock",
+      "sv": "klippa",
+      "da": "Klippe",
+      "nl": "rots",
+      "de": "Felsen",
+      "af": "rots",
+      "nb": "klippe",
+      "is": "klettur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "moon",
     "tier": "core",
     "gloss": "moon",
@@ -73,7 +96,7 @@
     },
     "gender": {
       "sv": "c",
-      "da": "n",
+      "da": "c",
       "nl": "c",
       "de": "m",
       "nb": "c",
@@ -187,43 +210,6 @@
       "de": "f",
       "nb": "n",
       "is": "n"
-    }
-  },
-  {
-    "id": "wave",
-    "tier": "core",
-    "gloss": "wave",
-    "forms": {
-      "en": "wave",
-      "sv": "bölja",
-      "da": "Bølge",
-      "nl": "golf",
-      "de": "Welle",
-      "af": "golf",
-      "nb": "bølge",
-      "is": "alda"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
     }
   },
   {

@@ -1,5 +1,120 @@
 [
   {
+    "id": "to-work",
+    "tier": "core",
+    "gloss": "to work",
+    "forms": {
+      "en": "to work",
+      "sv": "arbeta",
+      "da": "arbejde",
+      "nl": "werken",
+      "de": "arbeiten",
+      "af": "werk",
+      "nb": "arbeide",
+      "is": "vinna"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-help",
+    "tier": "core",
+    "gloss": "to help",
+    "forms": {
+      "en": "to help",
+      "sv": "hjälpa",
+      "da": "hjælpe",
+      "nl": "helpen",
+      "de": "helfen",
+      "af": "help",
+      "nb": "hjelpe",
+      "is": "hjálpa"
+    },
+    "rules": {
+      "sv": [
+        "e-ae",
+        "breaking",
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "p-f",
+        "lost-endings"
+      ],
+      "nb": [
+        "breaking",
+        "lost-endings"
+      ],
+      "is": [
+        "breaking",
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-hold",
+    "tier": "core",
+    "gloss": "to hold",
+    "forms": {
+      "en": "to hold",
+      "sv": "hålla",
+      "da": "holde",
+      "nl": "houden",
+      "de": "halten",
+      "af": "hou",
+      "nb": "holde",
+      "is": "halda"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "al-ou",
+        "lost-endings"
+      ],
+      "de": [
+        "d-t",
+        "lost-endings"
+      ],
+      "af": [
+        "al-ou"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-play-instrument",
+    "tier": "core",
+    "gloss": "to play (instrument)",
+    "forms": {
+      "en": "to play (instrument)",
+      "sv": "spela",
+      "da": "spille",
+      "nl": "spelen",
+      "de": "spielen",
+      "af": "speel",
+      "nb": "spille",
+      "is": "spila"
+    }
+  },
+  {
     "id": "to-go-in-vehicle",
     "tier": "core",
     "gloss": "to go (in vehicle)",
@@ -15,39 +130,6 @@
     }
   },
   {
-    "id": "give",
-    "tier": "core",
-    "gloss": "to give",
-    "forms": {
-      "en": "to give",
-      "sv": "giva",
-      "da": "give",
-      "nl": "geven",
-      "de": "geben",
-      "af": "gee",
-      "nb": "gi",
-      "is": "gefa"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "v-b",
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
     "id": "to-put",
     "tier": "core",
     "gloss": "to put",
@@ -60,21 +142,6 @@
       "af": "sit",
       "nb": "sette",
       "is": "setja"
-    }
-  },
-  {
-    "id": "to-be-right",
-    "tier": "core",
-    "gloss": "to be right",
-    "forms": {
-      "en": "to be right",
-      "sv": "hava rätt",
-      "da": "hava Ret",
-      "nl": "gelijk hebben",
-      "de": "Recht haben",
-      "af": "gelyk hê",
-      "nb": "ha rett",
-      "is": "hafa rétt fyrir sér"
     }
   },
   {
@@ -137,36 +204,6 @@
       "is": [
         "lost-endings"
       ]
-    }
-  },
-  {
-    "id": "to-look-at",
-    "tier": "core",
-    "gloss": "to look at",
-    "forms": {
-      "en": "to look at",
-      "sv": "se på",
-      "da": "se på",
-      "nl": "aanzien",
-      "de": "ansehen",
-      "af": "kyk na",
-      "nb": "se på",
-      "is": "horfa á"
-    }
-  },
-  {
-    "id": "to-look",
-    "tier": "core",
-    "gloss": "to look",
-    "forms": {
-      "en": "to look",
-      "sv": "se ut",
-      "da": "se ud",
-      "nl": "uitzien",
-      "de": "aussehen",
-      "af": "lyk",
-      "nb": "se ut",
-      "is": "líta út"
     }
   }
 ]

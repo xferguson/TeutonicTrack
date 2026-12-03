@@ -1,25 +1,5 @@
 [
   {
-    "id": "raw",
-    "tier": "core",
-    "gloss": "raw",
-    "forms": {
-      "en": "raw",
-      "sv": "rå",
-      "da": "rå",
-      "nl": "rauw",
-      "de": "roh",
-      "af": "rou",
-      "nb": "rå",
-      "is": "hrár"
-    },
-    "rules": {
-      "is": [
-        "h-loss"
-      ]
-    }
-  },
-  {
     "id": "bitter",
     "tier": "core",
     "gloss": "bitter",
@@ -35,26 +15,22 @@
     }
   },
   {
-    "id": "eastern",
+    "id": "urgent",
     "tier": "core",
-    "gloss": "eastern",
+    "gloss": "urgent",
     "forms": {
-      "en": "eastern",
-      "sv": "östlig",
-      "da": "østlig",
-      "nl": "oostersch",
-      "de": "östlich",
-      "af": "oostelik",
-      "nb": "østlig",
-      "is": "austlægur"
+      "en": "urgent",
+      "sv": "brådskande",
+      "da": "presserende",
+      "nl": "dringend",
+      "de": "dringend",
+      "af": "dringend",
+      "nb": "presserende",
+      "is": "brýnn"
     },
     "rules": {
-      "nl": [
-        "ea-oo"
-      ],
-      "is": [
-        "ea-au",
-        "is-ur"
+      "sv": [
+        "lost-endings"
       ]
     }
   },
@@ -77,21 +53,6 @@
         "th-eth",
         "is-ur"
       ]
-    }
-  },
-  {
-    "id": "lazy",
-    "tier": "core",
-    "gloss": "lazy",
-    "forms": {
-      "en": "lazy",
-      "sv": "lat",
-      "da": "doven",
-      "nl": "lui",
-      "de": "träge",
-      "af": "lui",
-      "nb": "lat",
-      "is": "latur"
     }
   },
   {
@@ -169,6 +130,36 @@
       "nb": [
         "mb-m"
       ]
+    }
+  },
+  {
+    "id": "artificial",
+    "tier": "core",
+    "gloss": "artificial",
+    "forms": {
+      "en": "artificial",
+      "sv": "konstgjord",
+      "da": "kunstig",
+      "nl": "kunstmatig",
+      "de": "künstlich",
+      "af": "kunsmatig",
+      "nb": "kunstig",
+      "is": "tilbúinn"
+    }
+  },
+  {
+    "id": "narrow",
+    "tier": "core",
+    "gloss": "narrow",
+    "forms": {
+      "en": "narrow",
+      "sv": "smal",
+      "da": "smal",
+      "nl": "smal",
+      "de": "schmal",
+      "af": "smal",
+      "nb": "smal",
+      "is": "mjór"
     }
   },
   {

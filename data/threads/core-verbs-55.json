@@ -1,17 +1,139 @@
 [
   {
-    "id": "to-burst",
+    "id": "to-snow",
     "tier": "core",
-    "gloss": "to burst",
+    "gloss": "to snow",
     "forms": {
-      "en": "to burst",
-      "sv": "brista",
-      "da": "briste",
-      "nl": "barsten",
-      "de": "platzen",
-      "af": "bars",
-      "nb": "sprekke",
-      "is": "springa"
+      "en": "to snow",
+      "sv": "snöa",
+      "da": "sne",
+      "nl": "sneeuwen",
+      "de": "schneien",
+      "af": "sneeu",
+      "nb": "snø",
+      "is": "snjóa"
+    },
+    "rules": {
+      "de": [
+        "s-sch"
+      ]
+    }
+  },
+  {
+    "id": "to-bore-tire",
+    "tier": "core",
+    "gloss": "to bore (tire)",
+    "forms": {
+      "en": "to bore (tire)",
+      "sv": "uttråka",
+      "da": "kede",
+      "nl": "vervelen",
+      "de": "langweilen",
+      "af": "verveel",
+      "nb": "kjede",
+      "is": "þreyta"
+    }
+  },
+  {
+    "id": "to-discharge",
+    "tier": "core",
+    "gloss": "to discharge",
+    "forms": {
+      "en": "to discharge",
+      "sv": "avskeda",
+      "da": "afskedige",
+      "nl": "ontslaan",
+      "de": "entlassen",
+      "af": "ontslaan",
+      "nb": "avskjedige",
+      "is": "reka"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-concern",
+    "tier": "core",
+    "gloss": "to concern",
+    "forms": {
+      "en": "to concern",
+      "sv": "angå",
+      "da": "angå",
+      "nl": "betreffen",
+      "de": "betreffen",
+      "af": "aangaan",
+      "nb": "angå",
+      "is": "varða"
+    }
+  },
+  {
+    "id": "to-swing",
+    "tier": "core",
+    "gloss": "to swing",
+    "forms": {
+      "en": "to swing",
+      "sv": "svänga",
+      "da": "svinge",
+      "nl": "schommelen",
+      "de": "schwingen",
+      "af": "swaai",
+      "nb": "svinge",
+      "is": "sveifla"
+    },
+    "rules": {
+      "sv": [
+        "w-v",
+        "lost-endings"
+      ],
+      "da": [
+        "w-v",
+        "lost-endings"
+      ],
+      "de": [
+        "s-sch",
+        "lost-endings"
+      ],
+      "nb": [
+        "w-v",
+        "lost-endings"
+      ],
+      "is": [
+        "w-v",
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-exclude",
+    "tier": "core",
+    "gloss": "to exclude",
+    "forms": {
+      "en": "to exclude",
+      "sv": "utesluta",
+      "da": "udelukke",
+      "nl": "uitsluiten",
+      "de": "ausschließen",
+      "af": "uitsluit",
+      "nb": "utelukke",
+      "is": "útiloka"
+    }
+  },
+  {
+    "id": "to-exploit",
+    "tier": "core",
+    "gloss": "to exploit",
+    "forms": {
+      "en": "to exploit",
+      "sv": "utnyttja",
+      "da": "udnytte",
+      "nl": "uitbuiten",
+      "de": "ausbeuten",
+      "af": "uitbuit",
+      "nb": "utnytte",
+      "is": "nýta"
     },
     "rules": {
       "sv": [
@@ -20,196 +142,38 @@
       "da": [
         "lost-endings"
       ],
-      "nl": [
+      "nb": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-fold",
+    "tier": "core",
+    "gloss": "to fold",
+    "forms": {
+      "en": "to fold",
+      "sv": "vika",
+      "da": "folde",
+      "nl": "vouwen",
+      "de": "falten",
+      "af": "vou",
+      "nb": "brette",
+      "is": "brjóta saman"
+    },
+    "rules": {
+      "da": [
         "lost-endings"
       ],
       "de": [
+        "d-t",
         "lost-endings"
       ],
       "af": [
-        "st-s"
+        "f-v",
+        "al-ou"
       ],
       "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-harvest",
-    "tier": "core",
-    "gloss": "to harvest",
-    "forms": {
-      "en": "to harvest",
-      "sv": "skörda",
-      "da": "høste",
-      "nl": "oogsten",
-      "de": "ernten",
-      "af": "oes",
-      "nb": "høste",
-      "is": "uppskera"
-    },
-    "rules": {
-      "is": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-dissolve",
-    "tier": "core",
-    "gloss": "to dissolve",
-    "forms": {
-      "en": "to dissolve",
-      "sv": "upplösa",
-      "da": "opløse",
-      "nl": "oplossen",
-      "de": "auflösen",
-      "af": "oplos",
-      "nb": "oppløse",
-      "is": "leysa upp"
-    }
-  },
-  {
-    "id": "to-bore-drill",
-    "tier": "core",
-    "gloss": "to bore (drill)",
-    "forms": {
-      "en": "to bore (drill)",
-      "sv": "borra",
-      "da": "bore",
-      "nl": "boren",
-      "de": "bohren",
-      "af": "boor",
-      "nb": "bore",
-      "is": "bora"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-persuade",
-    "tier": "core",
-    "gloss": "to persuade",
-    "forms": {
-      "en": "to persuade",
-      "sv": "övertala",
-      "da": "overtale",
-      "nl": "overreden",
-      "de": "überreden",
-      "af": "oorreed",
-      "nb": "overtale",
-      "is": "telja á"
-    }
-  },
-  {
-    "id": "to-wind-around",
-    "tier": "core",
-    "gloss": "to wind around",
-    "forms": {
-      "en": "to wind around",
-      "sv": "vinda",
-      "da": "vinde",
-      "nl": "winden",
-      "de": "winden",
-      "af": "wikkel",
-      "nb": "vikle",
-      "is": "vefja"
-    },
-    "rules": {
-      "sv": [
-        "w-v"
-      ],
-      "da": [
-        "w-v"
-      ]
-    }
-  },
-  {
-    "id": "to-hinder",
-    "tier": "core",
-    "gloss": "to hinder",
-    "forms": {
-      "en": "to hinder",
-      "sv": "hindra",
-      "da": "hindre",
-      "nl": "hinderen",
-      "de": "hindern",
-      "af": "hinder",
-      "nb": "hindre",
-      "is": "hindra"
-    },
-    "rules": {
-      "nl": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-creep",
-    "tier": "core",
-    "gloss": "to creep",
-    "forms": {
-      "en": "to creep",
-      "sv": "krypa",
-      "da": "krybe",
-      "nl": "kruipen",
-      "de": "kriechen",
-      "af": "kruip",
-      "nb": "krype",
-      "is": "skríða"
-    },
-    "rules": {
-      "sv": [
-        "c-k",
-        "ee-ju",
-        "lost-endings"
-      ],
-      "da": [
-        "c-k",
-        "ee-ju",
-        "p-b",
-        "lost-endings"
-      ],
-      "nl": [
-        "c-k",
-        "lost-endings"
-      ],
-      "de": [
-        "c-k",
-        "ee-ie",
-        "lost-endings"
-      ],
-      "af": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k",
-        "ee-ju",
-        "lost-endings"
-      ],
-      "is": [
-        "c-k",
         "lost-endings"
       ]
     }

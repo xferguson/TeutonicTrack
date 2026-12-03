@@ -1,163 +1,67 @@
 [
   {
-    "id": "to-tolerate",
+    "id": "to-hinder",
     "tier": "core",
-    "gloss": "to tolerate",
+    "gloss": "to hinder",
     "forms": {
-      "en": "to tolerate",
-      "sv": "tåla",
-      "da": "tåle",
-      "nl": "dulden",
-      "de": "dulden",
-      "af": "verdra",
-      "nb": "tåle",
-      "is": "umbera"
-    }
-  },
-  {
-    "id": "to-milk",
-    "tier": "core",
-    "gloss": "to milk",
-    "forms": {
-      "en": "to milk",
-      "sv": "mjölka",
-      "da": "malke",
-      "nl": "melken",
-      "de": "melken",
-      "af": "melk",
-      "nb": "melke",
-      "is": "mjólka"
+      "en": "to hinder",
+      "sv": "hindra",
+      "da": "hindre",
+      "nl": "hinderen",
+      "de": "hindern",
+      "af": "hinder",
+      "nb": "hindre",
+      "is": "hindra"
     },
     "rules": {
-      "sv": [
-        "breaking",
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
       "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-reflect",
+    "id": "to-creep",
     "tier": "core",
-    "gloss": "to reflect",
+    "gloss": "to creep",
     "forms": {
-      "en": "to reflect",
-      "sv": "reflektera",
-      "da": "kaste tilbage",
-      "nl": "reflecteren",
-      "de": "zurückwerfen",
-      "af": "weerkaats",
-      "nb": "reflektere",
-      "is": "endurspegla"
+      "en": "to creep",
+      "sv": "krypa",
+      "da": "krybe",
+      "nl": "kruipen",
+      "de": "kriechen",
+      "af": "kruip",
+      "nb": "krype",
+      "is": "skríða"
     },
     "rules": {
       "sv": [
         "c-k",
-        "latin-verbs"
-      ],
-      "nl": [
-        "latin-verbs"
-      ],
-      "nb": [
-        "c-k",
-        "latin-verbs"
-      ]
-    }
-  },
-  {
-    "id": "to-bend-down",
-    "tier": "core",
-    "gloss": "to bend down",
-    "forms": {
-      "en": "to bend down",
-      "sv": "böja sig",
-      "da": "bøje sig",
-      "nl": "zich bukken",
-      "de": "sich bücken",
-      "af": "buk",
-      "nb": "bøye seg",
-      "is": "beygja sig"
-    }
-  },
-  {
-    "id": "to-smell-of",
-    "tier": "core",
-    "gloss": "to smell of",
-    "forms": {
-      "en": "to smell of",
-      "sv": "lukta av",
-      "da": "lugte af",
-      "nl": "rieken naar",
-      "de": "riechen nach",
-      "af": "ruik na",
-      "nb": "lukte av",
-      "is": "lykta af"
-    }
-  },
-  {
-    "id": "to-embrace",
-    "tier": "core",
-    "gloss": "to embrace",
-    "forms": {
-      "en": "to embrace",
-      "sv": "omfamna",
-      "da": "omfavne",
-      "nl": "omarmen",
-      "de": "umarmen",
-      "af": "omhels",
-      "nb": "omfavne",
-      "is": "faðma"
-    },
-    "rules": {
-      "sv": [
+        "ee-ju",
         "lost-endings"
       ],
       "da": [
+        "c-k",
+        "ee-ju",
+        "p-b",
         "lost-endings"
       ],
       "nl": [
+        "c-k",
         "lost-endings"
       ],
       "de": [
+        "c-k",
+        "ee-ie",
         "lost-endings"
       ],
-      "nb": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-accuse",
-    "tier": "core",
-    "gloss": "to accuse",
-    "forms": {
-      "en": "to accuse",
-      "sv": "anklaga",
-      "da": "anklage",
-      "nl": "aanklagen",
-      "de": "anklagen",
-      "af": "beskuldig",
-      "nb": "anklage",
-      "is": "ákæra"
-    },
-    "rules": {
       "af": [
         "c-k"
       ],
+      "nb": [
+        "c-k",
+        "ee-ju",
+        "lost-endings"
+      ],
       "is": [
         "c-k",
         "lost-endings"
@@ -165,18 +69,98 @@
     }
   },
   {
-    "id": "to-gather-come-together",
+    "id": "to-insult",
     "tier": "core",
-    "gloss": "to gather (come together)",
+    "gloss": "to insult",
     "forms": {
-      "en": "to gather (come together)",
-      "sv": "församla sig",
-      "da": "forsamles",
-      "nl": "vergaderen",
-      "de": "sich versammeln",
-      "af": "vergader",
-      "nb": "samles",
-      "is": "safnast saman"
+      "en": "to insult",
+      "sv": "förolämpa",
+      "da": "fornærme",
+      "nl": "beledigen",
+      "de": "beleidigen",
+      "af": "beledig",
+      "nb": "fornærme",
+      "is": "móðga"
+    }
+  },
+  {
+    "id": "to-sew",
+    "tier": "core",
+    "gloss": "to sew",
+    "forms": {
+      "en": "to sew",
+      "sv": "sy",
+      "da": "sy",
+      "nl": "naaien",
+      "de": "nähen",
+      "af": "naai",
+      "nb": "sy",
+      "is": "sauma"
+    }
+  },
+  {
+    "id": "to-tear",
+    "tier": "core",
+    "gloss": "to tear",
+    "forms": {
+      "en": "to tear",
+      "sv": "riva sönder",
+      "da": "rive itu",
+      "nl": "verscheuren",
+      "de": "zerreißen",
+      "af": "skeur",
+      "nb": "rive i stykker",
+      "is": "rífa"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ]
+    }
+  },
+  {
+    "id": "to-detain",
+    "tier": "core",
+    "gloss": "to detain",
+    "forms": {
+      "en": "to detain",
+      "sv": "uppehålla",
+      "da": "opholde",
+      "nl": "ophouden",
+      "de": "aufhalten",
+      "af": "ophou",
+      "nb": "oppholde",
+      "is": "tefja"
+    }
+  },
+  {
+    "id": "to-console",
+    "tier": "core",
+    "gloss": "to console",
+    "forms": {
+      "en": "to console",
+      "sv": "trösta",
+      "da": "trøste",
+      "nl": "troosten",
+      "de": "trösten",
+      "af": "troos",
+      "nb": "trøste",
+      "is": "hugga"
+    }
+  },
+  {
+    "id": "to-congratulate",
+    "tier": "core",
+    "gloss": "to congratulate",
+    "forms": {
+      "en": "to congratulate",
+      "sv": "gratulera",
+      "da": "gratulere",
+      "nl": "feliciteren",
+      "de": "gratulieren",
+      "af": "gelukwens",
+      "nb": "gratulere",
+      "is": "óska til hamingju"
     }
   }
 ]

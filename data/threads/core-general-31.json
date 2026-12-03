@@ -1,222 +1,194 @@
 [
   {
-    "id": "tension",
+    "id": "battle",
     "tier": "core",
-    "gloss": "tension",
+    "gloss": "battle",
     "forms": {
-      "en": "tension",
-      "sv": "spänning",
-      "da": "Spænding",
-      "nl": "spanning",
-      "de": "Spannung",
-      "af": "spanning",
-      "nb": "spenning",
-      "is": "spenna"
-    },
-    "rules": {
-      "sv": [
-        "e-ae"
-      ]
+      "en": "battle",
+      "sv": "slag",
+      "da": "Slag",
+      "nl": "veldslag",
+      "de": "Schlacht",
+      "af": "slag",
+      "nb": "slag",
+      "is": "orrusta"
     },
     "gender": {
-      "sv": "c",
-      "da": "c",
+      "sv": "n",
+      "da": "n",
       "nl": "c",
       "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "product",
-    "tier": "core",
-    "gloss": "product",
-    "forms": {
-      "en": "product",
-      "sv": "produkt",
-      "da": "Produkt",
-      "nl": "product",
-      "de": "Erzeugnis",
-      "af": "produk",
-      "nb": "produkt",
-      "is": "vara"
-    },
-    "rules": {
-      "sv": [
-        "c-k"
-      ],
-      "da": [
-        "c-k"
-      ],
-      "af": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "n",
-      "de": "n",
       "nb": "n",
       "is": "f"
     }
   },
   {
-    "id": "justice",
+    "id": "remainder",
     "tier": "core",
-    "gloss": "justice",
+    "gloss": "remainder",
     "forms": {
-      "en": "justice",
-      "sv": "rättfärdighet",
-      "da": "Retfærdighed",
-      "nl": "gerechtigheid",
-      "de": "Gerechtigkeit",
-      "af": "geregtigheid",
-      "nb": "rettferdighet",
-      "is": "réttlæti"
+      "en": "remainder",
+      "sv": "rest",
+      "da": "Rest",
+      "nl": "rest",
+      "de": "Rest",
+      "af": "res",
+      "nb": "rest",
+      "is": "afgangur"
     },
     "gender": {
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "f",
+      "de": "m",
       "nb": "c",
-      "is": "n"
+      "is": "m"
     }
   },
   {
-    "id": "news",
+    "id": "resistance",
     "tier": "core",
-    "gloss": "news",
+    "gloss": "resistance",
     "forms": {
-      "en": "news",
-      "sv": "nyhet",
-      "da": "Nyhed",
-      "nl": "tijding",
-      "de": "Nachricht",
-      "af": "nuus",
-      "nb": "nyhet",
-      "is": "frétt"
+      "en": "resistance",
+      "sv": "motstånd",
+      "da": "Motstand",
+      "nl": "tegenstand",
+      "de": "Widerstand",
+      "af": "weerstand",
+      "nb": "motstand",
+      "is": "mótstaða"
     },
     "gender": {
-      "sv": "c",
+      "sv": "n",
       "da": "c",
       "nl": "c",
-      "de": "f",
+      "de": "m",
       "nb": "c",
       "is": "f"
     }
   },
   {
-    "id": "screen",
+    "id": "enemy",
     "tier": "core",
-    "gloss": "screen",
+    "gloss": "enemy",
     "forms": {
-      "en": "screen",
-      "sv": "skärm",
-      "da": "Skærm",
-      "nl": "scherm",
-      "de": "Schirm",
-      "af": "skerm",
-      "nb": "skjerm",
-      "is": "skjár"
+      "en": "enemy",
+      "sv": "fiende",
+      "da": "Fjende",
+      "nl": "vijand",
+      "de": "Feind",
+      "af": "vyand",
+      "nb": "fiende",
+      "is": "óvinur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "progress",
+    "tier": "core",
+    "gloss": "progress",
+    "forms": {
+      "en": "progress",
+      "sv": "framsteg",
+      "da": "Fremskridt",
+      "nl": "vooruitgang",
+      "de": "Fortschritt",
+      "af": "vooruitgang",
+      "nb": "fremgang",
+      "is": "framfarir"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "edge",
+    "tier": "core",
+    "gloss": "edge",
+    "forms": {
+      "en": "edge",
+      "sv": "rand",
+      "da": "Rand",
+      "nl": "rand",
+      "de": "Rand",
+      "af": "rand",
+      "nb": "kant",
+      "is": "brún"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "warning",
+    "tier": "core",
+    "gloss": "warning",
+    "forms": {
+      "en": "warning",
+      "sv": "varning",
+      "da": "Advarsel",
+      "nl": "waarschuwing",
+      "de": "Warnung",
+      "af": "waarskuwing",
+      "nb": "advarsel",
+      "is": "viðvörun"
     },
     "rules": {
       "sv": [
-        "c-k"
-      ],
-      "da": [
-        "c-k"
-      ],
-      "af": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k"
+        "w-v"
       ],
       "is": [
-        "c-k"
+        "w-v"
       ]
     },
     "gender": {
       "sv": "c",
       "da": "c",
-      "nl": "n",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "defeat",
-    "tier": "core",
-    "gloss": "defeat",
-    "forms": {
-      "en": "defeat",
-      "sv": "nederlag",
-      "da": "Nederlag",
-      "nl": "nederlaag",
-      "de": "Niederlage",
-      "af": "nederlaag",
-      "nb": "nederlag",
-      "is": "ósigur"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
       "nl": "c",
       "de": "f",
-      "nb": "n",
-      "is": "m"
+      "nb": "c",
+      "is": "f"
     }
   },
   {
-    "id": "jump",
+    "id": "walk",
     "tier": "core",
-    "gloss": "jump",
+    "gloss": "walk",
     "forms": {
-      "en": "jump",
-      "sv": "språng",
-      "da": "Spring",
-      "nl": "sprong",
-      "de": "Sprung",
-      "af": "sprong",
-      "nb": "hopp",
-      "is": "stökk"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
-    "id": "property-quality",
-    "tier": "core",
-    "gloss": "property (quality)",
-    "forms": {
-      "en": "property (quality)",
-      "sv": "egenskap",
-      "da": "Egenskab",
-      "nl": "eigenschap",
-      "de": "Eigenschaft",
-      "af": "eienskap",
-      "nb": "egenskap",
-      "is": "eiginleiki"
+      "en": "walk",
+      "sv": "promenad",
+      "da": "Spadseretur",
+      "nl": "wandeling",
+      "de": "Spaziergang",
+      "af": "wandeling",
+      "nb": "spasertur",
+      "is": "gönguferð"
     },
     "gender": {
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "f",
+      "de": "m",
       "nb": "c",
-      "is": "m"
+      "is": "f"
     }
   }
 ]

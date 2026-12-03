@@ -1,5 +1,65 @@
 [
   {
+    "id": "policeman",
+    "tier": "core",
+    "gloss": "policeman",
+    "forms": {
+      "en": "policeman",
+      "sv": "polis",
+      "da": "Politibetjent",
+      "nl": "politieagent",
+      "de": "Polizist",
+      "af": "polisieman",
+      "nb": "politimann",
+      "is": "lögreglumaður"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "caf",
+    "tier": "core",
+    "gloss": "café",
+    "forms": {
+      "en": "café",
+      "sv": "café",
+      "da": "Kafé",
+      "nl": "café",
+      "de": "Café",
+      "af": "kafee",
+      "nb": "kafé",
+      "is": "kaffihús"
+    },
+    "rules": {
+      "da": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
     "id": "clergyman",
     "tier": "core",
     "gloss": "clergyman",
@@ -110,29 +170,6 @@
     }
   },
   {
-    "id": "photographer",
-    "tier": "core",
-    "gloss": "photographer",
-    "forms": {
-      "en": "photographer",
-      "sv": "fotograf",
-      "da": "Fotograf",
-      "nl": "fotograaf",
-      "de": "Photograph",
-      "af": "fotograaf",
-      "nb": "fotograf",
-      "is": "ljósmyndari"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
     "id": "smith",
     "tier": "core",
     "gloss": "smith",
@@ -229,29 +266,6 @@
       "nb": [
         "lost-endings"
       ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "traveler",
-    "tier": "core",
-    "gloss": "traveler",
-    "forms": {
-      "en": "traveler",
-      "sv": "resande",
-      "da": "Rejsende",
-      "nl": "reiziger",
-      "de": "Reisende",
-      "af": "reisiger",
-      "nb": "reisende",
-      "is": "ferðamaður"
     },
     "gender": {
       "sv": "c",

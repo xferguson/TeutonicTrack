@@ -1,5 +1,53 @@
 [
   {
+    "id": "to-disturb",
+    "tier": "core",
+    "gloss": "to disturb",
+    "forms": {
+      "en": "to disturb",
+      "sv": "störa",
+      "da": "forstyrre",
+      "nl": "storen",
+      "de": "stören",
+      "af": "steur",
+      "nb": "forstyrre",
+      "is": "trufla"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ]
+    }
+  },
+  {
+    "id": "to-restrict",
+    "tier": "core",
+    "gloss": "to restrict",
+    "forms": {
+      "en": "to restrict",
+      "sv": "inskränka",
+      "da": "indskrænke",
+      "nl": "beperken",
+      "de": "einschränken",
+      "af": "beperk",
+      "nb": "begrense",
+      "is": "takmarka"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ],
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "de": [
+        "c-k"
+      ]
+    }
+  },
+  {
     "id": "to-govern",
     "tier": "core",
     "gloss": "to govern",
@@ -7,7 +55,7 @@
       "en": "to govern",
       "sv": "regera",
       "da": "regere",
-      "nl": "regeeren",
+      "nl": "regeren",
       "de": "regieren",
       "af": "regeer",
       "nb": "regjere",
@@ -15,22 +63,61 @@
     }
   },
   {
-    "id": "to-scratch",
+    "id": "to-nurse",
     "tier": "core",
-    "gloss": "to scratch",
+    "gloss": "to nurse",
     "forms": {
-      "en": "to scratch",
-      "sv": "riva",
-      "da": "kradse",
-      "nl": "schrabben",
-      "de": "kratzen",
-      "af": "krap",
-      "nb": "klø",
-      "is": "klóra"
+      "en": "to nurse",
+      "sv": "sköta",
+      "da": "pleje",
+      "nl": "verplegen",
+      "de": "pflegen",
+      "af": "verpleeg",
+      "nb": "pleie",
+      "is": "hjúkra"
+    }
+  },
+  {
+    "id": "to-swear-curse",
+    "tier": "core",
+    "gloss": "to swear (curse)",
+    "forms": {
+      "en": "to swear (curse)",
+      "sv": "svära",
+      "da": "bande",
+      "nl": "vloeken",
+      "de": "fluchen",
+      "af": "vloek",
+      "nb": "banne",
+      "is": "blóta"
     },
     "rules": {
+      "sv": [
+        "w-v",
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-sweat",
+    "tier": "core",
+    "gloss": "to sweat",
+    "forms": {
+      "en": "to sweat",
+      "sv": "svettas",
+      "da": "svede",
+      "nl": "zweten",
+      "de": "schwitzen",
+      "af": "sweet",
+      "nb": "svette",
+      "is": "svitna"
+    },
+    "rules": {
+      "sv": [
+        "w-v"
+      ],
       "da": [
-        "c-k",
+        "w-v",
         "t-d",
         "lost-endings"
       ],
@@ -39,145 +126,50 @@
       ],
       "de": [
         "t-tz",
-        "c-k",
+        "s-sch",
         "lost-endings"
-      ],
-      "af": [
-        "c-k"
-      ],
-      "is": [
-        "c-k",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-empty",
-    "tier": "core",
-    "gloss": "to empty",
-    "forms": {
-      "en": "to empty",
-      "sv": "tömma",
-      "da": "tømme",
-      "nl": "ledigen",
-      "de": "leeren",
-      "af": "leegmaak",
-      "nb": "tømme",
-      "is": "tæma"
-    }
-  },
-  {
-    "id": "to-publish",
-    "tier": "core",
-    "gloss": "to publish",
-    "forms": {
-      "en": "to publish",
-      "sv": "förlägga",
-      "da": "udgive",
-      "nl": "uitgeven",
-      "de": "herausgeben",
-      "af": "uitgee",
-      "nb": "utgi",
-      "is": "gefa út"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-bore-tire",
-    "tier": "core",
-    "gloss": "to bore (tire)",
-    "forms": {
-      "en": "to bore (tire)",
-      "sv": "uttråka",
-      "da": "kede",
-      "nl": "vervelen",
-      "de": "langweilen",
-      "af": "verveel",
-      "nb": "kjede",
-      "is": "þreyta"
-    }
-  },
-  {
-    "id": "to-concern",
-    "tier": "core",
-    "gloss": "to concern",
-    "forms": {
-      "en": "to concern",
-      "sv": "angå",
-      "da": "angå",
-      "nl": "betreffen",
-      "de": "betreffen",
-      "af": "aangaan",
-      "nb": "angå",
-      "is": "varða"
-    }
-  },
-  {
-    "id": "to-reveal",
-    "tier": "core",
-    "gloss": "to reveal",
-    "forms": {
-      "en": "to reveal",
-      "sv": "uppenbara",
-      "da": "åbenbare",
-      "nl": "openbaren",
-      "de": "enthüllen",
-      "af": "openbaar",
-      "nb": "avsløre",
-      "is": "afhjúpa"
-    },
-    "rules": {
-      "nb": [
-        "ea-o-umlaut",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-stroke",
-    "tier": "core",
-    "gloss": "to stroke",
-    "forms": {
-      "en": "to stroke",
-      "sv": "strejka",
-      "da": "stryge",
-      "nl": "strijken",
-      "de": "streicheln",
-      "af": "streel",
-      "nb": "stryke",
-      "is": "strjúka"
-    },
-    "rules": {
-      "sv": [
-        "o-e",
-        "lost-endings"
-      ],
-      "da": [
-        "k-g",
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "k-ch",
-        "st-sht",
-        "o-ei"
-      ],
-      "af": [
-        "o-ee"
       ],
       "nb": [
+        "w-v",
         "lost-endings"
       ],
       "is": [
+        "w-v",
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-educate",
+    "tier": "core",
+    "gloss": "to educate",
+    "forms": {
+      "en": "to educate",
+      "sv": "uppfostra",
+      "da": "opdrage",
+      "nl": "opvoeden",
+      "de": "erziehen",
+      "af": "opvoed",
+      "nb": "oppdra",
+      "is": "ala upp"
+    }
+  },
+  {
+    "id": "to-insure",
+    "tier": "core",
+    "gloss": "to insure",
+    "forms": {
+      "en": "to insure",
+      "sv": "försäkra",
+      "da": "forsikre",
+      "nl": "verzekeren",
+      "de": "versichern",
+      "af": "verseker",
+      "nb": "forsikre",
+      "is": "tryggja"
+    },
+    "rules": {
+      "sv": [
         "lost-endings"
       ]
     }

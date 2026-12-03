@@ -1,235 +1,165 @@
 [
   {
-    "id": "to-consent",
+    "id": "to-dye",
     "tier": "core",
-    "gloss": "to consent",
+    "gloss": "to dye",
     "forms": {
-      "en": "to consent",
-      "sv": "samtycke",
-      "da": "samtykke",
-      "nl": "toestemmen",
-      "de": "zustimmen",
-      "af": "toestem",
-      "nb": "samtykke",
-      "is": "fallast á"
+      "en": "to dye",
+      "sv": "färga",
+      "da": "farve",
+      "nl": "verven",
+      "de": "färben",
+      "af": "verf",
+      "nb": "farge",
+      "is": "lita"
     }
   },
   {
-    "id": "to-fish",
+    "id": "to-assure",
     "tier": "core",
-    "gloss": "to fish",
+    "gloss": "to assure",
     "forms": {
-      "en": "to fish",
-      "sv": "fiska",
-      "da": "fiske",
-      "nl": "visschen",
-      "de": "fischen",
-      "af": "visvang",
-      "nb": "fiske",
-      "is": "veiða"
+      "en": "to assure",
+      "sv": "försäkra",
+      "da": "forsikre",
+      "nl": "verzekeren",
+      "de": "versichern",
+      "af": "verseker",
+      "nb": "forsikre",
+      "is": "fullvissa"
     },
     "rules": {
       "sv": [
-        "sh-sk",
-        "lost-endings"
-      ],
-      "da": [
-        "sh-sk",
-        "lost-endings"
-      ],
-      "nl": [
-        "f-v",
-        "lost-endings"
-      ],
-      "de": [
-        "sh-sch",
-        "lost-endings"
-      ],
-      "af": [
-        "f-v"
-      ],
-      "nb": [
-        "sh-sk",
-        "lost-endings"
-      ],
-      "is": [
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-criticize",
+    "id": "to-gather-pick",
     "tier": "core",
-    "gloss": "to criticize",
+    "gloss": "to gather (pick)",
     "forms": {
-      "en": "to criticize",
-      "sv": "kritisera",
-      "da": "kritisere",
-      "nl": "critiseeren",
-      "de": "kritisieren",
-      "af": "kritiseer",
-      "nb": "kritisere",
-      "is": "gagnrýna"
+      "en": "to gather (pick)",
+      "sv": "plocka",
+      "da": "plukke",
+      "nl": "plukken",
+      "de": "pflücken",
+      "af": "pluk",
+      "nb": "plukke",
+      "is": "tína"
+    }
+  },
+  {
+    "id": "to-compete",
+    "tier": "core",
+    "gloss": "to compete",
+    "forms": {
+      "en": "to compete",
+      "sv": "konkurrera",
+      "da": "konkurrere",
+      "nl": "concurreren",
+      "de": "konkurrieren",
+      "af": "meeding",
+      "nb": "konkurrere",
+      "is": "keppa"
     },
     "rules": {
       "sv": [
         "c-k",
-        "lost-endings"
+        "latin-verbs"
       ],
       "da": [
         "c-k",
-        "lost-endings"
+        "latin-verbs"
       ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
+      "nb": [
         "c-k",
-        "lost-endings"
+        "latin-verbs"
       ],
-      "af": [
+      "is": [
         "c-k"
+      ]
+    }
+  },
+  {
+    "id": "to-exhibit",
+    "tier": "core",
+    "gloss": "to exhibit",
+    "forms": {
+      "en": "to exhibit",
+      "sv": "ställa ut",
+      "da": "udstille",
+      "nl": "tentoonstellen",
+      "de": "ausstellen",
+      "af": "uitstal",
+      "nb": "stille ut",
+      "is": "hafa til sýnis"
+    }
+  },
+  {
+    "id": "to-prefer",
+    "tier": "core",
+    "gloss": "to prefer",
+    "forms": {
+      "en": "to prefer",
+      "sv": "föredra",
+      "da": "foretrække",
+      "nl": "verkiezen",
+      "de": "vorziehen",
+      "af": "verkies",
+      "nb": "foretrekke",
+      "is": "kjósa"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-dress-oneself",
+    "tier": "core",
+    "gloss": "to dress oneself",
+    "forms": {
+      "en": "to dress oneself",
+      "sv": "klä på sig",
+      "da": "klæde sig",
+      "nl": "zich aankleden",
+      "de": "sich anziehen",
+      "af": "aantrek",
+      "nb": "kle på seg",
+      "is": "klæða sig"
+    }
+  },
+  {
+    "id": "to-include",
+    "tier": "core",
+    "gloss": "to include",
+    "forms": {
+      "en": "to include",
+      "sv": "inkludera",
+      "da": "inkludere",
+      "nl": "insluiten",
+      "de": "einschließen",
+      "af": "insluit",
+      "nb": "inkludere",
+      "is": "innifela"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "latin-verbs"
+      ],
+      "da": [
+        "c-k",
+        "latin-verbs"
+      ],
+      "nl": [
+        "lost-endings"
       ],
       "nb": [
         "c-k",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-encourage",
-    "tier": "core",
-    "gloss": "to encourage",
-    "forms": {
-      "en": "to encourage",
-      "sv": "uppmuntra",
-      "da": "opmuntre",
-      "nl": "aanmoedigen",
-      "de": "ermutigen",
-      "af": "aanmoedig",
-      "nb": "oppmuntre",
-      "is": "hvetja"
-    },
-    "rules": {
-      "sv": [
-        "ou-u"
-      ],
-      "da": [
-        "ou-u"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "nb": [
-        "ou-u"
-      ]
-    }
-  },
-  {
-    "id": "to-disturb",
-    "tier": "core",
-    "gloss": "to disturb",
-    "forms": {
-      "en": "to disturb",
-      "sv": "oroa",
-      "da": "forstyrre",
-      "nl": "storen",
-      "de": "stören",
-      "af": "steur",
-      "nb": "forstyrre",
-      "is": "trufla"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
-    }
-  },
-  {
-    "id": "to-spell",
-    "tier": "core",
-    "gloss": "to spell",
-    "forms": {
-      "en": "to spell",
-      "sv": "stava",
-      "da": "stave",
-      "nl": "spellen",
-      "de": "buchstabieren",
-      "af": "spel",
-      "nb": "stave",
-      "is": "stafa"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-succeed",
-    "tier": "core",
-    "gloss": "to succeed",
-    "forms": {
-      "en": "to succeed",
-      "sv": "lyckas",
-      "da": "lykkes",
-      "nl": "gelukken",
-      "de": "gelingen",
-      "af": "slaag",
-      "nb": "lykkes",
-      "is": "heppnast"
-    }
-  },
-  {
-    "id": "to-sweat",
-    "tier": "core",
-    "gloss": "to sweat",
-    "forms": {
-      "en": "to sweat",
-      "sv": "svettas",
-      "da": "svede",
-      "nl": "zweeten",
-      "de": "schwitzen",
-      "af": "sweet",
-      "nb": "svette",
-      "is": "svitna"
-    },
-    "rules": {
-      "sv": [
-        "w-v"
-      ],
-      "da": [
-        "w-v",
-        "t-d",
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "t-tz",
-        "s-sch",
-        "lost-endings"
-      ],
-      "nb": [
-        "w-v",
-        "lost-endings"
-      ],
-      "is": [
-        "w-v",
-        "lost-endings"
+        "latin-verbs"
       ]
     }
   }

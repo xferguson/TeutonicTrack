@@ -1,212 +1,175 @@
 [
   {
-    "id": "sentence",
+    "id": "reward",
     "tier": "core",
-    "gloss": "sentence",
+    "gloss": "reward",
     "forms": {
-      "en": "sentence",
-      "sv": "sats",
-      "da": "Sætning",
-      "nl": "volzin",
-      "de": "Satz",
-      "af": "sin",
-      "nb": "setning",
-      "is": "setning"
+      "en": "reward",
+      "sv": "belöning",
+      "da": "Belønning",
+      "nl": "beloning",
+      "de": "Belohnung",
+      "af": "beloning",
+      "nb": "belønning",
+      "is": "verðlaun"
     },
     "gender": {
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "m",
+      "de": "f",
+      "nb": "c",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "discovery",
+    "tier": "core",
+    "gloss": "discovery",
+    "forms": {
+      "en": "discovery",
+      "sv": "upptäckt",
+      "da": "Opdagelse",
+      "nl": "ontdekking",
+      "de": "Entdeckung",
+      "af": "ontdekking",
+      "nb": "oppdagelse",
+      "is": "uppgötvun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
       "nb": "c",
       "is": "f"
     }
   },
   {
-    "id": "strike",
+    "id": "intention",
     "tier": "core",
-    "gloss": "strike",
+    "gloss": "intention",
     "forms": {
-      "en": "strike",
-      "sv": "strejk",
-      "da": "Strejke",
-      "nl": "staking",
-      "de": "Streik",
-      "af": "staking",
-      "nb": "streik",
-      "is": "verkfall"
+      "en": "intention",
+      "sv": "avsikt",
+      "da": "Hensigt",
+      "nl": "voornemen",
+      "de": "Absicht",
+      "af": "voorneme",
+      "nb": "hensikt",
+      "is": "ásetningur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "lecture",
+    "tier": "core",
+    "gloss": "lecture",
+    "forms": {
+      "en": "lecture",
+      "sv": "föredrag",
+      "da": "Foredrag",
+      "nl": "voordracht",
+      "de": "Vortrag",
+      "af": "lesing",
+      "nb": "foredrag",
+      "is": "fyrirlestur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
+    "id": "turn",
+    "tier": "core",
+    "gloss": "turn",
+    "forms": {
+      "en": "turn",
+      "sv": "vändning",
+      "da": "Vending",
+      "nl": "wending",
+      "de": "Wendung",
+      "af": "draai",
+      "nb": "sving",
+      "is": "snúningur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "lesson",
+    "tier": "core",
+    "gloss": "lesson",
+    "forms": {
+      "en": "lesson",
+      "sv": "lektion",
+      "da": "Lektie",
+      "nl": "les",
+      "de": "Lektion",
+      "af": "les",
+      "nb": "leksjon",
+      "is": "kennslustund"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "theft",
+    "tier": "core",
+    "gloss": "theft",
+    "forms": {
+      "en": "theft",
+      "sv": "stöld",
+      "da": "Tyveri",
+      "nl": "diefstal",
+      "de": "Diebstahl",
+      "af": "diefstal",
+      "nb": "tyveri",
+      "is": "þjófnaður"
     },
     "rules": {
       "da": [
-        "lost-endings"
-      ],
-      "de": [
-        "st-sht",
-        "i-ei"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "liquid-noun",
-    "tier": "core",
-    "gloss": "liquid (noun)",
-    "forms": {
-      "en": "liquid (noun)",
-      "sv": "vätska",
-      "da": "Væske",
-      "nl": "vloeistof",
-      "de": "Flüssigkeit",
-      "af": "vloeistof",
-      "nb": "væske",
-      "is": "vökvi"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "touch",
-    "tier": "core",
-    "gloss": "touch",
-    "forms": {
-      "en": "touch",
-      "sv": "beröring",
-      "da": "Berøring",
-      "nl": "aanraking",
-      "de": "Berührung",
-      "af": "aanraking",
-      "nb": "berøring",
-      "is": "snerting"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "respect",
-    "tier": "core",
-    "gloss": "respect",
-    "forms": {
-      "en": "respect",
-      "sv": "aktning",
-      "da": "Agtelse",
-      "nl": "achting",
-      "de": "Achtung",
-      "af": "respek",
-      "nb": "respekt",
-      "is": "virðing"
-    },
-    "rules": {
-      "af": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "haste",
-    "tier": "core",
-    "gloss": "haste",
-    "forms": {
-      "en": "haste",
-      "sv": "hast",
-      "da": "Hast",
-      "nl": "haast",
-      "de": "Hast",
-      "af": "haas",
-      "nb": "hast",
-      "is": "flýtir"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "bow-arc",
-    "tier": "core",
-    "gloss": "bow (arc)",
-    "forms": {
-      "en": "bow (arc)",
-      "sv": "båge",
-      "da": "Bue",
-      "nl": "boog",
-      "de": "Bogen",
-      "af": "boog",
-      "nb": "bue",
-      "is": "bogi"
-    },
-    "rules": {
-      "sv": [
-        "aw-g"
+        "th-t"
       ],
       "nl": [
-        "aw-g"
+        "th-d"
       ],
       "de": [
-        "aw-g"
+        "th-d"
       ],
       "af": [
-        "aw-g"
+        "th-d"
+      ],
+      "nb": [
+        "th-t"
       ],
       "is": [
-        "aw-g"
+        "th-thorn"
       ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "push",
-    "tier": "core",
-    "gloss": "push",
-    "forms": {
-      "en": "push",
-      "sv": "stöt",
-      "da": "Stød",
-      "nl": "stoot",
-      "de": "Stoss",
-      "af": "stoot",
-      "nb": "støt",
-      "is": "ýting"
     },
     "gender": {
       "sv": "c",
@@ -214,7 +177,30 @@
       "nl": "c",
       "de": "m",
       "nb": "n",
-      "is": "f"
+      "is": "m"
+    }
+  },
+  {
+    "id": "publicity",
+    "tier": "core",
+    "gloss": "publicity",
+    "forms": {
+      "en": "publicity",
+      "sv": "reklam",
+      "da": "Reklame",
+      "nl": "reclame",
+      "de": "Reklame",
+      "af": "reklame",
+      "nb": "reklame",
+      "is": "auglýsingar"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "pl"
     }
   }
 ]

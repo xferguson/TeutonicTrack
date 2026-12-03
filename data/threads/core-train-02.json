@@ -1,5 +1,28 @@
 [
   {
+    "id": "departure",
+    "tier": "core",
+    "gloss": "departure",
+    "forms": {
+      "en": "departure",
+      "sv": "avgång",
+      "da": "Afgang",
+      "nl": "vertrek",
+      "de": "Abfahrt",
+      "af": "vertrek",
+      "nb": "avgang",
+      "is": "brottför"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
     "id": "ticket",
     "tier": "core",
     "gloss": "ticket",
@@ -23,29 +46,6 @@
     }
   },
   {
-    "id": "departure",
-    "tier": "core",
-    "gloss": "departure",
-    "forms": {
-      "en": "departure",
-      "sv": "avresa",
-      "da": "Afgang",
-      "nl": "vertrek",
-      "de": "Abfahrt",
-      "af": "vertrek",
-      "nb": "avgang",
-      "is": "brottför"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
     "id": "exit",
     "tier": "core",
     "gloss": "exit",
@@ -63,7 +63,30 @@
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "f",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "customs",
+    "tier": "core",
+    "gloss": "customs",
+    "forms": {
+      "en": "customs",
+      "sv": "tull",
+      "da": "Told",
+      "nl": "douane",
+      "de": "Zoll",
+      "af": "doeane",
+      "nb": "toll",
+      "is": "tollur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
       "nb": "c",
       "is": "m"
     }
@@ -226,28 +249,6 @@
       "de": "m",
       "nb": "c",
       "is": "n"
-    }
-  },
-  {
-    "id": "ticket-return",
-    "tier": "core",
-    "gloss": "ticket (return)",
-    "forms": {
-      "en": "ticket (return)",
-      "sv": "retur",
-      "da": "retur",
-      "nl": "retour",
-      "de": "retour",
-      "af": "retoerkaartjie",
-      "nb": "returbillett",
-      "is": "farmiði fram og til baka"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "nb": "c",
-      "is": "m"
     }
   }
 ]

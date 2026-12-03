@@ -1,118 +1,116 @@
 [
   {
-    "id": "to-move-shift",
+    "id": "to-report",
     "tier": "core",
-    "gloss": "to move (shift)",
+    "gloss": "to report",
     "forms": {
-      "en": "to move (shift)",
-      "sv": "röra",
-      "da": "rykke",
-      "nl": "verschuiven",
-      "de": "rücken",
-      "af": "skuif",
-      "nb": "flytte",
-      "is": "færa"
+      "en": "to report",
+      "sv": "meddela",
+      "da": "meddele",
+      "nl": "berichten",
+      "de": "berichten",
+      "af": "berig",
+      "nb": "rapportere",
+      "is": "tilkynna"
+    },
+    "rules": {
+      "nb": [
+        "latin-verbs"
+      ]
     }
   },
   {
-    "id": "to-offer",
+    "id": "to-expect",
     "tier": "core",
-    "gloss": "to offer",
+    "gloss": "to expect",
     "forms": {
-      "en": "to offer",
-      "sv": "erbjuda",
-      "da": "tilbyde",
-      "nl": "aanbieden",
-      "de": "anbieten",
-      "af": "aanbied",
-      "nb": "tilby",
-      "is": "bjóða"
+      "en": "to expect",
+      "sv": "förvänta sig",
+      "da": "forvente",
+      "nl": "verwachten",
+      "de": "erwarten",
+      "af": "verwag",
+      "nb": "forvente",
+      "is": "búast við"
     }
   },
   {
-    "id": "to-send",
+    "id": "to-earn",
     "tier": "core",
-    "gloss": "to send",
+    "gloss": "to earn",
     "forms": {
-      "en": "to send",
-      "sv": "sända",
-      "da": "sende",
-      "nl": "zenden",
-      "de": "senden",
-      "af": "stuur",
-      "nb": "sende",
-      "is": "senda"
+      "en": "to earn",
+      "sv": "tjäna",
+      "da": "tjene",
+      "nl": "verdienen",
+      "de": "verdienen",
+      "af": "verdien",
+      "nb": "tjene",
+      "is": "vinna sér inn"
+    }
+  },
+  {
+    "id": "to-thank",
+    "tier": "core",
+    "gloss": "to thank",
+    "forms": {
+      "en": "to thank",
+      "sv": "tacka",
+      "da": "takke",
+      "nl": "danken",
+      "de": "danken",
+      "af": "bedank",
+      "nb": "takke",
+      "is": "þakka"
     },
     "rules": {
       "sv": [
-        "e-ae",
+        "th-t",
+        "nk-kk",
         "lost-endings"
       ],
       "da": [
+        "th-t",
+        "nk-kk",
         "lost-endings"
       ],
       "nl": [
-        "s-z",
+        "th-d",
         "lost-endings"
       ],
       "de": [
+        "th-d",
         "lost-endings"
       ],
       "nb": [
+        "th-t",
+        "nk-kk",
         "lost-endings"
       ],
       "is": [
+        "th-thorn",
+        "nk-kk",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-lie-down",
+    "id": "to-seem",
     "tier": "core",
-    "gloss": "to lie down",
+    "gloss": "to seem",
     "forms": {
-      "en": "to lie down",
-      "sv": "lägga sig",
-      "da": "lægge sig",
-      "nl": "gaan liggen",
-      "de": "sich niederlegen",
-      "af": "gaan lê",
-      "nb": "legge seg",
-      "is": "leggjast"
-    }
-  },
-  {
-    "id": "to-share-with",
-    "tier": "core",
-    "gloss": "to share with",
-    "forms": {
-      "en": "to share with",
-      "sv": "dela med",
-      "da": "dele med",
-      "nl": "deelen met",
-      "de": "teilen mit",
-      "af": "deel met",
-      "nb": "dele med",
-      "is": "deila með"
-    }
-  },
-  {
-    "id": "to-learn",
-    "tier": "core",
-    "gloss": "to learn",
-    "forms": {
-      "en": "to learn",
-      "sv": "lära sig",
-      "da": "lære",
-      "nl": "leeren",
-      "de": "lernen",
-      "af": "leer",
-      "nb": "lære",
-      "is": "læra"
+      "en": "to seem",
+      "sv": "tyckas",
+      "da": "synes",
+      "nl": "schijnen",
+      "de": "scheinen",
+      "af": "lyk",
+      "nb": "synes",
+      "is": "virðast"
     },
     "rules": {
       "da": [
-        "lost-endings"
+        "ee-ju"
       ],
       "nl": [
         "lost-endings"
@@ -121,56 +119,67 @@
         "lost-endings"
       ],
       "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
+        "ee-ju"
       ]
     }
   },
   {
-    "id": "to-grow",
+    "id": "to-throw",
     "tier": "core",
-    "gloss": "to grow",
+    "gloss": "to throw",
     "forms": {
-      "en": "to grow",
-      "sv": "växa",
-      "da": "vokse",
-      "nl": "groeien",
-      "de": "wachsen",
-      "af": "groei",
-      "nb": "vokse",
-      "is": "vaxa"
+      "en": "to throw",
+      "sv": "kasta",
+      "da": "kaste",
+      "nl": "gooien",
+      "de": "werfen",
+      "af": "gooi",
+      "nb": "kaste",
+      "is": "kasta"
     }
   },
   {
-    "id": "to-ring-trans",
+    "id": "to-cook",
     "tier": "core",
-    "gloss": "to ring (trans.)",
+    "gloss": "to cook",
     "forms": {
-      "en": "to ring (trans.)",
-      "sv": "ringa",
-      "da": "ringe",
-      "nl": "bellen",
-      "de": "klingeln",
-      "af": "lui",
-      "nb": "ringe",
-      "is": "hringja"
+      "en": "to cook",
+      "sv": "laga mat",
+      "da": "lave mad",
+      "nl": "koken",
+      "de": "kochen",
+      "af": "kook",
+      "nb": "lage mat",
+      "is": "elda"
     },
     "rules": {
-      "sv": [
+      "nl": [
+        "c-k",
         "lost-endings"
       ],
-      "da": [
+      "de": [
+        "k-ch",
+        "c-k",
         "lost-endings"
       ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "h-loss",
-        "lost-endings"
+      "af": [
+        "c-k"
       ]
+    }
+  },
+  {
+    "id": "to-develop-trans",
+    "tier": "core",
+    "gloss": "to develop (trans.)",
+    "forms": {
+      "en": "to develop (trans.)",
+      "sv": "utveckla",
+      "da": "udvikle",
+      "nl": "ontwikkelen",
+      "de": "entwickeln",
+      "af": "ontwikkel",
+      "nb": "utvikle",
+      "is": "þróa"
     }
   }
 ]

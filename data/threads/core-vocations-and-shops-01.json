@@ -28,6 +28,29 @@
     }
   },
   {
+    "id": "teacher",
+    "tier": "core",
+    "gloss": "teacher",
+    "forms": {
+      "en": "teacher",
+      "sv": "lärare",
+      "da": "Lærer",
+      "nl": "leraar",
+      "de": "Lehrer",
+      "af": "onderwyser",
+      "nb": "lærer",
+      "is": "kennari"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "doctor",
     "tier": "core",
     "gloss": "doctor",
@@ -136,50 +159,18 @@
     }
   },
   {
-    "id": "teacher",
+    "id": "lawyer",
     "tier": "core",
-    "gloss": "teacher",
+    "gloss": "lawyer",
     "forms": {
-      "en": "teacher",
-      "sv": "lärare",
-      "da": "Lærer",
-      "nl": "onderwijzer",
-      "de": "Lehrer",
-      "af": "onderwyser",
-      "nb": "lærer",
-      "is": "kennari"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "actor",
-    "tier": "core",
-    "gloss": "actor",
-    "forms": {
-      "en": "actor",
-      "sv": "skådespelare",
-      "da": "Skuespiller",
-      "nl": "tooneelspeler",
-      "de": "Schauspieler",
-      "af": "akteur",
-      "nb": "skuespiller",
-      "is": "leikari"
-    },
-    "rules": {
-      "af": [
-        "c-k"
-      ],
-      "is": [
-        "c-k",
-        "lost-endings"
-      ]
+      "en": "lawyer",
+      "sv": "advokat",
+      "da": "Advokat",
+      "nl": "advocaat",
+      "de": "Rechtsanwalt",
+      "af": "prokureur",
+      "nb": "advokat",
+      "is": "lögfræðingur"
     },
     "gender": {
       "sv": "c",
@@ -234,22 +225,26 @@
     }
   },
   {
-    "id": "journalist",
+    "id": "actor",
     "tier": "core",
-    "gloss": "journalist",
+    "gloss": "actor",
     "forms": {
-      "en": "journalist",
-      "sv": "journalist",
-      "da": "Journalist",
-      "nl": "journalist",
-      "de": "Journalist",
-      "af": "joernalis",
-      "nb": "journalist",
-      "is": "blaðamaður"
+      "en": "actor",
+      "sv": "skådespelare",
+      "da": "Skuespiller",
+      "nl": "acteur",
+      "de": "Schauspieler",
+      "af": "akteur",
+      "nb": "skuespiller",
+      "is": "leikari"
     },
     "rules": {
       "af": [
-        "st-s"
+        "c-k"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
       ]
     },
     "gender": {

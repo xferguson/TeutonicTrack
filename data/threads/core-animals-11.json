@@ -1,5 +1,39 @@
 [
   {
+    "id": "weasel",
+    "tier": "core",
+    "gloss": "weasel",
+    "forms": {
+      "en": "weasel",
+      "sv": "vessla",
+      "da": "Væsel",
+      "nl": "wezel",
+      "de": "Wiesel",
+      "af": "wesel",
+      "nb": "væsel",
+      "is": "hreysiköttur"
+    },
+    "rules": {
+      "sv": [
+        "w-v"
+      ],
+      "da": [
+        "w-v"
+      ],
+      "nb": [
+        "w-v"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "mackerel",
     "tier": "core",
     "gloss": "mackerel",
@@ -85,34 +119,6 @@
     "rules": {
       "sv": [
         "e-ae"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "sparrow",
-    "tier": "core",
-    "gloss": "sparrow",
-    "forms": {
-      "en": "sparrow",
-      "sv": "sparv",
-      "da": "Spurv",
-      "nl": "musch",
-      "de": "Sperling",
-      "af": "mossie",
-      "nb": "spurv",
-      "is": "spörvi"
-    },
-    "rules": {
-      "de": [
-        "st-sht"
       ]
     },
     "gender": {
@@ -215,18 +221,13 @@
     "gloss": "plaice",
     "forms": {
       "en": "plaice",
-      "sv": "flundra",
+      "sv": "rödspätta",
       "da": "Rødspætte",
       "nl": "schol",
       "de": "Scholle",
       "af": "skol",
       "nb": "rødspette",
       "is": "rauðspretta"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ]
     },
     "gender": {
       "sv": "c",

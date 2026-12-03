@@ -1,33 +1,5 @@
 [
   {
-    "id": "name",
-    "tier": "core",
-    "gloss": "name",
-    "forms": {
-      "en": "name",
-      "sv": "namn",
-      "da": "Navn",
-      "nl": "naam",
-      "de": "Name",
-      "af": "naam",
-      "nb": "navn",
-      "is": "nafn"
-    },
-    "rules": {
-      "de": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
     "id": "country-nation",
     "tier": "core",
     "gloss": "country (nation)",
@@ -48,6 +20,34 @@
       "de": "n",
       "nb": "n",
       "is": "n"
+    }
+  },
+  {
+    "id": "place",
+    "tier": "core",
+    "gloss": "place",
+    "forms": {
+      "en": "place",
+      "sv": "ställe",
+      "da": "Sted",
+      "nl": "plaats",
+      "de": "Ort",
+      "af": "plek",
+      "nb": "sted",
+      "is": "staður"
+    },
+    "rules": {
+      "nl": [
+        "c-s"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
     }
   },
   {
@@ -110,6 +110,50 @@
       "de": "f",
       "nb": "c",
       "is": "f"
+    }
+  },
+  {
+    "id": "will",
+    "tier": "core",
+    "gloss": "will",
+    "forms": {
+      "en": "will",
+      "sv": "vilja",
+      "da": "Vilje",
+      "nl": "wil",
+      "de": "Wille",
+      "af": "wil",
+      "nb": "vilje",
+      "is": "vilji"
+    },
+    "rules": {
+      "sv": [
+        "w-v",
+        "lost-endings"
+      ],
+      "da": [
+        "w-v",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "w-v",
+        "lost-endings"
+      ],
+      "is": [
+        "w-v",
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -269,29 +313,6 @@
       "de": "m",
       "nb": "c",
       "is": "m"
-    }
-  },
-  {
-    "id": "part-in-play-etc",
-    "tier": "core",
-    "gloss": "part (in play, etc.)",
-    "forms": {
-      "en": "part (in play, etc.)",
-      "sv": "roll",
-      "da": "Rolle",
-      "nl": "rol",
-      "de": "Rolle",
-      "af": "rol",
-      "nb": "rolle",
-      "is": "hlutverk"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "n"
     }
   }
 ]

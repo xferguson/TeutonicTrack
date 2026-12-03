@@ -1,29 +1,69 @@
 [
   {
-    "id": "to-urinate",
+    "id": "to-reflect",
     "tier": "core",
-    "gloss": "to urinate",
+    "gloss": "to reflect",
     "forms": {
-      "en": "to urinate",
-      "sv": "kasta vatten",
-      "da": "lade Vandet",
-      "nl": "urinieren",
-      "de": "urinieren",
-      "af": "urineer",
-      "nb": "late vann",
-      "is": "pissa"
+      "en": "to reflect",
+      "sv": "reflektera",
+      "da": "reflektere",
+      "nl": "reflecteren",
+      "de": "zurückwerfen",
+      "af": "weerkaats",
+      "nb": "reflektere",
+      "is": "endurspegla"
     },
     "rules": {
+      "sv": [
+        "c-k",
+        "latin-verbs"
+      ],
+      "da": [
+        "c-k",
+        "latin-verbs"
+      ],
       "nl": [
-        "lost-endings",
         "latin-verbs"
       ],
-      "de": [
-        "lost-endings",
+      "nb": [
+        "c-k",
         "latin-verbs"
-      ],
-      "af": [
-        "latin-verbs"
+      ]
+    }
+  },
+  {
+    "id": "to-pity",
+    "tier": "core",
+    "gloss": "to pity",
+    "forms": {
+      "en": "to pity",
+      "sv": "ömka",
+      "da": "ynke",
+      "nl": "medelijden hebben met",
+      "de": "bemitleiden",
+      "af": "jammer wees vir",
+      "nb": "synes synd på",
+      "is": "vorkenna"
+    }
+  },
+  {
+    "id": "to-peel",
+    "tier": "core",
+    "gloss": "to peel",
+    "forms": {
+      "en": "to peel",
+      "sv": "skala",
+      "da": "skrælle",
+      "nl": "schillen",
+      "de": "schälen",
+      "af": "skil",
+      "nb": "skrelle",
+      "is": "flysja"
+    },
+    "rules": {
+      "is": [
+        "ee-ju",
+        "lost-endings"
       ]
     }
   },
@@ -76,33 +116,23 @@
     }
   },
   {
-    "id": "to-manufacture",
+    "id": "to-pretend",
     "tier": "core",
-    "gloss": "to manufacture",
+    "gloss": "to pretend",
     "forms": {
-      "en": "to manufacture",
-      "sv": "fabricera",
-      "da": "fabrikere",
-      "nl": "fabriceeren",
-      "de": "fabrizieren",
-      "af": "vervaardig",
-      "nb": "produsere",
-      "is": "framleiða"
-    }
-  },
-  {
-    "id": "to-digest",
-    "tier": "core",
-    "gloss": "to digest",
-    "forms": {
-      "en": "to digest",
-      "sv": "smälta",
-      "da": "fordøje",
-      "nl": "verteeren",
-      "de": "verdauen",
-      "af": "verteer",
-      "nb": "fordøye",
-      "is": "melta"
+      "en": "to pretend",
+      "sv": "låtsas",
+      "da": "foregive",
+      "nl": "voorgeven",
+      "de": "vorgeben",
+      "af": "voorgee",
+      "nb": "late som",
+      "is": "þykjast"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
     }
   },
   {
@@ -139,41 +169,18 @@
     }
   },
   {
-    "id": "to-weep",
+    "id": "to-annoy",
     "tier": "core",
-    "gloss": "to weep",
+    "gloss": "to annoy",
     "forms": {
-      "en": "to weep",
-      "sv": "gråta",
-      "da": "græde",
-      "nl": "weenen",
-      "de": "weinen",
-      "af": "huil",
-      "nb": "gråte",
-      "is": "gráta"
-    },
-    "rules": {
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-blow-one-s-nose",
-    "tier": "core",
-    "gloss": "to blow one's nose",
-    "forms": {
-      "en": "to blow one's nose",
-      "sv": "snyta sig",
-      "da": "pudse sin Næse",
-      "nl": "zijn neus snuiten",
-      "de": "sich die Nase putzen",
-      "af": "snuit",
-      "nb": "pusse nesen",
-      "is": "snýta sér"
+      "en": "to annoy",
+      "sv": "irritera",
+      "da": "irritere",
+      "nl": "ergeren",
+      "de": "ärgern",
+      "af": "irriteer",
+      "nb": "irritere",
+      "is": "pirra"
     }
   }
 ]

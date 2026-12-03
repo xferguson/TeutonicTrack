@@ -37,34 +37,6 @@
     }
   },
   {
-    "id": "table-cloth",
-    "tier": "core",
-    "gloss": "table cloth",
-    "forms": {
-      "en": "table cloth",
-      "sv": "borddukk",
-      "da": "Borddug",
-      "nl": "tafellaken",
-      "de": "Tischtuch",
-      "af": "tafeldoek",
-      "nb": "duk",
-      "is": "dúkur"
-    },
-    "rules": {
-      "nl": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "n",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
     "id": "frying-pan",
     "tier": "core",
     "gloss": "frying pan",
@@ -169,6 +141,34 @@
     }
   },
   {
+    "id": "table-cloth",
+    "tier": "core",
+    "gloss": "table cloth",
+    "forms": {
+      "en": "table cloth",
+      "sv": "bordduk",
+      "da": "Borddug",
+      "nl": "tafellaken",
+      "de": "Tischtuch",
+      "af": "tafeldoek",
+      "nb": "duk",
+      "is": "dúkur"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "saucer",
     "tier": "core",
     "gloss": "saucer",
@@ -220,41 +220,25 @@
     }
   },
   {
-    "id": "tin-opener",
-    "tier": "core",
-    "gloss": "tin opener",
-    "forms": {
-      "en": "tin opener",
-      "sv": "burköppsnare",
-      "da": "Dåseoplukker",
-      "nl": "blikopener",
-      "de": "Büchsenöffner",
-      "af": "blikoopmaker",
-      "nb": "hermetikkåpner",
-      "is": "dósahnífur"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
     "id": "can-opener",
     "tier": "core",
     "gloss": "can opener",
     "forms": {
       "en": "can opener",
-      "sv": "burköpsnarre",
+      "sv": "konservöppnare",
       "da": "Dåseoplukker",
       "nl": "blikopener",
       "de": "Büchsenöffner",
       "af": "blikopener",
       "nb": "boksåpner",
       "is": "dósaopnari"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings",
+        "er-are"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -278,6 +262,29 @@
       "af": "kastrol",
       "nb": "kasserolle",
       "is": "pottur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "tin-opener",
+    "tier": "core",
+    "gloss": "tin opener",
+    "forms": {
+      "en": "tin opener",
+      "sv": "konservöppnare",
+      "da": "Dåseoplukker",
+      "nl": "blikopener",
+      "de": "Büchsenöffner",
+      "af": "blikoopmaker",
+      "nb": "hermetikkåpner",
+      "is": "dósahnífur"
     },
     "gender": {
       "sv": "c",

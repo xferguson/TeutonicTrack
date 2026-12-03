@@ -1,188 +1,194 @@
 [
   {
-    "id": "to-fold",
+    "id": "to-milk",
     "tier": "core",
-    "gloss": "to fold",
+    "gloss": "to milk",
     "forms": {
-      "en": "to fold",
-      "sv": "fålla",
-      "da": "folde",
-      "nl": "vouwen",
-      "de": "falten",
-      "af": "vou",
-      "nb": "brette",
-      "is": "brjóta saman"
+      "en": "to milk",
+      "sv": "mjölka",
+      "da": "malke",
+      "nl": "melken",
+      "de": "melken",
+      "af": "melk",
+      "nb": "melke",
+      "is": "mjólka"
     },
     "rules": {
       "sv": [
+        "breaking",
         "lost-endings"
       ],
       "da": [
+        "lost-endings"
+      ],
+      "nl": [
         "lost-endings"
       ],
       "de": [
-        "d-t",
         "lost-endings"
-      ],
-      "af": [
-        "f-v",
-        "al-ou"
       ],
       "nb": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-react",
-    "tier": "core",
-    "gloss": "to react",
-    "forms": {
-      "en": "to react",
-      "sv": "reagera",
-      "da": "reagere",
-      "nl": "reageeren",
-      "de": "reagieren",
-      "af": "reageer",
-      "nb": "reagere",
-      "is": "bregðast við"
-    },
-    "rules": {
-      "sv": [
-        "latin-verbs"
-      ],
-      "da": [
-        "latin-verbs"
-      ],
-      "nl": [
-        "latin-verbs"
-      ],
-      "de": [
-        "latin-verbs"
-      ],
-      "af": [
-        "latin-verbs"
-      ],
-      "nb": [
-        "latin-verbs"
-      ]
-    }
-  },
-  {
-    "id": "to-upset",
-    "tier": "core",
-    "gloss": "to upset",
-    "forms": {
-      "en": "to upset",
-      "sv": "stöta omkull",
-      "da": "støde om",
-      "nl": "omverstooten",
-      "de": "umstossen",
-      "af": "omverwerp",
-      "nb": "velte",
-      "is": "velta um koll"
-    },
-    "rules": {
-      "nl": [
-        "u-o"
-      ]
-    }
-  },
-  {
-    "id": "to-freeze-trans",
-    "tier": "core",
-    "gloss": "to freeze (trans.)",
-    "forms": {
-      "en": "to freeze (trans.)",
-      "sv": "frysa",
-      "da": "fryse",
-      "nl": "bevriezen",
-      "de": "zum Gefrieren bringen",
-      "af": "vries",
-      "nb": "fryse",
-      "is": "frysta"
-    },
-    "rules": {
-      "sv": [
-        "ee-ju",
-        "lost-endings"
-      ],
-      "da": [
-        "ee-ju",
-        "lost-endings"
-      ],
-      "af": [
-        "f-v",
-        "ee-ie"
-      ],
-      "nb": [
-        "ee-ju",
         "lost-endings"
       ],
       "is": [
-        "ee-ju",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-renew",
+    "id": "to-bend-down",
     "tier": "core",
-    "gloss": "to renew",
+    "gloss": "to bend down",
     "forms": {
-      "en": "to renew",
-      "sv": "förnya",
-      "da": "forny",
-      "nl": "vernieuwen",
-      "de": "erneuern",
-      "af": "hernuwe",
-      "nb": "fornye",
-      "is": "endurnýja"
+      "en": "to bend down",
+      "sv": "böja sig",
+      "da": "bøje sig",
+      "nl": "zich bukken",
+      "de": "sich bücken",
+      "af": "buk",
+      "nb": "bøye seg",
+      "is": "beygja sig"
     }
   },
   {
-    "id": "to-insult",
+    "id": "to-smell-of",
     "tier": "core",
-    "gloss": "to insult",
+    "gloss": "to smell of",
     "forms": {
-      "en": "to insult",
-      "sv": "förolämpa",
-      "da": "fornærme",
-      "nl": "belediging",
-      "de": "beschimpfen",
-      "af": "beledig",
-      "nb": "fornærme",
-      "is": "móðga"
+      "en": "to smell of",
+      "sv": "lukta av",
+      "da": "lugte af",
+      "nl": "rieken naar",
+      "de": "riechen nach",
+      "af": "ruik na",
+      "nb": "lukte av",
+      "is": "lykta af"
     }
   },
   {
-    "id": "to-endeavor",
+    "id": "to-embrace",
     "tier": "core",
-    "gloss": "to endeavor",
+    "gloss": "to embrace",
     "forms": {
-      "en": "to endeavor",
-      "sv": "bemöda sig",
-      "da": "bestræbe sig",
-      "nl": "streven",
-      "de": "sich bemühen",
-      "af": "poog",
-      "nb": "bestrebe seg",
-      "is": "reyna"
+      "en": "to embrace",
+      "sv": "omfamna",
+      "da": "omfavne",
+      "nl": "omarmen",
+      "de": "umarmen",
+      "af": "omhels",
+      "nb": "omfavne",
+      "is": "faðma"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     }
   },
   {
-    "id": "to-oppose",
+    "id": "to-accuse",
     "tier": "core",
-    "gloss": "to oppose",
+    "gloss": "to accuse",
     "forms": {
-      "en": "to oppose",
-      "sv": "motstå",
-      "da": "modsætte sig",
-      "nl": "weerstaan",
-      "de": "sich widersetzen",
-      "af": "weerstaan",
-      "nb": "motsette seg",
-      "is": "standast"
+      "en": "to accuse",
+      "sv": "anklaga",
+      "da": "anklage",
+      "nl": "aanklagen",
+      "de": "anklagen",
+      "af": "beskuldig",
+      "nb": "anklage",
+      "is": "ákæra"
+    },
+    "rules": {
+      "af": [
+        "c-k"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-foresee",
+    "tier": "core",
+    "gloss": "to foresee",
+    "forms": {
+      "en": "to foresee",
+      "sv": "förutse",
+      "da": "forudse",
+      "nl": "voorzien",
+      "de": "voraussehen",
+      "af": "voorsien",
+      "nb": "forutse",
+      "is": "sjá fyrir"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "to-drown",
+    "tier": "core",
+    "gloss": "to drown",
+    "forms": {
+      "en": "to drown",
+      "sv": "drunkna",
+      "da": "drukne",
+      "nl": "verdrinken",
+      "de": "ertrinken",
+      "af": "verdrink",
+      "nb": "drukne",
+      "is": "drukkna"
+    },
+    "rules": {
+      "sv": [
+        "ou-u",
+        "lost-endings"
+      ],
+      "da": [
+        "ou-u",
+        "lost-endings"
+      ],
+      "nb": [
+        "ou-u",
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-illuminate",
+    "tier": "core",
+    "gloss": "to illuminate",
+    "forms": {
+      "en": "to illuminate",
+      "sv": "upplysa",
+      "da": "oplyse",
+      "nl": "verlichten",
+      "de": "beleuchten",
+      "af": "verlig",
+      "nb": "belyse",
+      "is": "lýsa upp"
     }
   }
 ]

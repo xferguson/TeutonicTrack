@@ -1,5 +1,89 @@
 [
   {
+    "id": "charming",
+    "tier": "core",
+    "gloss": "charming",
+    "forms": {
+      "en": "charming",
+      "sv": "charmig",
+      "da": "charmerende",
+      "nl": "charmant",
+      "de": "charmant",
+      "af": "sjarmant",
+      "nb": "sjarmerende",
+      "is": "heillandi"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "eastern",
+    "tier": "core",
+    "gloss": "eastern",
+    "forms": {
+      "en": "eastern",
+      "sv": "östlig",
+      "da": "østlig",
+      "nl": "oostelijk",
+      "de": "östlich",
+      "af": "oostelik",
+      "nb": "østlig",
+      "is": "austlægur"
+    },
+    "rules": {
+      "is": [
+        "ea-au",
+        "is-ur"
+      ]
+    }
+  },
+  {
+    "id": "tough",
+    "tier": "core",
+    "gloss": "tough",
+    "forms": {
+      "en": "tough",
+      "sv": "seg",
+      "da": "sejg",
+      "nl": "taai",
+      "de": "zäh",
+      "af": "taai",
+      "nb": "seig",
+      "is": "seigur"
+    },
+    "rules": {
+      "de": [
+        "t-z"
+      ],
+      "is": [
+        "is-ur"
+      ]
+    }
+  },
+  {
+    "id": "amusing",
+    "tier": "core",
+    "gloss": "amusing",
+    "forms": {
+      "en": "amusing",
+      "sv": "rolig",
+      "da": "morsom",
+      "nl": "vermakelijk",
+      "de": "amüsant",
+      "af": "vermaaklik",
+      "nb": "morsom",
+      "is": "skemmtilegur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
+    }
+  },
+  {
     "id": "ripe",
     "tier": "core",
     "gloss": "ripe",
@@ -57,21 +141,6 @@
     }
   },
   {
-    "id": "artificial",
-    "tier": "core",
-    "gloss": "artificial",
-    "forms": {
-      "en": "artificial",
-      "sv": "konstlad",
-      "da": "kunstig",
-      "nl": "kunstmatig",
-      "de": "künstlich",
-      "af": "kunsmatig",
-      "nb": "kunstig",
-      "is": "tilbúinn"
-    }
-  },
-  {
     "id": "moist",
     "tier": "core",
     "gloss": "moist",
@@ -84,51 +153,6 @@
       "af": "vogtig",
       "nb": "fuktig",
       "is": "rakur"
-    }
-  },
-  {
-    "id": "absent",
-    "tier": "core",
-    "gloss": "absent",
-    "forms": {
-      "en": "absent",
-      "sv": "frånvarande",
-      "da": "fraværende",
-      "nl": "afwezig",
-      "de": "abwesend",
-      "af": "afwesig",
-      "nb": "fraværende",
-      "is": "fjarverandi"
-    }
-  },
-  {
-    "id": "hollow",
-    "tier": "core",
-    "gloss": "hollow",
-    "forms": {
-      "en": "hollow",
-      "sv": "ihåligt",
-      "da": "hul",
-      "nl": "hol",
-      "de": "hohl",
-      "af": "hol",
-      "nb": "hul",
-      "is": "holur"
-    }
-  },
-  {
-    "id": "unemployed",
-    "tier": "core",
-    "gloss": "unemployed",
-    "forms": {
-      "en": "unemployed",
-      "sv": "arbetslös",
-      "da": "arbejdsløs",
-      "nl": "werkloos",
-      "de": "arbeitslos",
-      "af": "werkloos",
-      "nb": "arbeidsløs",
-      "is": "atvinnulaus"
     }
   }
 ]

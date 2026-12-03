@@ -1,0 +1,847 @@
+sheet,row,lang,value,note
+adverbs,4,da,bagved,meaning: bagefter means afterwards; behind (place) is bagved
+adverbs,6,de,nach unten,usage: hinab is literary
+adverbs,7,da,andetsteds,slip: andetstets
+adverbs,7,sv,annanstans,usage: annorstädes is archaic
+adverbs,18,sv,ingenstans,usage: ingenstädes is archaic
+adverbs,20,de,draußen,spelling: ß
+adverbs,22,sv,någonstans,usage: någonstädes is archaic
+adverbs,26,de,durch,"usage and cognate: durch (through, door) is the everyday form"
+adverbs,30,sv,uppåt,slip: uppät
+adverbs,32,nl,weer,spelling: weder is archaic; weer is cognate with wieder
+adverbs,34,de,bereits,cognate and usage: bereits is very common and matches nl and af reeds and en ready
+adverbs,36,de,sobald,spelling: so bald als
+adverbs,36,nl,zodra,spelling: zoodra als is pre-1947
+adverbs,37,nl,eerst,meaning: vooreerst means for the time being
+adverbs,39,nl,meteen,usage: terstond is dated
+adverbs,40,sv,för närvarande,slip: the phrase needs för
+adverbs,44,sv,förr,usage: fordom is archaic
+adverbs,45,sv,från tid till annan,"slip: tid eften annan; this form matches da, nb, de and en"
+adverbs,46,de,in Zukunft,meaning: zukünftig is the adjective
+adverbs,46,nl,in de toekomst,meaning: toekomstig is the adjective
+adverbs,46,sv,i framtiden,usage: framdeles is archaic; matches da and nb
+adverbs,47,sv,på kvällen,meaning: i afton means this evening
+adverbs,48,sv,på morgonen,meaning: i morgon means tomorrow
+adverbs,53,da,i mellemtiden,meaning: imidlertid means however; matches nb
+adverbs,53,nl,intussen,spelling: intusschen is pre-1947
+adverbs,53,sv,under tiden,meaning: emellertid means however
+adverbs,56,nl,volgende week,usage: aanstaande week is formal
+adverbs,57,sv,inte ännu,usage: icke is archaic
+adverbs,60,nl,vaak,usage: dikwijls is formal; vaak is everyday Dutch
+adverbs,61,de,einmal,meaning: einst is once upon a time; einmal is one time
+adverbs,61,sv,en gång,spelling: engång
+adverbs,63,sv,gång på gång,slip: pa
+adverbs,65,da,sommetider,cognate and usage: sommetider (some times) is everyday Danish; untertiden was a slip
+adverbs,66,nl,gauw,usage: spoedig is formal; gauw matches af gou
+adverbs,73,sv,i kväll,usage: i afton is dated
+adverbs,75,nl,vandaag,usage: heden is archaic
+adverbs,77,sv,i morgon kväll,usage: afton is dated
+adverbs,79,af,vannag,meaning: vanaand is this evening; vannag is tonight (cognate with night)
+adverbs,80,sv,en gång i veckan,spelling: engång
+adverbs,91,de,ein bisschen,cognate and usage: ein bisschen is the everyday form and is cognate with nl een beetje and af 'n bietjie (and en a bit)
+adverbs,91,sv,lite,cognate and usage: lite (little) is the everyday word; en smula is dated
+adverbs,94,sv,tydligen,usage: synbarligen is archaic
+adverbs,95,da,faktisk,usage: matches sv and nb
+adverbs,96,nl,zoveel,spelling: zooveel is pre-1947
+adverbs,104,da,for resten,usage: matches sv förresten and nb forresten
+adverbs,104,de,übrigens,usage: beiläufig gesagt is stilted
+adverbs,104,is,meðal annarra orða,usage: í framhjáhlaupi means in passing
+adverbs,104,nl,trouwens,usage: à propos is dated
+adverbs,104,sv,förresten,usage: i förbigående means in passing
+adverbs,105,sv,huvudsakligen,slip: havudsakligen
+adverbs,109,nl,makkelijk,usage: licht for easily is dated; matches af maklik
+adverbs,110,de,genug,cognate and usage: genug (enough) is the everyday form
+adverbs,114,de,außerordentlich,cognate: matches sv utomordentligt and da overordentlig; ungewöhnlich is unusually
+adverbs,114,sv,utomordentligt,form: adverb ending -t
+adverbs,117,nl,geleidelijk,usage: trapsgewijze means stepwise; matches af geleidelik
+adverbs,117,sv,gradvis,"cognate and usage: matches da, nb and en gradually; småningom is incomplete"
+adverbs,120,sv,faktiskt,spelling: the adverb ends in -t
+adverbs,125,nl,nee,usage: neen is formal
+adverbs,127,de,gar nicht,usage: durchaus nicht is dated
+adverbs,127,nl,helemaal niet,usage: in 't geheel niet is dated
+adverbs,129,sv,uppenbarligen,usage: påtagligen means noticeably; matches nb åpenbart
+adverbs,131,nl,alleen,usage: slechts is formal
+adverbs,137,nl,snel,usage: gauw and spoedig are soon; snel is cognate with de schnell
+adverbs,137,sv,snabbt,usage: raskt is less common
+adverbs,139,is,virkilega,"cognate and usage: matches da, nb virkelig and de wirklich"
+adverbs,140,nb,langsomt,"cognate: langsomt is common and matches da, sv, nl and de"
+adverbs,141,nl,zo,spelling: zoo is pre-1947
+adverbs,142,de,umso besser,spelling: umso
+adverbs,143,de,sozusagen,spelling: one word
+adverbs,143,nl,om zo te zeggen,spelling: zoo is pre-1947
+adverbs,143,sv,så att säga,slip: så at såga
+adverbs,149,da,desværre,usage: matches nb dessverre
+adverbs,149,de,leider,usage: leider is the everyday word
+adverbs,149,nl,helaas,meaning: bij ongeluk means by accident
+adverbs,149,sv,tyvärr,usage: olyckligen is archaic
+nouns,5,de,der Busch,"cognate and usage: Gebüsch means shrubbery; Busch matches en bush, sv buske, da Busk"
+nouns,18,nl,bos (n),spelling: bosch is pre-1947
+nouns,23,is,heiði (f),gender: heiði is feminine
+nouns,25,nb,haug,meaning: ås means ridge; haug is cognate with de Hügel
+nouns,35,da,Mudder (n),usage: mudder is the everyday word; matches en mud and af modder
+nouns,35,nl,modder,usage: slijk is literary; matches af modder and en mud
+nouns,35,sv,gyttja,meaning: mudder is dredged silt
+nouns,39,sv,slätt,slip: slät is the adjective smooth
+nouns,47,da,Skygge,gender: skygge is common gender
+nouns,61,de,das Süßwasser,spelling: ß
+nouns,64,sv,våg,usage: bölja is poetic
+nouns,75,da,Krop,usage: legeme is formal; matches sv kropp and nb kropp
+nouns,76,da,Knogle,slip: knokkel is Norwegian; Danish is knogle
+nouns,78,sv,andning,meaning: ande means spirit
+nouns,90,da,Ansigt (n),gender: ansigt is neuter
+nouns,93,nl,vlees (n),spelling: vleesch is pre-1947
+nouns,94,de,der Fuß,spelling: ß
+nouns,96,nl,tandvlees (n),spelling: pre-1947
+nouns,101,nl,hart (n),gender: hart is neuter
+nouns,101,sv,hjärta (n),gender: hjärta is neuter
+nouns,105,sv,käke,usage: käft is slang (gob)
+nouns,122,da,Hud,meaning: skind means hide or fur
+nouns,122,sv,hud,meaning: skinn means hide or fur; matches nb hud
+nouns,123,de,die Fußsohle,spelling: ß
+nouns,124,nl,ruggengraat,spelling
+nouns,127,de,der Oberschenkel,usage: Schenkel alone is dated
+nouns,143,nl,kever,usage: tor is rare; matches de Käfer and af kewer
+nouns,167,nl,vis,spelling: visch is pre-1947
+nouns,168,nl,vlo,spelling: vloo is the pre-1947 spelling
+nouns,171,nl,kikker,usage: kikvorsch is pre-1947 and dated
+nouns,192,sv,mal,"cognate: mal matches da møl, nl mot and de Motte"
+nouns,193,sv,mus,slip: råtta means rat
+nouns,195,de,der Ochse,form: Ochs is colloquial
+nouns,203,sv,rödspätta,meaning: flundra is flounder; matches da rødspætte and nb rødspette
+nouns,215,nl,mus,spelling: musch is pre-1947
+nouns,226,de,der Wal,usage: Walfisch is dated; matches en whale
+nouns,226,nl,walvis,spelling: walvisch is pre-1947
+nouns,226,sv,val,usage: valfisk is dated; matches da hval and en whale
+nouns,233,nl,es,spelling: esch is pre-1947
+nouns,242,nb,rips,slip: ribs is Danish
+nouns,248,da,Vindruer (pl),form: grapes is plural
+nouns,248,de,die Trauben (pl),form: grapes is plural
+nouns,248,nl,druiven (pl),form: grapes is plural
+nouns,248,sv,vindruvor (pl),form: grapes is plural
+nouns,251,sv,lärk,usage: lärkträd is long-winded
+nouns,258,sv,päron (n),slip: päron is a neuter singular here
+nouns,268,sv,vinranka,form: vinstockar is the plural; vinranka matches nb vinranke
+nouns,274,de,der Rosenkohl,slip: capitalised Der
+nouns,274,nl,spruitjes (pl),spelling: Brusselsch spruitje is pre-1947
+nouns,294,de,der Stängel,spelling: Stengel is pre-1996
+nouns,296,sv,vete (n),slip: hvete is Norwegian
+nouns,297,nl,legering,meaning: allooi means quality; matches the others
+nouns,303,nl,steenkool,usage: kool alone is cabbage; matches af steenkool
+nouns,334,da,Springvand (n),meaning: brønd means well; springvand is the everyday word
+nouns,334,de,der Springbrunnen,meaning: Brunnen alone usually means well
+nouns,334,sv,fontän,"meaning: brunn means well; matches nl fontein, af fontein and nb fontene"
+nouns,335,nl,ziekenhuis (n),usage: hospitaal is Belgian or dated; matches sv sjukhus and de Krankenhaus
+nouns,341,da,Marked (n),meaning: torv means square; matches nb marked
+nouns,342,nl,monument (n),usage: gedenkteeken is pre-1947
+nouns,342,sv,monument (n),usage: minnesvård is a grave memorial
+nouns,344,de,der Bürgersteig,usage: Trottoir is Swiss or dated
+nouns,348,de,die öffentliche Toilette,usage: Abort is dated
+nouns,348,sv,offentlig toalett,usage: matches nb offentlig toalett; toilet is not Swedish
+nouns,349,de,die Landstraße,spelling: ß
+nouns,349,sv,landsväg,spelling: one word
+nouns,352,de,die Straße,spelling: ß
+nouns,357,sv,rådhus (n),spelling: rådshus
+nouns,361,sv,pojke,usage: gosse is dated
+nouns,362,da,Bror,usage: broder is formal
+nouns,362,nl,broer,usage: broeder means friar
+nouns,362,sv,bror,usage: broder is formal
+nouns,363,nl,broers en zussen (pl),usage: zusters means nurses or nuns
+nouns,371,da,Far,usage: fader is formal
+nouns,371,sv,far,usage: fader is formal; matches nb far
+nouns,374,da,Bedstefar,usage: -fader is formal
+nouns,374,de,der Großvater,spelling: ß
+nouns,375,da,Bedstemor,usage: -moder is formal
+nouns,375,de,die Großmutter,spelling: ß
+nouns,380,da,Mor,usage: moder is formal
+nouns,380,sv,mor,usage: moder is formal; matches nb mor
+nouns,381,da,Forældre (pl),form: plural marker
+nouns,381,de,die Eltern (pl),form: plural marker
+nouns,381,nl,ouders (pl),form: plural marker
+nouns,381,sv,föräldrar (pl),form: plural marker
+nouns,383,nl,zus,usage: zuster means nurse or nun
+nouns,385,de,der Nachname,usage: Familienname is formal
+nouns,385,sv,efternamn (n),usage: tillnamn means nickname; matches da efternavn and nb etternavn
+nouns,387,da,Kone,usage: hustru is formal; matches nb kone
+nouns,387,sv,fru,usage: hustru is formal
+nouns,389,nl,riem,usage: ceintuur is Belgian or dated
+nouns,390,sv,stövel,"usage: känga is an ankle boot; stövel matches da støvle, de Stiefel and af stewel"
+nouns,397,da,Tøj (n),usage: klæder is formal
+nouns,397,de,die Kleider (pl),form: plural marker
+nouns,397,nl,kleren (pl),spelling: kleeren is pre-1947
+nouns,397,sv,kläder (pl),form: plural marker
+nouns,398,de,die Jacke,meaning: Rock now means skirt; matches sv jacka and da Jakke
+nouns,399,da,Krave,usage: flip is dated; matches sv krage and nb krage
+nouns,399,nl,kraag,usage: matches af kraag and de Kragen
+nouns,408,da,Trusser (pl),usage: damebenklæder is dated
+nouns,408,de,der Schlüpfer,usage: Schlupfhose is dated
+nouns,408,nl,slipje (n),usage: directoire is dated
+nouns,408,sv,trosor (pl),usage: damkalsonger is dated
+nouns,411,de,der Mantel,"slip: die Überzieher has the wrong article, and Überzieher is dated"
+nouns,414,de,die Stecknadel,slip: Stechnadel
+nouns,417,de,die Sicherheitsnadel,slip: der is the wrong article
+nouns,420,de,der Schnürsenkel,usage: Schuhband is regional
+nouns,427,sv,glasögon (pl),form: glasögonen is the definite form
+nouns,431,nl,draad,cognate: matches af draad and en thread
+nouns,432,sv,slips,meaning: halsduk means scarf; matches da and nb slips
+nouns,435,de,die Hose,usage: the singular is standard
+nouns,443,nl,as,spelling: asch is pre-1947
+nouns,444,nl,asbak,spelling: aschbakje is pre-1947
+nouns,444,sv,askkopp,spelling
+nouns,449,da,Soveværelse (n),usage: sovekammer is dated
+nouns,455,sv,hink,usage: ämbar is dated
+nouns,471,nl,flat,usage: étage-woning is dated; flat is everyday Dutch and matches en flat
+nouns,471,sv,lägenhet,meaning: våning means storey; matches da lejlighed and nb leilighet
+nouns,472,de,der Boden,usage: Fußboden is long; Boden is cognate with en bottom
+nouns,474,nl,meubels (pl),usage: meubelen is formal
+nouns,476,nl,begane grond,usage: gelijkvloers is Belgian
+nouns,476,sv,bottenvåning,usage: nedersta våning is a description
+nouns,483,de,die Toilette,usage: Abort is dated
+nouns,483,nl,wc,usage: W.C. with a pronunciation note
+nouns,483,sv,toalett,usage: W.C. with a pronunciation note
+nouns,486,de,der Brennspiritus,spelling: one word
+nouns,486,nl,brandspiritus,spelling: one word
+nouns,490,nl,prullenbak,usage: prullemand is regional
+nouns,493,nl,kussen (n),usage: oorkussen is dated
+nouns,494,de,das Rohr,usage: Röhre means tube
+nouns,497,de,die Waage,spelling: Wage is pre-1901
+nouns,498,de,das Bettlaken,usage: matches nl laken and sv lakan
+nouns,512,nl,rundvlees (n),spelling: pre-1947
+nouns,512,sv,nötkött (n),usage: oxkött is dated
+nouns,513,sv,öl (n),gender: öl is neuter
+nouns,524,de,die Sahne,usage: Rahm is southern
+nouns,525,sv,vispgrädde,slip: vispadgrädde
+nouns,527,da,kogt Æg (n),gender: æg is neuter
+nouns,527,sv,kokt ägg (n),slip: koktaägg
+nouns,528,de,das Spiegelei,gender: article
+nouns,528,sv,stekt ägg (n),slip: stäkta
+nouns,529,nl,avondeten (n),spelling: pre-1947
+nouns,529,sv,kvällsmat,usage: aftonmål is archaic; matches nb kveldsmat
+nouns,534,sv,glass,usage: glace is dated
+nouns,535,de,die Marmelade,usage: Konfitüre is formal
+nouns,536,nl,vlees (n),spelling: pre-1947
+nouns,537,nl,middageten (n),usage: middagmaal is dated
+nouns,540,nl,schapenvlees (n),spelling: pre-1947
+nouns,543,nl,varkensvlees (n),spelling: pre-1947
+nouns,547,nl,boterham,usage: boterhammetje is a diminutive
+nouns,548,de,die Soße,spelling: ß
+nouns,553,nl,kalfsvlees (n),spelling: pre-1947
+nouns,558,nl,fles,spelling: flesch is pre-1947
+nouns,559,sv,konservöppnare,slip: burköpsnarre
+nouns,576,sv,bordduk,slip: borddukk
+nouns,578,sv,konservöppnare,slip: burköppsnare
+nouns,582,de,der Meißel,spelling: ß
+nouns,588,nl,vishaak,spelling: pre-1947
+nouns,590,nl,vislijn,spelling: pre-1947
+nouns,604,nl,moersleutel,slip: schroevedraaier means screwdriver; matches af moersleutel
+nouns,607,de,das Werkzeug,slip: die is the wrong article
+nouns,609,nl,acteur,usage: tooneelspeler is pre-1947 and dated
+nouns,621,nl,banketbakkerij,usage: suikerbakkerij is dated; matches af banketbakkery
+nouns,622,da,Kok,usage: kokkepige is dated
+nouns,622,nl,kokkin,meaning: keukenmeid means kitchen maid
+nouns,624,de,die Molkerei,slip: das Michgeschäft; Molkerei matches nl melkerij
+nouns,624,nl,melkerij,usage: matches af melkery
+nouns,624,sv,mejeri (n),usage: mjölkbod is dated; matches da and nb
+nouns,629,de,der Friseur,spelling: standard form
+nouns,629,sv,frisör,usage: hårfrisör is dated
+nouns,633,de,die Wäscherei,usage: Waschanstalt is dated; matches the others
+nouns,633,nl,wasserij,spelling: pre-1947
+nouns,633,sv,tvätteri (n),usage: tvättinrättning is dated; matches da and nb
+nouns,634,da,Advokat,usage: sagfører is dated; matches sv and nb
+nouns,635,nl,monteur,usage: mecanicien is Belgian
+nouns,635,sv,mekaniker,"usage: montör means fitter; matches da, de and nb"
+nouns,645,de,der Fotograf,spelling: Photograph is pre-1996
+nouns,646,de,der Polizist,usage: Schutzmann and Schupo are dated
+nouns,646,sv,polis,usage: poliskonstapel is formal
+nouns,648,de,der Verleger,slip: capitalised Der
+nouns,652,sv,sångare,slip: sängare
+nouns,658,nl,leraar,usage: onderwijzer is primary-school teacher; leraar matches de Lehrer and sv lärare
+nouns,667,sv,en argentinare,spelling: lower case
+nouns,672,nl,Brazilië,slip: Brazilie
+nouns,673,sv,en brasilianare,spelling: lower case
+nouns,677,nb,danske,slip: dansk is the adjective
+nouns,679,nl,een Engelsman,spelling: pre-1947
+nouns,683,nl,een Fransman,spelling: pre-1947
+nouns,685,nl,een Duitser,spelling: pre-1947
+nouns,686,de,Großbritannien,spelling: ß
+nouns,698,sv,en japan,usage: japanes is archaic
+nouns,710,sv,en spanjor,slip: spanior
+nouns,721,nl,kopie,spelling: pre-1947
+nouns,722,da,Dato,slip: datum is not Danish
+nouns,725,de,der Briefumschlag,usage: Kuvert is Austrian
+nouns,726,nl,gum,usage: gummi alone means rubber
+nouns,726,sv,suddgummi (n),usage: gummi alone means rubber
+nouns,727,de,der Füller,usage: Füllfeder is dated
+nouns,727,nl,vulpen,usage: vulpenhouder is dated; matches af vulpen
+nouns,727,sv,reservoarpenna,spelling
+nouns,737,de,der Stift,usage: Feder for pen is dated
+nouns,743,nl,snelschrift (n),slip: snelscrift
+nouns,744,nl,handtekening,spelling: pre-1947
+nouns,751,da,Garderobe,slip: toilet is the wrong room; matches the others
+nouns,753,sv,hotell (n),spelling: Swedish doubles the l
+nouns,755,da,Direktør,usage: bestyrer is dated; matches sv and nb
+nouns,756,nl,menukaart,usage: spijskaart is dated
+nouns,757,nl,kantoor (n),slip: capitalised
+nouns,762,nl,ober,usage: kellner is dated
+nouns,768,da,Vogn,usage: matches sv vagn and nb vogn
+nouns,769,de,das Abteil,usage: Kupé is dated
+nouns,771,de,der Zoll,usage: Zollamt is the office (and neuter); Zoll matches sv tull and da told
+nouns,772,sv,avgång,usage: a train's departure; matches da afgang and nb avgang
+nouns,775,de,der Ausgang,slip: die is the wrong article
+nouns,787,de,das Raucherabteil,slip: die is the wrong article
+nouns,790,sv,hållplats,usage: halt is dated; matches da holdeplads and nb holdeplass
+nouns,791,sv,resväska,usage: kappsäck is dated
+nouns,796,da,Iltog (n),slip: two words run together
+nouns,796,sv,snälltåg (n),slip: snelltåg
+nouns,800,de,der Wartesaal,slip: das is the wrong article
+nouns,805,de,die Kajüte,"cognate: matches sv kajuta, da kahyt and nl kajuit; Kabine is the generic word"
+nouns,806,da,Kaptajn,gender: kaptajn is common gender
+nouns,827,de,das Heck,usage: Hintersteven is technical
+nouns,831,nl,lager (n),"meaning: drager means carrier; matches sv, nb and de Lager"
+nouns,832,nl,bocht,meaning: hoek means corner
+nouns,834,de,die Motorhaube,usage: Haube alone is a cap
+nouns,836,nl,gloeilamp,usage: lamp is lamp; matches af gloeilamp
+nouns,836,sv,glödlampa,usage: lampa is lamp
+nouns,837,de,die Stoßstange,usage: Stoßfänger is technical
+nouns,837,nl,bumper,meaning: schokbreker means shock absorber
+nouns,838,af,motor,usage: motorkar is dated
+nouns,842,de,die Kreuzung,usage: Straßenkreuzung is long
+nouns,843,nl,verdeler,spelling: pre-1947
+nouns,844,da,Kørekort (n),slip: koretilladelse; matches sv körkort
+nouns,845,de,das Bußgeld,usage: Buße alone means penance; Bußgeld keeps the cognate with nl boete and da bøde
+nouns,846,nl,versnelling,slip: gier is not a gear
+nouns,851,nl,paardenkracht,spelling
+nouns,854,de,der Wagenheber,usage: Heber alone is a lever
+nouns,856,da,Motorcykel,slip: motorcykle
+nouns,860,nl,zuiger,usage: piston is French; matches af suier
+nouns,861,de,die Zündkerze,usage: Kerze alone is a candle
+nouns,868,da,Hastighedsbegrænsning,slip: truncated
+nouns,868,sv,hastighetsbegränsning,slip: truncated
+nouns,869,sv,startmotor,usage: självstartare is dated
+nouns,870,sv,startvev,slip: startväv
+nouns,872,de,der Tank,usage: Behälter is a container; matches the others
+nouns,872,nl,tank,usage: reservoir is a reservoir; matches the others
+nouns,873,de,der Lastwagen,usage: Lastauto is dated
+nouns,874,sv,innerslang,slip: inerring
+nouns,875,sv,däck (n),meaning: ring is ring; matches da dæk and nb dekk
+nouns,878,da,Ulykke,usage: ulykkestilfælde is formal
+nouns,878,sv,olycka,usage: olyckshändelse is formal; matches da and nb ulykke
+nouns,879,sv,tillfällighet,meaning: händelse means event; matches da tilfælde and nb tilfeldighet
+nouns,883,de,die Anzeige,usage: Annonce and Inserat are dated
+nouns,883,nl,advertentie,usage: annonce is Belgian
+nouns,888,nl,woede,usage: toorn is archaic; matches af woede
+nouns,892,da,Godkendelse,meaning: bifald means applause
+nouns,892,de,die Zustimmung,meaning: Beifall means applause
+nouns,892,nb,godkjenning,meaning: bifall means applause
+nouns,892,nl,goedkeuring,meaning: bijval means applause; matches af goedkeuring
+nouns,892,sv,godkännande (n),meaning: bifall means applause
+nouns,895,de,der Angriff,meaning: Anfall means a fit
+nouns,899,sv,kula,"slip: bol; kula matches da kugle, nb kule and de Kugel"
+nouns,909,da,Bund,cognate: bund matches nb bunn and en bottom; grund means ground or reason
+nouns,909,de,der Boden,cognate: Boden matches nl bodem and en bottom
+nouns,914,sv,försiktighet,meaning: omsorg means care for someone; matches da and nb
+nouns,915,af,middelpunt,meaning: middel means means or waist
+nouns,915,sv,mitt,slip: midt is Danish
+nouns,920,da,Omkreds,usage: omfang means extent; matches sv omkrets and nb omkrets
+nouns,928,sv,villkor (n),spelling: vilkor is pre-1906
+nouns,945,sv,kub,meaning: tärning means dice
+nouns,953,sv,beslut (n),gender: beslut is neuter
+nouns,959,da,Begær (n),usage: ønske is shown for wish
+nouns,959,de,das Verlangen,usage: Wunsch is shown for wish
+nouns,959,is,löngun (f),usage: ósk is shown for wish
+nouns,959,nb,begjær (n),usage: ønske is shown for wish
+nouns,959,nl,verlangen (n),usage: wens is shown for wish
+nouns,959,sv,begär (n),usage: önskan is shown for wish; begär matches af begeerte
+nouns,962,da,Detalje,usage: enkelthed is formal; matches sv detalj and nb detalj
+nouns,962,de,das Detail,usage: matches the others
+nouns,964,nl,diameter,usage: middellijn is dated
+nouns,968,da,Diskussion,usage: drøftelse is formal; matches the others
+nouns,968,de,die Diskussion,usage: Erörterung is formal
+nouns,968,nl,discussie,usage: matches the others
+nouns,973,nl,verdeling,spelling: pre-1947
+nouns,983,nb,ende,"cognate: ende matches da ende, de Ende and en end"
+nouns,990,da,Begivenhed,usage: tildragelse is dated
+nouns,994,de,die Existenz,usage: Vorhandensein is stilted; matches da and nb eksistens
+nouns,998,da,Faktum (n),usage: matches sv and nb faktum
+nouns,1002,da,Flyvning,meaning: flugt means escape
+nouns,1002,nb,flytur,meaning: flukt means escape
+nouns,1002,sv,flygning,meaning: flykt means escape
+nouns,1005,sv,veck (n),meaning: fåll means hem
+nouns,1006,da,Mad,meaning: næring means nourishment
+nouns,1006,sv,mat,meaning: näring means nourishment; matches nb mat and is matur
+nouns,1012,de,der Brennstoff,slip: Brennmaterial is neuter; Brennstoff matches nl brandstof
+nouns,1017,nl,regering,spelling: pre-1947
+nouns,1019,de,der Gruß,spelling: ß
+nouns,1026,sv,hälsa,"cognate and usage: hälsa matches nb helse, is heilsa and en health"
+nouns,1037,sv,imitation,usage: efterhärmande is clumsy; matches nb imitasjon
+nouns,1039,da,Forøgelse,usage: tiltagen is formal
+nouns,1039,sv,ökning,usage: tilltagande is formal; matches nb økning and is aukning
+nouns,1040,de,der Fleiß,spelling: ß
+nouns,1047,da,Invitation,usage: indbydelse is formal; matches nb invitasjon
+nouns,1047,sv,inbjudan,meaning: bjudning means party
+nouns,1054,sv,rättvisa,meaning: rättfärdighet means righteousness
+nouns,1055,de,der Tritt,usage: Fußtritt is long
+nouns,1063,de,die Faulheit,usage: Trägheit means inertia
+nouns,1064,de,der Vortrag,slip: capitalised Der
+nouns,1065,de,die Freizeit,usage: freie Zeit and Muße are dated
+nouns,1065,sv,fritid,usage: matches da and nb fritid
+nouns,1067,sv,lektion,meaning: läxa means homework
+nouns,1071,nl,lijn,gender: lijn is common gender
+nouns,1071,sv,linje,spelling: linie is pre-1906
+nouns,1073,de,die Liste,usage: Verzeichnis means index
+nouns,1080,nl,mens,spelling: pre-1947
+nouns,1080,sv,människa,spelling: menniska is pre-1906
+nouns,1082,nl,teken (n),spelling: pre-1947
+nouns,1084,de,das Maß,spelling: ß
+nouns,1087,sv,misstag (n),gender: misstag is neuter
+nouns,1094,nl,nieuws (n),usage: tijding is archaic
+nouns,1095,da,Lyd,meaning: støj means din; matches nb lyd
+nouns,1096,nl,lawaai,usage: geraas is literary; matches af lawaai
+nouns,1104,nl,mening,spelling: pre-1947
+nouns,1107,sv,ägare,spelling: egare is pre-1906
+nouns,1114,de,der Frieden,usage: Friede is formal
+nouns,1116,nl,toestemming,meaning: vergunning means licence; matches af toestemming
+nouns,1119,nl,plaats,meaning: oord means region
+nouns,1121,nl,plezier (n),usage: vermaak means entertainment; plezier matches en pleasure
+nouns,1122,de,die Spitze,slip: Spitza
+nouns,1124,nl,gif (n),slip: vergif (m) has a marker Dutch does not use; gif matches af gif and de Gift
+nouns,1127,de,die Übung,slip: Ubung
+nouns,1133,de,das Produkt,usage: Erzeugnis is formal; matches the others
+nouns,1134,nl,vooruitgang,usage: vordering is formal; matches af vooruitgang
+nouns,1138,nl,eigendom (n),slip: eigendon
+nouns,1139,sv,skydd (n),slip: beskyld means accused
+nouns,1144,da,Formål (n),usage: matches nb formål
+nouns,1145,de,der Stoß,spelling: ß
+nouns,1148,nl,verstand (n),meaning: vernuft means ingenuity
+nouns,1157,da,Respekt,usage: agtelse is dated
+nouns,1157,de,der Respekt,usage: Achtung now means attention
+nouns,1157,nl,respect (n),usage: achting is formal
+nouns,1157,sv,respekt,usage: aktning is dated; matches nb respekt and af respek
+nouns,1160,da,Belønning,slip: belønne is the verb
+nouns,1160,nl,beloning,spelling: pre-1947
+nouns,1160,sv,belöning,slip: belöna is the verb
+nouns,1163,nl,regel,meaning: regeling means arrangement; matches the others
+nouns,1167,da,Prøve,meaning: monster means pattern; matches nb prøve
+nouns,1167,sv,prov (n),meaning: mönster means pattern
+nouns,1174,nl,betekenis,spelling: pre-1947
+nouns,1175,nl,zintuig (n),form: zintuigen is the plural
+nouns,1175,sv,sinne (n),gender: sinne is neuter
+nouns,1176,nl,zin,usage: volzin is dated; matches af sin
+nouns,1176,sv,mening,usage: sats means clause
+nouns,1181,de,die Größe,spelling: ß
+nouns,1184,sv,leende (n),usage: smålöje is literary
+nouns,1185,da,Samfund (n),meaning: selskab means company; matches nb samfunn
+nouns,1185,sv,samhälle (n),meaning: sällskap means company
+nouns,1187,sv,ljud (n),gender: ljud is neuter
+nouns,1189,nl,toespraak,usage: redevoering is formal; matches af toespraak
+nouns,1189,sv,tal (n),gender: tal is neuter
+nouns,1191,de,das Quadrat,meaning: Rechteck means rectangle
+nouns,1194,sv,steg (n),gender: steg is neuter
+nouns,1206,sv,bedrägeri (n),gender: bedrägeri is neuter
+nouns,1208,sv,uppgift,"usage: syssla means chore; matches da opgave, nb oppgave and de Aufgabe"
+nouns,1213,nl,toets,meaning: beproeving means ordeal; matches af toets
+nouns,1218,sv,tanke,slip: tänkte is a verb form; matches da and nb tanke
+nouns,1224,nl,vakbond,usage: vakvereeniging is pre-1947; matches af vakbond
+nouns,1226,sv,behandling,slip: behandlande is a participle; matches da and nb
+nouns,1229,da,Bekymring,meaning: sorg means grief
+nouns,1229,sv,bekymmer (n),meaning: sorg means grief; matches nb bekymring
+nouns,1232,de,die Arbeitslosigkeit,meaning: Arbeitslosenquote is the rate
+nouns,1235,nl,vakantie,spelling: pre-1947
+nouns,1235,sv,semester,usage: ferier is school holidays
+nouns,1236,da,Værdi,usage: værd is the adjective worth
+nouns,1237,da,Forfængelighed,meaning: tomhed means emptiness; matches nb forfengelighet
+nouns,1238,sv,fordon (n),usage: åkdon is dated
+nouns,1240,de,das Gefäß,spelling: ß
+nouns,1242,sv,besök (n),form: one form with gender
+nouns,1243,sv,röst,usage: stämma is literary or a choir part
+nouns,1245,sv,promenad,slip: spatsergång
+nouns,1249,da,Spild (n),meaning: ødelæggelse means destruction
+nouns,1255,da,Vilje,spelling: villie is dated
+nouns,1256,nl,wens,spelling: pre-1947
+verbs,3,da,acceptere,usage: modtage means receive
+verbs,3,sv,acceptera,usage: mottaga means receive
+verbs,8,de,zusammenzählen,slip: two forms run together
+verbs,10,da,annoncere,usage: avertere is dated
+verbs,10,nl,adverteren,spelling: pre-1947 double vowel
+verbs,11,af,aanraai,meaning: raai alone means guess
+verbs,12,nl,bang zijn voor,usage: bevreesd is formal; matches af and da bange
+verbs,13,nl,het eens zijn met,slip: overeenstemming is a noun
+verbs,14,sv,sikta på,slip: sikte is the noun
+verbs,16,nl,toelaten,usage: veroorloven is formal; matches af toelaat
+verbs,18,da,irritere,meaning: plage means torment; matches nb
+verbs,18,sv,irritera,meaning: plåga means torment
+verbs,20,da,undskylde,form: Danish says undskylde without sig
+verbs,20,nb,be om unnskyldning,meaning: beklage means regret
+verbs,20,sv,be om ursäkt,usage: ursäkta sig is dated
+verbs,22,nl,arresteren,spelling: pre-1947 double vowel
+verbs,26,sv,be,usage: bedja is archaic
+verbs,29,de,erstaunen,meaning: überraschen means surprise
+verbs,31,nl,proberen,usage: beproeven is archaic; matches af probeer
+verbs,32,sv,dra till sig,usage: tildraga is archaic; matches da tiltrække and nb tiltrekke
+verbs,36,sv,bli,usage: bliva is archaic
+verbs,38,de,sich benehmen,usage: sich betragen is dated
+verbs,40,nl,behoren,spelling: pre-1947 double vowel
+verbs,45,da,bebrejde,usage: dadle is dated
+verbs,45,nl,verwijten,usage: laken is formal
+verbs,45,sv,klandra,usage: tadla is dated; matches nb klandre
+verbs,47,da,pudse næse,spelling: post-1948 lower case
+verbs,48,de,prahlen,usage and cognate: sich rühmen is dated; prahlen matches da prale
+verbs,48,nl,opscheppen,usage: zich beroemen is dated
+verbs,53,da,låne (af),slip: lanne
+verbs,53,nl,lenen (van),spelling: pre-1947 double vowel
+verbs,54,nl,zich bekommeren om,slip: sich is German
+verbs,58,de,sich vermehren,slip: vernehren
+verbs,58,nl,zich voortplanten,meaning: voortbrengen means produce
+verbs,59,sv,ta med,meaning: hämta means fetch; bringa is formal
+verbs,60,de,senden,usage: rundfunken is obsolete; matches nl uitzenden and da udsende
+verbs,60,sv,sända,usage: utsända is formal
+verbs,67,nl,kopen,spelling: pre-1947 double vowel
+verbs,71,de,heißen,spelling: ß
+verbs,71,nl,heten,spelling: pre-1947 double vowel
+verbs,73,is,fanga,cognate: fanga (capture) matches the others; ná means reach
+verbs,90,nl,concurreren,usage: mededingen is formal
+verbs,90,sv,konkurrera,slip: konkurera
+verbs,91,nl,klagen (over),slip: øver
+verbs,93,nl,veroordelen,spelling: pre-1947 double vowel
+verbs,96,nl,feliciteren,usage: gelukwenschen is pre-1947 and dated
+verbs,99,sv,samtycka,form: samtycke is the noun
+verbs,101,da,indeholde,form: the infinitive
+verbs,105,da,kontrollere,slip: kontrolere
+verbs,105,nl,controleren,spelling: pre-1947 double vowel
+verbs,105,sv,kontrollera,slip: kontrolera
+verbs,106,nl,samenlopen,spelling: pre-1947 double vowel
+verbs,108,da,lave mad,meaning: koge means boil
+verbs,108,sv,laga mat,meaning: koka means boil
+verbs,109,nl,kopiëren,spelling: pre-1947
+verbs,111,nl,overeenkomen met,usage: beantwoorden aan is formal
+verbs,117,nl,bekritiseren,spelling and usage
+verbs,124,sv,våga,slip: vaga; våga is cognate with de wagen
+verbs,127,de,beschließen,spelling: ß
+verbs,127,en,to decide,"slip: the row was labelled to deceive, but every column means decide"
+verbs,128,nl,versieren,usage: tooien is dated; matches af versier
+verbs,129,de,schließen,spelling: ß
+verbs,129,nl,afleiden,meaning: besluiten means decide; matches af aflei
+verbs,134,nl,ontkennen,usage: loochenen is formal; matches af ontken
+verbs,140,de,verzweifeln an,slip: verzeifeln
+verbs,148,nl,verteren,spelling: pre-1947 double vowel
+verbs,150,sv,göra besviken,meaning: svika means betray
+verbs,151,sv,avskeda,spelling: pre-1906 f
+verbs,152,da,opdage,form: the infinitive
+verbs,153,nl,desinfecteren,spelling: pre-1947 double vowel
+verbs,155,nl,onderscheiden tussen,spelling: pre-1947
+verbs,155,sv,skilja mellan,usage: åtskilja is formal; matches nb skille mellom
+verbs,156,nl,verdelen,spelling: pre-1947 double vowel
+verbs,157,sv,störa,meaning: oroa means worry; störa matches de stören and nl storen
+verbs,159,nl,delen,spelling: pre-1947 double vowel
+verbs,160,da,skilles,form: skille fra lacks the reflexive sense
+verbs,163,nl,tekenen,spelling: pre-1947 double vowel
+verbs,164,nl,dromen,spelling: pre-1947 double vowel
+verbs,165,de,sich anziehen,usage: sich ankleiden is formal
+verbs,165,nl,zich aankleden,spelling: pre-1947 double vowel
+verbs,165,sv,klä på sig,usage: kläda sig is dated
+verbs,171,da,tjene,usage: fortjene means deserve; matches nb tjene
+verbs,171,sv,tjäna,usage: förtjäna means deserve; matches nb tjene
+verbs,176,da,understrege,usage: matches nb understreke
+verbs,176,nl,benadrukken,usage: nadruk leggen op is wordy
+verbs,177,nl,legen,usage: ledigen is archaic; matches de leeren
+verbs,180,de,sich verloben mit,slip: berloben
+verbs,180,sv,förlova sig med,slip: förlovat is the participle
+verbs,183,da,undslippe,meaning: undvige means avoid; matches nb unnslippe
+verbs,183,sv,rymma,meaning: undvika means avoid
+verbs,188,sv,upphetsa,slip: uppega is not a word
+verbs,189,sv,utesluta,"usage: matches da udelukke, nb utelukke and nl uitsluiten"
+verbs,191,sv,ställa ut,usage: utställa is dated
+verbs,193,sv,förvänta sig,meaning: vänta means wait
+verbs,195,da,udnytte,meaning: udbytte is a noun (yield)
+verbs,195,sv,utnyttja,slip: utnyta
+verbs,197,da,slukke,usage: udslukke is dated
+verbs,197,de,löschen,usage: auslöschen is figurative
+verbs,197,nl,blussen,usage: uitdooven is pre-1947 and dated; matches af blus
+verbs,197,sv,släcka,usage: utsläcka is dated
+verbs,202,nl,voeren,meaning: voeden is nourish; animals are fed voer; matches af voer
+verbs,203,da,ernære,slip: (er) bracket
+verbs,203,de,ernähren,slip: (er) bracket
+verbs,203,nb,mate,slip: made
+verbs,204,da,føle sig,form: intransitive needs sig
+verbs,209,de,beenden,meaning: schließen means close
+verbs,209,nl,beëindigen,meaning: besluiten means decide; matches af beëindig
+verbs,211,nl,vissen,spelling: pre-1947
+verbs,213,sv,smickra,slip: smichra
+verbs,217,sv,vika,meaning: fålla means hem
+verbs,219,sv,förbjuda,spelling: förbjude is archaic
+verbs,224,de,einfrieren,usage: zum Gefrieren bringen is stilted
+verbs,228,sv,samlas,usage: församla sig is formal; matches nb samles
+verbs,230,sv,ge,usage: giva is archaic
+verbs,233,nl,regeren,spelling: pre-1947 double vowel
+verbs,241,de,hängen,usage: hangen is archaic
+verbs,245,sv,ha,usage: hava is archaic
+verbs,246,nl,horen,spelling: pre-1947 double vowel
+verbs,247,da,hjælpe,form: the infinitive
+verbs,258,nl,bezeren,spelling: pre-1947 double vowel
+verbs,259,de,beleuchten,usage: Licht machen is stilted
+verbs,261,sv,härma,usage: efterhärma is dated
+verbs,264,da,inkludere,meaning: indeslutte means enclose
+verbs,264,de,einschließen,spelling: ß
+verbs,264,sv,inkludera,slip: inneslutta; innesluta means enclose
+verbs,269,de,beleidigen,usage: beschimpfen means abuse; matches nl and af
+verbs,269,nl,beledigen,slip: belediging is the noun
+verbs,271,nl,interesseren,slip: belangstellen is not a verb
+verbs,275,da,invitere,usage: indbyde is formal; matches nb
+verbs,275,nl,uitnodigen,spelling: pre-1947 double vowel
+verbs,275,sv,bjuda in,usage: inbjuda is formal
+verbs,276,nl,verenigen,spelling: pre-1947 double vowel
+verbs,278,nl,beoordelen,spelling: pre-1947 double vowel
+verbs,281,nl,behouden,meaning: behoeden means protect
+verbs,282,de,treten,usage: mit dem Fusse stossen is stilted
+verbs,283,nl,doden,spelling: pre-1947 double vowel
+verbs,292,da,lede,cognate: matches nb lede and en lead
+verbs,292,nl,leiden,cognate: voeren means carry; leiden matches af lei and en lead
+verbs,292,sv,leda,cognate and usage: föra means carry; leda matches nb lede and en lead
+verbs,293,da,læne sig op ad,slip: leane
+verbs,294,nl,leren,spelling: pre-1947 double vowel
+verbs,295,sv,lämna efter sig,spelling: lemna is pre-1906
+verbs,296,nl,lenen,spelling: pre-1947 double vowel
+verbs,296,sv,låna ut,meaning: låna alone means borrow
+verbs,297,sv,hyra ut,usage: uthyra is formal
+verbs,300,de,sich hinlegen,usage: sich niederlegen is formal
+verbs,303,da,kunne lide,usage: kunne lide is the everyday form; lide is cognate with like
+verbs,303,de,mögen,usage: gern haben is less common
+verbs,303,nl,houden van,usage: gaarne hebben is dated
+verbs,305,nl,luisteren,usage: toehooren is pre-1947; luisteren matches af luister and en listen
+verbs,305,sv,lyssna på,usage: lyssna till is dated
+verbs,308,de,aufpassen auf,"usage: matches nl oppassen, af oppas and nb passe på"
+verbs,310,nl,kijken naar,usage: aanzien is dated
+verbs,311,sv,förlora,cognate: tappa means drop; förlora matches de verlieren and nl verliezen
+verbs,312,af,liefhê,cognate: bemin is literary; liefhê matches de lieben
+verbs,312,nl,liefhebben,cognate: beminnen is literary; liefhebben matches de lieben and en love
+verbs,315,da,tage fejl,spelling: post-1948 lower case
+verbs,315,sv,göra ett misstag,cognate: misstag matches en mistake and is mistök
+verbs,317,nl,fabriceren,spelling: pre-1947 double vowel
+verbs,318,nl,marcheren,spelling: pre-1947 double vowel
+verbs,319,nl,trouwen met,usage: huwen is formal
+verbs,320,de,sich paaren,form: reflexive
+verbs,324,nl,repareren,spelling: pre-1947 double vowel
+verbs,327,da,sørge,meaning: beklage means regret
+verbs,327,de,trauern,meaning: beklagen means lament or complain
+verbs,327,nl,rouwen,meaning: betreuren means regret
+verbs,327,sv,sörja,meaning: beklaga means regret; sörja matches nb sørge
+verbs,328,sv,flytta på,meaning: röra means touch or stir
+verbs,332,nl,nodig hebben,spelling: pre-1947
+verbs,336,nl,beledigen,spelling: pre-1947 double vowel
+verbs,338,sv,utelämna,spelling: lemna is pre-1906
+verbs,339,nl,openen,usage and cognate: matches en open
+verbs,343,nl,organiseren,spelling: pre-1947 double vowel
+verbs,348,nl,schillen,slip: schilderen means paint
+verbs,352,de,aufheben,usage: auflesen is dated
+verbs,362,sv,besitta,slip: besitte
+verbs,363,sv,skjuta upp,usage: uppskjuta is formal
+verbs,364,da,hælde,usage: øse means ladle
+verbs,364,sv,hälla,meaning: gjuta means cast (metal); matches nb helle and is hella
+verbs,365,sv,öva,meaning: praktisera means practise a profession; matches da and nb øve
+verbs,366,nl,prijzen,cognate: roemen means extol; prijzen matches af prys and en praise
+verbs,367,sv,be,usage: bedja is archaic
+verbs,369,sv,föredra,usage: föredraga is archaic
+verbs,372,sv,låtsas,usage: föregiva is archaic
+verbs,373,sv,förhindra,slip: hindre is Danish; matches da forhindre
+verbs,375,sv,dra fördel (av),usage: draga is archaic
+verbs,380,nl,protesteren,spelling: pre-1947 double vowel
+verbs,382,sv,ge ut,"usage: förlägga is formal; matches da udgive, nl uitgeven and nb utgi"
+verbs,383,sv,dra,usage: draga is archaic
+verbs,387,da,skubbe,usage: støde means bump
+verbs,387,de,schieben,usage: stoßen means bump; matches nb skyve
+verbs,387,nl,duwen,usage: stooten means bump
+verbs,387,sv,knuffa,usage: stöta means bump
+verbs,391,nl,citeren,spelling: pre-1947 double vowel
+verbs,392,de,regnen,slip: regen is the noun
+verbs,393,nl,reageren,spelling: pre-1947 double vowel
+verbs,395,sv,ta emot,usage: mottaga is archaic
+verbs,396,nl,reciteren,spelling: pre-1947 double vowel
+verbs,397,nl,herkennen,meaning: erkennen means acknowledge; matches af herken
+verbs,400,da,reflektere,usage: matches nb and en
+verbs,402,nl,spijt hebben,form: spijten is impersonal
+verbs,402,sv,ångra,usage: beklaga means be sorry for; ångra matches nb angre
+verbs,407,sv,förbli,usage: förbliva is archaic
+verbs,409,da,minde om,usage: erindre is formal; matches nb minne and is minna
+verbs,414,nl,lijken op,usage: gelijken is formal; matches af lyk op
+verbs,415,nl,reserveren,spelling: pre-1947 double vowel
+verbs,416,da,respektere,usage: agte is dated; matches nb
+verbs,416,de,respektieren,usage: achten is formal
+verbs,416,nl,respecteren,usage: achten is formal
+verbs,416,sv,respektera,usage: akta now means beware
+verbs,419,af,onthul,usage: matches nl onthullen and de enthüllen
+verbs,419,da,afsløre,usage: åbenbare is biblical
+verbs,419,nl,onthullen,usage: openbaren is biblical; matches de enthüllen
+verbs,419,sv,avslöja,usage: uppenbara is biblical; matches nb avsløre
+verbs,423,da,gøre oprør,slip: ejse
+verbs,423,sv,göra uppror,usage: matches nb gjøre opprør
+verbs,424,nl,belonen,spelling: pre-1947 double vowel
+verbs,426,da,have ret,spelling: hava and capital
+verbs,426,sv,ha rätt,usage: hava is archaic
+verbs,429,de,riskieren,usage: Gefahr laufen is wordy
+verbs,429,nl,riskeren,usage: gevaar loopen is pre-1947 and wordy
+verbs,435,nl,ruïneren,spelling: pre-1947 double vowel
+verbs,436,sv,springa,usage: löpa is formal; springa is everyday Swedish
+verbs,444,sv,klia,usage: riva means tear
+verbs,447,da,gennemsøge,usage: ransage is a body search
+verbs,447,nl,doorzoeken,usage: fouilleren is a body search; matches de durchsuchen
+verbs,447,sv,genomsöka,usage: ransaka is a body search; matches nb gjennomsøke
+verbs,453,nl,verkopen,spelling: pre-1947 double vowel
+verbs,455,nl,scheiden,usage: separeeren is pre-1947 and rare
+verbs,457,nl,serveren,spelling: pre-1947 double vowel
+verbs,460,nl,delen met,spelling: pre-1947 double vowel
+verbs,465,nl,tonen,spelling: pre-1947 double vowel
+verbs,466,de,schließen,spelling: ß
+verbs,467,de,einschließen,spelling: ß
+verbs,467,sv,stänga in,slip: instängd is the participle
+verbs,468,da,tage parti for,meaning: holde med means agree
+verbs,468,sv,ta parti för,meaning: hålla med means agree
+verbs,470,nl,ondertekenen,spelling: pre-1947 double vowel
+verbs,471,nl,betekenen,usage: beduiden is dated; matches af beteken
+verbs,478,da,løbe på skøjter,spelling: post-1948 lower case
+verbs,478,nl,schaatsen,usage: schaatsen rijden is dated
+verbs,485,sv,le,usage: småle is literary
+verbs,486,nl,roken,spelling: pre-1947 double vowel
+verbs,490,da,lægge i blød,meaning: bløde means bleed
+verbs,492,nl,bevuilen,usage: bezoedelen is literary; matches af bevuil
+verbs,493,sv,lösa,meaning: upplösa means dissolve
+verbs,497,da,bruge,usage: give ud is less common; matches nb bruke
+verbs,497,sv,spendera,usage: kasta ut means throw out
+verbs,501,sv,breda ut,usage: utbreda is formal
+verbs,504,nl,logeren,spelling: pre-1947 double vowel
+verbs,506,en,to stick (glue),slip: stock for stick
+verbs,512,sv,strejka,slip: swapped with stroke
+verbs,513,sv,stryka,slip: swapped with strike
+verbs,515,nl,studeren,spelling: pre-1947 double vowel
+verbs,516,sv,dra ifrån,usage: afdraga is archaic
+verbs,517,nl,slagen,usage: gelukken is archaic; matches af slaag
+verbs,521,sv,stödja,usage: understödja is formal
+verbs,523,sv,anta,usage: antaga is archaic
+verbs,526,sv,omge,usage: omgiva is archaic
+verbs,529,nl,zweten,spelling: pre-1947 double vowel
+verbs,535,sv,ta,usage: taga is archaic
+verbs,536,nl,wegnemen,slip: wegnemem
+verbs,536,sv,ta bort,usage: taga is archaic
+verbs,538,de,probieren,meaning: versuchen means try
+verbs,548,nl,gooien,usage: werpen is formal; matches af gooi
+verbs,553,sv,röra vid,usage: vidröra is formal
+verbs,558,sv,behandla,meaning: traktera means treat to food
+verbs,562,nl,onderstrepen,spelling: pre-1947 double vowel
+verbs,564,sv,företa,usage: företaga is archaic
+verbs,565,nl,zich uitkleden,spelling and usage
+verbs,567,de,umstoßen,spelling: ß
+verbs,567,nl,omstoten,spelling: pre-1947 double vowel
+verbs,567,sv,välta,usage: matches nb velte and is velta
+verbs,568,da,tisse,usage: lade vandet is dated
+verbs,568,nl,urineren,slip: urinieren is German
+verbs,568,sv,kissa,usage: kasta vatten is dated
+verbs,576,de,aufwachen,usage: erwachen is literary
+verbs,578,sv,vandra omkring,usage: fara omkring is dated
+verbs,581,nl,wassen,spelling: pre-1947
+verbs,582,nl,zich wassen,spelling: pre-1947
+verbs,584,nl,zwaaien,meaning: wenken means beckon; matches af waai
+verbs,587,nl,huilen,usage: weenen is literary; matches af huil
+verbs,588,da,veje,form: the infinitive
+verbs,594,nl,wensen,spelling: pre-1947
+verbs,597,nl,vereren,spelling: pre-1947 double vowel
+verbs,599,sv,packa in,usage: inpacka is dated
+verbs,601,da,have uret,spelling: post-1948 lower case
+verbs,601,sv,ha fel,usage: hava orätt is archaic
+verbs,603,sv,ge efter,usage: giva efter för is archaic
+adjectives,1,sv,duktig,usage and cognate: duglig is dated; duktig matches da dygtig and nb dyktig
+adjectives,5,de,lebendig,meaning: alive is lebendig; matches af lewendig
+adjectives,8,nl,boos,usage: toornig is archaic; boos matches de böse
+adjectives,8,sv,arg,usage: vred is literary in Swedish
+adjectives,9,sv,konstgjord,meaning: konstlad means affected
+adjectives,14,sv,vacker,usage: skön now means pleasant; vacker is beautiful
+adjectives,18,sv,blind,slip: blinda is the plural
+adjectives,26,af,sjarmant,usage: bekoorlik is literary
+adjectives,26,da,charmerende,usage: matches nb sjarmerende
+adjectives,26,de,charmant,usage: reizend is dated
+adjectives,26,nl,charmant,usage: bekoorlijk is literary
+adjectives,26,sv,charmig,usage: matches en charming
+adjectives,28,de,sauber,usage: rein means pure; sauber is the everyday word for clean
+adjectives,29,nl,helder,meaning: klaar means ready; clear weather is helder
+adjectives,31,nl,comfortabel,usage: behaagelijk is pre-1947 and dated
+adjectives,33,nb,uavbrutt,form: matches da uafbrudt and sv oavbruten
+adjectives,37,nl,dagelijks,spelling: -sch is pre-1947
+adjectives,48,da,beskidt,usage: beskidt is the everyday word
+adjectives,58,nl,oostelijk,meaning: oosters means oriental; matches the other compass adjectives
+adjectives,61,nl,leeg,usage: ledig is archaic; leeg matches af leeg and de leer
+adjectives,63,de,äußerst,spelling: ß
+adjectives,65,nl,vals,spelling: -sch is pre-1947
+adjectives,67,nl,vast,slip: vlug means quick; firm is vast
+adjectives,68,nl,snel,usage: spoedig means soon; snel matches de schnell
+adjectives,71,sv,kvinnlig,spelling: kvinlig
+adjectives,74,nl,buitenlands,spelling: -sch is pre-1947
+adjectives,77,nl,vers,spelling: -sch is pre-1947
+adjectives,86,de,groß,spelling: ß
+adjectives,95,sv,ihålig,"form: the adjective, not the adverb"
+adjectives,97,de,heiß,spelling: ß
+adjectives,98,sv,mänsklig,"form: the singular, not the plural"
+adjectives,102,sv,omöjlig,"form: the adjective, not the adverb"
+adjectives,103,de,fleißig,spelling: ß
+adjectives,104,de,innere,form: inner is not a free-standing form
+adjectives,107,de,wahnsinnig,usage: matches sv vansinnig; geistesgestört is clinical
+adjectives,108,nl,slim,usage: knap is shown for pretty; slim is the everyday word for clever
+adjectives,110,sv,rättvis,meaning: rättfärdig means righteous
+adjectives,111,nl,aardig,usage: goedig is rare
+adjectives,111,sv,snäll,usage: snäll is the everyday word; matches nb snill
+adjectives,114,de,faul,usage: träge means sluggish; faul is lazy
+adjectives,116,de,linke,form: link alone is slang for shady
+adjectives,121,sv,högljudd,slip: högjudd; ljud is cognate with loud
+adjectives,125,nl,getrouwd,usage: gehuwd is formal; matches af getroud
+adjectives,126,de,durchschnittlich,usage: matches da gennemsnitlig and nb gjennomsnittlig
+adjectives,126,sv,genomsnittlig,usage: medel is a prefix; matches da and nb
+adjectives,127,af,medies,form: mediese is the attributive form
+adjectives,129,nl,beweeglijk,usage: matches de beweglich and af beweeglik
+adjectives,132,nl,wederzijds,spelling: -sch is pre-1947
+adjectives,134,nl,smal,usage: nauw means tight; smal is narrow and matches the others
+adjectives,136,nl,nodig,spelling: noodig is pre-1947
+adjectives,138,nl,volgende,meaning: naast means beside
+adjectives,143,nl,enig,spelling: eenig is pre-1947
+adjectives,143,sv,enda,meaning: endast is the adverb only
+adjectives,147,de,äußere,form and spelling
+adjectives,147,nl,buitenste,form: buiten is the adverb; matches af buitenste
+adjectives,149,da,smertefuld,usage: matches nb smertefull
+adjectives,149,sv,smärtsam,slip: smärtful
+adjectives,152,sv,tålmodig,usage: talig is not a word; matches da and nb
+adjectives,161,sv,gravid,usage: havande is dated; matches nb gravid
+adjectives,163,nl,knap,usage: aardig means nice or kind
+adjectives,163,sv,söt,usage: vacker is beautiful; pretty is söt
+adjectives,164,de,hauptsächlich,"usage: matches sv huvudsaklig, da hovedsagelig and nl hoofdzakelijk"
+adjectives,165,sv,sannolik,"form: the adjective, not the adverb"
+adjectives,166,nl,trots,spelling: -sch is pre-1947
+adjectives,175,de,regelmäßig,spelling: ß
+adjectives,179,af,reg,usage and cognate: reg is the everyday word; matches de richtig and en right
+adjectives,180,de,rechte,form: the attributive adjective
+adjectives,183,de,rau,spelling: rauh is pre-1996
+adjectives,184,sv,rund,slip: runda is the plural or verb
+adjectives,187,da,trist,usage: bedrøvet is formal; matches nb trist
+adjectives,187,sv,ledsen,usage: bedrövad is formal
+adjectives,192,da,separat,usage: særskilt means special
+adjectives,192,sv,separat,usage: matches nb and en
+adjectives,193,sv,allvarlig,usage: matches da and nb alvorlig
+adjectives,194,de,flach,usage: untief is rare
+adjectives,197,sv,stängd,form: the adjective
+adjectives,198,da,genert,slip: vige is not an adjective
+adjectives,198,sv,blyg,usage: skygg is used of animals
+adjectives,199,sv,liknande,usage: matches da and nb lignende
+adjectives,202,sv,slank,"usage: smärt is dated; matches da, nl, de and nb"
+adjectives,211,da,speciel,usage: særegen means peculiar; matches nb spesiell
+adjectives,211,de,besondere,form: the attributive adjective
+adjectives,219,da,pludselig,form: the base form
+adjectives,223,de,süß,spelling: ß
+adjectives,227,sv,tjock,"form: the adjective, not the adverb"
+adjectives,237,nl,lelijk,spelling: leelijk is pre-1947
+adjectives,240,da,presserende,usage: indtrængende means insistent; matches nb
+adjectives,242,nl,ijdel,usage and cognate: verwaand means conceited; ijdel matches af ydel and de eitel
+adjectives,244,nl,waardevol,"usage and cognate: matches af waardevol, de wertvoll and sv värdefull"
+adjectives,246,da,vulgær,meaning: gemen now means mean
+adjectives,246,de,vulgär,meaning: gemein now means mean
+adjectives,246,sv,vulgär,meaning: gemen now means mean
+adjectives,249,sv,västlig,spelling: vesterlig
+adjectives,251,de,weiß,spelling: ß
+adjectives,252,nl,heel,usage and cognate: geheel is formal; heel matches af heel and en whole
+adjectives,254,da,forkert,usage: urigtig is formal
+adjectives,254,de,falsch,usage: unrichtig is formal
+adjectives,254,sv,fel,usage: oriktig is formal
+adjectives,255,nl,jaarlijks,spelling: -sch is pre-1947

@@ -96,6 +96,34 @@
     }
   },
   {
+    "id": "sparrow",
+    "tier": "core",
+    "gloss": "sparrow",
+    "forms": {
+      "en": "sparrow",
+      "sv": "sparv",
+      "da": "Spurv",
+      "nl": "mus",
+      "de": "Sperling",
+      "af": "mossie",
+      "nb": "spurv",
+      "is": "spörvi"
+    },
+    "rules": {
+      "de": [
+        "st-sht"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "stork",
     "tier": "core",
     "gloss": "stork",
@@ -148,6 +176,37 @@
       "de": "f",
       "nb": "c",
       "is": "m"
+    }
+  },
+  {
+    "id": "flea",
+    "tier": "core",
+    "gloss": "flea",
+    "forms": {
+      "en": "flea",
+      "sv": "loppa",
+      "da": "Loppe",
+      "nl": "vlo",
+      "de": "Floh",
+      "af": "vlooi",
+      "nb": "loppe",
+      "is": "fló"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -211,84 +270,6 @@
       ],
       "is": [
         "c-k"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "weasel",
-    "tier": "core",
-    "gloss": "weasel",
-    "forms": {
-      "en": "weasel",
-      "sv": "vessla",
-      "da": "Væsel",
-      "nl": "wezel",
-      "de": "Wiesel",
-      "af": "wesel",
-      "nb": "væsel",
-      "is": "hreysiköttur"
-    },
-    "rules": {
-      "sv": [
-        "w-v"
-      ],
-      "da": [
-        "w-v"
-      ],
-      "nb": [
-        "w-v"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "n",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "whale",
-    "tier": "core",
-    "gloss": "whale",
-    "forms": {
-      "en": "whale",
-      "sv": "valfisk",
-      "da": "Hval",
-      "nl": "walvisch",
-      "de": "Walfisch",
-      "af": "walvis",
-      "nb": "hval",
-      "is": "hvalur"
-    },
-    "rules": {
-      "da": [
-        "wh-hv"
-      ],
-      "nl": [
-        "wh-w"
-      ],
-      "de": [
-        "wh-w"
-      ],
-      "af": [
-        "wh-w"
-      ],
-      "nb": [
-        "wh-hv"
-      ],
-      "is": [
-        "wh-hv",
-        "is-ur"
       ]
     },
     "gender": {

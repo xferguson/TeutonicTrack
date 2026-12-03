@@ -1,195 +1,156 @@
 [
   {
-    "id": "to-cost",
+    "id": "to-keep-retain",
     "tier": "core",
-    "gloss": "to cost",
+    "gloss": "to keep (retain)",
     "forms": {
-      "en": "to cost",
-      "sv": "kosta",
-      "da": "koste",
-      "nl": "kosten",
-      "de": "kosten",
-      "af": "kos",
-      "nb": "koste",
-      "is": "kosta"
+      "en": "to keep (retain)",
+      "sv": "behålla",
+      "da": "beholde",
+      "nl": "behouden",
+      "de": "behalten",
+      "af": "behou",
+      "nb": "beholde",
+      "is": "halda"
+    }
+  },
+  {
+    "id": "to-be-born",
+    "tier": "core",
+    "gloss": "to be born",
+    "forms": {
+      "en": "to be born",
+      "sv": "vara född",
+      "da": "være født",
+      "nl": "geboren zijn",
+      "de": "geboren werden",
+      "af": "gebore wees",
+      "nb": "bli født",
+      "is": "fæðast"
+    }
+  },
+  {
+    "id": "to-look-after",
+    "tier": "core",
+    "gloss": "to look after",
+    "forms": {
+      "en": "to look after",
+      "sv": "se efter",
+      "da": "se efter",
+      "nl": "oppassen",
+      "de": "aufpassen auf",
+      "af": "oppas",
+      "nb": "passe på",
+      "is": "gæta"
+    }
+  },
+  {
+    "id": "to-pull",
+    "tier": "core",
+    "gloss": "to pull",
+    "forms": {
+      "en": "to pull",
+      "sv": "dra",
+      "da": "trække",
+      "nl": "trekken",
+      "de": "ziehen",
+      "af": "trek",
+      "nb": "trekke",
+      "is": "toga"
+    }
+  },
+  {
+    "id": "to-sell",
+    "tier": "core",
+    "gloss": "to sell",
+    "forms": {
+      "en": "to sell",
+      "sv": "sälja",
+      "da": "sælge",
+      "nl": "verkopen",
+      "de": "verkaufen",
+      "af": "verkoop",
+      "nb": "selge",
+      "is": "selja"
     },
     "rules": {
       "sv": [
-        "c-k",
+        "e-ae",
         "lost-endings"
       ],
       "da": [
-        "c-k",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-be-worth",
+    "tier": "core",
+    "gloss": "to be worth",
+    "forms": {
+      "en": "to be worth",
+      "sv": "vara värd",
+      "da": "være værd",
+      "nl": "waard zijn",
+      "de": "wert sein",
+      "af": "werd wees",
+      "nb": "være verd",
+      "is": "vera þess virði"
+    }
+  },
+  {
+    "id": "to-travel",
+    "tier": "core",
+    "gloss": "to travel",
+    "forms": {
+      "en": "to travel",
+      "sv": "resa",
+      "da": "rejse",
+      "nl": "reizen",
+      "de": "reisen",
+      "af": "reis",
+      "nb": "reise",
+      "is": "ferðast"
+    }
+  },
+  {
+    "id": "to-fall",
+    "tier": "core",
+    "gloss": "to fall",
+    "forms": {
+      "en": "to fall",
+      "sv": "falla",
+      "da": "falde",
+      "nl": "vallen",
+      "de": "fallen",
+      "af": "val",
+      "nb": "falle",
+      "is": "falla"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
         "lost-endings"
       ],
       "nl": [
-        "c-k",
+        "f-v",
         "lost-endings"
       ],
       "de": [
-        "c-k",
         "lost-endings"
       ],
       "af": [
-        "c-k",
-        "st-s"
+        "f-v"
       ],
       "nb": [
-        "c-k",
-        "lost-endings"
-      ],
-      "is": [
-        "c-k",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-beat",
-    "tier": "core",
-    "gloss": "to beat",
-    "forms": {
-      "en": "to beat",
-      "sv": "slå",
-      "da": "slå",
-      "nl": "slaan",
-      "de": "schlagen",
-      "af": "slaan",
-      "nb": "slå",
-      "is": "berja"
-    }
-  },
-  {
-    "id": "to-change-intrans",
-    "tier": "core",
-    "gloss": "to change (intrans.)",
-    "forms": {
-      "en": "to change (intrans.)",
-      "sv": "förändras",
-      "da": "forandre sig",
-      "nl": "veranderen",
-      "de": "sich verändern",
-      "af": "verander",
-      "nb": "endre seg",
-      "is": "breytast"
-    }
-  },
-  {
-    "id": "to-hit",
-    "tier": "core",
-    "gloss": "to hit",
-    "forms": {
-      "en": "to hit",
-      "sv": "träffa",
-      "da": "træffe",
-      "nl": "treffen",
-      "de": "treffen",
-      "af": "tref",
-      "nb": "treffe",
-      "is": "slá"
-    }
-  },
-  {
-    "id": "to-carry",
-    "tier": "core",
-    "gloss": "to carry",
-    "forms": {
-      "en": "to carry",
-      "sv": "bära",
-      "da": "bære",
-      "nl": "dragen",
-      "de": "tragen",
-      "af": "dra",
-      "nb": "bære",
-      "is": "bera"
-    }
-  },
-  {
-    "id": "drink",
-    "tier": "core",
-    "gloss": "to drink",
-    "forms": {
-      "en": "to drink",
-      "sv": "dricka",
-      "da": "drikke",
-      "nl": "drinken",
-      "de": "trinken",
-      "af": "drink",
-      "nb": "drikke",
-      "is": "drekka"
-    },
-    "rules": {
-      "sv": [
-        "nk-kk",
-        "lost-endings"
-      ],
-      "da": [
-        "nk-kk",
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "d-t",
-        "lost-endings"
-      ],
-      "nb": [
-        "nk-kk",
-        "lost-endings"
-      ],
-      "is": [
-        "nk-kk",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-show",
-    "tier": "core",
-    "gloss": "to show",
-    "forms": {
-      "en": "to show",
-      "sv": "visa",
-      "da": "vise",
-      "nl": "toonen",
-      "de": "zeigen",
-      "af": "wys",
-      "nb": "vise",
-      "is": "sýna"
-    },
-    "rules": {
-      "de": [
-        "aw-g"
-      ]
-    }
-  },
-  {
-    "id": "to-meet",
-    "tier": "core",
-    "gloss": "to meet",
-    "forms": {
-      "en": "to meet",
-      "sv": "möta",
-      "da": "møde",
-      "nl": "ontmoeten",
-      "de": "begegnen",
-      "af": "ontmoet",
-      "nb": "møte",
-      "is": "hitta"
-    },
-    "rules": {
-      "sv": [
-        "ee-umlaut",
-        "lost-endings"
-      ],
-      "da": [
-        "ee-umlaut",
-        "t-d",
-        "lost-endings"
-      ],
-      "nb": [
-        "ee-umlaut",
         "lost-endings"
       ],
       "is": [

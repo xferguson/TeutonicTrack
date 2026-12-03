@@ -1,5 +1,49 @@
 [
   {
+    "id": "ireland",
+    "tier": "core",
+    "gloss": "Ireland",
+    "forms": {
+      "en": "Ireland",
+      "sv": "Irland",
+      "da": "Irland",
+      "nl": "Ierland",
+      "de": "Irland",
+      "af": "Ierland",
+      "nb": "Irland",
+      "is": "Írland"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "holland",
+    "tier": "core",
+    "gloss": "Holland",
+    "forms": {
+      "en": "Holland",
+      "sv": "Holland",
+      "da": "Holland",
+      "nl": "Holland",
+      "de": "Holland",
+      "af": "Holland",
+      "nb": "Holland",
+      "is": "Holland"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
     "id": "portugal",
     "tier": "core",
     "gloss": "Portugal",
@@ -91,28 +135,6 @@
     }
   },
   {
-    "id": "brazil",
-    "tier": "core",
-    "gloss": "Brazil",
-    "forms": {
-      "en": "Brazil",
-      "sv": "Brasilien",
-      "da": "Brasilien",
-      "nl": "Brazilie",
-      "de": "Brasilien",
-      "af": "Brasilië",
-      "nb": "Brasil",
-      "is": "Brasilía"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
     "id": "argentina",
     "tier": "core",
     "gloss": "Argentina",
@@ -191,28 +213,6 @@
       "af": "Italianer",
       "nb": "italiener",
       "is": "Ítali"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "a-european",
-    "tier": "core",
-    "gloss": "a European",
-    "forms": {
-      "en": "a European",
-      "sv": "en europé",
-      "da": "en Europæer",
-      "nl": "een Europeaan",
-      "de": "ein Europäer",
-      "af": "Europeër",
-      "nb": "europeer",
-      "is": "Evrópubúi"
     },
     "gender": {
       "sv": "c",

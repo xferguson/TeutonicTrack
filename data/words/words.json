@@ -104,7 +104,7 @@
     "text": "bakom"
    },
    "da": {
-    "text": "bagefter"
+    "text": "bagved"
    },
    "nl": {
     "text": "achter"
@@ -173,7 +173,7 @@
     "text": "naar beneden"
    },
    "de": {
-    "text": "hinab"
+    "text": "nach unten"
    },
    "af": {
     "text": "af"
@@ -195,10 +195,10 @@
     "text": "elsewhere"
    },
    "sv": {
-    "text": "annorstädes"
+    "text": "annanstans"
    },
    "da": {
-    "text": "andetstets"
+    "text": "andetsteds"
    },
    "nl": {
     "text": "elders"
@@ -537,7 +537,7 @@
     "text": "nowhere"
    },
    "sv": {
-    "text": "ingenstädes"
+    "text": "ingenstans"
    },
    "da": {
     "text": "intetsteds"
@@ -608,7 +608,7 @@
     "text": "buiten"
    },
    "de": {
-    "text": "draussen"
+    "text": "draußen"
    },
    "af": {
     "text": "buite"
@@ -661,7 +661,7 @@
     "text": "somewhere"
    },
    "sv": {
-    "text": "någonstädes"
+    "text": "någonstans"
    },
    "da": {
     "text": "nogensteds"
@@ -794,7 +794,7 @@
     "text": "door"
    },
    "de": {
-    "text": "hindurch"
+    "text": "durch"
    },
    "af": {
     "text": "deur"
@@ -909,7 +909,7 @@
     "text": "upward"
    },
    "sv": {
-    "text": "uppät"
+    "text": "uppåt"
    },
    "da": {
     "text": "opad"
@@ -977,7 +977,7 @@
     "text": "igen"
    },
    "nl": {
-    "text": "weder"
+    "text": "weer"
    },
    "de": {
     "text": "wieder"
@@ -1042,7 +1042,7 @@
     "text": "reeds"
    },
    "de": {
-    "text": "schon"
+    "text": "bereits"
    },
    "af": {
     "text": "reeds"
@@ -1101,10 +1101,10 @@
     "text": "så snart som"
    },
    "nl": {
-    "text": "zoodra als"
+    "text": "zodra"
    },
    "de": {
-    "text": "so bald als"
+    "text": "sobald"
    },
    "af": {
     "text": "sodra"
@@ -1132,7 +1132,7 @@
     "text": "først"
    },
    "nl": {
-    "text": "vooreerst"
+    "text": "eerst"
    },
    "de": {
     "text": "zuerst"
@@ -1194,7 +1194,7 @@
     "text": "straks"
    },
    "nl": {
-    "text": "terstond"
+    "text": "meteen"
    },
    "de": {
     "text": "sofort"
@@ -1219,7 +1219,7 @@
     "text": "at present"
    },
    "sv": {
-    "text": "närvarande"
+    "text": "för närvarande"
    },
    "da": {
     "text": "nu for Tiden"
@@ -1343,7 +1343,7 @@
     "text": "formerly"
    },
    "sv": {
-    "text": "fordom"
+    "text": "förr"
    },
    "da": {
     "text": "forhen"
@@ -1374,7 +1374,7 @@
     "text": "from time to time"
    },
    "sv": {
-    "text": "tid eften annan"
+    "text": "från tid till annan"
    },
    "da": {
     "text": "fra Tid til anden"
@@ -1405,16 +1405,16 @@
     "text": "in future"
    },
    "sv": {
-    "text": "framdeles"
+    "text": "i framtiden"
    },
    "da": {
     "text": "i Fremtiden"
    },
    "nl": {
-    "text": "toekomstig"
+    "text": "in de toekomst"
    },
    "de": {
-    "text": "zukünftig"
+    "text": "in Zukunft"
    },
    "af": {
     "text": "in die toekoms"
@@ -1436,7 +1436,7 @@
     "text": "in the evening"
    },
    "sv": {
-    "text": "i afton"
+    "text": "på kvällen"
    },
    "da": {
     "text": "om Aftenen"
@@ -1467,7 +1467,7 @@
     "text": "in the morning"
    },
    "sv": {
-    "text": "i morgen"
+    "text": "på morgonen"
    },
    "da": {
     "text": "om Morgenen"
@@ -1622,13 +1622,13 @@
     "text": "meanwhile"
    },
    "sv": {
-    "text": "emellertid"
+    "text": "under tiden"
    },
    "da": {
-    "text": "imitlertid"
+    "text": "i mellemtiden"
    },
    "nl": {
-    "text": "intusschen"
+    "text": "intussen"
    },
    "de": {
     "text": "inzwischen"
@@ -1721,7 +1721,7 @@
     "text": "næste Uge"
    },
    "nl": {
-    "text": "aanstaande week"
+    "text": "volgende week"
    },
    "de": {
     "text": "nächste Woche"
@@ -1746,7 +1746,7 @@
     "text": "not yet"
    },
    "sv": {
-    "text": "ännu icke"
+    "text": "inte ännu"
    },
    "da": {
     "text": "endnu ikke"
@@ -1845,7 +1845,7 @@
     "text": "ofte"
    },
    "nl": {
-    "text": "dikwijls"
+    "text": "vaak"
    },
    "de": {
     "text": "oft"
@@ -1870,7 +1870,7 @@
     "text": "once"
    },
    "sv": {
-    "text": "engång"
+    "text": "en gång"
    },
    "da": {
     "text": "en Gang"
@@ -1879,7 +1879,7 @@
     "text": "eens"
    },
    "de": {
-    "text": "einst"
+    "text": "einmal"
    },
    "af": {
     "text": "eenkeer"
@@ -1932,7 +1932,7 @@
     "text": "repeatedly"
    },
    "sv": {
-    "text": "gång pa gång"
+    "text": "gång på gång"
    },
    "da": {
     "text": "gentagne Gange"
@@ -1997,7 +1997,7 @@
     "text": "ibland"
    },
    "da": {
-    "text": "untertiden"
+    "text": "sommetider"
    },
    "nl": {
     "text": "soms"
@@ -2031,7 +2031,7 @@
     "text": "snart"
    },
    "nl": {
-    "text": "spoedig"
+    "text": "gauw"
    },
    "de": {
     "text": "bald"
@@ -2243,7 +2243,7 @@
     "text": "this evening"
    },
    "sv": {
-    "text": "i afton"
+    "text": "i kväll"
    },
    "da": {
     "text": "iaften"
@@ -2311,7 +2311,7 @@
     "text": "idag"
    },
    "nl": {
-    "text": "heden"
+    "text": "vandaag"
    },
    "de": {
     "text": "heute"
@@ -2367,7 +2367,7 @@
     "text": "tomorrow evening"
    },
    "sv": {
-    "text": "i morgon afton"
+    "text": "i morgon kväll"
    },
    "da": {
     "text": "i Morgen Aften"
@@ -2441,7 +2441,7 @@
     "text": "heute nacht"
    },
    "af": {
-    "text": "vanaand"
+    "text": "vannag"
    },
    "nb": {
     "text": "i natt"
@@ -2460,7 +2460,7 @@
     "text": "weekly"
    },
    "sv": {
-    "text": "engång i veckan"
+    "text": "en gång i veckan"
    },
    "da": {
     "text": "ugentlig"
@@ -2801,7 +2801,7 @@
     "text": "a little"
    },
    "sv": {
-    "text": "en smula"
+    "text": "lite"
    },
    "da": {
     "text": "lidt"
@@ -2810,7 +2810,7 @@
     "text": "een beetje"
    },
    "de": {
-    "text": "ein wenig"
+    "text": "ein bisschen"
    },
    "af": {
     "text": "'n bietjie"
@@ -2894,7 +2894,7 @@
     "text": "apparently"
    },
    "sv": {
-    "text": "synbarligen"
+    "text": "tydligen"
    },
    "da": {
     "text": "tilsyneladende"
@@ -2928,7 +2928,7 @@
     "text": "faktiskt"
    },
    "da": {
-    "text": "i Virkeligheden"
+    "text": "faktisk"
    },
    "nl": {
     "text": "feitelijk"
@@ -2962,7 +2962,7 @@
     "text": "ligeså meget"
    },
    "nl": {
-    "text": "zooveel"
+    "text": "zoveel"
    },
    "de": {
     "text": "so viel"
@@ -3204,16 +3204,16 @@
     "text": "by the way"
    },
    "sv": {
-    "text": "i förbigående"
+    "text": "förresten"
    },
    "da": {
-    "text": "apropos for Resten"
+    "text": "for resten"
    },
    "nl": {
-    "text": "à propos"
+    "text": "trouwens"
    },
    "de": {
-    "text": "beiläufig gesagt"
+    "text": "übrigens"
    },
    "af": {
     "text": "terloops"
@@ -3222,7 +3222,7 @@
     "text": "forresten"
    },
    "is": {
-    "text": "í framhjáhlaupi"
+    "text": "meðal annarra orða"
    }
   }
  },
@@ -3235,7 +3235,7 @@
     "text": "chiefly"
    },
    "sv": {
-    "text": "havudsakligen"
+    "text": "huvudsakligen"
    },
    "da": {
     "text": "hovedsagelig"
@@ -3365,7 +3365,7 @@
     "text": "let"
    },
    "nl": {
-    "text": "licht"
+    "text": "makkelijk"
    },
    "de": {
     "text": "leicht"
@@ -3399,7 +3399,7 @@
     "text": "genoeg"
    },
    "de": {
-    "text": "genügend"
+    "text": "genug"
    },
    "af": {
     "text": "genoeg"
@@ -3514,7 +3514,7 @@
     "text": "extraordinarily"
    },
    "sv": {
-    "text": "utomordentlig"
+    "text": "utomordentligt"
    },
    "da": {
     "text": "overordentlig"
@@ -3523,7 +3523,7 @@
     "text": "buitengewoon"
    },
    "de": {
-    "text": "ungewöhnlich"
+    "text": "außerordentlich"
    },
    "af": {
     "text": "buitengewoon"
@@ -3607,13 +3607,13 @@
     "text": "gradually"
    },
    "sv": {
-    "text": "småningom"
+    "text": "gradvis"
    },
    "da": {
     "text": "gradvis"
    },
    "nl": {
-    "text": "trapsgewijze"
+    "text": "geleidelijk"
    },
    "de": {
     "text": "allmählich"
@@ -3700,7 +3700,7 @@
     "text": "indeed"
    },
    "sv": {
-    "text": "faktisk"
+    "text": "faktiskt"
    },
    "da": {
     "text": "faktisk"
@@ -3861,7 +3861,7 @@
     "text": "nej"
    },
    "nl": {
-    "text": "neen"
+    "text": "nee"
    },
    "de": {
     "text": "nein"
@@ -3923,10 +3923,10 @@
     "text": "slet ikke"
    },
    "nl": {
-    "text": "in't geheel niet"
+    "text": "helemaal niet"
    },
    "de": {
-    "text": "durchaus nicht"
+    "text": "gar nicht"
    },
    "af": {
     "text": "glad nie"
@@ -3979,7 +3979,7 @@
     "text": "obviously"
    },
    "sv": {
-    "text": "påtagligen"
+    "text": "uppenbarligen"
    },
    "da": {
     "text": "øjensynlig"
@@ -4047,7 +4047,7 @@
     "text": "kun"
    },
    "nl": {
-    "text": "slechts"
+    "text": "alleen"
    },
    "de": {
     "text": "nur"
@@ -4227,13 +4227,13 @@
     "text": "quickly"
    },
    "sv": {
-    "text": "raskt"
+    "text": "snabbt"
    },
    "da": {
     "text": "hurtigt"
    },
    "nl": {
-    "text": "gauw"
+    "text": "snel"
    },
    "de": {
     "text": "schnell"
@@ -4307,7 +4307,7 @@
     "text": "virkelig"
    },
    "is": {
-    "text": "í alvöru"
+    "text": "virkilega"
    }
   }
  },
@@ -4335,7 +4335,7 @@
     "text": "stadig"
    },
    "nb": {
-    "text": "sakte"
+    "text": "langsomt"
    },
    "is": {
     "text": "hægt"
@@ -4357,7 +4357,7 @@
     "text": "så"
    },
    "nl": {
-    "text": "zoo"
+    "text": "zo"
    },
    "de": {
     "text": "so"
@@ -4391,7 +4391,7 @@
     "text": "des te beter"
    },
    "de": {
-    "text": "um so besser"
+    "text": "umso besser"
    },
    "af": {
     "text": "soveel te beter"
@@ -4413,16 +4413,16 @@
     "text": "so to speak"
    },
    "sv": {
-    "text": "så at såga"
+    "text": "så att säga"
    },
    "da": {
     "text": "så at sige"
    },
    "nl": {
-    "text": "om zoo te zeggen"
+    "text": "om zo te zeggen"
    },
    "de": {
-    "text": "so zu sagen"
+    "text": "sozusagen"
    },
    "af": {
     "text": "so te sê"
@@ -4599,16 +4599,16 @@
     "text": "unfortunately"
    },
    "sv": {
-    "text": "olyckligen"
+    "text": "tyvärr"
    },
    "da": {
-    "text": "ulykkeligvis"
+    "text": "desværre"
    },
    "nl": {
-    "text": "bij ongeluk"
+    "text": "helaas"
    },
    "de": {
-    "text": "zum Unglück"
+    "text": "leider"
    },
    "af": {
     "text": "ongelukkig"
@@ -5008,8 +5008,8 @@
     "gender": "c"
    },
    "de": {
-    "text": "Gebüsch",
-    "gender": "n"
+    "text": "Busch",
+    "gender": "m"
    },
    "af": {
     "text": "bos"
@@ -5486,7 +5486,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "bosch",
+    "text": "bos",
     "gender": "n"
    },
    "de": {
@@ -5687,7 +5687,7 @@
    },
    "is": {
     "text": "heiði",
-    "gender": "n"
+    "gender": "f"
    }
   }
  },
@@ -5756,7 +5756,7 @@
     "text": "heuwel"
    },
    "nb": {
-    "text": "ås",
+    "text": "haug",
     "gender": "c"
    },
    "is": {
@@ -6107,16 +6107,16 @@
     "text": "mud"
    },
    "sv": {
-    "text": "mudder",
-    "gender": "n"
+    "text": "gyttja",
+    "gender": "c"
    },
    "da": {
-    "text": "Dynd",
+    "text": "Mudder",
     "gender": "n"
    },
    "nl": {
-    "text": "slijk",
-    "gender": "n"
+    "text": "modder",
+    "gender": "c"
    },
    "de": {
     "text": "Schlamm",
@@ -6255,7 +6255,7 @@
     "text": "plain"
    },
    "sv": {
-    "text": "slät",
+    "text": "slätt",
     "gender": "c"
    },
    "da": {
@@ -6556,7 +6556,7 @@
    },
    "da": {
     "text": "Skygge",
-    "gender": "n"
+    "gender": "c"
    },
    "nl": {
     "text": "schaduw",
@@ -7082,7 +7082,7 @@
     "gender": "n"
    },
    "de": {
-    "text": "Süsswasser",
+    "text": "Süßwasser",
     "gender": "n"
    },
    "af": {
@@ -7181,7 +7181,7 @@
     "text": "wave"
    },
    "sv": {
-    "text": "bölja",
+    "text": "våg",
     "gender": "c"
    },
    "da": {
@@ -7592,8 +7592,8 @@
     "gender": "c"
    },
    "da": {
-    "text": "Legeme",
-    "gender": "n"
+    "text": "Krop",
+    "gender": "c"
    },
    "nl": {
     "text": "lichaam",
@@ -7629,7 +7629,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Knokkel",
+    "text": "Knogle",
     "gender": "c"
    },
    "nl": {
@@ -7699,7 +7699,7 @@
     "text": "breath"
    },
    "sv": {
-    "text": "ande",
+    "text": "andning",
     "gender": "c"
    },
    "da": {
@@ -8148,7 +8148,7 @@
    },
    "da": {
     "text": "Ansigt",
-    "gender": "c"
+    "gender": "n"
    },
    "nl": {
     "text": "gezicht",
@@ -8262,7 +8262,7 @@
     "gender": "n"
    },
    "nl": {
-    "text": "vleesch",
+    "text": "vlees",
     "gender": "n"
    },
    "de": {
@@ -8303,7 +8303,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Fuss",
+    "text": "Fuß",
     "gender": "m"
    },
    "af": {
@@ -8373,7 +8373,7 @@
     "gender": "n"
    },
    "nl": {
-    "text": "tandvleesch",
+    "text": "tandvlees",
     "gender": "n"
    },
    "de": {
@@ -8551,7 +8551,7 @@
    },
    "sv": {
     "text": "hjärta",
-    "gender": "c"
+    "gender": "n"
    },
    "da": {
     "text": "Hjerte",
@@ -8559,7 +8559,7 @@
    },
    "nl": {
     "text": "hart",
-    "gender": "c"
+    "gender": "n"
    },
    "de": {
     "text": "Herz",
@@ -8699,7 +8699,7 @@
     "text": "jaw"
    },
    "sv": {
-    "text": "käft",
+    "text": "käke",
     "gender": "c"
    },
    "da": {
@@ -9328,12 +9328,12 @@
     "text": "skin"
    },
    "sv": {
-    "text": "skinn",
-    "gender": "n"
+    "text": "hud",
+    "gender": "c"
    },
    "da": {
-    "text": "Skind",
-    "gender": "n"
+    "text": "Hud",
+    "gender": "c"
    },
    "nl": {
     "text": "huid",
@@ -9377,7 +9377,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Fussohle",
+    "text": "Fußsohle",
     "gender": "f"
    },
    "af": {
@@ -9410,7 +9410,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "ruggegraat",
+    "text": "ruggengraat",
     "gender": "c"
    },
    "de": {
@@ -9525,7 +9525,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Schenkel",
+    "text": "Oberschenkel",
     "gender": "m"
    },
    "af": {
@@ -10114,7 +10114,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "tor",
+    "text": "kever",
     "gender": "c"
    },
    "de": {
@@ -11002,7 +11002,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "visch",
+    "text": "vis",
     "gender": "c"
    },
    "de": {
@@ -11039,7 +11039,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "vloo",
+    "text": "vlo",
     "gender": "c"
    },
    "de": {
@@ -11150,7 +11150,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "kikvorsch",
+    "text": "kikker",
     "gender": "c"
    },
    "de": {
@@ -11919,7 +11919,7 @@
     "text": "moth"
    },
    "sv": {
-    "text": "nattfjäril",
+    "text": "mal",
     "gender": "c"
    },
    "da": {
@@ -11956,7 +11956,7 @@
     "text": "mouse"
    },
    "sv": {
-    "text": "råtta",
+    "text": "mus",
     "gender": "c"
    },
    "da": {
@@ -12042,7 +12042,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Ochs",
+    "text": "Ochse",
     "gender": "m"
    },
    "af": {
@@ -12326,7 +12326,7 @@
     "text": "plaice"
    },
    "sv": {
-    "text": "flundra",
+    "text": "rödspätta",
     "gender": "c"
    },
    "da": {
@@ -12778,7 +12778,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "musch",
+    "text": "mus",
     "gender": "c"
    },
    "de": {
@@ -13177,7 +13177,7 @@
     "text": "whale"
    },
    "sv": {
-    "text": "valfisk",
+    "text": "val",
     "gender": "c"
    },
    "da": {
@@ -13185,11 +13185,11 @@
     "gender": "c"
    },
    "nl": {
-    "text": "walvisch",
+    "text": "walvis",
     "gender": "c"
    },
    "de": {
-    "text": "Walfisch",
+    "text": "Wal",
     "gender": "m"
    },
    "af": {
@@ -13444,7 +13444,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "esch",
+    "text": "es",
     "gender": "c"
    },
    "de": {
@@ -13788,7 +13788,7 @@
     "text": "aalbessie"
    },
    "nb": {
-    "text": "ribs",
+    "text": "rips",
     "gender": "c"
    },
    "is": {
@@ -13991,20 +13991,20 @@
     "text": "grapes"
    },
    "sv": {
-    "text": "vindruva",
-    "gender": "c"
+    "text": "vindruvor",
+    "plural": true
    },
    "da": {
-    "text": "Vindrue",
-    "gender": "c"
+    "text": "Vindruer",
+    "plural": true
    },
    "nl": {
-    "text": "druif",
-    "gender": "c"
+    "text": "druiven",
+    "plural": true
    },
    "de": {
     "text": "Trauben",
-    "gender": "f"
+    "plural": true
    },
    "af": {
     "text": "druiwe",
@@ -14103,8 +14103,8 @@
     "text": "larch"
    },
    "sv": {
-    "text": "lärkträd",
-    "gender": "n"
+    "text": "lärk",
+    "gender": "c"
    },
    "da": {
     "text": "Lærk",
@@ -14363,7 +14363,7 @@
    },
    "sv": {
     "text": "päron",
-    "plural": true
+    "gender": "n"
    },
    "da": {
     "text": "Pære",
@@ -14732,7 +14732,7 @@
     "text": "vine"
    },
    "sv": {
-    "text": "vinstockar",
+    "text": "vinranka",
     "gender": "c"
    },
    "da": {
@@ -14962,11 +14962,12 @@
     "gender": "c"
    },
    "nl": {
-    "text": "Brusselsch spruitje",
-    "gender": "c"
+    "text": "spruitjes",
+    "plural": true
    },
    "de": {
-    "text": "Der Rosenkohl"
+    "text": "Rosenkohl",
+    "gender": "m"
    },
    "af": {
     "text": "spruitjies",
@@ -15706,7 +15707,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Stengel",
+    "text": "Stängel",
     "gender": "m"
    },
    "af": {
@@ -15768,7 +15769,7 @@
     "text": "wheat"
    },
    "sv": {
-    "text": "hvete",
+    "text": "vete",
     "gender": "n"
    },
    "da": {
@@ -15813,8 +15814,8 @@
     "gender": "c"
    },
    "nl": {
-    "text": "allooi",
-    "gender": "n"
+    "text": "legering",
+    "gender": "c"
    },
    "de": {
     "text": "Legierung",
@@ -16035,7 +16036,7 @@
     "gender": "n"
    },
    "nl": {
-    "text": "kool",
+    "text": "steenkool",
     "gender": "c"
    },
    "de": {
@@ -17174,19 +17175,19 @@
     "text": "fountain"
    },
    "sv": {
-    "text": "brunn",
+    "text": "fontän",
     "gender": "c"
    },
    "da": {
-    "text": "Brønd",
-    "gender": "c"
+    "text": "Springvand",
+    "gender": "n"
    },
    "nl": {
     "text": "fontein",
     "gender": "c"
    },
    "de": {
-    "text": "Brunnen",
+    "text": "Springbrunnen",
     "gender": "m"
    },
    "af": {
@@ -17219,7 +17220,7 @@
     "gender": "n"
    },
    "nl": {
-    "text": "hospitaal",
+    "text": "ziekenhuis",
     "gender": "n"
    },
    "de": {
@@ -17438,7 +17439,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Torv",
+    "text": "Marked",
     "gender": "n"
    },
    "nl": {
@@ -17471,15 +17472,15 @@
     "text": "monument"
    },
    "sv": {
-    "text": "minnesvård",
-    "gender": "c"
+    "text": "monument",
+    "gender": "n"
    },
    "da": {
     "text": "Monument",
     "gender": "n"
    },
    "nl": {
-    "text": "gedenkteeken",
+    "text": "monument",
     "gender": "n"
    },
    "de": {
@@ -17559,8 +17560,8 @@
     "gender": "n"
    },
    "de": {
-    "text": "Trottoir",
-    "gender": "n"
+    "text": "Bürgersteig",
+    "gender": "m"
    },
    "af": {
     "text": "sypaadjie"
@@ -17695,7 +17696,7 @@
     "text": "public toilets"
    },
    "sv": {
-    "text": "toilet",
+    "text": "offentlig toalett",
     "gender": "c"
    },
    "da": {
@@ -17707,8 +17708,8 @@
     "gender": "n"
    },
    "de": {
-    "text": "Abort",
-    "gender": "m"
+    "text": "öffentliche Toilette",
+    "gender": "f"
    },
    "af": {
     "text": "openbare toilet"
@@ -17733,7 +17734,7 @@
     "gloss": "highway"
    },
    "sv": {
-    "text": "lands väg",
+    "text": "landsväg",
     "gender": "c"
    },
    "da": {
@@ -17745,7 +17746,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Landstrasse",
+    "text": "Landstraße",
     "gender": "f"
    },
    "af": {
@@ -17856,7 +17857,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Strasse",
+    "text": "Straße",
     "gender": "f"
    },
    "af": {
@@ -18029,7 +18030,7 @@
     "text": "town hall"
    },
    "sv": {
-    "text": "rådshus",
+    "text": "rådhus",
     "gender": "n"
    },
    "da": {
@@ -18177,7 +18178,7 @@
     "text": "boy"
    },
    "sv": {
-    "text": "gosse",
+    "text": "pojke",
     "gender": "c"
    },
    "da": {
@@ -18214,15 +18215,15 @@
     "text": "brother"
    },
    "sv": {
-    "text": "broder",
+    "text": "bror",
     "gender": "c"
    },
    "da": {
-    "text": "Broder",
+    "text": "Bror",
     "gender": "c"
    },
    "nl": {
-    "text": "broeder",
+    "text": "broer",
     "gender": "c"
    },
    "de": {
@@ -18259,8 +18260,8 @@
     "plural": true
    },
    "nl": {
-    "text": "broers en zusters",
-    "gender": "c"
+    "text": "broers en zussen",
+    "plural": true
    },
    "de": {
     "text": "Geschwister",
@@ -18552,11 +18553,11 @@
     "text": "father"
    },
    "sv": {
-    "text": "fader",
+    "text": "far",
     "gender": "c"
    },
    "da": {
-    "text": "Fader",
+    "text": "Far",
     "gender": "c"
    },
    "nl": {
@@ -18668,7 +18669,7 @@
     "note": "patern."
    },
    "da": {
-    "text": "Bedstefader",
+    "text": "Bedstefar",
     "gender": "c"
    },
    "nl": {
@@ -18676,7 +18677,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Grossvater",
+    "text": "Großvater",
     "gender": "m"
    },
    "af": {
@@ -18706,7 +18707,7 @@
     "note": "matern."
    },
    "da": {
-    "text": "Bedstemoder",
+    "text": "Bedstemor",
     "gender": "c"
    },
    "nl": {
@@ -18714,7 +18715,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Grossmutter",
+    "text": "Großmutter",
     "gender": "f"
    },
    "af": {
@@ -18887,11 +18888,11 @@
     "text": "mother"
    },
    "sv": {
-    "text": "moder",
+    "text": "mor",
     "gender": "c"
    },
    "da": {
-    "text": "Moder",
+    "text": "Mor",
     "gender": "c"
    },
    "nl": {
@@ -18925,19 +18926,19 @@
    },
    "sv": {
     "text": "föräldrar",
-    "gender": "c"
+    "plural": true
    },
    "da": {
     "text": "Forældre",
-    "gender": "c"
+    "plural": true
    },
    "nl": {
     "text": "ouders",
-    "gender": "c"
+    "plural": true
    },
    "de": {
     "text": "Eltern",
-    "gender": "f"
+    "plural": true
    },
    "af": {
     "text": "ouers",
@@ -19007,7 +19008,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "zuster",
+    "text": "zus",
     "gender": "c"
    },
    "de": {
@@ -19073,7 +19074,7 @@
     "text": "surname"
    },
    "sv": {
-    "text": "tillnamn",
+    "text": "efternamn",
     "gender": "n"
    },
    "da": {
@@ -19085,7 +19086,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Familienname",
+    "text": "Nachname",
     "gender": "m"
    },
    "af": {
@@ -19147,11 +19148,11 @@
     "text": "wife"
    },
    "sv": {
-    "text": "hustru",
+    "text": "fru",
     "gender": "c"
    },
    "da": {
-    "text": "Hustru",
+    "text": "Kone",
     "gender": "c"
    },
    "nl": {
@@ -19229,7 +19230,7 @@
     "gender": "n"
    },
    "nl": {
-    "text": "ceintuur",
+    "text": "riem",
     "gender": "c"
    },
    "de": {
@@ -19258,7 +19259,7 @@
     "text": "boot"
    },
    "sv": {
-    "text": "känga",
+    "text": "stövel",
     "gender": "c"
    },
    "da": {
@@ -19520,19 +19521,19 @@
    },
    "sv": {
     "text": "kläder",
-    "gender": "c"
+    "plural": true
    },
    "da": {
-    "text": "Klæder",
-    "gender": "c"
+    "text": "Tøj",
+    "gender": "n"
    },
    "nl": {
-    "text": "kleeren",
-    "gender": "c"
+    "text": "kleren",
+    "plural": true
    },
    "de": {
     "text": "Kleider",
-    "gender": "f"
+    "plural": true
    },
    "af": {
     "text": "klere",
@@ -19569,8 +19570,8 @@
     "gender": "c"
    },
    "de": {
-    "text": "Rock",
-    "gender": "m"
+    "text": "Jacke",
+    "gender": "f"
    },
    "af": {
     "text": "jas"
@@ -19598,11 +19599,11 @@
     "gender": "c"
    },
    "da": {
-    "text": "Flip",
+    "text": "Krave",
     "gender": "c"
    },
    "nl": {
-    "text": "boord",
+    "text": "kraag",
     "gender": "c"
    },
    "de": {
@@ -19928,20 +19929,20 @@
     "text": "knickers"
    },
    "sv": {
-    "text": "damkalsonger",
-    "gender": "c"
+    "text": "trosor",
+    "plural": true
    },
    "da": {
-    "text": "Damebenklæder",
-    "gender": "c"
+    "text": "Trusser",
+    "plural": true
    },
    "nl": {
-    "text": "directoire",
-    "gender": "c"
+    "text": "slipje",
+    "gender": "n"
    },
    "de": {
-    "text": "Schlupfhose",
-    "gender": "f"
+    "text": "Schlüpfer",
+    "gender": "m"
    },
    "af": {
     "text": "broekie"
@@ -20051,8 +20052,8 @@
     "gender": "c"
    },
    "de": {
-    "text": "Überzieher",
-    "gender": "f"
+    "text": "Mantel",
+    "gender": "m"
    },
    "af": {
     "text": "jas"
@@ -20163,7 +20164,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Stechnadel",
+    "text": "Stecknadel",
     "gender": "f"
    },
    "af": {
@@ -20275,7 +20276,7 @@
    },
    "de": {
     "text": "Sicherheitsnadel",
-    "gender": "m"
+    "gender": "f"
    },
    "af": {
     "text": "veiligheidspeld"
@@ -20385,8 +20386,8 @@
     "gender": "c"
    },
    "de": {
-    "text": "Schuhband",
-    "gender": "n"
+    "text": "Schnürsenkel",
+    "gender": "m"
    },
    "af": {
     "text": "skoenveter"
@@ -20632,7 +20633,7 @@
     "text": "spectacles"
    },
    "sv": {
-    "text": "glasögonen",
+    "text": "glasögon",
     "plural": true
    },
    "da": {
@@ -20790,8 +20791,8 @@
     "gender": "c"
    },
    "nl": {
-    "text": "garen",
-    "gender": "n"
+    "text": "draad",
+    "gender": "c"
    },
    "de": {
     "text": "Faden",
@@ -20819,7 +20820,7 @@
     "text": "tie"
    },
    "sv": {
-    "text": "halsduk",
+    "text": "slips",
     "gender": "c"
    },
    "da": {
@@ -20942,8 +20943,8 @@
     "gender": "c"
    },
    "de": {
-    "text": "Hosen",
-    "plural": true
+    "text": "Hose",
+    "gender": "f"
    },
    "af": {
     "text": "broek"
@@ -21234,7 +21235,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "asch",
+    "text": "as",
     "gender": "c"
    },
    "de": {
@@ -21263,7 +21264,7 @@
     "text": "ash tray"
    },
    "sv": {
-    "text": "askopp",
+    "text": "askkopp",
     "gender": "c"
    },
    "da": {
@@ -21271,8 +21272,8 @@
     "gender": "n"
    },
    "nl": {
-    "text": "aschbakje",
-    "gender": "n"
+    "text": "asbak",
+    "gender": "c"
    },
    "de": {
     "text": "Aschenbecher",
@@ -21452,7 +21453,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Sovekammer",
+    "text": "Soveværelse",
     "gender": "n"
    },
    "nl": {
@@ -21673,8 +21674,8 @@
     "text": "bucket"
    },
    "sv": {
-    "text": "ämbar",
-    "gender": "n"
+    "text": "hink",
+    "gender": "c"
    },
    "da": {
     "text": "Spand",
@@ -22265,7 +22266,7 @@
     "text": "flat"
    },
    "sv": {
-    "text": "våning",
+    "text": "lägenhet",
     "gender": "c"
    },
    "da": {
@@ -22273,7 +22274,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "étage-woning",
+    "text": "flat",
     "gender": "c"
    },
    "de": {
@@ -22314,7 +22315,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Fussboden",
+    "text": "Boden",
     "gender": "m"
    },
    "af": {
@@ -22384,7 +22385,7 @@
     "plural": true
    },
    "nl": {
-    "text": "meubelen",
+    "text": "meubels",
     "plural": true
    },
    "de": {
@@ -22451,7 +22452,7 @@
     "text": "ground floor"
    },
    "sv": {
-    "text": "nedersta våning",
+    "text": "bottenvåning",
     "gender": "c"
    },
    "da": {
@@ -22459,8 +22460,8 @@
     "gender": "c"
    },
    "nl": {
-    "text": "gelijkvloers",
-    "gender": "n"
+    "text": "begane grond",
+    "gender": "c"
    },
    "de": {
     "text": "Erdgeschoss",
@@ -22712,22 +22713,20 @@
     "gloss": "toilet"
    },
    "sv": {
-    "text": "W.C.",
-    "gender": "c",
-    "note": "pron. vay-say"
+    "text": "toalett",
+    "gender": "c"
    },
    "da": {
     "text": "Toilet",
     "gender": "n"
    },
    "nl": {
-    "text": "W.C.",
-    "gender": "c",
-    "note": "pron. vay-say"
+    "text": "wc",
+    "gender": "c"
    },
    "de": {
-    "text": "Abort",
-    "gender": "m"
+    "text": "Toilette",
+    "gender": "f"
    },
    "af": {
     "text": "toilet"
@@ -22833,11 +22832,11 @@
     "gender": "c"
    },
    "nl": {
-    "text": "brand-spiritus",
+    "text": "brandspiritus",
     "gender": "c"
    },
    "de": {
-    "text": "Brenn-spiritus",
+    "text": "Brennspiritus",
     "gender": "m"
    },
    "af": {
@@ -22981,7 +22980,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "prullemand",
+    "text": "prullenbak",
     "gender": "c"
    },
    "de": {
@@ -23093,7 +23092,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "oorkussen",
+    "text": "kussen",
     "gender": "n"
    },
    "de": {
@@ -23135,8 +23134,8 @@
     "gender": "c"
    },
    "de": {
-    "text": "Röhre",
-    "gender": "f"
+    "text": "Rohr",
+    "gender": "n"
    },
    "af": {
     "text": "pyp"
@@ -23246,7 +23245,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Wage",
+    "text": "Waage",
     "gender": "f"
    },
    "af": {
@@ -23283,7 +23282,7 @@
     "gender": "n"
    },
    "de": {
-    "text": "Bettuch",
+    "text": "Bettlaken",
     "gender": "n"
    },
    "af": {
@@ -23791,7 +23790,7 @@
     "text": "beef"
    },
    "sv": {
-    "text": "oxkött",
+    "text": "nötkött",
     "gender": "n"
    },
    "da": {
@@ -23799,7 +23798,7 @@
     "gender": "n"
    },
    "nl": {
-    "text": "rundvleesch",
+    "text": "rundvlees",
     "gender": "n"
    },
    "de": {
@@ -23829,7 +23828,7 @@
    },
    "sv": {
     "text": "öl",
-    "gender": "c"
+    "gender": "n"
    },
    "da": {
     "text": "Øl",
@@ -24247,8 +24246,8 @@
     "gender": "c"
    },
    "de": {
-    "text": "Rahm",
-    "gender": "m"
+    "text": "Sahne",
+    "gender": "f"
    },
    "af": {
     "text": "room"
@@ -24272,7 +24271,7 @@
     "text": "whipped cream"
    },
    "sv": {
-    "text": "vispadgrädde",
+    "text": "vispgrädde",
     "gender": "c"
    },
    "da": {
@@ -24346,12 +24345,12 @@
     "text": "boiled egg"
    },
    "sv": {
-    "text": "koktaägg",
-    "gender": "c"
+    "text": "kokt ägg",
+    "gender": "n"
    },
    "da": {
     "text": "kogt Æg",
-    "gender": "c"
+    "gender": "n"
    },
    "nl": {
     "text": "gekookt ei",
@@ -24382,8 +24381,8 @@
     "text": "fried egg"
    },
    "sv": {
-    "text": "stäkta ägg",
-    "gender": "c"
+    "text": "stekt ägg",
+    "gender": "n"
    },
    "da": {
     "text": "Spejlæg",
@@ -24394,7 +24393,8 @@
     "gender": "c"
    },
    "de": {
-    "text": "Spiegelei"
+    "text": "Spiegelei",
+    "gender": "n"
    },
    "af": {
     "text": "gebakte eier"
@@ -24418,7 +24418,7 @@
     "text": "evening meal"
    },
    "sv": {
-    "text": "aftonmål",
+    "text": "kvällsmat",
     "gender": "c"
    },
    "da": {
@@ -24426,7 +24426,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "avondeeten",
+    "text": "avondeten",
     "gender": "n"
    },
    "de": {
@@ -24603,7 +24603,7 @@
     "text": "ice cream"
    },
    "sv": {
-    "text": "glace",
+    "text": "glass",
     "gender": "c"
    },
    "da": {
@@ -24652,7 +24652,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Konfitüre",
+    "text": "Marmelade",
     "gender": "f"
    },
    "af": {
@@ -24685,7 +24685,7 @@
     "gender": "n"
    },
    "nl": {
-    "text": "vleesch",
+    "text": "vlees",
     "gender": "n"
    },
    "de": {
@@ -24722,7 +24722,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "middagmaal",
+    "text": "middageten",
     "gender": "n"
    },
    "de": {
@@ -24833,7 +24833,7 @@
     "gender": "n"
    },
    "nl": {
-    "text": "schapenvleesch",
+    "text": "schapenvlees",
     "gender": "n"
    },
    "de": {
@@ -24944,7 +24944,7 @@
     "gender": "n"
    },
    "nl": {
-    "text": "varkensvleesch",
+    "text": "varkensvlees",
     "gender": "n"
    },
    "de": {
@@ -25092,8 +25092,8 @@
     "gender": "n"
    },
    "nl": {
-    "text": "boterhammetje",
-    "gender": "n"
+    "text": "boterham",
+    "gender": "c"
    },
    "de": {
     "text": "belegte Brötchen",
@@ -25133,7 +25133,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Sosse",
+    "text": "Soße",
     "gender": "f"
    },
    "af": {
@@ -25314,7 +25314,7 @@
     "gender": "n"
    },
    "nl": {
-    "text": "kalfsvleesch",
+    "text": "kalfsvlees",
     "gender": "n"
    },
    "de": {
@@ -25499,7 +25499,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "flesch",
+    "text": "fles",
     "gender": "c"
    },
    "de": {
@@ -25528,7 +25528,7 @@
     "text": "can opener"
    },
    "sv": {
-    "text": "burköpsnarre",
+    "text": "konservöppnare",
     "gender": "c"
    },
    "da": {
@@ -26157,7 +26157,7 @@
     "text": "table cloth"
    },
    "sv": {
-    "text": "borddukk",
+    "text": "bordduk",
     "gender": "c"
    },
    "da": {
@@ -26232,7 +26232,7 @@
     "gloss": "can"
    },
    "sv": {
-    "text": "burköppsnare",
+    "text": "konservöppnare",
     "gender": "c"
    },
    "da": {
@@ -26392,7 +26392,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Meissel",
+    "text": "Meißel",
     "gender": "m"
    },
    "af": {
@@ -26611,7 +26611,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "vischhaak",
+    "text": "vishaak",
     "gender": "c"
    },
    "de": {
@@ -26686,7 +26686,7 @@
     "gender": "n"
    },
    "nl": {
-    "text": "vischlijn",
+    "text": "vislijn",
     "gender": "c"
    },
    "de": {
@@ -27205,7 +27205,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "schroevedraaier",
+    "text": "moersleutel",
     "gender": "c"
    },
    "de": {
@@ -27321,7 +27321,7 @@
    },
    "de": {
     "text": "Werkzeug",
-    "gender": "f"
+    "gender": "n"
    },
    "af": {
     "text": "gereedskap"
@@ -27390,7 +27390,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "tooneelspeler",
+    "text": "acteur",
     "gender": "c"
    },
    "de": {
@@ -27835,7 +27835,7 @@
     "gender": "n"
    },
    "nl": {
-    "text": "suikerbakkerij",
+    "text": "banketbakkerij",
     "gender": "c"
    },
    "de": {
@@ -27869,11 +27869,11 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kokkepige",
+    "text": "Kok",
     "gender": "c"
    },
    "nl": {
-    "text": "keukenmeid",
+    "text": "kokkin",
     "gender": "c"
    },
    "de": {
@@ -27939,20 +27939,20 @@
     "text": "dairy"
    },
    "sv": {
-    "text": "mjölkbod",
-    "gender": "c"
+    "text": "mejeri",
+    "gender": "n"
    },
    "da": {
     "text": "Mejeri",
     "gender": "n"
    },
    "nl": {
-    "text": "melkinrichting",
+    "text": "melkerij",
     "gender": "c"
    },
    "de": {
-    "text": "Michgeschäft",
-    "gender": "n"
+    "text": "Molkerei",
+    "gender": "f"
    },
    "af": {
     "text": "melkery"
@@ -28124,7 +28124,7 @@
     "text": "hairdresser"
    },
    "sv": {
-    "text": "hårfrisör",
+    "text": "frisör",
     "gender": "c"
    },
    "da": {
@@ -28136,7 +28136,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Frisör",
+    "text": "Friseur",
     "gender": "m"
    },
    "af": {
@@ -28272,19 +28272,19 @@
     "text": "laundry"
    },
    "sv": {
-    "text": "tvättinrättning",
-    "gender": "c"
+    "text": "tvätteri",
+    "gender": "n"
    },
    "da": {
     "text": "Vaskeri",
     "gender": "n"
    },
    "nl": {
-    "text": "wasscherij",
+    "text": "wasserij",
     "gender": "c"
    },
    "de": {
-    "text": "Waschanstalt",
+    "text": "Wäscherei",
     "gender": "f"
    },
    "af": {
@@ -28313,7 +28313,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sagfører",
+    "text": "Advokat",
     "gender": "c"
    },
    "nl": {
@@ -28346,7 +28346,7 @@
     "text": "mechanic"
    },
    "sv": {
-    "text": "montör",
+    "text": "mekaniker",
     "gender": "c"
    },
    "da": {
@@ -28354,7 +28354,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "mecanicien",
+    "text": "monteur",
     "gender": "c"
    },
    "de": {
@@ -28729,7 +28729,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Photograph",
+    "text": "Fotograf",
     "gender": "m"
    },
    "af": {
@@ -28754,7 +28754,7 @@
     "text": "policeman"
    },
    "sv": {
-    "text": "poliskonstapel",
+    "text": "polis",
     "gender": "c"
    },
    "da": {
@@ -28766,7 +28766,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Schutzmann",
+    "text": "Polizist",
     "gender": "m"
    },
    "af": {
@@ -28840,7 +28840,8 @@
     "gender": "c"
    },
    "de": {
-    "text": "Der Verleger"
+    "text": "Verleger",
+    "gender": "m"
    },
    "af": {
     "text": "uitgewer"
@@ -28976,7 +28977,7 @@
     "text": "singer"
    },
    "sv": {
-    "text": "sängare",
+    "text": "sångare",
     "gender": "c"
    },
    "da": {
@@ -29206,7 +29207,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "onderwijzer",
+    "text": "leraar",
     "gender": "c"
    },
    "de": {
@@ -29528,7 +29529,7 @@
     "text": "an Argentine"
    },
    "sv": {
-    "text": "en Argentinare",
+    "text": "en argentinare",
     "gender": "c"
    },
    "da": {
@@ -29716,7 +29717,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "Brazilie",
+    "text": "Brazilië",
     "gender": "c"
    },
    "de": {
@@ -29744,7 +29745,7 @@
     "text": "a Brazilian"
    },
    "sv": {
-    "text": "en Brasilianare",
+    "text": "en brasilianare",
     "gender": "c"
    },
    "da": {
@@ -29906,7 +29907,7 @@
     "text": "Deen"
    },
    "nb": {
-    "text": "dansk",
+    "text": "danske",
     "gender": "c"
    },
    "is": {
@@ -29968,7 +29969,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "een Engelschman",
+    "text": "een Engelsman",
     "gender": "c"
    },
    "de": {
@@ -30112,7 +30113,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "een Franschman",
+    "text": "een Fransman",
     "gender": "c"
    },
    "de": {
@@ -30184,7 +30185,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "een Duitscher",
+    "text": "een Duitser",
     "gender": "c"
    },
    "de": {
@@ -30224,7 +30225,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Grossbritannien"
+    "text": "Großbritannien"
    },
    "af": {
     "text": "Groot-Brittanje"
@@ -30644,7 +30645,7 @@
     "text": "a Japanese"
    },
    "sv": {
-    "text": "en japanes",
+    "text": "en japan",
     "gender": "c"
    },
    "da": {
@@ -31076,7 +31077,7 @@
     "text": "a Spaniard"
    },
    "sv": {
-    "text": "en spanior",
+    "text": "en spanjor",
     "gender": "c"
    },
    "da": {
@@ -31490,7 +31491,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "copie",
+    "text": "kopie",
     "gender": "c"
    },
    "de": {
@@ -31523,7 +31524,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Datum",
+    "text": "Dato",
     "gender": "c"
    },
    "nl": {
@@ -31642,8 +31643,8 @@
     "gender": "c"
    },
    "de": {
-    "text": "Kuvert",
-    "gender": "n"
+    "text": "Briefumschlag",
+    "gender": "m"
    },
    "af": {
     "text": "koevert"
@@ -31668,7 +31669,7 @@
     "gloss": "rubber"
    },
    "sv": {
-    "text": "gummi",
+    "text": "suddgummi",
     "gender": "n"
    },
    "da": {
@@ -31676,7 +31677,7 @@
     "gender": "n"
    },
    "nl": {
-    "text": "gummi",
+    "text": "gum",
     "gender": "c"
    },
    "de": {
@@ -31705,7 +31706,7 @@
     "text": "fountain pen"
    },
    "sv": {
-    "text": "reservoirpenna",
+    "text": "reservoarpenna",
     "gender": "c"
    },
    "da": {
@@ -31713,12 +31714,12 @@
     "gender": "c"
    },
    "nl": {
-    "text": "vulpenhouder",
+    "text": "vulpen",
     "gender": "c"
    },
    "de": {
-    "text": "Füllfeder",
-    "gender": "f"
+    "text": "Füller",
+    "gender": "m"
    },
    "af": {
     "text": "vulpen"
@@ -32087,8 +32088,8 @@
     "gender": "c"
    },
    "de": {
-    "text": "Feder",
-    "gender": "f"
+    "text": "Stift",
+    "gender": "m"
    },
    "af": {
     "text": "pen"
@@ -32305,7 +32306,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "snelscrift",
+    "text": "snelschrift",
     "gender": "n"
    },
    "de": {
@@ -32342,7 +32343,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "handteekening",
+    "text": "handtekening",
     "gender": "c"
    },
    "de": {
@@ -32597,7 +32598,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Toilet",
+    "text": "Garderobe",
     "gender": "c"
    },
    "nl": {
@@ -32667,7 +32668,7 @@
     "text": "hotel"
    },
    "sv": {
-    "text": "hotel",
+    "text": "hotell",
     "gender": "n"
    },
    "da": {
@@ -32745,7 +32746,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bestyrer",
+    "text": "Direktør",
     "gender": "c"
    },
    "nl": {
@@ -32786,7 +32787,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "spijskaart",
+    "text": "menukaart",
     "gender": "c"
    },
    "de": {
@@ -32823,7 +32824,7 @@
     "gender": "n"
    },
    "nl": {
-    "text": "Kantoor",
+    "text": "kantoor",
     "gender": "n"
    },
    "de": {
@@ -33008,7 +33009,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "kellner",
+    "text": "ober",
     "gender": "c"
    },
    "de": {
@@ -33226,7 +33227,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Waggon",
+    "text": "Vogn",
     "gender": "c"
    },
    "nl": {
@@ -33271,7 +33272,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Kupé",
+    "text": "Abteil",
     "gender": "n"
    },
    "af": {
@@ -33345,7 +33346,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Zollamt",
+    "text": "Zoll",
     "gender": "m"
    },
    "af": {
@@ -33370,7 +33371,7 @@
     "text": "departure"
    },
    "sv": {
-    "text": "avresa",
+    "text": "avgång",
     "gender": "c"
    },
    "da": {
@@ -33494,7 +33495,7 @@
    },
    "de": {
     "text": "Ausgang",
-    "gender": "f"
+    "gender": "m"
    },
    "af": {
     "text": "uitgang"
@@ -33938,7 +33939,7 @@
    },
    "de": {
     "text": "Raucherabteil",
-    "gender": "f"
+    "gender": "n"
    },
    "af": {
     "text": "rookcoupé"
@@ -34036,7 +34037,7 @@
     "text": "stop"
    },
    "sv": {
-    "text": "halt",
+    "text": "hållplats",
     "gender": "c"
    },
    "da": {
@@ -34073,7 +34074,7 @@
     "text": "suitcase"
    },
    "sv": {
-    "text": "kappsäck",
+    "text": "resväska",
     "gender": "c"
    },
    "da": {
@@ -34258,12 +34259,12 @@
     "text": "fast train"
    },
    "sv": {
-    "text": "snelltåg",
-    "gender": "c"
+    "text": "snälltåg",
+    "gender": "n"
    },
    "da": {
-    "text": "Iltog Eksprestog",
-    "gender": "c"
+    "text": "Iltog",
+    "gender": "n"
    },
    "nl": {
     "text": "sneltrein",
@@ -34419,7 +34420,7 @@
    },
    "de": {
     "text": "Wartesaal",
-    "gender": "n"
+    "gender": "m"
    },
    "af": {
     "text": "wagkamer"
@@ -34603,7 +34604,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Kabine",
+    "text": "Kajüte",
     "gender": "f"
    },
    "af": {
@@ -34633,7 +34634,7 @@
    },
    "da": {
     "text": "Kaptajn",
-    "gender": "n"
+    "gender": "c"
    },
    "nl": {
     "text": "kapitein",
@@ -35417,8 +35418,8 @@
     "gender": "n"
    },
    "de": {
-    "text": "Hintersteven",
-    "gender": "m"
+    "text": "Heck",
+    "gender": "n"
    },
    "af": {
     "text": "agterstewe"
@@ -35561,8 +35562,8 @@
     "gender": "n"
    },
    "nl": {
-    "text": "drager",
-    "gender": "c"
+    "text": "lager",
+    "gender": "n"
    },
    "de": {
     "text": "Lager",
@@ -35598,7 +35599,7 @@
     "gender": "n"
    },
    "nl": {
-    "text": "hoek",
+    "text": "bocht",
     "gender": "c"
    },
    "de": {
@@ -35676,7 +35677,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Haube",
+    "text": "Motorhaube",
     "gender": "f"
    },
    "af": {
@@ -35738,7 +35739,7 @@
     "text": "bulb"
    },
    "sv": {
-    "text": "lampa",
+    "text": "glödlampa",
     "gender": "c"
    },
    "da": {
@@ -35746,7 +35747,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "lamp",
+    "text": "gloeilamp",
     "gender": "c"
    },
    "de": {
@@ -35783,12 +35784,12 @@
     "gender": "c"
    },
    "nl": {
-    "text": "schokbreker",
+    "text": "bumper",
     "gender": "c"
    },
    "de": {
-    "text": "Stossfänger",
-    "gender": "m"
+    "text": "Stoßstange",
+    "gender": "f"
    },
    "af": {
     "text": "stootskraper"
@@ -35829,7 +35830,7 @@
     "gender": "n"
    },
    "af": {
-    "text": "motorkar"
+    "text": "motor"
    },
    "nb": {
     "text": "bil",
@@ -35973,7 +35974,7 @@
     "gender": "n"
    },
    "de": {
-    "text": "Strassenkreuzung",
+    "text": "Kreuzung",
     "gender": "f"
    },
    "af": {
@@ -36006,7 +36007,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "verdeeler",
+    "text": "verdeler",
     "gender": "c"
    },
    "de": {
@@ -36039,8 +36040,8 @@
     "gender": "n"
    },
    "da": {
-    "text": "Koretilladelse",
-    "gender": "c"
+    "text": "Kørekort",
+    "gender": "n"
    },
    "nl": {
     "text": "rijbewijs",
@@ -36084,8 +36085,8 @@
     "gender": "c"
    },
    "de": {
-    "text": "Busse",
-    "gender": "f"
+    "text": "Bußgeld",
+    "gender": "n"
    },
    "af": {
     "text": "boete"
@@ -36117,7 +36118,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "gier",
+    "text": "versnelling",
     "gender": "c"
    },
    "de": {
@@ -36302,7 +36303,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "paardekracht",
+    "text": "paardenkracht",
     "gender": "c"
    },
    "de": {
@@ -36417,7 +36418,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Heber",
+    "text": "Wagenheber",
     "gender": "m"
    },
    "af": {
@@ -36483,7 +36484,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Motorcykle",
+    "text": "Motorcykel",
     "gender": "c"
    },
    "nl": {
@@ -36635,7 +36636,7 @@
     "gender": "n"
    },
    "nl": {
-    "text": "piston",
+    "text": "zuiger",
     "gender": "c"
    },
    "de": {
@@ -36676,7 +36677,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Kerze",
+    "text": "Zündkerze",
     "gender": "f"
    },
    "af": {
@@ -36923,11 +36924,11 @@
     "text": "speed limit"
    },
    "sv": {
-    "text": "hastighetsbegräns",
+    "text": "hastighetsbegränsning",
     "gender": "c"
    },
    "da": {
-    "text": "Hastighedsbegrænse",
+    "text": "Hastighedsbegrænsning",
     "gender": "c"
    },
    "nl": {
@@ -36960,7 +36961,7 @@
     "text": "starter"
    },
    "sv": {
-    "text": "självstartare",
+    "text": "startmotor",
     "gender": "c"
    },
    "da": {
@@ -36998,7 +36999,7 @@
     "gloss": "crank"
    },
    "sv": {
-    "text": "startväv",
+    "text": "startvev",
     "gender": "c"
    },
    "da": {
@@ -37080,11 +37081,11 @@
     "gender": "c"
    },
    "nl": {
-    "text": "reservoir",
-    "gender": "n"
+    "text": "tank",
+    "gender": "c"
    },
    "de": {
-    "text": "Behälter",
+    "text": "Tank",
     "gender": "m"
    },
    "af": {
@@ -37121,8 +37122,8 @@
     "gender": "c"
    },
    "de": {
-    "text": "Lastauto",
-    "gender": "n"
+    "text": "Lastwagen",
+    "gender": "m"
    },
    "af": {
     "text": "vragmotor"
@@ -37146,7 +37147,7 @@
     "text": "tube"
    },
    "sv": {
-    "text": "inerring",
+    "text": "innerslang",
     "gender": "c"
    },
    "da": {
@@ -37183,8 +37184,8 @@
     "text": "tire"
    },
    "sv": {
-    "text": "ring",
-    "gender": "c"
+    "text": "däck",
+    "gender": "n"
    },
    "da": {
     "text": "Dæk",
@@ -37295,12 +37296,12 @@
     "gloss": "mishap"
    },
    "sv": {
-    "text": "olyckshändelse",
+    "text": "olycka",
     "gender": "c"
    },
    "da": {
-    "text": "Ulykkestilfælde",
-    "gender": "n"
+    "text": "Ulykke",
+    "gender": "c"
    },
    "nl": {
     "text": "ongeval",
@@ -37333,7 +37334,7 @@
     "gloss": "chance event"
    },
    "sv": {
-    "text": "händelse",
+    "text": "tillfällighet",
     "gender": "c"
    },
    "da": {
@@ -37490,11 +37491,11 @@
     "gender": "c"
    },
    "nl": {
-    "text": "annonce",
+    "text": "advertentie",
     "gender": "c"
    },
    "de": {
-    "text": "Annonce",
+    "text": "Anzeige",
     "gender": "f"
    },
    "af": {
@@ -37676,7 +37677,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "toorn",
+    "text": "woede",
     "gender": "c"
    },
    "de": {
@@ -37816,27 +37817,27 @@
     "text": "approval"
    },
    "sv": {
-    "text": "bifall",
+    "text": "godkännande",
     "gender": "n"
    },
    "da": {
-    "text": "Bifald",
-    "gender": "n"
+    "text": "Godkendelse",
+    "gender": "c"
    },
    "nl": {
-    "text": "bijval",
+    "text": "goedkeuring",
     "gender": "c"
    },
    "de": {
-    "text": "Beifall",
-    "gender": "m"
+    "text": "Zustimmung",
+    "gender": "f"
    },
    "af": {
     "text": "goedkeuring"
    },
    "nb": {
-    "text": "bifall",
-    "gender": "n"
+    "text": "godkjenning",
+    "gender": "c"
    },
    "is": {
     "text": "samþykki",
@@ -37939,7 +37940,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Anfall",
+    "text": "Angriff",
     "gender": "m"
    },
    "af": {
@@ -38076,7 +38077,7 @@
     "gloss": "round thing"
    },
    "sv": {
-    "text": "bol",
+    "text": "kula",
     "gender": "c"
    },
    "da": {
@@ -38450,7 +38451,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Grund",
+    "text": "Bund",
     "gender": "c"
    },
    "nl": {
@@ -38458,7 +38459,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Grund",
+    "text": "Boden",
     "gender": "m"
    },
    "af": {
@@ -38635,7 +38636,7 @@
     "gloss": "care"
    },
    "sv": {
-    "text": "omsorg",
+    "text": "försiktighet",
     "gender": "c"
    },
    "da": {
@@ -38672,7 +38673,7 @@
     "text": "center"
    },
    "sv": {
-    "text": "midt",
+    "text": "mitt",
     "gender": "c"
    },
    "da": {
@@ -38688,7 +38689,7 @@
     "gender": "f"
    },
    "af": {
-    "text": "middel"
+    "text": "middelpunt"
    },
    "nb": {
     "text": "midte",
@@ -38862,8 +38863,8 @@
     "gender": "c"
    },
    "da": {
-    "text": "Omfang",
-    "gender": "n"
+    "text": "Omkreds",
+    "gender": "c"
    },
    "nl": {
     "text": "omtrek",
@@ -39157,7 +39158,7 @@
     "gloss": "stipulation"
    },
    "sv": {
-    "text": "vilkor",
+    "text": "villkor",
     "gender": "n"
    },
    "da": {
@@ -39790,7 +39791,7 @@
     "text": "cube"
    },
    "sv": {
-    "text": "tärning",
+    "text": "kub",
     "gender": "c"
    },
    "da": {
@@ -40088,7 +40089,7 @@
    },
    "sv": {
     "text": "beslut",
-    "gender": "c"
+    "gender": "n"
    },
    "da": {
     "text": "Beslutning",
@@ -40310,30 +40311,30 @@
     "text": "desire"
    },
    "sv": {
-    "text": "önskan",
-    "gender": "c"
+    "text": "begär",
+    "gender": "n"
    },
    "da": {
-    "text": "Ønske",
+    "text": "Begær",
     "gender": "n"
    },
    "nl": {
-    "text": "wensch",
-    "gender": "c"
+    "text": "verlangen",
+    "gender": "n"
    },
    "de": {
-    "text": "Wunsch",
-    "gender": "m"
+    "text": "Verlangen",
+    "gender": "n"
    },
    "af": {
     "text": "begeerte"
    },
    "nb": {
-    "text": "ønske",
+    "text": "begjær",
     "gender": "n"
    },
    "is": {
-    "text": "ósk",
+    "text": "löngun",
     "gender": "f"
    }
   }
@@ -40425,7 +40426,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Enkelthed",
+    "text": "Detalje",
     "gender": "c"
    },
    "nl": {
@@ -40433,8 +40434,8 @@
     "gender": "n"
    },
    "de": {
-    "text": "Einzelheit",
-    "gender": "f"
+    "text": "Detail",
+    "gender": "n"
    },
    "af": {
     "text": "detail"
@@ -40503,7 +40504,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "middellijn",
+    "text": "diameter",
     "gender": "c"
    },
    "de": {
@@ -40648,15 +40649,15 @@
     "gender": "c"
    },
    "da": {
-    "text": "Drøftelse",
+    "text": "Diskussion",
     "gender": "c"
    },
    "nl": {
-    "text": "bespreking",
+    "text": "discussie",
     "gender": "c"
    },
    "de": {
-    "text": "Erörterung",
+    "text": "Diskussion",
     "gender": "f"
    },
    "af": {
@@ -40838,7 +40839,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "verdeeling",
+    "text": "verdeling",
     "gender": "c"
    },
    "de": {
@@ -41221,7 +41222,7 @@
     "text": "einde"
    },
    "nb": {
-    "text": "slutt",
+    "text": "ende",
     "gender": "c"
    },
    "is": {
@@ -41466,7 +41467,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tildragelse",
+    "text": "Begivenhed",
     "gender": "c"
    },
    "nl": {
@@ -41622,8 +41623,8 @@
     "gender": "n"
    },
    "de": {
-    "text": "Vorhandensein",
-    "gender": "n"
+    "text": "Existenz",
+    "gender": "f"
    },
    "af": {
     "text": "bestaan"
@@ -41763,8 +41764,8 @@
     "gender": "n"
    },
    "da": {
-    "text": "Kendsgerning",
-    "gender": "c"
+    "text": "Faktum",
+    "gender": "n"
    },
    "nl": {
     "text": "feit",
@@ -41909,11 +41910,11 @@
     "gloss": "air"
    },
    "sv": {
-    "text": "flykt",
+    "text": "flygning",
     "gender": "c"
    },
    "da": {
-    "text": "Flugt",
+    "text": "Flyvning",
     "gender": "c"
    },
    "nl": {
@@ -41928,7 +41929,7 @@
     "text": "vlug"
    },
    "nb": {
-    "text": "flukt",
+    "text": "flytur",
     "gender": "c"
    },
    "is": {
@@ -42022,8 +42023,8 @@
     "gloss": "thing folded"
    },
    "sv": {
-    "text": "fåll",
-    "gender": "c"
+    "text": "veck",
+    "gender": "n"
    },
    "da": {
     "text": "Fold",
@@ -42059,11 +42060,11 @@
     "text": "food"
    },
    "sv": {
-    "text": "näring",
+    "text": "mat",
     "gender": "c"
    },
    "da": {
-    "text": "Næring",
+    "text": "Mad",
     "gender": "c"
    },
    "nl": {
@@ -42293,7 +42294,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Brennmaterial",
+    "text": "Brennstoff",
     "gender": "m"
    },
    "af": {
@@ -42476,7 +42477,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "regeering",
+    "text": "regering",
     "gender": "c"
    },
    "de": {
@@ -42554,7 +42555,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Gruss",
+    "text": "Gruß",
     "gender": "m"
    },
    "af": {
@@ -42801,7 +42802,7 @@
     "text": "health"
    },
    "sv": {
-    "text": "sundhet",
+    "text": "hälsa",
     "gender": "c"
    },
    "da": {
@@ -43210,8 +43211,8 @@
     "text": "imitation"
    },
    "sv": {
-    "text": "efterhärmande",
-    "gender": "n"
+    "text": "imitation",
+    "gender": "c"
    },
    "da": {
     "text": "Efterligning",
@@ -43284,12 +43285,12 @@
     "text": "increase"
    },
    "sv": {
-    "text": "tilltagande",
-    "gender": "n"
+    "text": "ökning",
+    "gender": "c"
    },
    "da": {
-    "text": "Tiltagen",
-    "gender": "n"
+    "text": "Forøgelse",
+    "gender": "c"
    },
    "nl": {
     "text": "toename",
@@ -43334,7 +43335,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Fleiss",
+    "text": "Fleiß",
     "gender": "m"
    },
    "af": {
@@ -43583,11 +43584,11 @@
     "text": "invitation"
    },
    "sv": {
-    "text": "bjudning",
+    "text": "inbjudan",
     "gender": "c"
    },
    "da": {
-    "text": "Indbydelse",
+    "text": "Invitation",
     "gender": "c"
    },
    "nl": {
@@ -43842,7 +43843,7 @@
     "text": "justice"
    },
    "sv": {
-    "text": "rättfärdighet",
+    "text": "rättvisa",
     "gender": "c"
    },
    "da": {
@@ -43891,7 +43892,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Fusstritt",
+    "text": "Tritt",
     "gender": "m"
    },
    "af": {
@@ -44188,7 +44189,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Trägheit",
+    "text": "Faulheit",
     "gender": "f"
    },
    "af": {
@@ -44225,7 +44226,8 @@
     "gender": "c"
    },
    "de": {
-    "text": "Der Vortrag"
+    "text": "Vortrag",
+    "gender": "m"
    },
    "af": {
     "text": "lesing"
@@ -44249,7 +44251,7 @@
     "text": "leisure"
    },
    "sv": {
-    "text": "ledighet",
+    "text": "fritid",
     "gender": "c"
    },
    "da": {
@@ -44261,7 +44263,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "freie Zeit",
+    "text": "Freizeit",
     "gender": "f"
    },
    "af": {
@@ -44323,7 +44325,7 @@
     "text": "lesson"
    },
    "sv": {
-    "text": "lexa",
+    "text": "lektion",
     "gender": "c"
    },
    "da": {
@@ -44471,7 +44473,7 @@
     "text": "line"
    },
    "sv": {
-    "text": "linie",
+    "text": "linje",
     "gender": "c"
    },
    "da": {
@@ -44480,7 +44482,7 @@
    },
    "nl": {
     "text": "lijn",
-    "gender": "n"
+    "gender": "c"
    },
    "de": {
     "text": "Linie",
@@ -44557,8 +44559,8 @@
     "gender": "c"
    },
    "de": {
-    "text": "Verzeichnis",
-    "gender": "n"
+    "text": "Liste",
+    "gender": "f"
    },
    "af": {
     "text": "lys"
@@ -44806,7 +44808,7 @@
     "gloss": "human being"
    },
    "sv": {
-    "text": "menniska",
+    "text": "människa",
     "gender": "c"
    },
    "da": {
@@ -44814,7 +44816,7 @@
     "gender": "n"
    },
    "nl": {
-    "text": "mensch",
+    "text": "mens",
     "gender": "c"
    },
    "de": {
@@ -44888,7 +44890,7 @@
     "gender": "n"
    },
    "nl": {
-    "text": "teeken",
+    "text": "teken",
     "gender": "n"
    },
    "de": {
@@ -44966,7 +44968,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Mass",
+    "text": "Maß",
     "gender": "n"
    },
    "af": {
@@ -45066,7 +45068,7 @@
    },
    "sv": {
     "text": "misstag",
-    "gender": "c"
+    "gender": "n"
    },
    "da": {
     "text": "Fejl",
@@ -45333,8 +45335,8 @@
     "gender": "c"
    },
    "nl": {
-    "text": "tijding",
-    "gender": "c"
+    "text": "nieuws",
+    "gender": "n"
    },
    "de": {
     "text": "Nachricht",
@@ -45367,7 +45369,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Støj",
+    "text": "Lyd",
     "gender": "c"
    },
    "nl": {
@@ -45409,8 +45411,8 @@
     "gender": "c"
    },
    "nl": {
-    "text": "geraas",
-    "gender": "n"
+    "text": "lawaai",
+    "gender": "c"
    },
    "de": {
     "text": "Lärm",
@@ -45709,7 +45711,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "meening",
+    "text": "mening",
     "gender": "c"
    },
    "de": {
@@ -45813,7 +45815,7 @@
     "text": "owner"
    },
    "sv": {
-    "text": "egare",
+    "text": "ägare",
     "gender": "c"
    },
    "da": {
@@ -46087,7 +46089,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Friede",
+    "text": "Frieden",
     "gender": "m"
    },
    "af": {
@@ -46158,7 +46160,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "vergunning",
+    "text": "toestemming",
     "gender": "c"
    },
    "de": {
@@ -46271,8 +46273,8 @@
     "gender": "n"
    },
    "nl": {
-    "text": "oord",
-    "gender": "n"
+    "text": "plaats",
+    "gender": "c"
    },
    "de": {
     "text": "Ort",
@@ -46346,7 +46348,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "vermaak",
+    "text": "plezier",
     "gender": "n"
    },
    "de": {
@@ -46388,7 +46390,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Spitza",
+    "text": "Spitze",
     "gender": "f"
    },
    "af": {
@@ -46459,8 +46461,8 @@
     "gender": "c"
    },
    "nl": {
-    "text": "vergif",
-    "gender": "c"
+    "text": "gif",
+    "gender": "n"
    },
    "de": {
     "text": "Gift",
@@ -46574,7 +46576,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Ubung",
+    "text": "Übung",
     "gender": "f"
    },
    "af": {
@@ -46796,7 +46798,7 @@
     "gender": "n"
    },
    "de": {
-    "text": "Erzeugnis",
+    "text": "Produkt",
     "gender": "n"
    },
    "af": {
@@ -46829,7 +46831,7 @@
     "gender": "n"
    },
    "nl": {
-    "text": "vordering",
+    "text": "vooruitgang",
     "gender": "c"
    },
    "de": {
@@ -46980,7 +46982,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "eigendon",
+    "text": "eigendom",
     "gender": "n"
    },
    "de": {
@@ -47009,7 +47011,7 @@
     "text": "protection"
    },
    "sv": {
-    "text": "beskyld",
+    "text": "skydd",
     "gender": "n"
    },
    "da": {
@@ -47200,8 +47202,8 @@
     "gender": "n"
    },
    "da": {
-    "text": "Hensigt",
-    "gender": "c"
+    "text": "Formål",
+    "gender": "n"
    },
    "nl": {
     "text": "doel",
@@ -47245,7 +47247,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Stoss",
+    "text": "Stoß",
     "gender": "m"
    },
    "af": {
@@ -47353,7 +47355,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "vernuft",
+    "text": "verstand",
     "gender": "n"
    },
    "de": {
@@ -47679,20 +47681,20 @@
     "text": "respect"
    },
    "sv": {
-    "text": "aktning",
+    "text": "respekt",
     "gender": "c"
    },
    "da": {
-    "text": "Agtelse",
+    "text": "Respekt",
     "gender": "c"
    },
    "nl": {
-    "text": "achting",
-    "gender": "c"
+    "text": "respect",
+    "gender": "n"
    },
    "de": {
-    "text": "Achtung",
-    "gender": "f"
+    "text": "Respekt",
+    "gender": "m"
    },
    "af": {
     "text": "respek"
@@ -47791,15 +47793,15 @@
     "text": "reward"
    },
    "sv": {
-    "text": "belöna",
+    "text": "belöning",
     "gender": "c"
    },
    "da": {
-    "text": "Belønne",
+    "text": "Belønning",
     "gender": "c"
    },
    "nl": {
-    "text": "belooning",
+    "text": "beloning",
     "gender": "c"
    },
    "de": {
@@ -47912,7 +47914,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "regeling",
+    "text": "regel",
     "gender": "c"
    },
    "de": {
@@ -48052,12 +48054,12 @@
     "text": "sample"
    },
    "sv": {
-    "text": "mönster",
+    "text": "prov",
     "gender": "n"
    },
    "da": {
-    "text": "Monster",
-    "gender": "n"
+    "text": "Prøve",
+    "gender": "c"
    },
    "nl": {
     "text": "monster",
@@ -48321,7 +48323,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "beteekenis",
+    "text": "betekenis",
     "gender": "c"
    },
    "de": {
@@ -48352,15 +48354,15 @@
    },
    "sv": {
     "text": "sinne",
-    "gender": "c"
+    "gender": "n"
    },
    "da": {
     "text": "Sans",
     "gender": "c"
    },
    "nl": {
-    "text": "zintuigen",
-    "gender": "c"
+    "text": "zintuig",
+    "gender": "n"
    },
    "de": {
     "text": "Sinn",
@@ -48389,7 +48391,7 @@
     "gloss": "group of words"
    },
    "sv": {
-    "text": "sats",
+    "text": "mening",
     "gender": "c"
    },
    "da": {
@@ -48397,7 +48399,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "volzin",
+    "text": "zin",
     "gender": "c"
    },
    "de": {
@@ -48586,7 +48588,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Grösse",
+    "text": "Größe",
     "gender": "f"
    },
    "af": {
@@ -48685,7 +48687,7 @@
     "text": "smile"
    },
    "sv": {
-    "text": "smålöje",
+    "text": "leende",
     "gender": "n"
    },
    "da": {
@@ -48722,11 +48724,11 @@
     "text": "society"
    },
    "sv": {
-    "text": "sällskap",
+    "text": "samhälle",
     "gender": "n"
    },
    "da": {
-    "text": "Selskab",
+    "text": "Samfund",
     "gender": "n"
    },
    "nl": {
@@ -48797,7 +48799,7 @@
    },
    "sv": {
     "text": "ljud",
-    "gender": "c"
+    "gender": "n"
    },
    "da": {
     "text": "Lyd",
@@ -48872,14 +48874,14 @@
    },
    "sv": {
     "text": "tal",
-    "gender": "c"
+    "gender": "n"
    },
    "da": {
     "text": "Tale",
     "gender": "c"
    },
    "nl": {
-    "text": "redevoering",
+    "text": "toespraak",
     "gender": "c"
    },
    "de": {
@@ -48957,7 +48959,7 @@
     "gender": "n"
    },
    "de": {
-    "text": "Rechteck",
+    "text": "Quadrat",
     "gender": "n"
    },
    "af": {
@@ -49059,7 +49061,7 @@
    },
    "sv": {
     "text": "steg",
-    "gender": "c"
+    "gender": "n"
    },
    "da": {
     "text": "Skridt",
@@ -49505,7 +49507,7 @@
    },
    "sv": {
     "text": "bedrägeri",
-    "gender": "c"
+    "gender": "n"
    },
    "da": {
     "text": "Bedrag",
@@ -49579,7 +49581,7 @@
     "text": "task"
    },
    "sv": {
-    "text": "syssla",
+    "text": "uppgift",
     "gender": "c"
    },
    "da": {
@@ -49772,7 +49774,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "beproeving",
+    "text": "toets",
     "gender": "c"
    },
    "de": {
@@ -49949,7 +49951,7 @@
     "text": "thought"
    },
    "sv": {
-    "text": "tänkte",
+    "text": "tanke",
     "gender": "c"
    },
    "da": {
@@ -50182,7 +50184,7 @@
     "gender": "c"
    },
    "nl": {
-    "text": "vakvereeniging",
+    "text": "vakbond",
     "gender": "c"
    },
    "de": {
@@ -50248,7 +50250,7 @@
     "text": "treatment"
    },
    "sv": {
-    "text": "behandlande",
+    "text": "behandling",
     "gender": "c"
    },
    "da": {
@@ -50360,11 +50362,11 @@
     "gloss": "worry"
    },
    "sv": {
-    "text": "sorg",
-    "gender": "c"
+    "text": "bekymmer",
+    "gender": "n"
    },
    "da": {
-    "text": "Sorg",
+    "text": "Bekymring",
     "gender": "c"
    },
    "nl": {
@@ -50483,7 +50485,7 @@
     "gender": "c"
    },
    "de": {
-    "text": "Arbeitslosenquote",
+    "text": "Arbeitslosigkeit",
     "gender": "f"
    },
    "af": {
@@ -50583,15 +50585,15 @@
     "text": "vacation"
    },
    "sv": {
-    "text": "ferier",
-    "plural": true
+    "text": "semester",
+    "gender": "c"
    },
    "da": {
     "text": "Ferie",
     "gender": "c"
    },
    "nl": {
-    "text": "vacantie",
+    "text": "vakantie",
     "gender": "c"
    },
    "de": {
@@ -50624,8 +50626,8 @@
     "gender": "n"
    },
    "da": {
-    "text": "Værd",
-    "gender": "n"
+    "text": "Værdi",
+    "gender": "c"
    },
    "nl": {
     "text": "waarde",
@@ -50661,7 +50663,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tomhed",
+    "text": "Forfængelighed",
     "gender": "c"
    },
    "nl": {
@@ -50694,8 +50696,8 @@
     "text": "vehicle"
    },
    "sv": {
-    "text": "åkdon",
-    "gender": "c"
+    "text": "fordon",
+    "gender": "n"
    },
    "da": {
     "text": "Køretøj",
@@ -50781,7 +50783,7 @@
     "gender": "n"
    },
    "de": {
-    "text": "Gefäss",
+    "text": "Gefäß",
     "gender": "n"
    },
    "af": {
@@ -50844,7 +50846,7 @@
    },
    "sv": {
     "text": "besök",
-    "gender": "c"
+    "gender": "n"
    },
    "da": {
     "text": "Besøg",
@@ -50880,7 +50882,7 @@
     "text": "voice"
    },
    "sv": {
-    "text": "stämma",
+    "text": "röst",
     "gender": "c"
    },
    "da": {
@@ -50955,7 +50957,7 @@
     "gloss": "stroll"
    },
    "sv": {
-    "text": "spatsergång",
+    "text": "promenad",
     "gender": "c"
    },
    "da": {
@@ -51108,8 +51110,8 @@
     "gender": "n"
    },
    "da": {
-    "text": "Ødelæggelse",
-    "gender": "c"
+    "text": "Spild",
+    "gender": "n"
    },
    "nl": {
     "text": "verkwisting",
@@ -51330,7 +51332,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Villie",
+    "text": "Vilje",
     "gender": "c"
    },
    "nl": {
@@ -51371,7 +51373,7 @@
     "gender": "n"
    },
    "nl": {
-    "text": "wensch",
+    "text": "wens",
     "gender": "c"
    },
    "de": {
@@ -51611,10 +51613,10 @@
     "text": "to accept"
    },
    "sv": {
-    "text": "mottaga"
+    "text": "acceptera"
    },
    "da": {
-    "text": "modtage"
+    "text": "acceptere"
    },
    "nl": {
     "text": "aannemen"
@@ -51775,7 +51777,7 @@
     "text": "optellen"
    },
    "de": {
-    "text": "addieren zusammenzählen"
+    "text": "zusammenzählen"
    },
    "af": {
     "text": "optel"
@@ -51831,10 +51833,10 @@
     "text": "annonsera"
    },
    "da": {
-    "text": "avertere"
+    "text": "annoncere"
    },
    "nl": {
-    "text": "adverteeren"
+    "text": "adverteren"
    },
    "de": {
     "text": "annoncieren"
@@ -51872,7 +51874,7 @@
     "note": "+ dat."
    },
    "af": {
-    "text": "raai"
+    "text": "aanraai"
    },
    "nb": {
     "text": "råde"
@@ -51897,7 +51899,7 @@
     "text": "være bange for"
    },
    "nl": {
-    "text": "bevreesd zijn voor"
+    "text": "bang zijn voor"
    },
    "de": {
     "text": "sich fürchten vor"
@@ -51928,7 +51930,7 @@
     "text": "stemme overeens med"
    },
    "nl": {
-    "text": "overeenstemming met"
+    "text": "het eens zijn met"
    },
    "de": {
     "text": "übereinstimmen mit"
@@ -51953,7 +51955,7 @@
     "text": "to take aim at"
    },
    "sv": {
-    "text": "sikte på"
+    "text": "sikta på"
    },
    "da": {
     "text": "sigte på"
@@ -52021,7 +52023,7 @@
     "text": "tillade"
    },
    "nl": {
-    "text": "veroorloven"
+    "text": "toelaten"
    },
    "de": {
     "text": "erlauben",
@@ -52081,10 +52083,10 @@
     "text": "to annoy"
    },
    "sv": {
-    "text": "plåga"
+    "text": "irritera"
    },
    "da": {
-    "text": "plage"
+    "text": "irritere"
    },
    "nl": {
     "text": "ergeren"
@@ -52145,10 +52147,10 @@
     "text": "to apologize"
    },
    "sv": {
-    "text": "ursäkta sig"
+    "text": "be om ursäkt"
    },
    "da": {
-    "text": "undskylde sig"
+    "text": "undskylde"
    },
    "nl": {
     "text": "zich verontschuldigen"
@@ -52160,7 +52162,7 @@
     "text": "verskoning vra"
    },
    "nb": {
-    "text": "beklage"
+    "text": "be om unnskyldning"
    },
    "is": {
     "text": "afsaka sig"
@@ -52214,7 +52216,7 @@
     "text": "arrestere"
    },
    "nl": {
-    "text": "arresteeren"
+    "text": "arresteren"
    },
    "de": {
     "text": "festnehmen"
@@ -52335,7 +52337,7 @@
     "gloss": "beg"
    },
    "sv": {
-    "text": "bedja"
+    "text": "be"
    },
    "da": {
     "text": "bede"
@@ -52437,7 +52439,7 @@
     "text": "verbazen"
    },
    "de": {
-    "text": "überraschen"
+    "text": "erstaunen"
    },
    "af": {
     "text": "verbaas"
@@ -52496,7 +52498,7 @@
     "text": "forsøge"
    },
    "nl": {
-    "text": "beproeven"
+    "text": "proberen"
    },
    "de": {
     "text": "versuchen"
@@ -52521,7 +52523,7 @@
     "text": "to attract"
    },
    "sv": {
-    "text": "tildraga"
+    "text": "dra till sig"
    },
    "da": {
     "text": "tiltrække"
@@ -52646,7 +52648,7 @@
     "text": "to become"
    },
    "sv": {
-    "text": "bliva"
+    "text": "bli"
    },
    "da": {
     "text": "blive"
@@ -52717,7 +52719,7 @@
     "text": "zich gedragen"
    },
    "de": {
-    "text": "sich betragen"
+    "text": "sich benehmen"
    },
    "af": {
     "text": "gedra"
@@ -52777,7 +52779,7 @@
     "text": "tilhøre"
    },
    "nl": {
-    "text": "behooren"
+    "text": "behoren"
    },
    "de": {
     "text": "gehören",
@@ -52929,13 +52931,13 @@
     "gloss": "reproach"
    },
    "sv": {
-    "text": "tadla"
+    "text": "klandra"
    },
    "da": {
-    "text": "dadle"
+    "text": "bebrejde"
    },
    "nl": {
-    "text": "laken"
+    "text": "verwijten"
    },
    "de": {
     "text": "tadeln"
@@ -52994,7 +52996,7 @@
     "text": "snyta sig"
    },
    "da": {
-    "text": "pudse sin Næse"
+    "text": "pudse næse"
    },
    "nl": {
     "text": "zijn neus snuiten"
@@ -53028,10 +53030,10 @@
     "text": "prale"
    },
    "nl": {
-    "text": "zich beroemen"
+    "text": "opscheppen"
    },
    "de": {
-    "text": "sich rühmen"
+    "text": "prahlen"
    },
    "af": {
     "text": "spog"
@@ -53183,11 +53185,11 @@
     "note": "av"
    },
    "da": {
-    "text": "lanne",
+    "text": "låne",
     "note": "af"
    },
    "nl": {
-    "text": "leenen",
+    "text": "lenen",
     "note": "van"
    },
    "de": {
@@ -53220,7 +53222,7 @@
     "text": "bryde sig om"
    },
    "nl": {
-    "text": "sich bekommeren om"
+    "text": "zich bekommeren om"
    },
    "de": {
     "text": "sich kümmern um"
@@ -53346,10 +53348,10 @@
     "text": "yngle"
    },
    "nl": {
-    "text": "voortbrengen"
+    "text": "zich voortplanten"
    },
    "de": {
-    "text": "sich vernehren"
+    "text": "sich vermehren"
    },
    "af": {
     "text": "broei"
@@ -53371,7 +53373,7 @@
     "text": "to bring"
    },
    "sv": {
-    "text": "hämta"
+    "text": "ta med"
    },
    "da": {
     "text": "bringe"
@@ -53402,7 +53404,7 @@
     "text": "to broadcast"
    },
    "sv": {
-    "text": "utsända"
+    "text": "sända"
    },
    "da": {
     "text": "udsende"
@@ -53411,7 +53413,7 @@
     "text": "uitzenden"
    },
    "de": {
-    "text": "rundfunken"
+    "text": "senden"
    },
    "af": {
     "text": "uitsaai"
@@ -53627,7 +53629,7 @@
     "text": "købe"
    },
    "nl": {
-    "text": "koopen"
+    "text": "kopen"
    },
    "de": {
     "text": "kaufen"
@@ -53753,10 +53755,10 @@
     "text": "hedde"
    },
    "nl": {
-    "text": "heeten"
+    "text": "heten"
    },
    "de": {
-    "text": "heissen"
+    "text": "heißen"
    },
    "af": {
     "text": "heet"
@@ -53828,7 +53830,7 @@
     "text": "fange"
    },
    "is": {
-    "text": "ná"
+    "text": "fanga"
    }
   }
  },
@@ -54342,13 +54344,13 @@
     "text": "to compete"
    },
    "sv": {
-    "text": "konkurera"
+    "text": "konkurrera"
    },
    "da": {
     "text": "konkurrere"
    },
    "nl": {
-    "text": "mededingen"
+    "text": "concurreren"
    },
    "de": {
     "text": "konkurrieren"
@@ -54383,7 +54385,7 @@
    },
    "nl": {
     "text": "klagen",
-    "note": "øver"
+    "note": "over"
    },
    "de": {
     "text": "klagen",
@@ -54447,7 +54449,7 @@
     "text": "dømme"
    },
    "nl": {
-    "text": "veroordeelen"
+    "text": "veroordelen"
    },
    "de": {
     "text": "verurteilen"
@@ -54540,7 +54542,7 @@
     "text": "gratulere"
    },
    "nl": {
-    "text": "gelukwenschen"
+    "text": "feliciteren"
    },
    "de": {
     "text": "gratulieren"
@@ -54628,7 +54630,7 @@
     "text": "to consent"
    },
    "sv": {
-    "text": "samtycke"
+    "text": "samtycka"
    },
    "da": {
     "text": "samtykke"
@@ -54694,7 +54696,7 @@
     "text": "innehålla"
    },
    "da": {
-    "text": "indeholder"
+    "text": "indeholde"
    },
    "nl": {
     "text": "bevatten"
@@ -54815,13 +54817,13 @@
     "text": "to control"
    },
    "sv": {
-    "text": "kontrolera"
+    "text": "kontrollera"
    },
    "da": {
-    "text": "kontrolere"
+    "text": "kontrollere"
    },
    "nl": {
-    "text": "controleeren"
+    "text": "controleren"
    },
    "de": {
     "text": "kontrollieren"
@@ -54852,7 +54854,7 @@
     "text": "løbe sammen"
    },
    "nl": {
-    "text": "samenloopen"
+    "text": "samenlopen"
    },
    "de": {
     "text": "zusammenlaufen"
@@ -54908,10 +54910,10 @@
     "text": "to cook"
    },
    "sv": {
-    "text": "koka"
+    "text": "laga mat"
    },
    "da": {
-    "text": "koge"
+    "text": "lave mad"
    },
    "nl": {
     "text": "koken"
@@ -54945,7 +54947,7 @@
     "text": "kopiere"
    },
    "nl": {
-    "text": "copieeren"
+    "text": "kopiëren"
    },
    "de": {
     "text": "kopieren"
@@ -55007,7 +55009,7 @@
     "text": "svare til"
    },
    "nl": {
-    "text": "beantwoorden aan"
+    "text": "overeenkomen met"
    },
    "de": {
     "text": "entsprechen"
@@ -55194,7 +55196,7 @@
     "text": "kritisere"
    },
    "nl": {
-    "text": "critiseeren"
+    "text": "bekritiseren"
    },
    "de": {
     "text": "kritisieren"
@@ -55405,7 +55407,7 @@
     "text": "to dare"
    },
    "sv": {
-    "text": "vaga"
+    "text": "våga"
    },
    "da": {
     "text": "vove"
@@ -55491,13 +55493,12 @@
   }
  },
  {
-  "id": "verb-to-deceive-2",
+  "id": "verb-to-decide",
   "pos": "verb",
   "category": "verbs",
   "forms": {
    "en": {
-    "text": "to deceive",
-    "gloss": "intrans."
+    "text": "to decide"
    },
    "sv": {
     "text": "besluta"
@@ -55509,7 +55510,7 @@
     "text": "beslissen"
    },
    "de": {
-    "text": "beschliessen"
+    "text": "beschließen"
    },
    "af": {
     "text": "besluit"
@@ -55537,7 +55538,7 @@
     "text": "smykke"
    },
    "nl": {
-    "text": "tooien"
+    "text": "versieren"
    },
    "de": {
     "text": "schmücken"
@@ -55569,10 +55570,10 @@
     "text": "slutte"
    },
    "nl": {
-    "text": "besluiten"
+    "text": "afleiden"
    },
    "de": {
-    "text": "schliessen"
+    "text": "schließen"
    },
    "af": {
     "text": "aflei"
@@ -55725,7 +55726,7 @@
     "text": "benægte"
    },
    "nl": {
-    "text": "loochenen"
+    "text": "ontkennen"
    },
    "de": {
     "text": "leugnen"
@@ -55915,7 +55916,7 @@
     "text": "wanhopen aan"
    },
    "de": {
-    "text": "verzeifeln an"
+    "text": "verzweifeln an"
    },
    "af": {
     "text": "wanhoop"
@@ -56163,7 +56164,7 @@
     "text": "fordøje"
    },
    "nl": {
-    "text": "verteeren"
+    "text": "verteren"
    },
    "de": {
     "text": "verdauen"
@@ -56219,7 +56220,7 @@
     "text": "to disappoint"
    },
    "sv": {
-    "text": "svika"
+    "text": "göra besviken"
    },
    "da": {
     "text": "skuffe"
@@ -56251,7 +56252,7 @@
     "gloss": "dismiss"
    },
    "sv": {
-    "text": "afskeda"
+    "text": "avskeda"
    },
    "da": {
     "text": "afskedige"
@@ -56285,7 +56286,7 @@
     "text": "upptäcka"
    },
    "da": {
-    "text": "opdager"
+    "text": "opdage"
    },
    "nl": {
     "text": "ontdekken"
@@ -56319,7 +56320,7 @@
     "text": "desinficere"
    },
    "nl": {
-    "text": "desinfecteeren"
+    "text": "desinfecteren"
    },
    "de": {
     "text": "desinfizieren"
@@ -56375,13 +56376,13 @@
     "text": "to distinguish between"
    },
    "sv": {
-    "text": "åtskilja mellan"
+    "text": "skilja mellan"
    },
    "da": {
     "text": "skelne mellem"
    },
    "nl": {
-    "text": "onderscheiden tusschen"
+    "text": "onderscheiden tussen"
    },
    "de": {
     "text": "unterscheiden zwischen"
@@ -56412,7 +56413,7 @@
     "text": "fordele"
    },
    "nl": {
-    "text": "verdeelen"
+    "text": "verdelen"
    },
    "de": {
     "text": "verteilen"
@@ -56437,7 +56438,7 @@
     "text": "to disturb"
    },
    "sv": {
-    "text": "oroa"
+    "text": "störa"
    },
    "da": {
     "text": "forstyrre"
@@ -56505,7 +56506,7 @@
     "text": "dele"
    },
    "nl": {
-    "text": "deelen"
+    "text": "delen"
    },
    "de": {
     "text": "teilen"
@@ -56534,7 +56535,7 @@
     "text": "skilja sig"
    },
    "da": {
-    "text": "skille fra"
+    "text": "skilles"
    },
    "nl": {
     "text": "scheiden"
@@ -56635,7 +56636,7 @@
     "text": "tegne"
    },
    "nl": {
-    "text": "teekenen"
+    "text": "tekenen"
    },
    "de": {
     "text": "zeichnen"
@@ -56666,7 +56667,7 @@
     "text": "drømme"
    },
    "nl": {
-    "text": "droomen"
+    "text": "dromen"
    },
    "de": {
     "text": "träumen"
@@ -56691,16 +56692,16 @@
     "text": "to dress oneself"
    },
    "sv": {
-    "text": "kläda sig"
+    "text": "klä på sig"
    },
    "da": {
     "text": "klæde sig"
    },
    "nl": {
-    "text": "zich aankleeden"
+    "text": "zich aankleden"
    },
    "de": {
-    "text": "sich ankleiden"
+    "text": "sich anziehen"
    },
    "af": {
     "text": "aantrek"
@@ -56879,10 +56880,10 @@
     "text": "to earn"
    },
    "sv": {
-    "text": "förtjäna"
+    "text": "tjäna"
    },
    "da": {
-    "text": "fortjene"
+    "text": "tjene"
    },
    "nl": {
     "text": "verdienen"
@@ -57040,10 +57041,10 @@
     "text": "betona"
    },
    "da": {
-    "text": "lægge Vægt på"
+    "text": "understrege"
    },
    "nl": {
-    "text": "nadruk leggen op"
+    "text": "benadrukken"
    },
    "de": {
     "text": "betonen"
@@ -57074,7 +57075,7 @@
     "text": "tømme"
    },
    "nl": {
-    "text": "ledigen"
+    "text": "legen"
    },
    "de": {
     "text": "leeren"
@@ -57161,7 +57162,7 @@
     "text": "to become engaged to"
    },
    "sv": {
-    "text": "förlovat sig med"
+    "text": "förlova sig med"
    },
    "da": {
     "text": "forlove sig med"
@@ -57170,7 +57171,7 @@
     "text": "zich verloven met"
    },
    "de": {
-    "text": "sich berloben mit"
+    "text": "sich verloben mit"
    },
    "af": {
     "text": "verloof"
@@ -57254,10 +57255,10 @@
     "text": "to escape"
    },
    "sv": {
-    "text": "undvika"
+    "text": "rymma"
    },
    "da": {
-    "text": "undvige"
+    "text": "undslippe"
    },
    "nl": {
     "text": "ontvluchten"
@@ -57410,7 +57411,7 @@
     "text": "to excite"
    },
    "sv": {
-    "text": "uppega"
+    "text": "upphetsa"
    },
    "da": {
     "text": "pirre"
@@ -57441,7 +57442,7 @@
     "text": "to exclude"
    },
    "sv": {
-    "text": "utestänga"
+    "text": "utesluta"
    },
    "da": {
     "text": "udelukke"
@@ -57503,7 +57504,7 @@
     "text": "to exhibit"
    },
    "sv": {
-    "text": "utställa"
+    "text": "ställa ut"
    },
    "da": {
     "text": "udstille"
@@ -57565,7 +57566,7 @@
     "text": "to expect"
    },
    "sv": {
-    "text": "vänta"
+    "text": "förvänta sig"
    },
    "da": {
     "text": "forvente"
@@ -57627,10 +57628,10 @@
     "text": "to exploit"
    },
    "sv": {
-    "text": "utnyta"
+    "text": "utnyttja"
    },
    "da": {
-    "text": "udbytte"
+    "text": "udnytte"
    },
    "nl": {
     "text": "uitbuiten"
@@ -57689,16 +57690,16 @@
     "text": "to extinguish"
    },
    "sv": {
-    "text": "utsläcka"
+    "text": "släcka"
    },
    "da": {
-    "text": "udslukke"
+    "text": "slukke"
    },
    "nl": {
-    "text": "uitdooven"
+    "text": "blussen"
    },
    "de": {
-    "text": "auslöschen"
+    "text": "löschen"
    },
    "af": {
     "text": "blus"
@@ -57853,7 +57854,7 @@
     "text": "fodre"
    },
    "nl": {
-    "text": "voeden"
+    "text": "voeren"
    },
    "de": {
     "text": "füttern"
@@ -57882,19 +57883,19 @@
     "text": "nära"
    },
    "da": {
-    "text": "(er) nære"
+    "text": "ernære"
    },
    "nl": {
     "text": "voeden"
    },
    "de": {
-    "text": "(er) nähren"
+    "text": "ernähren"
    },
    "af": {
     "text": "voed"
    },
    "nb": {
-    "text": "made"
+    "text": "mate"
    },
    "is": {
     "text": "næra"
@@ -57914,7 +57915,7 @@
     "text": "känna sig"
    },
    "da": {
-    "text": "føle"
+    "text": "føle sig"
    },
    "nl": {
     "text": "zich voelen"
@@ -58073,10 +58074,10 @@
     "text": "slutte"
    },
    "nl": {
-    "text": "besluiten"
+    "text": "beëindigen"
    },
    "de": {
-    "text": "schliessen"
+    "text": "beenden"
    },
    "af": {
     "text": "beëindig"
@@ -58136,7 +58137,7 @@
     "text": "fiske"
    },
    "nl": {
-    "text": "visschen"
+    "text": "vissen"
    },
    "de": {
     "text": "fischen"
@@ -58193,7 +58194,7 @@
     "text": "to flatter"
    },
    "sv": {
-    "text": "smichra"
+    "text": "smickra"
    },
    "da": {
     "text": "smigre"
@@ -58318,7 +58319,7 @@
     "text": "to fold"
    },
    "sv": {
-    "text": "fålla"
+    "text": "vika"
    },
    "da": {
     "text": "folde"
@@ -58380,7 +58381,7 @@
     "text": "to forbid"
    },
    "sv": {
-    "text": "förbjude"
+    "text": "förbjuda"
    },
    "da": {
     "text": "forbyde"
@@ -58546,7 +58547,7 @@
     "text": "bevriezen"
    },
    "de": {
-    "text": "zum Gefrieren bringen"
+    "text": "einfrieren"
    },
    "af": {
     "text": "vries"
@@ -58664,7 +58665,7 @@
     "gloss": "come together"
    },
    "sv": {
-    "text": "församla sig"
+    "text": "samlas"
    },
    "da": {
     "text": "forsamles"
@@ -58727,7 +58728,7 @@
     "text": "to give"
    },
    "sv": {
-    "text": "giva"
+    "text": "ge"
    },
    "da": {
     "text": "give"
@@ -58828,7 +58829,7 @@
     "text": "regere"
    },
    "nl": {
-    "text": "regeeren"
+    "text": "regeren"
    },
    "de": {
     "text": "regieren"
@@ -59083,7 +59084,7 @@
     "text": "hangen"
    },
    "de": {
-    "text": "hangen"
+    "text": "hängen"
    },
    "af": {
     "text": "hang"
@@ -59200,7 +59201,7 @@
     "text": "to have"
    },
    "sv": {
-    "text": "hava"
+    "text": "ha"
    },
    "da": {
     "text": "have"
@@ -59237,7 +59238,7 @@
     "text": "høre"
    },
    "nl": {
-    "text": "hooren"
+    "text": "horen"
    },
    "de": {
     "text": "hören"
@@ -59265,7 +59266,7 @@
     "text": "hjälpa"
    },
    "da": {
-    "text": "hjælp"
+    "text": "hjælpe"
    },
    "nl": {
     "text": "helpen"
@@ -59618,7 +59619,7 @@
     "text": "såre"
    },
    "nl": {
-    "text": "bezeeren"
+    "text": "bezeren"
    },
    "de": {
     "text": "verletzen"
@@ -59653,7 +59654,7 @@
     "text": "verlichten"
    },
    "de": {
-    "text": "Licht machen"
+    "text": "beleuchten"
    },
    "af": {
     "text": "verlig"
@@ -59707,7 +59708,7 @@
     "text": "to imitate"
    },
    "sv": {
-    "text": "efterhärma"
+    "text": "härma"
    },
    "da": {
     "text": "efterligne"
@@ -59800,16 +59801,16 @@
     "text": "to include"
    },
    "sv": {
-    "text": "inneslutta"
+    "text": "inkludera"
    },
    "da": {
-    "text": "indeslutte"
+    "text": "inkludere"
    },
    "nl": {
     "text": "insluiten"
    },
    "de": {
-    "text": "einschliessen"
+    "text": "einschließen"
    },
    "af": {
     "text": "insluit"
@@ -59966,10 +59967,10 @@
     "text": "fornærme"
    },
    "nl": {
-    "text": "belediging"
+    "text": "beledigen"
    },
    "de": {
-    "text": "beschimpfen"
+    "text": "beleidigen"
    },
    "af": {
     "text": "beledig"
@@ -60028,7 +60029,7 @@
     "text": "interessere"
    },
    "nl": {
-    "text": "belangstellen"
+    "text": "interesseren"
    },
    "de": {
     "text": "interessieren"
@@ -60152,13 +60153,13 @@
     "text": "to invite"
    },
    "sv": {
-    "text": "inbjuda"
+    "text": "bjuda in"
    },
    "da": {
-    "text": "indbyde"
+    "text": "invitere"
    },
    "nl": {
-    "text": "uitnoodigen"
+    "text": "uitnodigen"
    },
    "de": {
     "text": "einladen"
@@ -60190,7 +60191,7 @@
     "text": "forene"
    },
    "nl": {
-    "text": "vereenigen"
+    "text": "verenigen"
    },
    "de": {
     "text": "vereinigen"
@@ -60253,7 +60254,7 @@
     "text": "dømme"
    },
    "nl": {
-    "text": "beoordeelen"
+    "text": "beoordelen"
    },
    "de": {
     "text": "beurteilen"
@@ -60348,7 +60349,7 @@
     "text": "beholde"
    },
    "nl": {
-    "text": "behoeden"
+    "text": "behouden"
    },
    "de": {
     "text": "behalten"
@@ -60382,7 +60383,7 @@
     "text": "schoppen"
    },
    "de": {
-    "text": "mit dem Fusse stossen"
+    "text": "treten"
    },
    "af": {
     "text": "skop"
@@ -60410,7 +60411,7 @@
     "text": "dræbe"
    },
    "nl": {
-    "text": "dooden"
+    "text": "doden"
    },
    "de": {
     "text": "töten"
@@ -60684,13 +60685,13 @@
     "text": "to lead"
    },
    "sv": {
-    "text": "föra"
+    "text": "leda"
    },
    "da": {
-    "text": "føre"
+    "text": "lede"
    },
    "nl": {
-    "text": "voeren"
+    "text": "leiden"
    },
    "de": {
     "text": "führen"
@@ -60718,7 +60719,7 @@
     "text": "luta på"
    },
    "da": {
-    "text": "leane sig til"
+    "text": "læne sig op ad"
    },
    "nl": {
     "text": "leunen op"
@@ -60752,7 +60753,7 @@
     "text": "lære"
    },
    "nl": {
-    "text": "leeren"
+    "text": "leren"
    },
    "de": {
     "text": "lernen"
@@ -60777,7 +60778,7 @@
     "text": "to leave behind"
    },
    "sv": {
-    "text": "lemna efter"
+    "text": "lämna efter sig"
    },
    "da": {
     "text": "efterlade"
@@ -60808,13 +60809,13 @@
     "text": "to lend"
    },
    "sv": {
-    "text": "låna"
+    "text": "låna ut"
    },
    "da": {
     "text": "låne"
    },
    "nl": {
-    "text": "leenen"
+    "text": "lenen"
    },
    "de": {
     "text": "leihen"
@@ -60840,7 +60841,7 @@
     "gloss": "house, etc."
    },
    "sv": {
-    "text": "uthyra"
+    "text": "hyra ut"
    },
    "da": {
     "text": "udleje"
@@ -60944,7 +60945,7 @@
     "text": "gaan liggen"
    },
    "de": {
-    "text": "sich niederlegen"
+    "text": "sich hinlegen"
    },
    "af": {
     "text": "gaan lê"
@@ -61032,13 +61033,13 @@
     "text": "tycka om"
    },
    "da": {
-    "text": "synes om"
+    "text": "kunne lide"
    },
    "nl": {
-    "text": "gaarne hebben"
+    "text": "houden van"
    },
    "de": {
-    "text": "gern haben"
+    "text": "mögen"
    },
    "af": {
     "text": "hou van"
@@ -61091,13 +61092,13 @@
     "text": "to listen to"
    },
    "sv": {
-    "text": "lyssna till"
+    "text": "lyssna på"
    },
    "da": {
     "text": "lytte til"
    },
    "nl": {
-    "text": "toehooren"
+    "text": "luisteren"
    },
    "de": {
     "text": "zuhören"
@@ -61196,7 +61197,7 @@
     "text": "oppassen"
    },
    "de": {
-    "text": "achten auf"
+    "text": "aufpassen auf"
    },
    "af": {
     "text": "oppas"
@@ -61256,7 +61257,7 @@
     "text": "se på"
    },
    "nl": {
-    "text": "aanzien"
+    "text": "kijken naar"
    },
    "de": {
     "text": "ansehen"
@@ -61281,7 +61282,7 @@
     "text": "to lose"
    },
    "sv": {
-    "text": "tappa"
+    "text": "förlora"
    },
    "da": {
     "text": "tabe"
@@ -61319,13 +61320,13 @@
     "text": "elske"
    },
    "nl": {
-    "text": "beminnen"
+    "text": "liefhebben"
    },
    "de": {
     "text": "lieben"
    },
    "af": {
-    "text": "bemin"
+    "text": "liefhê"
    },
    "nb": {
     "text": "elske"
@@ -61406,10 +61407,10 @@
     "text": "to make a mistake"
    },
    "sv": {
-    "text": "taga fel"
+    "text": "göra ett misstag"
    },
    "da": {
-    "text": "tage Fejl"
+    "text": "tage fejl"
    },
    "nl": {
     "text": "een fout maken"
@@ -61475,7 +61476,7 @@
     "text": "fabrikere"
    },
    "nl": {
-    "text": "fabriceeren"
+    "text": "fabriceren"
    },
    "de": {
     "text": "fabrizieren"
@@ -61506,7 +61507,7 @@
     "text": "marchere"
    },
    "nl": {
-    "text": "marcheeren"
+    "text": "marcheren"
    },
    "de": {
     "text": "marschieren"
@@ -61538,7 +61539,7 @@
     "text": "gifte sig med"
    },
    "nl": {
-    "text": "huwen"
+    "text": "trouwen met"
    },
    "de": {
     "text": "heiraten"
@@ -61572,7 +61573,7 @@
     "text": "paren"
    },
    "de": {
-    "text": "paaren"
+    "text": "sich paaren"
    },
    "af": {
     "text": "paar"
@@ -61694,7 +61695,7 @@
     "text": "reparere"
    },
    "nl": {
-    "text": "repareeren"
+    "text": "repareren"
    },
    "de": {
     "text": "reparieren"
@@ -61781,16 +61782,16 @@
     "text": "to mourn"
    },
    "sv": {
-    "text": "beklaga"
+    "text": "sörja"
    },
    "da": {
-    "text": "beklage"
+    "text": "sørge"
    },
    "nl": {
-    "text": "betreuren"
+    "text": "rouwen"
    },
    "de": {
-    "text": "beklagen"
+    "text": "trauern"
    },
    "af": {
     "text": "beween"
@@ -61813,7 +61814,7 @@
     "gloss": "shift"
    },
    "sv": {
-    "text": "röra"
+    "text": "flytta på"
    },
    "da": {
     "text": "rykke"
@@ -61945,7 +61946,7 @@
     "text": "behøve"
    },
    "nl": {
-    "text": "noodig hebben"
+    "text": "nodig hebben"
    },
    "de": {
     "text": "brauchen"
@@ -62070,7 +62071,7 @@
     "text": "fornærme"
    },
    "nl": {
-    "text": "beleedigen"
+    "text": "beledigen"
    },
    "de": {
     "text": "beleidigen"
@@ -62127,7 +62128,7 @@
     "gloss": "leave out"
    },
    "sv": {
-    "text": "utelemna"
+    "text": "utelämna"
    },
    "da": {
     "text": "udelade"
@@ -62164,7 +62165,7 @@
     "text": "åbne"
    },
    "nl": {
-    "text": "opendoen"
+    "text": "openen"
    },
    "de": {
     "text": "öffnen"
@@ -62290,7 +62291,7 @@
     "text": "organisere"
    },
    "nl": {
-    "text": "organiseeren"
+    "text": "organiseren"
    },
    "de": {
     "text": "organisieren"
@@ -62445,7 +62446,7 @@
     "text": "skrælle"
    },
    "nl": {
-    "text": "schilderen"
+    "text": "schillen"
    },
    "de": {
     "text": "schälen"
@@ -62573,7 +62574,7 @@
     "text": "oprapen"
    },
    "de": {
-    "text": "auflesen"
+    "text": "aufheben"
    },
    "af": {
     "text": "optel"
@@ -62876,7 +62877,7 @@
     "text": "to possess"
    },
    "sv": {
-    "text": "besitte"
+    "text": "besitta"
    },
    "da": {
     "text": "besidde"
@@ -62907,7 +62908,7 @@
     "text": "to postpone"
    },
    "sv": {
-    "text": "uppskjuta"
+    "text": "skjuta upp"
    },
    "da": {
     "text": "udsætte"
@@ -62938,10 +62939,10 @@
     "text": "to pour"
    },
    "sv": {
-    "text": "gjuta"
+    "text": "hälla"
    },
    "da": {
-    "text": "øse"
+    "text": "hælde"
    },
    "nl": {
     "text": "gieten"
@@ -62970,7 +62971,7 @@
     "gloss": "exercise oneself"
    },
    "sv": {
-    "text": "praktisera"
+    "text": "öva"
    },
    "da": {
     "text": "øve"
@@ -63007,7 +63008,7 @@
     "text": "rose"
    },
    "nl": {
-    "text": "roemen"
+    "text": "prijzen"
    },
    "de": {
     "text": "loben"
@@ -63032,7 +63033,7 @@
     "text": "to pray"
    },
    "sv": {
-    "text": "bedja"
+    "text": "be"
    },
    "da": {
     "text": "bede"
@@ -63094,7 +63095,7 @@
     "text": "to prefer"
    },
    "sv": {
-    "text": "föredraga"
+    "text": "föredra"
    },
    "da": {
     "text": "foretrække"
@@ -63188,7 +63189,7 @@
     "gloss": "feign"
    },
    "sv": {
-    "text": "föregiva"
+    "text": "låtsas"
    },
    "da": {
     "text": "foregive"
@@ -63219,7 +63220,7 @@
     "text": "to prevent"
    },
    "sv": {
-    "text": "hindre"
+    "text": "förhindra"
    },
    "da": {
     "text": "forhindre"
@@ -63282,7 +63283,7 @@
     "gloss": "from"
    },
    "sv": {
-    "text": "draga fördel",
+    "text": "dra fördel",
     "note": "av"
    },
    "da": {
@@ -63448,7 +63449,7 @@
     "text": "protestere"
    },
    "nl": {
-    "text": "protesteeren"
+    "text": "protesteren"
    },
    "de": {
     "text": "protestieren"
@@ -63505,7 +63506,7 @@
     "gloss": "of publisher"
    },
    "sv": {
-    "text": "förlägga"
+    "text": "ge ut"
    },
    "da": {
     "text": "udgive"
@@ -63536,7 +63537,7 @@
     "text": "to pull"
    },
    "sv": {
-    "text": "draga"
+    "text": "dra"
    },
    "da": {
     "text": "trække"
@@ -63662,16 +63663,16 @@
     "text": "to push"
    },
    "sv": {
-    "text": "stöta"
+    "text": "knuffa"
    },
    "da": {
-    "text": "støde"
+    "text": "skubbe"
    },
    "nl": {
-    "text": "stooten"
+    "text": "duwen"
    },
    "de": {
-    "text": "stossen"
+    "text": "schieben"
    },
    "af": {
     "text": "stoot"
@@ -63793,7 +63794,7 @@
     "text": "citere"
    },
    "nl": {
-    "text": "citeeren"
+    "text": "citeren"
    },
    "de": {
     "text": "zitieren"
@@ -63827,7 +63828,7 @@
     "text": "regenen"
    },
    "de": {
-    "text": "regen"
+    "text": "regnen"
    },
    "af": {
     "text": "reën"
@@ -63855,7 +63856,7 @@
     "text": "reagere"
    },
    "nl": {
-    "text": "reageeren"
+    "text": "reageren"
    },
    "de": {
     "text": "reagieren"
@@ -63911,7 +63912,7 @@
     "text": "to receive"
    },
    "sv": {
-    "text": "mottaga"
+    "text": "ta emot"
    },
    "da": {
     "text": "modtage"
@@ -63948,7 +63949,7 @@
     "text": "recitere"
    },
    "nl": {
-    "text": "reciteeren"
+    "text": "reciteren"
    },
    "de": {
     "text": "rezitieren"
@@ -63979,7 +63980,7 @@
     "text": "genkende"
    },
    "nl": {
-    "text": "erkennen"
+    "text": "herkennen"
    },
    "de": {
     "text": "erkennen"
@@ -64071,7 +64072,7 @@
     "text": "reflektera"
    },
    "da": {
-    "text": "kaste tilbage"
+    "text": "reflektere"
    },
    "nl": {
     "text": "reflecteren"
@@ -64130,13 +64131,13 @@
     "text": "to regret"
    },
    "sv": {
-    "text": "beklaga"
+    "text": "ångra"
    },
    "da": {
     "text": "beklage"
    },
    "nl": {
-    "text": "spijten"
+    "text": "spijt hebben"
    },
    "de": {
     "text": "bedauern"
@@ -64287,7 +64288,7 @@
     "text": "to remain"
    },
    "sv": {
-    "text": "förbliva"
+    "text": "förbli"
    },
    "da": {
     "text": "forblive"
@@ -64352,7 +64353,7 @@
     "text": "påminna"
    },
    "da": {
-    "text": "erindre"
+    "text": "minde om"
    },
    "nl": {
     "text": "herinneren"
@@ -64512,7 +64513,7 @@
     "text": "ligne"
    },
    "nl": {
-    "text": "gelijken"
+    "text": "lijken op"
    },
    "de": {
     "text": "gleichen"
@@ -64544,7 +64545,7 @@
     "text": "reservere"
    },
    "nl": {
-    "text": "reserveeren"
+    "text": "reserveren"
    },
    "de": {
     "text": "reservieren"
@@ -64569,16 +64570,16 @@
     "text": "to respect"
    },
    "sv": {
-    "text": "akta"
+    "text": "respektera"
    },
    "da": {
-    "text": "agte"
+    "text": "respektere"
    },
    "nl": {
-    "text": "achten"
+    "text": "respecteren"
    },
    "de": {
-    "text": "achten"
+    "text": "respektieren"
    },
    "af": {
     "text": "respekteer"
@@ -64663,19 +64664,19 @@
     "text": "to reveal"
    },
    "sv": {
-    "text": "uppenbara"
+    "text": "avslöja"
    },
    "da": {
-    "text": "åbenbare"
+    "text": "afsløre"
    },
    "nl": {
-    "text": "openbaren"
+    "text": "onthullen"
    },
    "de": {
     "text": "enthüllen"
    },
    "af": {
-    "text": "openbaar"
+    "text": "onthul"
    },
    "nb": {
     "text": "avsløre"
@@ -64789,10 +64790,10 @@
     "gloss": "rise"
    },
    "sv": {
-    "text": "uppresa sig"
+    "text": "göra uppror"
    },
    "da": {
-    "text": "ejse sig"
+    "text": "gøre oprør"
    },
    "nl": {
     "text": "opstaan"
@@ -64826,7 +64827,7 @@
     "text": "belønne"
    },
    "nl": {
-    "text": "beloonen"
+    "text": "belonen"
    },
    "de": {
     "text": "belohnen"
@@ -64882,10 +64883,10 @@
     "text": "to be right"
    },
    "sv": {
-    "text": "hava rätt"
+    "text": "ha rätt"
    },
    "da": {
-    "text": "hava Ret"
+    "text": "have ret"
    },
    "nl": {
     "text": "gelijk hebben"
@@ -64984,10 +64985,10 @@
     "text": "risikere"
    },
    "nl": {
-    "text": "gevaar loopen"
+    "text": "riskeren"
    },
    "de": {
-    "text": "Gefahr laufen"
+    "text": "riskieren"
    },
    "af": {
     "text": "waag"
@@ -65171,7 +65172,7 @@
     "text": "ruinere"
    },
    "nl": {
-    "text": "ruineeren"
+    "text": "ruïneren"
    },
    "de": {
     "text": "ruinieren"
@@ -65196,7 +65197,7 @@
     "text": "to run"
    },
    "sv": {
-    "text": "löpa"
+    "text": "springa"
    },
    "da": {
     "text": "løbe"
@@ -65451,7 +65452,7 @@
     "text": "to scratch"
    },
    "sv": {
-    "text": "riva"
+    "text": "klia"
    },
    "da": {
     "text": "kradse"
@@ -65544,13 +65545,13 @@
     "text": "to search"
    },
    "sv": {
-    "text": "ransaka"
+    "text": "genomsöka"
    },
    "da": {
-    "text": "ransage"
+    "text": "gennemsøge"
    },
    "nl": {
-    "text": "fouilleeren"
+    "text": "doorzoeken"
    },
    "de": {
     "text": "durchsuchen"
@@ -65738,7 +65739,7 @@
     "text": "sælge"
    },
    "nl": {
-    "text": "verkoopen"
+    "text": "verkopen"
    },
    "de": {
     "text": "verkaufen"
@@ -65800,7 +65801,7 @@
     "text": "skille"
    },
    "nl": {
-    "text": "separeeren"
+    "text": "scheiden"
    },
    "de": {
     "text": "trennen"
@@ -65863,7 +65864,7 @@
     "text": "servere"
    },
    "nl": {
-    "text": "serveeren"
+    "text": "serveren"
    },
    "de": {
     "text": "servieren"
@@ -65956,7 +65957,7 @@
     "text": "dele med"
    },
    "nl": {
-    "text": "deelen met"
+    "text": "delen met"
    },
    "de": {
     "text": "teilen mit"
@@ -66112,7 +66113,7 @@
     "text": "vise"
    },
    "nl": {
-    "text": "toonen"
+    "text": "tonen"
    },
    "de": {
     "text": "zeigen"
@@ -66147,7 +66148,7 @@
     "text": "sluiten"
    },
    "de": {
-    "text": "schliessen"
+    "text": "schließen"
    },
    "af": {
     "text": "sluit"
@@ -66169,7 +66170,7 @@
     "text": "to shut in"
    },
    "sv": {
-    "text": "instängd"
+    "text": "stänga in"
    },
    "da": {
     "text": "indelukke"
@@ -66178,7 +66179,7 @@
     "text": "insluiten"
    },
    "de": {
-    "text": "einschliessen"
+    "text": "einschließen"
    },
    "af": {
     "text": "toesluit"
@@ -66200,10 +66201,10 @@
     "text": "to side with"
    },
    "sv": {
-    "text": "hålla med"
+    "text": "ta parti för"
    },
    "da": {
-    "text": "holde med"
+    "text": "tage parti for"
    },
    "nl": {
     "text": "partij kiezen voor"
@@ -66268,7 +66269,7 @@
     "text": "underskrive"
    },
    "nl": {
-    "text": "onderteekenen"
+    "text": "ondertekenen"
    },
    "de": {
     "text": "unterschreiben"
@@ -66300,7 +66301,7 @@
     "text": "betyde"
    },
    "nl": {
-    "text": "beduiden"
+    "text": "betekenen"
    },
    "de": {
     "text": "bedeuten"
@@ -66516,10 +66517,10 @@
     "text": "åka skridskor"
    },
    "da": {
-    "text": "løbe på Skøjter"
+    "text": "løbe på skøjter"
    },
    "nl": {
-    "text": "schaatsen rijden"
+    "text": "schaatsen"
    },
    "de": {
     "text": "Schlittschuh laufen"
@@ -66732,7 +66733,7 @@
     "text": "to smile"
    },
    "sv": {
-    "text": "småle"
+    "text": "le"
    },
    "da": {
     "text": "smile"
@@ -66769,7 +66770,7 @@
     "text": "ryge"
    },
    "nl": {
-    "text": "rooken"
+    "text": "roken"
    },
    "de": {
     "text": "rauchen"
@@ -66890,7 +66891,7 @@
     "text": "blöta"
    },
    "da": {
-    "text": "bløde"
+    "text": "lægge i blød"
    },
    "nl": {
     "text": "weeken"
@@ -66955,7 +66956,7 @@
     "text": "tilsøle"
    },
    "nl": {
-    "text": "bezoedelen"
+    "text": "bevuilen"
    },
    "de": {
     "text": "beschmutzen"
@@ -66980,7 +66981,7 @@
     "text": "to solve"
    },
    "sv": {
-    "text": "upplösa"
+    "text": "lösa"
    },
    "da": {
     "text": "løse"
@@ -67105,10 +67106,10 @@
     "gloss": "money"
    },
    "sv": {
-    "text": "kasta ut"
+    "text": "spendera"
    },
    "da": {
-    "text": "give ud"
+    "text": "bruge"
    },
    "nl": {
     "text": "uitgeven"
@@ -67230,7 +67231,7 @@
     "text": "to spread out"
    },
    "sv": {
-    "text": "utbreda"
+    "text": "breda ut"
    },
    "da": {
     "text": "sprede"
@@ -67330,7 +67331,7 @@
     "text": "bo"
    },
    "nl": {
-    "text": "logeeren"
+    "text": "logeren"
    },
    "de": {
     "text": "wohnen bei"
@@ -67378,12 +67379,12 @@
   }
  },
  {
-  "id": "verb-to-stock",
+  "id": "verb-to-stick",
   "pos": "verb",
   "category": "verbs",
   "forms": {
    "en": {
-    "text": "to stock",
+    "text": "to stick",
     "gloss": "glue"
    },
    "sv": {
@@ -67576,7 +67577,7 @@
     "gloss": "be on strike"
    },
    "sv": {
-    "text": "stryka"
+    "text": "strejka"
    },
    "da": {
     "text": "strejke"
@@ -67608,7 +67609,7 @@
     "gloss": "caress"
    },
    "sv": {
-    "text": "strejka"
+    "text": "stryka"
    },
    "da": {
     "text": "stryge"
@@ -67676,7 +67677,7 @@
     "text": "studere"
    },
    "nl": {
-    "text": "studeeren"
+    "text": "studeren"
    },
    "de": {
     "text": "studieren"
@@ -67701,7 +67702,7 @@
     "text": "to subtract"
    },
    "sv": {
-    "text": "afdraga"
+    "text": "dra ifrån"
    },
    "da": {
     "text": "fradrage"
@@ -67739,7 +67740,7 @@
     "text": "lykkes"
    },
    "nl": {
-    "text": "gelukken"
+    "text": "slagen"
    },
    "de": {
     "text": "gelingen"
@@ -67864,7 +67865,7 @@
     "gloss": "back up"
    },
    "sv": {
-    "text": "understödja"
+    "text": "stödja"
    },
    "da": {
     "text": "understøtte"
@@ -67928,7 +67929,7 @@
     "gloss": "assume"
    },
    "sv": {
-    "text": "antaga"
+    "text": "anta"
    },
    "da": {
     "text": "antage"
@@ -68022,7 +68023,7 @@
     "text": "to surround"
    },
    "sv": {
-    "text": "omgiva"
+    "text": "omge"
    },
    "da": {
     "text": "omgive"
@@ -68123,7 +68124,7 @@
     "text": "svede"
    },
    "nl": {
-    "text": "zweeten"
+    "text": "zweten"
    },
    "de": {
     "text": "schwitzen"
@@ -68304,7 +68305,7 @@
     "text": "to take"
    },
    "sv": {
-    "text": "taga"
+    "text": "ta"
    },
    "da": {
     "text": "tage"
@@ -68336,13 +68337,13 @@
     "gloss": "remove"
    },
    "sv": {
-    "text": "taga bort"
+    "text": "ta bort"
    },
    "da": {
     "text": "tage bort"
    },
    "nl": {
-    "text": "wegnemem"
+    "text": "wegnemen"
    },
    "de": {
     "text": "wegnehmen"
@@ -68408,7 +68409,7 @@
     "text": "proeven"
    },
    "de": {
-    "text": "versuchen"
+    "text": "probieren"
    },
    "af": {
     "text": "proe"
@@ -68719,7 +68720,7 @@
     "text": "kaste"
    },
    "nl": {
-    "text": "werpen"
+    "text": "gooien"
    },
    "de": {
     "text": "werfen"
@@ -68870,7 +68871,7 @@
     "text": "to touch"
    },
    "sv": {
-    "text": "vidröra"
+    "text": "röra vid"
    },
    "da": {
     "text": "berøre"
@@ -69025,7 +69026,7 @@
     "text": "to treat"
    },
    "sv": {
-    "text": "traktera"
+    "text": "behandla"
    },
    "da": {
     "text": "behandle"
@@ -69155,7 +69156,7 @@
     "text": "understrege"
    },
    "nl": {
-    "text": "onderstreepen"
+    "text": "onderstrepen"
    },
    "de": {
     "text": "unterstreichen"
@@ -69212,7 +69213,7 @@
     "text": "to undertake"
    },
    "sv": {
-    "text": "företaga"
+    "text": "företa"
    },
    "da": {
     "text": "foretage"
@@ -69250,7 +69251,7 @@
     "text": "klæde sig af"
    },
    "nl": {
-    "text": "ontkleeden"
+    "text": "zich uitkleden"
    },
    "de": {
     "text": "sich ausziehen"
@@ -69306,16 +69307,16 @@
     "text": "to upset"
    },
    "sv": {
-    "text": "stöta omkull"
+    "text": "välta"
    },
    "da": {
     "text": "støde om"
    },
    "nl": {
-    "text": "omverstooten"
+    "text": "omstoten"
    },
    "de": {
-    "text": "umstossen"
+    "text": "umstoßen"
    },
    "af": {
     "text": "omverwerp"
@@ -69337,13 +69338,13 @@
     "text": "to urinate"
    },
    "sv": {
-    "text": "kasta vatten"
+    "text": "kissa"
    },
    "da": {
-    "text": "lade Vandet"
+    "text": "tisse"
    },
    "nl": {
-    "text": "urinieren"
+    "text": "urineren"
    },
    "de": {
     "text": "urinieren"
@@ -69602,7 +69603,7 @@
     "text": "ontwaken"
    },
    "de": {
-    "text": "erwachen"
+    "text": "aufwachen"
    },
    "af": {
     "text": "wakker word"
@@ -69655,7 +69656,7 @@
     "text": "to wander about"
    },
    "sv": {
-    "text": "fara omkring"
+    "text": "vandra omkring"
    },
    "da": {
     "text": "strejfe om"
@@ -69755,7 +69756,7 @@
     "text": "vaske"
    },
    "nl": {
-    "text": "wasschen"
+    "text": "wassen"
    },
    "de": {
     "text": "waschen"
@@ -69787,7 +69788,7 @@
     "text": "vaske sig"
    },
    "nl": {
-    "text": "zich wasschen"
+    "text": "zich wassen"
    },
    "de": {
     "text": "sich waschen"
@@ -69851,7 +69852,7 @@
     "text": "vinke"
    },
    "nl": {
-    "text": "wenken"
+    "text": "zwaaien"
    },
    "de": {
     "text": "winken"
@@ -69945,7 +69946,7 @@
     "text": "græde"
    },
    "nl": {
-    "text": "weenen"
+    "text": "huilen"
    },
    "de": {
     "text": "weinen"
@@ -69973,7 +69974,7 @@
     "text": "väga"
    },
    "da": {
-    "text": "vejer"
+    "text": "veje"
    },
    "nl": {
     "text": "wegen"
@@ -70163,7 +70164,7 @@
     "text": "ønske"
    },
    "nl": {
-    "text": "wenschen"
+    "text": "wensen"
    },
    "de": {
     "text": "wünschen"
@@ -70256,7 +70257,7 @@
     "text": "dyrke"
    },
    "nl": {
-    "text": "vereeren"
+    "text": "vereren"
    },
    "de": {
     "text": "verehren"
@@ -70312,7 +70313,7 @@
     "text": "to wrap up"
    },
    "sv": {
-    "text": "inpacka"
+    "text": "packa in"
    },
    "da": {
     "text": "pakke ind"
@@ -70374,10 +70375,10 @@
     "text": "to be wrong"
    },
    "sv": {
-    "text": "hava orätt"
+    "text": "ha fel"
    },
    "da": {
-    "text": "have Uret"
+    "text": "have uret"
    },
    "nl": {
     "text": "ongelijk hebben"
@@ -70437,7 +70438,7 @@
     "gloss": "give way"
    },
    "sv": {
-    "text": "giva efter för"
+    "text": "ge efter"
    },
    "da": {
     "text": "give efter"
@@ -70469,7 +70470,7 @@
     "gloss": "capable"
    },
    "sv": {
-    "text": "duglig"
+    "text": "duktig"
    },
    "da": {
     "text": "dygtig"
@@ -70602,7 +70603,7 @@
     "text": "levend"
    },
    "de": {
-    "text": "lebend"
+    "text": "lebendig"
    },
    "af": {
     "text": "lewendig"
@@ -70686,13 +70687,13 @@
     "text": "angry"
    },
    "sv": {
-    "text": "vred"
+    "text": "arg"
    },
    "da": {
     "text": "vred"
    },
    "nl": {
-    "text": "toornig"
+    "text": "boos"
    },
    "de": {
     "text": "böse"
@@ -70717,7 +70718,7 @@
     "text": "artificial"
    },
    "sv": {
-    "text": "konstlad"
+    "text": "konstgjord"
    },
    "da": {
     "text": "kunstig"
@@ -70872,7 +70873,7 @@
     "text": "beautiful"
    },
    "sv": {
-    "text": "skön"
+    "text": "vacker"
    },
    "da": {
     "text": "smuk"
@@ -70996,7 +70997,7 @@
     "text": "blind"
    },
    "sv": {
-    "text": "blinda"
+    "text": "blind"
    },
    "da": {
     "text": "blind"
@@ -71248,19 +71249,19 @@
     "text": "charming"
    },
    "sv": {
-    "text": "förtjusande"
+    "text": "charmig"
    },
    "da": {
-    "text": "fortryllende"
+    "text": "charmerende"
    },
    "nl": {
-    "text": "bekoorlijk"
+    "text": "charmant"
    },
    "de": {
-    "text": "reizend"
+    "text": "charmant"
    },
    "af": {
-    "text": "bekoorlik"
+    "text": "sjarmant"
    },
    "nb": {
     "text": "sjarmerende"
@@ -71319,7 +71320,7 @@
     "text": "schoon"
    },
    "de": {
-    "text": "rein"
+    "text": "sauber"
    },
    "af": {
     "text": "skoon"
@@ -71348,7 +71349,7 @@
     "text": "klar"
    },
    "nl": {
-    "text": "klaar"
+    "text": "helder"
    },
    "de": {
     "text": "klar"
@@ -71410,7 +71411,7 @@
     "text": "bekvem"
    },
    "nl": {
-    "text": "behaagelijk"
+    "text": "comfortabel"
    },
    "de": {
     "text": "bequem"
@@ -71481,7 +71482,7 @@
     "text": "ononderbroke"
    },
    "nb": {
-    "text": "ubrutt"
+    "text": "uavbrutt"
    },
    "is": {
     "text": "samfelldur"
@@ -71596,7 +71597,7 @@
     "text": "daglig"
    },
    "nl": {
-    "text": "dagelijksch"
+    "text": "dagelijks"
    },
    "de": {
     "text": "täglich"
@@ -71937,7 +71938,7 @@
     "text": "smutsig"
    },
    "da": {
-    "text": "snavset"
+    "text": "beskidt"
    },
    "nl": {
     "text": "vuil"
@@ -72252,7 +72253,7 @@
     "text": "østlig"
    },
    "nl": {
-    "text": "oostersch"
+    "text": "oostelijk"
    },
    "de": {
     "text": "östlich"
@@ -72345,7 +72346,7 @@
     "text": "tom"
    },
    "nl": {
-    "text": "ledig"
+    "text": "leeg"
    },
    "de": {
     "text": "leer"
@@ -72410,7 +72411,7 @@
     "text": "uiterste"
    },
    "de": {
-    "text": "äusserst"
+    "text": "äußerst"
    },
    "af": {
     "text": "uiterste"
@@ -72469,7 +72470,7 @@
     "text": "falsk"
    },
    "nl": {
-    "text": "valsch"
+    "text": "vals"
    },
    "de": {
     "text": "falsch"
@@ -72532,7 +72533,7 @@
     "text": "fast"
    },
    "nl": {
-    "text": "vlug"
+    "text": "vast"
    },
    "de": {
     "text": "fest"
@@ -72564,7 +72565,7 @@
     "text": "hurtig"
    },
    "nl": {
-    "text": "spoedig"
+    "text": "snel"
    },
    "de": {
     "text": "schnell"
@@ -72652,7 +72653,7 @@
     "text": "female"
    },
    "sv": {
-    "text": "kvinlig"
+    "text": "kvinnlig"
    },
    "da": {
     "text": "kvindelig"
@@ -72751,7 +72752,7 @@
     "text": "udenlandsk"
    },
    "nl": {
-    "text": "buitenlandsch"
+    "text": "buitenlands"
    },
    "de": {
     "text": "ausländisch"
@@ -72844,7 +72845,7 @@
     "text": "frisk"
    },
    "nl": {
-    "text": "versch"
+    "text": "vers"
    },
    "de": {
     "text": "frisch"
@@ -73126,7 +73127,7 @@
     "text": "groot"
    },
    "de": {
-    "text": "gross"
+    "text": "groß"
    },
    "af": {
     "text": "groot"
@@ -73396,7 +73397,7 @@
     "text": "hollow"
    },
    "sv": {
-    "text": "ihåligt"
+    "text": "ihålig"
    },
    "da": {
     "text": "hul"
@@ -73467,7 +73468,7 @@
     "text": "heet"
    },
    "de": {
-    "text": "heiss"
+    "text": "heiß"
    },
    "af": {
     "text": "heet"
@@ -73489,7 +73490,7 @@
     "text": "human"
    },
    "sv": {
-    "text": "mänskliga"
+    "text": "mänsklig"
    },
    "da": {
     "text": "menneskelig"
@@ -73613,7 +73614,7 @@
     "text": "impossible"
    },
    "sv": {
-    "text": "omöjligt"
+    "text": "omöjlig"
    },
    "da": {
     "text": "umulig"
@@ -73653,7 +73654,7 @@
     "text": "vlijtig"
    },
    "de": {
-    "text": "fleissig"
+    "text": "fleißig"
    },
    "af": {
     "text": "vlytig"
@@ -73684,7 +73685,7 @@
     "text": "binnen"
    },
    "de": {
-    "text": "inner"
+    "text": "innere"
    },
    "af": {
     "text": "binneste"
@@ -73777,7 +73778,7 @@
     "text": "krankzinnig"
    },
    "de": {
-    "text": "geistesgestört"
+    "text": "wahnsinnig"
    },
    "af": {
     "text": "kranksinnig"
@@ -73805,7 +73806,7 @@
     "text": "klog"
    },
    "nl": {
-    "text": "knap"
+    "text": "slim"
    },
    "de": {
     "text": "klug"
@@ -73862,7 +73863,7 @@
     "gloss": "fair"
    },
    "sv": {
-    "text": "rättfärdig"
+    "text": "rättvis"
    },
    "da": {
     "text": "retfærdig"
@@ -73893,13 +73894,13 @@
     "text": "kind"
    },
    "sv": {
-    "text": "godhjärtad"
+    "text": "snäll"
    },
    "da": {
     "text": "godhjertet"
    },
    "nl": {
-    "text": "goedig"
+    "text": "aardig"
    },
    "de": {
     "text": "gütig"
@@ -73995,7 +73996,7 @@
     "text": "lui"
    },
    "de": {
-    "text": "träge"
+    "text": "faul"
    },
    "af": {
     "text": "lui"
@@ -74057,7 +74058,7 @@
     "text": "linker"
    },
    "de": {
-    "text": "link"
+    "text": "linke"
    },
    "af": {
     "text": "linker"
@@ -74205,7 +74206,7 @@
     "text": "loud"
    },
    "sv": {
-    "text": "högjudd"
+    "text": "högljudd"
    },
    "da": {
     "text": "høj"
@@ -74335,7 +74336,7 @@
     "text": "gift"
    },
    "nl": {
-    "text": "gehuwd"
+    "text": "getrouwd"
    },
    "de": {
     "text": "verheiratet"
@@ -74361,7 +74362,7 @@
     "gloss": "average"
    },
    "sv": {
-    "text": "medel"
+    "text": "genomsnittlig"
    },
    "da": {
     "text": "gennemsnitlig"
@@ -74370,7 +74371,7 @@
     "text": "gemiddeld"
    },
    "de": {
-    "text": "mittler"
+    "text": "durchschnittlich"
    },
    "af": {
     "text": "gemiddeld"
@@ -74404,7 +74405,7 @@
     "text": "medizinisch"
    },
    "af": {
-    "text": "mediese"
+    "text": "medies"
    },
    "nb": {
     "text": "medisinsk"
@@ -74460,7 +74461,7 @@
     "text": "bevægelig"
    },
    "nl": {
-    "text": "beweegbaar"
+    "text": "beweeglijk"
    },
    "de": {
     "text": "beweglich"
@@ -74553,7 +74554,7 @@
     "text": "gensidig"
    },
    "nl": {
-    "text": "wederzijdsch"
+    "text": "wederzijds"
    },
    "de": {
     "text": "gegenseitig"
@@ -74615,7 +74616,7 @@
     "text": "smal"
    },
    "nl": {
-    "text": "nauw"
+    "text": "smal"
    },
    "de": {
     "text": "schmal"
@@ -74677,7 +74678,7 @@
     "text": "nødvendig"
    },
    "nl": {
-    "text": "noodig"
+    "text": "nodig"
    },
    "de": {
     "text": "nötig"
@@ -74739,7 +74740,7 @@
     "text": "næst"
    },
    "nl": {
-    "text": "naast"
+    "text": "volgende"
    },
    "de": {
     "text": "nächste"
@@ -74889,13 +74890,13 @@
     "text": "only"
    },
    "sv": {
-    "text": "endast"
+    "text": "enda"
    },
    "da": {
     "text": "eneste"
    },
    "nl": {
-    "text": "eenig"
+    "text": "enig"
    },
    "de": {
     "text": "einzig"
@@ -75021,10 +75022,10 @@
     "text": "ydre"
    },
    "nl": {
-    "text": "buiten"
+    "text": "buitenste"
    },
    "de": {
-    "text": "äusser"
+    "text": "äußere"
    },
    "af": {
     "text": "buitenste"
@@ -75078,10 +75079,10 @@
     "text": "painful"
    },
    "sv": {
-    "text": "smärtful"
+    "text": "smärtsam"
    },
    "da": {
-    "text": "smertelig"
+    "text": "smertefuld"
    },
    "nl": {
     "text": "pijnlijk"
@@ -75171,7 +75172,7 @@
     "text": "patient"
    },
    "sv": {
-    "text": "talig"
+    "text": "tålmodig"
    },
    "da": {
     "text": "tålmodig"
@@ -75450,7 +75451,7 @@
     "text": "pregnant"
    },
    "sv": {
-    "text": "havande"
+    "text": "gravid"
    },
    "da": {
     "text": "svanger"
@@ -75512,13 +75513,13 @@
     "text": "pretty"
    },
    "sv": {
-    "text": "vacker"
+    "text": "söt"
    },
    "da": {
     "text": "køn"
    },
    "nl": {
-    "text": "aardig"
+    "text": "knap"
    },
    "de": {
     "text": "hübsch"
@@ -75552,7 +75553,7 @@
     "text": "hoofdzakelijk"
    },
    "de": {
-    "text": "wichtigst"
+    "text": "hauptsächlich"
    },
    "af": {
     "text": "vernaamste"
@@ -75574,7 +75575,7 @@
     "text": "probable"
    },
    "sv": {
-    "text": "sannolikt"
+    "text": "sannolik"
    },
    "da": {
     "text": "sandsynlig"
@@ -75611,7 +75612,7 @@
     "text": "stolt"
    },
    "nl": {
-    "text": "trotsch"
+    "text": "trots"
    },
    "de": {
     "text": "stolz"
@@ -75896,7 +75897,7 @@
     "text": "regelmatig"
    },
    "de": {
-    "text": "regelmässig"
+    "text": "regelmäßig"
    },
    "af": {
     "text": "gereeld"
@@ -76024,7 +76025,7 @@
     "text": "richtig"
    },
    "af": {
-    "text": "korrek"
+    "text": "reg"
    },
    "nb": {
     "text": "riktig"
@@ -76053,7 +76054,7 @@
     "text": "rechter"
    },
    "de": {
-    "text": "recht"
+    "text": "rechte"
    },
    "af": {
     "text": "regter"
@@ -76147,7 +76148,7 @@
     "text": "ruw"
    },
    "de": {
-    "text": "rauh"
+    "text": "rau"
    },
    "af": {
     "text": "grof"
@@ -76169,7 +76170,7 @@
     "text": "round"
    },
    "sv": {
-    "text": "runda"
+    "text": "rund"
    },
    "da": {
     "text": "rund"
@@ -76262,10 +76263,10 @@
     "text": "sad"
    },
    "sv": {
-    "text": "bedrövad"
+    "text": "ledsen"
    },
    "da": {
-    "text": "bedrøvet"
+    "text": "trist"
    },
    "nl": {
     "text": "treurig"
@@ -76417,10 +76418,10 @@
     "text": "separate"
    },
    "sv": {
-    "text": "skiljd"
+    "text": "separat"
    },
    "da": {
-    "text": "særskilt"
+    "text": "separat"
    },
    "nl": {
     "text": "afzonderlijk"
@@ -76448,7 +76449,7 @@
     "text": "serious"
    },
    "sv": {
-    "text": "allvarsam"
+    "text": "allvarlig"
    },
    "da": {
     "text": "alvorlig"
@@ -76488,7 +76489,7 @@
     "text": "ondiep"
    },
    "de": {
-    "text": "untief"
+    "text": "flach"
    },
    "af": {
     "text": "vlak"
@@ -76572,7 +76573,7 @@
     "text": "shut"
    },
    "sv": {
-    "text": "stängt"
+    "text": "stängd"
    },
    "da": {
     "text": "lukket"
@@ -76603,10 +76604,10 @@
     "text": "shy"
    },
    "sv": {
-    "text": "skygg"
+    "text": "blyg"
    },
    "da": {
-    "text": "vige"
+    "text": "genert"
    },
    "nl": {
     "text": "schuw"
@@ -76634,7 +76635,7 @@
     "text": "similar"
    },
    "sv": {
-    "text": "likartad"
+    "text": "liknande"
    },
    "da": {
     "text": "lignende"
@@ -76727,7 +76728,7 @@
     "text": "slim"
    },
    "sv": {
-    "text": "smärt"
+    "text": "slank"
    },
    "da": {
     "text": "slank"
@@ -77010,13 +77011,13 @@
     "text": "särskild"
    },
    "da": {
-    "text": "særegen"
+    "text": "speciel"
    },
    "nl": {
     "text": "bijzonder"
    },
    "de": {
-    "text": "besonder"
+    "text": "besondere"
    },
    "af": {
     "text": "spesiaal"
@@ -77259,7 +77260,7 @@
     "text": "plötslig"
    },
    "da": {
-    "text": "pludselige"
+    "text": "pludselig"
    },
    "nl": {
     "text": "plotseling"
@@ -77391,7 +77392,7 @@
     "text": "zoet"
    },
    "de": {
-    "text": "süss"
+    "text": "süß"
    },
    "af": {
     "text": "soet"
@@ -77507,7 +77508,7 @@
     "gloss": "not thin"
    },
    "sv": {
-    "text": "tjockt"
+    "text": "tjock"
    },
    "da": {
     "text": "tyk"
@@ -77825,7 +77826,7 @@
     "text": "grim"
    },
    "nl": {
-    "text": "leelijk"
+    "text": "lelijk"
    },
    "de": {
     "text": "hässlich"
@@ -77915,7 +77916,7 @@
     "text": "brådskande"
    },
    "da": {
-    "text": "indtrængende"
+    "text": "presserende"
    },
    "nl": {
     "text": "dringend"
@@ -77980,7 +77981,7 @@
     "text": "forfængelig"
    },
    "nl": {
-    "text": "verwaand"
+    "text": "ijdel"
    },
    "de": {
     "text": "eitel"
@@ -78042,7 +78043,7 @@
     "text": "værdifuld"
    },
    "nl": {
-    "text": "kostbaar"
+    "text": "waardevol"
    },
    "de": {
     "text": "wertvoll"
@@ -78098,16 +78099,16 @@
     "text": "vulgar"
    },
    "sv": {
-    "text": "gemen"
+    "text": "vulgär"
    },
    "da": {
-    "text": "gemen"
+    "text": "vulgær"
    },
    "nl": {
     "text": "ordinair"
    },
    "de": {
-    "text": "gemein"
+    "text": "vulgär"
    },
    "af": {
     "text": "ordinêr"
@@ -78191,7 +78192,7 @@
     "text": "western"
    },
    "sv": {
-    "text": "vesterlig"
+    "text": "västlig"
    },
    "da": {
     "text": "vestlig"
@@ -78262,7 +78263,7 @@
     "text": "wit"
    },
    "de": {
-    "text": "weiss"
+    "text": "weiß"
    },
    "af": {
     "text": "wit"
@@ -78290,7 +78291,7 @@
     "text": "hel"
    },
    "nl": {
-    "text": "geheel"
+    "text": "heel"
    },
    "de": {
     "text": "ganz"
@@ -78347,16 +78348,16 @@
     "gloss": "incorrect"
    },
    "sv": {
-    "text": "oriktig"
+    "text": "fel"
    },
    "da": {
-    "text": "urigtig"
+    "text": "forkert"
    },
    "nl": {
     "text": "verkeerd"
    },
    "de": {
-    "text": "unrichtig"
+    "text": "falsch"
    },
    "af": {
     "text": "verkeerd"
@@ -78384,7 +78385,7 @@
     "text": "årlig"
    },
    "nl": {
-    "text": "jaarlijksch"
+    "text": "jaarlijks"
    },
    "de": {
     "text": "jährlich"

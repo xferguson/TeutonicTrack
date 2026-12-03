@@ -1,5 +1,28 @@
 [
   {
+    "id": "vest",
+    "tier": "core",
+    "gloss": "vest",
+    "forms": {
+      "en": "vest",
+      "sv": "undertröja",
+      "da": "Undertrøje",
+      "nl": "hemd",
+      "de": "Unterhemd",
+      "af": "onderhemp",
+      "nb": "undertrøye",
+      "is": "nærskyrta"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
     "id": "handkerchief",
     "tier": "core",
     "gloss": "handkerchief",
@@ -34,6 +57,29 @@
       "de": "n",
       "nb": "n",
       "is": "m"
+    }
+  },
+  {
+    "id": "overcoat",
+    "tier": "core",
+    "gloss": "overcoat",
+    "forms": {
+      "en": "overcoat",
+      "sv": "överrock",
+      "da": "Frakke",
+      "nl": "overjas",
+      "de": "Mantel",
+      "af": "jas",
+      "nb": "overfrakk",
+      "is": "yfirhöfn"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
@@ -82,7 +128,7 @@
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "m",
+      "de": "f",
       "nb": "c",
       "is": "f"
     }
@@ -108,57 +154,6 @@
       "de": "m",
       "nb": "c",
       "is": "m"
-    }
-  },
-  {
-    "id": "knickers",
-    "tier": "core",
-    "gloss": "knickers",
-    "forms": {
-      "en": "knickers",
-      "sv": "damkalsonger",
-      "da": "Damebenklæder",
-      "nl": "directoire",
-      "de": "Schlupfhose",
-      "af": "broekie",
-      "nb": "truse",
-      "is": "brækur"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "pl"
-    }
-  },
-  {
-    "id": "overcoat",
-    "tier": "core",
-    "gloss": "overcoat",
-    "forms": {
-      "en": "overcoat",
-      "sv": "överrock",
-      "da": "Frakke",
-      "nl": "overjas",
-      "de": "Überzieher",
-      "af": "jas",
-      "nb": "overfrakk",
-      "is": "yfirhöfn"
-    },
-    "rules": {
-      "de": [
-        "v-b"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
     }
   },
   {
@@ -193,7 +188,7 @@
       "sv": "skoband",
       "da": "Skobånd",
       "nl": "schoenveter",
-      "de": "Schuhband",
+      "de": "Schnürsenkel",
       "af": "skoenveter",
       "nb": "skolisse",
       "is": "skóreim"
@@ -226,7 +221,7 @@
       "sv": "n",
       "da": "n",
       "nl": "c",
-      "de": "n",
+      "de": "m",
       "nb": "c",
       "is": "f"
     }

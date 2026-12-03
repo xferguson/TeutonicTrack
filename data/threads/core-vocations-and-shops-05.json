@@ -1,5 +1,90 @@
 [
   {
+    "id": "gardener",
+    "tier": "core",
+    "gloss": "gardener",
+    "forms": {
+      "en": "gardener",
+      "sv": "trädgårdsmästare",
+      "da": "Gartner",
+      "nl": "tuinman",
+      "de": "Gärtner",
+      "af": "tuinier",
+      "nb": "gartner",
+      "is": "garðyrkjumaður"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ],
+      "is": [
+        "d-eth"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "clerk",
+    "tier": "core",
+    "gloss": "clerk",
+    "forms": {
+      "en": "clerk",
+      "sv": "kontorist",
+      "da": "Kontorist",
+      "nl": "klerk",
+      "de": "Angestellte",
+      "af": "klerk",
+      "nb": "kontorist",
+      "is": "skrifstofumaður"
+    },
+    "rules": {
+      "nl": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "chemist",
+    "tier": "core",
+    "gloss": "chemist",
+    "forms": {
+      "en": "chemist",
+      "sv": "apotekare",
+      "da": "Apoteker",
+      "nl": "apotheker",
+      "de": "Apotheker",
+      "af": "apteker",
+      "nb": "apoteker",
+      "is": "lyfsali"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "servant",
     "tier": "core",
     "gloss": "servant",
@@ -20,29 +105,6 @@
       "de": [
         "lost-endings"
       ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "policeman",
-    "tier": "core",
-    "gloss": "policeman",
-    "forms": {
-      "en": "policeman",
-      "sv": "poliskonstapel",
-      "da": "Politibetjent",
-      "nl": "politieagent",
-      "de": "Schutzmann",
-      "af": "polisieman",
-      "nb": "politimann",
-      "is": "lögreglumaður"
     },
     "gender": {
       "sv": "c",
@@ -153,154 +215,49 @@
     }
   },
   {
-    "id": "hairdresser",
+    "id": "laundry",
     "tier": "core",
-    "gloss": "hairdresser",
+    "gloss": "laundry",
     "forms": {
-      "en": "hairdresser",
-      "sv": "hårfrisör",
-      "da": "Frisør",
-      "nl": "kapper",
-      "de": "Frisör",
-      "af": "haarkapper",
-      "nb": "frisør",
-      "is": "hárgreiðslumaður"
-    },
-    "rules": {
-      "sv": [
-        "ee-aa"
-      ],
-      "af": [
-        "ee-aa"
-      ],
-      "is": [
-        "ee-aa"
-      ]
+      "en": "laundry",
+      "sv": "tvätteri",
+      "da": "Vaskeri",
+      "nl": "wasserij",
+      "de": "Wäscherei",
+      "af": "wassery",
+      "nb": "vaskeri",
+      "is": "þvottahús"
     },
     "gender": {
-      "sv": "c",
-      "da": "c",
+      "sv": "n",
+      "da": "n",
       "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "mechanic",
-    "tier": "core",
-    "gloss": "mechanic",
-    "forms": {
-      "en": "mechanic",
-      "sv": "montör",
-      "da": "Mekaniker",
-      "nl": "mecanicien",
-      "de": "Mechaniker",
-      "af": "werktuigkundige",
-      "nb": "mekaniker",
-      "is": "vélvirki"
-    },
-    "rules": {
-      "da": [
-        "ch-k",
-        "c-k"
-      ],
-      "de": [
-        "c-k"
-      ],
-      "af": [
-        "ch-k"
-      ],
-      "nb": [
-        "ch-k",
-        "c-k"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "postman",
-    "tier": "core",
-    "gloss": "postman",
-    "forms": {
-      "en": "postman",
-      "sv": "brevbärare",
-      "da": "Postbud",
-      "nl": "postbode",
-      "de": "Briefträger",
-      "af": "posbode",
-      "nb": "postbud",
-      "is": "póstburðarmaður"
-    },
-    "rules": {
-      "nl": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
+      "de": "f",
       "nb": "n",
-      "is": "m"
+      "is": "n"
     }
   },
   {
-    "id": "shoemaker",
+    "id": "dairy",
     "tier": "core",
-    "gloss": "shoemaker",
+    "gloss": "dairy",
     "forms": {
-      "en": "shoemaker",
-      "sv": "skomakare",
-      "da": "Skomager",
-      "nl": "schoenmaker",
-      "de": "Schuhmacher",
-      "af": "skoenmaker",
-      "nb": "skomaker",
-      "is": "skósmiður"
-    },
-    "rules": {
-      "sv": [
-        "sh-sk",
-        "lost-endings",
-        "er-are"
-      ],
-      "da": [
-        "sh-sk",
-        "k-g"
-      ],
-      "nl": [
-        "sh-sch"
-      ],
-      "de": [
-        "k-ch",
-        "sh-sch"
-      ],
-      "af": [
-        "sh-sk"
-      ],
-      "nb": [
-        "sh-sk"
-      ],
-      "is": [
-        "sh-sk"
-      ]
+      "en": "dairy",
+      "sv": "mejeri",
+      "da": "Mejeri",
+      "nl": "melkerij",
+      "de": "Molkerei",
+      "af": "melkery",
+      "nb": "meieri",
+      "is": "mjólkurbú"
     },
     "gender": {
-      "sv": "c",
-      "da": "c",
+      "sv": "n",
+      "da": "n",
       "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
+      "de": "f",
+      "nb": "n",
+      "is": "n"
     }
   }
 ]

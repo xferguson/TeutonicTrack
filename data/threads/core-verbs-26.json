@@ -1,216 +1,152 @@
 [
   {
-    "id": "to-allow",
+    "id": "to-protect",
     "tier": "core",
-    "gloss": "to allow",
+    "gloss": "to protect",
     "forms": {
-      "en": "to allow",
-      "sv": "tillåta",
-      "da": "tillade",
-      "nl": "veroorloven",
-      "de": "erlauben",
-      "af": "toelaat",
-      "nb": "tillate",
-      "is": "leyfa"
+      "en": "to protect",
+      "sv": "beskydda",
+      "da": "beskytte",
+      "nl": "beschermen",
+      "de": "beschützen",
+      "af": "beskerm",
+      "nb": "beskytte",
+      "is": "vernda"
     }
   },
   {
-    "id": "to-describe",
+    "id": "to-attack",
     "tier": "core",
-    "gloss": "to describe",
+    "gloss": "to attack",
     "forms": {
-      "en": "to describe",
-      "sv": "beskriva",
-      "da": "beskrive",
-      "nl": "beschrijven",
-      "de": "beschreiben",
-      "af": "beskryf",
-      "nb": "beskrive",
-      "is": "lýsa"
+      "en": "to attack",
+      "sv": "angripa",
+      "da": "angribe",
+      "nl": "aanvallen",
+      "de": "angreifen",
+      "af": "aanval",
+      "nb": "angripe",
+      "is": "ráðast á"
     }
   },
   {
-    "id": "to-interest",
+    "id": "to-draw",
     "tier": "core",
-    "gloss": "to interest",
+    "gloss": "to draw",
     "forms": {
-      "en": "to interest",
-      "sv": "intressera",
-      "da": "interessere",
-      "nl": "belangstellen",
-      "de": "interessieren",
-      "af": "interesseer",
-      "nb": "interessere",
-      "is": "vekja áhuga"
+      "en": "to draw",
+      "sv": "rita",
+      "da": "tegne",
+      "nl": "tekenen",
+      "de": "zeichnen",
+      "af": "teken",
+      "nb": "tegne",
+      "is": "teikna"
+    }
+  },
+  {
+    "id": "to-spend-time",
+    "tier": "core",
+    "gloss": "to spend (time)",
+    "forms": {
+      "en": "to spend (time)",
+      "sv": "tillbringa",
+      "da": "tilbringe",
+      "nl": "besteden",
+      "de": "verbringen",
+      "af": "deurbring",
+      "nb": "tilbringe",
+      "is": "verja"
+    }
+  },
+  {
+    "id": "to-pick-up",
+    "tier": "core",
+    "gloss": "to pick up",
+    "forms": {
+      "en": "to pick up",
+      "sv": "plocka upp",
+      "da": "tage op",
+      "nl": "oprapen",
+      "de": "aufheben",
+      "af": "optel",
+      "nb": "plukke opp",
+      "is": "taka upp"
+    }
+  },
+  {
+    "id": "to-be-busy-with",
+    "tier": "core",
+    "gloss": "to be busy with",
+    "forms": {
+      "en": "to be busy with",
+      "sv": "sysselsätta sig med",
+      "da": "beskæftige sig med",
+      "nl": "zich bezig houden met",
+      "de": "sich beschäftigen mit",
+      "af": "besig wees met",
+      "nb": "være opptatt med",
+      "is": "vera upptekinn af"
+    }
+  },
+  {
+    "id": "to-fill",
+    "tier": "core",
+    "gloss": "to fill",
+    "forms": {
+      "en": "to fill",
+      "sv": "fylla",
+      "da": "fylde",
+      "nl": "vullen",
+      "de": "füllen",
+      "af": "vul",
+      "nb": "fylle",
+      "is": "fylla"
     },
     "rules": {
       "sv": [
+        "short-i-y",
         "lost-endings"
       ],
       "da": [
-        "latin-verbs"
+        "short-i-y",
+        "lost-endings"
+      ],
+      "nl": [
+        "f-v",
+        "short-i-u",
+        "lost-endings"
       ],
       "de": [
-        "latin-verbs"
+        "short-i-ue",
+        "lost-endings"
       ],
       "af": [
-        "latin-verbs"
+        "f-v"
       ],
       "nb": [
-        "latin-verbs"
-      ]
-    }
-  },
-  {
-    "id": "to-break",
-    "tier": "core",
-    "gloss": "to break",
-    "forms": {
-      "en": "to break",
-      "sv": "bryta",
-      "da": "brække",
-      "nl": "breken",
-      "de": "zerbrechen",
-      "af": "breek",
-      "nb": "brekke",
-      "is": "brjóta"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "nb": [
+        "short-i-y",
         "lost-endings"
       ],
       "is": [
+        "short-i-y",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-examine",
+    "id": "to-judge",
     "tier": "core",
-    "gloss": "to examine",
+    "gloss": "to judge",
     "forms": {
-      "en": "to examine",
-      "sv": "undersöka",
-      "da": "undersøge",
-      "nl": "onderzoeken",
-      "de": "untersuchen",
-      "af": "ondersoek",
-      "nb": "undersøke",
-      "is": "rannsaka"
-    },
-    "rules": {
-      "nl": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-control",
-    "tier": "core",
-    "gloss": "to control",
-    "forms": {
-      "en": "to control",
-      "sv": "kontrolera",
-      "da": "kontrolere",
-      "nl": "controleeren",
-      "de": "kontrollieren",
-      "af": "beheer",
-      "nb": "kontrollere",
-      "is": "stjórna"
-    },
-    "rules": {
-      "sv": [
-        "c-k",
-        "latin-verbs"
-      ],
-      "da": [
-        "c-k",
-        "latin-verbs"
-      ],
-      "nl": [
-        "latin-verbs"
-      ],
-      "de": [
-        "c-k",
-        "latin-verbs"
-      ],
-      "nb": [
-        "c-k",
-        "latin-verbs"
-      ]
-    }
-  },
-  {
-    "id": "to-rain",
-    "tier": "core",
-    "gloss": "to rain",
-    "forms": {
-      "en": "to rain",
-      "sv": "regna",
-      "da": "regne",
-      "nl": "regenen",
-      "de": "regen",
-      "af": "reën",
-      "nb": "regne",
-      "is": "rigna"
-    },
-    "rules": {
-      "sv": [
-        "ay-ag",
-        "lost-endings"
-      ],
-      "da": [
-        "ay-ag",
-        "lost-endings"
-      ],
-      "nl": [
-        "ay-ag"
-      ],
-      "de": [
-        "ay-ag",
-        "lost-endings"
-      ],
-      "nb": [
-        "ay-ag",
-        "lost-endings"
-      ],
-      "is": [
-        "ay-ag",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-clean",
-    "tier": "core",
-    "gloss": "to clean",
-    "forms": {
-      "en": "to clean",
-      "sv": "göra ren",
-      "da": "gøre ren",
-      "nl": "schoonmaken",
-      "de": "reinigen",
-      "af": "skoonmaak",
-      "nb": "rengjøre",
-      "is": "hreinsa"
-    },
-    "rules": {
-      "af": [
-        "c-k",
-        "ea-oo"
-      ],
-      "is": [
-        "lost-endings"
-      ]
+      "en": "to judge",
+      "sv": "döma",
+      "da": "dømme",
+      "nl": "beoordelen",
+      "de": "beurteilen",
+      "af": "beoordeel",
+      "nb": "dømme",
+      "is": "dæma"
     }
   }
 ]

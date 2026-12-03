@@ -1,24 +1,44 @@
 [
   {
-    "id": "to-eat-of-animals",
+    "id": "to-suppose",
     "tier": "core",
-    "gloss": "to eat (of animals)",
+    "gloss": "to suppose",
     "forms": {
-      "en": "to eat (of animals)",
-      "sv": "äta",
-      "da": "æde",
-      "nl": "vreten",
-      "de": "fressen",
-      "af": "vreet",
-      "nb": "ete",
-      "is": "éta"
+      "en": "to suppose",
+      "sv": "anta",
+      "da": "antage",
+      "nl": "aannemen",
+      "de": "annehmen",
+      "af": "aanneem",
+      "nb": "anta",
+      "is": "gera ráð fyrir"
+    }
+  },
+  {
+    "id": "to-burn",
+    "tier": "core",
+    "gloss": "to burn",
+    "forms": {
+      "en": "to burn",
+      "sv": "bränna",
+      "da": "brænde",
+      "nl": "branden",
+      "de": "brennen",
+      "af": "brand",
+      "nb": "brenne",
+      "is": "brenna"
     },
     "rules": {
       "sv": [
         "lost-endings"
       ],
       "da": [
-        "t-d",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
         "lost-endings"
       ],
       "nb": [
@@ -30,150 +50,118 @@
     }
   },
   {
-    "id": "to-be-afraid-of",
+    "id": "to-disappear",
     "tier": "core",
-    "gloss": "to be afraid of",
+    "gloss": "to disappear",
     "forms": {
-      "en": "to be afraid of",
-      "sv": "vara rädd för",
-      "da": "være bange for",
-      "nl": "bevreesd zijn voor",
-      "de": "sich fürchten vor",
-      "af": "bang wees vir",
-      "nb": "være redd for",
-      "is": "vera hræddur við"
+      "en": "to disappear",
+      "sv": "försvinna",
+      "da": "forsvinde",
+      "nl": "verdwijnen",
+      "de": "verschwinden",
+      "af": "verdwyn",
+      "nb": "forsvinne",
+      "is": "hverfa"
     }
   },
   {
-    "id": "to-respect",
+    "id": "to-measure",
     "tier": "core",
-    "gloss": "to respect",
+    "gloss": "to measure",
     "forms": {
-      "en": "to respect",
-      "sv": "akta",
-      "da": "agte",
-      "nl": "achten",
-      "de": "achten",
-      "af": "respekteer",
-      "nb": "respektere",
-      "is": "virða"
-    },
-    "rules": {
-      "af": [
-        "c-k",
-        "latin-verbs"
-      ],
-      "nb": [
-        "c-k",
-        "latin-verbs"
-      ]
+      "en": "to measure",
+      "sv": "mäta",
+      "da": "måle",
+      "nl": "meten",
+      "de": "messen",
+      "af": "meet",
+      "nb": "måle",
+      "is": "mæla"
     }
   },
   {
-    "id": "to-destroy",
+    "id": "to-touch",
     "tier": "core",
-    "gloss": "to destroy",
+    "gloss": "to touch",
     "forms": {
-      "en": "to destroy",
-      "sv": "förstöra",
-      "da": "ødelægge",
-      "nl": "vernielen",
-      "de": "zerstören",
-      "af": "vernietig",
-      "nb": "ødelegge",
-      "is": "eyðileggja"
+      "en": "to touch",
+      "sv": "röra vid",
+      "da": "berøre",
+      "nl": "(aan)raken",
+      "de": "berühren",
+      "af": "raak",
+      "nb": "berøre",
+      "is": "snerta"
     }
   },
   {
-    "id": "to-wash-trans",
+    "id": "to-succeed",
     "tier": "core",
-    "gloss": "to wash (trans.)",
+    "gloss": "to succeed",
     "forms": {
-      "en": "to wash (trans.)",
-      "sv": "tvätta",
-      "da": "vaske",
-      "nl": "wasschen",
-      "de": "waschen",
-      "af": "was",
-      "nb": "vaske",
-      "is": "þvo"
+      "en": "to succeed",
+      "sv": "lyckas",
+      "da": "lykkes",
+      "nl": "slagen",
+      "de": "gelingen",
+      "af": "slaag",
+      "nb": "lykkes",
+      "is": "heppnast"
+    }
+  },
+  {
+    "id": "to-struggle",
+    "tier": "core",
+    "gloss": "to struggle",
+    "forms": {
+      "en": "to struggle",
+      "sv": "streta",
+      "da": "kæmpe",
+      "nl": "vechten",
+      "de": "ringen",
+      "af": "stry",
+      "nb": "kjempe",
+      "is": "streitast"
     },
     "rules": {
       "sv": [
-        "w-v",
-        "lost-endings"
-      ],
-      "da": [
-        "sh-sk",
-        "w-v",
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "sh-sch",
-        "lost-endings"
-      ],
-      "nb": [
-        "sh-sk",
-        "w-v",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-wash-intrans",
+    "id": "to-complain",
     "tier": "core",
-    "gloss": "to wash (intrans.)",
+    "gloss": "to complain",
     "forms": {
-      "en": "to wash (intrans.)",
-      "sv": "tvätta sig",
-      "da": "vaske sig",
-      "nl": "zich wasschen",
-      "de": "sich waschen",
-      "af": "jou was",
-      "nb": "vaske seg",
-      "is": "þvo sér"
+      "en": "to complain",
+      "sv": "klaga",
+      "da": "klage",
+      "nl": "klagen",
+      "de": "klagen",
+      "af": "kla",
+      "nb": "klage",
+      "is": "kvarta"
     },
     "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
       "nl": [
-        "lost-endings"
+        "c-k"
       ],
       "de": [
-        "sh-sch",
-        "lost-endings"
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
       ]
-    }
-  },
-  {
-    "id": "to-paint",
-    "tier": "core",
-    "gloss": "to paint",
-    "forms": {
-      "en": "to paint",
-      "sv": "måla",
-      "da": "male",
-      "nl": "schilderen",
-      "de": "malen",
-      "af": "verf",
-      "nb": "male",
-      "is": "mála"
-    }
-  },
-  {
-    "id": "to-prepare",
-    "tier": "core",
-    "gloss": "to prepare",
-    "forms": {
-      "en": "to prepare",
-      "sv": "förbereda",
-      "da": "forberede",
-      "nl": "voorbereiden",
-      "de": "vorbereiten",
-      "af": "voorberei",
-      "nb": "forberede",
-      "is": "undirbúa"
     }
   }
 ]

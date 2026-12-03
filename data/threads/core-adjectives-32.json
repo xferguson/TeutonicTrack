@@ -1,17 +1,17 @@
 [
   {
-    "id": "vain",
+    "id": "vulgar",
     "tier": "core",
-    "gloss": "vain",
+    "gloss": "vulgar",
     "forms": {
-      "en": "vain",
-      "sv": "fåfäng",
-      "da": "forfængelig",
-      "nl": "verwaand",
-      "de": "eitel",
-      "af": "ydel",
-      "nb": "forfengelig",
-      "is": "hégómlegur"
+      "en": "vulgar",
+      "sv": "vulgär",
+      "da": "vulgær",
+      "nl": "ordinair",
+      "de": "vulgär",
+      "af": "ordinêr",
+      "nb": "vulgær",
+      "is": "dónalegur"
     }
   },
   {

@@ -1,25 +1,47 @@
 [
   {
-    "id": "forest",
+    "id": "rain",
     "tier": "core",
-    "gloss": "forest",
+    "gloss": "rain",
     "forms": {
-      "en": "forest",
-      "sv": "skog",
-      "da": "Skov",
-      "nl": "bosch",
-      "de": "Wald",
-      "af": "bos",
-      "nb": "skog",
-      "is": "skógur"
+      "en": "rain",
+      "sv": "regn",
+      "da": "Regn",
+      "nl": "regen",
+      "de": "Regen",
+      "af": "reën",
+      "nb": "regn",
+      "is": "rigning"
+    },
+    "rules": {
+      "sv": [
+        "ay-ag"
+      ],
+      "da": [
+        "ay-ag"
+      ],
+      "nl": [
+        "ay-ag",
+        "lost-endings"
+      ],
+      "de": [
+        "ay-ag",
+        "lost-endings"
+      ],
+      "nb": [
+        "ay-ag"
+      ],
+      "is": [
+        "ay-ag"
+      ]
     },
     "gender": {
-      "sv": "c",
+      "sv": "n",
       "da": "c",
-      "nl": "n",
+      "nl": "c",
       "de": "m",
-      "nb": "c",
-      "is": "m"
+      "nb": "n",
+      "is": "f"
     }
   },
   {
@@ -160,7 +182,7 @@
       "nl": "heuvel",
       "de": "Hügel",
       "af": "heuwel",
-      "nb": "ås",
+      "nb": "haug",
       "is": "hæð"
     },
     "rules": {
@@ -215,6 +237,43 @@
     }
   },
   {
+    "id": "wave",
+    "tier": "core",
+    "gloss": "wave",
+    "forms": {
+      "en": "wave",
+      "sv": "våg",
+      "da": "Bølge",
+      "nl": "golf",
+      "de": "Welle",
+      "af": "golf",
+      "nb": "bølge",
+      "is": "alda"
+    },
+    "rules": {
+      "sv": [
+        "w-v"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
     "id": "grass",
     "tier": "core",
     "gloss": "grass",
@@ -235,29 +294,6 @@
       "de": "n",
       "nb": "n",
       "is": "n"
-    }
-  },
-  {
-    "id": "rock",
-    "tier": "core",
-    "gloss": "rock",
-    "forms": {
-      "en": "rock",
-      "sv": "klippa",
-      "da": "Klippe",
-      "nl": "rots",
-      "de": "Felsen",
-      "af": "rots",
-      "nb": "klippe",
-      "is": "klettur"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
     }
   }
 ]

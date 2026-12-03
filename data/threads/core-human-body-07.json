@@ -1,28 +1,5 @@
 [
   {
-    "id": "wrist",
-    "tier": "core",
-    "gloss": "wrist",
-    "forms": {
-      "en": "wrist",
-      "sv": "handled",
-      "da": "Håndled",
-      "nl": "pols",
-      "de": "Handgelenk",
-      "af": "pols",
-      "nb": "håndledd",
-      "is": "úlnliður"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "c",
-      "de": "n",
-      "nb": "n",
-      "is": "m"
-    }
-  },
-  {
     "id": "bladder",
     "tier": "core",
     "gloss": "bladder",
@@ -48,6 +25,34 @@
       "de": "f",
       "nb": "c",
       "is": "f"
+    }
+  },
+  {
+    "id": "jaw",
+    "tier": "core",
+    "gloss": "jaw",
+    "forms": {
+      "en": "jaw",
+      "sv": "käke",
+      "da": "Kæbe",
+      "nl": "kaak",
+      "de": "Kiefer",
+      "af": "kaak",
+      "nb": "kjeve",
+      "is": "kjálki"
+    },
+    "rules": {
+      "nb": [
+        "aw-g"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -105,6 +110,29 @@
     }
   },
   {
+    "id": "spine",
+    "tier": "core",
+    "gloss": "spine",
+    "forms": {
+      "en": "spine",
+      "sv": "ryggrad",
+      "da": "Rygrad",
+      "nl": "ruggengraat",
+      "de": "Rückgrat",
+      "af": "ruggraat",
+      "nb": "ryggrad",
+      "is": "hryggur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "thigh",
     "tier": "core",
     "gloss": "thigh",
@@ -113,7 +141,7 @@
       "sv": "lår",
       "da": "Lår",
       "nl": "dij",
-      "de": "Schenkel",
+      "de": "Oberschenkel",
       "af": "dy",
       "nb": "lår",
       "is": "læri"
@@ -197,43 +225,6 @@
       "nl": "c",
       "de": "m",
       "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "rib",
-    "tier": "core",
-    "gloss": "rib",
-    "forms": {
-      "en": "rib",
-      "sv": "revben",
-      "da": "Ribben",
-      "nl": "rib",
-      "de": "Rippe",
-      "af": "rib",
-      "nb": "ribbe",
-      "is": "rif"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "f",
-      "nb": "n",
       "is": "n"
     }
   }

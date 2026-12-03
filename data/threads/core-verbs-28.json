@@ -1,138 +1,164 @@
 [
   {
-    "id": "to-discover",
+    "id": "to-separate",
     "tier": "core",
-    "gloss": "to discover",
+    "gloss": "to separate",
     "forms": {
-      "en": "to discover",
-      "sv": "upptäcka",
-      "da": "opdager",
-      "nl": "ontdekken",
-      "de": "entdecken",
-      "af": "ontdek",
-      "nb": "oppdage",
-      "is": "uppgötva"
+      "en": "to separate",
+      "sv": "skilja",
+      "da": "skille",
+      "nl": "scheiden",
+      "de": "trennen",
+      "af": "skei",
+      "nb": "skille",
+      "is": "aðskilja"
     }
   },
   {
-    "id": "to-owe",
+    "id": "to-taste",
     "tier": "core",
-    "gloss": "to owe",
+    "gloss": "to taste",
     "forms": {
-      "en": "to owe",
-      "sv": "vara skyldig",
-      "da": "skylde",
-      "nl": "schuldig zijn",
-      "de": "schulden",
-      "af": "skuld",
-      "nb": "skylde",
-      "is": "skulda"
-    }
-  },
-  {
-    "id": "to-recommend",
-    "tier": "core",
-    "gloss": "to recommend",
-    "forms": {
-      "en": "to recommend",
-      "sv": "rekommendera",
-      "da": "anbefale",
-      "nl": "aanbevelen",
-      "de": "empfehlen",
-      "af": "aanbeveel",
-      "nb": "anbefale",
-      "is": "mæla með"
+      "en": "to taste",
+      "sv": "smaka",
+      "da": "smage",
+      "nl": "proeven",
+      "de": "probieren",
+      "af": "proe",
+      "nb": "smake",
+      "is": "bragða"
     },
     "rules": {
       "sv": [
-        "c-k",
-        "latin-verbs"
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
       ]
     }
   },
   {
-    "id": "to-hide-trans",
+    "id": "to-contain",
     "tier": "core",
-    "gloss": "to hide (trans.)",
+    "gloss": "to contain",
     "forms": {
-      "en": "to hide (trans.)",
-      "sv": "dölja",
-      "da": "skjule",
-      "nl": "verbergen",
-      "de": "verbergen",
-      "af": "wegsteek",
-      "nb": "skjule",
-      "is": "fela"
+      "en": "to contain",
+      "sv": "innehålla",
+      "da": "indeholde",
+      "nl": "bevatten",
+      "de": "enthalten",
+      "af": "bevat",
+      "nb": "inneholde",
+      "is": "innihalda"
     }
   },
   {
-    "id": "to-recover",
+    "id": "to-break",
     "tier": "core",
-    "gloss": "to recover",
+    "gloss": "to break",
     "forms": {
-      "en": "to recover",
-      "sv": "tillfriskna",
-      "da": "komme sig",
-      "nl": "herstellen",
-      "de": "sich erholen",
-      "af": "herstel",
-      "nb": "komme seg",
-      "is": "jafna sig"
-    }
-  },
-  {
-    "id": "to-review",
-    "tier": "core",
-    "gloss": "to review",
-    "forms": {
-      "en": "to review",
-      "sv": "recensera",
-      "da": "anmelde",
-      "nl": "bespreken",
-      "de": "besprechen",
-      "af": "resenseer",
-      "nb": "anmelde",
-      "is": "ritdæma"
-    }
-  },
-  {
-    "id": "to-print",
-    "tier": "core",
-    "gloss": "to print",
-    "forms": {
-      "en": "to print",
-      "sv": "trycka",
-      "da": "trykke",
-      "nl": "drukken",
-      "de": "drucken",
-      "af": "druk",
-      "nb": "trykke",
-      "is": "prenta"
+      "en": "to break",
+      "sv": "bryta",
+      "da": "brække",
+      "nl": "breken",
+      "de": "zerbrechen",
+      "af": "breek",
+      "nb": "brekke",
+      "is": "brjóta"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
       "is": [
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-arrange",
+    "id": "to-examine",
     "tier": "core",
-    "gloss": "to arrange",
+    "gloss": "to examine",
     "forms": {
-      "en": "to arrange",
-      "sv": "ordna",
-      "da": "ordne",
-      "nl": "regelen",
-      "de": "regeln",
-      "af": "reël",
-      "nb": "ordne",
-      "is": "skipuleggja"
+      "en": "to examine",
+      "sv": "undersöka",
+      "da": "undersøge",
+      "nl": "onderzoeken",
+      "de": "untersuchen",
+      "af": "ondersoek",
+      "nb": "undersøke",
+      "is": "rannsaka"
     },
     "rules": {
       "nl": [
         "lost-endings"
       ]
+    }
+  },
+  {
+    "id": "to-let",
+    "tier": "core",
+    "gloss": "to let",
+    "forms": {
+      "en": "to let",
+      "sv": "hyra ut",
+      "da": "udleje",
+      "nl": "verhuren",
+      "de": "vermieten",
+      "af": "verhuur",
+      "nb": "leie ut",
+      "is": "leigja út"
+    }
+  },
+  {
+    "id": "to-clean",
+    "tier": "core",
+    "gloss": "to clean",
+    "forms": {
+      "en": "to clean",
+      "sv": "göra ren",
+      "da": "gøre ren",
+      "nl": "schoonmaken",
+      "de": "reinigen",
+      "af": "skoonmaak",
+      "nb": "rengjøre",
+      "is": "hreinsa"
+    },
+    "rules": {
+      "af": [
+        "c-k",
+        "ea-oo"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-manage",
+    "tier": "core",
+    "gloss": "to manage",
+    "forms": {
+      "en": "to manage",
+      "sv": "sköta",
+      "da": "lede",
+      "nl": "besturen",
+      "de": "leiten",
+      "af": "bestuur",
+      "nb": "lede",
+      "is": "stýra"
     }
   }
 ]

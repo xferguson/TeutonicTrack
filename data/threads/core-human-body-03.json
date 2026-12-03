@@ -1,5 +1,45 @@
 [
   {
+    "id": "bone",
+    "tier": "core",
+    "gloss": "bone",
+    "forms": {
+      "en": "bone",
+      "sv": "ben",
+      "da": "Knogle",
+      "nl": "been",
+      "de": "Knochen",
+      "af": "been",
+      "nb": "bein",
+      "is": "bein"
+    },
+    "rules": {
+      "sv": [
+        "o-e"
+      ],
+      "nl": [
+        "o-ee"
+      ],
+      "af": [
+        "o-ee"
+      ],
+      "nb": [
+        "o-ei"
+      ],
+      "is": [
+        "o-ei"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
     "id": "liver",
     "tier": "core",
     "gloss": "liver",
@@ -264,29 +304,6 @@
       "de": "n",
       "nb": "n",
       "is": "n"
-    }
-  },
-  {
-    "id": "breath",
-    "tier": "core",
-    "gloss": "breath",
-    "forms": {
-      "en": "breath",
-      "sv": "ande",
-      "da": "Ånde",
-      "nl": "adem",
-      "de": "Atem",
-      "af": "asem",
-      "nb": "pust",
-      "is": "andardráttur"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
     }
   }
 ]

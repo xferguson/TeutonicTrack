@@ -7,7 +7,7 @@
       "en": "gear",
       "sv": "växel",
       "da": "Gear",
-      "nl": "gier",
+      "nl": "versnelling",
       "de": "Gang",
       "af": "rat",
       "nb": "gir",
@@ -23,24 +23,29 @@
     }
   },
   {
-    "id": "bearing",
+    "id": "driving-license",
     "tier": "core",
-    "gloss": "bearing",
+    "gloss": "driving license",
     "forms": {
-      "en": "bearing",
-      "sv": "lager",
-      "da": "Leje",
-      "nl": "drager",
-      "de": "Lager",
-      "af": "laer",
-      "nb": "lager",
-      "is": "legur"
+      "en": "driving license",
+      "sv": "körkort",
+      "da": "Kørekort",
+      "nl": "rijbewijs",
+      "de": "Führerschein",
+      "af": "bestuurslisensie",
+      "nb": "førerkort",
+      "is": "ökuskírteini"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "n",
       "da": "n",
-      "nl": "c",
-      "de": "n",
+      "nl": "n",
+      "de": "m",
       "nb": "n",
       "is": "n"
     }
@@ -134,26 +139,31 @@
     }
   },
   {
-    "id": "bend",
+    "id": "tank",
     "tier": "core",
-    "gloss": "bend",
+    "gloss": "tank",
     "forms": {
-      "en": "bend",
-      "sv": "kurva",
-      "da": "Sving",
-      "nl": "hoek",
-      "de": "Kurve",
-      "af": "draai",
-      "nb": "sving",
-      "is": "beygja"
+      "en": "tank",
+      "sv": "tank",
+      "da": "Tank",
+      "nl": "tank",
+      "de": "Tank",
+      "af": "tenk",
+      "nb": "tank",
+      "is": "tankur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "c",
-      "da": "n",
+      "da": "c",
       "nl": "c",
-      "de": "f",
+      "de": "m",
       "nb": "c",
-      "is": "f"
+      "is": "m"
     }
   },
   {
@@ -180,63 +190,47 @@
     }
   },
   {
-    "id": "tank",
+    "id": "bend",
     "tier": "core",
-    "gloss": "tank",
+    "gloss": "bend",
     "forms": {
-      "en": "tank",
-      "sv": "tank",
-      "da": "Tank",
-      "nl": "reservoir",
-      "de": "Behälter",
-      "af": "tenk",
-      "nb": "tank",
-      "is": "tankur"
-    },
-    "rules": {
-      "is": [
-        "is-ur"
-      ]
+      "en": "bend",
+      "sv": "kurva",
+      "da": "Sving",
+      "nl": "bocht",
+      "de": "Kurve",
+      "af": "draai",
+      "nb": "sving",
+      "is": "beygja"
     },
     "gender": {
       "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "m",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
       "nb": "c",
-      "is": "m"
+      "is": "f"
     }
   },
   {
-    "id": "axle",
+    "id": "truck",
     "tier": "core",
-    "gloss": "axle",
+    "gloss": "truck",
     "forms": {
-      "en": "axle",
-      "sv": "axel",
-      "da": "Aksel",
-      "nl": "as",
-      "de": "Achse",
-      "af": "as",
-      "nb": "aksel",
-      "is": "öxull"
-    },
-    "rules": {
-      "da": [
-        "x-ks"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "nb": [
-        "x-ks"
-      ]
+      "en": "truck",
+      "sv": "lastbil",
+      "da": "Lastvogn",
+      "nl": "vrachtauto",
+      "de": "Lastwagen",
+      "af": "vragmotor",
+      "nb": "lastebil",
+      "is": "vörubíll"
     },
     "gender": {
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "f",
+      "de": "m",
       "nb": "c",
       "is": "m"
     }

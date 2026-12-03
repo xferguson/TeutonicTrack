@@ -1,141 +1,162 @@
 [
   {
-    "id": "to-enjoy",
+    "id": "to-lose",
     "tier": "core",
-    "gloss": "to enjoy",
+    "gloss": "to lose",
     "forms": {
-      "en": "to enjoy",
-      "sv": "njuta",
-      "da": "nyde",
-      "nl": "genieten",
-      "de": "genießen",
-      "af": "geniet",
-      "nb": "nyte",
-      "is": "njóta"
+      "en": "to lose",
+      "sv": "förlora",
+      "da": "tabe",
+      "nl": "verliezen",
+      "de": "verlieren",
+      "af": "verloor",
+      "nb": "miste",
+      "is": "tapa"
     }
   },
   {
-    "id": "to-visit",
+    "id": "to-divide",
     "tier": "core",
-    "gloss": "to visit",
+    "gloss": "to divide",
     "forms": {
-      "en": "to visit",
-      "sv": "besöka",
-      "da": "besøge",
-      "nl": "bezoeken",
-      "de": "besuchen",
-      "af": "besoek",
-      "nb": "besøke",
-      "is": "heimsækja"
+      "en": "to divide",
+      "sv": "dela",
+      "da": "dele",
+      "nl": "delen",
+      "de": "teilen",
+      "af": "deel",
+      "nb": "dele",
+      "is": "skipta"
     }
   },
   {
-    "id": "to-order",
+    "id": "to-die",
     "tier": "core",
-    "gloss": "to order",
+    "gloss": "to die",
     "forms": {
-      "en": "to order",
-      "sv": "beställa",
-      "da": "bestille",
-      "nl": "bestellen",
-      "de": "bestellen",
-      "af": "bestel",
-      "nb": "bestille",
-      "is": "panta"
+      "en": "to die",
+      "sv": "dö",
+      "da": "dø",
+      "nl": "sterven",
+      "de": "sterben",
+      "af": "sterf",
+      "nb": "dø",
+      "is": "deyja"
     }
   },
   {
-    "id": "to-keep-retain",
+    "id": "to-remain",
     "tier": "core",
-    "gloss": "to keep (retain)",
+    "gloss": "to remain",
     "forms": {
-      "en": "to keep (retain)",
-      "sv": "behålla",
-      "da": "beholde",
-      "nl": "behoeden",
-      "de": "behalten",
-      "af": "behou",
-      "nb": "beholde",
-      "is": "halda"
+      "en": "to remain",
+      "sv": "förbli",
+      "da": "forblive",
+      "nl": "blijven",
+      "de": "bleiben",
+      "af": "bly",
+      "nb": "forbli",
+      "is": "vera kyrr"
     }
   },
   {
-    "id": "to-study",
+    "id": "to-stop-make-a-halt",
     "tier": "core",
-    "gloss": "to study",
+    "gloss": "to stop (make a halt)",
     "forms": {
-      "en": "to study",
-      "sv": "studera",
-      "da": "studere",
-      "nl": "studeeren",
-      "de": "studieren",
-      "af": "studeer",
-      "nb": "studere",
-      "is": "nema"
+      "en": "to stop (make a halt)",
+      "sv": "stanna",
+      "da": "standse",
+      "nl": "stoppen",
+      "de": "anhalten",
+      "af": "stilhou",
+      "nb": "stoppe",
+      "is": "stansa"
     },
     "rules": {
-      "de": [
-        "st-sht"
+      "sv": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
       ]
     }
   },
   {
-    "id": "to-plan",
+    "id": "to-talk",
     "tier": "core",
-    "gloss": "to plan",
+    "gloss": "to talk",
     "forms": {
-      "en": "to plan",
-      "sv": "planera",
-      "da": "planere",
-      "nl": "plannen",
-      "de": "planen",
-      "af": "beplan",
-      "nb": "planlegge",
-      "is": "áætla"
+      "en": "to talk",
+      "sv": "prata",
+      "da": "snakke",
+      "nl": "praten",
+      "de": "plaudern",
+      "af": "gesels",
+      "nb": "prate",
+      "is": "spjalla"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ],
+      "is": [
+        "breaking",
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-land",
+    "tier": "core",
+    "gloss": "to land",
+    "forms": {
+      "en": "to land",
+      "sv": "landa",
+      "da": "lande",
+      "nl": "landen",
+      "de": "landen",
+      "af": "land",
+      "nb": "lande",
+      "is": "lenda"
     },
     "rules": {
       "sv": [
-        "latin-verbs"
+        "lost-endings"
       ],
       "da": [
-        "latin-verbs"
+        "lost-endings"
       ],
       "nl": [
         "lost-endings"
       ],
       "de": [
         "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     }
   },
   {
-    "id": "to-inquire",
+    "id": "to-support-prop-up",
     "tier": "core",
-    "gloss": "to inquire",
+    "gloss": "to support (prop up)",
     "forms": {
-      "en": "to inquire",
-      "sv": "fråga",
-      "da": "spørge",
-      "nl": "vragen",
-      "de": "fragen",
-      "af": "navraag doen",
-      "nb": "spørre",
-      "is": "spyrjast fyrir"
-    }
-  },
-  {
-    "id": "to-suit",
-    "tier": "core",
-    "gloss": "to suit",
-    "forms": {
-      "en": "to suit",
-      "sv": "passa",
-      "da": "passe",
-      "nl": "passen",
-      "de": "passen",
-      "af": "pas",
-      "nb": "passe",
-      "is": "passa"
+      "en": "to support (prop up)",
+      "sv": "stötta",
+      "da": "støtte",
+      "nl": "steunen",
+      "de": "stützen",
+      "af": "stut",
+      "nb": "støtte",
+      "is": "styðja við"
     }
   }
 ]

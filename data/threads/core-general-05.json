@@ -1,5 +1,115 @@
 [
   {
+    "id": "idea",
+    "tier": "core",
+    "gloss": "idea",
+    "forms": {
+      "en": "idea",
+      "sv": "idé",
+      "da": "Ide",
+      "nl": "idee",
+      "de": "Idee",
+      "af": "idee",
+      "nb": "idé",
+      "is": "hugmynd"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "end",
+    "tier": "core",
+    "gloss": "end",
+    "forms": {
+      "en": "end",
+      "sv": "ände",
+      "da": "Ende",
+      "nl": "einde",
+      "de": "Ende",
+      "af": "einde",
+      "nb": "ende",
+      "is": "endir"
+    },
+    "rules": {
+      "sv": [
+        "e-ae",
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "price",
+    "tier": "core",
+    "gloss": "price",
+    "forms": {
+      "en": "price",
+      "sv": "pris",
+      "da": "Pris",
+      "nl": "prijs",
+      "de": "Preis",
+      "af": "prys",
+      "nb": "pris",
+      "is": "verð"
+    },
+    "rules": {
+      "sv": [
+        "c-s",
+        "i-i"
+      ],
+      "da": [
+        "c-s",
+        "i-i"
+      ],
+      "nl": [
+        "c-s",
+        "i-ij"
+      ],
+      "de": [
+        "c-s",
+        "i-ei"
+      ],
+      "af": [
+        "c-s",
+        "i-y"
+      ],
+      "nb": [
+        "c-s",
+        "i-i"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
     "id": "development",
     "tier": "core",
     "gloss": "development",
@@ -156,80 +266,6 @@
       "de": "m",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "space",
-    "tier": "core",
-    "gloss": "space",
-    "forms": {
-      "en": "space",
-      "sv": "rum",
-      "da": "Rum",
-      "nl": "ruimte",
-      "de": "Raum",
-      "af": "ruimte",
-      "nb": "rom",
-      "is": "rými"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
-    "id": "belief",
-    "tier": "core",
-    "gloss": "belief",
-    "forms": {
-      "en": "belief",
-      "sv": "tro",
-      "da": "Tro",
-      "nl": "geloof",
-      "de": "Glaube",
-      "af": "geloof",
-      "nb": "tro",
-      "is": "trú"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "m",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "point-in-space-or-time",
-    "tier": "core",
-    "gloss": "point (in space or time)",
-    "forms": {
-      "en": "point (in space or time)",
-      "sv": "punkt",
-      "da": "Punkt",
-      "nl": "punt",
-      "de": "Punkt",
-      "af": "punt",
-      "nb": "punkt",
-      "is": "punktur"
-    },
-    "rules": {
-      "is": [
-        "is-ur"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "n",
-      "de": "m",
-      "nb": "n",
-      "is": "m"
     }
   }
 ]

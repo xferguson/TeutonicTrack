@@ -1,5 +1,62 @@
 [
   {
+    "id": "smoke",
+    "tier": "core",
+    "gloss": "smoke",
+    "forms": {
+      "en": "smoke",
+      "sv": "rök",
+      "da": "Røg",
+      "nl": "rook",
+      "de": "Rauch",
+      "af": "rook",
+      "nb": "røyk",
+      "is": "reykur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "wall-partition",
+    "tier": "core",
+    "gloss": "wall (partition)",
+    "forms": {
+      "en": "wall (partition)",
+      "sv": "vägg",
+      "da": "Væg",
+      "nl": "wand",
+      "de": "Wand",
+      "af": "wand",
+      "nb": "vegg",
+      "is": "veggur"
+    },
+    "rules": {
+      "sv": [
+        "w-v"
+      ],
+      "da": [
+        "w-v"
+      ],
+      "nb": [
+        "w-v"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "chair",
     "tier": "core",
     "gloss": "chair",
@@ -92,18 +149,23 @@
     }
   },
   {
-    "id": "bedroom",
+    "id": "pipe-water-etc",
     "tier": "core",
-    "gloss": "bedroom",
+    "gloss": "pipe (water, etc.)",
     "forms": {
-      "en": "bedroom",
-      "sv": "sovrum",
-      "da": "Sovekammer",
-      "nl": "slaapkamer",
-      "de": "Schlafzimmer",
-      "af": "slaapkamer",
-      "nb": "soverom",
-      "is": "svefnherbergi"
+      "en": "pipe (water, etc.)",
+      "sv": "rör",
+      "da": "Rør",
+      "nl": "buis",
+      "de": "Rohr",
+      "af": "pyp",
+      "nb": "rør",
+      "is": "rör"
+    },
+    "rules": {
+      "af": [
+        "i-y"
+      ]
     },
     "gender": {
       "sv": "n",
@@ -115,34 +177,24 @@
     }
   },
   {
-    "id": "floor",
+    "id": "bedroom",
     "tier": "core",
-    "gloss": "floor",
+    "gloss": "bedroom",
     "forms": {
-      "en": "floor",
-      "sv": "golv",
-      "da": "Gulv",
-      "nl": "vloer",
-      "de": "Fussboden",
-      "af": "vloer",
-      "nb": "gulv",
-      "is": "gólf"
-    },
-    "rules": {
-      "nl": [
-        "f-v",
-        "oo-oe"
-      ],
-      "af": [
-        "f-v",
-        "oo-oe"
-      ]
+      "en": "bedroom",
+      "sv": "sovrum",
+      "da": "Soveværelse",
+      "nl": "slaapkamer",
+      "de": "Schlafzimmer",
+      "af": "slaapkamer",
+      "nb": "soverom",
+      "is": "svefnherbergi"
     },
     "gender": {
       "sv": "n",
       "da": "n",
       "nl": "c",
-      "de": "m",
+      "de": "n",
       "nb": "n",
       "is": "n"
     }
@@ -168,68 +220,6 @@
       "de": "f",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "pipe-water-etc",
-    "tier": "core",
-    "gloss": "pipe (water, etc.)",
-    "forms": {
-      "en": "pipe (water, etc.)",
-      "sv": "rör",
-      "da": "Rør",
-      "nl": "buis",
-      "de": "Röhre",
-      "af": "pyp",
-      "nb": "rør",
-      "is": "rör"
-    },
-    "rules": {
-      "af": [
-        "i-y"
-      ]
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "f",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
-    "id": "yard",
-    "tier": "core",
-    "gloss": "yard",
-    "forms": {
-      "en": "yard",
-      "sv": "gård",
-      "da": "Gård",
-      "nl": "binnenplaats",
-      "de": "Hof",
-      "af": "erf",
-      "nb": "gårdsplass",
-      "is": "húsagarður"
-    },
-    "rules": {
-      "sv": [
-        "y-g"
-      ],
-      "da": [
-        "y-g"
-      ],
-      "nb": [
-        "y-g"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
     }
   }
 ]

@@ -297,33 +297,29 @@
     }
   },
   {
-    "id": "cabin",
+    "id": "stern",
     "tier": "core",
-    "gloss": "cabin",
+    "gloss": "stern",
     "forms": {
-      "en": "cabin",
-      "sv": "kajuta",
-      "da": "Kahyt",
-      "nl": "kajuit",
-      "de": "Kabine",
-      "af": "kajuit",
-      "nb": "lugar",
-      "is": "klefi"
+      "en": "stern",
+      "sv": "akter",
+      "da": "Agterende",
+      "nl": "achtersteven",
+      "de": "Heck",
+      "af": "agterstewe",
+      "nb": "akterende",
+      "is": "skutur"
     },
     "rules": {
-      "de": [
-        "c-k",
-        "lost-endings"
-      ],
       "is": [
-        "c-k"
+        "is-ur"
       ]
     },
     "gender": {
       "sv": "c",
       "da": "c",
-      "nl": "c",
-      "de": "f",
+      "nl": "n",
+      "de": "n",
       "nb": "c",
       "is": "m"
     }

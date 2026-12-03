@@ -66,6 +66,46 @@
     }
   },
   {
+    "id": "bottle",
+    "tier": "core",
+    "gloss": "bottle",
+    "forms": {
+      "en": "bottle",
+      "sv": "flaska",
+      "da": "Flaske",
+      "nl": "fles",
+      "de": "Flasche",
+      "af": "bottel",
+      "nb": "flaske",
+      "is": "flaska"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
     "id": "knife",
     "tier": "core",
     "gloss": "knife",
@@ -174,46 +214,6 @@
       "de": "n",
       "nb": "c",
       "is": "m"
-    }
-  },
-  {
-    "id": "bottle",
-    "tier": "core",
-    "gloss": "bottle",
-    "forms": {
-      "en": "bottle",
-      "sv": "flaska",
-      "da": "Flaske",
-      "nl": "flesch",
-      "de": "Flasche",
-      "af": "bottel",
-      "nb": "flaske",
-      "is": "flaska"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
     }
   },
   {

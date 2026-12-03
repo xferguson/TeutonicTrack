@@ -1,17 +1,76 @@
 [
   {
-    "id": "experience",
+    "id": "study",
     "tier": "core",
-    "gloss": "experience",
+    "gloss": "study",
     "forms": {
-      "en": "experience",
-      "sv": "erfarenhet",
-      "da": "Erfaring",
-      "nl": "ondervinding",
-      "de": "Erfahrung",
-      "af": "ondervinding",
-      "nb": "erfaring",
-      "is": "reynsla"
+      "en": "study",
+      "sv": "studium",
+      "da": "Studium",
+      "nl": "studie",
+      "de": "Studium",
+      "af": "studie",
+      "nb": "studium",
+      "is": "nám"
+    },
+    "rules": {
+      "de": [
+        "st-sht"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "memory",
+    "tier": "core",
+    "gloss": "memory",
+    "forms": {
+      "en": "memory",
+      "sv": "minne",
+      "da": "Hukommelse",
+      "nl": "geheugen",
+      "de": "Gedächtnis",
+      "af": "geheue",
+      "nb": "hukommelse",
+      "is": "minni"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "opening",
+    "tier": "core",
+    "gloss": "opening",
+    "forms": {
+      "en": "opening",
+      "sv": "öppning",
+      "da": "Åbning",
+      "nl": "opening",
+      "de": "Öffnung",
+      "af": "opening",
+      "nb": "åpning",
+      "is": "opnun"
+    },
+    "rules": {
+      "da": [
+        "p-b"
+      ],
+      "de": [
+        "p-f"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -23,54 +82,18 @@
     }
   },
   {
-    "id": "accident-mishap",
+    "id": "duty",
     "tier": "core",
-    "gloss": "accident (mishap)",
+    "gloss": "duty",
     "forms": {
-      "en": "accident (mishap)",
-      "sv": "olyckshändelse",
-      "da": "Ulykkestilfælde",
-      "nl": "ongeval",
-      "de": "Unfall",
-      "af": "ongeluk",
-      "nb": "ulykke",
-      "is": "slys"
-    },
-    "rules": {
-      "sv": [
-        "e-ae"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "n",
-      "de": "m",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "fear",
-    "tier": "core",
-    "gloss": "fear",
-    "forms": {
-      "en": "fear",
-      "sv": "fruktan",
-      "da": "Frygt",
-      "nl": "vrees",
-      "de": "Furcht",
-      "af": "vrees",
-      "nb": "frykt",
-      "is": "ótti"
-    },
-    "rules": {
-      "nl": [
-        "f-v"
-      ],
-      "af": [
-        "f-v"
-      ]
+      "en": "duty",
+      "sv": "plikt",
+      "da": "Pligt",
+      "nl": "plicht",
+      "de": "Pflicht",
+      "af": "plig",
+      "nb": "plikt",
+      "is": "skylda"
     },
     "gender": {
       "sv": "c",
@@ -78,71 +101,42 @@
       "nl": "c",
       "de": "f",
       "nb": "c",
-      "is": "m"
+      "is": "f"
     }
   },
   {
-    "id": "circle",
+    "id": "seat-2",
     "tier": "core",
-    "gloss": "circle",
+    "gloss": "seat (2)",
     "forms": {
-      "en": "circle",
-      "sv": "cirkel",
-      "da": "Cirkel",
-      "nl": "cirkel",
-      "de": "Kreis",
-      "af": "sirkel",
-      "nb": "sirkel",
-      "is": "hringur"
+      "en": "seat (2)",
+      "sv": "säte",
+      "da": "Sæde",
+      "nl": "zitting",
+      "de": "Sitz",
+      "af": "sitplek",
+      "nb": "sete",
+      "is": "sæti"
     },
     "rules": {
       "sv": [
-        "c-k"
+        "lost-endings"
       ],
       "da": [
-        "c-k"
+        "t-d",
+        "lost-endings"
       ],
       "nl": [
-        "c-k"
+        "s-z"
       ],
-      "af": [
-        "c-k",
-        "c-s"
+      "de": [
+        "t-tz"
       ],
       "nb": [
-        "c-k",
-        "c-s"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "substance",
-    "tier": "core",
-    "gloss": "substance",
-    "forms": {
-      "en": "substance",
-      "sv": "stoff",
-      "da": "Stof",
-      "nl": "stof",
-      "de": "Stoff",
-      "af": "stof",
-      "nb": "stoff",
-      "is": "efni"
-    },
-    "rules": {
-      "nl": [
-        "u-o"
+        "lost-endings"
       ],
-      "af": [
-        "u-o"
+      "is": [
+        "lost-endings"
       ]
     },
     "gender": {
@@ -155,18 +149,18 @@
     }
   },
   {
-    "id": "education",
+    "id": "justice",
     "tier": "core",
-    "gloss": "education",
+    "gloss": "justice",
     "forms": {
-      "en": "education",
-      "sv": "uppfostran",
-      "da": "Opdragelse",
-      "nl": "opvoeding",
-      "de": "Erziehung",
-      "af": "opvoeding",
-      "nb": "oppdragelse",
-      "is": "uppeldi"
+      "en": "justice",
+      "sv": "rättvisa",
+      "da": "Retfærdighed",
+      "nl": "gerechtigheid",
+      "de": "Gerechtigkeit",
+      "af": "geregtigheid",
+      "nb": "rettferdighet",
+      "is": "réttlæti"
     },
     "gender": {
       "sv": "c",
@@ -178,47 +172,58 @@
     }
   },
   {
-    "id": "mark",
+    "id": "practice",
     "tier": "core",
-    "gloss": "mark",
+    "gloss": "practice",
     "forms": {
-      "en": "mark",
-      "sv": "tecken",
-      "da": "Tegn",
-      "nl": "teeken",
-      "de": "Zeichen",
-      "af": "teken",
-      "nb": "tegn",
-      "is": "tákn"
+      "en": "practice",
+      "sv": "övning",
+      "da": "Øvelse",
+      "nl": "oefening",
+      "de": "Übung",
+      "af": "oefening",
+      "nb": "øvelse",
+      "is": "æfing"
     },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "n",
-      "de": "n",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
-    "id": "lawsuit",
-    "tier": "core",
-    "gloss": "lawsuit",
-    "forms": {
-      "en": "lawsuit",
-      "sv": "process",
-      "da": "Proces",
-      "nl": "proces",
-      "de": "Prozess",
-      "af": "regsgeding",
-      "nb": "rettssak",
-      "is": "málsókn"
+    "rules": {
+      "sv": [
+        "i-i"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
       "da": "c",
-      "nl": "n",
-      "de": "m",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "rent",
+    "tier": "core",
+    "gloss": "rent",
+    "forms": {
+      "en": "rent",
+      "sv": "hyra",
+      "da": "Leje",
+      "nl": "huur",
+      "de": "Miete",
+      "af": "huur",
+      "nb": "leie",
+      "is": "leiga"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
       "nb": "c",
       "is": "f"
     }

@@ -1,43 +1,98 @@
 [
   {
+    "id": "last",
+    "tier": "core",
+    "gloss": "last",
+    "forms": {
+      "en": "last",
+      "sv": "sist",
+      "da": "sidst",
+      "nl": "laatst",
+      "de": "letzt",
+      "af": "laaste",
+      "nb": "siste",
+      "is": "síðastur"
+    }
+  },
+  {
+    "id": "red",
+    "tier": "core",
+    "gloss": "red",
+    "forms": {
+      "en": "red",
+      "sv": "röd",
+      "da": "rød",
+      "nl": "rood",
+      "de": "rot",
+      "af": "rooi",
+      "nb": "rød",
+      "is": "rauður"
+    },
+    "rules": {
+      "de": [
+        "d-t"
+      ],
+      "is": [
+        "d-eth",
+        "is-ur"
+      ]
+    }
+  },
+  {
+    "id": "happy",
+    "tier": "core",
+    "gloss": "happy",
+    "forms": {
+      "en": "happy",
+      "sv": "lycklig",
+      "da": "lykkelig",
+      "nl": "gelukkig",
+      "de": "glücklich",
+      "af": "gelukkig",
+      "nb": "lykkelig",
+      "is": "hamingjusamur"
+    }
+  },
+  {
+    "id": "special",
+    "tier": "core",
+    "gloss": "special",
+    "forms": {
+      "en": "special",
+      "sv": "särskild",
+      "da": "speciel",
+      "nl": "bijzonder",
+      "de": "besondere",
+      "af": "spesiaal",
+      "nb": "spesiell",
+      "is": "sérstakur"
+    },
+    "rules": {
+      "sv": [
+        "c-s",
+        "e-ae"
+      ],
+      "af": [
+        "c-s"
+      ],
+      "nb": [
+        "c-s"
+      ]
+    }
+  },
+  {
     "id": "round",
     "tier": "core",
     "gloss": "round",
     "forms": {
       "en": "round",
-      "sv": "runda",
+      "sv": "rund",
       "da": "rund",
       "nl": "rond",
       "de": "rund",
       "af": "rond",
       "nb": "rund",
       "is": "kringlóttur"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "clean",
-    "tier": "core",
-    "gloss": "clean",
-    "forms": {
-      "en": "clean",
-      "sv": "ren",
-      "da": "ren",
-      "nl": "schoon",
-      "de": "rein",
-      "af": "skoon",
-      "nb": "ren",
-      "is": "hreinn"
-    },
-    "rules": {
-      "af": [
-        "c-k",
-        "ea-oo"
-      ]
     }
   },
   {
@@ -56,46 +111,6 @@
     }
   },
   {
-    "id": "fast-speedy",
-    "tier": "core",
-    "gloss": "fast (speedy)",
-    "forms": {
-      "en": "fast (speedy)",
-      "sv": "snabb",
-      "da": "hurtig",
-      "nl": "spoedig",
-      "de": "schnell",
-      "af": "vinnig",
-      "nb": "rask",
-      "is": "fljótur"
-    },
-    "rules": {
-      "is": [
-        "is-ur"
-      ]
-    }
-  },
-  {
-    "id": "pretty",
-    "tier": "core",
-    "gloss": "pretty",
-    "forms": {
-      "en": "pretty",
-      "sv": "vacker",
-      "da": "køn",
-      "nl": "aardig",
-      "de": "hübsch",
-      "af": "mooi",
-      "nb": "pen",
-      "is": "snotur"
-    },
-    "rules": {
-      "nl": [
-        "y-ig"
-      ]
-    }
-  },
-  {
     "id": "personal",
     "tier": "core",
     "gloss": "personal",
@@ -111,43 +126,22 @@
     }
   },
   {
-    "id": "low",
+    "id": "necessary",
     "tier": "core",
-    "gloss": "low",
+    "gloss": "necessary",
     "forms": {
-      "en": "low",
-      "sv": "låg",
-      "da": "lav",
-      "nl": "laag",
-      "de": "niedrig",
-      "af": "laag",
-      "nb": "lav",
-      "is": "lágur"
-    }
-  },
-  {
-    "id": "hot",
-    "tier": "core",
-    "gloss": "hot",
-    "forms": {
-      "en": "hot",
-      "sv": "het",
-      "da": "hed",
-      "nl": "heet",
-      "de": "heiss",
-      "af": "heet",
-      "nb": "het",
-      "is": "heitur"
+      "en": "necessary",
+      "sv": "nödvändig",
+      "da": "nødvendig",
+      "nl": "nodig",
+      "de": "nötig",
+      "af": "nodig",
+      "nb": "nødvendig",
+      "is": "nauðsynlegur"
     },
     "rules": {
-      "da": [
-        "t-d"
-      ],
-      "de": [
-        "t-ss"
-      ],
       "is": [
-        "is-ur"
+        "c-s"
       ]
     }
   }

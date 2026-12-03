@@ -1,21 +1,37 @@
 [
   {
-    "id": "to-decorate",
+    "id": "to-multiply",
     "tier": "core",
-    "gloss": "to decorate",
+    "gloss": "to multiply",
     "forms": {
-      "en": "to decorate",
-      "sv": "pryda",
-      "da": "smykke",
-      "nl": "tooien",
-      "de": "schmücken",
-      "af": "versier",
-      "nb": "pynte",
-      "is": "skreyta"
+      "en": "to multiply",
+      "sv": "multiplicera",
+      "da": "multiplicere",
+      "nl": "vermenigvuldigen",
+      "de": "multiplizieren",
+      "af": "vermenigvuldig",
+      "nb": "multiplisere",
+      "is": "margfalda"
+    }
+  },
+  {
+    "id": "to-imitate",
+    "tier": "core",
+    "gloss": "to imitate",
+    "forms": {
+      "en": "to imitate",
+      "sv": "härma",
+      "da": "efterligne",
+      "nl": "nabootsen",
+      "de": "nachahmen",
+      "af": "namaak",
+      "nb": "imitere",
+      "is": "herma eftir"
     },
     "rules": {
-      "da": [
-        "c-k"
+      "nb": [
+        "lost-endings",
+        "latin-verbs"
       ]
     }
   },
@@ -101,18 +117,18 @@
     }
   },
   {
-    "id": "to-boast",
+    "id": "to-become-engaged-to",
     "tier": "core",
-    "gloss": "to boast",
+    "gloss": "to become engaged to",
     "forms": {
-      "en": "to boast",
-      "sv": "skryta",
-      "da": "prale",
-      "nl": "zich beroemen",
-      "de": "sich rühmen",
-      "af": "spog",
-      "nb": "skryte",
-      "is": "monta sig"
+      "en": "to become engaged to",
+      "sv": "förlova sig med",
+      "da": "forlove sig med",
+      "nl": "zich verloven met",
+      "de": "sich verloben mit",
+      "af": "verloof",
+      "nb": "forlove seg",
+      "is": "trúlofast"
     }
   },
   {
@@ -128,6 +144,21 @@
       "af": "beny",
       "nb": "misunne",
       "is": "öfunda"
+    }
+  },
+  {
+    "id": "to-astonish",
+    "tier": "core",
+    "gloss": "to astonish",
+    "forms": {
+      "en": "to astonish",
+      "sv": "förvåna",
+      "da": "forbavse",
+      "nl": "verbazen",
+      "de": "erstaunen",
+      "af": "verbaas",
+      "nb": "forbause",
+      "is": "undra"
     }
   },
   {
@@ -153,61 +184,6 @@
         "w-v",
         "lost-endings"
       ]
-    }
-  },
-  {
-    "id": "to-weave",
-    "tier": "core",
-    "gloss": "to weave",
-    "forms": {
-      "en": "to weave",
-      "sv": "väva",
-      "da": "væve",
-      "nl": "weven",
-      "de": "weben",
-      "af": "weef",
-      "nb": "veve",
-      "is": "vefa"
-    },
-    "rules": {
-      "sv": [
-        "w-v",
-        "lost-endings"
-      ],
-      "da": [
-        "w-v",
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "v-b",
-        "lost-endings"
-      ],
-      "nb": [
-        "w-v",
-        "lost-endings"
-      ],
-      "is": [
-        "w-v",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-despise",
-    "tier": "core",
-    "gloss": "to despise",
-    "forms": {
-      "en": "to despise",
-      "sv": "förakta",
-      "da": "foragte",
-      "nl": "verachten",
-      "de": "verachten",
-      "af": "verag",
-      "nb": "forakte",
-      "is": "fyrirlíta"
     }
   }
 ]

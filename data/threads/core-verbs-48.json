@@ -1,78 +1,118 @@
 [
   {
-    "id": "to-bury",
+    "id": "to-screw",
     "tier": "core",
-    "gloss": "to bury",
+    "gloss": "to screw",
     "forms": {
-      "en": "to bury",
-      "sv": "begrava",
-      "da": "begrave",
-      "nl": "begraven",
-      "de": "begraben",
-      "af": "begrawe",
-      "nb": "begrave",
-      "is": "jarða"
+      "en": "to screw",
+      "sv": "skruva",
+      "da": "skrue",
+      "nl": "schroeven",
+      "de": "schrauben",
+      "af": "skroef",
+      "nb": "skru",
+      "is": "skrúfa"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "da": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k"
+      ]
     }
   },
   {
-    "id": "to-bend",
+    "id": "to-laugh-at",
     "tier": "core",
-    "gloss": "to bend",
+    "gloss": "to laugh at",
     "forms": {
-      "en": "to bend",
-      "sv": "böja",
-      "da": "bøje",
-      "nl": "buigen",
-      "de": "biegen",
-      "af": "buig",
-      "nb": "bøye",
-      "is": "beygja"
+      "en": "to laugh at",
+      "sv": "utskratta",
+      "da": "udle",
+      "nl": "uitlachen",
+      "de": "auslachen",
+      "af": "uitlag",
+      "nb": "le av",
+      "is": "hlæja að"
     },
     "rules": {
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
+      "sv": [
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-feed-animals",
+    "id": "to-compel",
     "tier": "core",
-    "gloss": "to feed (animals)",
+    "gloss": "to compel",
     "forms": {
-      "en": "to feed (animals)",
-      "sv": "fodra",
-      "da": "fodre",
-      "nl": "voeden",
-      "de": "füttern",
-      "af": "voer",
-      "nb": "fôre",
-      "is": "gefa"
+      "en": "to compel",
+      "sv": "tvinga",
+      "da": "tvinge",
+      "nl": "dwingen",
+      "de": "zwingen",
+      "af": "dwing",
+      "nb": "tvinge",
+      "is": "neyða"
+    }
+  },
+  {
+    "id": "to-wind-up",
+    "tier": "core",
+    "gloss": "to wind up",
+    "forms": {
+      "en": "to wind up",
+      "sv": "draga upp",
+      "da": "trække op",
+      "nl": "opwinden",
+      "de": "aufziehen",
+      "af": "opwen",
+      "nb": "trekke opp",
+      "is": "trekkja upp"
+    }
+  },
+  {
+    "id": "to-protest",
+    "tier": "core",
+    "gloss": "to protest",
+    "forms": {
+      "en": "to protest",
+      "sv": "protestera",
+      "da": "protestere",
+      "nl": "protesteren",
+      "de": "protestieren",
+      "af": "protesteer",
+      "nb": "protestere",
+      "is": "mótmæla"
     },
     "rules": {
       "sv": [
-        "lost-endings"
+        "latin-verbs"
       ],
       "da": [
-        "lost-endings"
+        "latin-verbs"
       ],
       "nl": [
-        "f-v",
-        "ee-umlaut",
-        "lost-endings"
+        "latin-verbs"
       ],
       "de": [
-        "d-t",
-        "ee-umlaut"
+        "latin-verbs"
       ],
       "af": [
-        "f-v",
-        "ee-umlaut"
+        "latin-verbs"
       ],
       "nb": [
-        "lost-endings"
+        "latin-verbs"
       ]
     }
   },
@@ -84,7 +124,7 @@
       "en": "to arrest",
       "sv": "arrestera",
       "da": "arrestere",
-      "nl": "arresteeren",
+      "nl": "arresteren",
       "de": "festnehmen",
       "af": "arresteer",
       "nb": "arrestere",
@@ -109,77 +149,53 @@
     }
   },
   {
-    "id": "to-amuse",
+    "id": "to-march",
     "tier": "core",
-    "gloss": "to amuse",
+    "gloss": "to march",
     "forms": {
-      "en": "to amuse",
-      "sv": "roa",
-      "da": "more",
-      "nl": "(zich) vermaken",
-      "de": "(sich) unterhalten",
-      "af": "vermaak",
-      "nb": "more",
-      "is": "skemmta"
-    }
-  },
-  {
-    "id": "to-forbid",
-    "tier": "core",
-    "gloss": "to forbid",
-    "forms": {
-      "en": "to forbid",
-      "sv": "förbjude",
-      "da": "forbyde",
-      "nl": "verbieden",
-      "de": "verbieten",
-      "af": "verbied",
-      "nb": "forby",
-      "is": "banna"
+      "en": "to march",
+      "sv": "marschera",
+      "da": "marchere",
+      "nl": "marcheren",
+      "de": "marschieren",
+      "af": "marsjeer",
+      "nb": "marsjere",
+      "is": "ganga fylktu liði"
     },
     "rules": {
       "sv": [
-        "lost-endings"
+        "latin-verbs"
+      ],
+      "da": [
+        "latin-verbs"
       ],
       "nl": [
-        "f-v"
+        "latin-verbs"
       ],
       "de": [
-        "d-t"
+        "latin-verbs"
       ],
       "af": [
-        "f-v"
+        "latin-verbs"
+      ],
+      "nb": [
+        "latin-verbs"
       ]
     }
   },
   {
-    "id": "to-conquer",
+    "id": "to-pour",
     "tier": "core",
-    "gloss": "to conquer",
+    "gloss": "to pour",
     "forms": {
-      "en": "to conquer",
-      "sv": "erövra",
-      "da": "erobre",
-      "nl": "veroveren",
-      "de": "erobern",
-      "af": "verower",
-      "nb": "erobre",
-      "is": "leggja undir sig"
-    }
-  },
-  {
-    "id": "to-correspond-to",
-    "tier": "core",
-    "gloss": "to correspond to",
-    "forms": {
-      "en": "to correspond to",
-      "sv": "motsvara",
-      "da": "svare til",
-      "nl": "beantwoorden aan",
-      "de": "entsprechen",
-      "af": "ooreenstem met",
-      "nb": "tilsvare",
-      "is": "samsvara"
+      "en": "to pour",
+      "sv": "hälla",
+      "da": "hælde",
+      "nl": "gieten",
+      "de": "gießen",
+      "af": "gooi",
+      "nb": "helle",
+      "is": "hella"
     }
   }
 ]

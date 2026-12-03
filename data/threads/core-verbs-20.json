@@ -1,132 +1,70 @@
 [
   {
-    "id": "to-represent",
+    "id": "to-support-back-up",
     "tier": "core",
-    "gloss": "to represent",
+    "gloss": "to support (back up)",
     "forms": {
-      "en": "to represent",
-      "sv": "föreställa",
-      "da": "forestille",
-      "nl": "voorstellen",
-      "de": "vorstellen",
-      "af": "verteenwoordig",
-      "nb": "representere",
-      "is": "tákna"
+      "en": "to support (back up)",
+      "sv": "stödja",
+      "da": "understøtte",
+      "nl": "ondersteunen",
+      "de": "unterstützen",
+      "af": "ondersteun",
+      "nb": "understøtte",
+      "is": "styðja"
     },
     "rules": {
-      "nb": [
-        "latin-verbs"
+      "nl": [
+        "u-o"
+      ],
+      "af": [
+        "u-o"
       ]
     }
   },
   {
-    "id": "to-throw",
+    "id": "to-grow",
     "tier": "core",
-    "gloss": "to throw",
+    "gloss": "to grow",
     "forms": {
-      "en": "to throw",
-      "sv": "kasta",
-      "da": "kaste",
-      "nl": "werpen",
-      "de": "werfen",
-      "af": "gooi",
-      "nb": "kaste",
-      "is": "kasta"
+      "en": "to grow",
+      "sv": "växa",
+      "da": "vokse",
+      "nl": "groeien",
+      "de": "wachsen",
+      "af": "groei",
+      "nb": "vokse",
+      "is": "vaxa"
     }
   },
   {
-    "id": "to-remind",
+    "id": "to-solve",
     "tier": "core",
-    "gloss": "to remind",
+    "gloss": "to solve",
     "forms": {
-      "en": "to remind",
-      "sv": "påminna",
-      "da": "erindre",
-      "nl": "herinneren",
-      "de": "erinnern",
-      "af": "herinner",
-      "nb": "minne",
-      "is": "minna"
-    },
-    "rules": {
-      "da": [
-        "lost-endings"
-      ]
+      "en": "to solve",
+      "sv": "lösa",
+      "da": "løse",
+      "nl": "oplossen",
+      "de": "lösen",
+      "af": "oplos",
+      "nb": "løse",
+      "is": "leysa"
     }
   },
   {
-    "id": "to-receive",
+    "id": "to-ring-trans",
     "tier": "core",
-    "gloss": "to receive",
+    "gloss": "to ring (trans.)",
     "forms": {
-      "en": "to receive",
-      "sv": "mottaga",
-      "da": "modtage",
-      "nl": "ontvangen",
-      "de": "empfangen",
-      "af": "ontvang",
-      "nb": "motta",
-      "is": "fá"
-    }
-  },
-  {
-    "id": "to-turn-over",
-    "tier": "core",
-    "gloss": "to turn over",
-    "forms": {
-      "en": "to turn over",
-      "sv": "vända",
-      "da": "vende",
-      "nl": "wenden",
-      "de": "wenden",
-      "af": "omdraai",
-      "nb": "vende",
-      "is": "snúa"
-    }
-  },
-  {
-    "id": "to-cut",
-    "tier": "core",
-    "gloss": "to cut",
-    "forms": {
-      "en": "to cut",
-      "sv": "skära",
-      "da": "skære",
-      "nl": "snijden",
-      "de": "schneiden",
-      "af": "sny",
-      "nb": "skjære",
-      "is": "skera"
-    }
-  },
-  {
-    "id": "to-buy",
-    "tier": "core",
-    "gloss": "to buy",
-    "forms": {
-      "en": "to buy",
-      "sv": "köpa",
-      "da": "købe",
-      "nl": "koopen",
-      "de": "kaufen",
-      "af": "koop",
-      "nb": "kjøpe",
-      "is": "kaupa"
-    }
-  },
-  {
-    "id": "to-taste",
-    "tier": "core",
-    "gloss": "to taste",
-    "forms": {
-      "en": "to taste",
-      "sv": "smaka",
-      "da": "smage",
-      "nl": "proeven",
-      "de": "versuchen",
-      "af": "proe",
-      "nb": "smake",
-      "is": "bragða"
+      "en": "to ring (trans.)",
+      "sv": "ringa",
+      "da": "ringe",
+      "nl": "bellen",
+      "de": "klingeln",
+      "af": "lui",
+      "nb": "ringe",
+      "is": "hringja"
     },
     "rules": {
       "sv": [
@@ -137,7 +75,120 @@
       ],
       "nb": [
         "lost-endings"
+      ],
+      "is": [
+        "h-loss",
+        "lost-endings"
       ]
+    }
+  },
+  {
+    "id": "to-fetch",
+    "tier": "core",
+    "gloss": "to fetch",
+    "forms": {
+      "en": "to fetch",
+      "sv": "hämta",
+      "da": "hente",
+      "nl": "halen",
+      "de": "holen",
+      "af": "gaan haal",
+      "nb": "hente",
+      "is": "sækja"
+    }
+  },
+  {
+    "id": "to-hang-intrans",
+    "tier": "core",
+    "gloss": "to hang (intrans.)",
+    "forms": {
+      "en": "to hang (intrans.)",
+      "sv": "hänga",
+      "da": "hænge",
+      "nl": "hangen",
+      "de": "hängen",
+      "af": "hang",
+      "nb": "henge",
+      "is": "hanga"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-pack",
+    "tier": "core",
+    "gloss": "to pack",
+    "forms": {
+      "en": "to pack",
+      "sv": "packa",
+      "da": "pakke",
+      "nl": "pakken",
+      "de": "packen",
+      "af": "pak",
+      "nb": "pakke",
+      "is": "pakka"
+    },
+    "rules": {
+      "sv": [
+        "c-k",
+        "lost-endings"
+      ],
+      "da": [
+        "c-k",
+        "lost-endings"
+      ],
+      "nl": [
+        "c-k",
+        "lost-endings"
+      ],
+      "de": [
+        "c-k",
+        "lost-endings"
+      ],
+      "af": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k",
+        "lost-endings"
+      ],
+      "is": [
+        "c-k",
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-celebrate",
+    "tier": "core",
+    "gloss": "to celebrate",
+    "forms": {
+      "en": "to celebrate",
+      "sv": "fira",
+      "da": "fejre",
+      "nl": "vieren",
+      "de": "feiern",
+      "af": "vier",
+      "nb": "feire",
+      "is": "fagna"
     }
   }
 ]

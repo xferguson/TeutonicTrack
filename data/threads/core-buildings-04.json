@@ -1,5 +1,45 @@
 [
   {
+    "id": "hut",
+    "tier": "core",
+    "gloss": "hut",
+    "forms": {
+      "en": "hut",
+      "sv": "hydda",
+      "da": "Hytte",
+      "nl": "hut",
+      "de": "Hütte",
+      "af": "hut",
+      "nb": "hytte",
+      "is": "kofi"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "inn",
     "tier": "core",
     "gloss": "inn",
@@ -67,26 +107,34 @@
     }
   },
   {
-    "id": "public-toilets",
+    "id": "fountain",
     "tier": "core",
-    "gloss": "public toilets",
+    "gloss": "fountain",
     "forms": {
-      "en": "public toilets",
-      "sv": "toilet",
-      "da": "Toilet",
-      "nl": "toilet",
-      "de": "Abort",
-      "af": "openbare toilet",
-      "nb": "offentlig toalett",
-      "is": "almenningssalerni"
+      "en": "fountain",
+      "sv": "fontän",
+      "da": "Springvand",
+      "nl": "fontein",
+      "de": "Springbrunnen",
+      "af": "fontein",
+      "nb": "fontene",
+      "is": "gosbrunnur"
+    },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
       "da": "n",
-      "nl": "n",
+      "nl": "c",
       "de": "m",
-      "nb": "n",
-      "is": "n"
+      "nb": "c",
+      "is": "m"
     }
   },
   {
@@ -153,6 +201,29 @@
     }
   },
   {
+    "id": "pavement",
+    "tier": "core",
+    "gloss": "pavement",
+    "forms": {
+      "en": "pavement",
+      "sv": "trottoar",
+      "da": "Fortov",
+      "nl": "trottoir",
+      "de": "Bürgersteig",
+      "af": "sypaadjie",
+      "nb": "fortau",
+      "is": "gangstétt"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
     "id": "suburb",
     "tier": "core",
     "gloss": "suburb",
@@ -177,57 +248,6 @@
       "nl": "c",
       "de": "f",
       "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "pavement",
-    "tier": "core",
-    "gloss": "pavement",
-    "forms": {
-      "en": "pavement",
-      "sv": "trottoar",
-      "da": "Fortov",
-      "nl": "trottoir",
-      "de": "Trottoir",
-      "af": "sypaadjie",
-      "nb": "fortau",
-      "is": "gangstétt"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "n",
-      "de": "n",
-      "nb": "n",
-      "is": "f"
-    }
-  },
-  {
-    "id": "monument",
-    "tier": "core",
-    "gloss": "monument",
-    "forms": {
-      "en": "monument",
-      "sv": "minnesvård",
-      "da": "Monument",
-      "nl": "gedenkteeken",
-      "de": "Denkmal",
-      "af": "gedenkteken",
-      "nb": "monument",
-      "is": "minnismerki"
-    },
-    "rules": {
-      "is": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "n",
-      "de": "n",
-      "nb": "n",
       "is": "n"
     }
   },

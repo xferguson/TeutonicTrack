@@ -59,6 +59,7 @@ nouns,13,de,die Erde,"sheet slip: die Erda"
 
 - `sheet` is `nouns`, `adverbs`, `adjectives` or `verbs`; `row` is the 1-based data row; `lang` is any of the eight codes.
 - W6's review export produces rows in this format, so a reviewer's answers paste straight in.
+- `data/source/alignment.csv`, in the same format, is applied after it; see `docs/adr/2026-12-03-cognate-alignment.md`.
 
 ## Rules for every W increment
 

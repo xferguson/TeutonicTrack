@@ -1,165 +1,121 @@
 [
   {
-    "id": "to-be-busy-with",
+    "id": "to-lie-tell-lie",
     "tier": "core",
-    "gloss": "to be busy with",
+    "gloss": "to lie (tell lie)",
     "forms": {
-      "en": "to be busy with",
-      "sv": "sysselsätta sig med",
-      "da": "beskæftige sig med",
-      "nl": "zich bezig houden met",
-      "de": "sich beschäftigen mit",
-      "af": "besig wees met",
-      "nb": "være opptatt med",
-      "is": "vera upptekinn af"
-    }
-  },
-  {
-    "id": "to-solve",
-    "tier": "core",
-    "gloss": "to solve",
-    "forms": {
-      "en": "to solve",
-      "sv": "upplösa",
-      "da": "løse",
-      "nl": "oplossen",
-      "de": "lösen",
-      "af": "oplos",
-      "nb": "løse",
-      "is": "leysa"
-    }
-  },
-  {
-    "id": "to-fill",
-    "tier": "core",
-    "gloss": "to fill",
-    "forms": {
-      "en": "to fill",
-      "sv": "fylla",
-      "da": "fylde",
-      "nl": "vullen",
-      "de": "füllen",
-      "af": "vul",
-      "nb": "fylle",
-      "is": "fylla"
+      "en": "to lie (tell lie)",
+      "sv": "ljuga",
+      "da": "lyve",
+      "nl": "liegen",
+      "de": "lügen",
+      "af": "lieg",
+      "nb": "lyve",
+      "is": "ljúga"
     },
     "rules": {
       "sv": [
-        "short-i-y",
-        "lost-endings"
+        "ee-ju"
       ],
       "da": [
-        "short-i-y",
-        "lost-endings"
+        "ee-ju"
       ],
       "nl": [
-        "f-v",
-        "short-i-u",
-        "lost-endings"
-      ],
-      "de": [
-        "short-i-ue",
-        "lost-endings"
+        "ee-ie"
       ],
       "af": [
-        "f-v"
+        "ee-ie"
       ],
       "nb": [
-        "short-i-y",
-        "lost-endings"
+        "ee-ju"
       ],
       "is": [
-        "short-i-y",
-        "lost-endings"
+        "ee-ju"
       ]
     }
   },
   {
-    "id": "to-need",
+    "id": "to-rest",
     "tier": "core",
-    "gloss": "to need",
+    "gloss": "to rest",
     "forms": {
-      "en": "to need",
-      "sv": "behöva",
-      "da": "behøve",
-      "nl": "noodig hebben",
-      "de": "brauchen",
-      "af": "nodig hê",
-      "nb": "trenge",
-      "is": "þurfa"
-    }
-  },
-  {
-    "id": "to-recognize",
-    "tier": "core",
-    "gloss": "to recognize",
-    "forms": {
-      "en": "to recognize",
-      "sv": "känna igen",
-      "da": "genkende",
-      "nl": "erkennen",
-      "de": "erkennen",
-      "af": "herken",
-      "nb": "gjenkjenne",
-      "is": "kannast við"
+      "en": "to rest",
+      "sv": "vila",
+      "da": "hvile",
+      "nl": "rusten",
+      "de": "ruhen",
+      "af": "rus",
+      "nb": "hvile",
+      "is": "hvílast"
     },
     "rules": {
       "nl": [
-        "c-k"
-      ],
-      "de": [
-        "c-k"
+        "lost-endings"
       ],
       "af": [
-        "c-k"
+        "st-s"
       ]
     }
   },
   {
-    "id": "to-compare",
+    "id": "to-type",
     "tier": "core",
-    "gloss": "to compare",
+    "gloss": "to type",
     "forms": {
-      "en": "to compare",
-      "sv": "jämföra",
-      "da": "sammenligne",
-      "nl": "vergelijken",
-      "de": "vergleichen",
-      "af": "vergelyk",
-      "nb": "sammenligne",
-      "is": "bera saman"
+      "en": "to type",
+      "sv": "maskinskriva",
+      "da": "maskinskrive",
+      "nl": "typen",
+      "de": "tippen",
+      "af": "tik",
+      "nb": "skrive på maskin",
+      "is": "vélrita"
     },
     "rules": {
-      "sv": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-roll",
-    "tier": "core",
-    "gloss": "to roll",
-    "forms": {
-      "en": "to roll",
-      "sv": "rulla",
-      "da": "rulle",
-      "nl": "rollen",
-      "de": "rollen",
-      "af": "rol",
-      "nb": "rulle",
-      "is": "rúlla"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
       "nl": [
         "lost-endings"
       ],
       "de": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-fit",
+    "tier": "core",
+    "gloss": "to fit",
+    "forms": {
+      "en": "to fit",
+      "sv": "passa",
+      "da": "tilpasse",
+      "nl": "aanpassen",
+      "de": "anpassen",
+      "af": "aanpas",
+      "nb": "tilpasse",
+      "is": "laga"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-jump",
+    "tier": "core",
+    "gloss": "to jump",
+    "forms": {
+      "en": "to jump",
+      "sv": "hoppa",
+      "da": "springe",
+      "nl": "springen",
+      "de": "springen",
+      "af": "spring",
+      "nb": "hoppe",
+      "is": "stökkva"
+    },
+    "rules": {
+      "sv": [
         "lost-endings"
       ],
       "nb": [
@@ -171,24 +127,84 @@
     }
   },
   {
-    "id": "to-perform",
+    "id": "to-smoke",
     "tier": "core",
-    "gloss": "to perform",
+    "gloss": "to smoke",
     "forms": {
-      "en": "to perform",
-      "sv": "utföra",
-      "da": "udføre",
-      "nl": "uitvoeren",
-      "de": "ausführen",
-      "af": "uitvoer",
-      "nb": "utføre",
-      "is": "framkvæma"
+      "en": "to smoke",
+      "sv": "röka",
+      "da": "ryge",
+      "nl": "roken",
+      "de": "rauchen",
+      "af": "rook",
+      "nb": "røyke",
+      "is": "reykja"
+    }
+  },
+  {
+    "id": "to-hate",
+    "tier": "core",
+    "gloss": "to hate",
+    "forms": {
+      "en": "to hate",
+      "sv": "hata",
+      "da": "hade",
+      "nl": "haten",
+      "de": "hassen",
+      "af": "haat",
+      "nb": "hate",
+      "is": "hata"
     },
     "rules": {
       "sv": [
         "lost-endings"
       ],
       "da": [
+        "t-d",
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "t-ss",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-plant",
+    "tier": "core",
+    "gloss": "to plant",
+    "forms": {
+      "en": "to plant",
+      "sv": "plantera",
+      "da": "plante",
+      "nl": "planten",
+      "de": "pflanzen",
+      "af": "plant",
+      "nb": "plante",
+      "is": "planta"
+    },
+    "rules": {
+      "sv": [
+        "latin-verbs"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "t-z",
+        "p-pf",
         "lost-endings"
       ],
       "nb": [

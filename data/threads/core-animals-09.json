@@ -1,5 +1,56 @@
 [
   {
+    "id": "trout",
+    "tier": "core",
+    "gloss": "trout",
+    "forms": {
+      "en": "trout",
+      "sv": "forell",
+      "da": "Forel",
+      "nl": "forel",
+      "de": "Forelle",
+      "af": "forel",
+      "nb": "ørret",
+      "is": "silungur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "starling",
+    "tier": "core",
+    "gloss": "starling",
+    "forms": {
+      "en": "starling",
+      "sv": "stare",
+      "da": "Stær",
+      "nl": "spreeuw",
+      "de": "Star",
+      "af": "spreeu",
+      "nb": "stær",
+      "is": "starri"
+    },
+    "rules": {
+      "de": [
+        "st-sht"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "paw",
     "tier": "core",
     "gloss": "paw",
@@ -160,65 +211,6 @@
       "de": "m",
       "nb": "c",
       "is": "m"
-    }
-  },
-  {
-    "id": "moth",
-    "tier": "core",
-    "gloss": "moth",
-    "forms": {
-      "en": "moth",
-      "sv": "nattfjäril",
-      "da": "Møl",
-      "nl": "mot",
-      "de": "Motte",
-      "af": "mot",
-      "nb": "møll",
-      "is": "mölfluga"
-    },
-    "rules": {
-      "de": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "flea",
-    "tier": "core",
-    "gloss": "flea",
-    "forms": {
-      "en": "flea",
-      "sv": "loppa",
-      "da": "Loppe",
-      "nl": "vloo",
-      "de": "Floh",
-      "af": "vlooi",
-      "nb": "loppe",
-      "is": "fló"
-    },
-    "rules": {
-      "nl": [
-        "f-v"
-      ],
-      "af": [
-        "f-v"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "f"
     }
   },
   {

@@ -1,150 +1,89 @@
 [
   {
-    "id": "shallow",
+    "id": "practical",
     "tier": "core",
-    "gloss": "shallow",
+    "gloss": "practical",
     "forms": {
-      "en": "shallow",
-      "sv": "grund",
-      "da": "lav",
-      "nl": "ondiep",
-      "de": "untief",
-      "af": "vlak",
-      "nb": "grunn",
-      "is": "grunnur"
-    }
-  },
-  {
-    "id": "tight",
-    "tier": "core",
-    "gloss": "tight",
-    "forms": {
-      "en": "tight",
-      "sv": "trång",
-      "da": "tæt",
-      "nl": "nauw",
-      "de": "eng",
-      "af": "nou",
-      "nb": "trang",
-      "is": "þröngur"
-    },
-    "rules": {
-      "da": [
-        "ght-tt"
-      ],
-      "is": [
-        "is-ur"
-      ]
-    }
-  },
-  {
-    "id": "gray",
-    "tier": "core",
-    "gloss": "gray",
-    "forms": {
-      "en": "gray",
-      "sv": "grå",
-      "da": "grå",
-      "nl": "grijs",
-      "de": "grau",
-      "af": "grys",
-      "nb": "grå",
-      "is": "grár"
-    }
-  },
-  {
-    "id": "future-adj",
-    "tier": "core",
-    "gloss": "future (adjective)",
-    "forms": {
-      "en": "future (adjective)",
-      "sv": "framtida",
-      "da": "fremtidig",
-      "nl": "toekomstig",
-      "de": "zukünftig",
-      "af": "toekomstig",
-      "nb": "fremtidig",
-      "is": "komandi"
+      "en": "practical",
+      "sv": "praktisk",
+      "da": "praktisk",
+      "nl": "praktisch",
+      "de": "praktisch",
+      "af": "prakties",
+      "nb": "praktisk",
+      "is": "hagnýtur"
     },
     "rules": {
       "sv": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "soft",
-    "tier": "core",
-    "gloss": "soft",
-    "forms": {
-      "en": "soft",
-      "sv": "mjuk",
-      "da": "blød",
-      "nl": "zacht",
-      "de": "weich",
-      "af": "sag",
-      "nb": "myk",
-      "is": "mjúkur"
-    },
-    "rules": {
-      "nl": [
-        "s-z"
-      ]
-    }
-  },
-  {
-    "id": "sharp",
-    "tier": "core",
-    "gloss": "sharp",
-    "forms": {
-      "en": "sharp",
-      "sv": "skarp",
-      "da": "skarp",
-      "nl": "scherp",
-      "de": "scharf",
-      "af": "skerp",
-      "nb": "skarp",
-      "is": "beittur"
-    },
-    "rules": {
-      "sv": [
-        "sh-sk"
+        "c-k"
       ],
       "da": [
-        "sh-sk"
+        "c-k"
       ],
       "nl": [
-        "sh-sch"
+        "c-k"
       ],
       "de": [
-        "p-f",
-        "sh-sch"
+        "c-k"
       ],
       "af": [
-        "sh-sk"
+        "c-k"
       ],
       "nb": [
-        "sh-sk"
+        "c-k"
       ]
     }
   },
   {
-    "id": "blind",
+    "id": "pregnant",
     "tier": "core",
-    "gloss": "blind",
+    "gloss": "pregnant",
     "forms": {
-      "en": "blind",
-      "sv": "blinda",
-      "da": "blind",
-      "nl": "blind",
-      "de": "blind",
-      "af": "blind",
-      "nb": "blind",
-      "is": "blindur"
+      "en": "pregnant",
+      "sv": "gravid",
+      "da": "svanger",
+      "nl": "zwanger",
+      "de": "schwanger",
+      "af": "swanger",
+      "nb": "gravid",
+      "is": "þunguð"
+    }
+  },
+  {
+    "id": "sufficient",
+    "tier": "core",
+    "gloss": "sufficient",
+    "forms": {
+      "en": "sufficient",
+      "sv": "tillräcklig",
+      "da": "tilstrækkelig",
+      "nl": "voldoende",
+      "de": "genügend",
+      "af": "voldoende",
+      "nb": "tilstrekkelig",
+      "is": "nægilegur"
+    }
+  },
+  {
+    "id": "flat-adj",
+    "tier": "core",
+    "gloss": "flat (adjective)",
+    "forms": {
+      "en": "flat (adjective)",
+      "sv": "flat",
+      "da": "flad",
+      "nl": "vlak",
+      "de": "flach",
+      "af": "plat",
+      "nb": "flat",
+      "is": "flatur"
     },
     "rules": {
-      "sv": [
-        "lost-endings"
+      "da": [
+        "t-d"
+      ],
+      "nl": [
+        "f-v"
       ],
       "is": [
         "is-ur"
@@ -152,18 +91,68 @@
     }
   },
   {
-    "id": "famous",
+    "id": "secret-adj",
     "tier": "core",
-    "gloss": "famous",
+    "gloss": "secret (adjective)",
     "forms": {
-      "en": "famous",
-      "sv": "berömd",
-      "da": "berømt",
-      "nl": "beroemd",
-      "de": "berühmt",
-      "af": "beroemd",
-      "nb": "berømt",
-      "is": "frægur"
+      "en": "secret (adjective)",
+      "sv": "hemlig",
+      "da": "hemmelig",
+      "nl": "geheim",
+      "de": "geheim",
+      "af": "geheim",
+      "nb": "hemmelig",
+      "is": "leynilegur"
+    }
+  },
+  {
+    "id": "ridiculous",
+    "tier": "core",
+    "gloss": "ridiculous",
+    "forms": {
+      "en": "ridiculous",
+      "sv": "löjlig",
+      "da": "latterlig",
+      "nl": "belachelijk",
+      "de": "lächerlich",
+      "af": "belaglik",
+      "nb": "latterlig",
+      "is": "hlægilegur"
+    }
+  },
+  {
+    "id": "naked",
+    "tier": "core",
+    "gloss": "naked",
+    "forms": {
+      "en": "naked",
+      "sv": "naken",
+      "da": "nøgen",
+      "nl": "naakt",
+      "de": "nackt",
+      "af": "kaal",
+      "nb": "naken",
+      "is": "nakinn"
+    },
+    "rules": {
+      "da": [
+        "k-g"
+      ]
+    }
+  },
+  {
+    "id": "occupied",
+    "tier": "core",
+    "gloss": "occupied",
+    "forms": {
+      "en": "occupied",
+      "sv": "upptaget",
+      "da": "optaget",
+      "nl": "bezet",
+      "de": "besetzt",
+      "af": "beset",
+      "nb": "opptatt",
+      "is": "upptekinn"
     }
   }
 ]

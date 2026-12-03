@@ -1,71 +1,17 @@
 [
   {
-    "id": "smile",
+    "id": "honor",
     "tier": "core",
-    "gloss": "smile",
+    "gloss": "honor",
     "forms": {
-      "en": "smile",
-      "sv": "smålöje",
-      "da": "Smil",
-      "nl": "glimlach",
-      "de": "Lächeln",
-      "af": "glimlag",
-      "nb": "smil",
-      "is": "bros"
-    },
-    "rules": {
-      "da": [
-        "i-i"
-      ],
-      "nb": [
-        "i-i"
-      ]
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "n",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
-    "id": "surprise",
-    "tier": "core",
-    "gloss": "surprise",
-    "forms": {
-      "en": "surprise",
-      "sv": "överraskning",
-      "da": "Overraskelse",
-      "nl": "verrassing",
-      "de": "Überraschung",
-      "af": "verrassing",
-      "nb": "overraskelse",
-      "is": "undrun"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "heat",
-    "tier": "core",
-    "gloss": "heat",
-    "forms": {
-      "en": "heat",
-      "sv": "värme",
-      "da": "Varme",
-      "nl": "warmte",
-      "de": "Wärme",
-      "af": "hitte",
-      "nb": "varme",
-      "is": "varmi"
+      "en": "honor",
+      "sv": "heder",
+      "da": "Ære",
+      "nl": "eer",
+      "de": "Ehre",
+      "af": "eer",
+      "nb": "ære",
+      "is": "heiður"
     },
     "gender": {
       "sv": "c",
@@ -77,64 +23,18 @@
     }
   },
   {
-    "id": "exception",
+    "id": "instruction",
     "tier": "core",
-    "gloss": "exception",
+    "gloss": "instruction",
     "forms": {
-      "en": "exception",
-      "sv": "undantag",
-      "da": "Undtagelse",
-      "nl": "uitzondering",
-      "de": "Ausnahme",
-      "af": "uitsondering",
-      "nb": "unntak",
-      "is": "undantekning"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "n",
-      "is": "f"
-    }
-  },
-  {
-    "id": "punishment",
-    "tier": "core",
-    "gloss": "punishment",
-    "forms": {
-      "en": "punishment",
-      "sv": "straff",
-      "da": "Straf",
-      "nl": "straf",
-      "de": "Strafe",
-      "af": "straf",
-      "nb": "straff",
-      "is": "refsing"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "wages",
-    "tier": "core",
-    "gloss": "wages",
-    "forms": {
-      "en": "wages",
-      "sv": "lön",
-      "da": "Løn",
-      "nl": "loon",
-      "de": "Lohn",
-      "af": "loon",
-      "nb": "lønn",
-      "is": "laun"
+      "en": "instruction",
+      "sv": "undervisning",
+      "da": "Undervisning",
+      "nl": "onderwijs",
+      "de": "Unterricht",
+      "af": "onderwys",
+      "nb": "undervisning",
+      "is": "kennsla"
     },
     "gender": {
       "sv": "c",
@@ -142,22 +42,22 @@
       "nl": "n",
       "de": "m",
       "nb": "c",
-      "is": "pl"
+      "is": "f"
     }
   },
   {
-    "id": "beauty",
+    "id": "boundary",
     "tier": "core",
-    "gloss": "beauty",
+    "gloss": "boundary",
     "forms": {
-      "en": "beauty",
-      "sv": "skönhet",
-      "da": "Skønhed",
-      "nl": "schoonheid",
-      "de": "Schönheit",
-      "af": "skoonheid",
-      "nb": "skjønnhet",
-      "is": "fegurð"
+      "en": "boundary",
+      "sv": "gräns",
+      "da": "Grænse",
+      "nl": "grens",
+      "de": "Grenze",
+      "af": "grens",
+      "nb": "grense",
+      "is": "mörk"
     },
     "gender": {
       "sv": "c",
@@ -169,24 +69,128 @@
     }
   },
   {
-    "id": "surface",
+    "id": "explanation",
     "tier": "core",
-    "gloss": "surface",
+    "gloss": "explanation",
     "forms": {
-      "en": "surface",
-      "sv": "yta",
-      "da": "Overflade",
-      "nl": "oppervlakte",
-      "de": "Oberfläche",
-      "af": "oppervlak",
-      "nb": "overflate",
-      "is": "yfirborð"
+      "en": "explanation",
+      "sv": "förklaring",
+      "da": "Forklaring",
+      "nl": "verklaring",
+      "de": "Erklärung",
+      "af": "verduideliking",
+      "nb": "forklaring",
+      "is": "útskýring"
     },
     "gender": {
       "sv": "c",
       "da": "c",
       "nl": "c",
       "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "noise-sound",
+    "tier": "core",
+    "gloss": "noise (sound)",
+    "forms": {
+      "en": "noise (sound)",
+      "sv": "ljud",
+      "da": "Lyd",
+      "nl": "geluid",
+      "de": "Geräusch",
+      "af": "geluid",
+      "nb": "lyd",
+      "is": "hljóð"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "event",
+    "tier": "core",
+    "gloss": "event",
+    "forms": {
+      "en": "event",
+      "sv": "händelse",
+      "da": "Begivenhed",
+      "nl": "gebeurtenis",
+      "de": "Ereignis",
+      "af": "gebeurtenis",
+      "nb": "hendelse",
+      "is": "atburður"
+    },
+    "rules": {
+      "sv": [
+        "e-ae",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "is-ur"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "occupation",
+    "tier": "core",
+    "gloss": "occupation",
+    "forms": {
+      "en": "occupation",
+      "sv": "yrke",
+      "da": "Stilling",
+      "nl": "beroep",
+      "de": "Beruf",
+      "af": "beroep",
+      "nb": "yrke",
+      "is": "starf"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "accident-mishap",
+    "tier": "core",
+    "gloss": "accident (mishap)",
+    "forms": {
+      "en": "accident (mishap)",
+      "sv": "olycka",
+      "da": "Ulykke",
+      "nl": "ongeval",
+      "de": "Unfall",
+      "af": "ongeluk",
+      "nb": "ulykke",
+      "is": "slys"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "m",
       "nb": "c",
       "is": "n"
     }

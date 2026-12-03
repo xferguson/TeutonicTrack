@@ -1,17 +1,126 @@
 [
   {
-    "id": "not-at-all",
+    "id": "indeed",
     "tier": "function",
-    "gloss": "not at all",
+    "gloss": "indeed",
     "forms": {
-      "en": "not at all",
-      "sv": "inte alls",
-      "da": "slet ikke",
-      "nl": "in't geheel niet",
-      "de": "durchaus nicht",
-      "af": "glad nie",
-      "nb": "slett ikke",
-      "is": "alls ekki"
+      "en": "indeed",
+      "sv": "faktiskt",
+      "da": "faktisk",
+      "nl": "inderdaad",
+      "de": "tatsächlich",
+      "af": "inderdaad",
+      "nb": "faktisk",
+      "is": "vissulega"
+    }
+  },
+  {
+    "id": "exactly",
+    "tier": "function",
+    "gloss": "exactly",
+    "forms": {
+      "en": "exactly",
+      "sv": "precis",
+      "da": "akkurat",
+      "nl": "precies",
+      "de": "genau",
+      "af": "presies",
+      "nb": "nøyaktig",
+      "is": "nákvæmlega"
+    },
+    "rules": {
+      "nb": [
+        "c-k"
+      ]
+    }
+  },
+  {
+    "id": "easily",
+    "tier": "function",
+    "gloss": "easily",
+    "forms": {
+      "en": "easily",
+      "sv": "lätt",
+      "da": "let",
+      "nl": "makkelijk",
+      "de": "leicht",
+      "af": "maklik",
+      "nb": "lett",
+      "is": "auðveldlega"
+    },
+    "rules": {
+      "is": [
+        "ea-au",
+        "ly-lich"
+      ]
+    }
+  },
+  {
+    "id": "probably",
+    "tier": "function",
+    "gloss": "probably",
+    "forms": {
+      "en": "probably",
+      "sv": "sannolikt",
+      "da": "sandsynligvis",
+      "nl": "waarschijnlijk",
+      "de": "wahrscheinlich",
+      "af": "waarskynlik",
+      "nb": "sannsynligvis",
+      "is": "líklega"
+    },
+    "rules": {
+      "de": [
+        "ly-lich"
+      ],
+      "af": [
+        "ly-lich"
+      ]
+    }
+  },
+  {
+    "id": "unfortunately",
+    "tier": "function",
+    "gloss": "unfortunately",
+    "forms": {
+      "en": "unfortunately",
+      "sv": "tyvärr",
+      "da": "desværre",
+      "nl": "helaas",
+      "de": "leider",
+      "af": "ongelukkig",
+      "nb": "dessverre",
+      "is": "því miður"
+    }
+  },
+  {
+    "id": "so-much-the-better",
+    "tier": "function",
+    "gloss": "so much the better",
+    "forms": {
+      "en": "so much the better",
+      "sv": "så mycket bättre",
+      "da": "så meget des bedre",
+      "nl": "des te beter",
+      "de": "umso besser",
+      "af": "soveel te beter",
+      "nb": "så mye bedre",
+      "is": "þeim mun betra"
+    }
+  },
+  {
+    "id": "as-a-matter-of-fact",
+    "tier": "function",
+    "gloss": "as a matter of fact",
+    "forms": {
+      "en": "as a matter of fact",
+      "sv": "faktiskt",
+      "da": "faktisk",
+      "nl": "feitelijk",
+      "de": "tatsächlich",
+      "af": "eintlik",
+      "nb": "faktisk",
+      "is": "í rauninni"
     }
   },
   {
@@ -27,107 +136,6 @@
       "af": "sleg",
       "nb": "dårlig",
       "is": "illa"
-    }
-  },
-  {
-    "id": "loud-adv",
-    "tier": "function",
-    "gloss": "loud (adverb)",
-    "forms": {
-      "en": "loud (adverb)",
-      "sv": "högt",
-      "da": "højt",
-      "nl": "hard",
-      "de": "laut",
-      "af": "hard",
-      "nb": "høyt",
-      "is": "hátt"
-    },
-    "rules": {
-      "de": [
-        "d-t",
-        "ou-au"
-      ]
-    }
-  },
-  {
-    "id": "indeed",
-    "tier": "function",
-    "gloss": "indeed",
-    "forms": {
-      "en": "indeed",
-      "sv": "faktisk",
-      "da": "faktisk",
-      "nl": "inderdaad",
-      "de": "tatsächlich",
-      "af": "inderdaad",
-      "nb": "faktisk",
-      "is": "vissulega"
-    }
-  },
-  {
-    "id": "as-much",
-    "tier": "function",
-    "gloss": "as much",
-    "forms": {
-      "en": "as much",
-      "sv": "så mycket",
-      "da": "ligeså meget",
-      "nl": "zooveel",
-      "de": "so viel",
-      "af": "soveel",
-      "nb": "like mye",
-      "is": "jafnmikið"
-    },
-    "rules": {
-      "is": [
-        "ch-k"
-      ]
-    }
-  },
-  {
-    "id": "as-a-matter-of-fact",
-    "tier": "function",
-    "gloss": "as a matter of fact",
-    "forms": {
-      "en": "as a matter of fact",
-      "sv": "faktiskt",
-      "da": "i Virkeligheden",
-      "nl": "feitelijk",
-      "de": "tatsächlich",
-      "af": "eintlik",
-      "nb": "faktisk",
-      "is": "í rauninni"
-    }
-  },
-  {
-    "id": "at-least",
-    "tier": "function",
-    "gloss": "at least",
-    "forms": {
-      "en": "at least",
-      "sv": "åtminstone",
-      "da": "i det mindste",
-      "nl": "ten minste",
-      "de": "wenigstens",
-      "af": "ten minste",
-      "nb": "i det minste",
-      "is": "að minnsta kosti"
-    }
-  },
-  {
-    "id": "quickly",
-    "tier": "function",
-    "gloss": "quickly",
-    "forms": {
-      "en": "quickly",
-      "sv": "raskt",
-      "da": "hurtigt",
-      "nl": "gauw",
-      "de": "schnell",
-      "af": "vinnig",
-      "nb": "raskt",
-      "is": "fljótt"
     }
   }
 ]

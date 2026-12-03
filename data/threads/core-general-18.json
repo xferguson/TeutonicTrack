@@ -1,40 +1,28 @@
 [
   {
-    "id": "proof",
+    "id": "weight",
     "tier": "core",
-    "gloss": "proof",
+    "gloss": "weight",
     "forms": {
-      "en": "proof",
-      "sv": "bevis",
-      "da": "Bevis",
-      "nl": "bewijs",
-      "de": "Beweis",
-      "af": "bewys",
-      "nb": "bevis",
-      "is": "sönnun"
+      "en": "weight",
+      "sv": "vikt",
+      "da": "Vægt",
+      "nl": "gewicht",
+      "de": "Gewicht",
+      "af": "gewig",
+      "nb": "vekt",
+      "is": "þyngd"
     },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "n",
-      "de": "m",
-      "nb": "n",
-      "is": "f"
-    }
-  },
-  {
-    "id": "property-things-owned",
-    "tier": "core",
-    "gloss": "property (things owned)",
-    "forms": {
-      "en": "property (things owned)",
-      "sv": "egendom",
-      "da": "Ejendom",
-      "nl": "eigendon",
-      "de": "Eigentum",
-      "af": "eiendom",
-      "nb": "eiendom",
-      "is": "eign"
+    "rules": {
+      "sv": [
+        "w-v"
+      ],
+      "da": [
+        "w-v"
+      ],
+      "nb": [
+        "w-v"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -46,90 +34,21 @@
     }
   },
   {
-    "id": "line",
+    "id": "distance",
     "tier": "core",
-    "gloss": "line",
+    "gloss": "distance",
     "forms": {
-      "en": "line",
-      "sv": "linie",
-      "da": "Linie",
-      "nl": "lijn",
-      "de": "Linie",
-      "af": "lyn",
-      "nb": "linje",
-      "is": "lína"
-    },
-    "rules": {
-      "sv": [
-        "i-i"
-      ],
-      "da": [
-        "i-i"
-      ],
-      "nl": [
-        "i-ij"
-      ],
-      "af": [
-        "i-y"
-      ],
-      "nb": [
-        "i-i",
-        "lost-endings"
-      ],
-      "is": [
-        "i-i-acute",
-        "lost-endings"
-      ]
+      "en": "distance",
+      "sv": "avstånd",
+      "da": "Afstand",
+      "nl": "afstand",
+      "de": "Entfernung",
+      "af": "afstand",
+      "nb": "avstand",
+      "is": "fjarlægð"
     },
     "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "youth",
-    "tier": "core",
-    "gloss": "youth",
-    "forms": {
-      "en": "youth",
-      "sv": "ungdom",
-      "da": "Ungdom",
-      "nl": "jeugd",
-      "de": "Jugend",
-      "af": "jeug",
-      "nb": "ungdom",
-      "is": "æska"
-    },
-    "rules": {
-      "sv": [
-        "th-d",
-        "ou-u",
-        "j-loss"
-      ],
-      "da": [
-        "th-d",
-        "ou-u",
-        "j-loss"
-      ],
-      "nl": [
-        "th-d"
-      ],
-      "nb": [
-        "th-d",
-        "ou-u",
-        "j-loss"
-      ],
-      "is": [
-        "j-loss",
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
+      "sv": "n",
       "da": "c",
       "nl": "c",
       "de": "f",
@@ -138,41 +57,23 @@
     }
   },
   {
-    "id": "treatment",
+    "id": "share",
     "tier": "core",
-    "gloss": "treatment",
+    "gloss": "share",
     "forms": {
-      "en": "treatment",
-      "sv": "behandlande",
-      "da": "Behandling",
-      "nl": "behandeling",
-      "de": "Behandlung",
-      "af": "behandeling",
-      "nb": "behandling",
-      "is": "meðferð"
+      "en": "share",
+      "sv": "andel",
+      "da": "Andel",
+      "nl": "aandeel",
+      "de": "Anteil",
+      "af": "aandeel",
+      "nb": "andel",
+      "is": "hlutur"
     },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "advantage",
-    "tier": "core",
-    "gloss": "advantage",
-    "forms": {
-      "en": "advantage",
-      "sv": "fördel",
-      "da": "Fordel",
-      "nl": "voordeel",
-      "de": "Vorteil",
-      "af": "voordeel",
-      "nb": "fordel",
-      "is": "kostur"
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -184,47 +85,154 @@
     }
   },
   {
-    "id": "knowledge",
+    "id": "sleep",
     "tier": "core",
-    "gloss": "knowledge",
+    "gloss": "sleep",
     "forms": {
-      "en": "knowledge",
-      "sv": "kunskap",
-      "da": "Kundskab",
-      "nl": "kennis",
-      "de": "Kenntnis",
-      "af": "kennis",
-      "nb": "kunnskap",
-      "is": "þekking"
+      "en": "sleep",
+      "sv": "sömn",
+      "da": "Søvn",
+      "nl": "slaap",
+      "de": "Schlaf",
+      "af": "slaap",
+      "nb": "søvn",
+      "is": "svefn"
+    },
+    "rules": {
+      "da": [
+        "ee-umlaut"
+      ],
+      "nl": [
+        "ee-aa"
+      ],
+      "de": [
+        "p-f",
+        "s-sch"
+      ],
+      "af": [
+        "ee-aa"
+      ],
+      "nb": [
+        "ee-umlaut"
+      ]
     },
     "gender": {
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "f",
+      "de": "m",
       "nb": "c",
-      "is": "f"
+      "is": "m"
     }
   },
   {
-    "id": "blow",
+    "id": "tie-bond",
     "tier": "core",
-    "gloss": "blow",
+    "gloss": "tie (bond)",
     "forms": {
-      "en": "blow",
-      "sv": "slag",
-      "da": "Slag",
-      "nl": "slag",
-      "de": "Schlag",
-      "af": "slag",
-      "nb": "slag",
-      "is": "högg"
+      "en": "tie (bond)",
+      "sv": "band",
+      "da": "Bånd",
+      "nl": "band",
+      "de": "Band",
+      "af": "band",
+      "nb": "bånd",
+      "is": "band"
     },
     "gender": {
       "sv": "n",
       "da": "n",
       "nl": "c",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "beginning",
+    "tier": "core",
+    "gloss": "beginning",
+    "forms": {
+      "en": "beginning",
+      "sv": "begynnelse",
+      "da": "Begyndelse",
+      "nl": "begin",
+      "de": "Beginn",
+      "af": "begin",
+      "nb": "begynnelse",
+      "is": "upphaf"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
       "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "weapon",
+    "tier": "core",
+    "gloss": "weapon",
+    "forms": {
+      "en": "weapon",
+      "sv": "vapen",
+      "da": "Våben",
+      "nl": "wapen",
+      "de": "Waffe",
+      "af": "wapen",
+      "nb": "våpen",
+      "is": "vopn"
+    },
+    "rules": {
+      "sv": [
+        "w-v"
+      ],
+      "da": [
+        "w-v",
+        "ee-aa",
+        "p-b"
+      ],
+      "de": [
+        "p-f"
+      ],
+      "nb": [
+        "w-v",
+        "ee-aa"
+      ],
+      "is": [
+        "w-v"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "f",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "relation",
+    "tier": "core",
+    "gloss": "relation",
+    "forms": {
+      "en": "relation",
+      "sv": "förhållande",
+      "da": "Forhold",
+      "nl": "verhouding",
+      "de": "Beziehung",
+      "af": "verhouding",
+      "nb": "forhold",
+      "is": "samband"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
       "nb": "n",
       "is": "n"
     }

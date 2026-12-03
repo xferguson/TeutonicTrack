@@ -1,238 +1,209 @@
 [
   {
-    "id": "reason",
+    "id": "approval",
     "tier": "core",
-    "gloss": "reason",
+    "gloss": "approval",
     "forms": {
-      "en": "reason",
-      "sv": "förnuft",
-      "da": "Fornuft",
-      "nl": "vernuft",
-      "de": "Vernunft",
-      "af": "rede",
-      "nb": "fornuft",
-      "is": "skynsemi"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "cut",
-    "tier": "core",
-    "gloss": "cut",
-    "forms": {
-      "en": "cut",
-      "sv": "snitt",
-      "da": "Snit",
-      "nl": "snit",
-      "de": "Schnitt",
-      "af": "snit",
-      "nb": "snitt",
-      "is": "skurður"
-    },
-    "rules": {
-      "is": [
-        "c-k",
-        "is-ur"
-      ]
+      "en": "approval",
+      "sv": "godkännande",
+      "da": "Godkendelse",
+      "nl": "goedkeuring",
+      "de": "Zustimmung",
+      "af": "goedkeuring",
+      "nb": "godkjenning",
+      "is": "samþykki"
     },
     "gender": {
       "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "m"
-    }
-  },
-  {
-    "id": "breed",
-    "tier": "core",
-    "gloss": "breed",
-    "forms": {
-      "en": "breed",
-      "sv": "ras",
-      "da": "Race",
-      "nl": "ras",
-      "de": "Rasse",
-      "af": "ras",
-      "nb": "rase",
-      "is": "kyn"
-    },
-    "gender": {
-      "sv": "c",
       "da": "c",
-      "nl": "n",
+      "nl": "c",
       "de": "f",
       "nb": "c",
       "is": "n"
     }
   },
   {
-    "id": "sum",
+    "id": "laughter",
     "tier": "core",
-    "gloss": "sum",
+    "gloss": "laughter",
     "forms": {
-      "en": "sum",
-      "sv": "summa",
-      "da": "Sum",
-      "nl": "som",
-      "de": "Summe",
-      "af": "som",
-      "nb": "sum",
-      "is": "summa"
+      "en": "laughter",
+      "sv": "skratt",
+      "da": "Latter",
+      "nl": "lach",
+      "de": "Lachen",
+      "af": "gelag",
+      "nb": "latter",
+      "is": "hlátur"
     },
     "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "nl": [
-        "u-o"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "af": [
-        "u-o"
-      ],
-      "is": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "progress",
-    "tier": "core",
-    "gloss": "progress",
-    "forms": {
-      "en": "progress",
-      "sv": "framsteg",
-      "da": "Fremskridt",
-      "nl": "vordering",
-      "de": "Fortschritt",
-      "af": "vooruitgang",
-      "nb": "fremgang",
-      "is": "framfarir"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "pl"
-    }
-  },
-  {
-    "id": "width",
-    "tier": "core",
-    "gloss": "width",
-    "forms": {
-      "en": "width",
-      "sv": "bredd",
-      "da": "Bredde",
-      "nl": "breedte",
-      "de": "Breite",
-      "af": "breedte",
-      "nb": "bredde",
-      "is": "breidd"
-    },
-    "rules": {
-      "sv": [
-        "th-d"
-      ],
       "da": [
-        "th-d",
-        "lost-endings"
+        "ght-tt"
       ],
       "nl": [
-        "th-d",
-        "lost-endings"
+        "gh-ch"
       ],
       "de": [
-        "d-t",
-        "lost-endings"
-      ],
-      "af": [
-        "th-d"
+        "gh-ch"
       ],
       "nb": [
-        "th-d",
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "command",
-    "tier": "core",
-    "gloss": "command",
-    "forms": {
-      "en": "command",
-      "sv": "befallning",
-      "da": "Befaling",
-      "nl": "bevel",
-      "de": "Befehl",
-      "af": "bevel",
-      "nb": "befaling",
-      "is": "skipun"
-    },
-    "rules": {
+        "ght-tt"
+      ],
       "is": [
-        "c-k"
+        "h-loss",
+        "ght-tt"
       ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "m",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "poison",
-    "tier": "core",
-    "gloss": "poison",
-    "forms": {
-      "en": "poison",
-      "sv": "gift",
-      "da": "Gift",
-      "nl": "vergif",
-      "de": "Gift",
-      "af": "gif",
-      "nb": "gift",
-      "is": "eitur"
     },
     "gender": {
       "sv": "n",
       "da": "c",
       "nl": "c",
       "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "leisure",
+    "tier": "core",
+    "gloss": "leisure",
+    "forms": {
+      "en": "leisure",
+      "sv": "fritid",
+      "da": "Fritid",
+      "nl": "vrije tijd",
+      "de": "Freizeit",
+      "af": "vrye tyd",
+      "nb": "fritid",
+      "is": "frítími"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "detail",
+    "tier": "core",
+    "gloss": "detail",
+    "forms": {
+      "en": "detail",
+      "sv": "detalj",
+      "da": "Detalje",
+      "nl": "detail",
+      "de": "Detail",
+      "af": "detail",
+      "nb": "detalj",
+      "is": "smáatriði"
+    },
+    "rules": {
+      "da": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "n",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "payment",
+    "tier": "core",
+    "gloss": "payment",
+    "forms": {
+      "en": "payment",
+      "sv": "betalning",
+      "da": "Betaling",
+      "nl": "betaling",
+      "de": "Bezahlung",
+      "af": "betaling",
+      "nb": "betaling",
+      "is": "greiðsla"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "mood",
+    "tier": "core",
+    "gloss": "mood",
+    "forms": {
+      "en": "mood",
+      "sv": "lynne",
+      "da": "Stemning",
+      "nl": "stemming",
+      "de": "Stimmung",
+      "af": "gemoed",
+      "nb": "humør",
+      "is": "skap"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
       "nb": "n",
       "is": "n"
+    }
+  },
+  {
+    "id": "effect",
+    "tier": "core",
+    "gloss": "effect",
+    "forms": {
+      "en": "effect",
+      "sv": "verkning",
+      "da": "Virkning",
+      "nl": "uitwerking",
+      "de": "Wirkung",
+      "af": "uitwerking",
+      "nb": "virkning",
+      "is": "áhrif"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "gathering",
+    "tier": "core",
+    "gloss": "gathering",
+    "forms": {
+      "en": "gathering",
+      "sv": "församling",
+      "da": "Forsamling",
+      "nl": "vergadering",
+      "de": "Versammlung",
+      "af": "vergadering",
+      "nb": "samling",
+      "is": "samkoma"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   }
 ]

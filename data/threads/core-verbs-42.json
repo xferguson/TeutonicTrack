@@ -1,216 +1,176 @@
 [
   {
-    "id": "to-sail",
+    "id": "to-knock",
     "tier": "core",
-    "gloss": "to sail",
+    "gloss": "to knock",
     "forms": {
-      "en": "to sail",
-      "sv": "segla",
-      "da": "sejle",
-      "nl": "zeilen",
-      "de": "segeln",
-      "af": "seil",
-      "nb": "seile",
-      "is": "sigla"
+      "en": "to knock",
+      "sv": "knacka",
+      "da": "banke",
+      "nl": "kloppen",
+      "de": "klopfen",
+      "af": "klop",
+      "nb": "banke",
+      "is": "banka"
     },
     "rules": {
       "sv": [
-        "ay-ag",
-        "lost-endings"
-      ],
-      "da": [
+        "c-k",
+        "kn",
         "lost-endings"
       ],
       "nl": [
-        "s-z",
         "lost-endings"
       ],
       "de": [
-        "ay-ag"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "ay-ag",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-dive",
+    "id": "to-advise",
     "tier": "core",
-    "gloss": "to dive",
+    "gloss": "to advise",
     "forms": {
-      "en": "to dive",
-      "sv": "dyka",
-      "da": "dykke",
-      "nl": "duiken",
-      "de": "tauchen",
-      "af": "duik",
-      "nb": "dykke",
-      "is": "kafa"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ]
+      "en": "to advise",
+      "sv": "råda",
+      "da": "råde",
+      "nl": "raden",
+      "de": "raten",
+      "af": "aanraai",
+      "nb": "råde",
+      "is": "ráðleggja"
     }
   },
   {
-    "id": "to-spread-out",
+    "id": "to-shoot-dead",
     "tier": "core",
-    "gloss": "to spread out",
+    "gloss": "to shoot dead",
     "forms": {
-      "en": "to spread out",
-      "sv": "utbreda",
-      "da": "sprede",
-      "nl": "uitbreiden",
-      "de": "ausbreiten",
-      "af": "uitsprei",
-      "nb": "spre",
-      "is": "breiða út"
+      "en": "to shoot dead",
+      "sv": "skjuta ihjäl",
+      "da": "ihjelskyde",
+      "nl": "doodschieten",
+      "de": "erschießen",
+      "af": "doodskiet",
+      "nb": "skyte ned",
+      "is": "skjóta til bana"
     },
     "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "de": [
-        "ea-au"
-      ]
-    }
-  },
-  {
-    "id": "to-rejoice",
-    "tier": "core",
-    "gloss": "to rejoice",
-    "forms": {
-      "en": "to rejoice",
-      "sv": "glädja sig",
-      "da": "glæde sig",
-      "nl": "zich verheugen",
-      "de": "sich freuen",
-      "af": "bly wees",
-      "nb": "glede seg",
-      "is": "gleðjast"
-    }
-  },
-  {
-    "id": "to-climb",
-    "tier": "core",
-    "gloss": "to climb",
-    "forms": {
-      "en": "to climb",
-      "sv": "klättra",
-      "da": "klatre",
-      "nl": "klimmen",
-      "de": "klettern",
-      "af": "klim",
-      "nb": "klatre",
-      "is": "klifra"
-    },
-    "rules": {
-      "sv": [
-        "c-k",
-        "lost-endings"
-      ],
-      "da": [
-        "c-k",
-        "lost-endings"
-      ],
       "nl": [
-        "c-k",
-        "mb-m",
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-punish",
+    "tier": "core",
+    "gloss": "to punish",
+    "forms": {
+      "en": "to punish",
+      "sv": "straffa",
+      "da": "straffe",
+      "nl": "straffen",
+      "de": "(be)strafen",
+      "af": "straf",
+      "nb": "straffe",
+      "is": "refsa"
+    }
+  },
+  {
+    "id": "to-escape",
+    "tier": "core",
+    "gloss": "to escape",
+    "forms": {
+      "en": "to escape",
+      "sv": "rymma",
+      "da": "undslippe",
+      "nl": "ontvluchten",
+      "de": "entkommen",
+      "af": "ontvlug",
+      "nb": "unnslippe",
+      "is": "komast undan"
+    },
+    "rules": {
+      "da": [
         "lost-endings"
       ],
       "de": [
         "c-k"
       ],
-      "af": [
-        "c-k",
-        "mb-m"
-      ],
       "nb": [
-        "c-k",
-        "lost-endings"
-      ],
-      "is": [
-        "c-k",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-suck",
+    "id": "to-copy",
     "tier": "core",
-    "gloss": "to suck",
+    "gloss": "to copy",
     "forms": {
-      "en": "to suck",
-      "sv": "suga",
-      "da": "suge",
-      "nl": "zuigen",
-      "de": "saugen",
-      "af": "suig",
-      "nb": "suge",
-      "is": "sjúga"
+      "en": "to copy",
+      "sv": "kopiera",
+      "da": "kopiere",
+      "nl": "kopiëren",
+      "de": "kopieren",
+      "af": "kopieer",
+      "nb": "kopiere",
+      "is": "afrita"
     },
     "rules": {
       "sv": [
-        "lost-endings"
+        "c-k"
       ],
       "da": [
-        "k-g",
-        "lost-endings"
+        "c-k"
       ],
       "nl": [
-        "s-z",
-        "lost-endings"
+        "c-k"
       ],
       "de": [
-        "lost-endings"
+        "c-k"
+      ],
+      "af": [
+        "c-k"
       ],
       "nb": [
-        "lost-endings"
-      ],
-      "is": [
+        "c-k"
+      ]
+    }
+  },
+  {
+    "id": "to-publish",
+    "tier": "core",
+    "gloss": "to publish",
+    "forms": {
+      "en": "to publish",
+      "sv": "ge ut",
+      "da": "udgive",
+      "nl": "uitgeven",
+      "de": "herausgeben",
+      "af": "uitgee",
+      "nb": "utgi",
+      "is": "gefa út"
+    },
+    "rules": {
+      "da": [
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-pronounce",
+    "id": "to-deny",
     "tier": "core",
-    "gloss": "to pronounce",
+    "gloss": "to deny",
     "forms": {
-      "en": "to pronounce",
-      "sv": "uttala",
-      "da": "udtale",
-      "nl": "uitspreken",
-      "de": "aussprechen",
-      "af": "uitspreek",
-      "nb": "uttale",
-      "is": "bera fram"
-    }
-  },
-  {
-    "id": "to-arrive",
-    "tier": "core",
-    "gloss": "to arrive",
-    "forms": {
-      "en": "to arrive",
-      "sv": "ankomma",
-      "da": "ankomme",
-      "nl": "aankomen",
-      "de": "ankommen",
-      "af": "aankom",
-      "nb": "ankomme",
-      "is": "koma"
+      "en": "to deny",
+      "sv": "förneka",
+      "da": "benægte",
+      "nl": "ontkennen",
+      "de": "leugnen",
+      "af": "ontken",
+      "nb": "benekte",
+      "is": "neita"
     }
   }
 ]

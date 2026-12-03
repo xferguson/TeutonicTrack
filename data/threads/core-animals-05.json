@@ -1,5 +1,45 @@
 [
   {
+    "id": "rat",
+    "tier": "core",
+    "gloss": "rat",
+    "forms": {
+      "en": "rat",
+      "sv": "råtta",
+      "da": "Rotte",
+      "nl": "rat",
+      "de": "Ratte",
+      "af": "rot",
+      "nb": "rotte",
+      "is": "rotta"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
     "id": "bat",
     "tier": "core",
     "gloss": "bat",
@@ -218,50 +258,6 @@
       "af": "duif",
       "nb": "due",
       "is": "dúfa"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "owl",
-    "tier": "core",
-    "gloss": "owl",
-    "forms": {
-      "en": "owl",
-      "sv": "uggla",
-      "da": "Ugle",
-      "nl": "uil",
-      "de": "Eule",
-      "af": "uil",
-      "nb": "ugle",
-      "is": "ugla"
-    },
-    "rules": {
-      "sv": [
-        "aw-g",
-        "lost-endings"
-      ],
-      "da": [
-        "aw-g",
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "nb": [
-        "aw-g",
-        "lost-endings"
-      ],
-      "is": [
-        "aw-g",
-        "lost-endings"
-      ]
     },
     "gender": {
       "sv": "c",

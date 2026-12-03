@@ -1,138 +1,181 @@
 [
   {
-    "id": "sufficient",
+    "id": "weak",
     "tier": "core",
-    "gloss": "sufficient",
+    "gloss": "weak",
     "forms": {
-      "en": "sufficient",
-      "sv": "tillräcklig",
-      "da": "tilstrækkelig",
-      "nl": "voldoende",
-      "de": "genügend",
-      "af": "voldoende",
-      "nb": "tilstrekkelig",
-      "is": "nægilegur"
-    }
-  },
-  {
-    "id": "flat-adj",
-    "tier": "core",
-    "gloss": "flat (adjective)",
-    "forms": {
-      "en": "flat (adjective)",
-      "sv": "flat",
-      "da": "flad",
-      "nl": "vlak",
-      "de": "flach",
-      "af": "plat",
-      "nb": "flat",
-      "is": "flatur"
+      "en": "weak",
+      "sv": "svag",
+      "da": "svag",
+      "nl": "zwak",
+      "de": "schwach",
+      "af": "swak",
+      "nb": "svak",
+      "is": "veikburða"
     },
     "rules": {
-      "da": [
-        "t-d"
+      "sv": [
+        "w-v"
       ],
-      "nl": [
-        "f-v"
+      "da": [
+        "w-v",
+        "k-g"
+      ],
+      "de": [
+        "k-ch"
+      ],
+      "nb": [
+        "w-v"
       ],
       "is": [
-        "is-ur"
+        "w-v"
       ]
     }
   },
   {
-    "id": "able",
+    "id": "past-adj",
     "tier": "core",
-    "gloss": "able",
+    "gloss": "past (adjective)",
     "forms": {
-      "en": "able",
-      "sv": "duglig",
-      "da": "dygtig",
-      "nl": "bekwaam",
-      "de": "fähig",
-      "af": "bekwaam",
-      "nb": "dyktig",
-      "is": "fær"
+      "en": "past (adjective)",
+      "sv": "förgangen",
+      "da": "forbigangen",
+      "nl": "verleden",
+      "de": "vergangen",
+      "af": "verby",
+      "nb": "forgangen",
+      "is": "liðinn"
     }
   },
   {
-    "id": "secret-adj",
+    "id": "extreme",
     "tier": "core",
-    "gloss": "secret (adjective)",
+    "gloss": "extreme",
     "forms": {
-      "en": "secret (adjective)",
-      "sv": "hemlig",
-      "da": "hemmelig",
-      "nl": "geheim",
-      "de": "geheim",
-      "af": "geheim",
-      "nb": "hemmelig",
-      "is": "leynilegur"
+      "en": "extreme",
+      "sv": "ytterst",
+      "da": "yderst",
+      "nl": "uiterste",
+      "de": "äußerst",
+      "af": "uiterste",
+      "nb": "ytterst",
+      "is": "öfgafullur"
     }
   },
   {
-    "id": "ridiculous",
+    "id": "friendly",
     "tier": "core",
-    "gloss": "ridiculous",
+    "gloss": "friendly",
     "forms": {
-      "en": "ridiculous",
-      "sv": "löjlig",
-      "da": "latterlig",
-      "nl": "belachelijk",
-      "de": "lächerlich",
-      "af": "belaglik",
-      "nb": "latterlig",
-      "is": "hlægilegur"
-    }
-  },
-  {
-    "id": "naked",
-    "tier": "core",
-    "gloss": "naked",
-    "forms": {
-      "en": "naked",
-      "sv": "naken",
-      "da": "nøgen",
-      "nl": "naakt",
-      "de": "nackt",
-      "af": "kaal",
-      "nb": "naken",
-      "is": "nakinn"
+      "en": "friendly",
+      "sv": "vänlig",
+      "da": "venlig",
+      "nl": "vriendelijk",
+      "de": "freundlich",
+      "af": "vriendelik",
+      "nb": "vennlig",
+      "is": "vingjarnlegur"
     },
     "rules": {
+      "sv": [
+        "ly-lich"
+      ],
       "da": [
-        "k-g"
+        "ly-lich"
+      ],
+      "nl": [
+        "f-v",
+        "ee-ie"
+      ],
+      "de": [
+        "ly-lich"
+      ],
+      "af": [
+        "f-v",
+        "ee-ie"
+      ],
+      "nb": [
+        "ly-lich"
       ]
     }
   },
   {
-    "id": "occupied",
+    "id": "guilty",
     "tier": "core",
-    "gloss": "occupied",
+    "gloss": "guilty",
     "forms": {
-      "en": "occupied",
-      "sv": "upptaget",
-      "da": "optaget",
-      "nl": "bezet",
-      "de": "besetzt",
-      "af": "beset",
-      "nb": "opptatt",
-      "is": "upptekinn"
+      "en": "guilty",
+      "sv": "skyldig",
+      "da": "skyldig",
+      "nl": "schuldig",
+      "de": "schuldig",
+      "af": "skuldig",
+      "nb": "skyldig",
+      "is": "sekur"
+    },
+    "rules": {
+      "sv": [
+        "y-ig"
+      ],
+      "da": [
+        "y-ig"
+      ],
+      "af": [
+        "y-ig"
+      ],
+      "nb": [
+        "y-ig"
+      ]
     }
   },
   {
-    "id": "scientific",
+    "id": "dear-beloved",
     "tier": "core",
-    "gloss": "scientific",
+    "gloss": "dear (beloved)",
     "forms": {
-      "en": "scientific",
-      "sv": "vetenskaplig",
-      "da": "videnskabelig",
-      "nl": "wetenschappelijk",
-      "de": "wissenschaftlich",
-      "af": "wetenskaplik",
-      "nb": "vitenskapelig",
-      "is": "vísindalegur"
+      "en": "dear (beloved)",
+      "sv": "kär",
+      "da": "kær",
+      "nl": "lief",
+      "de": "lieb",
+      "af": "lief",
+      "nb": "kjær",
+      "is": "kær"
+    }
+  },
+  {
+    "id": "awake",
+    "tier": "core",
+    "gloss": "awake",
+    "forms": {
+      "en": "awake",
+      "sv": "vaken",
+      "da": "vågen",
+      "nl": "wakker",
+      "de": "wach",
+      "af": "wakker",
+      "nb": "våken",
+      "is": "vakandi"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "careful",
+    "tier": "core",
+    "gloss": "careful",
+    "forms": {
+      "en": "careful",
+      "sv": "försiktig",
+      "da": "forsigtig",
+      "nl": "voorzichtig",
+      "de": "vorsichtig",
+      "af": "versigtig",
+      "nb": "forsiktig",
+      "is": "varkár"
     }
   }
 ]

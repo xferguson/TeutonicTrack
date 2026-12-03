@@ -1,157 +1,163 @@
 [
   {
-    "id": "to-restrict",
+    "id": "to-bury",
     "tier": "core",
-    "gloss": "to restrict",
+    "gloss": "to bury",
     "forms": {
-      "en": "to restrict",
-      "sv": "inskränka",
-      "da": "indskrænke",
-      "nl": "beperken",
-      "de": "einschränken",
-      "af": "beperk",
-      "nb": "begrense",
-      "is": "takmarka"
-    },
-    "rules": {
-      "sv": [
-        "c-k",
-        "lost-endings"
-      ],
-      "da": [
-        "c-k",
-        "lost-endings"
-      ],
-      "de": [
-        "c-k"
-      ]
+      "en": "to bury",
+      "sv": "begrava",
+      "da": "begrave",
+      "nl": "begraven",
+      "de": "begraben",
+      "af": "begrawe",
+      "nb": "begrave",
+      "is": "jarða"
     }
   },
   {
-    "id": "to-nurse",
+    "id": "to-bend",
     "tier": "core",
-    "gloss": "to nurse",
+    "gloss": "to bend",
     "forms": {
-      "en": "to nurse",
-      "sv": "sköta",
-      "da": "pleje",
-      "nl": "verplegen",
-      "de": "pflegen",
-      "af": "verpleeg",
-      "nb": "pleie",
-      "is": "hjúkra"
-    }
-  },
-  {
-    "id": "to-swear-curse",
-    "tier": "core",
-    "gloss": "to swear (curse)",
-    "forms": {
-      "en": "to swear (curse)",
-      "sv": "svära",
-      "da": "bande",
-      "nl": "vloeken",
-      "de": "fluchen",
-      "af": "vloek",
-      "nb": "banne",
-      "is": "blóta"
-    },
-    "rules": {
-      "sv": [
-        "w-v",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-discharge",
-    "tier": "core",
-    "gloss": "to discharge",
-    "forms": {
-      "en": "to discharge",
-      "sv": "afskeda",
-      "da": "afskedige",
-      "nl": "ontslaan",
-      "de": "entlassen",
-      "af": "ontslaan",
-      "nb": "avskjedige",
-      "is": "reka"
-    }
-  },
-  {
-    "id": "to-educate",
-    "tier": "core",
-    "gloss": "to educate",
-    "forms": {
-      "en": "to educate",
-      "sv": "uppfostra",
-      "da": "opdrage",
-      "nl": "opvoeden",
-      "de": "erziehen",
-      "af": "opvoed",
-      "nb": "oppdra",
-      "is": "ala upp"
-    }
-  },
-  {
-    "id": "to-insure",
-    "tier": "core",
-    "gloss": "to insure",
-    "forms": {
-      "en": "to insure",
-      "sv": "försäkra",
-      "da": "forsikre",
-      "nl": "verzekeren",
-      "de": "versichern",
-      "af": "verseker",
-      "nb": "forsikre",
-      "is": "tryggja"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-reward",
-    "tier": "core",
-    "gloss": "to reward",
-    "forms": {
-      "en": "to reward",
-      "sv": "belöna",
-      "da": "belønne",
-      "nl": "beloonen",
-      "de": "belohnen",
-      "af": "beloon",
-      "nb": "belønne",
-      "is": "verðlauna"
-    }
-  },
-  {
-    "id": "to-unpack",
-    "tier": "core",
-    "gloss": "to unpack",
-    "forms": {
-      "en": "to unpack",
-      "sv": "packa upp",
-      "da": "pakke ud",
-      "nl": "uitpakken",
-      "de": "auspacken",
-      "af": "uitpak",
-      "nb": "pakke ut",
-      "is": "taka upp úr"
+      "en": "to bend",
+      "sv": "böja",
+      "da": "bøje",
+      "nl": "buigen",
+      "de": "biegen",
+      "af": "buig",
+      "nb": "bøye",
+      "is": "beygja"
     },
     "rules": {
       "nl": [
-        "c-k"
+        "lost-endings"
       ],
       "de": [
-        "c-k"
-      ],
-      "af": [
-        "c-k"
+        "lost-endings"
       ]
+    }
+  },
+  {
+    "id": "to-amuse",
+    "tier": "core",
+    "gloss": "to amuse",
+    "forms": {
+      "en": "to amuse",
+      "sv": "roa",
+      "da": "more",
+      "nl": "(zich) vermaken",
+      "de": "(sich) unterhalten",
+      "af": "vermaak",
+      "nb": "more",
+      "is": "skemmta"
+    }
+  },
+  {
+    "id": "to-conquer",
+    "tier": "core",
+    "gloss": "to conquer",
+    "forms": {
+      "en": "to conquer",
+      "sv": "erövra",
+      "da": "erobre",
+      "nl": "veroveren",
+      "de": "erobern",
+      "af": "verower",
+      "nb": "erobre",
+      "is": "leggja undir sig"
+    }
+  },
+  {
+    "id": "to-encourage",
+    "tier": "core",
+    "gloss": "to encourage",
+    "forms": {
+      "en": "to encourage",
+      "sv": "uppmuntra",
+      "da": "opmuntre",
+      "nl": "aanmoedigen",
+      "de": "ermutigen",
+      "af": "aanmoedig",
+      "nb": "oppmuntre",
+      "is": "hvetja"
+    },
+    "rules": {
+      "sv": [
+        "ou-u"
+      ],
+      "da": [
+        "ou-u"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "nb": [
+        "ou-u"
+      ]
+    }
+  },
+  {
+    "id": "to-strike",
+    "tier": "core",
+    "gloss": "to strike",
+    "forms": {
+      "en": "to strike",
+      "sv": "strejka",
+      "da": "strejke",
+      "nl": "staken",
+      "de": "streiken",
+      "af": "staak",
+      "nb": "streike",
+      "is": "fara í verkfall"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "st-sht",
+        "i-ei",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-mend",
+    "tier": "core",
+    "gloss": "to mend",
+    "forms": {
+      "en": "to mend",
+      "sv": "reparera",
+      "da": "reparere",
+      "nl": "repareren",
+      "de": "reparieren",
+      "af": "herstel",
+      "nb": "reparere",
+      "is": "gera við"
+    }
+  },
+  {
+    "id": "to-lean-on",
+    "tier": "core",
+    "gloss": "to lean on",
+    "forms": {
+      "en": "to lean on",
+      "sv": "luta på",
+      "da": "læne sig op ad",
+      "nl": "leunen op",
+      "de": "sich lehnen an",
+      "af": "leun op",
+      "nb": "lene seg på",
+      "is": "halla sér að"
     }
   }
 ]

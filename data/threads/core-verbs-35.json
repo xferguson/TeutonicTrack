@@ -1,83 +1,82 @@
 [
   {
-    "id": "to-pray",
+    "id": "to-regret",
     "tier": "core",
-    "gloss": "to pray",
+    "gloss": "to regret",
     "forms": {
-      "en": "to pray",
-      "sv": "bedja",
-      "da": "bede",
-      "nl": "bidden",
-      "de": "beten",
-      "af": "bid",
-      "nb": "be",
-      "is": "biðjast fyrir"
+      "en": "to regret",
+      "sv": "ångra",
+      "da": "beklage",
+      "nl": "spijt hebben",
+      "de": "bedauern",
+      "af": "spyt wees",
+      "nb": "angre",
+      "is": "sjá eftir"
     }
   },
   {
-    "id": "to-touch",
+    "id": "to-saw",
     "tier": "core",
-    "gloss": "to touch",
+    "gloss": "to saw",
     "forms": {
-      "en": "to touch",
-      "sv": "vidröra",
-      "da": "berøre",
-      "nl": "(aan)raken",
-      "de": "berühren",
-      "af": "raak",
-      "nb": "berøre",
-      "is": "snerta"
+      "en": "to saw",
+      "sv": "såga",
+      "da": "save",
+      "nl": "zagen",
+      "de": "sägen",
+      "af": "saag",
+      "nb": "sage",
+      "is": "saga"
+    },
+    "rules": {
+      "sv": [
+        "aw-g"
+      ],
+      "da": [
+        "aw-g"
+      ],
+      "af": [
+        "aw-g"
+      ],
+      "nb": [
+        "aw-g"
+      ],
+      "is": [
+        "aw-g"
+      ]
     }
   },
   {
-    "id": "to-light",
+    "id": "to-dig",
     "tier": "core",
-    "gloss": "to light",
+    "gloss": "to dig",
     "forms": {
-      "en": "to light",
-      "sv": "tända",
-      "da": "tænde",
-      "nl": "aansteken",
-      "de": "anzünden",
-      "af": "aansteek",
-      "nb": "tenne",
-      "is": "kveikja"
+      "en": "to dig",
+      "sv": "gräva",
+      "da": "grave",
+      "nl": "graven",
+      "de": "graben",
+      "af": "grawe",
+      "nb": "grave",
+      "is": "grafa"
     }
   },
   {
-    "id": "to-blow",
+    "id": "to-praise",
     "tier": "core",
-    "gloss": "to blow",
+    "gloss": "to praise",
     "forms": {
-      "en": "to blow",
-      "sv": "blåsa",
-      "da": "blæse",
-      "nl": "blazen",
-      "de": "blasen",
-      "af": "waai",
-      "nb": "blåse",
-      "is": "blása"
-    }
-  },
-  {
-    "id": "to-dare",
-    "tier": "core",
-    "gloss": "to dare",
-    "forms": {
-      "en": "to dare",
-      "sv": "vaga",
-      "da": "vove",
-      "nl": "durven",
-      "de": "wagen",
-      "af": "durf",
-      "nb": "tørre",
-      "is": "þora"
+      "en": "to praise",
+      "sv": "berömma",
+      "da": "rose",
+      "nl": "prijzen",
+      "de": "loben",
+      "af": "prys",
+      "nb": "rose",
+      "is": "hrósa"
     },
     "rules": {
       "nl": [
-        "lost-endings"
-      ],
-      "nb": [
         "lost-endings"
       ],
       "is": [
@@ -86,73 +85,99 @@
     }
   },
   {
-    "id": "to-estimate",
+    "id": "to-interest",
     "tier": "core",
-    "gloss": "to estimate",
+    "gloss": "to interest",
     "forms": {
-      "en": "to estimate",
-      "sv": "uppskatta",
-      "da": "vurdere",
-      "nl": "schatten",
-      "de": "schätzen",
-      "af": "skat",
-      "nb": "anslå",
-      "is": "meta"
-    },
-    "rules": {
-      "de": [
-        "umlaut-e-ae"
-      ]
-    }
-  },
-  {
-    "id": "to-hang-intrans",
-    "tier": "core",
-    "gloss": "to hang (intrans.)",
-    "forms": {
-      "en": "to hang (intrans.)",
-      "sv": "hänga",
-      "da": "hænge",
-      "nl": "hangen",
-      "de": "hangen",
-      "af": "hang",
-      "nb": "henge",
-      "is": "hanga"
+      "en": "to interest",
+      "sv": "intressera",
+      "da": "interessere",
+      "nl": "interesseren",
+      "de": "interessieren",
+      "af": "interesseer",
+      "nb": "interessere",
+      "is": "vekja áhuga"
     },
     "rules": {
       "sv": [
         "lost-endings"
       ],
       "da": [
-        "lost-endings"
+        "latin-verbs"
       ],
       "nl": [
-        "lost-endings"
+        "latin-verbs"
       ],
       "de": [
+        "latin-verbs"
+      ],
+      "af": [
+        "latin-verbs"
+      ],
+      "nb": [
+        "latin-verbs"
+      ]
+    }
+  },
+  {
+    "id": "to-lift",
+    "tier": "core",
+    "gloss": "to lift",
+    "forms": {
+      "en": "to lift",
+      "sv": "lyfta",
+      "da": "løfte",
+      "nl": "tillen",
+      "de": "heben",
+      "af": "lig",
+      "nb": "løfte",
+      "is": "lyfta"
+    },
+    "rules": {
+      "sv": [
+        "short-i-y",
+        "lost-endings"
+      ],
+      "da": [
         "lost-endings"
       ],
       "nb": [
         "lost-endings"
       ],
       "is": [
+        "short-i-y",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-damage",
+    "id": "to-divorce",
     "tier": "core",
-    "gloss": "to damage",
+    "gloss": "to divorce",
     "forms": {
-      "en": "to damage",
-      "sv": "skada",
-      "da": "beskadige",
-      "nl": "beschadigen",
-      "de": "beschädigen",
-      "af": "beskadig",
-      "nb": "skade",
-      "is": "skemma"
+      "en": "to divorce",
+      "sv": "skilja sig",
+      "da": "skilles",
+      "nl": "scheiden",
+      "de": "sich scheiden",
+      "af": "skei",
+      "nb": "skille seg",
+      "is": "skilja"
+    }
+  },
+  {
+    "id": "to-accompany",
+    "tier": "core",
+    "gloss": "to accompany",
+    "forms": {
+      "en": "to accompany",
+      "sv": "följa",
+      "da": "ledsage",
+      "nl": "begeleiden",
+      "de": "begleiten",
+      "af": "vergesel",
+      "nb": "følge",
+      "is": "fylgja"
     }
   }
 ]

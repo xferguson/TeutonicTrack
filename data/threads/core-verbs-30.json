@@ -1,136 +1,138 @@
 [
   {
-    "id": "to-convince",
+    "id": "to-owe",
     "tier": "core",
-    "gloss": "to convince",
+    "gloss": "to owe",
     "forms": {
-      "en": "to convince",
-      "sv": "övertyga",
-      "da": "overtyde",
-      "nl": "overtuigen",
-      "de": "überzeugen",
-      "af": "oortuig",
-      "nb": "overbevise",
-      "is": "sannfæra"
+      "en": "to owe",
+      "sv": "vara skyldig",
+      "da": "skylde",
+      "nl": "schuldig zijn",
+      "de": "schulden",
+      "af": "skuld",
+      "nb": "skylde",
+      "is": "skulda"
     }
   },
   {
-    "id": "to-hide-intrans-from",
+    "id": "to-recommend",
     "tier": "core",
-    "gloss": "to hide (intrans.; from)",
+    "gloss": "to recommend",
     "forms": {
-      "en": "to hide (intrans.; from)",
-      "sv": "gömma sig",
-      "da": "skjule sig",
-      "nl": "zich verbergen",
-      "de": "sich verbergen",
-      "af": "wegkruip",
-      "nb": "gjemme seg",
-      "is": "fela sig"
-    }
-  },
-  {
-    "id": "to-be-quiet",
-    "tier": "core",
-    "gloss": "to be quiet",
-    "forms": {
-      "en": "to be quiet",
-      "sv": "vara tyst",
-      "da": "tie",
-      "nl": "zwijgen",
-      "de": "schweigen",
-      "af": "swyg",
-      "nb": "tie",
-      "is": "þegja"
-    }
-  },
-  {
-    "id": "to-taste-of",
-    "tier": "core",
-    "gloss": "to taste of",
-    "forms": {
-      "en": "to taste of",
-      "sv": "smaka på",
-      "da": "smage af",
-      "nl": "smaken naar",
-      "de": "schmecken nach",
-      "af": "smaak na",
-      "nb": "smake av",
-      "is": "bragðast af"
-    }
-  },
-  {
-    "id": "to-hire",
-    "tier": "core",
-    "gloss": "to hire",
-    "forms": {
-      "en": "to hire",
-      "sv": "hyra",
-      "da": "hyre",
-      "nl": "huren",
-      "de": "mieten",
-      "af": "huur",
-      "nb": "leie",
-      "is": "leigja"
+      "en": "to recommend",
+      "sv": "rekommendera",
+      "da": "anbefale",
+      "nl": "aanbevelen",
+      "de": "empfehlen",
+      "af": "aanbeveel",
+      "nb": "anbefale",
+      "is": "mæla með"
     },
     "rules": {
       "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
+        "c-k",
+        "latin-verbs"
+      ]
+    }
+  },
+  {
+    "id": "to-hide-trans",
+    "tier": "core",
+    "gloss": "to hide (trans.)",
+    "forms": {
+      "en": "to hide (trans.)",
+      "sv": "dölja",
+      "da": "skjule",
+      "nl": "verbergen",
+      "de": "verbergen",
+      "af": "wegsteek",
+      "nb": "skjule",
+      "is": "fela"
+    }
+  },
+  {
+    "id": "to-recover",
+    "tier": "core",
+    "gloss": "to recover",
+    "forms": {
+      "en": "to recover",
+      "sv": "tillfriskna",
+      "da": "komme sig",
+      "nl": "herstellen",
+      "de": "sich erholen",
+      "af": "herstel",
+      "nb": "komme seg",
+      "is": "jafna sig"
+    }
+  },
+  {
+    "id": "to-review",
+    "tier": "core",
+    "gloss": "to review",
+    "forms": {
+      "en": "to review",
+      "sv": "recensera",
+      "da": "anmelde",
+      "nl": "bespreken",
+      "de": "besprechen",
+      "af": "resenseer",
+      "nb": "anmelde",
+      "is": "ritdæma"
+    }
+  },
+  {
+    "id": "to-belong-to",
+    "tier": "core",
+    "gloss": "to belong to",
+    "forms": {
+      "en": "to belong to",
+      "sv": "tillhöra",
+      "da": "tilhøre",
+      "nl": "behoren",
+      "de": "gehören",
+      "af": "behoort aan",
+      "nb": "tilhøre",
+      "is": "tilheyra"
+    }
+  },
+  {
+    "id": "to-print",
+    "tier": "core",
+    "gloss": "to print",
+    "forms": {
+      "en": "to print",
+      "sv": "trycka",
+      "da": "trykke",
+      "nl": "drukken",
+      "de": "drucken",
+      "af": "druk",
+      "nb": "trykke",
+      "is": "prenta"
+    },
+    "rules": {
       "is": [
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-deserve",
+    "id": "to-arrange",
     "tier": "core",
-    "gloss": "to deserve",
+    "gloss": "to arrange",
     "forms": {
-      "en": "to deserve",
-      "sv": "förtjäna",
-      "da": "fortjene",
-      "nl": "verdienen",
-      "de": "verdienen",
-      "af": "verdien",
-      "nb": "fortjene",
-      "is": "verðskulda"
-    }
-  },
-  {
-    "id": "to-demand",
-    "tier": "core",
-    "gloss": "to demand",
-    "forms": {
-      "en": "to demand",
-      "sv": "fordra",
-      "da": "fordre",
-      "nl": "verlangen",
-      "de": "fordern",
-      "af": "eis",
-      "nb": "kreve",
-      "is": "krefjast"
-    }
-  },
-  {
-    "id": "to-associate-with",
-    "tier": "core",
-    "gloss": "to associate with",
-    "forms": {
-      "en": "to associate with",
-      "sv": "umgås med",
-      "da": "omgås med",
-      "nl": "omgaan met",
-      "de": "umgehen mit",
-      "af": "omgaan met",
-      "nb": "omgås",
-      "is": "umgangast"
+      "en": "to arrange",
+      "sv": "ordna",
+      "da": "ordne",
+      "nl": "regelen",
+      "de": "regeln",
+      "af": "reël",
+      "nb": "ordne",
+      "is": "skipuleggja"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
     }
   }
 ]

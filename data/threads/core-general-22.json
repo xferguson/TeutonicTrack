@@ -1,63 +1,63 @@
 [
   {
-    "id": "cross",
+    "id": "stay",
     "tier": "core",
-    "gloss": "cross",
+    "gloss": "stay",
     "forms": {
-      "en": "cross",
-      "sv": "kors",
-      "da": "Kors",
-      "nl": "kruis",
-      "de": "Kreuz",
-      "af": "kruis",
-      "nb": "kors",
-      "is": "kross"
-    },
-    "rules": {
-      "sv": [
-        "c-k"
-      ],
-      "da": [
-        "c-k"
-      ],
-      "nl": [
-        "c-k"
-      ],
-      "de": [
-        "c-k"
-      ],
-      "af": [
-        "c-k"
-      ],
-      "nb": [
-        "c-k"
-      ],
-      "is": [
-        "c-k"
-      ]
+      "en": "stay",
+      "sv": "uppehåll",
+      "da": "Ophold",
+      "nl": "verblijf",
+      "de": "Aufenthalt",
+      "af": "verblyf",
+      "nb": "opphold",
+      "is": "dvöl"
     },
     "gender": {
       "sv": "n",
       "da": "n",
       "nl": "n",
-      "de": "n",
+      "de": "m",
       "nb": "n",
-      "is": "m"
+      "is": "f"
     }
   },
   {
-    "id": "joy",
+    "id": "defense",
     "tier": "core",
-    "gloss": "joy",
+    "gloss": "defense",
     "forms": {
-      "en": "joy",
-      "sv": "glädje",
-      "da": "Glæde",
-      "nl": "vreugde",
-      "de": "Freude",
-      "af": "vreugde",
-      "nb": "glede",
-      "is": "gleði"
+      "en": "defense",
+      "sv": "försvar",
+      "da": "Forsvar",
+      "nl": "verdediging",
+      "de": "Verteidigung",
+      "af": "verdediging",
+      "nb": "forsvar",
+      "is": "vörn"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "f",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "description",
+    "tier": "core",
+    "gloss": "description",
+    "forms": {
+      "en": "description",
+      "sv": "beskrivning",
+      "da": "Beskrivelse",
+      "nl": "beschrijving",
+      "de": "Beschreibung",
+      "af": "beskrywing",
+      "nb": "beskrivelse",
+      "is": "lýsing"
     },
     "gender": {
       "sv": "c",
@@ -69,20 +69,98 @@
     }
   },
   {
-    "id": "action",
+    "id": "hole",
     "tier": "core",
-    "gloss": "action",
+    "gloss": "hole",
     "forms": {
-      "en": "action",
-      "sv": "handling",
-      "da": "Handling",
-      "nl": "handeling",
-      "de": "Handlung",
-      "af": "aksie",
-      "nb": "handling",
-      "is": "handling"
+      "en": "hole",
+      "sv": "hål",
+      "da": "Hul",
+      "nl": "gat",
+      "de": "Loch",
+      "af": "gat",
+      "nb": "hull",
+      "is": "gat"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "suggestion",
+    "tier": "core",
+    "gloss": "suggestion",
+    "forms": {
+      "en": "suggestion",
+      "sv": "förslag",
+      "da": "Forslag",
+      "nl": "voorstel",
+      "de": "Vorschlag",
+      "af": "voorstel",
+      "nb": "forslag",
+      "is": "tillaga"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "f"
+    }
+  },
+  {
+    "id": "speed-2",
+    "tier": "core",
+    "gloss": "speed (2)",
+    "forms": {
+      "en": "speed (2)",
+      "sv": "hastighet",
+      "da": "Fart",
+      "nl": "snelheid",
+      "de": "Geschwindigkeit",
+      "af": "spoed",
+      "nb": "hastighet",
+      "is": "hraði"
     },
     "rules": {
+      "af": [
+        "ee-umlaut"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "vacation",
+    "tier": "core",
+    "gloss": "vacation",
+    "forms": {
+      "en": "vacation",
+      "sv": "semester",
+      "da": "Ferie",
+      "nl": "vakantie",
+      "de": "Ferien",
+      "af": "vakansie",
+      "nb": "ferie",
+      "is": "frí"
+    },
+    "rules": {
+      "nl": [
+        "c-k",
+        "tion-sjon"
+      ],
       "af": [
         "c-k",
         "tion-sjon"
@@ -92,47 +170,24 @@
       "sv": "c",
       "da": "c",
       "nl": "c",
-      "de": "f",
+      "de": "pl",
       "nb": "c",
-      "is": "f"
+      "is": "n"
     }
   },
   {
-    "id": "encounter",
+    "id": "pull",
     "tier": "core",
-    "gloss": "encounter",
+    "gloss": "pull",
     "forms": {
-      "en": "encounter",
-      "sv": "möte",
-      "da": "Møde",
-      "nl": "ontmoeting",
-      "de": "Begegnung",
-      "af": "ontmoeting",
-      "nb": "møte",
-      "is": "fundur"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "f",
-      "nb": "n",
-      "is": "m"
-    }
-  },
-  {
-    "id": "contents",
-    "tier": "core",
-    "gloss": "contents",
-    "forms": {
-      "en": "contents",
-      "sv": "innehåll",
-      "da": "Indhold",
-      "nl": "inhoud",
-      "de": "Inhalt",
-      "af": "inhoud",
-      "nb": "innhold",
-      "is": "innihald"
+      "en": "pull",
+      "sv": "drag",
+      "da": "Træk",
+      "nl": "trek",
+      "de": "Zug",
+      "af": "trek",
+      "nb": "drag",
+      "is": "tog"
     },
     "gender": {
       "sv": "n",
@@ -141,105 +196,6 @@
       "de": "m",
       "nb": "n",
       "is": "n"
-    }
-  },
-  {
-    "id": "comparison",
-    "tier": "core",
-    "gloss": "comparison",
-    "forms": {
-      "en": "comparison",
-      "sv": "jämförelse",
-      "da": "Sammenligning",
-      "nl": "vergelijking",
-      "de": "Vergleich",
-      "af": "vergelyking",
-      "nb": "sammenligning",
-      "is": "samanburður"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "event",
-    "tier": "core",
-    "gloss": "event",
-    "forms": {
-      "en": "event",
-      "sv": "händelse",
-      "da": "Tildragelse",
-      "nl": "gebeurtenis",
-      "de": "Ereignis",
-      "af": "gebeurtenis",
-      "nb": "hendelse",
-      "is": "atburður"
-    },
-    "rules": {
-      "sv": [
-        "e-ae",
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
-        "is-ur"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "n",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "income",
-    "tier": "core",
-    "gloss": "income",
-    "forms": {
-      "en": "income",
-      "sv": "inkomst",
-      "da": "Indkomst",
-      "nl": "inkomen",
-      "de": "Einkommen",
-      "af": "inkomste",
-      "nb": "inntekt",
-      "is": "tekjur"
-    },
-    "rules": {
-      "sv": [
-        "c-k"
-      ],
-      "da": [
-        "c-k"
-      ],
-      "nl": [
-        "c-k",
-        "lost-endings"
-      ],
-      "de": [
-        "c-k"
-      ],
-      "af": [
-        "c-k"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "n",
-      "nb": "c",
-      "is": "pl"
     }
   }
 ]

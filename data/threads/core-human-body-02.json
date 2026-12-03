@@ -8,7 +8,7 @@
       "sv": "fot",
       "da": "Fod",
       "nl": "voet",
-      "de": "Fuss",
+      "de": "Fuß",
       "af": "voet",
       "nb": "fot",
       "is": "fótur"
@@ -128,6 +128,29 @@
     }
   },
   {
+    "id": "skin",
+    "tier": "core",
+    "gloss": "skin",
+    "forms": {
+      "en": "skin",
+      "sv": "hud",
+      "da": "Hud",
+      "nl": "huid",
+      "de": "Haut",
+      "af": "vel",
+      "nb": "hud",
+      "is": "húð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
     "id": "leg",
     "tier": "core",
     "gloss": "leg",
@@ -151,26 +174,37 @@
     }
   },
   {
-    "id": "skin",
+    "id": "flesh",
     "tier": "core",
-    "gloss": "skin",
+    "gloss": "flesh",
     "forms": {
-      "en": "skin",
-      "sv": "skinn",
-      "da": "Skind",
-      "nl": "huid",
-      "de": "Haut",
-      "af": "vel",
-      "nb": "hud",
-      "is": "húð"
+      "en": "flesh",
+      "sv": "kött",
+      "da": "Kød",
+      "nl": "vlees",
+      "de": "Fleisch",
+      "af": "vleis",
+      "nb": "kjøtt",
+      "is": "hold"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "de": [
+        "sh-sch"
+      ],
+      "af": [
+        "f-v"
+      ]
     },
     "gender": {
       "sv": "n",
       "da": "n",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
+      "nl": "n",
+      "de": "n",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -194,46 +228,6 @@
       "de": "m",
       "nb": "c",
       "is": "m"
-    }
-  },
-  {
-    "id": "bone",
-    "tier": "core",
-    "gloss": "bone",
-    "forms": {
-      "en": "bone",
-      "sv": "ben",
-      "da": "Knokkel",
-      "nl": "been",
-      "de": "Knochen",
-      "af": "been",
-      "nb": "bein",
-      "is": "bein"
-    },
-    "rules": {
-      "sv": [
-        "o-e"
-      ],
-      "nl": [
-        "o-ee"
-      ],
-      "af": [
-        "o-ee"
-      ],
-      "nb": [
-        "o-ei"
-      ],
-      "is": [
-        "o-ei"
-      ]
-    },
-    "gender": {
-      "sv": "n",
-      "da": "c",
-      "nl": "n",
-      "de": "m",
-      "nb": "n",
-      "is": "n"
     }
   },
   {

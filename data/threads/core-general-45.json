@@ -1,17 +1,17 @@
 [
   {
-    "id": "reward",
+    "id": "combustion",
     "tier": "core",
-    "gloss": "reward",
+    "gloss": "combustion",
     "forms": {
-      "en": "reward",
-      "sv": "belöna",
-      "da": "Belønne",
-      "nl": "belooning",
-      "de": "Belohnung",
-      "af": "beloning",
-      "nb": "belønning",
-      "is": "verðlaun"
+      "en": "combustion",
+      "sv": "förbränning",
+      "da": "Forbrænding",
+      "nl": "verbranding",
+      "de": "Verbrennung",
+      "af": "verbranding",
+      "nb": "forbrenning",
+      "is": "bruni"
     },
     "gender": {
       "sv": "c",
@@ -19,7 +19,41 @@
       "nl": "c",
       "de": "f",
       "nb": "c",
-      "is": "pl"
+      "is": "m"
+    }
+  },
+  {
+    "id": "attraction",
+    "tier": "core",
+    "gloss": "attraction",
+    "forms": {
+      "en": "attraction",
+      "sv": "dragningskraft",
+      "da": "Tiltrækningskraft",
+      "nl": "aantrekkingskracht",
+      "de": "Anziehungskraft",
+      "af": "aantrekkingskrag",
+      "nb": "tiltrekningskraft",
+      "is": "aðdráttarafl"
+    },
+    "rules": {
+      "sv": [
+        "c-k"
+      ],
+      "nl": [
+        "c-k"
+      ],
+      "af": [
+        "c-k"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
     }
   },
   {
@@ -28,7 +62,7 @@
     "gloss": "cube",
     "forms": {
       "en": "cube",
-      "sv": "tärning",
+      "sv": "kub",
       "da": "Terning",
       "nl": "kubus",
       "de": "Würfel",
@@ -37,6 +71,9 @@
       "is": "teningur"
     },
     "rules": {
+      "sv": [
+        "c-k"
+      ],
       "nl": [
         "c-k"
       ],
@@ -174,29 +211,6 @@
       "da": "c",
       "nl": "c",
       "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "vanity",
-    "tier": "core",
-    "gloss": "vanity",
-    "forms": {
-      "en": "vanity",
-      "sv": "fåfänga",
-      "da": "Tomhed",
-      "nl": "ijdelheid",
-      "de": "Eitelkeit",
-      "af": "ydelheid",
-      "nb": "forfengelighet",
-      "is": "hégómi"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
       "nb": "c",
       "is": "m"
     }

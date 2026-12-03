@@ -1,25 +1,39 @@
 [
   {
-    "id": "spine",
+    "id": "rib",
     "tier": "core",
-    "gloss": "spine",
+    "gloss": "rib",
     "forms": {
-      "en": "spine",
-      "sv": "ryggrad",
-      "da": "Rygrad",
-      "nl": "ruggegraat",
-      "de": "Rückgrat",
-      "af": "ruggraat",
-      "nb": "ryggrad",
-      "is": "hryggur"
+      "en": "rib",
+      "sv": "revben",
+      "da": "Ribben",
+      "nl": "rib",
+      "de": "Rippe",
+      "af": "rib",
+      "nb": "ribbe",
+      "is": "rif"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
     },
     "gender": {
-      "sv": "c",
-      "da": "c",
+      "sv": "n",
+      "da": "n",
       "nl": "c",
-      "de": "n",
-      "nb": "c",
-      "is": "m"
+      "de": "f",
+      "nb": "n",
+      "is": "n"
     }
   },
   {
@@ -118,7 +132,7 @@
       "en": "gums",
       "sv": "tandkött",
       "da": "Tandkød",
-      "nl": "tandvleesch",
+      "nl": "tandvlees",
       "de": "Zahnfleisch",
       "af": "tandvleis",
       "nb": "tannkjøtt",
@@ -131,29 +145,6 @@
       "de": "n",
       "nb": "n",
       "is": "n"
-    }
-  },
-  {
-    "id": "sole",
-    "tier": "core",
-    "gloss": "sole",
-    "forms": {
-      "en": "sole",
-      "sv": "fotsula",
-      "da": "Fodsål",
-      "nl": "voetzool",
-      "de": "Fussohle",
-      "af": "voetsool",
-      "nb": "fotsåle",
-      "is": "il"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
     }
   },
   {
@@ -194,6 +185,29 @@
       "de": "n",
       "nb": "n",
       "is": "n"
+    }
+  },
+  {
+    "id": "sole",
+    "tier": "core",
+    "gloss": "sole",
+    "forms": {
+      "en": "sole",
+      "sv": "fotsula",
+      "da": "Fodsål",
+      "nl": "voetzool",
+      "de": "Fußsohle",
+      "af": "voetsool",
+      "nb": "fotsåle",
+      "is": "il"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {

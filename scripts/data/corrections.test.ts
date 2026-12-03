@@ -81,6 +81,13 @@ describe('applyCorrections', () => {
     expect(() => mergeWords('verb', out.source, out.added)).not.toThrow();
   });
 
+  it('echoes only the English text, without the gloss, as the drafted file does', () => {
+    const out = run([fix({ row: 2, lang: 'en', value: 'to pronounce (aloud)' })]);
+    expect(out.source[2][0]).toBe('to pronounce (aloud)');
+    expect(out.added[2][1]).toBe('to pronounce');
+    expect(() => mergeWords('verb', out.source, out.added)).not.toThrow();
+  });
+
   it('fails when the row is out of range', () => {
     expect(() => run([fix({ row: 3 })])).toThrow(/row 3 .*out of range/i);
   });

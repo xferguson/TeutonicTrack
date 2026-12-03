@@ -1,132 +1,204 @@
 [
   {
-    "id": "to-mate",
+    "id": "to-pump-water",
     "tier": "core",
-    "gloss": "to mate",
+    "gloss": "to pump (water)",
     "forms": {
-      "en": "to mate",
-      "sv": "para",
-      "da": "parre sig",
-      "nl": "paren",
-      "de": "paaren",
-      "af": "paar",
-      "nb": "pare seg",
-      "is": "para sig"
-    }
-  },
-  {
-    "id": "to-express-oneself",
-    "tier": "core",
-    "gloss": "to express oneself",
-    "forms": {
-      "en": "to express oneself",
-      "sv": "uttrycka sig",
-      "da": "udtrykke sig",
-      "nl": "zich uitdrukken",
-      "de": "sich ausdrücken",
-      "af": "uitdruk",
-      "nb": "uttrykke seg",
-      "is": "tjá sig"
-    }
-  },
-  {
-    "id": "to-calculate",
-    "tier": "core",
-    "gloss": "to calculate",
-    "forms": {
-      "en": "to calculate",
-      "sv": "beräkna",
-      "da": "beregne",
-      "nl": "berekenen",
-      "de": "berechnen",
-      "af": "bereken",
-      "nb": "beregne",
-      "is": "reikna"
-    }
-  },
-  {
-    "id": "to-grind",
-    "tier": "core",
-    "gloss": "to grind",
-    "forms": {
-      "en": "to grind",
-      "sv": "mala",
-      "da": "male",
-      "nl": "malen",
-      "de": "mahlen",
-      "af": "maal",
-      "nb": "male",
-      "is": "mala"
-    }
-  },
-  {
-    "id": "to-shut-in",
-    "tier": "core",
-    "gloss": "to shut in",
-    "forms": {
-      "en": "to shut in",
-      "sv": "instängd",
-      "da": "indelukke",
-      "nl": "insluiten",
-      "de": "einschliessen",
-      "af": "toesluit",
-      "nb": "stenge inne",
-      "is": "loka inni"
+      "en": "to pump (water)",
+      "sv": "pumpa",
+      "da": "pumpe",
+      "nl": "pompen",
+      "de": "pumpen",
+      "af": "pomp",
+      "nb": "pumpe",
+      "is": "dæla"
     },
     "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
       "nl": [
+        "u-o",
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "u-o"
+      ],
+      "nb": [
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-worship",
+    "id": "to-threaten",
     "tier": "core",
-    "gloss": "to worship",
+    "gloss": "to threaten",
     "forms": {
-      "en": "to worship",
-      "sv": "dyrka",
-      "da": "dyrke",
-      "nl": "vereeren",
-      "de": "verehren",
-      "af": "aanbid",
-      "nb": "dyrke",
-      "is": "tilbiðja"
+      "en": "to threaten",
+      "sv": "hota",
+      "da": "true",
+      "nl": "bedreigen",
+      "de": "bedrohen",
+      "af": "dreig",
+      "nb": "true",
+      "is": "hóta"
     },
     "rules": {
-      "is": [
+      "da": [
+        "th-t"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-t"
+      ]
+    }
+  },
+  {
+    "id": "to-finish-complete",
+    "tier": "core",
+    "gloss": "to finish (complete)",
+    "forms": {
+      "en": "to finish (complete)",
+      "sv": "fullända",
+      "da": "fuldende",
+      "nl": "voltooien",
+      "de": "vollenden",
+      "af": "voltooi",
+      "nb": "fullføre",
+      "is": "klára"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "da": [
+        "lost-endings"
+      ],
+      "nl": [
+        "f-v"
+      ],
+      "de": [
+        "lost-endings"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "to-condemn",
+    "tier": "core",
+    "gloss": "to condemn",
+    "forms": {
+      "en": "to condemn",
+      "sv": "döma",
+      "da": "dømme",
+      "nl": "veroordelen",
+      "de": "verurteilen",
+      "af": "veroordeel",
+      "nb": "dømme",
+      "is": "fordæma"
+    }
+  },
+  {
+    "id": "to-postpone",
+    "tier": "core",
+    "gloss": "to postpone",
+    "forms": {
+      "en": "to postpone",
+      "sv": "skjuta upp",
+      "da": "udsætte",
+      "nl": "uitstellen",
+      "de": "verschieben",
+      "af": "uitstel",
+      "nb": "utsette",
+      "is": "fresta"
+    }
+  },
+  {
+    "id": "to-bathe",
+    "tier": "core",
+    "gloss": "to bathe",
+    "forms": {
+      "en": "to bathe",
+      "sv": "bada",
+      "da": "bade",
+      "nl": "baden",
+      "de": "baden",
+      "af": "bad",
+      "nb": "bade",
+      "is": "baða sig"
+    },
+    "rules": {
+      "sv": [
+        "th-d",
+        "lost-endings"
+      ],
+      "da": [
+        "th-d",
+        "lost-endings"
+      ],
+      "nl": [
+        "th-d",
+        "lost-endings"
+      ],
+      "de": [
+        "th-d",
+        "lost-endings"
+      ],
+      "af": [
+        "th-d"
+      ],
+      "nb": [
+        "th-d",
         "lost-endings"
       ]
     }
   },
   {
-    "id": "to-mend",
+    "id": "to-quote",
     "tier": "core",
-    "gloss": "to mend",
+    "gloss": "to quote",
     "forms": {
-      "en": "to mend",
-      "sv": "reparera",
-      "da": "reparere",
-      "nl": "repareeren",
-      "de": "reparieren",
-      "af": "herstel",
-      "nb": "reparere",
-      "is": "gera við"
+      "en": "to quote",
+      "sv": "citera",
+      "da": "citere",
+      "nl": "citeren",
+      "de": "zitieren",
+      "af": "aanhaal",
+      "nb": "sitere",
+      "is": "vitna í"
     }
   },
   {
-    "id": "to-search",
+    "id": "to-depart",
     "tier": "core",
-    "gloss": "to search",
+    "gloss": "to depart",
     "forms": {
-      "en": "to search",
-      "sv": "ransaka",
-      "da": "ransage",
-      "nl": "fouilleeren",
-      "de": "durchsuchen",
-      "af": "deursoek",
-      "nb": "gjennomsøke",
-      "is": "leita"
+      "en": "to depart",
+      "sv": "avresa",
+      "da": "afrejse",
+      "nl": "vertrekken",
+      "de": "abreisen",
+      "af": "vertrek",
+      "nb": "reise",
+      "is": "fara"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
+      ]
     }
   }
 ]

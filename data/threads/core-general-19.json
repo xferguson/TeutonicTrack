@@ -1,170 +1,17 @@
 [
   {
-    "id": "task",
+    "id": "debt",
     "tier": "core",
-    "gloss": "task",
+    "gloss": "debt",
     "forms": {
-      "en": "task",
-      "sv": "syssla",
-      "da": "Opgave",
-      "nl": "taak",
-      "de": "Aufgabe",
-      "af": "taak",
-      "nb": "oppgave",
-      "is": "verkefni"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "load",
-    "tier": "core",
-    "gloss": "load",
-    "forms": {
-      "en": "load",
-      "sv": "last",
-      "da": "Læs",
-      "nl": "last",
-      "de": "Last",
-      "af": "las",
-      "nb": "last",
-      "is": "farmur"
-    },
-    "rules": {
-      "de": [
-        "d-t"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "n",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "pain-2",
-    "tier": "core",
-    "gloss": "pain (2)",
-    "forms": {
-      "en": "pain (2)",
-      "sv": "smärta",
-      "da": "Smerte",
-      "nl": "pijn",
-      "de": "Schmerz",
-      "af": "pyn",
-      "nb": "smerte",
-      "is": "verkur"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "attack",
-    "tier": "core",
-    "gloss": "attack",
-    "forms": {
-      "en": "attack",
-      "sv": "anfall",
-      "da": "Angreb",
-      "nl": "aanval",
-      "de": "Anfall",
-      "af": "aanval",
-      "nb": "angrep",
-      "is": "árás"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "f"
-    }
-  },
-  {
-    "id": "unit",
-    "tier": "core",
-    "gloss": "unit",
-    "forms": {
-      "en": "unit",
-      "sv": "enhet",
-      "da": "Enhed",
-      "nl": "eenheid",
-      "de": "Einheit",
-      "af": "eenheid",
-      "nb": "enhet",
-      "is": "eining"
-    },
-    "rules": {
-      "da": [
-        "t-d"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "occasion",
-    "tier": "core",
-    "gloss": "occasion",
-    "forms": {
-      "en": "occasion",
-      "sv": "tillfälle",
-      "da": "Lejlighed",
-      "nl": "gelegenheid",
-      "de": "Gelegenheit",
-      "af": "geleentheid",
-      "nb": "anledning",
-      "is": "tækifæri"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "guilt",
-    "tier": "core",
-    "gloss": "guilt",
-    "forms": {
-      "en": "guilt",
+      "en": "debt",
       "sv": "skuld",
-      "da": "Skyld",
+      "da": "Gæld",
       "nl": "schuld",
       "de": "Schuld",
       "af": "skuld",
-      "nb": "skyld",
-      "is": "sekt"
+      "nb": "gjeld",
+      "is": "skuld"
     },
     "gender": {
       "sv": "c",
@@ -176,39 +23,41 @@
     }
   },
   {
-    "id": "length",
+    "id": "condition-state",
     "tier": "core",
-    "gloss": "length",
+    "gloss": "condition (state)",
     "forms": {
-      "en": "length",
-      "sv": "längd",
-      "da": "Længde",
-      "nl": "lengte",
-      "de": "Länge",
-      "af": "lengte",
-      "nb": "lengde",
-      "is": "lengd"
+      "en": "condition (state)",
+      "sv": "tillstånd",
+      "da": "Tilstand",
+      "nl": "toestand",
+      "de": "Zustand",
+      "af": "toestand",
+      "nb": "tilstand",
+      "is": "ástand"
     },
-    "rules": {
-      "sv": [
-        "th-d",
-        "e-ae"
-      ],
-      "da": [
-        "th-d",
-        "lost-endings"
-      ],
-      "nl": [
-        "lost-endings"
-      ],
-      "de": [
-        "umlaut-e-ae",
-        "lost-endings"
-      ],
-      "nb": [
-        "th-d",
-        "lost-endings"
-      ]
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "science",
+    "tier": "core",
+    "gloss": "science",
+    "forms": {
+      "en": "science",
+      "sv": "vetenskap",
+      "da": "Videnskab",
+      "nl": "wetenschap",
+      "de": "Wissenschaft",
+      "af": "wetenskap",
+      "nb": "vitenskap",
+      "is": "vísindi"
     },
     "gender": {
       "sv": "c",
@@ -216,6 +65,139 @@
       "nl": "c",
       "de": "f",
       "nb": "c",
+      "is": "pl"
+    }
+  },
+  {
+    "id": "growth",
+    "tier": "core",
+    "gloss": "growth",
+    "forms": {
+      "en": "growth",
+      "sv": "växt",
+      "da": "Vækst",
+      "nl": "groei",
+      "de": "Wachstum",
+      "af": "groei",
+      "nb": "vekst",
+      "is": "vöxtur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "n",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "doubt",
+    "tier": "core",
+    "gloss": "doubt",
+    "forms": {
+      "en": "doubt",
+      "sv": "tvivel",
+      "da": "Tvivl",
+      "nl": "twijfel",
+      "de": "Zweifel",
+      "af": "twyfel",
+      "nb": "tvil",
+      "is": "efi"
+    },
+    "rules": {
+      "is": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "trouble",
+    "tier": "core",
+    "gloss": "trouble",
+    "forms": {
+      "en": "trouble",
+      "sv": "bekymmer",
+      "da": "Bekymring",
+      "nl": "zorg",
+      "de": "Sorge",
+      "af": "sorg",
+      "nb": "bekymring",
+      "is": "áhyggja"
+    },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ]
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "owner",
+    "tier": "core",
+    "gloss": "owner",
+    "forms": {
+      "en": "owner",
+      "sv": "ägare",
+      "da": "Ejer",
+      "nl": "eigenaar",
+      "de": "Eigentümer",
+      "af": "eienaar",
+      "nb": "eier",
+      "is": "eigandi"
+    },
+    "rules": {
+      "nl": [
+        "aw-g"
+      ],
+      "de": [
+        "aw-g"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "proof",
+    "tier": "core",
+    "gloss": "proof",
+    "forms": {
+      "en": "proof",
+      "sv": "bevis",
+      "da": "Bevis",
+      "nl": "bewijs",
+      "de": "Beweis",
+      "af": "bewys",
+      "nb": "bevis",
+      "is": "sönnun"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
       "is": "f"
     }
   }

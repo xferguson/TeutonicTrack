@@ -1,148 +1,209 @@
 [
   {
-    "id": "different",
+    "id": "mean",
     "tier": "core",
-    "gloss": "different",
+    "gloss": "mean",
     "forms": {
-      "en": "different",
-      "sv": "olik",
-      "da": "forskellig",
-      "nl": "verschillend",
-      "de": "verschieden",
-      "af": "verskillend",
-      "nb": "forskjellig",
-      "is": "ólíkur"
+      "en": "mean",
+      "sv": "genomsnittlig",
+      "da": "gennemsnitlig",
+      "nl": "gemiddeld",
+      "de": "durchschnittlich",
+      "af": "gemiddeld",
+      "nb": "gjennomsnittlig",
+      "is": "miðlungs"
     }
   },
   {
-    "id": "rare",
+    "id": "thick-dense",
     "tier": "core",
-    "gloss": "rare",
+    "gloss": "thick (dense)",
     "forms": {
-      "en": "rare",
-      "sv": "sällsynt",
-      "da": "sjælden",
-      "nl": "zeldzaam",
-      "de": "selten",
-      "af": "seldsaam",
-      "nb": "sjelden",
-      "is": "sjaldgæfur"
-    }
-  },
-  {
-    "id": "fat-of-meat",
-    "tier": "core",
-    "gloss": "fat (of meat)",
-    "forms": {
-      "en": "fat (of meat)",
-      "sv": "fet",
-      "da": "fed",
-      "nl": "vet",
-      "de": "fett",
-      "af": "vet",
-      "nb": "fet",
-      "is": "feitur"
+      "en": "thick (dense)",
+      "sv": "tät",
+      "da": "tæt",
+      "nl": "dicht",
+      "de": "dicht",
+      "af": "dig",
+      "nb": "tett",
+      "is": "þéttur"
     },
     "rules": {
+      "sv": [
+        "th-t"
+      ],
       "da": [
-        "t-d"
+        "th-t"
       ],
       "nl": [
-        "f-v"
+        "th-d"
+      ],
+      "de": [
+        "k-ch",
+        "th-d"
       ],
       "af": [
-        "f-v"
+        "th-d"
+      ],
+      "nb": [
+        "th-t"
       ],
       "is": [
+        "th-thorn",
         "is-ur"
       ]
     }
   },
   {
-    "id": "similar",
+    "id": "alive",
     "tier": "core",
-    "gloss": "similar",
+    "gloss": "alive",
     "forms": {
-      "en": "similar",
-      "sv": "likartad",
-      "da": "lignende",
-      "nl": "soortgelijk",
-      "de": "ähnlich",
-      "af": "soortgelyk",
-      "nb": "lignende",
-      "is": "líkur"
-    }
-  },
-  {
-    "id": "cheap",
-    "tier": "core",
-    "gloss": "cheap",
-    "forms": {
-      "en": "cheap",
-      "sv": "billig",
-      "da": "billig",
-      "nl": "goedkoop",
-      "de": "billig",
-      "af": "goedkoop",
-      "nb": "billig",
-      "is": "ódýr"
-    }
-  },
-  {
-    "id": "regular",
-    "tier": "core",
-    "gloss": "regular",
-    "forms": {
-      "en": "regular",
-      "sv": "regelbunden",
-      "da": "regelmæssig",
-      "nl": "regelmatig",
-      "de": "regelmässig",
-      "af": "gereeld",
-      "nb": "regelmessig",
-      "is": "reglulegur"
+      "en": "alive",
+      "sv": "levande",
+      "da": "levende",
+      "nl": "levend",
+      "de": "lebendig",
+      "af": "lewendig",
+      "nb": "levende",
+      "is": "lifandi"
     },
     "rules": {
       "sv": [
         "lost-endings"
       ],
+      "da": [
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "sad",
+    "tier": "core",
+    "gloss": "sad",
+    "forms": {
+      "en": "sad",
+      "sv": "ledsen",
+      "da": "trist",
+      "nl": "treurig",
+      "de": "traurig",
+      "af": "hartseer",
+      "nb": "trist",
+      "is": "sorgmæddur"
+    }
+  },
+  {
+    "id": "wild",
+    "tier": "core",
+    "gloss": "wild",
+    "forms": {
+      "en": "wild",
+      "sv": "vild",
+      "da": "vild",
+      "nl": "wild",
+      "de": "wild",
+      "af": "wild",
+      "nb": "vill",
+      "is": "villtur"
+    },
+    "rules": {
+      "sv": [
+        "w-v"
+      ],
+      "da": [
+        "w-v"
+      ],
+      "nb": [
+        "w-v"
+      ],
+      "is": [
+        "w-v",
+        "is-ur"
+      ]
+    }
+  },
+  {
+    "id": "present",
+    "tier": "core",
+    "gloss": "present",
+    "forms": {
+      "en": "present",
+      "sv": "närvarande",
+      "da": "nærværende",
+      "nl": "tegenwoordig",
+      "de": "gegenwärtig",
+      "af": "teenwoordig",
+      "nb": "nåværende",
+      "is": "viðstaddur"
+    },
+    "rules": {
       "is": [
         "is-ur"
       ]
     }
   },
   {
-    "id": "healthy",
+    "id": "dark",
     "tier": "core",
-    "gloss": "healthy",
+    "gloss": "dark",
     "forms": {
-      "en": "healthy",
-      "sv": "sund",
-      "da": "sund",
-      "nl": "gezond",
-      "de": "gesund",
-      "af": "gesond",
-      "nb": "sunn",
-      "is": "heilbrigður"
+      "en": "dark",
+      "sv": "mörk",
+      "da": "mørk",
+      "nl": "donker",
+      "de": "dunkel",
+      "af": "donker",
+      "nb": "mørk",
+      "is": "dökkur"
+    },
+    "rules": {
+      "is": [
+        "is-ur"
+      ]
     }
   },
   {
-    "id": "dry",
+    "id": "brown",
     "tier": "core",
-    "gloss": "dry",
+    "gloss": "brown",
     "forms": {
-      "en": "dry",
-      "sv": "torr",
-      "da": "tør",
-      "nl": "droog",
-      "de": "trocken",
-      "af": "droog",
-      "nb": "tørr",
-      "is": "þurr"
+      "en": "brown",
+      "sv": "brun",
+      "da": "brun",
+      "nl": "bruin",
+      "de": "braun",
+      "af": "bruin",
+      "nb": "brun",
+      "is": "brúnn"
     },
     "rules": {
+      "sv": [
+        "ou-u"
+      ],
+      "da": [
+        "ou-u"
+      ],
+      "nl": [
+        "ou-ui"
+      ],
       "de": [
-        "d-t"
+        "ou-au"
+      ],
+      "af": [
+        "ou-ui"
+      ],
+      "nb": [
+        "ou-u"
+      ],
+      "is": [
+        "ou-u-acute",
+        "is-ur"
       ]
     }
   }

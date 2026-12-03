@@ -1,11 +1,26 @@
 [
   {
+    "id": "scientific",
+    "tier": "core",
+    "gloss": "scientific",
+    "forms": {
+      "en": "scientific",
+      "sv": "vetenskaplig",
+      "da": "videnskabelig",
+      "nl": "wetenschappelijk",
+      "de": "wissenschaftlich",
+      "af": "wetenskaplik",
+      "nb": "vitenskapelig",
+      "is": "vísindalegur"
+    }
+  },
+  {
     "id": "thick-not-thin",
     "tier": "core",
     "gloss": "thick (not thin)",
     "forms": {
       "en": "thick (not thin)",
-      "sv": "tjockt",
+      "sv": "tjock",
       "da": "tyk",
       "nl": "dik",
       "de": "dick",
@@ -49,77 +64,22 @@
     }
   },
   {
-    "id": "military",
+    "id": "tight",
     "tier": "core",
-    "gloss": "military",
+    "gloss": "tight",
     "forms": {
-      "en": "military",
-      "sv": "militärisk",
-      "da": "militær",
-      "nl": "militair",
-      "de": "militärisch",
-      "af": "militêr",
-      "nb": "militær",
-      "is": "hernaðarlegur"
-    }
-  },
-  {
-    "id": "useful",
-    "tier": "core",
-    "gloss": "useful",
-    "forms": {
-      "en": "useful",
-      "sv": "nyttig",
-      "da": "nyttig",
-      "nl": "nuttig",
-      "de": "nützlich",
-      "af": "nuttig",
-      "nb": "nyttig",
-      "is": "gagnlegur"
-    }
-  },
-  {
-    "id": "visible",
-    "tier": "core",
-    "gloss": "visible",
-    "forms": {
-      "en": "visible",
-      "sv": "synlig",
-      "da": "synlig",
-      "nl": "zichtbaar",
-      "de": "sichtbar",
-      "af": "sigbaar",
-      "nb": "synlig",
-      "is": "sýnilegur"
-    }
-  },
-  {
-    "id": "wet",
-    "tier": "core",
-    "gloss": "wet",
-    "forms": {
-      "en": "wet",
-      "sv": "våt",
-      "da": "våd",
-      "nl": "nat",
-      "de": "nass",
-      "af": "nat",
-      "nb": "våt",
-      "is": "blautur"
+      "en": "tight",
+      "sv": "trång",
+      "da": "tæt",
+      "nl": "nauw",
+      "de": "eng",
+      "af": "nou",
+      "nb": "trang",
+      "is": "þröngur"
     },
     "rules": {
-      "sv": [
-        "w-v"
-      ],
       "da": [
-        "w-v",
-        "t-d"
-      ],
-      "de": [
-        "t-ss"
-      ],
-      "nb": [
-        "w-v"
+        "ght-tt"
       ],
       "is": [
         "is-ur"
@@ -127,56 +87,101 @@
     }
   },
   {
-    "id": "male",
+    "id": "blind",
     "tier": "core",
-    "gloss": "male",
+    "gloss": "blind",
     "forms": {
-      "en": "male",
-      "sv": "manlig",
-      "da": "mandlig",
-      "nl": "mannelijk",
-      "de": "männlich",
-      "af": "manlik",
-      "nb": "mannlig",
-      "is": "karlkyns"
-    }
-  },
-  {
-    "id": "ugly",
-    "tier": "core",
-    "gloss": "ugly",
-    "forms": {
-      "en": "ugly",
-      "sv": "ful",
-      "da": "grim",
-      "nl": "leelijk",
-      "de": "hässlich",
-      "af": "lelik",
-      "nb": "stygg",
-      "is": "ljótur"
+      "en": "blind",
+      "sv": "blind",
+      "da": "blind",
+      "nl": "blind",
+      "de": "blind",
+      "af": "blind",
+      "nb": "blind",
+      "is": "blindur"
     },
     "rules": {
-      "de": [
-        "ly-lich"
-      ],
-      "af": [
-        "ly-lich"
+      "is": [
+        "is-ur"
       ]
     }
   },
   {
-    "id": "intelligent",
+    "id": "female",
     "tier": "core",
-    "gloss": "intelligent",
+    "gloss": "female",
     "forms": {
-      "en": "intelligent",
-      "sv": "klok",
-      "da": "klog",
-      "nl": "knap",
-      "de": "klug",
-      "af": "intelligent",
-      "nb": "intelligent",
-      "is": "greindur"
+      "en": "female",
+      "sv": "kvinnlig",
+      "da": "kvindelig",
+      "nl": "vrouwelijk",
+      "de": "weiblich",
+      "af": "vroulik",
+      "nb": "kvinnelig",
+      "is": "kvenkyns"
+    },
+    "rules": {
+      "nl": [
+        "f-v"
+      ],
+      "af": [
+        "f-v"
+      ]
+    }
+  },
+  {
+    "id": "gray",
+    "tier": "core",
+    "gloss": "gray",
+    "forms": {
+      "en": "gray",
+      "sv": "grå",
+      "da": "grå",
+      "nl": "grijs",
+      "de": "grau",
+      "af": "grys",
+      "nb": "grå",
+      "is": "grár"
+    }
+  },
+  {
+    "id": "future-adj",
+    "tier": "core",
+    "gloss": "future (adjective)",
+    "forms": {
+      "en": "future (adjective)",
+      "sv": "framtida",
+      "da": "fremtidig",
+      "nl": "toekomstig",
+      "de": "zukünftig",
+      "af": "toekomstig",
+      "nb": "fremtidig",
+      "is": "komandi"
+    },
+    "rules": {
+      "sv": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "soft",
+    "tier": "core",
+    "gloss": "soft",
+    "forms": {
+      "en": "soft",
+      "sv": "mjuk",
+      "da": "blød",
+      "nl": "zacht",
+      "de": "weich",
+      "af": "sag",
+      "nb": "myk",
+      "is": "mjúkur"
+    },
+    "rules": {
+      "nl": [
+        "s-z"
+      ]
     }
   }
 ]

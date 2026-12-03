@@ -1,5 +1,83 @@
 [
   {
+    "id": "to-pay",
+    "tier": "core",
+    "gloss": "to pay",
+    "forms": {
+      "en": "to pay",
+      "sv": "betala",
+      "da": "betale",
+      "nl": "betalen",
+      "de": "bezahlen",
+      "af": "betaal",
+      "nb": "betale",
+      "is": "borga"
+    }
+  },
+  {
+    "id": "to-live-dwell",
+    "tier": "core",
+    "gloss": "to live (dwell)",
+    "forms": {
+      "en": "to live (dwell)",
+      "sv": "bo",
+      "da": "bo",
+      "nl": "wonen",
+      "de": "wohnen",
+      "af": "woon",
+      "nb": "bo",
+      "is": "búa"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
+    "id": "to-write",
+    "tier": "core",
+    "gloss": "to write",
+    "forms": {
+      "en": "to write",
+      "sv": "skriva",
+      "da": "skrive",
+      "nl": "schrijven",
+      "de": "schreiben",
+      "af": "skryf",
+      "nb": "skrive",
+      "is": "skrifa"
+    }
+  },
+  {
+    "id": "to-speak",
+    "tier": "core",
+    "gloss": "to speak",
+    "forms": {
+      "en": "to speak",
+      "sv": "tala",
+      "da": "tale",
+      "nl": "spreken",
+      "de": "sprechen",
+      "af": "praat",
+      "nb": "snakke",
+      "is": "tala"
+    },
+    "rules": {
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "k-ch",
+        "st-sht",
+        "lost-endings"
+      ],
+      "nb": [
+        "lost-endings"
+      ]
+    }
+  },
+  {
     "id": "to-win",
     "tier": "core",
     "gloss": "to win",
@@ -81,131 +159,6 @@
     },
     "rules": {
       "sv": [
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-sit-down",
-    "tier": "core",
-    "gloss": "to sit down",
-    "forms": {
-      "en": "to sit down",
-      "sv": "sätta sig",
-      "da": "sætte sig",
-      "nl": "gaan zitten",
-      "de": "sich setzen",
-      "af": "gaan sit",
-      "nb": "sette seg",
-      "is": "setjast"
-    },
-    "rules": {
-      "de": [
-        "t-tz"
-      ]
-    }
-  },
-  {
-    "id": "to-call-name",
-    "tier": "core",
-    "gloss": "to call (name)",
-    "forms": {
-      "en": "to call (name)",
-      "sv": "kalla",
-      "da": "kalde",
-      "nl": "noemen",
-      "de": "nennen",
-      "af": "noem",
-      "nb": "kalle",
-      "is": "kalla"
-    },
-    "rules": {
-      "sv": [
-        "c-k",
-        "lost-endings"
-      ],
-      "da": [
-        "c-k",
-        "lost-endings"
-      ],
-      "nb": [
-        "c-k",
-        "lost-endings"
-      ],
-      "is": [
-        "c-k",
-        "lost-endings"
-      ]
-    }
-  },
-  {
-    "id": "to-feel",
-    "tier": "core",
-    "gloss": "to feel",
-    "forms": {
-      "en": "to feel",
-      "sv": "känna sig",
-      "da": "føle",
-      "nl": "zich voelen",
-      "de": "sich fühlen",
-      "af": "voel",
-      "nb": "føle seg",
-      "is": "líða"
-    },
-    "rules": {
-      "da": [
-        "ee-umlaut",
-        "lost-endings"
-      ],
-      "nl": [
-        "f-v",
-        "ee-umlaut",
-        "lost-endings"
-      ],
-      "de": [
-        "ee-umlaut",
-        "lost-endings"
-      ],
-      "af": [
-        "f-v",
-        "ee-umlaut"
-      ]
-    }
-  },
-  {
-    "id": "to-sit",
-    "tier": "core",
-    "gloss": "to sit",
-    "forms": {
-      "en": "to sit",
-      "sv": "sitta",
-      "da": "sidde",
-      "nl": "zitten",
-      "de": "sitzen",
-      "af": "sit",
-      "nb": "sitte",
-      "is": "sitja"
-    },
-    "rules": {
-      "sv": [
-        "lost-endings"
-      ],
-      "da": [
-        "t-d",
-        "lost-endings"
-      ],
-      "nl": [
-        "s-z",
-        "lost-endings"
-      ],
-      "de": [
-        "t-tz",
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ],
-      "is": [
         "lost-endings"
       ]
     }

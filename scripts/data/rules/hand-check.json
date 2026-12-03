@@ -280,8 +280,8 @@
   {
     "rule": "ee-aa",
     "lang": "sv",
-    "en": "hairdresser",
-    "form": "hårfrisör",
+    "en": "hair",
+    "form": "hår",
     "verdict": "ok"
   },
   {
@@ -662,8 +662,8 @@
   {
     "rule": "oo-o",
     "lang": "da",
-    "en": "to cook",
-    "form": "koge",
+    "en": "cook",
+    "form": "Kok",
     "verdict": "ok"
   },
   {
@@ -806,9 +806,9 @@
     "rule": "p-f",
     "lang": "de",
     "en": "approval",
-    "form": "Beifall",
-    "verdict": "false-positive",
-    "note": "Latin loan, not cognate with Beifall"
+    "form": "Zustimmung",
+    "verdict": "fixed",
+    "note": "was Beifall, a Latin loan tagged as cognate; the set now shows Zustimmung, the everyday word, which is not tagged"
   },
   {
     "rule": "p-f",
@@ -870,41 +870,41 @@
     "rule": "sh-sch",
     "lang": "nl",
     "en": "ash (2)",
-    "form": "asch",
+    "form": "as",
     "verdict": "fixed",
-    "note": "old spelling, modern Dutch is as"
+    "note": "the sheet had the pre-1947 spelling asch; alignment.csv now gives as, which sh-sch does not tag"
   },
   {
     "rule": "sh-sch",
     "lang": "nl",
     "en": "fish",
-    "form": "visch",
+    "form": "vis",
     "verdict": "fixed",
-    "note": "old spelling, modern Dutch is vis"
+    "note": "the sheet had the pre-1947 spelling visch; alignment.csv now gives vis, which sh-sch does not tag"
   },
   {
     "rule": "sh-sch",
     "lang": "nl",
     "en": "flesh",
-    "form": "vleesch",
+    "form": "vlees",
     "verdict": "fixed",
-    "note": "old spelling, modern Dutch is vlees"
+    "note": "the sheet had the pre-1947 spelling vleesch; alignment.csv now gives vlees, which sh-sch does not tag"
   },
   {
     "rule": "sh-sch",
     "lang": "nl",
     "en": "fresh",
-    "form": "versch",
+    "form": "vers",
     "verdict": "fixed",
-    "note": "old spelling, modern Dutch is vers"
+    "note": "the sheet had the pre-1947 spelling versch; alignment.csv now gives vers, which sh-sch does not tag"
   },
   {
     "rule": "sh-sch",
     "lang": "nl",
     "en": "wish",
-    "form": "wensch",
+    "form": "wens",
     "verdict": "fixed",
-    "note": "old spelling, modern Dutch is wens"
+    "note": "the sheet had the pre-1947 spelling wensch; alignment.csv now gives wens, which sh-sch does not tag"
   },
   {
     "rule": "sh-sk",
@@ -924,7 +924,7 @@
     "rule": "short-i-u",
     "lang": "nl",
     "en": "sister",
-    "form": "zuster",
+    "form": "zus",
     "verdict": "ok"
   },
   {
@@ -954,7 +954,7 @@
     "rule": "st-sht",
     "lang": "de",
     "en": "stalk",
-    "form": "Stengel",
+    "form": "Stängel",
     "verdict": "ok"
   },
   {
@@ -1050,9 +1050,9 @@
     "rule": "th-d",
     "lang": "sv",
     "en": "breath",
-    "form": "ande",
+    "form": "andning",
     "verdict": "fixed",
-    "note": "not cognate; dropped by the cognate check"
+    "note": "ande (spirit) was not cognate and is now replaced by andning, the usual word; not tagged"
   },
   {
     "rule": "th-eth",

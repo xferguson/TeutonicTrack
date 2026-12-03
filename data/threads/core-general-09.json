@@ -1,5 +1,166 @@
 [
   {
+    "id": "force",
+    "tier": "core",
+    "gloss": "force",
+    "forms": {
+      "en": "force",
+      "sv": "kraft",
+      "da": "Kraft",
+      "nl": "kracht",
+      "de": "Kraft",
+      "af": "krag",
+      "nb": "kraft",
+      "is": "kraftur"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "look",
+    "tier": "core",
+    "gloss": "look",
+    "forms": {
+      "en": "look",
+      "sv": "blick",
+      "da": "Blik",
+      "nl": "blik",
+      "de": "Blick",
+      "af": "blik",
+      "nb": "blikk",
+      "is": "augnaráð"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "value",
+    "tier": "core",
+    "gloss": "value",
+    "forms": {
+      "en": "value",
+      "sv": "värde",
+      "da": "Værdi",
+      "nl": "waarde",
+      "de": "Wert",
+      "af": "waarde",
+      "nb": "verdi",
+      "is": "verðmæti"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "opinion",
+    "tier": "core",
+    "gloss": "opinion",
+    "forms": {
+      "en": "opinion",
+      "sv": "mening",
+      "da": "Mening",
+      "nl": "mening",
+      "de": "Meinung",
+      "af": "mening",
+      "nb": "mening",
+      "is": "skoðun"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
+    }
+  },
+  {
+    "id": "safety",
+    "tier": "core",
+    "gloss": "safety",
+    "forms": {
+      "en": "safety",
+      "sv": "säkerhet",
+      "da": "Sikkerhed",
+      "nl": "veiligheid",
+      "de": "Sicherheit",
+      "af": "veiligheid",
+      "nb": "sikkerhet",
+      "is": "öryggi"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "n"
+    }
+  },
+  {
+    "id": "step",
+    "tier": "core",
+    "gloss": "step",
+    "forms": {
+      "en": "step",
+      "sv": "steg",
+      "da": "Skridt",
+      "nl": "stap",
+      "de": "Schritt",
+      "af": "tree",
+      "nb": "skritt",
+      "is": "skref"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
+    }
+  },
+  {
+    "id": "pressure-2",
+    "tier": "core",
+    "gloss": "pressure (2)",
+    "forms": {
+      "en": "pressure (2)",
+      "sv": "tryck",
+      "da": "Tryk",
+      "nl": "druk",
+      "de": "Druck",
+      "af": "druk",
+      "nb": "trykk",
+      "is": "þrýstingur"
+    },
+    "gender": {
+      "sv": "n",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
+    }
+  },
+  {
     "id": "sound",
     "tier": "core",
     "gloss": "sound",
@@ -14,206 +175,12 @@
       "is": "hljóð"
     },
     "gender": {
-      "sv": "c",
+      "sv": "n",
       "da": "c",
       "nl": "n",
       "de": "m",
       "nb": "c",
       "is": "n"
-    }
-  },
-  {
-    "id": "thought",
-    "tier": "core",
-    "gloss": "thought",
-    "forms": {
-      "en": "thought",
-      "sv": "tänkte",
-      "da": "Tanke",
-      "nl": "gedachte",
-      "de": "Gedanke",
-      "af": "gedagte",
-      "nb": "tanke",
-      "is": "hugsun"
-    },
-    "rules": {
-      "sv": [
-        "th-t",
-        "lost-endings"
-      ],
-      "da": [
-        "th-t",
-        "lost-endings"
-      ],
-      "nb": [
-        "th-t",
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "want",
-    "tier": "core",
-    "gloss": "want",
-    "forms": {
-      "en": "want",
-      "sv": "brist",
-      "da": "Mangel",
-      "nl": "gebrek",
-      "de": "Mangel",
-      "af": "gebrek",
-      "nb": "mangel",
-      "is": "skortur"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "n",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "journey",
-    "tier": "core",
-    "gloss": "journey",
-    "forms": {
-      "en": "journey",
-      "sv": "resa",
-      "da": "Rejse",
-      "nl": "reis",
-      "de": "Reise",
-      "af": "reis",
-      "nb": "reise",
-      "is": "ferð"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "rest",
-    "tier": "core",
-    "gloss": "rest",
-    "forms": {
-      "en": "rest",
-      "sv": "vila",
-      "da": "Ro",
-      "nl": "rust",
-      "de": "Ruhe",
-      "af": "rus",
-      "nb": "hvile",
-      "is": "hvíld"
-    },
-    "rules": {
-      "de": [
-        "lost-endings"
-      ],
-      "af": [
-        "st-s"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "manager-2",
-    "tier": "core",
-    "gloss": "manager (2)",
-    "forms": {
-      "en": "manager (2)",
-      "sv": "ledare",
-      "da": "Leder",
-      "nl": "leider",
-      "de": "Leiter",
-      "af": "leier",
-      "nb": "leder",
-      "is": "leiðtogi"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
-    }
-  },
-  {
-    "id": "piece",
-    "tier": "core",
-    "gloss": "piece",
-    "forms": {
-      "en": "piece",
-      "sv": "stycke",
-      "da": "Stykke",
-      "nl": "stuk",
-      "de": "Stück",
-      "af": "stuk",
-      "nb": "stykke",
-      "is": "stykki"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "n",
-      "de": "n",
-      "nb": "n",
-      "is": "n"
-    }
-  },
-  {
-    "id": "interest",
-    "tier": "core",
-    "gloss": "interest",
-    "forms": {
-      "en": "interest",
-      "sv": "intresse",
-      "da": "Interesse",
-      "nl": "belangstelling",
-      "de": "Interesse",
-      "af": "belangstelling",
-      "nb": "interesse",
-      "is": "áhugi"
-    },
-    "rules": {
-      "da": [
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ]
-    },
-    "gender": {
-      "sv": "n",
-      "da": "c",
-      "nl": "c",
-      "de": "n",
-      "nb": "c",
-      "is": "m"
     }
   }
 ]

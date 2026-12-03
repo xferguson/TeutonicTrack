@@ -1,51 +1,40 @@
 [
   {
-    "id": "confidence",
+    "id": "risk",
     "tier": "core",
-    "gloss": "confidence",
+    "gloss": "risk",
     "forms": {
-      "en": "confidence",
-      "sv": "förtroende",
-      "da": "Tillid",
-      "nl": "vertrouwen",
-      "de": "Vertrauen",
-      "af": "vertroue",
-      "nb": "tillit",
-      "is": "traust"
+      "en": "risk",
+      "sv": "risk",
+      "da": "Risiko",
+      "nl": "risico",
+      "de": "Risiko",
+      "af": "risiko",
+      "nb": "risiko",
+      "is": "áhætta"
     },
     "gender": {
-      "sv": "n",
+      "sv": "c",
       "da": "c",
       "nl": "n",
       "de": "n",
-      "nb": "n",
-      "is": "n"
+      "nb": "c",
+      "is": "f"
     }
   },
   {
-    "id": "press",
+    "id": "connection-2",
     "tier": "core",
-    "gloss": "press",
+    "gloss": "connection (2)",
     "forms": {
-      "en": "press",
-      "sv": "press",
-      "da": "Presse",
-      "nl": "pers",
-      "de": "Presse",
-      "af": "pers",
-      "nb": "presse",
-      "is": "fjölmiðlar"
-    },
-    "rules": {
-      "da": [
-        "lost-endings"
-      ],
-      "de": [
-        "lost-endings"
-      ],
-      "nb": [
-        "lost-endings"
-      ]
+      "en": "connection (2)",
+      "sv": "förbindelse",
+      "da": "Forbindelse",
+      "nl": "verbinding",
+      "de": "Verbindung",
+      "af": "verbinding",
+      "nb": "forbindelse",
+      "is": "samband"
     },
     "gender": {
       "sv": "c",
@@ -53,22 +42,27 @@
       "nl": "c",
       "de": "f",
       "nb": "c",
-      "is": "pl"
+      "is": "n"
     }
   },
   {
-    "id": "tax",
+    "id": "point-sharp-end",
     "tier": "core",
-    "gloss": "tax",
+    "gloss": "point (sharp end)",
     "forms": {
-      "en": "tax",
-      "sv": "skatt",
-      "da": "Skat",
-      "nl": "belasting",
-      "de": "Steuer",
-      "af": "belasting",
-      "nb": "skatt",
-      "is": "skattur"
+      "en": "point (sharp end)",
+      "sv": "spets",
+      "da": "Spids",
+      "nl": "punt",
+      "de": "Spitze",
+      "af": "punt",
+      "nb": "spiss",
+      "is": "oddur"
+    },
+    "rules": {
+      "de": [
+        "lost-endings"
+      ]
     },
     "gender": {
       "sv": "c",
@@ -80,23 +74,18 @@
     }
   },
   {
-    "id": "courage",
+    "id": "purchase",
     "tier": "core",
-    "gloss": "courage",
+    "gloss": "purchase",
     "forms": {
-      "en": "courage",
-      "sv": "mod",
-      "da": "Mod",
-      "nl": "moed",
-      "de": "Mut",
-      "af": "moed",
-      "nb": "mot",
-      "is": "hugrekki"
-    },
-    "rules": {
-      "is": [
-        "lost-endings"
-      ]
+      "en": "purchase",
+      "sv": "köp",
+      "da": "Køb",
+      "nl": "koop",
+      "de": "Kauf",
+      "af": "koop",
+      "nb": "kjøp",
+      "is": "kaup"
     },
     "gender": {
       "sv": "n",
@@ -108,52 +97,41 @@
     }
   },
   {
-    "id": "hate",
+    "id": "consequence",
     "tier": "core",
-    "gloss": "hate",
+    "gloss": "consequence",
     "forms": {
-      "en": "hate",
-      "sv": "hat",
-      "da": "Had",
-      "nl": "haat",
-      "de": "Hass",
-      "af": "haat",
-      "nb": "hat",
-      "is": "hatur"
-    },
-    "rules": {
-      "da": [
-        "t-d"
-      ],
-      "de": [
-        "t-ss"
-      ],
-      "is": [
-        "is-ur"
-      ]
+      "en": "consequence",
+      "sv": "följd",
+      "da": "Følge",
+      "nl": "gevolg",
+      "de": "Folge",
+      "af": "gevolg",
+      "nb": "følge",
+      "is": "afleiðing"
     },
     "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "m",
-      "nb": "n",
-      "is": "n"
+      "sv": "c",
+      "da": "c",
+      "nl": "n",
+      "de": "f",
+      "nb": "c",
+      "is": "f"
     }
   },
   {
-    "id": "disease",
+    "id": "movement",
     "tier": "core",
-    "gloss": "disease",
+    "gloss": "movement",
     "forms": {
-      "en": "disease",
-      "sv": "sjukdom",
-      "da": "Sygdom",
-      "nl": "ziekte",
-      "de": "Krankheit",
-      "af": "siekte",
-      "nb": "sykdom",
-      "is": "sjúkdómur"
+      "en": "movement",
+      "sv": "rörelse",
+      "da": "Bevægelse",
+      "nl": "beweging",
+      "de": "Bewegung",
+      "af": "beweging",
+      "nb": "bevegelse",
+      "is": "hreyfing"
     },
     "gender": {
       "sv": "c",
@@ -161,64 +139,73 @@
       "nl": "c",
       "de": "f",
       "nb": "c",
-      "is": "m"
+      "is": "f"
     }
   },
   {
-    "id": "weight",
+    "id": "mass",
     "tier": "core",
-    "gloss": "weight",
+    "gloss": "mass",
     "forms": {
-      "en": "weight",
-      "sv": "vikt",
-      "da": "Vægt",
-      "nl": "gewicht",
-      "de": "Gewicht",
-      "af": "gewig",
-      "nb": "vekt",
-      "is": "þyngd"
+      "en": "mass",
+      "sv": "massa",
+      "da": "Masse",
+      "nl": "massa",
+      "de": "Masse",
+      "af": "massa",
+      "nb": "masse",
+      "is": "massi"
     },
     "rules": {
       "sv": [
-        "w-v"
+        "lost-endings"
       ],
       "da": [
-        "w-v"
+        "lost-endings"
+      ],
+      "nl": [
+        "lost-endings"
+      ],
+      "de": [
+        "lost-endings"
       ],
       "nb": [
-        "w-v"
+        "lost-endings"
+      ],
+      "is": [
+        "lost-endings"
       ]
     },
     "gender": {
       "sv": "c",
       "da": "c",
-      "nl": "n",
-      "de": "n",
-      "nb": "c",
-      "is": "f"
-    }
-  },
-  {
-    "id": "distance",
-    "tier": "core",
-    "gloss": "distance",
-    "forms": {
-      "en": "distance",
-      "sv": "avstånd",
-      "da": "Afstand",
-      "nl": "afstand",
-      "de": "Entfernung",
-      "af": "afstand",
-      "nb": "avstand",
-      "is": "fjarlægð"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "c",
       "nl": "c",
       "de": "f",
       "nb": "c",
-      "is": "f"
+      "is": "m"
+    }
+  },
+  {
+    "id": "loss",
+    "tier": "core",
+    "gloss": "loss",
+    "forms": {
+      "en": "loss",
+      "sv": "förlust",
+      "da": "Tab",
+      "nl": "verlies",
+      "de": "Verlust",
+      "af": "verlies",
+      "nb": "tap",
+      "is": "tap"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "n",
+      "de": "m",
+      "nb": "n",
+      "is": "n"
     }
   }
 ]

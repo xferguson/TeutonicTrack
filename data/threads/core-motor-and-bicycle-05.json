@@ -1,74 +1,5 @@
 [
   {
-    "id": "horn-2",
-    "tier": "core",
-    "gloss": "horn (2)",
-    "forms": {
-      "en": "horn (2)",
-      "sv": "signalhorn",
-      "da": "Signalhorn",
-      "nl": "claxon",
-      "de": "Hupe",
-      "af": "toeter",
-      "nb": "horn",
-      "is": "flauta"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "f",
-      "nb": "n",
-      "is": "f"
-    }
-  },
-  {
-    "id": "distributor",
-    "tier": "core",
-    "gloss": "distributor",
-    "forms": {
-      "en": "distributor",
-      "sv": "fördelare",
-      "da": "Fordeler",
-      "nl": "verdeeler",
-      "de": "Verteiler",
-      "af": "verdeler",
-      "nb": "fordeler",
-      "is": "kveikjulok"
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
-    "id": "plug",
-    "tier": "core",
-    "gloss": "plug",
-    "forms": {
-      "en": "plug",
-      "sv": "tändstift",
-      "da": "Tændrør",
-      "nl": "bougie",
-      "de": "Kerze",
-      "af": "vonkprop",
-      "nb": "tennplugg",
-      "is": "kerti"
-    },
-    "gender": {
-      "sv": "n",
-      "da": "n",
-      "nl": "c",
-      "de": "f",
-      "nb": "c",
-      "is": "n"
-    }
-  },
-  {
     "id": "grade-crossing",
     "tier": "core",
     "gloss": "grade crossing",
@@ -175,6 +106,64 @@
     }
   },
   {
+    "id": "bumper",
+    "tier": "core",
+    "gloss": "bumper",
+    "forms": {
+      "en": "bumper",
+      "sv": "koffångare",
+      "da": "Kofanger",
+      "nl": "bumper",
+      "de": "Stoßstange",
+      "af": "stootskraper",
+      "nb": "støtfanger",
+      "is": "stuðari"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "f",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
+    "id": "jack",
+    "tier": "core",
+    "gloss": "jack",
+    "forms": {
+      "en": "jack",
+      "sv": "domkraft",
+      "da": "Donkraft",
+      "nl": "krik",
+      "de": "Wagenheber",
+      "af": "domkrag",
+      "nb": "jekk",
+      "is": "tjakkur"
+    },
+    "rules": {
+      "nl": [
+        "c-k"
+      ],
+      "nb": [
+        "c-k"
+      ],
+      "is": [
+        "c-k",
+        "is-ur"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "bonnet",
     "tier": "core",
     "gloss": "bonnet",
@@ -183,7 +172,7 @@
       "sv": "motorhuv",
       "da": "Motorhjælm",
       "nl": "motorkap",
-      "de": "Haube",
+      "de": "Motorhaube",
       "af": "enjinkap",
       "nb": "panser",
       "is": "vélarhlíf"
@@ -195,6 +184,29 @@
       "de": "f",
       "nb": "c",
       "is": "f"
+    }
+  },
+  {
+    "id": "piston",
+    "tier": "core",
+    "gloss": "piston",
+    "forms": {
+      "en": "piston",
+      "sv": "pistong",
+      "da": "Stempel",
+      "nl": "zuiger",
+      "de": "Kolben",
+      "af": "suier",
+      "nb": "stempel",
+      "is": "stimpill"
+    },
+    "gender": {
+      "sv": "c",
+      "da": "n",
+      "nl": "c",
+      "de": "m",
+      "nb": "n",
+      "is": "m"
     }
   }
 ]

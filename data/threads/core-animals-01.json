@@ -46,6 +46,53 @@
     }
   },
   {
+    "id": "fish",
+    "tier": "core",
+    "gloss": "fish",
+    "forms": {
+      "en": "fish",
+      "sv": "fisk",
+      "da": "Fisk",
+      "nl": "vis",
+      "de": "Fisch",
+      "af": "vis",
+      "nb": "fisk",
+      "is": "fiskur"
+    },
+    "rules": {
+      "sv": [
+        "sh-sk"
+      ],
+      "da": [
+        "sh-sk"
+      ],
+      "nl": [
+        "f-v"
+      ],
+      "de": [
+        "sh-sch"
+      ],
+      "af": [
+        "f-v"
+      ],
+      "nb": [
+        "sh-sk"
+      ],
+      "is": [
+        "sh-sk",
+        "is-ur"
+      ]
+    },
+    "gender": {
+      "sv": "c",
+      "da": "c",
+      "nl": "c",
+      "de": "m",
+      "nb": "c",
+      "is": "m"
+    }
+  },
+  {
     "id": "horse",
     "tier": "core",
     "gloss": "horse",
@@ -248,41 +295,6 @@
       "de": "f",
       "nb": "c",
       "is": "f"
-    }
-  },
-  {
-    "id": "wolf",
-    "tier": "core",
-    "gloss": "wolf",
-    "forms": {
-      "en": "wolf",
-      "sv": "varg",
-      "da": "Ulv",
-      "nl": "wolf",
-      "de": "Wolf",
-      "af": "wolf",
-      "nb": "ulv",
-      "is": "úlfur"
-    },
-    "rules": {
-      "da": [
-        "w-loss"
-      ],
-      "nb": [
-        "w-loss"
-      ],
-      "is": [
-        "w-loss",
-        "is-ur"
-      ]
-    },
-    "gender": {
-      "sv": "c",
-      "da": "c",
-      "nl": "c",
-      "de": "m",
-      "nb": "c",
-      "is": "m"
     }
   }
 ]
