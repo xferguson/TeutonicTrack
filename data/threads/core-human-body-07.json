@@ -6,7 +6,7 @@
     "forms": {
       "en": "bladder",
       "sv": "blåsa",
-      "da": "Blære",
+      "da": "blære",
       "nl": "blaas",
       "de": "Blase",
       "af": "blaas",
@@ -34,7 +34,7 @@
     "forms": {
       "en": "jaw",
       "sv": "käke",
-      "da": "Kæbe",
+      "da": "kæbe",
       "nl": "kaak",
       "de": "Kiefer",
       "af": "kaak",
@@ -62,7 +62,7 @@
     "forms": {
       "en": "nerve",
       "sv": "nerv",
-      "da": "Nerve",
+      "da": "nerve",
       "nl": "zenuw",
       "de": "Nerv",
       "af": "senuwee",
@@ -93,7 +93,7 @@
     "forms": {
       "en": "kidney",
       "sv": "njure",
-      "da": "Nyre",
+      "da": "nyre",
       "nl": "nier",
       "de": "Niere",
       "af": "nier",
@@ -116,7 +116,7 @@
     "forms": {
       "en": "spine",
       "sv": "ryggrad",
-      "da": "Rygrad",
+      "da": "rygrad",
       "nl": "ruggengraat",
       "de": "Rückgrat",
       "af": "ruggraat",
@@ -139,7 +139,7 @@
     "forms": {
       "en": "thigh",
       "sv": "lår",
-      "da": "Lår",
+      "da": "lår",
       "nl": "dij",
       "de": "Oberschenkel",
       "af": "dy",
@@ -170,7 +170,7 @@
     "forms": {
       "en": "elbow",
       "sv": "armbåge",
-      "da": "Albue",
+      "da": "albue",
       "nl": "elleboog",
       "de": "Ellenbogen",
       "af": "elmboog",
@@ -201,7 +201,7 @@
     "forms": {
       "en": "moustache",
       "sv": "mustasch",
-      "da": "Overskæg",
+      "da": "overskæg",
       "nl": "snor",
       "de": "Schnurrbart",
       "af": "snor",

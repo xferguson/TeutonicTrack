@@ -6,7 +6,7 @@
     "forms": {
       "en": "battle",
       "sv": "slag",
-      "da": "Slag",
+      "da": "slag",
       "nl": "veldslag",
       "de": "Schlacht",
       "af": "slag",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "remainder",
       "sv": "rest",
-      "da": "Rest",
+      "da": "rest",
       "nl": "rest",
       "de": "Rest",
       "af": "res",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "resistance",
       "sv": "motstånd",
-      "da": "Motstand",
+      "da": "motstand",
       "nl": "tegenstand",
       "de": "Widerstand",
       "af": "weerstand",
@@ -75,7 +75,7 @@
     "forms": {
       "en": "enemy",
       "sv": "fiende",
-      "da": "Fjende",
+      "da": "fjende",
       "nl": "vijand",
       "de": "Feind",
       "af": "vyand",
@@ -98,7 +98,7 @@
     "forms": {
       "en": "progress",
       "sv": "framsteg",
-      "da": "Fremskridt",
+      "da": "fremskridt",
       "nl": "vooruitgang",
       "de": "Fortschritt",
       "af": "vooruitgang",
@@ -121,7 +121,7 @@
     "forms": {
       "en": "edge",
       "sv": "rand",
-      "da": "Rand",
+      "da": "rand",
       "nl": "rand",
       "de": "Rand",
       "af": "rand",
@@ -144,7 +144,7 @@
     "forms": {
       "en": "warning",
       "sv": "varning",
-      "da": "Advarsel",
+      "da": "advarsel",
       "nl": "waarschuwing",
       "de": "Warnung",
       "af": "waarskuwing",
@@ -175,7 +175,7 @@
     "forms": {
       "en": "walk",
       "sv": "promenad",
-      "da": "Spadseretur",
+      "da": "spadseretur",
       "nl": "wandeling",
       "de": "Spaziergang",
       "af": "wandeling",

@@ -6,7 +6,7 @@
     "forms": {
       "en": "hand",
       "sv": "hand",
-      "da": "Hånd",
+      "da": "hånd",
       "nl": "hand",
       "de": "Hand",
       "af": "hand",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "head",
       "sv": "huvud",
-      "da": "Hoved",
+      "da": "hoved",
       "nl": "hoofd",
       "de": "Kopf",
       "af": "kop",
@@ -63,7 +63,7 @@
     "forms": {
       "en": "hair",
       "sv": "hår",
-      "da": "Hår",
+      "da": "hår",
       "nl": "haar",
       "de": "Haar",
       "af": "hare",
@@ -106,7 +106,7 @@
     "forms": {
       "en": "heart",
       "sv": "hjärta",
-      "da": "Hjerte",
+      "da": "hjerte",
       "nl": "hart",
       "de": "Herz",
       "af": "hart",
@@ -150,7 +150,7 @@
     "forms": {
       "en": "body",
       "sv": "kropp",
-      "da": "Krop",
+      "da": "krop",
       "nl": "lichaam",
       "de": "Körper",
       "af": "liggaam",
@@ -173,7 +173,7 @@
     "forms": {
       "en": "back (noun)",
       "sv": "rygg",
-      "da": "Ryg",
+      "da": "ryg",
       "nl": "rug",
       "de": "Rücken",
       "af": "rug",
@@ -201,7 +201,7 @@
     "forms": {
       "en": "face",
       "sv": "ansikte",
-      "da": "Ansigt",
+      "da": "ansigt",
       "nl": "gezicht",
       "de": "Gesicht",
       "af": "gesig",
@@ -224,7 +224,7 @@
     "forms": {
       "en": "eye",
       "sv": "öga",
-      "da": "Øje",
+      "da": "øje",
       "nl": "oog",
       "de": "Auge",
       "af": "oog",
@@ -264,7 +264,7 @@
     "forms": {
       "en": "blood",
       "sv": "blod",
-      "da": "Blod",
+      "da": "blod",
       "nl": "bloed",
       "de": "Blut",
       "af": "bloed",

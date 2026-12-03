@@ -6,7 +6,7 @@
     "forms": {
       "en": "weight",
       "sv": "vikt",
-      "da": "Vægt",
+      "da": "vægt",
       "nl": "gewicht",
       "de": "Gewicht",
       "af": "gewig",
@@ -40,7 +40,7 @@
     "forms": {
       "en": "distance",
       "sv": "avstånd",
-      "da": "Afstand",
+      "da": "afstand",
       "nl": "afstand",
       "de": "Entfernung",
       "af": "afstand",
@@ -63,7 +63,7 @@
     "forms": {
       "en": "share",
       "sv": "andel",
-      "da": "Andel",
+      "da": "andel",
       "nl": "aandeel",
       "de": "Anteil",
       "af": "aandeel",
@@ -91,7 +91,7 @@
     "forms": {
       "en": "sleep",
       "sv": "sömn",
-      "da": "Søvn",
+      "da": "søvn",
       "nl": "slaap",
       "de": "Schlaf",
       "af": "slaap",
@@ -132,7 +132,7 @@
     "forms": {
       "en": "tie (bond)",
       "sv": "band",
-      "da": "Bånd",
+      "da": "bånd",
       "nl": "band",
       "de": "Band",
       "af": "band",
@@ -155,7 +155,7 @@
     "forms": {
       "en": "beginning",
       "sv": "begynnelse",
-      "da": "Begyndelse",
+      "da": "begyndelse",
       "nl": "begin",
       "de": "Beginn",
       "af": "begin",
@@ -178,7 +178,7 @@
     "forms": {
       "en": "weapon",
       "sv": "vapen",
-      "da": "Våben",
+      "da": "våben",
       "nl": "wapen",
       "de": "Waffe",
       "af": "wapen",
@@ -221,7 +221,7 @@
     "forms": {
       "en": "relation",
       "sv": "förhållande",
-      "da": "Forhold",
+      "da": "forhold",
       "nl": "verhouding",
       "de": "Beziehung",
       "af": "verhouding",

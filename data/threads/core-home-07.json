@@ -6,7 +6,7 @@
     "forms": {
       "en": "mattress",
       "sv": "madrass",
-      "da": "Madras",
+      "da": "madras",
       "nl": "matras",
       "de": "Matratze",
       "af": "matras",
@@ -37,7 +37,7 @@
     "forms": {
       "en": "curtain",
       "sv": "gardin",
-      "da": "Gardin",
+      "da": "gardin",
       "nl": "gordijn",
       "de": "Vorhang",
       "af": "gordyn",
@@ -60,7 +60,7 @@
     "forms": {
       "en": "broom",
       "sv": "kvast",
-      "da": "Kost",
+      "da": "kost",
       "nl": "bezem",
       "de": "Besen",
       "af": "besem",
@@ -83,7 +83,7 @@
     "forms": {
       "en": "iron (flat)",
       "sv": "strykjärn",
-      "da": "Strygejern",
+      "da": "strygejern",
       "nl": "strijkijzer",
       "de": "Bügeleisen",
       "af": "strykyster",
@@ -106,7 +106,7 @@
     "forms": {
       "en": "pillow",
       "sv": "huvudkudde",
-      "da": "Pude",
+      "da": "pude",
       "nl": "kussen",
       "de": "Kopfkissen",
       "af": "kopkussing",
@@ -129,7 +129,7 @@
     "forms": {
       "en": "shovel",
       "sv": "skyffel",
-      "da": "Skovl",
+      "da": "skovl",
       "nl": "schop",
       "de": "Schaufel",
       "af": "skop",
@@ -172,7 +172,7 @@
     "forms": {
       "en": "chimney",
       "sv": "skorsten",
-      "da": "Skorsten",
+      "da": "skorsten",
       "nl": "schoorsteen",
       "de": "Schornstein",
       "af": "skoorsteen",
@@ -209,7 +209,7 @@
     "forms": {
       "en": "paper basket",
       "sv": "papperskorg",
-      "da": "Papirkurv",
+      "da": "papirkurv",
       "nl": "prullenbak",
       "de": "Papierkorb",
       "af": "snippermandjie",

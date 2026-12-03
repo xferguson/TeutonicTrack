@@ -6,7 +6,7 @@
     "forms": {
       "en": "poison",
       "sv": "gift",
-      "da": "Gift",
+      "da": "gift",
       "nl": "gif",
       "de": "Gift",
       "af": "gif",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "depth",
       "sv": "djup",
-      "da": "Dybde",
+      "da": "dybde",
       "nl": "diepte",
       "de": "Tiefe",
       "af": "diepte",
@@ -71,7 +71,7 @@
     "forms": {
       "en": "tension",
       "sv": "spänning",
-      "da": "Spænding",
+      "da": "spænding",
       "nl": "spanning",
       "de": "Spannung",
       "af": "spanning",
@@ -99,7 +99,7 @@
     "forms": {
       "en": "screen",
       "sv": "skärm",
-      "da": "Skærm",
+      "da": "skærm",
       "nl": "scherm",
       "de": "Schirm",
       "af": "skerm",
@@ -139,7 +139,7 @@
     "forms": {
       "en": "desire",
       "sv": "begär",
-      "da": "Begær",
+      "da": "begær",
       "nl": "verlangen",
       "de": "Verlangen",
       "af": "begeerte",
@@ -162,7 +162,7 @@
     "forms": {
       "en": "defeat",
       "sv": "nederlag",
-      "da": "Nederlag",
+      "da": "nederlag",
       "nl": "nederlaag",
       "de": "Niederlage",
       "af": "nederlaag",
@@ -185,7 +185,7 @@
     "forms": {
       "en": "jump",
       "sv": "språng",
-      "da": "Spring",
+      "da": "spring",
       "nl": "sprong",
       "de": "Sprung",
       "af": "sprong",
@@ -208,7 +208,7 @@
     "forms": {
       "en": "property (quality)",
       "sv": "egenskap",
-      "da": "Egenskab",
+      "da": "egenskab",
       "nl": "eigenschap",
       "de": "Eigenschaft",
       "af": "eienskap",

@@ -6,7 +6,7 @@
     "forms": {
       "en": "smoke",
       "sv": "rök",
-      "da": "Røg",
+      "da": "røg",
       "nl": "rook",
       "de": "Rauch",
       "af": "rook",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "wall (partition)",
       "sv": "vägg",
-      "da": "Væg",
+      "da": "væg",
       "nl": "wand",
       "de": "Wand",
       "af": "wand",
@@ -63,7 +63,7 @@
     "forms": {
       "en": "chair",
       "sv": "stol",
-      "da": "Stol",
+      "da": "stol",
       "nl": "stoel",
       "de": "Stuhl",
       "af": "stoel",
@@ -86,7 +86,7 @@
     "forms": {
       "en": "lock",
       "sv": "lås",
-      "da": "Lås",
+      "da": "lås",
       "nl": "slot",
       "de": "Schloss",
       "af": "slot",
@@ -109,7 +109,7 @@
     "forms": {
       "en": "ceiling",
       "sv": "tak",
-      "da": "Loft",
+      "da": "loft",
       "nl": "plafond",
       "de": "Decke",
       "af": "plafon",
@@ -132,7 +132,7 @@
     "forms": {
       "en": "mirror",
       "sv": "spegel",
-      "da": "Spejl",
+      "da": "spejl",
       "nl": "spiegel",
       "de": "Spiegel",
       "af": "spieël",
@@ -155,7 +155,7 @@
     "forms": {
       "en": "pipe (water, etc.)",
       "sv": "rör",
-      "da": "Rør",
+      "da": "rør",
       "nl": "buis",
       "de": "Rohr",
       "af": "pyp",
@@ -183,7 +183,7 @@
     "forms": {
       "en": "bedroom",
       "sv": "sovrum",
-      "da": "Soveværelse",
+      "da": "soveværelse",
       "nl": "slaapkamer",
       "de": "Schlafzimmer",
       "af": "slaapkamer",
@@ -206,7 +206,7 @@
     "forms": {
       "en": "box",
       "sv": "kista",
-      "da": "Kiste",
+      "da": "kiste",
       "nl": "kist",
       "de": "Kiste",
       "af": "kis",

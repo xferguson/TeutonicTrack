@@ -6,7 +6,7 @@
     "forms": {
       "en": "mustard",
       "sv": "senap",
-      "da": "Sennep",
+      "da": "sennep",
       "nl": "mosterd",
       "de": "Senf",
       "af": "mosterd",
@@ -37,7 +37,7 @@
     "forms": {
       "en": "fried egg",
       "sv": "stekt ägg",
-      "da": "Spejlæg",
+      "da": "spejlæg",
       "nl": "gebakken ei",
       "de": "Spiegelei",
       "af": "gebakte eier",
@@ -65,7 +65,7 @@
     "forms": {
       "en": "boiled egg",
       "sv": "kokt ägg",
-      "da": "kogt Æg",
+      "da": "kogt æg",
       "nl": "gekookt ei",
       "de": "gekochtes Ei",
       "af": "gekookte eier",
@@ -87,7 +87,7 @@
     "forms": {
       "en": "vinegar",
       "sv": "ättika",
-      "da": "Eddike",
+      "da": "eddike",
       "nl": "azijn",
       "de": "Essig",
       "af": "asyn",
@@ -110,7 +110,7 @@
     "forms": {
       "en": "whipped cream",
       "sv": "vispgrädde",
-      "da": "Flødeskum",
+      "da": "flødeskum",
       "nl": "slagroom",
       "de": "Schlagsahne",
       "af": "slagroom",
@@ -141,7 +141,7 @@
     "forms": {
       "en": "brandy",
       "sv": "konjak",
-      "da": "Cognac",
+      "da": "cognac",
       "nl": "cognac",
       "de": "Kognak",
       "af": "brandewyn",
@@ -164,7 +164,7 @@
     "forms": {
       "en": "veal",
       "sv": "kalvkött",
-      "da": "Kalvekød",
+      "da": "kalvekød",
       "nl": "kalfsvlees",
       "de": "Kalbfleisch",
       "af": "kalfsvleis",
@@ -187,7 +187,7 @@
     "forms": {
       "en": "mutton",
       "sv": "fårkött",
-      "da": "Fårekød",
+      "da": "fårekød",
       "nl": "schapenvlees",
       "de": "Hammelfleisch",
       "af": "skaapvleis",
@@ -210,7 +210,7 @@
     "forms": {
       "en": "cider",
       "sv": "äppelvin",
-      "da": "Æblevin",
+      "da": "æblevin",
       "nl": "appelwijn",
       "de": "Apfelwein",
       "af": "appelwyn",

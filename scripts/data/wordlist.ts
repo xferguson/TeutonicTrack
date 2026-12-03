@@ -1,3 +1,4 @@
+import { isProperName, modernDanishCase } from './danish-case.ts';
 import { ADDED_LANGUAGES, LANGUAGE_CODES, LANGUAGES, SHEET_LANGUAGES, type LanguageCode } from './languages.ts';
 
 export type Gender = 'm' | 'f' | 'n' | 'c';
@@ -144,13 +145,15 @@ export function mergeWords(pos: Pos, source: string[][], added: string[][]): Wor
     SHEET_LANGUAGES.forEach((lang, c) => (forms[lang] = parseForm(lang, r[c + 1], pos)));
     ADDED_LANGUAGES.forEach((lang, c) => (forms[lang] = parseForm(lang, extra[c + 2], pos)));
     for (const lang of LANGUAGE_CODES) if (!forms[lang]) throw new Error(`Row ${n} lacks ${lang}`);
+    const category = r[5]?.trim() || DEFAULT_CATEGORY[pos];
+    forms.da = { ...forms.da!, text: modernDanishCase(forms.da!.text, { properName: isProperName(category, en.text) }) };
     const base = `${pos}-${slug(en.text) || `row-${n}`}`;
     const count = (seen.get(base) ?? 0) + 1;
     seen.set(base, count);
     return {
       id: count === 1 ? base : `${base}-${count}`,
       pos,
-      category: r[5]?.trim() || DEFAULT_CATEGORY[pos],
+      category,
       forms: forms as Word['forms'],
     };
   });

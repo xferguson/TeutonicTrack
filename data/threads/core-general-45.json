@@ -6,7 +6,7 @@
     "forms": {
       "en": "combustion",
       "sv": "förbränning",
-      "da": "Forbrænding",
+      "da": "forbrænding",
       "nl": "verbranding",
       "de": "Verbrennung",
       "af": "verbranding",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "attraction",
       "sv": "dragningskraft",
-      "da": "Tiltrækningskraft",
+      "da": "tiltrækningskraft",
       "nl": "aantrekkingskracht",
       "de": "Anziehungskraft",
       "af": "aantrekkingskrag",
@@ -63,7 +63,7 @@
     "forms": {
       "en": "cube",
       "sv": "kub",
-      "da": "Terning",
+      "da": "terning",
       "nl": "kubus",
       "de": "Würfel",
       "af": "kubus",
@@ -101,7 +101,7 @@
     "forms": {
       "en": "envy",
       "sv": "avund",
-      "da": "Misundelse",
+      "da": "misundelse",
       "nl": "nijd",
       "de": "Neid",
       "af": "afguns",
@@ -124,7 +124,7 @@
     "forms": {
       "en": "contempt",
       "sv": "förakt",
-      "da": "Foragt",
+      "da": "foragt",
       "nl": "verachting",
       "de": "Verachtung",
       "af": "minagting",
@@ -147,7 +147,7 @@
     "forms": {
       "en": "disgust",
       "sv": "äckel",
-      "da": "Væmmelse",
+      "da": "væmmelse",
       "nl": "walging",
       "de": "Ekel",
       "af": "afkeer",
@@ -170,7 +170,7 @@
     "forms": {
       "en": "prejudice",
       "sv": "fördom",
-      "da": "Fordom",
+      "da": "fordom",
       "nl": "vooroordeel",
       "de": "Vorurteil",
       "af": "vooroordeel",
@@ -199,7 +199,7 @@
     "forms": {
       "en": "zeal",
       "sv": "iver",
-      "da": "Iver",
+      "da": "iver",
       "nl": "ijver",
       "de": "Eifer",
       "af": "ywer",

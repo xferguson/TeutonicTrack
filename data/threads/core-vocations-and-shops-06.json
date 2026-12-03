@@ -6,7 +6,7 @@
     "forms": {
       "en": "postman",
       "sv": "brevbärare",
-      "da": "Postbud",
+      "da": "postbud",
       "nl": "postbode",
       "de": "Briefträger",
       "af": "posbode",
@@ -34,7 +34,7 @@
     "forms": {
       "en": "shoemaker",
       "sv": "skomakare",
-      "da": "Skomager",
+      "da": "skomager",
       "nl": "schoenmaker",
       "de": "Schuhmacher",
       "af": "skoenmaker",
@@ -84,7 +84,7 @@
     "forms": {
       "en": "jeweler",
       "sv": "juvelerare",
-      "da": "Juvelér",
+      "da": "juvelér",
       "nl": "juwelier",
       "de": "Juwelier",
       "af": "juwelier",
@@ -107,7 +107,7 @@
     "forms": {
       "en": "bookseller",
       "sv": "bokhandlare",
-      "da": "Boghandler",
+      "da": "boghandler",
       "nl": "boekhandelaar",
       "de": "Buchhändler",
       "af": "boekhandelaar",
@@ -158,7 +158,7 @@
     "forms": {
       "en": "confectionery",
       "sv": "konditori",
-      "da": "Konditori",
+      "da": "konditori",
       "nl": "banketbakkerij",
       "de": "Konditorei",
       "af": "banketbakkery",
@@ -198,7 +198,7 @@
     "forms": {
       "en": "watchmaker",
       "sv": "urmakare",
-      "da": "Urmager",
+      "da": "urmager",
       "nl": "horlogemaker",
       "de": "Uhrmacher",
       "af": "horlosiemaker",
@@ -233,7 +233,7 @@
     "forms": {
       "en": "typist",
       "sv": "maskinskriverska",
-      "da": "Maskinskriverske",
+      "da": "maskinskriverske",
       "nl": "typiste",
       "de": "Typistin",
       "af": "tikster",
@@ -261,7 +261,7 @@
     "forms": {
       "en": "stationery store",
       "sv": "pappershandel",
-      "da": "Papirhandel",
+      "da": "papirhandel",
       "nl": "kantoorboekhandel",
       "de": "Schreibwarenhandlung",
       "af": "skryfbehoeftewinkel",
@@ -284,7 +284,7 @@
     "forms": {
       "en": "milliner",
       "sv": "modist",
-      "da": "Modehandlerinde",
+      "da": "modehandlerinde",
       "nl": "modiste",
       "de": "Modistin",
       "af": "hoedemaker",

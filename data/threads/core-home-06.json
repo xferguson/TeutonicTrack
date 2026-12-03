@@ -6,7 +6,7 @@
     "forms": {
       "en": "cushion",
       "sv": "kudde",
-      "da": "Pude",
+      "da": "pude",
       "nl": "kussen",
       "de": "Kissen",
       "af": "kussing",
@@ -43,7 +43,7 @@
     "forms": {
       "en": "bucket",
       "sv": "hink",
-      "da": "Spand",
+      "da": "spand",
       "nl": "emmer",
       "de": "Eimer",
       "af": "emmer",
@@ -66,7 +66,7 @@
     "forms": {
       "en": "flame",
       "sv": "flamma",
-      "da": "Flamme",
+      "da": "flamme",
       "nl": "vlam",
       "de": "Flamme",
       "af": "vlam",
@@ -109,7 +109,7 @@
     "forms": {
       "en": "lavatory",
       "sv": "toalett",
-      "da": "Toilet",
+      "da": "toilet",
       "nl": "wc",
       "de": "Toilette",
       "af": "toilet",
@@ -132,7 +132,7 @@
     "forms": {
       "en": "towel",
       "sv": "handduk",
-      "da": "Håndklæde",
+      "da": "håndklæde",
       "nl": "handdoek",
       "de": "Handtuch",
       "af": "handdoek",
@@ -155,7 +155,7 @@
     "forms": {
       "en": "drawer",
       "sv": "låda",
-      "da": "Skuffe",
+      "da": "skuffe",
       "nl": "lade",
       "de": "Schublade",
       "af": "laai",
@@ -178,7 +178,7 @@
     "forms": {
       "en": "basket",
       "sv": "korg",
-      "da": "Kurv",
+      "da": "kurv",
       "nl": "korf",
       "de": "Korb",
       "af": "mandjie",
@@ -201,7 +201,7 @@
     "forms": {
       "en": "sheet",
       "sv": "lakan",
-      "da": "Lagen",
+      "da": "lagen",
       "nl": "laken",
       "de": "Bettlaken",
       "af": "laken",
@@ -224,7 +224,7 @@
     "forms": {
       "en": "alarm clock",
       "sv": "väckarklocka",
-      "da": "Vækkeur",
+      "da": "vækkeur",
       "nl": "wekker",
       "de": "Wecker",
       "af": "wekker",

@@ -6,7 +6,7 @@
     "forms": {
       "en": "bow",
       "sv": "bog",
-      "da": "Bov",
+      "da": "bov",
       "nl": "boeg",
       "de": "Bug",
       "af": "boeg",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "compass",
       "sv": "kompass",
-      "da": "Kompas",
+      "da": "kompas",
       "nl": "kompas",
       "de": "Kompass",
       "af": "kompas",
@@ -95,7 +95,7 @@
     "forms": {
       "en": "sailor",
       "sv": "sjöman",
-      "da": "Sømand",
+      "da": "sømand",
       "nl": "zeeman",
       "de": "Seemann",
       "af": "matroos",
@@ -123,7 +123,7 @@
     "forms": {
       "en": "wharf",
       "sv": "kaj",
-      "da": "Kaj",
+      "da": "kaj",
       "nl": "kaai",
       "de": "Kai",
       "af": "kaai",
@@ -151,7 +151,7 @@
     "forms": {
       "en": "dock",
       "sv": "docka",
-      "da": "Dok",
+      "da": "dok",
       "nl": "dok",
       "de": "Dock",
       "af": "dok",
@@ -198,7 +198,7 @@
     "forms": {
       "en": "rudder",
       "sv": "roder",
-      "da": "Ror",
+      "da": "ror",
       "nl": "roer",
       "de": "Ruder",
       "af": "roer",
@@ -221,7 +221,7 @@
     "forms": {
       "en": "mast",
       "sv": "mast",
-      "da": "Mast",
+      "da": "mast",
       "nl": "mast",
       "de": "Mast",
       "af": "mas",
@@ -252,7 +252,7 @@
     "forms": {
       "en": "propeller",
       "sv": "skruv",
-      "da": "Skrue",
+      "da": "skrue",
       "nl": "schroef",
       "de": "Schraube",
       "af": "skroef",
@@ -275,7 +275,7 @@
     "forms": {
       "en": "lighthouse",
       "sv": "fyrtorn",
-      "da": "Fyrtårn",
+      "da": "fyrtårn",
       "nl": "vuurtoren",
       "de": "Leuchtturm",
       "af": "vuurtoring",
@@ -303,7 +303,7 @@
     "forms": {
       "en": "stern",
       "sv": "akter",
-      "da": "Agterende",
+      "da": "agterende",
       "nl": "achtersteven",
       "de": "Heck",
       "af": "agterstewe",

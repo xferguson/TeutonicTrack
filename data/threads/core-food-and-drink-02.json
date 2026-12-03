@@ -6,7 +6,7 @@
     "forms": {
       "en": "egg",
       "sv": "ägg",
-      "da": "Æg",
+      "da": "æg",
       "nl": "ei",
       "de": "Ei",
       "af": "eier",
@@ -34,7 +34,7 @@
     "forms": {
       "en": "sugar",
       "sv": "socker",
-      "da": "Sukker",
+      "da": "sukker",
       "nl": "suiker",
       "de": "Zucker",
       "af": "suiker",
@@ -57,7 +57,7 @@
     "forms": {
       "en": "salt",
       "sv": "salt",
-      "da": "Salt",
+      "da": "salt",
       "nl": "zout",
       "de": "Salz",
       "af": "sout",
@@ -92,7 +92,7 @@
     "forms": {
       "en": "cheese",
       "sv": "ost",
-      "da": "Ost",
+      "da": "ost",
       "nl": "kaas",
       "de": "Käse",
       "af": "kaas",
@@ -132,7 +132,7 @@
     "forms": {
       "en": "chicken",
       "sv": "kyckling",
-      "da": "Kylling",
+      "da": "kylling",
       "nl": "kip",
       "de": "Huhn",
       "af": "hoender",
@@ -178,7 +178,7 @@
     "forms": {
       "en": "cake",
       "sv": "kaka",
-      "da": "Kage",
+      "da": "kage",
       "nl": "koek",
       "de": "Kuchen",
       "af": "koek",
@@ -231,7 +231,7 @@
     "forms": {
       "en": "butter",
       "sv": "smör",
-      "da": "Smør",
+      "da": "smør",
       "nl": "boter",
       "de": "Butter",
       "af": "botter",
@@ -262,7 +262,7 @@
     "forms": {
       "en": "vegetables",
       "sv": "grönsaker",
-      "da": "Grøntsager",
+      "da": "grøntsager",
       "nl": "groente",
       "de": "Gemüse",
       "af": "groente",
@@ -285,7 +285,7 @@
     "forms": {
       "en": "cream",
       "sv": "grädde",
-      "da": "Fløde",
+      "da": "fløde",
       "nl": "room",
       "de": "Sahne",
       "af": "room",

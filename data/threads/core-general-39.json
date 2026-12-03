@@ -6,7 +6,7 @@
     "forms": {
       "en": "touch",
       "sv": "beröring",
-      "da": "Berøring",
+      "da": "berøring",
       "nl": "aanraking",
       "de": "Berührung",
       "af": "aanraking",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "haste",
       "sv": "hast",
-      "da": "Hast",
+      "da": "hast",
       "nl": "haast",
       "de": "Hast",
       "af": "haas",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "bow (arc)",
       "sv": "båge",
-      "da": "Bue",
+      "da": "bue",
       "nl": "boog",
       "de": "Bogen",
       "af": "boog",
@@ -92,7 +92,7 @@
     "forms": {
       "en": "push",
       "sv": "stöt",
-      "da": "Stød",
+      "da": "stød",
       "nl": "stoot",
       "de": "Stoß",
       "af": "stoot",
@@ -115,7 +115,7 @@
     "forms": {
       "en": "diameter",
       "sv": "diameter",
-      "da": "Diameter",
+      "da": "diameter",
       "nl": "diameter",
       "de": "Durchmesser",
       "af": "deursnee",
@@ -143,7 +143,7 @@
     "forms": {
       "en": "noise (din)",
       "sv": "buller",
-      "da": "Larm",
+      "da": "larm",
       "nl": "lawaai",
       "de": "Lärm",
       "af": "lawaai",
@@ -166,7 +166,7 @@
     "forms": {
       "en": "apology",
       "sv": "ursäkt",
-      "da": "Undskyldning",
+      "da": "undskyldning",
       "nl": "verontschuldiging",
       "de": "Entschuldigung",
       "af": "verskoning",
@@ -189,7 +189,7 @@
     "forms": {
       "en": "vessel",
       "sv": "behållare",
-      "da": "Beholder",
+      "da": "beholder",
       "nl": "vat",
       "de": "Gefäß",
       "af": "houer",

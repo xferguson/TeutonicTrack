@@ -6,7 +6,7 @@
     "forms": {
       "en": "nail (2)",
       "sv": "spik",
-      "da": "Søm",
+      "da": "søm",
       "nl": "spijker",
       "de": "Nagel",
       "af": "spyker",
@@ -38,7 +38,7 @@
     "forms": {
       "en": "screw",
       "sv": "skruv",
-      "da": "Skrue",
+      "da": "skrue",
       "nl": "schroef",
       "de": "Schraube",
       "af": "skroef",
@@ -78,7 +78,7 @@
     "forms": {
       "en": "axe",
       "sv": "yxa",
-      "da": "Økse",
+      "da": "økse",
       "nl": "bijl",
       "de": "Axt",
       "af": "byl",
@@ -116,7 +116,7 @@
     "forms": {
       "en": "scissors",
       "sv": "sax",
-      "da": "Saks",
+      "da": "saks",
       "nl": "schaar",
       "de": "Schere",
       "af": "skêr",
@@ -139,7 +139,7 @@
     "forms": {
       "en": "file",
       "sv": "fil",
-      "da": "Fil",
+      "da": "fil",
       "nl": "vijl",
       "de": "Feile",
       "af": "vyl",
@@ -185,7 +185,7 @@
     "forms": {
       "en": "string",
       "sv": "snöre",
-      "da": "Snor",
+      "da": "snor",
       "nl": "koord",
       "de": "Schnur",
       "af": "tou",
@@ -219,7 +219,7 @@
     "forms": {
       "en": "cartridge",
       "sv": "patron",
-      "da": "Patron",
+      "da": "patron",
       "nl": "patroon",
       "de": "Patrone",
       "af": "patroon",
@@ -248,7 +248,7 @@
     "forms": {
       "en": "plane",
       "sv": "hyvel",
-      "da": "Høvl",
+      "da": "høvl",
       "nl": "schaaf",
       "de": "Hobel",
       "af": "skaaf",
@@ -271,7 +271,7 @@
     "forms": {
       "en": "gimlet",
       "sv": "borr",
-      "da": "Bor",
+      "da": "bor",
       "nl": "boor",
       "de": "Bohrer",
       "af": "boor",
@@ -294,7 +294,7 @@
     "forms": {
       "en": "plow",
       "sv": "plog",
-      "da": "Plov",
+      "da": "plov",
       "nl": "ploeg",
       "de": "Pflug",
       "af": "ploeg",

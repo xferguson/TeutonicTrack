@@ -6,7 +6,7 @@
     "forms": {
       "en": "copy (of book, etc.)",
       "sv": "exemplar",
-      "da": "Eksemplar",
+      "da": "eksemplar",
       "nl": "exemplaar",
       "de": "Exemplar",
       "af": "eksemplaar",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "pen",
       "sv": "penna",
-      "da": "Pen",
+      "da": "pen",
       "nl": "pen",
       "de": "Stift",
       "af": "pen",
@@ -60,7 +60,7 @@
     "forms": {
       "en": "parcel",
       "sv": "paket",
-      "da": "Pakke",
+      "da": "pakke",
       "nl": "pakje",
       "de": "Paket",
       "af": "pakkie",
@@ -83,7 +83,7 @@
     "forms": {
       "en": "map",
       "sv": "karta",
-      "da": "Landkort",
+      "da": "landkort",
       "nl": "landkaart",
       "de": "Karte",
       "af": "kaart",
@@ -106,7 +106,7 @@
     "forms": {
       "en": "signature",
       "sv": "underskrift",
-      "da": "Underskrift",
+      "da": "underskrift",
       "nl": "handtekening",
       "de": "Unterschrift",
       "af": "handtekening",
@@ -129,7 +129,7 @@
     "forms": {
       "en": "dictionary",
       "sv": "ordbok",
-      "da": "Ordbog",
+      "da": "ordbog",
       "nl": "woordenboek",
       "de": "Wörterbuch",
       "af": "woordeboek",
@@ -152,7 +152,7 @@
     "forms": {
       "en": "periodical",
       "sv": "tidskrift",
-      "da": "Tidsskrift",
+      "da": "tidsskrift",
       "nl": "tijdschrift",
       "de": "Zeitschrift",
       "af": "tydskrif",
@@ -175,7 +175,7 @@
     "forms": {
       "en": "postage",
       "sv": "porto",
-      "da": "Porto",
+      "da": "porto",
       "nl": "porto",
       "de": "Porto",
       "af": "posgeld",
@@ -198,7 +198,7 @@
     "forms": {
       "en": "ink",
       "sv": "bläck",
-      "da": "Blæk",
+      "da": "blæk",
       "nl": "inkt",
       "de": "Tinte",
       "af": "ink",
@@ -221,7 +221,7 @@
     "forms": {
       "en": "post office",
       "sv": "postkontor",
-      "da": "Posthus",
+      "da": "posthus",
       "nl": "postkantoor",
       "de": "Postamt",
       "af": "poskantoor",

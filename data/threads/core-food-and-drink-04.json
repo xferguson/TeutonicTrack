@@ -6,7 +6,7 @@
     "forms": {
       "en": "pepper",
       "sv": "peppar",
-      "da": "Peber",
+      "da": "peber",
       "nl": "peper",
       "de": "Pfeffer",
       "af": "peper",
@@ -38,7 +38,7 @@
     "forms": {
       "en": "ham",
       "sv": "skinka",
-      "da": "Skinke",
+      "da": "skinke",
       "nl": "ham",
       "de": "Schinken",
       "af": "ham",
@@ -78,7 +78,7 @@
     "forms": {
       "en": "flour",
       "sv": "mjöl",
-      "da": "Mel",
+      "da": "mel",
       "nl": "meel",
       "de": "Mehl",
       "af": "meel",
@@ -101,7 +101,7 @@
     "forms": {
       "en": "honey",
       "sv": "honing",
-      "da": "Honning",
+      "da": "honning",
       "nl": "honing",
       "de": "Honig",
       "af": "heuning",
@@ -129,7 +129,7 @@
     "forms": {
       "en": "jam",
       "sv": "sylt",
-      "da": "Syltetøj",
+      "da": "syltetøj",
       "nl": "jam",
       "de": "Marmelade",
       "af": "konfyt",
@@ -152,7 +152,7 @@
     "forms": {
       "en": "midday meal",
       "sv": "middag",
-      "da": "Middag",
+      "da": "middag",
       "nl": "middageten",
       "de": "Mittagessen",
       "af": "middagete",
@@ -197,7 +197,7 @@
     "forms": {
       "en": "sandwich",
       "sv": "smörgås",
-      "da": "Smørrebrød",
+      "da": "smørrebrød",
       "nl": "boterham",
       "de": "belegte Brötchen",
       "af": "toebroodjie",
@@ -226,7 +226,7 @@
     "forms": {
       "en": "pork",
       "sv": "fläsk",
-      "da": "Svinekød",
+      "da": "svinekød",
       "nl": "varkensvlees",
       "de": "Schweinefleisch",
       "af": "varkvleis",
@@ -249,7 +249,7 @@
     "forms": {
       "en": "beef",
       "sv": "nötkött",
-      "da": "Oksekød",
+      "da": "oksekød",
       "nl": "rundvlees",
       "de": "Rindfleisch",
       "af": "beesvleis",

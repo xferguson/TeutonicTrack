@@ -6,7 +6,7 @@
     "forms": {
       "en": "calf",
       "sv": "vad",
-      "da": "Læg",
+      "da": "læg",
       "nl": "kuit",
       "de": "Wade",
       "af": "kuit",
@@ -35,7 +35,7 @@
     "forms": {
       "en": "tooth",
       "sv": "tand",
-      "da": "Tand",
+      "da": "tand",
       "nl": "tand",
       "de": "Zahn",
       "af": "tand",
@@ -86,7 +86,7 @@
     "forms": {
       "en": "thumb",
       "sv": "tumme",
-      "da": "Tommelfinger",
+      "da": "tommelfinger",
       "nl": "duim",
       "de": "Daumen",
       "af": "duim",
@@ -140,7 +140,7 @@
     "forms": {
       "en": "forehead",
       "sv": "panna",
-      "da": "Pande",
+      "da": "pande",
       "nl": "voorhoofd",
       "de": "Stirn",
       "af": "voorhoof",
@@ -171,7 +171,7 @@
     "forms": {
       "en": "cheek",
       "sv": "kind",
-      "da": "Kind",
+      "da": "kind",
       "nl": "wang",
       "de": "Wange",
       "af": "wang",
@@ -211,7 +211,7 @@
     "forms": {
       "en": "throat",
       "sv": "strupe",
-      "da": "Strube",
+      "da": "strube",
       "nl": "keel",
       "de": "Kehle",
       "af": "keel",
@@ -245,7 +245,7 @@
     "forms": {
       "en": "muscle",
       "sv": "muskel",
-      "da": "Muskel",
+      "da": "muskel",
       "nl": "spier",
       "de": "Muskel",
       "af": "spier",
@@ -282,7 +282,7 @@
     "forms": {
       "en": "lung",
       "sv": "lunga",
-      "da": "Lunge",
+      "da": "lunge",
       "nl": "long",
       "de": "Lunge",
       "af": "long",

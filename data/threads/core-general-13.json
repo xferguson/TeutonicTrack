@@ -6,7 +6,7 @@
     "forms": {
       "en": "color",
       "sv": "färg",
-      "da": "Farve",
+      "da": "farve",
       "nl": "kleur",
       "de": "Farbe",
       "af": "kleur",
@@ -37,7 +37,7 @@
     "forms": {
       "en": "treatment",
       "sv": "behandling",
-      "da": "Behandling",
+      "da": "behandling",
       "nl": "behandeling",
       "de": "Behandlung",
       "af": "behandeling",
@@ -60,7 +60,7 @@
     "forms": {
       "en": "center",
       "sv": "mitt",
-      "da": "Midte",
+      "da": "midte",
       "nl": "midden",
       "de": "Mitte",
       "af": "middelpunt",
@@ -83,7 +83,7 @@
     "forms": {
       "en": "height",
       "sv": "höjd",
-      "da": "Højde",
+      "da": "højde",
       "nl": "hoogte",
       "de": "Höhe",
       "af": "hoogte",
@@ -124,7 +124,7 @@
     "forms": {
       "en": "respect",
       "sv": "respekt",
-      "da": "Respekt",
+      "da": "respekt",
       "nl": "respect",
       "de": "Respekt",
       "af": "respek",
@@ -164,7 +164,7 @@
     "forms": {
       "en": "speech",
       "sv": "tal",
-      "da": "Tale",
+      "da": "tale",
       "nl": "toespraak",
       "de": "Rede",
       "af": "toespraak",
@@ -195,7 +195,7 @@
     "forms": {
       "en": "investigation",
       "sv": "undersökning",
-      "da": "Undersøgelse",
+      "da": "undersøgelse",
       "nl": "onderzoek",
       "de": "Untersuchung",
       "af": "ondersoek",
@@ -218,7 +218,7 @@
     "forms": {
       "en": "change (alteration)",
       "sv": "förändring",
-      "da": "Forandring",
+      "da": "forandring",
       "nl": "verandering",
       "de": "Veränderung",
       "af": "verandering",

@@ -6,7 +6,7 @@
     "forms": {
       "en": "traveler",
       "sv": "resande",
-      "da": "Rejsende",
+      "da": "rejsende",
       "nl": "reiziger",
       "de": "Reisende",
       "af": "reisiger",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "publisher",
       "sv": "förläggare",
-      "da": "Forlægger",
+      "da": "forlægger",
       "nl": "uitgever",
       "de": "Verleger",
       "af": "uitgewer",
@@ -58,7 +58,7 @@
     "forms": {
       "en": "merchant",
       "sv": "köpman",
-      "da": "Købmand",
+      "da": "købmand",
       "nl": "koopman",
       "de": "Kaufmann",
       "af": "koopman",
@@ -81,7 +81,7 @@
     "forms": {
       "en": "surgeon",
       "sv": "kirurg",
-      "da": "Kirurg",
+      "da": "kirurg",
       "nl": "chirurg",
       "de": "Chirurg",
       "af": "chirurg",
@@ -104,7 +104,7 @@
     "forms": {
       "en": "mechanic",
       "sv": "mekaniker",
-      "da": "Mekaniker",
+      "da": "mekaniker",
       "nl": "monteur",
       "de": "Mechaniker",
       "af": "werktuigkundige",
@@ -147,7 +147,7 @@
     "forms": {
       "en": "cook",
       "sv": "kokerska",
-      "da": "Kok",
+      "da": "kok",
       "nl": "kokkin",
       "de": "Köchin",
       "af": "kokkin",
@@ -190,7 +190,7 @@
     "forms": {
       "en": "hairdresser",
       "sv": "frisör",
-      "da": "Frisør",
+      "da": "frisør",
       "nl": "kapper",
       "de": "Friseur",
       "af": "haarkapper",
@@ -221,7 +221,7 @@
     "forms": {
       "en": "tailor",
       "sv": "skräddare",
-      "da": "Skrædder",
+      "da": "skrædder",
       "nl": "kleermaker",
       "de": "Schneider",
       "af": "kleremaker",
@@ -249,7 +249,7 @@
     "forms": {
       "en": "butcher",
       "sv": "slaktare",
-      "da": "Slagter",
+      "da": "slagter",
       "nl": "slager",
       "de": "Metzger",
       "af": "slagter",

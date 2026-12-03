@@ -6,7 +6,7 @@
     "forms": {
       "en": "peninsula",
       "sv": "halvö",
-      "da": "Halvø",
+      "da": "halvø",
       "nl": "schiereiland",
       "de": "Halbinsel",
       "af": "skiereiland",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "mud",
       "sv": "gyttja",
-      "da": "Mudder",
+      "da": "mudder",
       "nl": "modder",
       "de": "Schlamm",
       "af": "modder",
@@ -60,7 +60,7 @@
     "forms": {
       "en": "foam",
       "sv": "skum",
-      "da": "Skum",
+      "da": "skum",
       "nl": "schuim",
       "de": "Schaum",
       "af": "skuim",
@@ -83,7 +83,7 @@
     "forms": {
       "en": "rainbow",
       "sv": "regnbåge",
-      "da": "Regnbue",
+      "da": "regnbue",
       "nl": "regenboog",
       "de": "Regenbogen",
       "af": "reënboog",
@@ -131,7 +131,7 @@
     "forms": {
       "en": "hail",
       "sv": "hagel",
-      "da": "Hagl",
+      "da": "hagl",
       "nl": "hagel",
       "de": "Hagel",
       "af": "hael",
@@ -174,7 +174,7 @@
     "forms": {
       "en": "low tide",
       "sv": "ebb",
-      "da": "Ebbe",
+      "da": "ebbe",
       "nl": "eb",
       "de": "Ebbe",
       "af": "eb",
@@ -197,7 +197,7 @@
     "forms": {
       "en": "dew",
       "sv": "dagg",
-      "da": "Dug",
+      "da": "dug",
       "nl": "dauw",
       "de": "Tau",
       "af": "dou",
@@ -225,7 +225,7 @@
     "forms": {
       "en": "thaw",
       "sv": "töväder",
-      "da": "Tøvejr",
+      "da": "tøvejr",
       "nl": "dooi",
       "de": "Tauwetter",
       "af": "dooi",

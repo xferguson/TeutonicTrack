@@ -6,7 +6,7 @@
     "forms": {
       "en": "equilibrium",
       "sv": "jämvikt",
-      "da": "Ligevægt",
+      "da": "ligevægt",
       "nl": "evenwicht",
       "de": "Gleichgewicht",
       "af": "ewewig",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "sensation",
       "sv": "uppseende",
-      "da": "Røre",
+      "da": "røre",
       "nl": "sensatie",
       "de": "Aufsehen",
       "af": "sensasie",
@@ -63,7 +63,7 @@
     "forms": {
       "en": "thirst",
       "sv": "törst",
-      "da": "Tørst",
+      "da": "tørst",
       "nl": "dorst",
       "de": "Durst",
       "af": "dors",
@@ -111,7 +111,7 @@
     "forms": {
       "en": "swindle",
       "sv": "bedrägeri",
-      "da": "Bedrag",
+      "da": "bedrag",
       "nl": "bedrog",
       "de": "Betrug",
       "af": "bedrog",
@@ -142,7 +142,7 @@
     "forms": {
       "en": "necessity",
       "sv": "nödvändighet",
-      "da": "Nødvendighed",
+      "da": "nødvendighed",
       "nl": "noodzakelijkheid",
       "de": "Notwendigkeit",
       "af": "noodsaaklikheid",
@@ -176,7 +176,7 @@
     "forms": {
       "en": "repetition",
       "sv": "upprepning",
-      "da": "Gentagelse",
+      "da": "gentagelse",
       "nl": "herhaling",
       "de": "Wiederholung",
       "af": "herhaling",
@@ -199,7 +199,7 @@
     "forms": {
       "en": "blot",
       "sv": "fläck",
-      "da": "Plet",
+      "da": "plet",
       "nl": "vlek",
       "de": "Fleck",
       "af": "vlek",
@@ -227,7 +227,7 @@
     "forms": {
       "en": "circumference",
       "sv": "omkrets",
-      "da": "Omkreds",
+      "da": "omkreds",
       "nl": "omtrek",
       "de": "Umfang",
       "af": "omtrek",

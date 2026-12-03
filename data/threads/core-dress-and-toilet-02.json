@@ -6,7 +6,7 @@
     "forms": {
       "en": "trousers",
       "sv": "byxor",
-      "da": "Bukser",
+      "da": "bukser",
       "nl": "broek",
       "de": "Hose",
       "af": "broek",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "dress",
       "sv": "klädning",
-      "da": "Kjole",
+      "da": "kjole",
       "nl": "jurk",
       "de": "Kleid",
       "af": "rok",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "shirt",
       "sv": "skjorta",
-      "da": "Skjorte",
+      "da": "skjorte",
       "nl": "overhemd",
       "de": "Hemd",
       "af": "hemp",
@@ -94,7 +94,7 @@
     "forms": {
       "en": "stick",
       "sv": "käpp",
-      "da": "Stok",
+      "da": "stok",
       "nl": "stok",
       "de": "Stock",
       "af": "stok",
@@ -135,7 +135,7 @@
     "forms": {
       "en": "belt",
       "sv": "bälte",
-      "da": "Bælte",
+      "da": "bælte",
       "nl": "riem",
       "de": "Gürtel",
       "af": "gordel",
@@ -167,7 +167,7 @@
     "forms": {
       "en": "cap",
       "sv": "mössa",
-      "da": "Kasket",
+      "da": "kasket",
       "nl": "pet",
       "de": "Mütze",
       "af": "pet",
@@ -195,7 +195,7 @@
     "forms": {
       "en": "skirt",
       "sv": "kjol",
-      "da": "Nederdel",
+      "da": "nederdel",
       "nl": "rok",
       "de": "Rock",
       "af": "romp",
@@ -218,7 +218,7 @@
     "forms": {
       "en": "tie",
       "sv": "slips",
-      "da": "Slips",
+      "da": "slips",
       "nl": "das",
       "de": "Schlips",
       "af": "das",
@@ -241,7 +241,7 @@
     "forms": {
       "en": "wool",
       "sv": "ull",
-      "da": "Uld",
+      "da": "uld",
       "nl": "wol",
       "de": "Wolle",
       "af": "wol",

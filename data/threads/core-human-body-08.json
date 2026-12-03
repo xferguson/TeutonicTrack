@@ -6,7 +6,7 @@
     "forms": {
       "en": "rib",
       "sv": "revben",
-      "da": "Ribben",
+      "da": "ribben",
       "nl": "rib",
       "de": "Rippe",
       "af": "rib",
@@ -43,7 +43,7 @@
     "forms": {
       "en": "heel",
       "sv": "häl",
-      "da": "Hæl",
+      "da": "hæl",
       "nl": "hiel",
       "de": "Ferse",
       "af": "hak",
@@ -74,7 +74,7 @@
     "forms": {
       "en": "eyebrow",
       "sv": "ögonbryn",
-      "da": "Øjenbryn",
+      "da": "øjenbryn",
       "nl": "wenkbrauw",
       "de": "Augenbraue",
       "af": "wenkbrou",
@@ -108,7 +108,7 @@
     "forms": {
       "en": "intestines",
       "sv": "inelvor",
-      "da": "Involde",
+      "da": "involde",
       "nl": "ingewanden",
       "de": "Eingeweide",
       "af": "ingewande",
@@ -131,7 +131,7 @@
     "forms": {
       "en": "gums",
       "sv": "tandkött",
-      "da": "Tandkød",
+      "da": "tandkød",
       "nl": "tandvlees",
       "de": "Zahnfleisch",
       "af": "tandvleis",
@@ -154,7 +154,7 @@
     "forms": {
       "en": "eyelid",
       "sv": "ögonlock",
-      "da": "Øjenlåg",
+      "da": "øjenlåg",
       "nl": "ooglid",
       "de": "Augenlid",
       "af": "ooglid",
@@ -194,7 +194,7 @@
     "forms": {
       "en": "sole",
       "sv": "fotsula",
-      "da": "Fodsål",
+      "da": "fodsål",
       "nl": "voetzool",
       "de": "Fußsohle",
       "af": "voetsool",
@@ -217,7 +217,7 @@
     "forms": {
       "en": "toothache",
       "sv": "tandvärk",
-      "da": "Tandpine",
+      "da": "tandpine",
       "nl": "kiespijn",
       "de": "Zahnschmerzen",
       "af": "tandpyn",

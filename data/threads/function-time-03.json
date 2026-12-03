@@ -66,7 +66,7 @@
     "forms": {
       "en": "next week",
       "sv": "nästa vecka",
-      "da": "næste Uge",
+      "da": "næste uge",
       "nl": "volgende week",
       "de": "nächste Woche",
       "af": "volgende week",
@@ -131,7 +131,7 @@
     "forms": {
       "en": "in future",
       "sv": "i framtiden",
-      "da": "i Fremtiden",
+      "da": "i fremtiden",
       "nl": "in de toekomst",
       "de": "in Zukunft",
       "af": "in die toekoms",

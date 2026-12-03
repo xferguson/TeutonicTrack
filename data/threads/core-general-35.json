@@ -6,7 +6,7 @@
     "forms": {
       "en": "cry",
       "sv": "rop",
-      "da": "Råb",
+      "da": "råb",
       "nl": "roep",
       "de": "Ruf",
       "af": "roep",
@@ -34,7 +34,7 @@
     "forms": {
       "en": "mixture",
       "sv": "blandning",
-      "da": "Blanding",
+      "da": "blanding",
       "nl": "mengsel",
       "de": "Mischung",
       "af": "mengsel",
@@ -57,7 +57,7 @@
     "forms": {
       "en": "kick",
       "sv": "spark",
-      "da": "Spark",
+      "da": "spark",
       "nl": "schop",
       "de": "Tritt",
       "af": "skop",
@@ -80,7 +80,7 @@
     "forms": {
       "en": "distribution",
       "sv": "fördelning",
-      "da": "Fordeling",
+      "da": "fordeling",
       "nl": "verdeling",
       "de": "Verteilung",
       "af": "verspreiding",
@@ -103,7 +103,7 @@
     "forms": {
       "en": "committee",
       "sv": "kommitté",
-      "da": "Komité",
+      "da": "komité",
       "nl": "comité",
       "de": "Komitee",
       "af": "komitee",
@@ -143,7 +143,7 @@
     "forms": {
       "en": "hunger",
       "sv": "hunger",
-      "da": "Sult",
+      "da": "sult",
       "nl": "honger",
       "de": "Hunger",
       "af": "honger",
@@ -174,7 +174,7 @@
     "forms": {
       "en": "luxury",
       "sv": "lyx",
-      "da": "Luksus",
+      "da": "luksus",
       "nl": "luxe",
       "de": "Luxus",
       "af": "luukse",
@@ -205,7 +205,7 @@
     "forms": {
       "en": "invitation",
       "sv": "inbjudan",
-      "da": "Invitation",
+      "da": "invitation",
       "nl": "uitnodiging",
       "de": "Einladung",
       "af": "uitnodiging",

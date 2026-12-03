@@ -1222,7 +1222,7 @@
     "text": "för närvarande"
    },
    "da": {
-    "text": "nu for Tiden"
+    "text": "nu for tiden"
    },
    "nl": {
     "text": "tegenwoordig"
@@ -1377,7 +1377,7 @@
     "text": "från tid till annan"
    },
    "da": {
-    "text": "fra Tid til anden"
+    "text": "fra tid til anden"
    },
    "nl": {
     "text": "nu en dan"
@@ -1408,7 +1408,7 @@
     "text": "i framtiden"
    },
    "da": {
-    "text": "i Fremtiden"
+    "text": "i fremtiden"
    },
    "nl": {
     "text": "in de toekomst"
@@ -1439,7 +1439,7 @@
     "text": "på kvällen"
    },
    "da": {
-    "text": "om Aftenen"
+    "text": "om aftenen"
    },
    "nl": {
     "text": "'s avonds"
@@ -1470,7 +1470,7 @@
     "text": "på morgonen"
    },
    "da": {
-    "text": "om Morgenen"
+    "text": "om morgenen"
    },
    "nl": {
     "text": "'s morgens"
@@ -1501,7 +1501,7 @@
     "text": "i tid"
    },
    "da": {
-    "text": "i Tide"
+    "text": "i tide"
    },
    "nl": {
     "text": "op tijd"
@@ -1532,7 +1532,7 @@
     "text": "i går kväll"
    },
    "da": {
-    "text": "sidste Nat"
+    "text": "sidste nat"
    },
    "nl": {
     "text": "gisteravond"
@@ -1563,7 +1563,7 @@
     "text": "förra veckan"
    },
    "da": {
-    "text": "sidste Uge"
+    "text": "sidste uge"
    },
    "nl": {
     "text": "verleden week"
@@ -1718,7 +1718,7 @@
     "text": "nästa vecka"
    },
    "da": {
-    "text": "næste Uge"
+    "text": "næste uge"
    },
    "nl": {
     "text": "volgende week"
@@ -1873,7 +1873,7 @@
     "text": "en gång"
    },
    "da": {
-    "text": "en Gang"
+    "text": "en gang"
    },
    "nl": {
     "text": "eens"
@@ -1935,7 +1935,7 @@
     "text": "gång på gång"
    },
    "da": {
-    "text": "gentagne Gange"
+    "text": "gentagne gange"
    },
    "nl": {
     "text": "herhaaldelijk"
@@ -2215,7 +2215,7 @@
     "text": "i eftermiddag"
    },
    "da": {
-    "text": "i Eftermiddag"
+    "text": "i eftermiddag"
    },
    "nl": {
     "text": "vanmiddag"
@@ -2370,7 +2370,7 @@
     "text": "i morgon kväll"
    },
    "da": {
-    "text": "i Morgen Aften"
+    "text": "i morgen aften"
    },
    "nl": {
     "text": "morgen avond"
@@ -2401,7 +2401,7 @@
     "text": "i morgon bittida"
    },
    "da": {
-    "text": "i Morgen tidlig"
+    "text": "i morgen tidlig"
    },
    "nl": {
     "text": "morgen ochtend"
@@ -2556,7 +2556,7 @@
     "text": "vad är klockan?"
    },
    "da": {
-    "text": "hvad er Klokken?"
+    "text": "hvad er klokken?"
    },
    "nl": {
     "text": "hoe laat is het?"
@@ -2587,7 +2587,7 @@
     "text": "klockan är fem"
    },
    "da": {
-    "text": "Klokken er fem"
+    "text": "klokken er fem"
    },
    "nl": {
     "text": "het is vijf uur"
@@ -2618,7 +2618,7 @@
     "text": "klockan är halv sex"
    },
    "da": {
-    "text": "Klokken er halv seks"
+    "text": "klokken er halv seks"
    },
    "nl": {
     "text": "het is half zes"
@@ -2649,7 +2649,7 @@
     "text": "klockan är en kvart i fem"
    },
    "da": {
-    "text": "Klokken er et kvarter i fem"
+    "text": "klokken er et kvarter i fem"
    },
    "nl": {
     "text": "het is kwart voor vijven"
@@ -2680,7 +2680,7 @@
     "text": "klockan är en kvart över fem"
    },
    "da": {
-    "text": "Klokken er et kvarter over fem"
+    "text": "klokken er et kvarter over fem"
    },
    "nl": {
     "text": "het is kwart over vijven"
@@ -2711,7 +2711,7 @@
     "text": "klockan är tjugo minuter i fem"
    },
    "da": {
-    "text": "Klokken er tyve minuter i fem"
+    "text": "klokken er tyve minuter i fem"
    },
    "nl": {
     "text": "het is twintig minuten voor vijven"
@@ -2742,7 +2742,7 @@
     "text": "klockan är tjugo minuter över fem"
    },
    "da": {
-    "text": "Klokken er tyve minuter over fem"
+    "text": "klokken er tyve minuter over fem"
    },
    "nl": {
     "text": "het is twintig minuten over vijven"
@@ -4571,7 +4571,7 @@
     "text": "utan tvivel"
    },
    "da": {
-    "text": "uden Tvivl"
+    "text": "uden tvivl"
    },
    "nl": {
     "text": "ongetwijfeld"
@@ -4851,7 +4851,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Luft",
+    "text": "luft",
     "gender": "c"
    },
    "nl": {
@@ -4889,7 +4889,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bred",
+    "text": "bred",
     "gender": "c"
    },
    "nl": {
@@ -4926,7 +4926,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bugt",
+    "text": "bugt",
     "gender": "c"
    },
    "nl": {
@@ -4963,7 +4963,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Strand",
+    "text": "strand",
     "gender": "c"
    },
    "nl": {
@@ -5000,7 +5000,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Busk",
+    "text": "busk",
     "gender": "c"
    },
    "nl": {
@@ -5037,7 +5037,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Sky",
+    "text": "sky",
     "gender": "c"
    },
    "nl": {
@@ -5074,7 +5074,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kyst",
+    "text": "kyst",
     "gender": "c"
    },
    "nl": {
@@ -5112,7 +5112,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Land",
+    "text": "land",
     "gender": "n"
    },
    "nl": {
@@ -5149,7 +5149,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Strøm",
+    "text": "strøm",
     "gender": "c"
    },
    "nl": {
@@ -5186,7 +5186,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Mørke",
+    "text": "mørke",
     "gender": "n"
    },
    "nl": {
@@ -5223,7 +5223,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Dug",
+    "text": "dug",
     "gender": "c"
    },
    "nl": {
@@ -5260,7 +5260,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Støv",
+    "text": "støv",
     "gender": "n"
    },
    "nl": {
@@ -5297,7 +5297,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Jord",
+    "text": "jord",
     "gender": "c"
    },
    "nl": {
@@ -5334,7 +5334,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Øst",
+    "text": "øst",
     "gender": "c"
    },
    "nl": {
@@ -5408,7 +5408,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Skum",
+    "text": "skum",
     "gender": "n"
    },
    "nl": {
@@ -5445,7 +5445,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tåge",
+    "text": "tåge",
     "gender": "c"
    },
    "nl": {
@@ -5482,7 +5482,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skov",
+    "text": "skov",
     "gender": "c"
    },
    "nl": {
@@ -5519,7 +5519,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Frost",
+    "text": "frost",
     "gender": "c"
    },
    "nl": {
@@ -5556,7 +5556,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Græs",
+    "text": "græs",
     "gender": "n"
    },
    "nl": {
@@ -5593,7 +5593,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Hagl",
+    "text": "hagl",
     "gender": "c"
    },
    "nl": {
@@ -5630,7 +5630,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Hø",
+    "text": "hø",
     "gender": "n"
    },
    "nl": {
@@ -5667,7 +5667,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hede",
+    "text": "hede",
     "gender": "c"
    },
    "nl": {
@@ -5704,7 +5704,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Flod",
+    "text": "flod",
     "gender": "c"
    },
    "nl": {
@@ -5741,7 +5741,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bakke",
+    "text": "bakke",
     "gender": "c"
    },
    "nl": {
@@ -5778,7 +5778,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Is",
+    "text": "is",
     "gender": "c"
    },
    "nl": {
@@ -5815,7 +5815,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ø",
+    "text": "ø",
     "gender": "c"
    },
    "nl": {
@@ -5852,7 +5852,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sø",
+    "text": "sø",
     "gender": "c"
    },
    "nl": {
@@ -5889,7 +5889,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Lys",
+    "text": "lys",
     "gender": "n"
    },
    "nl": {
@@ -5926,7 +5926,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Lyn",
+    "text": "lyn",
     "gender": "n"
    },
    "nl": {
@@ -5963,7 +5963,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ebbe",
+    "text": "ebbe",
     "gender": "c"
    },
    "nl": {
@@ -6000,7 +6000,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Eng",
+    "text": "eng",
     "gender": "c"
    },
    "nl": {
@@ -6037,7 +6037,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Måne",
+    "text": "måne",
     "gender": "c"
    },
    "nl": {
@@ -6074,7 +6074,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Bjerg",
+    "text": "bjerg",
     "gender": "n"
    },
    "nl": {
@@ -6111,7 +6111,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Mudder",
+    "text": "mudder",
     "gender": "n"
    },
    "nl": {
@@ -6148,7 +6148,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Natur",
+    "text": "natur",
     "gender": "c"
    },
    "nl": {
@@ -6185,7 +6185,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Nord",
+    "text": "nord",
     "gender": "c"
    },
    "nl": {
@@ -6222,7 +6222,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Halvø",
+    "text": "halvø",
     "gender": "c"
    },
    "nl": {
@@ -6259,7 +6259,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Slette",
+    "text": "slette",
     "gender": "c"
    },
    "nl": {
@@ -6296,7 +6296,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Dam",
+    "text": "dam",
     "gender": "c"
    },
    "nl": {
@@ -6333,7 +6333,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Regn",
+    "text": "regn",
     "gender": "c"
    },
    "nl": {
@@ -6370,7 +6370,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Regnbue",
+    "text": "regnbue",
     "gender": "c"
    },
    "nl": {
@@ -6407,7 +6407,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Flod",
+    "text": "flod",
     "gender": "c"
    },
    "nl": {
@@ -6444,7 +6444,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Klippe",
+    "text": "klippe",
     "gender": "c"
    },
    "nl": {
@@ -6481,7 +6481,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sand",
+    "text": "sand",
     "gender": "n"
    },
    "nl": {
@@ -6518,7 +6518,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Hav",
+    "text": "hav",
     "gender": "n"
    },
    "nl": {
@@ -6555,7 +6555,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skygge",
+    "text": "skygge",
     "gender": "c"
    },
    "nl": {
@@ -6592,7 +6592,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Himmel",
+    "text": "himmel",
     "gender": "c"
    },
    "nl": {
@@ -6629,7 +6629,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sne",
+    "text": "sne",
     "gender": "c"
    },
    "nl": {
@@ -6666,7 +6666,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Syd",
+    "text": "syd",
     "gender": "c"
    },
    "nl": {
@@ -6704,7 +6704,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kilde",
+    "text": "kilde",
     "gender": "c"
    },
    "nl": {
@@ -6741,7 +6741,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Stjerne",
+    "text": "stjerne",
     "gender": "c"
    },
    "nl": {
@@ -6778,7 +6778,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Storm",
+    "text": "storm",
     "gender": "c"
    },
    "nl": {
@@ -6815,7 +6815,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bæk",
+    "text": "bæk",
     "gender": "c"
    },
    "nl": {
@@ -6852,7 +6852,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sol",
+    "text": "sol",
     "gender": "c"
    },
    "nl": {
@@ -6889,7 +6889,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Tøvejr",
+    "text": "tøvejr",
     "gender": "n"
    },
    "nl": {
@@ -6926,7 +6926,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Torden",
+    "text": "torden",
     "gender": "c"
    },
    "nl": {
@@ -6963,7 +6963,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Dal",
+    "text": "dal",
     "gender": "c"
    },
    "nl": {
@@ -7000,7 +7000,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Udsigt",
+    "text": "udsigt",
     "gender": "c"
    },
    "nl": {
@@ -7037,7 +7037,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Vand",
+    "text": "vand",
     "gender": "n"
    },
    "nl": {
@@ -7074,7 +7074,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Ferskvand",
+    "text": "ferskvand",
     "gender": "n"
    },
    "nl": {
@@ -7111,7 +7111,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Saltvand",
+    "text": "saltvand",
     "gender": "n"
    },
    "nl": {
@@ -7148,7 +7148,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Vandfald",
+    "text": "vandfald",
     "gender": "n"
    },
    "nl": {
@@ -7185,7 +7185,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bølge",
+    "text": "bølge",
     "gender": "c"
    },
    "nl": {
@@ -7222,7 +7222,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Vejr",
+    "text": "vejr",
     "gender": "n"
    },
    "nl": {
@@ -7259,7 +7259,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Vest",
+    "text": "vest",
     "gender": "c"
    },
    "nl": {
@@ -7296,7 +7296,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Vind",
+    "text": "vind",
     "gender": "c"
    },
    "nl": {
@@ -7333,7 +7333,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Verden",
+    "text": "verden",
     "gender": "c"
    },
    "nl": {
@@ -7370,7 +7370,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Arm",
+    "text": "arm",
     "gender": "c"
    },
    "nl": {
@@ -7407,7 +7407,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ryg",
+    "text": "ryg",
     "gender": "c"
    },
    "nl": {
@@ -7444,7 +7444,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Skæg",
+    "text": "skæg",
     "gender": "n"
    },
    "nl": {
@@ -7481,7 +7481,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bug",
+    "text": "bug",
     "gender": "c"
    },
    "nl": {
@@ -7518,7 +7518,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Blære",
+    "text": "blære",
     "gender": "c"
    },
    "nl": {
@@ -7555,7 +7555,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Blod",
+    "text": "blod",
     "gender": "n"
    },
    "nl": {
@@ -7592,7 +7592,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Krop",
+    "text": "krop",
     "gender": "c"
    },
    "nl": {
@@ -7629,7 +7629,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Knogle",
+    "text": "knogle",
     "gender": "c"
    },
    "nl": {
@@ -7666,7 +7666,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hjerne",
+    "text": "hjerne",
     "gender": "c"
    },
    "nl": {
@@ -7703,7 +7703,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ånde",
+    "text": "ånde",
     "gender": "c"
    },
    "nl": {
@@ -7740,7 +7740,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Læg",
+    "text": "læg",
     "gender": "c"
    },
    "nl": {
@@ -7777,7 +7777,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kind",
+    "text": "kind",
     "gender": "c"
    },
    "nl": {
@@ -7814,7 +7814,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Bryst",
+    "text": "bryst",
     "gender": "n"
    },
    "nl": {
@@ -7851,7 +7851,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hage",
+    "text": "hage",
     "gender": "c"
    },
    "nl": {
@@ -7888,7 +7888,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Forkølelse",
+    "text": "forkølelse",
     "gender": "c"
    },
    "nl": {
@@ -7925,7 +7925,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hoste",
+    "text": "hoste",
     "gender": "c"
    },
    "nl": {
@@ -7962,7 +7962,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Øre",
+    "text": "øre",
     "gender": "n"
    },
    "nl": {
@@ -7999,7 +7999,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Albue",
+    "text": "albue",
     "gender": "c"
    },
    "nl": {
@@ -8036,7 +8036,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Øje",
+    "text": "øje",
     "gender": "n"
    },
    "nl": {
@@ -8073,7 +8073,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Øjenbryn",
+    "text": "øjenbryn",
     "gender": "n"
    },
    "nl": {
@@ -8110,7 +8110,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Øjenlåg",
+    "text": "øjenlåg",
     "gender": "n"
    },
    "nl": {
@@ -8147,7 +8147,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Ansigt",
+    "text": "ansigt",
     "gender": "n"
    },
    "nl": {
@@ -8184,7 +8184,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Feber",
+    "text": "feber",
     "gender": "c"
    },
    "nl": {
@@ -8221,7 +8221,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Finger",
+    "text": "finger",
     "gender": "c"
    },
    "nl": {
@@ -8258,7 +8258,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Kød",
+    "text": "kød",
     "gender": "n"
    },
    "nl": {
@@ -8295,7 +8295,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fod",
+    "text": "fod",
     "gender": "c"
    },
    "nl": {
@@ -8332,7 +8332,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Pande",
+    "text": "pande",
     "gender": "c"
    },
    "nl": {
@@ -8369,7 +8369,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Tandkød",
+    "text": "tandkød",
     "gender": "n"
    },
    "nl": {
@@ -8406,7 +8406,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Hår",
+    "text": "hår",
     "gender": "n"
    },
    "nl": {
@@ -8443,7 +8443,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hånd",
+    "text": "hånd",
     "gender": "c"
    },
    "nl": {
@@ -8480,7 +8480,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Hoved",
+    "text": "hoved",
     "gender": "n"
    },
    "nl": {
@@ -8517,7 +8517,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hovedpine",
+    "text": "hovedpine",
     "gender": "c"
    },
    "nl": {
@@ -8554,7 +8554,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Hjerte",
+    "text": "hjerte",
     "gender": "n"
    },
    "nl": {
@@ -8591,7 +8591,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hæl",
+    "text": "hæl",
     "gender": "c"
    },
    "nl": {
@@ -8628,7 +8628,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hofte",
+    "text": "hofte",
     "gender": "c"
    },
    "nl": {
@@ -8665,7 +8665,7 @@
     "plural": true
    },
    "da": {
-    "text": "Involde",
+    "text": "involde",
     "plural": true
    },
    "nl": {
@@ -8703,7 +8703,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kæbe",
+    "text": "kæbe",
     "gender": "c"
    },
    "nl": {
@@ -8740,7 +8740,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Nyre",
+    "text": "nyre",
     "gender": "c"
    },
    "nl": {
@@ -8777,7 +8777,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Knæ",
+    "text": "knæ",
     "gender": "n"
    },
    "nl": {
@@ -8814,7 +8814,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Ben",
+    "text": "ben",
     "gender": "n"
    },
    "nl": {
@@ -8851,7 +8851,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Læbe",
+    "text": "læbe",
     "gender": "c"
    },
    "nl": {
@@ -8888,7 +8888,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Lever",
+    "text": "lever",
     "gender": "c"
    },
    "nl": {
@@ -8925,7 +8925,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Lunge",
+    "text": "lunge",
     "gender": "c"
    },
    "nl": {
@@ -8962,7 +8962,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Overskæg",
+    "text": "overskæg",
     "gender": "n"
    },
    "nl": {
@@ -8999,7 +8999,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Mund",
+    "text": "mund",
     "gender": "c"
    },
    "nl": {
@@ -9036,7 +9036,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Muskel",
+    "text": "muskel",
     "gender": "c"
    },
    "nl": {
@@ -9073,7 +9073,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Negl",
+    "text": "negl",
     "gender": "c"
    },
    "nl": {
@@ -9110,7 +9110,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hals",
+    "text": "hals",
     "gender": "c"
    },
    "nl": {
@@ -9147,7 +9147,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Nerve",
+    "text": "nerve",
     "gender": "c"
    },
    "nl": {
@@ -9184,7 +9184,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Næse",
+    "text": "næse",
     "gender": "c"
    },
    "nl": {
@@ -9221,7 +9221,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Smerte",
+    "text": "smerte",
     "gender": "c"
    },
    "nl": {
@@ -9258,7 +9258,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Ribben",
+    "text": "ribben",
     "gender": "n"
    },
    "nl": {
@@ -9295,7 +9295,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skulder",
+    "text": "skulder",
     "gender": "c"
    },
    "nl": {
@@ -9332,7 +9332,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hud",
+    "text": "hud",
     "gender": "c"
    },
    "nl": {
@@ -9369,7 +9369,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fodsål",
+    "text": "fodsål",
     "gender": "c"
    },
    "nl": {
@@ -9406,7 +9406,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Rygrad",
+    "text": "rygrad",
     "gender": "c"
    },
    "nl": {
@@ -9443,7 +9443,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Mave",
+    "text": "mave",
     "gender": "c"
    },
    "nl": {
@@ -9480,7 +9480,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tåre",
+    "text": "tåre",
     "gender": "c"
    },
    "nl": {
@@ -9517,7 +9517,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Lår",
+    "text": "lår",
     "gender": "n"
    },
    "nl": {
@@ -9555,7 +9555,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Strube",
+    "text": "strube",
     "gender": "c"
    },
    "nl": {
@@ -9592,7 +9592,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tommelfinger",
+    "text": "tommelfinger",
     "gender": "c"
    },
    "nl": {
@@ -9629,7 +9629,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tå",
+    "text": "tå",
     "gender": "c"
    },
    "nl": {
@@ -9666,7 +9666,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tunge",
+    "text": "tunge",
     "gender": "c"
    },
    "nl": {
@@ -9703,7 +9703,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tand",
+    "text": "tand",
     "gender": "c"
    },
    "nl": {
@@ -9740,7 +9740,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tandpine",
+    "text": "tandpine",
     "gender": "c"
    },
    "nl": {
@@ -9777,7 +9777,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Sår",
+    "text": "sår",
     "gender": "n"
    },
    "nl": {
@@ -9814,7 +9814,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Håndled",
+    "text": "håndled",
     "gender": "n"
    },
    "nl": {
@@ -9851,7 +9851,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Dyr",
+    "text": "dyr",
     "gender": "n"
    },
    "nl": {
@@ -9888,7 +9888,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Myre",
+    "text": "myre",
     "gender": "c"
    },
    "nl": {
@@ -9925,7 +9925,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Grævling",
+    "text": "grævling",
     "gender": "c"
    },
    "nl": {
@@ -9962,7 +9962,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Flagermus",
+    "text": "flagermus",
     "gender": "c"
    },
    "nl": {
@@ -9999,7 +9999,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Næb",
+    "text": "næb",
     "gender": "n"
    },
    "nl": {
@@ -10036,7 +10036,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bjørn",
+    "text": "bjørn",
     "gender": "c"
    },
    "nl": {
@@ -10073,7 +10073,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Bi",
+    "text": "bi",
     "gender": "c"
    },
    "nl": {
@@ -10110,7 +10110,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bille",
+    "text": "bille",
     "gender": "c"
    },
    "nl": {
@@ -10147,7 +10147,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fugl",
+    "text": "fugl",
     "gender": "c"
    },
    "nl": {
@@ -10184,7 +10184,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Solsort",
+    "text": "solsort",
     "gender": "c"
    },
    "nl": {
@@ -10221,7 +10221,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tyr",
+    "text": "tyr",
     "gender": "c"
    },
    "nl": {
@@ -10258,7 +10258,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sommerfugl",
+    "text": "sommerfugl",
     "gender": "c"
    },
    "nl": {
@@ -10295,7 +10295,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kalv",
+    "text": "kalv",
     "gender": "c"
    },
    "nl": {
@@ -10332,7 +10332,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Karpe",
+    "text": "karpe",
     "gender": "c"
    },
    "nl": {
@@ -10369,7 +10369,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kat",
+    "text": "kat",
     "gender": "c"
    },
    "nl": {
@@ -10406,7 +10406,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kålorm",
+    "text": "kålorm",
     "gender": "c"
    },
    "nl": {
@@ -10443,7 +10443,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Klo",
+    "text": "klo",
     "gender": "c"
    },
    "nl": {
@@ -10480,7 +10480,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hane",
+    "text": "hane",
     "gender": "c"
    },
    "nl": {
@@ -10517,7 +10517,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Torsk",
+    "text": "torsk",
     "gender": "c"
    },
    "nl": {
@@ -10554,7 +10554,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ko",
+    "text": "ko",
     "gender": "c"
    },
    "nl": {
@@ -10591,7 +10591,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Krabbe",
+    "text": "krabbe",
     "gender": "c"
    },
    "nl": {
@@ -10628,7 +10628,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Krebs",
+    "text": "krebs",
     "gender": "c"
    },
    "nl": {
@@ -10665,7 +10665,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Krage",
+    "text": "krage",
     "gender": "c"
    },
    "nl": {
@@ -10702,7 +10702,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Gøg",
+    "text": "gøg",
     "gender": "c"
    },
    "nl": {
@@ -10739,7 +10739,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hund",
+    "text": "hund",
     "gender": "c"
    },
    "nl": {
@@ -10776,7 +10776,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Æsel",
+    "text": "æsel",
     "gender": "n"
    },
    "nl": {
@@ -10813,7 +10813,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "And",
+    "text": "and",
     "gender": "c"
    },
    "nl": {
@@ -10850,7 +10850,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ørn",
+    "text": "ørn",
     "gender": "c"
    },
    "nl": {
@@ -10887,7 +10887,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ål",
+    "text": "ål",
     "gender": "c"
    },
    "nl": {
@@ -10924,7 +10924,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fjer",
+    "text": "fjer",
     "gender": "c"
    },
    "nl": {
@@ -10961,7 +10961,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Finne",
+    "text": "finne",
     "gender": "c"
    },
    "nl": {
@@ -10998,7 +10998,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fisk",
+    "text": "fisk",
     "gender": "c"
    },
    "nl": {
@@ -11035,7 +11035,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Loppe",
+    "text": "loppe",
     "gender": "c"
    },
    "nl": {
@@ -11072,7 +11072,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Flue",
+    "text": "flue",
     "gender": "c"
    },
    "nl": {
@@ -11109,7 +11109,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ræv",
+    "text": "ræv",
     "gender": "c"
    },
    "nl": {
@@ -11146,7 +11146,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Frø",
+    "text": "frø",
     "gender": "c"
    },
    "nl": {
@@ -11183,7 +11183,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Pels",
+    "text": "pels",
     "gender": "c"
    },
    "nl": {
@@ -11220,7 +11220,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Gælle",
+    "text": "gælle",
     "gender": "c"
    },
    "nl": {
@@ -11257,7 +11257,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Myg",
+    "text": "myg",
     "gender": "c"
    },
    "nl": {
@@ -11294,7 +11294,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ged",
+    "text": "ged",
     "gender": "c"
    },
    "nl": {
@@ -11331,7 +11331,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Gås",
+    "text": "gås",
     "gender": "c"
    },
    "nl": {
@@ -11368,7 +11368,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Græshoppe",
+    "text": "græshoppe",
     "gender": "c"
    },
    "nl": {
@@ -11405,7 +11405,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hare",
+    "text": "hare",
     "gender": "c"
    },
    "nl": {
@@ -11442,7 +11442,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Høne",
+    "text": "høne",
     "gender": "c"
    },
    "nl": {
@@ -11479,7 +11479,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hejre",
+    "text": "hejre",
     "gender": "c"
    },
    "nl": {
@@ -11516,7 +11516,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sild",
+    "text": "sild",
     "gender": "c"
    },
    "nl": {
@@ -11553,7 +11553,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hov",
+    "text": "hov",
     "gender": "c"
    },
    "nl": {
@@ -11590,7 +11590,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Horn",
+    "text": "horn",
     "gender": "n"
    },
    "nl": {
@@ -11627,7 +11627,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hest",
+    "text": "hest",
     "gender": "c"
    },
    "nl": {
@@ -11664,7 +11664,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Lam",
+    "text": "lam",
     "gender": "n"
    },
    "nl": {
@@ -11701,7 +11701,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Løve",
+    "text": "løve",
     "gender": "c"
    },
    "nl": {
@@ -11738,7 +11738,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hummer",
+    "text": "hummer",
     "gender": "c"
    },
    "nl": {
@@ -11775,7 +11775,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Lus",
+    "text": "lus",
     "gender": "c"
    },
    "nl": {
@@ -11812,7 +11812,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Makrel",
+    "text": "makrel",
     "gender": "c"
    },
    "nl": {
@@ -11849,7 +11849,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Muldvarp",
+    "text": "muldvarp",
     "gender": "c"
    },
    "nl": {
@@ -11886,7 +11886,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Abe",
+    "text": "abe",
     "gender": "c"
    },
    "nl": {
@@ -11923,7 +11923,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Møl",
+    "text": "møl",
     "gender": "n"
    },
    "nl": {
@@ -11960,7 +11960,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Mus",
+    "text": "mus",
     "gender": "c"
    },
    "nl": {
@@ -11997,7 +11997,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ugle",
+    "text": "ugle",
     "gender": "c"
    },
    "nl": {
@@ -12034,7 +12034,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Okse",
+    "text": "okse",
     "gender": "c"
    },
    "nl": {
@@ -12071,7 +12071,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Østers",
+    "text": "østers",
     "gender": "c"
    },
    "nl": {
@@ -12108,7 +12108,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Papegøje",
+    "text": "papegøje",
     "gender": "c"
    },
    "nl": {
@@ -12145,7 +12145,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Agerhøne",
+    "text": "agerhøne",
     "gender": "c"
    },
    "nl": {
@@ -12182,7 +12182,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Pote",
+    "text": "pote",
     "gender": "c"
    },
    "nl": {
@@ -12219,7 +12219,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Svin",
+    "text": "svin",
     "gender": "n"
    },
    "nl": {
@@ -12256,7 +12256,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Due",
+    "text": "due",
     "gender": "c"
    },
    "nl": {
@@ -12293,7 +12293,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Gedde",
+    "text": "gedde",
     "gender": "c"
    },
    "nl": {
@@ -12330,7 +12330,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Rødspætte",
+    "text": "rødspætte",
     "gender": "c"
    },
    "nl": {
@@ -12367,7 +12367,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kanin",
+    "text": "kanin",
     "gender": "c"
    },
    "nl": {
@@ -12404,7 +12404,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Rotte",
+    "text": "rotte",
     "gender": "c"
    },
    "nl": {
@@ -12441,7 +12441,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Laks",
+    "text": "laks",
     "gender": "c"
    },
    "nl": {
@@ -12478,7 +12478,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Skæl",
+    "text": "skæl",
     "gender": "n"
    },
    "nl": {
@@ -12515,7 +12515,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Måge",
+    "text": "måge",
     "gender": "c"
    },
    "nl": {
@@ -12552,7 +12552,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sæl",
+    "text": "sæl",
     "gender": "c"
    },
    "nl": {
@@ -12589,7 +12589,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Haj",
+    "text": "haj",
     "gender": "c"
    },
    "nl": {
@@ -12626,7 +12626,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Får",
+    "text": "får",
     "gender": "n"
    },
    "nl": {
@@ -12663,7 +12663,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Snegl",
+    "text": "snegl",
     "gender": "c"
    },
    "nl": {
@@ -12700,7 +12700,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Slange",
+    "text": "slange",
     "gender": "c"
    },
    "nl": {
@@ -12737,7 +12737,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tunge",
+    "text": "tunge",
     "gender": "c"
    },
    "nl": {
@@ -12774,7 +12774,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Spurv",
+    "text": "spurv",
     "gender": "c"
    },
    "nl": {
@@ -12811,7 +12811,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Edderkop",
+    "text": "edderkop",
     "gender": "c"
    },
    "nl": {
@@ -12848,7 +12848,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Stær",
+    "text": "stær",
     "gender": "c"
    },
    "nl": {
@@ -12885,7 +12885,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Stork",
+    "text": "stork",
     "gender": "c"
    },
    "nl": {
@@ -12922,7 +12922,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Svale",
+    "text": "svale",
     "gender": "c"
    },
    "nl": {
@@ -12959,7 +12959,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hale",
+    "text": "hale",
     "gender": "c"
    },
    "nl": {
@@ -12996,7 +12996,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tudse",
+    "text": "tudse",
     "gender": "c"
    },
    "nl": {
@@ -13033,7 +13033,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Forel",
+    "text": "forel",
     "gender": "c"
    },
    "nl": {
@@ -13070,7 +13070,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kalkun",
+    "text": "kalkun",
     "gender": "c"
    },
    "nl": {
@@ -13107,7 +13107,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hveps",
+    "text": "hveps",
     "gender": "c"
    },
    "nl": {
@@ -13144,7 +13144,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Væsel",
+    "text": "væsel",
     "gender": "c"
    },
    "nl": {
@@ -13181,7 +13181,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hval",
+    "text": "hval",
     "gender": "c"
    },
    "nl": {
@@ -13218,7 +13218,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Vinge",
+    "text": "vinge",
     "gender": "c"
    },
    "nl": {
@@ -13255,7 +13255,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ulv",
+    "text": "ulv",
     "gender": "c"
    },
    "nl": {
@@ -13292,7 +13292,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Orm",
+    "text": "orm",
     "gender": "c"
    },
    "nl": {
@@ -13329,7 +13329,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Æble",
+    "text": "æble",
     "gender": "n"
    },
    "nl": {
@@ -13366,7 +13366,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Æbletræ",
+    "text": "æbletræ",
     "gender": "n"
    },
    "nl": {
@@ -13403,7 +13403,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Abrikos",
+    "text": "abrikos",
     "gender": "c"
    },
    "nl": {
@@ -13440,7 +13440,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ask",
+    "text": "ask",
     "gender": "c"
    },
    "nl": {
@@ -13477,7 +13477,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bark",
+    "text": "bark",
     "gender": "c"
    },
    "nl": {
@@ -13514,7 +13514,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bøg",
+    "text": "bøg",
     "gender": "c"
    },
    "nl": {
@@ -13551,7 +13551,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Bær",
+    "text": "bær",
     "gender": "n"
    },
    "nl": {
@@ -13588,7 +13588,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Birk",
+    "text": "birk",
     "gender": "c"
    },
    "nl": {
@@ -13625,7 +13625,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Brombær",
+    "text": "brombær",
     "gender": "n"
    },
    "nl": {
@@ -13662,7 +13662,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Gren",
+    "text": "gren",
     "gender": "c"
    },
    "nl": {
@@ -13699,7 +13699,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Kirsebær",
+    "text": "kirsebær",
     "gender": "n"
    },
    "nl": {
@@ -13736,7 +13736,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kastanie",
+    "text": "kastanie",
     "gender": "c"
    },
    "nl": {
@@ -13773,7 +13773,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Ribs",
+    "text": "ribs",
     "gender": "n"
    },
    "nl": {
@@ -13810,7 +13810,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Elm",
+    "text": "elm",
     "gender": "c"
    },
    "nl": {
@@ -13847,7 +13847,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Figen",
+    "text": "figen",
     "gender": "c"
    },
    "nl": {
@@ -13884,7 +13884,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Gran",
+    "text": "gran",
     "gender": "c"
    },
    "nl": {
@@ -13921,7 +13921,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Frugt",
+    "text": "frugt",
     "gender": "c"
    },
    "nl": {
@@ -13958,7 +13958,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Stikkelsbær",
+    "text": "stikkelsbær",
     "gender": "n"
    },
    "nl": {
@@ -13995,7 +13995,7 @@
     "plural": true
    },
    "da": {
-    "text": "Vindruer",
+    "text": "vindruer",
     "plural": true
    },
    "nl": {
@@ -14033,7 +14033,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hasselnød",
+    "text": "hasselnød",
     "gender": "c"
    },
    "nl": {
@@ -14070,7 +14070,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kærne",
+    "text": "kærne",
     "gender": "c"
    },
    "nl": {
@@ -14107,7 +14107,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Lærk",
+    "text": "lærk",
     "gender": "c"
    },
    "nl": {
@@ -14144,7 +14144,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Blad",
+    "text": "blad",
     "gender": "n"
    },
    "nl": {
@@ -14181,7 +14181,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Citron",
+    "text": "citron",
     "gender": "c"
    },
    "nl": {
@@ -14218,7 +14218,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Lind",
+    "text": "lind",
     "gender": "c"
    },
    "nl": {
@@ -14255,7 +14255,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Eg",
+    "text": "eg",
     "gender": "c"
    },
    "nl": {
@@ -14292,7 +14292,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Appelsin",
+    "text": "appelsin",
     "gender": "c"
    },
    "nl": {
@@ -14329,7 +14329,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fersken",
+    "text": "fersken",
     "gender": "c"
    },
    "nl": {
@@ -14366,7 +14366,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Pære",
+    "text": "pære",
     "gender": "c"
    },
    "nl": {
@@ -14403,7 +14403,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fyr",
+    "text": "fyr",
     "gender": "c"
    },
    "nl": {
@@ -14440,7 +14440,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ananas",
+    "text": "ananas",
     "gender": "c"
    },
    "nl": {
@@ -14477,7 +14477,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Blomme",
+    "text": "blomme",
     "gender": "c"
    },
    "nl": {
@@ -14514,7 +14514,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Poppel",
+    "text": "poppel",
     "gender": "c"
    },
    "nl": {
@@ -14551,7 +14551,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Hindbær",
+    "text": "hindbær",
     "gender": "n"
    },
    "nl": {
@@ -14588,7 +14588,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Rod",
+    "text": "rod",
     "gender": "c"
    },
    "nl": {
@@ -14625,7 +14625,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Jordbær",
+    "text": "jordbær",
     "gender": "n"
    },
    "nl": {
@@ -14662,7 +14662,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Træ",
+    "text": "træ",
     "gender": "n"
    },
    "nl": {
@@ -14699,7 +14699,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Stamme",
+    "text": "stamme",
     "gender": "c"
    },
    "nl": {
@@ -14736,7 +14736,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Vinstok",
+    "text": "vinstok",
     "gender": "c"
    },
    "nl": {
@@ -14773,7 +14773,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Valnød",
+    "text": "valnød",
     "gender": "c"
    },
    "nl": {
@@ -14810,7 +14810,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Pil",
+    "text": "pil",
     "gender": "c"
    },
    "nl": {
@@ -14847,7 +14847,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Asparges",
+    "text": "asparges",
     "gender": "c"
    },
    "nl": {
@@ -14884,7 +14884,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Byg",
+    "text": "byg",
     "gender": "c"
    },
    "nl": {
@@ -14921,7 +14921,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bønne",
+    "text": "bønne",
     "gender": "c"
    },
    "nl": {
@@ -14958,7 +14958,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Rosenkål",
+    "text": "rosenkål",
     "gender": "c"
    },
    "nl": {
@@ -14996,7 +14996,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kål",
+    "text": "kål",
     "gender": "c"
    },
    "nl": {
@@ -15033,7 +15033,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Gulerod",
+    "text": "gulerod",
     "gender": "c"
    },
    "nl": {
@@ -15070,7 +15070,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Blomkål",
+    "text": "blomkål",
     "gender": "c"
    },
    "nl": {
@@ -15107,7 +15107,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Agurk",
+    "text": "agurk",
     "gender": "c"
    },
    "nl": {
@@ -15144,7 +15144,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hvidløg",
+    "text": "hvidløg",
     "gender": "n"
    },
    "nl": {
@@ -15181,7 +15181,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Peberrod",
+    "text": "peberrod",
     "gender": "c"
    },
    "nl": {
@@ -15218,7 +15218,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Linse",
+    "text": "linse",
     "gender": "c"
    },
    "nl": {
@@ -15255,7 +15255,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Salat",
+    "text": "salat",
     "gender": "c"
    },
    "nl": {
@@ -15292,7 +15292,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Mynte",
+    "text": "mynte",
     "gender": "c"
    },
    "nl": {
@@ -15329,7 +15329,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Svamp",
+    "text": "svamp",
     "gender": "c"
    },
    "nl": {
@@ -15366,7 +15366,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Havre",
+    "text": "havre",
     "gender": "c"
    },
    "nl": {
@@ -15403,7 +15403,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Løg",
+    "text": "løg",
     "gender": "n"
    },
    "nl": {
@@ -15440,7 +15440,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Persille",
+    "text": "persille",
     "gender": "c"
    },
    "nl": {
@@ -15477,7 +15477,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ært",
+    "text": "ært",
     "gender": "c"
    },
    "nl": {
@@ -15514,7 +15514,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kartoffel",
+    "text": "kartoffel",
     "gender": "c"
    },
    "nl": {
@@ -15551,7 +15551,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Radise",
+    "text": "radise",
     "gender": "c"
    },
    "nl": {
@@ -15588,7 +15588,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Ris",
+    "text": "ris",
     "gender": "c"
    },
    "nl": {
@@ -15625,7 +15625,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Rug",
+    "text": "rug",
     "gender": "c"
    },
    "nl": {
@@ -15662,7 +15662,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Spinat",
+    "text": "spinat",
     "gender": "c"
    },
    "nl": {
@@ -15699,7 +15699,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Stilk",
+    "text": "stilk",
     "gender": "c"
    },
    "nl": {
@@ -15736,7 +15736,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Roe",
+    "text": "roe",
     "gender": "c"
    },
    "nl": {
@@ -15773,7 +15773,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Hvede",
+    "text": "hvede",
     "gender": "c"
    },
    "nl": {
@@ -15810,7 +15810,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Legering",
+    "text": "legering",
     "gender": "c"
    },
    "nl": {
@@ -15847,7 +15847,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Messing",
+    "text": "messing",
     "gender": "n"
    },
    "nl": {
@@ -15884,7 +15884,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Mursten",
+    "text": "mursten",
     "gender": "c"
    },
    "nl": {
@@ -15921,7 +15921,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Cement",
+    "text": "cement",
     "gender": "c"
    },
    "nl": {
@@ -15958,7 +15958,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kridt",
+    "text": "kridt",
     "gender": "n"
    },
    "nl": {
@@ -15995,7 +15995,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ler",
+    "text": "ler",
     "gender": "n"
    },
    "nl": {
@@ -16032,7 +16032,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Kul",
+    "text": "kul",
     "gender": "n"
    },
    "nl": {
@@ -16069,7 +16069,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Beton",
+    "text": "beton",
     "gender": "c"
    },
    "nl": {
@@ -16106,7 +16106,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kobber",
+    "text": "kobber",
     "gender": "n"
    },
    "nl": {
@@ -16143,7 +16143,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Glas",
+    "text": "glas",
     "gender": "n"
    },
    "nl": {
@@ -16180,7 +16180,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Guld",
+    "text": "guld",
     "gender": "n"
    },
    "nl": {
@@ -16217,7 +16217,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Jern",
+    "text": "jern",
     "gender": "n"
    },
    "nl": {
@@ -16254,7 +16254,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Bly",
+    "text": "bly",
     "gender": "n"
    },
    "nl": {
@@ -16291,7 +16291,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Læder",
+    "text": "læder",
     "gender": "n"
    },
    "nl": {
@@ -16328,7 +16328,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kalk",
+    "text": "kalk",
     "gender": "c"
    },
    "nl": {
@@ -16365,7 +16365,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Marmor",
+    "text": "marmor",
     "gender": "n"
    },
    "nl": {
@@ -16402,7 +16402,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Kviksølv",
+    "text": "kviksølv",
     "gender": "n"
    },
    "nl": {
@@ -16439,7 +16439,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Metal",
+    "text": "metal",
     "gender": "n"
    },
    "nl": {
@@ -16476,7 +16476,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Gummi",
+    "text": "gummi",
     "gender": "c"
    },
    "nl": {
@@ -16513,7 +16513,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Sølv",
+    "text": "sølv",
     "gender": "n"
    },
    "nl": {
@@ -16550,7 +16550,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Stål",
+    "text": "stål",
     "gender": "n"
    },
    "nl": {
@@ -16587,7 +16587,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sten",
+    "text": "sten",
     "gender": "c"
    },
    "nl": {
@@ -16624,7 +16624,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tjære",
+    "text": "tjære",
     "gender": "c"
    },
    "nl": {
@@ -16661,7 +16661,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Tin",
+    "text": "tin",
     "gender": "n"
    },
    "nl": {
@@ -16698,7 +16698,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Træ",
+    "text": "træ",
     "gender": "n"
    },
    "nl": {
@@ -16735,7 +16735,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Lade",
+    "text": "lade",
     "gender": "c"
    },
    "nl": {
@@ -16772,7 +16772,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kaserne",
+    "text": "kaserne",
     "gender": "c"
    },
    "nl": {
@@ -16809,7 +16809,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bro",
+    "text": "bro",
     "gender": "c"
    },
    "nl": {
@@ -16846,7 +16846,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bygning",
+    "text": "bygning",
     "gender": "c"
    },
    "nl": {
@@ -16883,7 +16883,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Slot",
+    "text": "slot",
     "gender": "n"
    },
    "nl": {
@@ -16920,7 +16920,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Katedral",
+    "text": "katedral",
     "gender": "c"
    },
    "nl": {
@@ -16957,7 +16957,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kirkegård",
+    "text": "kirkegård",
     "gender": "c"
    },
    "nl": {
@@ -16994,7 +16994,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kirke",
+    "text": "kirke",
     "gender": "c"
    },
    "nl": {
@@ -17031,7 +17031,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Biograf",
+    "text": "biograf",
     "gender": "c"
    },
    "nl": {
@@ -17068,7 +17068,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Konsulat",
+    "text": "konsulat",
     "gender": "n"
    },
    "nl": {
@@ -17105,7 +17105,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fabrik",
+    "text": "fabrik",
     "gender": "c"
    },
    "nl": {
@@ -17142,7 +17142,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bondegård",
+    "text": "bondegård",
     "gender": "c"
    },
    "nl": {
@@ -17179,7 +17179,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Springvand",
+    "text": "springvand",
     "gender": "n"
    },
    "nl": {
@@ -17216,7 +17216,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Hospital",
+    "text": "hospital",
     "gender": "n"
    },
    "nl": {
@@ -17253,7 +17253,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hytte",
+    "text": "hytte",
     "gender": "c"
    },
    "nl": {
@@ -17290,7 +17290,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Kro",
+    "text": "kro",
     "gender": "c"
    },
    "nl": {
@@ -17328,7 +17328,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Stræde",
+    "text": "stræde",
     "gender": "n"
    },
    "nl": {
@@ -17365,7 +17365,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Legation",
+    "text": "legation",
     "gender": "c"
    },
    "nl": {
@@ -17402,7 +17402,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Bibliotek",
+    "text": "bibliotek",
     "gender": "c"
    },
    "nl": {
@@ -17439,7 +17439,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Marked",
+    "text": "marked",
     "gender": "n"
    },
    "nl": {
@@ -17476,7 +17476,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Monument",
+    "text": "monument",
     "gender": "n"
    },
    "nl": {
@@ -17514,7 +17514,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sti",
+    "text": "sti",
     "gender": "c"
    },
    "nl": {
@@ -17552,7 +17552,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fortov",
+    "text": "fortov",
     "gender": "n"
    },
    "nl": {
@@ -17589,7 +17589,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Politistation",
+    "text": "politistation",
     "gender": "c"
    },
    "nl": {
@@ -17626,7 +17626,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Havn",
+    "text": "havn",
     "gender": "c"
    },
    "nl": {
@@ -17663,7 +17663,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Fængsel",
+    "text": "fængsel",
     "gender": "n"
    },
    "nl": {
@@ -17700,7 +17700,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Toilet",
+    "text": "toilet",
     "gender": "n"
    },
    "nl": {
@@ -17738,7 +17738,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Landevej",
+    "text": "landevej",
     "gender": "c"
    },
    "nl": {
@@ -17775,7 +17775,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skole",
+    "text": "skole",
     "gender": "c"
    },
    "nl": {
@@ -17812,7 +17812,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Plads",
+    "text": "plads",
     "gender": "c"
    },
    "nl": {
@@ -17849,7 +17849,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Gade",
+    "text": "gade",
     "gender": "c"
    },
    "nl": {
@@ -17886,7 +17886,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Forstad",
+    "text": "forstad",
     "gender": "c"
    },
    "nl": {
@@ -17923,7 +17923,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Teater",
+    "text": "teater",
     "gender": "n"
    },
    "nl": {
@@ -17960,7 +17960,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Tårn",
+    "text": "tårn",
     "gender": "n"
    },
    "nl": {
@@ -17997,7 +17997,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "By",
+    "text": "by",
     "gender": "c"
    },
    "nl": {
@@ -18034,7 +18034,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Rådhus",
+    "text": "rådhus",
     "gender": "n"
    },
    "nl": {
@@ -18071,7 +18071,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Universitet",
+    "text": "universitet",
     "gender": "n"
    },
    "nl": {
@@ -18108,7 +18108,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Landsby",
+    "text": "landsby",
     "gender": "c"
    },
    "nl": {
@@ -18145,7 +18145,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fødsel",
+    "text": "fødsel",
     "gender": "c"
    },
    "nl": {
@@ -18182,7 +18182,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Dreng",
+    "text": "dreng",
     "gender": "c"
    },
    "nl": {
@@ -18219,7 +18219,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bror",
+    "text": "bror",
     "gender": "c"
    },
    "nl": {
@@ -18256,7 +18256,7 @@
     "plural": true
    },
    "da": {
-    "text": "Søskende",
+    "text": "søskende",
     "plural": true
    },
    "nl": {
@@ -18294,7 +18294,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Barn",
+    "text": "barn",
     "gender": "n"
    },
    "nl": {
@@ -18331,7 +18331,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Fornavn",
+    "text": "fornavn",
     "gender": "n"
    },
    "nl": {
@@ -18369,7 +18369,7 @@
     "note": "m & f"
    },
    "da": {
-    "text": "Fætter",
+    "text": "fætter",
     "gender": "c",
     "note": "male"
    },
@@ -18409,7 +18409,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Datter",
+    "text": "datter",
     "gender": "c"
    },
    "nl": {
@@ -18446,7 +18446,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Død",
+    "text": "død",
     "gender": "c"
    },
    "nl": {
@@ -18483,7 +18483,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skilsmisse",
+    "text": "skilsmisse",
     "gender": "c"
    },
    "nl": {
@@ -18520,7 +18520,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Familie",
+    "text": "familie",
     "gender": "c"
    },
    "nl": {
@@ -18557,7 +18557,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Far",
+    "text": "far",
     "gender": "c"
    },
    "nl": {
@@ -18594,7 +18594,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Herre",
+    "text": "herre",
     "gender": "c"
    },
    "nl": {
@@ -18631,7 +18631,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Pige",
+    "text": "pige",
     "gender": "c"
    },
    "nl": {
@@ -18669,7 +18669,7 @@
     "note": "patern."
    },
    "da": {
-    "text": "Bedstefar",
+    "text": "bedstefar",
     "gender": "c"
    },
    "nl": {
@@ -18707,7 +18707,7 @@
     "note": "matern."
    },
    "da": {
-    "text": "Bedstemor",
+    "text": "bedstemor",
     "gender": "c"
    },
    "nl": {
@@ -18744,7 +18744,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Mand",
+    "text": "mand",
     "gender": "c"
    },
    "nl": {
@@ -18781,7 +18781,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Dame",
+    "text": "dame",
     "gender": "c"
    },
    "nl": {
@@ -18818,7 +18818,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Mand",
+    "text": "mand",
     "gender": "c"
    },
    "nl": {
@@ -18855,7 +18855,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Ægteskab",
+    "text": "ægteskab",
     "gender": "n"
    },
    "nl": {
@@ -18892,7 +18892,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Mor",
+    "text": "mor",
     "gender": "c"
    },
    "nl": {
@@ -18929,7 +18929,7 @@
     "plural": true
    },
    "da": {
-    "text": "Forældre",
+    "text": "forældre",
     "plural": true
    },
    "nl": {
@@ -18967,7 +18967,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Slægtning",
+    "text": "slægtning",
     "gender": "c"
    },
    "nl": {
@@ -19004,7 +19004,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Søster",
+    "text": "søster",
     "gender": "c"
    },
    "nl": {
@@ -19041,7 +19041,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Søn",
+    "text": "søn",
     "gender": "c"
    },
    "nl": {
@@ -19078,7 +19078,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Efternavn",
+    "text": "efternavn",
     "gender": "n"
    },
    "nl": {
@@ -19115,7 +19115,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tvilling",
+    "text": "tvilling",
     "gender": "c"
    },
    "nl": {
@@ -19152,7 +19152,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kone",
+    "text": "kone",
     "gender": "c"
    },
    "nl": {
@@ -19189,7 +19189,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kvinde",
+    "text": "kvinde",
     "gender": "c"
    },
    "nl": {
@@ -19226,7 +19226,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Bælte",
+    "text": "bælte",
     "gender": "n"
    },
    "nl": {
@@ -19263,7 +19263,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Støvle",
+    "text": "støvle",
     "gender": "c"
    },
    "nl": {
@@ -19301,7 +19301,7 @@
     "plural": true
    },
    "da": {
-    "text": "Seler",
+    "text": "seler",
     "plural": true
    },
    "nl": {
@@ -19339,7 +19339,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Børste",
+    "text": "børste",
     "gender": "c"
    },
    "nl": {
@@ -19376,7 +19376,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Knap",
+    "text": "knap",
     "gender": "c"
    },
    "nl": {
@@ -19413,7 +19413,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kasket",
+    "text": "kasket",
     "gender": "c"
    },
    "nl": {
@@ -19450,7 +19450,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Cigar",
+    "text": "cigar",
     "gender": "c"
    },
    "nl": {
@@ -19487,7 +19487,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Cigaret",
+    "text": "cigaret",
     "gender": "c"
    },
    "nl": {
@@ -19524,7 +19524,7 @@
     "plural": true
    },
    "da": {
-    "text": "Tøj",
+    "text": "tøj",
     "gender": "n"
    },
    "nl": {
@@ -19562,7 +19562,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Jakke",
+    "text": "jakke",
     "gender": "c"
    },
    "nl": {
@@ -19599,7 +19599,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Krave",
+    "text": "krave",
     "gender": "c"
    },
    "nl": {
@@ -19636,7 +19636,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kam",
+    "text": "kam",
     "gender": "c"
    },
    "nl": {
@@ -19673,7 +19673,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bomuld",
+    "text": "bomuld",
     "gender": "n"
    },
    "nl": {
@@ -19711,7 +19711,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Vat",
+    "text": "vat",
     "gender": "n"
    },
    "nl": {
@@ -19748,7 +19748,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kjole",
+    "text": "kjole",
     "gender": "c"
    },
    "nl": {
@@ -19785,7 +19785,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Mode",
+    "text": "mode",
     "gender": "c"
    },
    "nl": {
@@ -19822,7 +19822,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Handske",
+    "text": "handske",
     "gender": "c"
    },
    "nl": {
@@ -19859,7 +19859,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Lommetørklæde",
+    "text": "lommetørklæde",
     "gender": "n"
    },
    "nl": {
@@ -19896,7 +19896,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hat",
+    "text": "hat",
     "gender": "c"
    },
    "nl": {
@@ -19933,7 +19933,7 @@
     "plural": true
    },
    "da": {
-    "text": "Trusser",
+    "text": "trusser",
     "plural": true
    },
    "nl": {
@@ -19970,7 +19970,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tændstik",
+    "text": "tændstik",
     "gender": "c"
    },
    "nl": {
@@ -20007,7 +20007,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Nål",
+    "text": "nål",
     "gender": "c"
    },
    "nl": {
@@ -20044,7 +20044,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Frakke",
+    "text": "frakke",
     "gender": "c"
    },
    "nl": {
@@ -20082,7 +20082,7 @@
     "plural": true
    },
    "da": {
-    "text": "Underbukser",
+    "text": "underbukser",
     "plural": true
    },
    "nl": {
@@ -20119,7 +20119,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Underkjole",
+    "text": "underkjole",
     "gender": "c"
    },
    "nl": {
@@ -20156,7 +20156,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Knappenål",
+    "text": "knappenål",
     "gender": "c"
    },
    "nl": {
@@ -20193,7 +20193,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Pibe",
+    "text": "pibe",
     "gender": "c"
    },
    "nl": {
@@ -20230,7 +20230,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Lomme",
+    "text": "lomme",
     "gender": "c"
    },
    "nl": {
@@ -20267,7 +20267,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sikkerhedsnål",
+    "text": "sikkerhedsnål",
     "gender": "c"
    },
    "nl": {
@@ -20304,7 +20304,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skjorte",
+    "text": "skjorte",
     "gender": "c"
    },
    "nl": {
@@ -20341,7 +20341,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sko",
+    "text": "sko",
     "gender": "c"
    },
    "nl": {
@@ -20378,7 +20378,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Skobånd",
+    "text": "skobånd",
     "gender": "n"
    },
    "nl": {
@@ -20415,7 +20415,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Silke",
+    "text": "silke",
     "gender": "c"
    },
    "nl": {
@@ -20452,7 +20452,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Nederdel",
+    "text": "nederdel",
     "gender": "c"
    },
    "nl": {
@@ -20489,7 +20489,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ærme",
+    "text": "ærme",
     "gender": "n"
    },
    "nl": {
@@ -20526,7 +20526,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tøffel",
+    "text": "tøffel",
     "gender": "c"
    },
    "nl": {
@@ -20563,7 +20563,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sæbe",
+    "text": "sæbe",
     "gender": "c"
    },
    "nl": {
@@ -20600,7 +20600,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sok",
+    "text": "sok",
     "gender": "c"
    },
    "nl": {
@@ -20637,7 +20637,7 @@
     "plural": true
    },
    "da": {
-    "text": "Briller",
+    "text": "briller",
     "plural": true
    },
    "nl": {
@@ -20676,7 +20676,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Svamp",
+    "text": "svamp",
     "gender": "c"
    },
    "nl": {
@@ -20713,7 +20713,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Stok",
+    "text": "stok",
     "gender": "c"
    },
    "nl": {
@@ -20750,7 +20750,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Strømpe",
+    "text": "strømpe",
     "gender": "c"
    },
    "nl": {
@@ -20787,7 +20787,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tråd",
+    "text": "tråd",
     "gender": "c"
    },
    "nl": {
@@ -20824,7 +20824,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Slips",
+    "text": "slips",
     "gender": "c"
    },
    "nl": {
@@ -20861,7 +20861,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tandbørste",
+    "text": "tandbørste",
     "gender": "c"
    },
    "nl": {
@@ -20898,7 +20898,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tandpasta",
+    "text": "tandpasta",
     "gender": "c"
    },
    "nl": {
@@ -20935,7 +20935,7 @@
     "plural": true
    },
    "da": {
-    "text": "Bukser",
+    "text": "bukser",
     "plural": true
    },
    "nl": {
@@ -20972,7 +20972,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Paraply",
+    "text": "paraply",
     "gender": "c"
    },
    "nl": {
@@ -21009,7 +21009,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Undertrøje",
+    "text": "undertrøje",
     "gender": "c"
    },
    "nl": {
@@ -21046,7 +21046,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Vest",
+    "text": "vest",
     "gender": "c"
    },
    "nl": {
@@ -21083,7 +21083,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ur",
+    "text": "ur",
     "gender": "n"
    },
    "nl": {
@@ -21120,7 +21120,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Uld",
+    "text": "uld",
     "gender": "c"
    },
    "nl": {
@@ -21157,7 +21157,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Vækkeur",
+    "text": "vækkeur",
     "gender": "n"
    },
    "nl": {
@@ -21194,7 +21194,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Lænestol",
+    "text": "lænestol",
     "gender": "c"
    },
    "nl": {
@@ -21231,7 +21231,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Aske",
+    "text": "aske",
     "gender": "c"
    },
    "nl": {
@@ -21268,7 +21268,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Askebæger",
+    "text": "askebæger",
     "gender": "n"
    },
    "nl": {
@@ -21305,7 +21305,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Balkon",
+    "text": "balkon",
     "gender": "c"
    },
    "nl": {
@@ -21342,7 +21342,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kurv",
+    "text": "kurv",
     "gender": "c"
    },
    "nl": {
@@ -21379,7 +21379,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Bad",
+    "text": "bad",
     "gender": "n"
    },
    "nl": {
@@ -21416,7 +21416,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Seng",
+    "text": "seng",
     "gender": "c"
    },
    "nl": {
@@ -21453,7 +21453,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Soveværelse",
+    "text": "soveværelse",
     "gender": "n"
    },
    "nl": {
@@ -21491,7 +21491,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Klokke",
+    "text": "klokke",
     "gender": "c"
    },
    "nl": {
@@ -21528,7 +21528,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tæppe",
+    "text": "tæppe",
     "gender": "n"
    },
    "nl": {
@@ -21566,7 +21566,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Rullegardin",
+    "text": "rullegardin",
     "gender": "n"
    },
    "nl": {
@@ -21604,7 +21604,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kiste",
+    "text": "kiste",
     "gender": "c"
    },
    "nl": {
@@ -21641,7 +21641,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kost",
+    "text": "kost",
     "gender": "c"
    },
    "nl": {
@@ -21678,7 +21678,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Spand",
+    "text": "spand",
     "gender": "c"
    },
    "nl": {
@@ -21715,7 +21715,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Lys",
+    "text": "lys",
     "gender": "n"
    },
    "nl": {
@@ -21752,7 +21752,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tæppe",
+    "text": "tæppe",
     "gender": "n"
    },
    "nl": {
@@ -21789,7 +21789,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Loft",
+    "text": "loft",
     "gender": "n"
    },
    "nl": {
@@ -21826,7 +21826,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kælder",
+    "text": "kælder",
     "gender": "c"
    },
    "nl": {
@@ -21863,7 +21863,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Stol",
+    "text": "stol",
     "gender": "c"
    },
    "nl": {
@@ -21900,7 +21900,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Natpotte",
+    "text": "natpotte",
     "gender": "c"
    },
    "nl": {
@@ -21937,7 +21937,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skorsten",
+    "text": "skorsten",
     "gender": "c"
    },
    "nl": {
@@ -21974,7 +21974,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Hjørne",
+    "text": "hjørne",
     "gender": "n"
    },
    "nl": {
@@ -22011,7 +22011,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Skab",
+    "text": "skab",
     "gender": "n"
    },
    "nl": {
@@ -22048,7 +22048,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Gardin",
+    "text": "gardin",
     "gender": "n"
    },
    "nl": {
@@ -22085,7 +22085,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Pude",
+    "text": "pude",
     "gender": "c"
    },
    "nl": {
@@ -22122,7 +22122,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Dør",
+    "text": "dør",
     "gender": "c"
    },
    "nl": {
@@ -22159,7 +22159,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skuffe",
+    "text": "skuffe",
     "gender": "c"
    },
    "nl": {
@@ -22196,7 +22196,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ild",
+    "text": "ild",
     "gender": "c"
    },
    "nl": {
@@ -22233,7 +22233,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Flamme",
+    "text": "flamme",
     "gender": "c"
    },
    "nl": {
@@ -22270,7 +22270,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Lejlighed",
+    "text": "lejlighed",
     "gender": "c"
    },
    "nl": {
@@ -22307,7 +22307,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Gulv",
+    "text": "gulv",
     "gender": "n"
    },
    "nl": {
@@ -22344,7 +22344,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Blomst",
+    "text": "blomst",
     "gender": "c"
    },
    "nl": {
@@ -22381,7 +22381,7 @@
     "plural": true
    },
    "da": {
-    "text": "Møbler",
+    "text": "møbler",
     "plural": true
    },
    "nl": {
@@ -22419,7 +22419,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Have",
+    "text": "have",
     "gender": "c"
    },
    "nl": {
@@ -22456,7 +22456,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Stueetage",
+    "text": "stueetage",
     "gender": "c"
    },
    "nl": {
@@ -22493,7 +22493,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Arnested",
+    "text": "arnested",
     "gender": "n"
    },
    "nl": {
@@ -22530,7 +22530,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Hus",
+    "text": "hus",
     "gender": "n"
    },
    "nl": {
@@ -22568,7 +22568,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Strygejern",
+    "text": "strygejern",
     "gender": "n"
    },
    "nl": {
@@ -22605,7 +22605,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Nøgle",
+    "text": "nøgle",
     "gender": "c"
    },
    "nl": {
@@ -22642,7 +22642,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Køkken",
+    "text": "køkken",
     "gender": "n"
    },
    "nl": {
@@ -22679,7 +22679,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Lampe",
+    "text": "lampe",
     "gender": "c"
    },
    "nl": {
@@ -22717,7 +22717,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Toilet",
+    "text": "toilet",
     "gender": "n"
    },
    "nl": {
@@ -22754,7 +22754,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Lås",
+    "text": "lås",
     "gender": "c"
    },
    "nl": {
@@ -22791,7 +22791,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Madras",
+    "text": "madras",
     "gender": "c"
    },
    "nl": {
@@ -22828,7 +22828,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sprit",
+    "text": "sprit",
     "gender": "c"
    },
    "nl": {
@@ -22865,7 +22865,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Spejl",
+    "text": "spejl",
     "gender": "n"
    },
    "nl": {
@@ -22902,7 +22902,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ovn",
+    "text": "ovn",
     "gender": "c"
    },
    "nl": {
@@ -22939,7 +22939,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Spisekammer",
+    "text": "spisekammer",
     "gender": "n"
    },
    "nl": {
@@ -22976,7 +22976,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Papirkurv",
+    "text": "papirkurv",
     "gender": "c"
    },
    "nl": {
@@ -23014,7 +23014,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Petroleum",
+    "text": "petroleum",
     "gender": "c"
    },
    "nl": {
@@ -23051,7 +23051,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Billede",
+    "text": "billede",
     "gender": "n"
    },
    "nl": {
@@ -23088,7 +23088,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Pude",
+    "text": "pude",
     "gender": "c"
    },
    "nl": {
@@ -23126,7 +23126,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Rør",
+    "text": "rør",
     "gender": "n"
    },
    "nl": {
@@ -23163,7 +23163,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Tag",
+    "text": "tag",
     "gender": "n"
    },
    "nl": {
@@ -23200,7 +23200,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Værelse",
+    "text": "værelse",
     "gender": "n"
    },
    "nl": {
@@ -23237,7 +23237,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Vægt",
+    "text": "vægt",
     "gender": "c"
    },
    "nl": {
@@ -23274,7 +23274,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Lagen",
+    "text": "lagen",
     "gender": "n"
    },
    "nl": {
@@ -23311,7 +23311,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skovl",
+    "text": "skovl",
     "gender": "c"
    },
    "nl": {
@@ -23348,7 +23348,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Røg",
+    "text": "røg",
     "gender": "c"
    },
    "nl": {
@@ -23385,7 +23385,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Trappe",
+    "text": "trappe",
     "gender": "c"
    },
    "nl": {
@@ -23422,7 +23422,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Damp",
+    "text": "damp",
     "gender": "c"
    },
    "nl": {
@@ -23459,7 +23459,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Etage",
+    "text": "etage",
     "gender": "c"
    },
    "nl": {
@@ -23496,7 +23496,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Bord",
+    "text": "bord",
     "gender": "n"
    },
    "nl": {
@@ -23533,7 +23533,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hane",
+    "text": "hane",
     "gender": "c"
    },
    "nl": {
@@ -23570,7 +23570,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Håndklæde",
+    "text": "håndklæde",
     "gender": "n"
    },
    "nl": {
@@ -23608,7 +23608,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Mur",
+    "text": "mur",
     "gender": "c"
    },
    "nl": {
@@ -23646,7 +23646,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Væg",
+    "text": "væg",
     "gender": "c"
    },
    "nl": {
@@ -23683,7 +23683,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Vindue",
+    "text": "vindue",
     "gender": "n"
    },
    "nl": {
@@ -23720,7 +23720,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Gård",
+    "text": "gård",
     "gender": "c"
    },
    "nl": {
@@ -23757,7 +23757,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Bacon",
+    "text": "bacon",
     "gender": "c"
    },
    "nl": {
@@ -23794,7 +23794,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Oksekød",
+    "text": "oksekød",
     "gender": "n"
    },
    "nl": {
@@ -23831,7 +23831,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Øl",
+    "text": "øl",
     "gender": "n"
    },
    "nl": {
@@ -23868,7 +23868,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Drik",
+    "text": "drik",
     "gender": "c"
    },
    "nl": {
@@ -23905,7 +23905,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Cognac",
+    "text": "cognac",
     "gender": "c"
    },
    "nl": {
@@ -23942,7 +23942,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Brød",
+    "text": "brød",
     "gender": "n"
    },
    "nl": {
@@ -23979,7 +23979,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Morgenmad",
+    "text": "morgenmad",
     "gender": "c"
    },
    "nl": {
@@ -24016,7 +24016,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Smør",
+    "text": "smør",
     "gender": "n"
    },
    "nl": {
@@ -24053,7 +24053,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kage",
+    "text": "kage",
     "gender": "c"
    },
    "nl": {
@@ -24090,7 +24090,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ost",
+    "text": "ost",
     "gender": "c"
    },
    "nl": {
@@ -24127,7 +24127,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kylling",
+    "text": "kylling",
     "gender": "c"
    },
    "nl": {
@@ -24164,7 +24164,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Æblevin",
+    "text": "æblevin",
     "gender": "n"
    },
    "nl": {
@@ -24201,7 +24201,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Kaffe",
+    "text": "kaffe",
     "gender": "c"
    },
    "nl": {
@@ -24238,7 +24238,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fløde",
+    "text": "fløde",
     "gender": "c"
    },
    "nl": {
@@ -24275,7 +24275,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Flødeskum",
+    "text": "flødeskum",
     "gender": "n"
    },
    "nl": {
@@ -24312,7 +24312,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Æg",
+    "text": "æg",
     "gender": "n"
    },
    "nl": {
@@ -24349,7 +24349,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "kogt Æg",
+    "text": "kogt æg",
     "gender": "n"
    },
    "nl": {
@@ -24385,7 +24385,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Spejlæg",
+    "text": "spejlæg",
     "gender": "c"
    },
    "nl": {
@@ -24422,7 +24422,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Aftensmad",
+    "text": "aftensmad",
     "gender": "c"
    },
    "nl": {
@@ -24459,7 +24459,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Fedt",
+    "text": "fedt",
     "gender": "n"
    },
    "nl": {
@@ -24496,7 +24496,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Mel",
+    "text": "mel",
     "gender": "n"
    },
    "nl": {
@@ -24533,7 +24533,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skinke",
+    "text": "skinke",
     "gender": "c"
    },
    "nl": {
@@ -24570,7 +24570,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Honning",
+    "text": "honning",
     "gender": "c"
    },
    "nl": {
@@ -24607,7 +24607,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Is",
+    "text": "is",
     "gender": "c"
    },
    "nl": {
@@ -24644,7 +24644,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Syltetøj",
+    "text": "syltetøj",
     "gender": "n"
    },
    "nl": {
@@ -24681,7 +24681,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Kød",
+    "text": "kød",
     "gender": "n"
    },
    "nl": {
@@ -24718,7 +24718,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Middag",
+    "text": "middag",
     "gender": "c"
    },
    "nl": {
@@ -24755,7 +24755,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Mælk",
+    "text": "mælk",
     "gender": "c"
    },
    "nl": {
@@ -24792,7 +24792,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sennep",
+    "text": "sennep",
     "gender": "c"
    },
    "nl": {
@@ -24829,7 +24829,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Fårekød",
+    "text": "fårekød",
     "gender": "n"
    },
    "nl": {
@@ -24866,7 +24866,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Olie",
+    "text": "olie",
     "gender": "c"
    },
    "nl": {
@@ -24903,7 +24903,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Peber",
+    "text": "peber",
     "gender": "n"
    },
    "nl": {
@@ -24940,7 +24940,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Svinekød",
+    "text": "svinekød",
     "gender": "n"
    },
    "nl": {
@@ -24977,7 +24977,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Rundstykke",
+    "text": "rundstykke",
     "gender": "n"
    },
    "nl": {
@@ -25014,7 +25014,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Salat",
+    "text": "salat",
     "gender": "c"
    },
    "nl": {
@@ -25051,7 +25051,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Salt",
+    "text": "salt",
     "gender": "n"
    },
    "nl": {
@@ -25088,7 +25088,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Smørrebrød",
+    "text": "smørrebrød",
     "gender": "n"
    },
    "nl": {
@@ -25125,7 +25125,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sauce",
+    "text": "sauce",
     "gender": "c"
    },
    "nl": {
@@ -25162,7 +25162,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Pølse",
+    "text": "pølse",
     "gender": "c"
    },
    "nl": {
@@ -25199,7 +25199,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Suppe",
+    "text": "suppe",
     "gender": "c"
    },
    "nl": {
@@ -25236,7 +25236,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Sukker",
+    "text": "sukker",
     "gender": "n"
    },
    "nl": {
@@ -25273,7 +25273,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Te",
+    "text": "te",
     "gender": "c"
    },
    "nl": {
@@ -25310,7 +25310,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Kalvekød",
+    "text": "kalvekød",
     "gender": "n"
    },
    "nl": {
@@ -25347,7 +25347,7 @@
     "plural": true
    },
    "da": {
-    "text": "Grøntsager",
+    "text": "grøntsager",
     "plural": true
    },
    "nl": {
@@ -25384,7 +25384,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Eddike",
+    "text": "eddike",
     "gender": "c"
    },
    "nl": {
@@ -25421,7 +25421,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Vin",
+    "text": "vin",
     "gender": "n"
    },
    "nl": {
@@ -25458,7 +25458,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kumme",
+    "text": "kumme",
     "gender": "c"
    },
    "nl": {
@@ -25495,7 +25495,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Flaske",
+    "text": "flaske",
     "gender": "c"
    },
    "nl": {
@@ -25532,7 +25532,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Dåseoplukker",
+    "text": "dåseoplukker",
     "gender": "c"
    },
    "nl": {
@@ -25569,7 +25569,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kaffekande",
+    "text": "kaffekande",
     "gender": "c"
    },
    "nl": {
@@ -25606,7 +25606,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Proptrækker",
+    "text": "proptrækker",
     "gender": "c"
    },
    "nl": {
@@ -25643,7 +25643,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kop",
+    "text": "kop",
     "gender": "c"
    },
    "nl": {
@@ -25680,7 +25680,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Fad",
+    "text": "fad",
     "gender": "n"
    },
    "nl": {
@@ -25717,7 +25717,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Gaffel",
+    "text": "gaffel",
     "gender": "c"
    },
    "nl": {
@@ -25754,7 +25754,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Stegepande",
+    "text": "stegepande",
     "gender": "c"
    },
    "nl": {
@@ -25791,7 +25791,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Glas",
+    "text": "glas",
     "gender": "n"
    },
    "nl": {
@@ -25828,7 +25828,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kande",
+    "text": "kande",
     "gender": "c"
    },
    "nl": {
@@ -25865,7 +25865,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kedel",
+    "text": "kedel",
     "gender": "c"
    },
    "nl": {
@@ -25902,7 +25902,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kniv",
+    "text": "kniv",
     "gender": "c"
    },
    "nl": {
@@ -25939,7 +25939,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Låg",
+    "text": "låg",
     "gender": "n"
    },
    "nl": {
@@ -25976,7 +25976,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Serviet",
+    "text": "serviet",
     "gender": "c"
    },
    "nl": {
@@ -26013,7 +26013,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tallerken",
+    "text": "tallerken",
     "gender": "c"
    },
    "nl": {
@@ -26050,7 +26050,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kasserolle",
+    "text": "kasserolle",
     "gender": "c"
    },
    "nl": {
@@ -26087,7 +26087,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Underkop",
+    "text": "underkop",
     "gender": "c"
    },
    "nl": {
@@ -26124,7 +26124,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ske",
+    "text": "ske",
     "gender": "c"
    },
    "nl": {
@@ -26161,7 +26161,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Borddug",
+    "text": "borddug",
     "gender": "c"
    },
    "nl": {
@@ -26198,7 +26198,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tepotte",
+    "text": "tepotte",
     "gender": "c"
    },
    "nl": {
@@ -26236,7 +26236,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Dåseoplukker",
+    "text": "dåseoplukker",
     "gender": "c"
    },
    "nl": {
@@ -26273,7 +26273,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Økse",
+    "text": "økse",
     "gender": "c"
    },
    "nl": {
@@ -26310,7 +26310,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Bræt",
+    "text": "bræt",
     "gender": "n"
    },
    "nl": {
@@ -26347,7 +26347,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Patron",
+    "text": "patron",
     "gender": "c"
    },
    "nl": {
@@ -26384,7 +26384,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Mejsel",
+    "text": "mejsel",
     "gender": "c"
    },
    "nl": {
@@ -26421,7 +26421,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fil",
+    "text": "fil",
     "gender": "c"
    },
    "nl": {
@@ -26458,7 +26458,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bor",
+    "text": "bor",
     "gender": "n"
    },
    "nl": {
@@ -26495,7 +26495,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Gevær",
+    "text": "gevær",
     "gender": "n"
    },
    "nl": {
@@ -26532,7 +26532,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hammer",
+    "text": "hammer",
     "gender": "c"
    },
    "nl": {
@@ -26569,7 +26569,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hakke",
+    "text": "hakke",
     "gender": "c"
    },
    "nl": {
@@ -26607,7 +26607,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Medekrog",
+    "text": "medekrog",
     "gender": "c"
    },
    "nl": {
@@ -26644,7 +26644,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Stige",
+    "text": "stige",
     "gender": "c"
    },
    "nl": {
@@ -26682,7 +26682,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Medesnøre",
+    "text": "medesnøre",
     "gender": "n"
    },
    "nl": {
@@ -26719,7 +26719,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Søm",
+    "text": "søm",
     "gender": "n"
    },
    "nl": {
@@ -26756,7 +26756,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Net",
+    "text": "net",
     "gender": "n"
    },
    "nl": {
@@ -26793,7 +26793,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Møtrik",
+    "text": "møtrik",
     "gender": "c"
    },
    "nl": {
@@ -26830,7 +26830,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tang",
+    "text": "tang",
     "gender": "c"
    },
    "nl": {
@@ -26867,7 +26867,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Høvl",
+    "text": "høvl",
     "gender": "c"
    },
    "nl": {
@@ -26904,7 +26904,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Plov",
+    "text": "plov",
     "gender": "c"
    },
    "nl": {
@@ -26942,7 +26942,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Medestang",
+    "text": "medestang",
     "gender": "c"
    },
    "nl": {
@@ -26979,7 +26979,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sav",
+    "text": "sav",
     "gender": "c"
    },
    "nl": {
@@ -27016,7 +27016,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Saks",
+    "text": "saks",
     "gender": "c"
    },
    "nl": {
@@ -27053,7 +27053,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skrue",
+    "text": "skrue",
     "gender": "c"
    },
    "nl": {
@@ -27090,7 +27090,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skruetrækker",
+    "text": "skruetrækker",
     "gender": "c"
    },
    "nl": {
@@ -27127,7 +27127,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Le",
+    "text": "le",
     "gender": "c"
    },
    "nl": {
@@ -27164,7 +27164,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Spade",
+    "text": "spade",
     "gender": "c"
    },
    "nl": {
@@ -27201,7 +27201,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skruenøgle",
+    "text": "skruenøgle",
     "gender": "c"
    },
    "nl": {
@@ -27238,7 +27238,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fjeder",
+    "text": "fjeder",
     "gender": "c"
    },
    "nl": {
@@ -27275,7 +27275,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Snor",
+    "text": "snor",
     "gender": "c"
    },
    "nl": {
@@ -27312,7 +27312,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Værktøj",
+    "text": "værktøj",
     "gender": "n"
    },
    "nl": {
@@ -27349,7 +27349,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tråd",
+    "text": "tråd",
     "gender": "c"
    },
    "nl": {
@@ -27386,7 +27386,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skuespiller",
+    "text": "skuespiller",
     "gender": "c"
    },
    "nl": {
@@ -27423,7 +27423,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Forfatter",
+    "text": "forfatter",
     "gender": "c"
    },
    "nl": {
@@ -27460,7 +27460,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bager",
+    "text": "bager",
     "gender": "c"
    },
    "nl": {
@@ -27497,7 +27497,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bank",
+    "text": "bank",
     "gender": "c"
    },
    "nl": {
@@ -27534,7 +27534,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Boghandler",
+    "text": "boghandler",
     "gender": "c"
    },
    "nl": {
@@ -27571,7 +27571,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Boghandel",
+    "text": "boghandel",
     "gender": "c"
    },
    "nl": {
@@ -27608,7 +27608,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Slagter",
+    "text": "slagter",
     "gender": "c"
    },
    "nl": {
@@ -27645,7 +27645,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Kafé",
+    "text": "kafé",
     "gender": "c"
    },
    "nl": {
@@ -27683,7 +27683,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Apoteker",
+    "text": "apoteker",
     "gender": "c"
    },
    "nl": {
@@ -27720,7 +27720,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Apotek",
+    "text": "apotek",
     "gender": "c"
    },
    "nl": {
@@ -27757,7 +27757,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Præst",
+    "text": "præst",
     "gender": "c"
    },
    "nl": {
@@ -27794,7 +27794,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kontorist",
+    "text": "kontorist",
     "gender": "c"
    },
    "nl": {
@@ -27831,7 +27831,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Konditori",
+    "text": "konditori",
     "gender": "n"
    },
    "nl": {
@@ -27869,7 +27869,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kok",
+    "text": "kok",
     "gender": "c"
    },
    "nl": {
@@ -27906,7 +27906,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kunde",
+    "text": "kunde",
     "gender": "c"
    },
    "nl": {
@@ -27943,7 +27943,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Mejeri",
+    "text": "mejeri",
     "gender": "n"
    },
    "nl": {
@@ -27980,7 +27980,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tandlæge",
+    "text": "tandlæge",
     "gender": "c"
    },
    "nl": {
@@ -28017,7 +28017,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Læge",
+    "text": "læge",
     "gender": "c"
    },
    "nl": {
@@ -28054,7 +28054,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ingeniør",
+    "text": "ingeniør",
     "gender": "c"
    },
    "nl": {
@@ -28091,7 +28091,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Gartner",
+    "text": "gartner",
     "gender": "c"
    },
    "nl": {
@@ -28128,7 +28128,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Frisør",
+    "text": "frisør",
     "gender": "c"
    },
    "nl": {
@@ -28165,7 +28165,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Juvelér",
+    "text": "juvelér",
     "gender": "c"
    },
    "nl": {
@@ -28202,7 +28202,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Journalist",
+    "text": "journalist",
     "gender": "c"
    },
    "nl": {
@@ -28239,7 +28239,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Dommer",
+    "text": "dommer",
     "gender": "c"
    },
    "nl": {
@@ -28276,7 +28276,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Vaskeri",
+    "text": "vaskeri",
     "gender": "n"
    },
    "nl": {
@@ -28313,7 +28313,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Advokat",
+    "text": "advokat",
     "gender": "c"
    },
    "nl": {
@@ -28350,7 +28350,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Mekaniker",
+    "text": "mekaniker",
     "gender": "c"
    },
    "nl": {
@@ -28387,7 +28387,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Købmand",
+    "text": "købmand",
     "gender": "c"
    },
    "nl": {
@@ -28424,7 +28424,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Modehandlerinde",
+    "text": "modehandlerinde",
     "gender": "c"
    },
    "nl": {
@@ -28461,7 +28461,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Musiker",
+    "text": "musiker",
     "gender": "c"
    },
    "nl": {
@@ -28498,7 +28498,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Notar",
+    "text": "notar",
     "gender": "c"
    },
    "nl": {
@@ -28536,7 +28536,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sygeplejerske",
+    "text": "sygeplejerske",
     "gender": "c"
    },
    "nl": {
@@ -28573,7 +28573,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Officer",
+    "text": "officer",
     "gender": "c"
    },
    "nl": {
@@ -28610,7 +28610,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Embedsmand",
+    "text": "embedsmand",
     "gender": "c"
    },
    "nl": {
@@ -28647,7 +28647,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Maler",
+    "text": "maler",
     "gender": "c"
    },
    "nl": {
@@ -28684,7 +28684,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bonde",
+    "text": "bonde",
     "gender": "c"
    },
    "nl": {
@@ -28721,7 +28721,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fotograf",
+    "text": "fotograf",
     "gender": "c"
    },
    "nl": {
@@ -28758,7 +28758,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Politibetjent",
+    "text": "politibetjent",
     "gender": "c"
    },
    "nl": {
@@ -28795,7 +28795,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Postbud",
+    "text": "postbud",
     "gender": "c"
    },
    "nl": {
@@ -28832,7 +28832,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Forlægger",
+    "text": "forlægger",
     "gender": "c"
    },
    "nl": {
@@ -28869,7 +28869,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tjener",
+    "text": "tjener",
     "gender": "c"
    },
    "nl": {
@@ -28906,7 +28906,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skomager",
+    "text": "skomager",
     "gender": "c"
    },
    "nl": {
@@ -28944,7 +28944,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Butik",
+    "text": "butik",
     "gender": "c"
    },
    "nl": {
@@ -28981,7 +28981,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sanger",
+    "text": "sanger",
     "gender": "c"
    },
    "nl": {
@@ -29018,7 +29018,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Smed",
+    "text": "smed",
     "gender": "c"
    },
    "nl": {
@@ -29055,7 +29055,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Soldat",
+    "text": "soldat",
     "gender": "c"
    },
    "nl": {
@@ -29092,7 +29092,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Papirhandel",
+    "text": "papirhandel",
     "gender": "c"
    },
    "nl": {
@@ -29129,7 +29129,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kirurg",
+    "text": "kirurg",
     "gender": "c"
    },
    "nl": {
@@ -29166,7 +29166,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skrædder",
+    "text": "skrædder",
     "gender": "c"
    },
    "nl": {
@@ -29203,7 +29203,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Lærer",
+    "text": "lærer",
     "gender": "c"
    },
    "nl": {
@@ -29240,7 +29240,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Rejsende",
+    "text": "rejsende",
     "gender": "c"
    },
    "nl": {
@@ -29278,7 +29278,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Maskinskriverske",
+    "text": "maskinskriverske",
     "gender": "c"
    },
    "nl": {
@@ -29315,7 +29315,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Urmager",
+    "text": "urmager",
     "gender": "c"
    },
    "nl": {
@@ -29352,7 +29352,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Arbejder",
+    "text": "arbejder",
     "gender": "c"
    },
    "nl": {
@@ -29461,7 +29461,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "en Amerikaner",
+    "text": "en amerikaner",
     "gender": "c"
    },
    "nl": {
@@ -29533,7 +29533,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "En Argentiner",
+    "text": "en argentiner",
     "gender": "c"
    },
    "nl": {
@@ -29677,7 +29677,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "en Belgier",
+    "text": "en belgier",
     "gender": "c"
    },
    "nl": {
@@ -29749,7 +29749,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "en Brasilianer",
+    "text": "en brasilianer",
     "gender": "c"
    },
    "nl": {
@@ -29821,7 +29821,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "en Kineser",
+    "text": "en kineser",
     "gender": "c"
    },
    "nl": {
@@ -29893,7 +29893,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "en Dansker",
+    "text": "en dansker",
     "gender": "c"
    },
    "nl": {
@@ -29965,7 +29965,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "en Englænder",
+    "text": "en englænder",
     "gender": "c"
    },
    "nl": {
@@ -30037,7 +30037,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "en Europæer",
+    "text": "en europæer",
     "gender": "c"
    },
    "nl": {
@@ -30109,7 +30109,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "En Franskmand",
+    "text": "en franskmand",
     "gender": "c"
    },
    "nl": {
@@ -30181,7 +30181,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "en Tysker",
+    "text": "en tysker",
     "gender": "c"
    },
    "nl": {
@@ -30289,7 +30289,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "en Græker",
+    "text": "en græker",
     "gender": "c"
    },
    "nl": {
@@ -30361,7 +30361,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "en Hollænder",
+    "text": "en hollænder",
     "gender": "c"
    },
    "nl": {
@@ -30505,7 +30505,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "en Irlænder",
+    "text": "en irlænder",
     "gender": "c"
    },
    "nl": {
@@ -30541,7 +30541,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "en Italiener",
+    "text": "en italiener",
     "gender": "c"
    },
    "nl": {
@@ -30649,7 +30649,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "en Japaner",
+    "text": "en japaner",
     "gender": "c"
    },
    "nl": {
@@ -30721,7 +30721,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "en Nordmand",
+    "text": "en nordmand",
     "gender": "c"
    },
    "nl": {
@@ -30793,7 +30793,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "en Polak",
+    "text": "en polak",
     "gender": "c"
    },
    "nl": {
@@ -30865,7 +30865,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "en Portugiser",
+    "text": "en portugiser",
     "gender": "c"
    },
    "nl": {
@@ -30937,7 +30937,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "en Russer",
+    "text": "en russer",
     "gender": "c"
    },
    "nl": {
@@ -31009,7 +31009,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "en Skotte",
+    "text": "en skotte",
     "gender": "c"
    },
    "nl": {
@@ -31081,7 +31081,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "en Spanier",
+    "text": "en spanier",
     "gender": "c"
    },
    "nl": {
@@ -31153,7 +31153,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "en Svensker",
+    "text": "en svensker",
     "gender": "c"
    },
    "nl": {
@@ -31226,7 +31226,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "en Svejtser",
+    "text": "en svejtser",
     "gender": "c"
    },
    "nl": {
@@ -31299,7 +31299,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "de forenede Stater",
+    "text": "De Forenede Stater",
     "gender": "c"
    },
    "nl": {
@@ -31337,7 +31337,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Adresse",
+    "text": "adresse",
     "gender": "c"
    },
    "nl": {
@@ -31374,7 +31374,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Trækpapier",
+    "text": "trækpapier",
     "gender": "n"
    },
    "nl": {
@@ -31411,7 +31411,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bog",
+    "text": "bog",
     "gender": "c"
    },
    "nl": {
@@ -31449,7 +31449,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Eksemplar",
+    "text": "eksemplar",
     "gender": "n"
    },
    "nl": {
@@ -31487,7 +31487,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kopi",
+    "text": "kopi",
     "gender": "c"
    },
    "nl": {
@@ -31524,7 +31524,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Dato",
+    "text": "dato",
     "gender": "c"
    },
    "nl": {
@@ -31561,7 +31561,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ordbog",
+    "text": "ordbog",
     "gender": "c"
    },
    "nl": {
@@ -31598,7 +31598,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Oplag",
+    "text": "oplag",
     "gender": "n"
    },
    "nl": {
@@ -31635,7 +31635,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Konvolut",
+    "text": "konvolut",
     "gender": "c"
    },
    "nl": {
@@ -31673,7 +31673,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Viskelæder",
+    "text": "viskelæder",
     "gender": "n"
    },
    "nl": {
@@ -31710,7 +31710,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fyldepen",
+    "text": "fyldepen",
     "gender": "c"
    },
    "nl": {
@@ -31747,7 +31747,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Blæk",
+    "text": "blæk",
     "gender": "n"
    },
    "nl": {
@@ -31784,7 +31784,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Brev",
+    "text": "brev",
     "gender": "n"
    },
    "nl": {
@@ -31821,7 +31821,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Brevkasse",
+    "text": "brevkasse",
     "gender": "c"
    },
    "nl": {
@@ -31858,7 +31858,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Landkort",
+    "text": "landkort",
     "gender": "n"
    },
    "nl": {
@@ -31895,7 +31895,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Avis",
+    "text": "avis",
     "gender": "c"
    },
    "nl": {
@@ -31932,7 +31932,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Roman",
+    "text": "roman",
     "gender": "c"
    },
    "nl": {
@@ -31969,7 +31969,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Side",
+    "text": "side",
     "gender": "c"
    },
    "nl": {
@@ -32006,7 +32006,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Papir",
+    "text": "papir",
     "gender": "n"
    },
    "nl": {
@@ -32043,7 +32043,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Pakke",
+    "text": "pakke",
     "gender": "c"
    },
    "nl": {
@@ -32080,7 +32080,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Pen",
+    "text": "pen",
     "gender": "c"
    },
    "nl": {
@@ -32117,7 +32117,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Blyant",
+    "text": "blyant",
     "gender": "c"
    },
    "nl": {
@@ -32154,7 +32154,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tidsskrift",
+    "text": "tidsskrift",
     "gender": "n"
    },
    "nl": {
@@ -32191,7 +32191,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Porto",
+    "text": "porto",
     "gender": "n"
    },
    "nl": {
@@ -32228,7 +32228,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Brevkort",
+    "text": "brevkort",
     "gender": "n"
    },
    "nl": {
@@ -32265,7 +32265,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Posthus",
+    "text": "posthus",
     "gender": "n"
    },
    "nl": {
@@ -32302,7 +32302,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Stenografi",
+    "text": "stenografi",
     "gender": "c"
    },
    "nl": {
@@ -32339,7 +32339,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Underskrift",
+    "text": "underskrift",
     "gender": "c"
    },
    "nl": {
@@ -32376,7 +32376,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Frimærke",
+    "text": "frimærke",
     "gender": "n"
    },
    "nl": {
@@ -32413,7 +32413,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skrivemaskine",
+    "text": "skrivemaskine",
     "gender": "c"
    },
    "nl": {
@@ -32450,7 +32450,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Bad",
+    "text": "bad",
     "gender": "n"
    },
    "nl": {
@@ -32487,7 +32487,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Regning",
+    "text": "regning",
     "gender": "c"
    },
    "nl": {
@@ -32524,7 +32524,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Stuepige",
+    "text": "stuepige",
     "gender": "c"
    },
    "nl": {
@@ -32561,7 +32561,7 @@
     "plural": true
    },
    "da": {
-    "text": "Småpenge",
+    "text": "småpenge",
     "plural": true
    },
    "nl": {
@@ -32598,7 +32598,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Garderobe",
+    "text": "garderobe",
     "gender": "c"
    },
    "nl": {
@@ -32635,7 +32635,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Spisesal",
+    "text": "spisesal",
     "gender": "c"
    },
    "nl": {
@@ -32672,7 +32672,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Hotel",
+    "text": "hotel",
     "gender": "n"
    },
    "nl": {
@@ -32709,7 +32709,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Elevator",
+    "text": "elevator",
     "gender": "c"
    },
    "nl": {
@@ -32746,7 +32746,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Direktør",
+    "text": "direktør",
     "gender": "c"
    },
    "nl": {
@@ -32783,7 +32783,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Spiseseddel",
+    "text": "spiseseddel",
     "gender": "c"
    },
    "nl": {
@@ -32820,7 +32820,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Kontor",
+    "text": "kontor",
     "gender": "n"
    },
    "nl": {
@@ -32857,7 +32857,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Portier",
+    "text": "portier",
     "gender": "c"
    },
    "nl": {
@@ -32894,7 +32894,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Kvittering",
+    "text": "kvittering",
     "gender": "c"
    },
    "nl": {
@@ -32931,7 +32931,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Restaurant",
+    "text": "restaurant",
     "gender": "c"
    },
    "nl": {
@@ -32968,7 +32968,7 @@
     "plural": true
    },
    "da": {
-    "text": "Drikkepenge",
+    "text": "drikkepenge",
     "plural": true
    },
    "nl": {
@@ -33005,7 +33005,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tjener",
+    "text": "tjener",
     "gender": "c"
    },
    "nl": {
@@ -33042,7 +33042,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ankomst",
+    "text": "ankomst",
     "gender": "c"
    },
    "nl": {
@@ -33079,7 +33079,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Bagage",
+    "text": "bagage",
     "gender": "c"
    },
    "nl": {
@@ -33116,7 +33116,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bagagevogn",
+    "text": "bagagevogn",
     "gender": "c"
    },
    "nl": {
@@ -33153,7 +33153,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Billetkontor",
+    "text": "billetkontor",
     "gender": "n"
    },
    "nl": {
@@ -33190,7 +33190,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Garderobe",
+    "text": "garderobe",
     "gender": "c"
    },
    "nl": {
@@ -33227,7 +33227,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Vogn",
+    "text": "vogn",
     "gender": "c"
    },
    "nl": {
@@ -33264,7 +33264,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kupé",
+    "text": "kupé",
     "gender": "c"
    },
    "nl": {
@@ -33301,7 +33301,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Forbindelse",
+    "text": "forbindelse",
     "gender": "c"
    },
    "nl": {
@@ -33338,7 +33338,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Told",
+    "text": "told",
     "gender": "c"
    },
    "nl": {
@@ -33375,7 +33375,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Afgang",
+    "text": "afgang",
     "gender": "c"
    },
    "nl": {
@@ -33412,7 +33412,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Lokomotiv",
+    "text": "lokomotiv",
     "gender": "n"
    },
    "nl": {
@@ -33449,7 +33449,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Indgang",
+    "text": "indgang",
     "gender": "c"
    },
    "nl": {
@@ -33486,7 +33486,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Udgang",
+    "text": "udgang",
     "gender": "c"
    },
    "nl": {
@@ -33523,7 +33523,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Grænse",
+    "text": "grænse",
     "gender": "c"
    },
    "nl": {
@@ -33560,7 +33560,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Konduktør",
+    "text": "konduktør",
     "gender": "c"
    },
    "nl": {
@@ -33597,7 +33597,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Oplysningskontor",
+    "text": "oplysningskontor",
     "gender": "n"
    },
    "nl": {
@@ -33634,7 +33634,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Passager",
+    "text": "passager",
     "gender": "c"
    },
    "nl": {
@@ -33671,7 +33671,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Pas",
+    "text": "pas",
     "gender": "n"
    },
    "nl": {
@@ -33708,7 +33708,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Perron",
+    "text": "perron",
     "gender": "c"
    },
    "nl": {
@@ -33745,7 +33745,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Drager",
+    "text": "drager",
     "gender": "c"
    },
    "nl": {
@@ -33782,7 +33782,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Jernbane",
+    "text": "jernbane",
     "gender": "c"
    },
    "nl": {
@@ -33819,7 +33819,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Plads",
+    "text": "plads",
     "gender": "c"
    },
    "nl": {
@@ -33856,7 +33856,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Nødbremse",
+    "text": "nødbremse",
     "gender": "c"
    },
    "nl": {
@@ -33893,7 +33893,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sovevogn",
+    "text": "sovevogn",
     "gender": "c"
    },
    "nl": {
@@ -33930,7 +33930,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Rygere",
+    "text": "rygere",
     "gender": "c"
    },
    "nl": {
@@ -33967,7 +33967,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Station",
+    "text": "station",
     "gender": "c"
    },
    "nl": {
@@ -34004,7 +34004,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Stationforstander",
+    "text": "stationforstander",
     "gender": "c"
    },
    "nl": {
@@ -34041,7 +34041,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Holdeplads",
+    "text": "holdeplads",
     "gender": "c"
    },
    "nl": {
@@ -34078,7 +34078,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Håndkuffert",
+    "text": "håndkuffert",
     "gender": "c"
    },
    "nl": {
@@ -34115,7 +34115,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Billet",
+    "text": "billet",
     "gender": "c"
    },
    "nl": {
@@ -34189,7 +34189,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Køreplan",
+    "text": "køreplan",
     "gender": "c"
    },
    "nl": {
@@ -34226,7 +34226,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Tog",
+    "text": "tog",
     "gender": "n"
    },
    "nl": {
@@ -34263,7 +34263,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Iltog",
+    "text": "iltog",
     "gender": "n"
    },
    "nl": {
@@ -34300,7 +34300,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Persontog",
+    "text": "persontog",
     "gender": "c"
    },
    "nl": {
@@ -34337,7 +34337,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kuffert",
+    "text": "kuffert",
     "gender": "c"
    },
    "nl": {
@@ -34374,7 +34374,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Visum",
+    "text": "visum",
     "gender": "n"
    },
    "nl": {
@@ -34411,7 +34411,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ventesal",
+    "text": "ventesal",
     "gender": "c"
    },
    "nl": {
@@ -34448,7 +34448,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Anker",
+    "text": "anker",
     "gender": "n"
    },
    "nl": {
@@ -34485,7 +34485,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Båd",
+    "text": "båd",
     "gender": "c"
    },
    "nl": {
@@ -34522,7 +34522,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bov",
+    "text": "bov",
     "gender": "c"
    },
    "nl": {
@@ -34559,7 +34559,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bro",
+    "text": "bro",
     "gender": "c"
    },
    "nl": {
@@ -34596,7 +34596,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kahyt",
+    "text": "kahyt",
     "gender": "c"
    },
    "nl": {
@@ -34633,7 +34633,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kaptajn",
+    "text": "kaptajn",
     "gender": "c"
    },
    "nl": {
@@ -34670,7 +34670,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kompas",
+    "text": "kompas",
     "gender": "n"
    },
    "nl": {
@@ -34707,7 +34707,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Mandskab",
+    "text": "mandskab",
     "gender": "n"
    },
    "nl": {
@@ -34744,7 +34744,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Dæk",
+    "text": "dæk",
     "gender": "n"
    },
    "nl": {
@@ -34781,7 +34781,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Dok",
+    "text": "dok",
     "gender": "c"
    },
    "nl": {
@@ -34818,7 +34818,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Flag",
+    "text": "flag",
     "gender": "n"
    },
    "nl": {
@@ -34855,7 +34855,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Landgang",
+    "text": "landgang",
     "gender": "c"
    },
    "nl": {
@@ -34892,7 +34892,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Lastrum",
+    "text": "lastrum",
     "gender": "n"
    },
    "nl": {
@@ -34929,7 +34929,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Redningsbælte",
+    "text": "redningsbælte",
     "gender": "n"
    },
    "nl": {
@@ -34966,7 +34966,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Redningsbåd",
+    "text": "redningsbåd",
     "gender": "c"
    },
    "nl": {
@@ -35003,7 +35003,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Fyrtårn",
+    "text": "fyrtårn",
     "gender": "n"
    },
    "nl": {
@@ -35040,7 +35040,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Mast",
+    "text": "mast",
     "gender": "c"
    },
    "nl": {
@@ -35077,7 +35077,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Åre",
+    "text": "åre",
     "gender": "c"
    },
    "nl": {
@@ -35114,7 +35114,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skrue",
+    "text": "skrue",
     "gender": "c"
    },
    "nl": {
@@ -35151,7 +35151,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hovmester",
+    "text": "hovmester",
     "gender": "c"
    },
    "nl": {
@@ -35188,7 +35188,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Reb",
+    "text": "reb",
     "gender": "n"
    },
    "nl": {
@@ -35225,7 +35225,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Ror",
+    "text": "ror",
     "gender": "n"
    },
    "nl": {
@@ -35262,7 +35262,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Sejl",
+    "text": "sejl",
     "gender": "n"
    },
    "nl": {
@@ -35299,7 +35299,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sømand",
+    "text": "sømand",
     "gender": "c"
    },
    "nl": {
@@ -35336,7 +35336,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Søsyge",
+    "text": "søsyge",
     "gender": "c"
    },
    "nl": {
@@ -35373,7 +35373,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Skib",
+    "text": "skib",
     "gender": "n"
    },
    "nl": {
@@ -35410,7 +35410,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Agterende",
+    "text": "agterende",
     "gender": "c"
    },
    "nl": {
@@ -35447,7 +35447,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bugserbåd",
+    "text": "bugserbåd",
     "gender": "c"
    },
    "nl": {
@@ -35484,7 +35484,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kaj",
+    "text": "kaj",
     "gender": "c"
    },
    "nl": {
@@ -35521,7 +35521,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Aksel",
+    "text": "aksel",
     "gender": "c"
    },
    "nl": {
@@ -35558,7 +35558,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Leje",
+    "text": "leje",
     "gender": "n"
    },
    "nl": {
@@ -35595,7 +35595,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sving",
+    "text": "sving",
     "gender": "n"
    },
    "nl": {
@@ -35632,7 +35632,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Cykel",
+    "text": "cykel",
     "gender": "c"
    },
    "nl": {
@@ -35669,7 +35669,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Motorhjælm",
+    "text": "motorhjælm",
     "gender": "c"
    },
    "nl": {
@@ -35706,7 +35706,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bremse",
+    "text": "bremse",
     "gender": "c"
    },
    "nl": {
@@ -35743,7 +35743,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Pære",
+    "text": "pære",
     "gender": "c"
    },
    "nl": {
@@ -35780,7 +35780,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kofanger",
+    "text": "kofanger",
     "gender": "c"
    },
    "nl": {
@@ -35818,7 +35818,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bil",
+    "text": "bil",
     "gender": "c"
    },
    "nl": {
@@ -35855,7 +35855,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Karburator",
+    "text": "karburator",
     "gender": "c"
    },
    "nl": {
@@ -35892,7 +35892,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kæde",
+    "text": "kæde",
     "gender": "c"
    },
    "nl": {
@@ -35929,7 +35929,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kobling",
+    "text": "kobling",
     "gender": "c"
    },
    "nl": {
@@ -35966,7 +35966,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Korsvej",
+    "text": "korsvej",
     "gender": "c"
    },
    "nl": {
@@ -36003,7 +36003,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fordeler",
+    "text": "fordeler",
     "gender": "c"
    },
    "nl": {
@@ -36040,7 +36040,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Kørekort",
+    "text": "kørekort",
     "gender": "n"
    },
    "nl": {
@@ -36077,7 +36077,7 @@
     "plural": true
    },
    "da": {
-    "text": "Bøde",
+    "text": "bøde",
     "gender": "c"
    },
    "nl": {
@@ -36114,7 +36114,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Gear",
+    "text": "gear",
     "gender": "c"
    },
    "nl": {
@@ -36151,7 +36151,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Togoverskæring",
+    "text": "togoverskæring",
     "gender": "c"
    },
    "nl": {
@@ -36188,7 +36188,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Forlygte",
+    "text": "forlygte",
     "gender": "c"
    },
    "nl": {
@@ -36225,7 +36225,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kaleche",
+    "text": "kaleche",
     "gender": "c"
    },
    "nl": {
@@ -36262,7 +36262,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Signalhorn",
+    "text": "signalhorn",
     "gender": "n"
    },
    "nl": {
@@ -36299,7 +36299,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hestekraft",
+    "text": "hestekraft",
     "gender": "c"
    },
    "nl": {
@@ -36336,7 +36336,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tænding",
+    "text": "tænding",
     "gender": "c"
    },
    "nl": {
@@ -36373,7 +36373,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Forsikring",
+    "text": "forsikring",
     "gender": "c"
    },
    "nl": {
@@ -36410,7 +36410,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Donkraft",
+    "text": "donkraft",
     "gender": "c"
    },
    "nl": {
@@ -36447,7 +36447,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Nummerplade",
+    "text": "nummerplade",
     "gender": "c"
    },
    "nl": {
@@ -36484,7 +36484,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Motorcykel",
+    "text": "motorcykel",
     "gender": "c"
    },
    "nl": {
@@ -36521,7 +36521,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Stænkskærm",
+    "text": "stænkskærm",
     "gender": "c"
    },
    "nl": {
@@ -36558,7 +36558,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Pedal",
+    "text": "pedal",
     "gender": "c"
    },
    "nl": {
@@ -36595,7 +36595,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Benzin",
+    "text": "benzin",
     "gender": "c"
    },
    "nl": {
@@ -36632,7 +36632,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Stempel",
+    "text": "stempel",
     "gender": "n"
    },
    "nl": {
@@ -36669,7 +36669,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Tændrør",
+    "text": "tændrør",
     "gender": "n"
    },
    "nl": {
@@ -36706,7 +36706,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Tryk",
+    "text": "tryk",
     "gender": "n"
    },
    "nl": {
@@ -36743,7 +36743,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Pumpe",
+    "text": "pumpe",
     "gender": "c"
    },
    "nl": {
@@ -36780,7 +36780,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Køler",
+    "text": "køler",
     "gender": "c"
    },
    "nl": {
@@ -36817,7 +36817,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sadel",
+    "text": "sadel",
     "gender": "c"
    },
    "nl": {
@@ -36854,7 +36854,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Gnist",
+    "text": "gnist",
     "gender": "c"
    },
    "nl": {
@@ -36891,7 +36891,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fart",
+    "text": "fart",
     "gender": "c"
    },
    "nl": {
@@ -36928,7 +36928,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hastighedsbegrænsning",
+    "text": "hastighedsbegrænsning",
     "gender": "c"
    },
    "nl": {
@@ -36965,7 +36965,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Selvstarter",
+    "text": "selvstarter",
     "gender": "c"
    },
    "nl": {
@@ -37003,7 +37003,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Startsving",
+    "text": "startsving",
     "gender": "n"
    },
    "nl": {
@@ -37040,7 +37040,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Rat",
+    "text": "rat",
     "gender": "n"
    },
    "nl": {
@@ -37077,7 +37077,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tank",
+    "text": "tank",
     "gender": "c"
    },
    "nl": {
@@ -37114,7 +37114,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Lastvogn",
+    "text": "lastvogn",
     "gender": "c"
    },
    "nl": {
@@ -37151,7 +37151,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Slange",
+    "text": "slange",
     "gender": "c"
    },
    "nl": {
@@ -37188,7 +37188,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Dæk",
+    "text": "dæk",
     "gender": "n"
    },
    "nl": {
@@ -37225,7 +37225,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ventil",
+    "text": "ventil",
     "gender": "c"
    },
    "nl": {
@@ -37262,7 +37262,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Hjul",
+    "text": "hjul",
     "gender": "n"
    },
    "nl": {
@@ -37300,7 +37300,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ulykke",
+    "text": "ulykke",
     "gender": "c"
    },
    "nl": {
@@ -37338,7 +37338,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tilfælde",
+    "text": "tilfælde",
     "gender": "n"
    },
    "nl": {
@@ -37376,7 +37376,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Beretning",
+    "text": "beretning",
     "gender": "c"
    },
    "nl": {
@@ -37413,7 +37413,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Handling",
+    "text": "handling",
     "gender": "c"
    },
    "nl": {
@@ -37450,7 +37450,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fordel",
+    "text": "fordel",
     "gender": "c"
    },
    "nl": {
@@ -37487,7 +37487,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Annonce",
+    "text": "annonce",
     "gender": "c"
    },
    "nl": {
@@ -37524,7 +37524,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Råd",
+    "text": "råd",
     "gender": "n"
    },
    "nl": {
@@ -37562,7 +37562,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Alder",
+    "text": "alder",
     "gender": "c"
    },
    "nl": {
@@ -37599,7 +37599,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hentydning",
+    "text": "hentydning",
     "gender": "c"
    },
    "nl": {
@@ -37636,7 +37636,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Beløb",
+    "text": "beløb",
     "gender": "n"
    },
    "nl": {
@@ -37673,7 +37673,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Vrede",
+    "text": "vrede",
     "gender": "c"
    },
    "nl": {
@@ -37710,7 +37710,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Vinkel",
+    "text": "vinkel",
     "gender": "c"
    },
    "nl": {
@@ -37747,7 +37747,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Svar",
+    "text": "svar",
     "gender": "n"
    },
    "nl": {
@@ -37784,7 +37784,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Undskyldning",
+    "text": "undskyldning",
     "gender": "c"
    },
    "nl": {
@@ -37821,7 +37821,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Godkendelse",
+    "text": "godkendelse",
     "gender": "c"
    },
    "nl": {
@@ -37858,7 +37858,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hær",
+    "text": "hær",
     "gender": "c"
    },
    "nl": {
@@ -37895,7 +37895,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kunst",
+    "text": "kunst",
     "gender": "c"
    },
    "nl": {
@@ -37932,7 +37932,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Angreb",
+    "text": "angreb",
     "gender": "n"
    },
    "nl": {
@@ -37969,7 +37969,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Forsøg",
+    "text": "forsøg",
     "gender": "n"
    },
    "nl": {
@@ -38006,7 +38006,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tiltrækningskraft",
+    "text": "tiltrækningskraft",
     "gender": "c"
    },
    "nl": {
@@ -38043,7 +38043,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Gennemsnit",
+    "text": "gennemsnit",
     "gender": "n"
    },
    "nl": {
@@ -38081,7 +38081,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kugle",
+    "text": "kugle",
     "gender": "c"
    },
    "nl": {
@@ -38118,7 +38118,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Slag",
+    "text": "slag",
     "gender": "n"
    },
    "nl": {
@@ -38155,7 +38155,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skønhed",
+    "text": "skønhed",
     "gender": "c"
    },
    "nl": {
@@ -38192,7 +38192,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Begyndelse",
+    "text": "begyndelse",
     "gender": "c"
    },
    "nl": {
@@ -38229,7 +38229,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Opførsel",
+    "text": "opførsel",
     "gender": "c"
    },
    "nl": {
@@ -38266,7 +38266,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tro",
+    "text": "tro",
     "gender": "c"
    },
    "nl": {
@@ -38303,7 +38303,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fødsel",
+    "text": "fødsel",
     "gender": "c"
    },
    "nl": {
@@ -38340,7 +38340,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Blindhed",
+    "text": "blindhed",
     "gender": "c"
    },
    "nl": {
@@ -38377,7 +38377,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Plet",
+    "text": "plet",
     "gender": "c"
    },
    "nl": {
@@ -38414,7 +38414,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Slag",
+    "text": "slag",
     "gender": "n"
    },
    "nl": {
@@ -38451,7 +38451,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bund",
+    "text": "bund",
     "gender": "c"
    },
    "nl": {
@@ -38488,7 +38488,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Grænse",
+    "text": "grænse",
     "gender": "c"
    },
    "nl": {
@@ -38527,7 +38527,7 @@
     "note": "ljusbåge"
    },
    "da": {
-    "text": "Bue",
+    "text": "bue",
     "gender": "c"
    },
    "nl": {
@@ -38564,7 +38564,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Race",
+    "text": "race",
     "gender": "c"
    },
    "nl": {
@@ -38602,7 +38602,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Årsag",
+    "text": "årsag",
     "gender": "c"
    },
    "nl": {
@@ -38640,7 +38640,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Forsigtighed",
+    "text": "forsigtighed",
     "gender": "c"
    },
    "nl": {
@@ -38677,7 +38677,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Midte",
+    "text": "midte",
     "gender": "c"
    },
    "nl": {
@@ -38715,7 +38715,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Forandring",
+    "text": "forandring",
     "gender": "c"
    },
    "nl": {
@@ -38752,7 +38752,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Kapitel",
+    "text": "kapitel",
     "gender": "n"
    },
    "nl": {
@@ -38789,7 +38789,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Valg",
+    "text": "valg",
     "gender": "n"
    },
    "nl": {
@@ -38826,7 +38826,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Cirkel",
+    "text": "cirkel",
     "gender": "c"
    },
    "nl": {
@@ -38863,7 +38863,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Omkreds",
+    "text": "omkreds",
     "gender": "c"
    },
    "nl": {
@@ -38900,7 +38900,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Samling",
+    "text": "samling",
     "gender": "c"
    },
    "nl": {
@@ -38937,7 +38937,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Farve",
+    "text": "farve",
     "gender": "c"
    },
    "nl": {
@@ -38974,7 +38974,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Forbrænding",
+    "text": "forbrænding",
     "gender": "c"
    },
    "nl": {
@@ -39012,7 +39012,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Befaling",
+    "text": "befaling",
     "gender": "c"
    },
    "nl": {
@@ -39049,7 +39049,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Komité",
+    "text": "komité",
     "gender": "c"
    },
    "nl": {
@@ -39086,7 +39086,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sammenligning",
+    "text": "sammenligning",
     "gender": "c"
    },
    "nl": {
@@ -39124,7 +39124,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Konkurrence",
+    "text": "konkurrence",
     "gender": "c"
    },
    "nl": {
@@ -39162,7 +39162,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Betingelse",
+    "text": "betingelse",
     "gender": "c"
    },
    "nl": {
@@ -39200,7 +39200,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Tilstand",
+    "text": "tilstand",
     "gender": "c"
    },
    "nl": {
@@ -39238,7 +39238,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Tillid",
+    "text": "tillid",
     "gender": "c"
    },
    "nl": {
@@ -39275,7 +39275,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Forbindelse",
+    "text": "forbindelse",
     "gender": "c"
    },
    "nl": {
@@ -39312,7 +39312,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Følge",
+    "text": "følge",
     "gender": "c"
    },
    "nl": {
@@ -39349,7 +39349,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Trøst",
+    "text": "trøst",
     "gender": "c"
    },
    "nl": {
@@ -39386,7 +39386,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Foragt",
+    "text": "foragt",
     "gender": "c"
    },
    "nl": {
@@ -39423,7 +39423,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Indhold",
+    "text": "indhold",
     "gender": "n"
    },
    "nl": {
@@ -39460,7 +39460,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fortsættelse",
+    "text": "fortsættelse",
     "gender": "c"
    },
    "nl": {
@@ -39498,7 +39498,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Land",
+    "text": "land",
     "gender": "n"
    },
    "nl": {
@@ -39535,7 +39535,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Mod",
+    "text": "mod",
     "gender": "n"
    },
    "nl": {
@@ -39572,7 +39572,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fejghed",
+    "text": "fejghed",
     "gender": "c"
    },
    "nl": {
@@ -39609,7 +39609,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Forbrydelse",
+    "text": "forbrydelse",
     "gender": "c"
    },
    "nl": {
@@ -39646,7 +39646,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kritik",
+    "text": "kritik",
     "gender": "c"
    },
    "nl": {
@@ -39683,7 +39683,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Kors",
+    "text": "kors",
     "gender": "n"
    },
    "nl": {
@@ -39720,7 +39720,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Mængde",
+    "text": "mængde",
     "gender": "c"
    },
    "nl": {
@@ -39758,7 +39758,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Råb",
+    "text": "råb",
     "gender": "n"
    },
    "nl": {
@@ -39795,7 +39795,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Terning",
+    "text": "terning",
     "gender": "c"
    },
    "nl": {
@@ -39832,7 +39832,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sædvane",
+    "text": "sædvane",
     "gender": "c"
    },
    "nl": {
@@ -39870,7 +39870,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Snit",
+    "text": "snit",
     "gender": "n"
    },
    "nl": {
@@ -39907,7 +39907,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skade",
+    "text": "skade",
     "gender": "c"
    },
    "nl": {
@@ -39944,7 +39944,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fare",
+    "text": "fare",
     "gender": "c"
    },
    "nl": {
@@ -39981,7 +39981,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Død",
+    "text": "død",
     "gender": "c"
    },
    "nl": {
@@ -40018,7 +40018,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Gæld",
+    "text": "gæld",
     "gender": "c"
    },
    "nl": {
@@ -40055,7 +40055,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Forfald",
+    "text": "forfald",
     "gender": "n"
    },
    "nl": {
@@ -40092,7 +40092,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Beslutning",
+    "text": "beslutning",
     "gender": "c"
    },
    "nl": {
@@ -40129,7 +40129,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Nederlag",
+    "text": "nederlag",
     "gender": "n"
    },
    "nl": {
@@ -40166,7 +40166,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Forsvar",
+    "text": "forsvar",
     "gender": "n"
    },
    "nl": {
@@ -40204,7 +40204,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Grad",
+    "text": "grad",
     "gender": "c"
    },
    "nl": {
@@ -40241,7 +40241,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Dybde",
+    "text": "dybde",
     "gender": "c"
    },
    "nl": {
@@ -40278,7 +40278,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Beskrivelse",
+    "text": "beskrivelse",
     "gender": "c"
    },
    "nl": {
@@ -40315,7 +40315,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Begær",
+    "text": "begær",
     "gender": "n"
    },
    "nl": {
@@ -40352,7 +40352,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fortvivlelse",
+    "text": "fortvivlelse",
     "gender": "c"
    },
    "nl": {
@@ -40389,7 +40389,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ødelæggelse",
+    "text": "ødelæggelse",
     "gender": "c"
    },
    "nl": {
@@ -40426,7 +40426,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Detalje",
+    "text": "detalje",
     "gender": "c"
    },
    "nl": {
@@ -40463,7 +40463,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Udvikling",
+    "text": "udvikling",
     "gender": "c"
    },
    "nl": {
@@ -40500,7 +40500,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Diameter",
+    "text": "diameter",
     "gender": "c"
    },
    "nl": {
@@ -40537,7 +40537,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fordøjelse",
+    "text": "fordøjelse",
     "gender": "c"
    },
    "nl": {
@@ -40575,7 +40575,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Retning",
+    "text": "retning",
     "gender": "c"
    },
    "nl": {
@@ -40612,7 +40612,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Opdagelse",
+    "text": "opdagelse",
     "gender": "c"
    },
    "nl": {
@@ -40649,7 +40649,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Diskussion",
+    "text": "diskussion",
     "gender": "c"
    },
    "nl": {
@@ -40686,7 +40686,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sygdom",
+    "text": "sygdom",
     "gender": "c"
    },
    "nl": {
@@ -40723,7 +40723,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Væmmelse",
+    "text": "væmmelse",
     "gender": "c"
    },
    "nl": {
@@ -40761,7 +40761,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skive",
+    "text": "skive",
     "gender": "c"
    },
    "nl": {
@@ -40798,7 +40798,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Afstand",
+    "text": "afstand",
     "gender": "c"
    },
    "nl": {
@@ -40835,7 +40835,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fordeling",
+    "text": "fordeling",
     "gender": "c"
    },
    "nl": {
@@ -40872,7 +40872,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Tvivl",
+    "text": "tvivl",
     "gender": "c"
    },
    "nl": {
@@ -40909,7 +40909,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Dusin",
+    "text": "dusin",
     "gender": "n"
    },
    "nl": {
@@ -40946,7 +40946,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tørhed",
+    "text": "tørhed",
     "gender": "c"
    },
    "nl": {
@@ -40983,7 +40983,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Pligt",
+    "text": "pligt",
     "gender": "c"
    },
    "nl": {
@@ -41021,7 +41021,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Rand",
+    "text": "rand",
     "gender": "c"
    },
    "nl": {
@@ -41058,7 +41058,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Opdragelse",
+    "text": "opdragelse",
     "gender": "c"
    },
    "nl": {
@@ -41095,7 +41095,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Virkning",
+    "text": "virkning",
     "gender": "c"
    },
    "nl": {
@@ -41132,7 +41132,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Anstrengelse",
+    "text": "anstrengelse",
     "gender": "c"
    },
    "nl": {
@@ -41170,7 +41170,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Møde",
+    "text": "møde",
     "gender": "n"
    },
    "nl": {
@@ -41207,7 +41207,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ende",
+    "text": "ende",
     "gender": "c"
    },
    "nl": {
@@ -41244,7 +41244,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fjende",
+    "text": "fjende",
     "gender": "c"
    },
    "nl": {
@@ -41281,7 +41281,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Fjendskab",
+    "text": "fjendskab",
     "gender": "n"
    },
    "nl": {
@@ -41319,7 +41319,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Underholdning",
+    "text": "underholdning",
     "gender": "c"
    },
    "nl": {
@@ -41356,7 +41356,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Omgivelse",
+    "text": "omgivelse",
     "gender": "c"
    },
    "nl": {
@@ -41393,7 +41393,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Misundelse",
+    "text": "misundelse",
     "gender": "c"
    },
    "nl": {
@@ -41430,7 +41430,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ligevægt",
+    "text": "ligevægt",
     "gender": "c"
    },
    "nl": {
@@ -41467,7 +41467,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Begivenhed",
+    "text": "begivenhed",
     "gender": "c"
    },
    "nl": {
@@ -41504,7 +41504,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Eksempel",
+    "text": "eksempel",
     "gender": "n"
    },
    "nl": {
@@ -41541,7 +41541,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Undtagelse",
+    "text": "undtagelse",
     "gender": "c"
    },
    "nl": {
@@ -41578,7 +41578,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Udstilling",
+    "text": "udstilling",
     "gender": "c"
    },
    "nl": {
@@ -41615,7 +41615,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Eksistens",
+    "text": "eksistens",
     "gender": "c"
    },
    "nl": {
@@ -41652,7 +41652,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Udvidelse",
+    "text": "udvidelse",
     "gender": "c"
    },
    "nl": {
@@ -41689,7 +41689,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Erfaring",
+    "text": "erfaring",
     "gender": "c"
    },
    "nl": {
@@ -41726,7 +41726,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Forklaring",
+    "text": "forklaring",
     "gender": "c"
    },
    "nl": {
@@ -41764,7 +41764,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Faktum",
+    "text": "faktum",
     "gender": "n"
    },
    "nl": {
@@ -41802,7 +41802,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Fald",
+    "text": "fald",
     "gender": "n"
    },
    "nl": {
@@ -41839,7 +41839,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Frygt",
+    "text": "frygt",
     "gender": "c"
    },
    "nl": {
@@ -41876,7 +41876,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Følelse",
+    "text": "følelse",
     "gender": "c"
    },
    "nl": {
@@ -41914,7 +41914,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Flyvning",
+    "text": "flyvning",
     "gender": "c"
    },
    "nl": {
@@ -41952,7 +41952,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Flugt",
+    "text": "flugt",
     "gender": "c"
    },
    "nl": {
@@ -41989,7 +41989,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Flåde",
+    "text": "flåde",
     "gender": "c"
    },
    "nl": {
@@ -42027,7 +42027,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Fold",
+    "text": "fold",
     "gender": "c"
    },
    "nl": {
@@ -42064,7 +42064,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Mad",
+    "text": "mad",
     "gender": "c"
    },
    "nl": {
@@ -42101,7 +42101,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kraft",
+    "text": "kraft",
     "gender": "c"
    },
    "nl": {
@@ -42138,7 +42138,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Brud",
+    "text": "brud",
     "gender": "n"
    },
    "nl": {
@@ -42175,7 +42175,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Frihed",
+    "text": "frihed",
     "gender": "c"
    },
    "nl": {
@@ -42212,7 +42212,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ven",
+    "text": "ven",
     "gender": "c"
    },
    "nl": {
@@ -42249,7 +42249,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Venskab",
+    "text": "venskab",
     "gender": "n"
    },
    "nl": {
@@ -42286,7 +42286,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Brændsel",
+    "text": "brændsel",
     "gender": "n"
    },
    "nl": {
@@ -42323,7 +42323,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fremtid",
+    "text": "fremtid",
     "gender": "c"
    },
    "nl": {
@@ -42361,7 +42361,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Spil",
+    "text": "spil",
     "gender": "n"
    },
    "nl": {
@@ -42398,7 +42398,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Forsamling",
+    "text": "forsamling",
     "gender": "c"
    },
    "nl": {
@@ -42436,7 +42436,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Gave",
+    "text": "gave",
     "gender": "c"
    },
    "nl": {
@@ -42473,7 +42473,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Regering",
+    "text": "regering",
     "gender": "c"
    },
    "nl": {
@@ -42510,7 +42510,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Taknemmelighed",
+    "text": "taknemmelighed",
     "gender": "c"
    },
    "nl": {
@@ -42547,7 +42547,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hilsen",
+    "text": "hilsen",
     "gender": "c"
    },
    "nl": {
@@ -42584,7 +42584,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Vækst",
+    "text": "vækst",
     "gender": "c"
    },
    "nl": {
@@ -42621,7 +42621,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skyld",
+    "text": "skyld",
     "gender": "c"
    },
    "nl": {
@@ -42658,7 +42658,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Halvdel",
+    "text": "halvdel",
     "gender": "c"
    },
    "nl": {
@@ -42695,7 +42695,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hårdhed",
+    "text": "hårdhed",
     "gender": "c"
    },
    "nl": {
@@ -42732,7 +42732,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hast",
+    "text": "hast",
     "gender": "c"
    },
    "nl": {
@@ -42769,7 +42769,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Had",
+    "text": "had",
     "gender": "n"
    },
    "nl": {
@@ -42806,7 +42806,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sundhed",
+    "text": "sundhed",
     "gender": "c"
    },
    "nl": {
@@ -42844,7 +42844,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hørelse",
+    "text": "hørelse",
     "gender": "n"
    },
    "nl": {
@@ -42882,7 +42882,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Varme",
+    "text": "varme",
     "gender": "c"
    },
    "nl": {
@@ -42919,7 +42919,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Højde",
+    "text": "højde",
     "gender": "c"
    },
    "nl": {
@@ -42956,7 +42956,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hjælp",
+    "text": "hjælp",
     "gender": "c"
    },
    "nl": {
@@ -42993,7 +42993,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Historie",
+    "text": "historie",
     "gender": "c"
    },
    "nl": {
@@ -43030,7 +43030,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Hul",
+    "text": "hul",
     "gender": "n"
    },
    "nl": {
@@ -43067,7 +43067,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ære",
+    "text": "ære",
     "gender": "c"
    },
    "nl": {
@@ -43104,7 +43104,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Håb",
+    "text": "håb",
     "gender": "n"
    },
    "nl": {
@@ -43141,7 +43141,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sult",
+    "text": "sult",
     "gender": "c"
    },
    "nl": {
@@ -43178,7 +43178,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ide",
+    "text": "ide",
     "gender": "c"
    },
    "nl": {
@@ -43215,7 +43215,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Efterligning",
+    "text": "efterligning",
     "gender": "c"
    },
    "nl": {
@@ -43252,7 +43252,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Indkomst",
+    "text": "indkomst",
     "gender": "c"
    },
    "nl": {
@@ -43289,7 +43289,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Forøgelse",
+    "text": "forøgelse",
     "gender": "c"
    },
    "nl": {
@@ -43327,7 +43327,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Flid",
+    "text": "flid",
     "gender": "c"
    },
    "nl": {
@@ -43364,7 +43364,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Uskyld",
+    "text": "uskyld",
     "gender": "c"
    },
    "nl": {
@@ -43402,7 +43402,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Undervisning",
+    "text": "undervisning",
     "gender": "c"
    },
    "nl": {
@@ -43439,7 +43439,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hensigt",
+    "text": "hensigt",
     "gender": "c"
    },
    "nl": {
@@ -43477,7 +43477,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Interesse",
+    "text": "interesse",
     "gender": "c"
    },
    "nl": {
@@ -43514,7 +43514,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Opfindelse",
+    "text": "opfindelse",
     "gender": "c"
    },
    "nl": {
@@ -43551,7 +43551,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Undersøgelse",
+    "text": "undersøgelse",
     "gender": "c"
    },
    "nl": {
@@ -43588,7 +43588,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Invitation",
+    "text": "invitation",
     "gender": "c"
    },
    "nl": {
@@ -43625,7 +43625,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skinsyge",
+    "text": "skinsyge",
     "gender": "c"
    },
    "nl": {
@@ -43662,7 +43662,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Rejse",
+    "text": "rejse",
     "gender": "c"
    },
    "nl": {
@@ -43699,7 +43699,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Glæde",
+    "text": "glæde",
     "gender": "c"
    },
    "nl": {
@@ -43736,7 +43736,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Dom",
+    "text": "dom",
     "gender": "c"
    },
    "nl": {
@@ -43773,7 +43773,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Saft",
+    "text": "saft",
     "gender": "c"
    },
    "nl": {
@@ -43810,7 +43810,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Spring",
+    "text": "spring",
     "gender": "n"
    },
    "nl": {
@@ -43847,7 +43847,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Retfærdighed",
+    "text": "retfærdighed",
     "gender": "c"
    },
    "nl": {
@@ -43884,7 +43884,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Spark",
+    "text": "spark",
     "gender": "n"
    },
    "nl": {
@@ -43922,7 +43922,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Art",
+    "text": "art",
     "gender": "c"
    },
    "nl": {
@@ -43959,7 +43959,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Knude",
+    "text": "knude",
     "gender": "c"
    },
    "nl": {
@@ -43996,7 +43996,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kundskab",
+    "text": "kundskab",
     "gender": "c"
    },
    "nl": {
@@ -44033,7 +44033,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Sprog",
+    "text": "sprog",
     "gender": "n"
    },
    "nl": {
@@ -44070,7 +44070,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Latter",
+    "text": "latter",
     "gender": "c"
    },
    "nl": {
@@ -44107,7 +44107,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Lov",
+    "text": "lov",
     "gender": "c"
    },
    "nl": {
@@ -44144,7 +44144,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Proces",
+    "text": "proces",
     "gender": "c"
    },
    "nl": {
@@ -44181,7 +44181,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Dovenskab",
+    "text": "dovenskab",
     "gender": "c"
    },
    "nl": {
@@ -44218,7 +44218,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Foredrag",
+    "text": "foredrag",
     "gender": "n"
    },
    "nl": {
@@ -44255,7 +44255,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fritid",
+    "text": "fritid",
     "gender": "c"
    },
    "nl": {
@@ -44292,7 +44292,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Længde",
+    "text": "længde",
     "gender": "c"
    },
    "nl": {
@@ -44329,7 +44329,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Lektie",
+    "text": "lektie",
     "gender": "c"
    },
    "nl": {
@@ -44366,7 +44366,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Niveau",
+    "text": "niveau",
     "gender": "n"
    },
    "nl": {
@@ -44403,7 +44403,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Løgn",
+    "text": "løgn",
     "gender": "c"
    },
    "nl": {
@@ -44440,7 +44440,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Liv",
+    "text": "liv",
     "gender": "n"
    },
    "nl": {
@@ -44477,7 +44477,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Linie",
+    "text": "linie",
     "gender": "c"
    },
    "nl": {
@@ -44514,7 +44514,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Væske",
+    "text": "væske",
     "gender": "c"
    },
    "nl": {
@@ -44551,7 +44551,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Liste",
+    "text": "liste",
     "gender": "c"
    },
    "nl": {
@@ -44588,7 +44588,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Læs",
+    "text": "læs",
     "gender": "n"
    },
    "nl": {
@@ -44625,7 +44625,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Blik",
+    "text": "blik",
     "gender": "n"
    },
    "nl": {
@@ -44662,7 +44662,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tab",
+    "text": "tab",
     "gender": "n"
    },
    "nl": {
@@ -44699,7 +44699,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kærlighed",
+    "text": "kærlighed",
     "gender": "c"
    },
    "nl": {
@@ -44737,7 +44737,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Held",
+    "text": "held",
     "gender": "n"
    },
    "nl": {
@@ -44774,7 +44774,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Luksus",
+    "text": "luksus",
     "gender": "c"
    },
    "nl": {
@@ -44812,7 +44812,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Menneske",
+    "text": "menneske",
     "gender": "n"
    },
    "nl": {
@@ -44849,7 +44849,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Leder",
+    "text": "leder",
     "gender": "c"
    },
    "nl": {
@@ -44886,7 +44886,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Tegn",
+    "text": "tegn",
     "gender": "n"
    },
    "nl": {
@@ -44923,7 +44923,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Masse",
+    "text": "masse",
     "gender": "c"
    },
    "nl": {
@@ -44960,7 +44960,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Mål",
+    "text": "mål",
     "gender": "n"
    },
    "nl": {
@@ -44997,7 +44997,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Medlem",
+    "text": "medlem",
     "gender": "n"
    },
    "nl": {
@@ -45034,7 +45034,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Hukommelse",
+    "text": "hukommelse",
     "gender": "c"
    },
    "nl": {
@@ -45071,7 +45071,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Fejl",
+    "text": "fejl",
     "gender": "c"
    },
    "nl": {
@@ -45108,7 +45108,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Blanding",
+    "text": "blanding",
     "gender": "c"
    },
    "nl": {
@@ -45145,7 +45145,7 @@
     "plural": true
    },
    "da": {
-    "text": "Penge",
+    "text": "penge",
     "plural": true
    },
    "nl": {
@@ -45183,7 +45183,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Stemning",
+    "text": "stemning",
     "gender": "c"
    },
    "nl": {
@@ -45220,7 +45220,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bevægelse",
+    "text": "bevægelse",
     "gender": "c"
    },
    "nl": {
@@ -45257,7 +45257,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Navn",
+    "text": "navn",
     "gender": "n"
    },
    "nl": {
@@ -45294,7 +45294,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Nødvendighed",
+    "text": "nødvendighed",
     "gender": "c"
    },
    "nl": {
@@ -45331,7 +45331,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Nyhed",
+    "text": "nyhed",
     "gender": "c"
    },
    "nl": {
@@ -45369,7 +45369,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Lyd",
+    "text": "lyd",
     "gender": "c"
    },
    "nl": {
@@ -45407,7 +45407,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Larm",
+    "text": "larm",
     "gender": "c"
    },
    "nl": {
@@ -45445,7 +45445,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Nummer",
+    "text": "nummer",
     "gender": "n"
    },
    "nl": {
@@ -45483,7 +45483,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Tal",
+    "text": "tal",
     "gender": "n"
    },
    "nl": {
@@ -45521,7 +45521,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Antal",
+    "text": "antal",
     "gender": "n"
    },
    "nl": {
@@ -45558,7 +45558,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Iagttagelse",
+    "text": "iagttagelse",
     "gender": "c"
    },
    "nl": {
@@ -45595,7 +45595,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Lejlighed",
+    "text": "lejlighed",
     "gender": "c"
    },
    "nl": {
@@ -45633,7 +45633,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Stilling",
+    "text": "stilling",
     "gender": "c"
    },
    "nl": {
@@ -45670,7 +45670,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Åbning",
+    "text": "åbning",
     "gender": "c"
    },
    "nl": {
@@ -45707,7 +45707,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Mening",
+    "text": "mening",
     "gender": "c"
    },
    "nl": {
@@ -45745,7 +45745,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ordning",
+    "text": "ordning",
     "gender": "c"
    },
    "nl": {
@@ -45782,7 +45782,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Oprindelse",
+    "text": "oprindelse",
     "gender": "c"
    },
    "nl": {
@@ -45819,7 +45819,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ejer",
+    "text": "ejer",
     "gender": "c"
    },
    "nl": {
@@ -45856,7 +45856,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Smerte",
+    "text": "smerte",
     "gender": "c"
    },
    "nl": {
@@ -45894,7 +45894,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Del",
+    "text": "del",
     "gender": "c"
    },
    "nl": {
@@ -45932,7 +45932,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Rolle",
+    "text": "rolle",
     "gender": "c"
    },
    "nl": {
@@ -45970,7 +45970,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Parti",
+    "text": "parti",
     "gender": "n"
    },
    "nl": {
@@ -46007,7 +46007,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fortid",
+    "text": "fortid",
     "gender": "c"
    },
    "nl": {
@@ -46044,7 +46044,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Betaling",
+    "text": "betaling",
     "gender": "c"
    },
    "nl": {
@@ -46081,7 +46081,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fred",
+    "text": "fred",
     "gender": "c"
    },
    "nl": {
@@ -46119,7 +46119,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Folk",
+    "text": "folk",
     "gender": "n"
    },
    "nl": {
@@ -46156,7 +46156,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tilladelse",
+    "text": "tilladelse",
     "gender": "c"
    },
    "nl": {
@@ -46193,7 +46193,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Billede",
+    "text": "billede",
     "gender": "n"
    },
    "nl": {
@@ -46231,7 +46231,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Stykke",
+    "text": "stykke",
     "gender": "n"
    },
    "nl": {
@@ -46269,7 +46269,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sted",
+    "text": "sted",
     "gender": "n"
    },
    "nl": {
@@ -46307,7 +46307,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Plan",
+    "text": "plan",
     "gender": "c"
    },
    "nl": {
@@ -46344,7 +46344,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Fornøjelse",
+    "text": "fornøjelse",
     "gender": "c"
    },
    "nl": {
@@ -46382,7 +46382,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Spids",
+    "text": "spids",
     "gender": "c"
    },
    "nl": {
@@ -46420,7 +46420,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Punkt",
+    "text": "punkt",
     "gender": "n"
    },
    "nl": {
@@ -46457,7 +46457,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Gift",
+    "text": "gift",
     "gender": "c"
    },
    "nl": {
@@ -46494,7 +46494,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Høflighed",
+    "text": "høflighed",
     "gender": "c"
    },
    "nl": {
@@ -46531,7 +46531,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Politik",
+    "text": "politik",
     "gender": "c"
    },
    "nl": {
@@ -46568,7 +46568,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Øvelse",
+    "text": "øvelse",
     "gender": "c"
    },
    "nl": {
@@ -46605,7 +46605,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fordom",
+    "text": "fordom",
     "gender": "c"
    },
    "nl": {
@@ -46642,7 +46642,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Presse",
+    "text": "presse",
     "gender": "c"
    },
    "nl": {
@@ -46679,7 +46679,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Tryk",
+    "text": "tryk",
     "gender": "n"
    },
    "nl": {
@@ -46716,7 +46716,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Påskud",
+    "text": "påskud",
     "gender": "n"
    },
    "nl": {
@@ -46753,7 +46753,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Pris",
+    "text": "pris",
     "gender": "c"
    },
    "nl": {
@@ -46790,7 +46790,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Produkt",
+    "text": "produkt",
     "gender": "n"
    },
    "nl": {
@@ -46827,7 +46827,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Fremskridt",
+    "text": "fremskridt",
     "gender": "n"
    },
    "nl": {
@@ -46864,7 +46864,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Løfte",
+    "text": "løfte",
     "gender": "n"
    },
    "nl": {
@@ -46902,7 +46902,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Bevis",
+    "text": "bevis",
     "gender": "n"
    },
    "nl": {
@@ -46940,7 +46940,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Egenskab",
+    "text": "egenskab",
     "gender": "c"
    },
    "nl": {
@@ -46978,7 +46978,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ejendom",
+    "text": "ejendom",
     "gender": "c"
    },
    "nl": {
@@ -47015,7 +47015,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Beskyttelse",
+    "text": "beskyttelse",
     "gender": "c"
    },
    "nl": {
@@ -47053,7 +47053,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Reklame",
+    "text": "reklame",
     "gender": "c"
    },
    "nl": {
@@ -47090,7 +47090,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Træk",
+    "text": "træk",
     "gender": "n"
    },
    "nl": {
@@ -47127,7 +47127,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Straf",
+    "text": "straf",
     "gender": "c"
    },
    "nl": {
@@ -47164,7 +47164,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Køb",
+    "text": "køb",
     "gender": "n"
    },
    "nl": {
@@ -47202,7 +47202,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Formål",
+    "text": "formål",
     "gender": "n"
    },
    "nl": {
@@ -47239,7 +47239,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Stød",
+    "text": "stød",
     "gender": "n"
    },
    "nl": {
@@ -47276,7 +47276,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Spørgsmål",
+    "text": "spørgsmål",
     "gender": "n"
    },
    "nl": {
@@ -47313,7 +47313,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Stråle",
+    "text": "stråle",
     "gender": "c"
    },
    "nl": {
@@ -47351,7 +47351,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fornuft",
+    "text": "fornuft",
     "gender": "c"
    },
    "nl": {
@@ -47388,7 +47388,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Erindring",
+    "text": "erindring",
     "gender": "c"
    },
    "nl": {
@@ -47425,7 +47425,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Forhold",
+    "text": "forhold",
     "gender": "n"
    },
    "nl": {
@@ -47462,7 +47462,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Rest",
+    "text": "rest",
     "gender": "c"
    },
    "nl": {
@@ -47499,7 +47499,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bemærkning",
+    "text": "bemærkning",
     "gender": "c"
    },
    "nl": {
@@ -47537,7 +47537,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Leje",
+    "text": "leje",
     "gender": "c"
    },
    "nl": {
@@ -47574,7 +47574,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Gentagelse",
+    "text": "gentagelse",
     "gender": "c"
    },
    "nl": {
@@ -47611,7 +47611,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bebrejdelse",
+    "text": "bebrejdelse",
     "gender": "c"
    },
    "nl": {
@@ -47648,7 +47648,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Motstand",
+    "text": "motstand",
     "gender": "c"
    },
    "nl": {
@@ -47685,7 +47685,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Respekt",
+    "text": "respekt",
     "gender": "c"
    },
    "nl": {
@@ -47723,7 +47723,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ro",
+    "text": "ro",
     "gender": "c"
    },
    "nl": {
@@ -47760,7 +47760,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hævn",
+    "text": "hævn",
     "gender": "c"
    },
    "nl": {
@@ -47797,7 +47797,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Belønning",
+    "text": "belønning",
     "gender": "c"
    },
    "nl": {
@@ -47835,7 +47835,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ret",
+    "text": "ret",
     "gender": "c"
    },
    "nl": {
@@ -47872,7 +47872,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Risiko",
+    "text": "risiko",
     "gender": "c"
    },
    "nl": {
@@ -47910,7 +47910,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Regel",
+    "text": "regel",
     "gender": "c"
    },
    "nl": {
@@ -47947,7 +47947,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Rygte",
+    "text": "rygte",
     "gender": "n"
    },
    "nl": {
@@ -47984,7 +47984,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sikkerhed",
+    "text": "sikkerhed",
     "gender": "c"
    },
    "nl": {
@@ -48021,7 +48021,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Salg",
+    "text": "salg",
     "gender": "n"
    },
    "nl": {
@@ -48058,7 +48058,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Prøve",
+    "text": "prøve",
     "gender": "c"
    },
    "nl": {
@@ -48095,7 +48095,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Videnskab",
+    "text": "videnskab",
     "gender": "c"
    },
    "nl": {
@@ -48132,7 +48132,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ridse",
+    "text": "ridse",
     "gender": "c"
    },
    "nl": {
@@ -48169,7 +48169,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skærm",
+    "text": "skærm",
     "gender": "c"
    },
    "nl": {
@@ -48206,7 +48206,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Sæde",
+    "text": "sæde",
     "gender": "n"
    },
    "nl": {
@@ -48243,7 +48243,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Hemmelighed",
+    "text": "hemmelighed",
     "gender": "c"
    },
    "nl": {
@@ -48281,7 +48281,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Røre",
+    "text": "røre",
     "gender": "n"
    },
    "nl": {
@@ -48319,7 +48319,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Betydning",
+    "text": "betydning",
     "gender": "c"
    },
    "nl": {
@@ -48357,7 +48357,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Sans",
+    "text": "sans",
     "gender": "c"
    },
    "nl": {
@@ -48395,7 +48395,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sætning",
+    "text": "sætning",
     "gender": "c"
    },
    "nl": {
@@ -48432,7 +48432,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Køn",
+    "text": "køn",
     "gender": "n"
    },
    "nl": {
@@ -48469,7 +48469,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Form",
+    "text": "form",
     "gender": "c"
    },
    "nl": {
@@ -48506,7 +48506,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Andel",
+    "text": "andel",
     "gender": "c"
    },
    "nl": {
@@ -48543,7 +48543,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Side",
+    "text": "side",
     "gender": "c"
    },
    "nl": {
@@ -48580,7 +48580,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Størrelse",
+    "text": "størrelse",
     "gender": "c"
    },
    "nl": {
@@ -48617,7 +48617,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Søvn",
+    "text": "søvn",
     "gender": "c"
    },
    "nl": {
@@ -48654,7 +48654,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Lugt",
+    "text": "lugt",
     "gender": "c"
    },
    "nl": {
@@ -48691,7 +48691,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Smil",
+    "text": "smil",
     "gender": "n"
    },
    "nl": {
@@ -48728,7 +48728,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Samfund",
+    "text": "samfund",
     "gender": "n"
    },
    "nl": {
@@ -48765,7 +48765,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sang",
+    "text": "sang",
     "gender": "c"
    },
    "nl": {
@@ -48802,7 +48802,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Lyd",
+    "text": "lyd",
     "gender": "c"
    },
    "nl": {
@@ -48839,7 +48839,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Rum",
+    "text": "rum",
     "gender": "n"
    },
    "nl": {
@@ -48877,7 +48877,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Tale",
+    "text": "tale",
     "gender": "c"
    },
    "nl": {
@@ -48914,7 +48914,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fart",
+    "text": "fart",
     "gender": "c"
    },
    "nl": {
@@ -48951,7 +48951,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Firkant",
+    "text": "firkant",
     "gender": "c"
    },
    "nl": {
@@ -48988,7 +48988,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Stat",
+    "text": "stat",
     "gender": "c"
    },
    "nl": {
@@ -49026,7 +49026,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Ophold",
+    "text": "ophold",
     "gender": "n"
    },
    "nl": {
@@ -49064,7 +49064,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Skridt",
+    "text": "skridt",
     "gender": "n"
    },
    "nl": {
@@ -49101,7 +49101,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fortælling",
+    "text": "fortælling",
     "gender": "c"
    },
    "nl": {
@@ -49138,7 +49138,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Strejke",
+    "text": "strejke",
     "gender": "c"
    },
    "nl": {
@@ -49175,7 +49175,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Kamp",
+    "text": "kamp",
     "gender": "c"
    },
    "nl": {
@@ -49212,7 +49212,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Studium",
+    "text": "studium",
     "gender": "n"
    },
    "nl": {
@@ -49249,7 +49249,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Stof",
+    "text": "stof",
     "gender": "n"
    },
    "nl": {
@@ -49286,7 +49286,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Succes",
+    "text": "succes",
     "gender": "c"
    },
    "nl": {
@@ -49324,7 +49324,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Forslag",
+    "text": "forslag",
     "gender": "n"
    },
    "nl": {
@@ -49361,7 +49361,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sum",
+    "text": "sum",
     "gender": "c"
    },
    "nl": {
@@ -49398,7 +49398,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Overflade",
+    "text": "overflade",
     "gender": "c"
    },
    "nl": {
@@ -49435,7 +49435,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Overraskelse",
+    "text": "overraskelse",
     "gender": "c"
    },
    "nl": {
@@ -49472,7 +49472,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Mistanke",
+    "text": "mistanke",
     "gender": "c"
    },
    "nl": {
@@ -49510,7 +49510,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Bedrag",
+    "text": "bedrag",
     "gender": "n"
    },
    "nl": {
@@ -49548,7 +49548,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Medlidenhed",
+    "text": "medlidenhed",
     "gender": "c"
    },
    "nl": {
@@ -49585,7 +49585,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Opgave",
+    "text": "opgave",
     "gender": "c"
    },
    "nl": {
@@ -49622,7 +49622,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Smag",
+    "text": "smag",
     "gender": "c"
    },
    "nl": {
@@ -49659,7 +49659,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Skat",
+    "text": "skat",
     "gender": "c"
    },
    "nl": {
@@ -49696,7 +49696,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tendens",
+    "text": "tendens",
     "gender": "c"
    },
    "nl": {
@@ -49733,7 +49733,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Spænding",
+    "text": "spænding",
     "gender": "c"
    },
    "nl": {
@@ -49770,7 +49770,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Prøve",
+    "text": "prøve",
     "gender": "c"
    },
    "nl": {
@@ -49807,7 +49807,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tak",
+    "text": "tak",
     "gender": "c"
    },
    "nl": {
@@ -49844,7 +49844,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tyveri",
+    "text": "tyveri",
     "gender": "n"
    },
    "nl": {
@@ -49881,7 +49881,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ting",
+    "text": "ting",
     "gender": "c"
    },
    "nl": {
@@ -49918,7 +49918,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tørst",
+    "text": "tørst",
     "gender": "c"
    },
    "nl": {
@@ -49955,7 +49955,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tanke",
+    "text": "tanke",
     "gender": "c"
    },
    "nl": {
@@ -49993,7 +49993,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Bånd",
+    "text": "bånd",
     "gender": "n"
    },
    "nl": {
@@ -50030,7 +50030,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Tid",
+    "text": "tid",
     "gender": "c"
    },
    "nl": {
@@ -50068,7 +50068,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Top",
+    "text": "top",
     "gender": "c"
    },
    "nl": {
@@ -50106,7 +50106,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Berøring",
+    "text": "berøring",
     "gender": "c"
    },
    "nl": {
@@ -50143,7 +50143,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Handel",
+    "text": "handel",
     "gender": "c"
    },
    "nl": {
@@ -50180,7 +50180,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Fagforening",
+    "text": "fagforening",
     "gender": "c"
    },
    "nl": {
@@ -50217,7 +50217,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Oversættelse",
+    "text": "oversættelse",
     "gender": "c"
    },
    "nl": {
@@ -50254,7 +50254,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Behandling",
+    "text": "behandling",
     "gender": "c"
    },
    "nl": {
@@ -50291,7 +50291,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Trekant",
+    "text": "trekant",
     "gender": "c"
    },
    "nl": {
@@ -50328,7 +50328,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Kneb",
+    "text": "kneb",
     "gender": "n"
    },
    "nl": {
@@ -50366,7 +50366,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Bekymring",
+    "text": "bekymring",
     "gender": "c"
    },
    "nl": {
@@ -50403,7 +50403,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sandhed",
+    "text": "sandhed",
     "gender": "c"
    },
    "nl": {
@@ -50440,7 +50440,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Vending",
+    "text": "vending",
     "gender": "c"
    },
    "nl": {
@@ -50477,7 +50477,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Arbejdsløshed",
+    "text": "arbejdsløshed",
     "gender": "c"
    },
    "nl": {
@@ -50514,7 +50514,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Enhed",
+    "text": "enhed",
     "gender": "c"
    },
    "nl": {
@@ -50552,7 +50552,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Brug",
+    "text": "brug",
     "gender": "c"
    },
    "nl": {
@@ -50589,7 +50589,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ferie",
+    "text": "ferie",
     "gender": "c"
    },
    "nl": {
@@ -50626,7 +50626,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Værdi",
+    "text": "værdi",
     "gender": "c"
    },
    "nl": {
@@ -50663,7 +50663,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Forfængelighed",
+    "text": "forfængelighed",
     "gender": "c"
    },
    "nl": {
@@ -50700,7 +50700,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Køretøj",
+    "text": "køretøj",
     "gender": "n"
    },
    "nl": {
@@ -50737,7 +50737,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Utøj",
+    "text": "utøj",
     "gender": "n"
    },
    "nl": {
@@ -50775,7 +50775,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Beholder",
+    "text": "beholder",
     "gender": "c"
    },
    "nl": {
@@ -50812,7 +50812,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Sejr",
+    "text": "sejr",
     "gender": "c"
    },
    "nl": {
@@ -50849,7 +50849,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Besøg",
+    "text": "besøg",
     "gender": "n"
    },
    "nl": {
@@ -50886,7 +50886,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Stemme",
+    "text": "stemme",
     "gender": "c"
    },
    "nl": {
@@ -50923,7 +50923,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Løn",
+    "text": "løn",
     "gender": "c"
    },
    "nl": {
@@ -50961,7 +50961,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Spadseretur",
+    "text": "spadseretur",
     "gender": "c"
    },
    "nl": {
@@ -50999,7 +50999,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Mangel",
+    "text": "mangel",
     "gender": "c"
    },
    "nl": {
@@ -51036,7 +51036,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Krig",
+    "text": "krig",
     "gender": "c"
    },
    "nl": {
@@ -51073,7 +51073,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Advarsel",
+    "text": "advarsel",
     "gender": "c"
    },
    "nl": {
@@ -51110,7 +51110,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Spild",
+    "text": "spild",
     "gender": "n"
    },
    "nl": {
@@ -51147,7 +51147,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Vej",
+    "text": "vej",
     "gender": "c"
    },
    "nl": {
@@ -51184,7 +51184,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Rigdom",
+    "text": "rigdom",
     "gender": "c"
    },
    "nl": {
@@ -51221,7 +51221,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Våben",
+    "text": "våben",
     "gender": "n"
    },
    "nl": {
@@ -51258,7 +51258,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Vægt",
+    "text": "vægt",
     "gender": "c"
    },
    "nl": {
@@ -51295,7 +51295,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Bredde",
+    "text": "bredde",
     "gender": "c"
    },
    "nl": {
@@ -51332,7 +51332,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Vilje",
+    "text": "vilje",
     "gender": "c"
    },
    "nl": {
@@ -51369,7 +51369,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ønske",
+    "text": "ønske",
     "gender": "n"
    },
    "nl": {
@@ -51406,7 +51406,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Ord",
+    "text": "ord",
     "gender": "n"
    },
    "nl": {
@@ -51444,7 +51444,7 @@
     "gender": "n"
    },
    "da": {
-    "text": "Arbejde",
+    "text": "arbejde",
     "gender": "n"
    },
    "nl": {
@@ -51481,7 +51481,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Ungdom",
+    "text": "ungdom",
     "gender": "c"
    },
    "nl": {
@@ -51518,7 +51518,7 @@
     "gender": "c"
    },
    "da": {
-    "text": "Iver",
+    "text": "iver",
     "gender": "c"
    },
    "nl": {

@@ -6,7 +6,7 @@
     "forms": {
       "en": "study",
       "sv": "studium",
-      "da": "Studium",
+      "da": "studium",
       "nl": "studie",
       "de": "Studium",
       "af": "studie",
@@ -34,7 +34,7 @@
     "forms": {
       "en": "memory",
       "sv": "minne",
-      "da": "Hukommelse",
+      "da": "hukommelse",
       "nl": "geheugen",
       "de": "Gedächtnis",
       "af": "geheue",
@@ -57,7 +57,7 @@
     "forms": {
       "en": "opening",
       "sv": "öppning",
-      "da": "Åbning",
+      "da": "åbning",
       "nl": "opening",
       "de": "Öffnung",
       "af": "opening",
@@ -88,7 +88,7 @@
     "forms": {
       "en": "duty",
       "sv": "plikt",
-      "da": "Pligt",
+      "da": "pligt",
       "nl": "plicht",
       "de": "Pflicht",
       "af": "plig",
@@ -111,7 +111,7 @@
     "forms": {
       "en": "seat (2)",
       "sv": "säte",
-      "da": "Sæde",
+      "da": "sæde",
       "nl": "zitting",
       "de": "Sitz",
       "af": "sitplek",
@@ -155,7 +155,7 @@
     "forms": {
       "en": "justice",
       "sv": "rättvisa",
-      "da": "Retfærdighed",
+      "da": "retfærdighed",
       "nl": "gerechtigheid",
       "de": "Gerechtigkeit",
       "af": "geregtigheid",
@@ -178,7 +178,7 @@
     "forms": {
       "en": "practice",
       "sv": "övning",
-      "da": "Øvelse",
+      "da": "øvelse",
       "nl": "oefening",
       "de": "Übung",
       "af": "oefening",
@@ -212,7 +212,7 @@
     "forms": {
       "en": "rent",
       "sv": "hyra",
-      "da": "Leje",
+      "da": "leje",
       "nl": "huur",
       "de": "Miete",
       "af": "huur",

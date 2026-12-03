@@ -6,7 +6,7 @@
     "forms": {
       "en": "waiter",
       "sv": "kypare",
-      "da": "Tjener",
+      "da": "tjener",
       "nl": "ober",
       "de": "Kellner",
       "af": "kelner",
@@ -35,7 +35,7 @@
     "forms": {
       "en": "menu",
       "sv": "matsedel",
-      "da": "Spiseseddel",
+      "da": "spiseseddel",
       "nl": "menukaart",
       "de": "Speisekarte",
       "af": "spyskaart",
@@ -58,7 +58,7 @@
     "forms": {
       "en": "tip",
       "sv": "drickspengar",
-      "da": "Drikkepenge",
+      "da": "drikkepenge",
       "nl": "fooi",
       "de": "Trinkgeld",
       "af": "fooitjie",
@@ -81,7 +81,7 @@
     "forms": {
       "en": "receipt",
       "sv": "kvitto",
-      "da": "Kvittering",
+      "da": "kvittering",
       "nl": "kwitantie",
       "de": "Quittung",
       "af": "kwitansie",
@@ -104,7 +104,7 @@
     "forms": {
       "en": "dining room",
       "sv": "matsal",
-      "da": "Spisesal",
+      "da": "spisesal",
       "nl": "eetzaal",
       "de": "Speisesaal",
       "af": "eetkamer",
@@ -127,7 +127,7 @@
     "forms": {
       "en": "porter",
       "sv": "portier",
-      "da": "Portier",
+      "da": "portier",
       "nl": "portier",
       "de": "Portier",
       "af": "portier",
@@ -150,7 +150,7 @@
     "forms": {
       "en": "cloakroom",
       "sv": "garderob",
-      "da": "Garderobe",
+      "da": "garderobe",
       "nl": "garderobe",
       "de": "Garderobe",
       "af": "garderobe",
@@ -173,7 +173,7 @@
     "forms": {
       "en": "chambermaid",
       "sv": "städerska",
-      "da": "Stuepige",
+      "da": "stuepige",
       "nl": "kamermeid",
       "de": "Zimmermädchen",
       "af": "kamermeisie",

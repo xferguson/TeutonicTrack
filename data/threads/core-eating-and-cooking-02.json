@@ -6,7 +6,7 @@
     "forms": {
       "en": "jug",
       "sv": "kruka",
-      "da": "Kande",
+      "da": "kande",
       "nl": "kruik",
       "de": "Krug",
       "af": "kan",
@@ -43,7 +43,7 @@
     "forms": {
       "en": "frying pan",
       "sv": "stekpanna",
-      "da": "Stegepande",
+      "da": "stegepande",
       "nl": "braadpan",
       "de": "Bratpfanne",
       "af": "braaipan",
@@ -71,7 +71,7 @@
     "forms": {
       "en": "napkin",
       "sv": "servet",
-      "da": "Serviet",
+      "da": "serviet",
       "nl": "servet",
       "de": "Serviette",
       "af": "servet",
@@ -94,7 +94,7 @@
     "forms": {
       "en": "coffee pot",
       "sv": "kaffekanna",
-      "da": "Kaffekande",
+      "da": "kaffekande",
       "nl": "koffiepot",
       "de": "Kaffeekanne",
       "af": "koffiepot",
@@ -147,7 +147,7 @@
     "forms": {
       "en": "table cloth",
       "sv": "bordduk",
-      "da": "Borddug",
+      "da": "borddug",
       "nl": "tafellaken",
       "de": "Tischtuch",
       "af": "tafeldoek",
@@ -175,7 +175,7 @@
     "forms": {
       "en": "saucer",
       "sv": "tefat",
-      "da": "Underkop",
+      "da": "underkop",
       "nl": "schoteltje",
       "de": "Untertasse",
       "af": "piering",
@@ -198,7 +198,7 @@
     "forms": {
       "en": "teapot",
       "sv": "tekanna",
-      "da": "Tepotte",
+      "da": "tepotte",
       "nl": "theepot",
       "de": "Teekanne",
       "af": "teepot",
@@ -226,7 +226,7 @@
     "forms": {
       "en": "can opener",
       "sv": "konservöppnare",
-      "da": "Dåseoplukker",
+      "da": "dåseoplukker",
       "nl": "blikopener",
       "de": "Büchsenöffner",
       "af": "blikopener",
@@ -256,7 +256,7 @@
     "forms": {
       "en": "saucepan",
       "sv": "kastrull",
-      "da": "Kasserolle",
+      "da": "kasserolle",
       "nl": "stoofpan",
       "de": "Kochtopf",
       "af": "kastrol",
@@ -279,7 +279,7 @@
     "forms": {
       "en": "tin opener",
       "sv": "konservöppnare",
-      "da": "Dåseoplukker",
+      "da": "dåseoplukker",
       "nl": "blikopener",
       "de": "Büchsenöffner",
       "af": "blikoopmaker",
@@ -302,7 +302,7 @@
     "forms": {
       "en": "corkscrew",
       "sv": "korkskruv",
-      "da": "Proptrækker",
+      "da": "proptrækker",
       "nl": "kurkentrekker",
       "de": "Korkenzieher",
       "af": "kurktrekker",

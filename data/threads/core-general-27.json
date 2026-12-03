@@ -6,7 +6,7 @@
     "forms": {
       "en": "heat",
       "sv": "värme",
-      "da": "Varme",
+      "da": "varme",
       "nl": "warmte",
       "de": "Wärme",
       "af": "hitte",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "exception",
       "sv": "undantag",
-      "da": "Undtagelse",
+      "da": "undtagelse",
       "nl": "uitzondering",
       "de": "Ausnahme",
       "af": "uitsondering",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "punishment",
       "sv": "straff",
-      "da": "Straf",
+      "da": "straf",
       "nl": "straf",
       "de": "Strafe",
       "af": "straf",
@@ -75,7 +75,7 @@
     "forms": {
       "en": "smile",
       "sv": "leende",
-      "da": "Smil",
+      "da": "smil",
       "nl": "glimlach",
       "de": "Lächeln",
       "af": "glimlag",
@@ -106,7 +106,7 @@
     "forms": {
       "en": "vehicle",
       "sv": "fordon",
-      "da": "Køretøj",
+      "da": "køretøj",
       "nl": "voertuig",
       "de": "Fahrzeug",
       "af": "voertuig",
@@ -129,7 +129,7 @@
     "forms": {
       "en": "wages",
       "sv": "lön",
-      "da": "Løn",
+      "da": "løn",
       "nl": "loon",
       "de": "Lohn",
       "af": "loon",
@@ -152,7 +152,7 @@
     "forms": {
       "en": "beauty",
       "sv": "skönhet",
-      "da": "Skønhed",
+      "da": "skønhed",
       "nl": "schoonheid",
       "de": "Schönheit",
       "af": "skoonheid",
@@ -175,7 +175,7 @@
     "forms": {
       "en": "surface",
       "sv": "yta",
-      "da": "Overflade",
+      "da": "overflade",
       "nl": "oppervlakte",
       "de": "Oberfläche",
       "af": "oppervlak",

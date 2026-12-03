@@ -6,7 +6,7 @@
     "forms": {
       "en": "country (nation)",
       "sv": "land",
-      "da": "Land",
+      "da": "land",
       "nl": "land",
       "de": "Land",
       "af": "land",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "place",
       "sv": "ställe",
-      "da": "Sted",
+      "da": "sted",
       "nl": "plaats",
       "de": "Ort",
       "af": "plek",
@@ -57,7 +57,7 @@
     "forms": {
       "en": "question",
       "sv": "fråga",
-      "da": "Spørgsmål",
+      "da": "spørgsmål",
       "nl": "vraag",
       "de": "Frage",
       "af": "vraag",
@@ -80,7 +80,7 @@
     "forms": {
       "en": "help",
       "sv": "hjälp",
-      "da": "Hjælp",
+      "da": "hjælp",
       "nl": "hulp",
       "de": "Hilfe",
       "af": "hulp",
@@ -119,7 +119,7 @@
     "forms": {
       "en": "will",
       "sv": "vilja",
-      "da": "Vilje",
+      "da": "vilje",
       "nl": "wil",
       "de": "Wille",
       "af": "wil",
@@ -163,7 +163,7 @@
     "forms": {
       "en": "thanks",
       "sv": "tack",
-      "da": "Tak",
+      "da": "tak",
       "nl": "dank",
       "de": "Dank",
       "af": "dank",
@@ -212,7 +212,7 @@
     "forms": {
       "en": "love",
       "sv": "kärlek",
-      "da": "Kærlighed",
+      "da": "kærlighed",
       "nl": "liefde",
       "de": "Liebe",
       "af": "liefde",
@@ -244,7 +244,7 @@
     "forms": {
       "en": "number (amount)",
       "sv": "antal",
-      "da": "Antal",
+      "da": "antal",
       "nl": "aantal",
       "de": "Anzahl",
       "af": "aantal",
@@ -267,7 +267,7 @@
     "forms": {
       "en": "death (2)",
       "sv": "död",
-      "da": "Død",
+      "da": "død",
       "nl": "dood",
       "de": "Tod",
       "af": "dood",

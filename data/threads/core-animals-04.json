@@ -6,7 +6,7 @@
     "forms": {
       "en": "spider",
       "sv": "spindel",
-      "da": "Edderkop",
+      "da": "edderkop",
       "nl": "spin",
       "de": "Spinne",
       "af": "spinnekop",
@@ -34,7 +34,7 @@
     "forms": {
       "en": "whale",
       "sv": "val",
-      "da": "Hval",
+      "da": "hval",
       "nl": "walvis",
       "de": "Wal",
       "af": "walvis",
@@ -78,7 +78,7 @@
     "forms": {
       "en": "bull",
       "sv": "tjur",
-      "da": "Tyr",
+      "da": "tyr",
       "nl": "stier",
       "de": "Stier",
       "af": "bul",
@@ -101,7 +101,7 @@
     "forms": {
       "en": "shark",
       "sv": "haj",
-      "da": "Haj",
+      "da": "haj",
       "nl": "haai",
       "de": "Hai",
       "af": "haai",
@@ -124,7 +124,7 @@
     "forms": {
       "en": "frog",
       "sv": "groda",
-      "da": "Frø",
+      "da": "frø",
       "nl": "kikker",
       "de": "Frosch",
       "af": "padda",
@@ -152,7 +152,7 @@
     "forms": {
       "en": "feather",
       "sv": "fjäder",
-      "da": "Fjer",
+      "da": "fjer",
       "nl": "veer",
       "de": "Feder",
       "af": "veer",
@@ -197,7 +197,7 @@
     "forms": {
       "en": "goat",
       "sv": "get",
-      "da": "Ged",
+      "da": "ged",
       "nl": "geit",
       "de": "Ziege",
       "af": "bok",
@@ -235,7 +235,7 @@
     "forms": {
       "en": "butterfly",
       "sv": "fjäril",
-      "da": "Sommerfugl",
+      "da": "sommerfugl",
       "nl": "vlinder",
       "de": "Schmetterling",
       "af": "skoenlapper",
@@ -258,7 +258,7 @@
     "forms": {
       "en": "hen",
       "sv": "höna",
-      "da": "Høne",
+      "da": "høne",
       "nl": "kip",
       "de": "Huhn",
       "af": "hen",

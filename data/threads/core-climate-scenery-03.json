@@ -40,7 +40,7 @@
     "forms": {
       "en": "star",
       "sv": "stjärna",
-      "da": "Stjerne",
+      "da": "stjerne",
       "nl": "ster",
       "de": "Stern",
       "af": "ster",
@@ -84,7 +84,7 @@
     "forms": {
       "en": "river",
       "sv": "flod",
-      "da": "Flod",
+      "da": "flod",
       "nl": "rivier",
       "de": "Fluss",
       "af": "rivier",
@@ -107,7 +107,7 @@
     "forms": {
       "en": "wind",
       "sv": "vind",
-      "da": "Vind",
+      "da": "vind",
       "nl": "wind",
       "de": "Wind",
       "af": "wind",
@@ -145,7 +145,7 @@
     "forms": {
       "en": "forest",
       "sv": "skog",
-      "da": "Skov",
+      "da": "skov",
       "nl": "bos",
       "de": "Wald",
       "af": "bos",
@@ -168,7 +168,7 @@
     "forms": {
       "en": "beach",
       "sv": "strand",
-      "da": "Strand",
+      "da": "strand",
       "nl": "strand",
       "de": "Strand",
       "af": "strand",
@@ -191,7 +191,7 @@
     "forms": {
       "en": "mountain",
       "sv": "berg",
-      "da": "Bjerg",
+      "da": "bjerg",
       "nl": "berg",
       "de": "Berg",
       "af": "berg",
@@ -214,7 +214,7 @@
     "forms": {
       "en": "sky",
       "sv": "himmel",
-      "da": "Himmel",
+      "da": "himmel",
       "nl": "lucht",
       "de": "Himmel",
       "af": "lug",
@@ -237,7 +237,7 @@
     "forms": {
       "en": "view",
       "sv": "utsikt",
-      "da": "Udsigt",
+      "da": "udsigt",
       "nl": "uitzicht",
       "de": "Aussicht",
       "af": "uitsig",

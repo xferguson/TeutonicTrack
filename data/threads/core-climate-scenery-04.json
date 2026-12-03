@@ -6,7 +6,7 @@
     "forms": {
       "en": "rain",
       "sv": "regn",
-      "da": "Regn",
+      "da": "regn",
       "nl": "regen",
       "de": "Regen",
       "af": "reën",
@@ -51,7 +51,7 @@
     "forms": {
       "en": "current",
       "sv": "ström",
-      "da": "Strøm",
+      "da": "strøm",
       "nl": "stroom",
       "de": "Strömung",
       "af": "stroom",
@@ -74,7 +74,7 @@
     "forms": {
       "en": "snow",
       "sv": "snö",
-      "da": "Sne",
+      "da": "sne",
       "nl": "sneeuw",
       "de": "Schnee",
       "af": "sneeu",
@@ -102,7 +102,7 @@
     "forms": {
       "en": "storm",
       "sv": "storm",
-      "da": "Storm",
+      "da": "storm",
       "nl": "storm",
       "de": "Sturm",
       "af": "storm",
@@ -133,7 +133,7 @@
     "forms": {
       "en": "coast",
       "sv": "kust",
-      "da": "Kyst",
+      "da": "kyst",
       "nl": "kust",
       "de": "Küste",
       "af": "kus",
@@ -178,7 +178,7 @@
     "forms": {
       "en": "hill",
       "sv": "kulle",
-      "da": "Bakke",
+      "da": "bakke",
       "nl": "heuvel",
       "de": "Hügel",
       "af": "heuwel",
@@ -212,7 +212,7 @@
     "forms": {
       "en": "sand",
       "sv": "sand",
-      "da": "Sand",
+      "da": "sand",
       "nl": "zand",
       "de": "Sand",
       "af": "sand",
@@ -243,7 +243,7 @@
     "forms": {
       "en": "wave",
       "sv": "våg",
-      "da": "Bølge",
+      "da": "bølge",
       "nl": "golf",
       "de": "Welle",
       "af": "golf",
@@ -280,7 +280,7 @@
     "forms": {
       "en": "grass",
       "sv": "gräs",
-      "da": "Græs",
+      "da": "græs",
       "nl": "gras",
       "de": "Gras",
       "af": "gras",

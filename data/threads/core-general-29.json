@@ -6,7 +6,7 @@
     "forms": {
       "en": "behavior",
       "sv": "uppförande",
-      "da": "Opførsel",
+      "da": "opførsel",
       "nl": "gedrag",
       "de": "Benehmen",
       "af": "gedrag",
@@ -34,7 +34,7 @@
     "forms": {
       "en": "exhibition",
       "sv": "utställning",
-      "da": "Udstilling",
+      "da": "udstilling",
       "nl": "tentoonstelling",
       "de": "Ausstellung",
       "af": "tentoonstelling",
@@ -57,7 +57,7 @@
     "forms": {
       "en": "accident (chance event)",
       "sv": "tillfällighet",
-      "da": "Tilfælde",
+      "da": "tilfælde",
       "nl": "toeval",
       "de": "Zufall",
       "af": "toeval",
@@ -80,7 +80,7 @@
     "forms": {
       "en": "flight (air)",
       "sv": "flygning",
-      "da": "Flyvning",
+      "da": "flyvning",
       "nl": "vlucht",
       "de": "Flug",
       "af": "vlug",
@@ -126,7 +126,7 @@
     "forms": {
       "en": "promise",
       "sv": "löfte",
-      "da": "Løfte",
+      "da": "løfte",
       "nl": "belofte",
       "de": "Versprechen",
       "af": "belofte",
@@ -149,7 +149,7 @@
     "forms": {
       "en": "chapter",
       "sv": "kapitel",
-      "da": "Kapitel",
+      "da": "kapitel",
       "nl": "hoofdstuk",
       "de": "Kapitel",
       "af": "hoofstuk",
@@ -189,7 +189,7 @@
     "forms": {
       "en": "existence",
       "sv": "tillvaro",
-      "da": "Eksistens",
+      "da": "eksistens",
       "nl": "bestaan",
       "de": "Existenz",
       "af": "bestaan",
@@ -220,7 +220,7 @@
     "forms": {
       "en": "birth (2)",
       "sv": "födelse",
-      "da": "Fødsel",
+      "da": "fødsel",
       "nl": "geboorte",
       "de": "Geburt",
       "af": "geboorte",

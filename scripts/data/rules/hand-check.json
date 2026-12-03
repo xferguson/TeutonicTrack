@@ -245,7 +245,7 @@
     "rule": "ea-o-umlaut",
     "lang": "da",
     "en": "eagle",
-    "form": "Ørn",
+    "form": "ørn",
     "verdict": "fixed",
     "note": "not cognate (Latin aquila, Ørn); dropped by the cognate check"
   },
@@ -391,7 +391,7 @@
     "rule": "i-i",
     "lang": "da",
     "en": "wine",
-    "form": "Vin",
+    "form": "vin",
     "verdict": "ok"
   },
   {
@@ -492,7 +492,7 @@
     "rule": "k-g",
     "lang": "da",
     "en": "back (noun)",
-    "form": "Ryg",
+    "form": "ryg",
     "verdict": "fixed",
     "note": "not cognate (Ryg is ridge); dropped by the cognate check"
   },
@@ -596,14 +596,14 @@
     "rule": "o-a-ng",
     "lang": "da",
     "en": "song",
-    "form": "Sang",
+    "form": "sang",
     "verdict": "ok"
   },
   {
     "rule": "o-e",
     "lang": "da",
     "en": "oak",
-    "form": "Eg",
+    "form": "eg",
     "verdict": "ok"
   },
   {
@@ -663,7 +663,7 @@
     "rule": "oo-o",
     "lang": "da",
     "en": "cook",
-    "form": "Kok",
+    "form": "kok",
     "verdict": "ok"
   },
   {
@@ -792,14 +792,14 @@
     "rule": "p-b",
     "lang": "da",
     "en": "apple",
-    "form": "Æble",
+    "form": "æble",
     "verdict": "ok"
   },
   {
     "rule": "p-b",
     "lang": "da",
     "en": "copper",
-    "form": "Kobber",
+    "form": "kobber",
     "verdict": "ok"
   },
   {
@@ -910,7 +910,7 @@
     "rule": "sh-sk",
     "lang": "da",
     "en": "ship",
-    "form": "Skib",
+    "form": "skib",
     "verdict": "ok"
   },
   {
@@ -961,7 +961,7 @@
     "rule": "t-d",
     "lang": "da",
     "en": "fat",
-    "form": "Fedt",
+    "form": "fedt",
     "verdict": "ok"
   },
   {
@@ -1152,7 +1152,7 @@
     "rule": "w-loss",
     "lang": "da",
     "en": "word",
-    "form": "Ord",
+    "form": "ord",
     "verdict": "ok"
   },
   {
@@ -1180,7 +1180,7 @@
     "rule": "wh-hv",
     "lang": "da",
     "en": "whale",
-    "form": "Hval",
+    "form": "hval",
     "verdict": "ok"
   },
   {

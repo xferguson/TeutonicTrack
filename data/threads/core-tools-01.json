@@ -6,7 +6,7 @@
     "forms": {
       "en": "net",
       "sv": "nät",
-      "da": "Net",
+      "da": "net",
       "nl": "net",
       "de": "Netz",
       "af": "net",
@@ -37,7 +37,7 @@
     "forms": {
       "en": "board",
       "sv": "bräde",
-      "da": "Bræt",
+      "da": "bræt",
       "nl": "plank",
       "de": "Brett",
       "af": "plank",
@@ -71,7 +71,7 @@
     "forms": {
       "en": "wire",
       "sv": "tråd",
-      "da": "Tråd",
+      "da": "tråd",
       "nl": "draad",
       "de": "Draht",
       "af": "draad",
@@ -99,7 +99,7 @@
     "forms": {
       "en": "saw",
       "sv": "såg",
-      "da": "Sav",
+      "da": "sav",
       "nl": "zaag",
       "de": "Säge",
       "af": "saag",
@@ -146,7 +146,7 @@
     "forms": {
       "en": "tools",
       "sv": "verktyg",
-      "da": "Værktøj",
+      "da": "værktøj",
       "nl": "werktuig",
       "de": "Werkzeug",
       "af": "gereedskap",
@@ -169,7 +169,7 @@
     "forms": {
       "en": "ladder",
       "sv": "stege",
-      "da": "Stige",
+      "da": "stige",
       "nl": "ladder",
       "de": "Leiter",
       "af": "leer",
@@ -197,7 +197,7 @@
     "forms": {
       "en": "gun",
       "sv": "gevär",
-      "da": "Gevær",
+      "da": "gevær",
       "nl": "geweer",
       "de": "Gewehr",
       "af": "geweer",
@@ -220,7 +220,7 @@
     "forms": {
       "en": "hammer",
       "sv": "hammare",
-      "da": "Hammer",
+      "da": "hammer",
       "nl": "hamer",
       "de": "Hammer",
       "af": "hamer",
@@ -249,7 +249,7 @@
     "forms": {
       "en": "spring",
       "sv": "fjäder",
-      "da": "Fjeder",
+      "da": "fjeder",
       "nl": "veer",
       "de": "Feder",
       "af": "veer",
@@ -272,7 +272,7 @@
     "forms": {
       "en": "nut",
       "sv": "mutter",
-      "da": "Møtrik",
+      "da": "møtrik",
       "nl": "moer",
       "de": "Mutter",
       "af": "moer",

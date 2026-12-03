@@ -6,7 +6,7 @@
     "forms": {
       "en": "taste",
       "sv": "smak",
-      "da": "Smag",
+      "da": "smag",
       "nl": "smaak",
       "de": "Geschmack",
       "af": "smaak",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "average",
       "sv": "genomsnitt",
-      "da": "Gennemsnit",
+      "da": "gennemsnit",
       "nl": "gemiddelde",
       "de": "Durchschnitt",
       "af": "gemiddelde",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "competition",
       "sv": "konkurrens",
-      "da": "Konkurrence",
+      "da": "konkurrence",
       "nl": "concurrentie",
       "de": "Konkurrenz",
       "af": "mededinging",
@@ -92,7 +92,7 @@
     "forms": {
       "en": "judgment",
       "sv": "dom",
-      "da": "Dom",
+      "da": "dom",
       "nl": "oordeel",
       "de": "Urteil",
       "af": "oordeel",
@@ -115,7 +115,7 @@
     "forms": {
       "en": "cross",
       "sv": "kors",
-      "da": "Kors",
+      "da": "kors",
       "nl": "kruis",
       "de": "Kreuz",
       "af": "kruis",
@@ -161,7 +161,7 @@
     "forms": {
       "en": "joy",
       "sv": "glädje",
-      "da": "Glæde",
+      "da": "glæde",
       "nl": "vreugde",
       "de": "Freude",
       "af": "vreugde",
@@ -184,7 +184,7 @@
     "forms": {
       "en": "action",
       "sv": "handling",
-      "da": "Handling",
+      "da": "handling",
       "nl": "handeling",
       "de": "Handlung",
       "af": "aksie",
@@ -213,7 +213,7 @@
     "forms": {
       "en": "encounter",
       "sv": "möte",
-      "da": "Møde",
+      "da": "møde",
       "nl": "ontmoeting",
       "de": "Begegnung",
       "af": "ontmoeting",

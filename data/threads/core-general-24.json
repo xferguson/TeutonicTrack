@@ -6,7 +6,7 @@
     "forms": {
       "en": "contents",
       "sv": "innehåll",
-      "da": "Indhold",
+      "da": "indhold",
       "nl": "inhoud",
       "de": "Inhalt",
       "af": "inhoud",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "comparison",
       "sv": "jämförelse",
-      "da": "Sammenligning",
+      "da": "sammenligning",
       "nl": "vergelijking",
       "de": "Vergleich",
       "af": "vergelyking",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "reason",
       "sv": "förnuft",
-      "da": "Fornuft",
+      "da": "fornuft",
       "nl": "verstand",
       "de": "Vernunft",
       "af": "rede",
@@ -75,7 +75,7 @@
     "forms": {
       "en": "sample",
       "sv": "prov",
-      "da": "Prøve",
+      "da": "prøve",
       "nl": "monster",
       "de": "Muster",
       "af": "monster",
@@ -98,7 +98,7 @@
     "forms": {
       "en": "income",
       "sv": "inkomst",
-      "da": "Indkomst",
+      "da": "indkomst",
       "nl": "inkomen",
       "de": "Einkommen",
       "af": "inkomste",
@@ -139,7 +139,7 @@
     "forms": {
       "en": "flight (escape)",
       "sv": "flykt",
-      "da": "Flugt",
+      "da": "flugt",
       "nl": "vlucht",
       "de": "Flucht",
       "af": "vlug",
@@ -182,7 +182,7 @@
     "forms": {
       "en": "environment",
       "sv": "omgivning",
-      "da": "Omgivelse",
+      "da": "omgivelse",
       "nl": "omgeving",
       "de": "Umgebung",
       "af": "omgewing",
@@ -205,7 +205,7 @@
     "forms": {
       "en": "amount",
       "sv": "belopp",
-      "da": "Beløb",
+      "da": "beløb",
       "nl": "bedrag",
       "de": "Betrag",
       "af": "bedrag",

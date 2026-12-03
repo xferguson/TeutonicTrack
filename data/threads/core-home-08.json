@@ -6,7 +6,7 @@
     "forms": {
       "en": "hearth",
       "sv": "eldstad",
-      "da": "Arnested",
+      "da": "arnested",
       "nl": "haard",
       "de": "Herd",
       "af": "haard",
@@ -42,7 +42,7 @@
     "forms": {
       "en": "blind (roller)",
       "sv": "rullgardin",
-      "da": "Rullegardin",
+      "da": "rullegardin",
       "nl": "rolgordijn",
       "de": "Rollgardine",
       "af": "rolgordyn",
@@ -65,7 +65,7 @@
     "forms": {
       "en": "ash tray",
       "sv": "askkopp",
-      "da": "Askebæger",
+      "da": "askebæger",
       "nl": "asbak",
       "de": "Aschenbecher",
       "af": "asbak",
@@ -105,7 +105,7 @@
     "forms": {
       "en": "chamber pot",
       "sv": "nattkärl",
-      "da": "Natpotte",
+      "da": "natpotte",
       "nl": "kamerpot",
       "de": "Nachttopf",
       "af": "kamerpot",
@@ -141,7 +141,7 @@
     "forms": {
       "en": "paraffin",
       "sv": "fotogen",
-      "da": "Petroleum",
+      "da": "petroleum",
       "nl": "petroleum",
       "de": "Petroleum",
       "af": "paraffien",
@@ -164,7 +164,7 @@
     "forms": {
       "en": "pantry",
       "sv": "skafferi",
-      "da": "Spisekammer",
+      "da": "spisekammer",
       "nl": "provisiekamer",
       "de": "Speisekammer",
       "af": "spens",
@@ -187,7 +187,7 @@
     "forms": {
       "en": "armchair",
       "sv": "länstol",
-      "da": "Lænestol",
+      "da": "lænestol",
       "nl": "leuningstoel",
       "de": "Lehnstuhl",
       "af": "leunstoel",
@@ -210,7 +210,7 @@
     "forms": {
       "en": "methylated spirit",
       "sv": "denaturerad sprit",
-      "da": "Sprit",
+      "da": "sprit",
       "nl": "brandspiritus",
       "de": "Brennspiritus",
       "af": "spiritus",

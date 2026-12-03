@@ -6,7 +6,7 @@
     "forms": {
       "en": "debt",
       "sv": "skuld",
-      "da": "Gæld",
+      "da": "gæld",
       "nl": "schuld",
       "de": "Schuld",
       "af": "skuld",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "condition (state)",
       "sv": "tillstånd",
-      "da": "Tilstand",
+      "da": "tilstand",
       "nl": "toestand",
       "de": "Zustand",
       "af": "toestand",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "science",
       "sv": "vetenskap",
-      "da": "Videnskab",
+      "da": "videnskab",
       "nl": "wetenschap",
       "de": "Wissenschaft",
       "af": "wetenskap",
@@ -75,7 +75,7 @@
     "forms": {
       "en": "growth",
       "sv": "växt",
-      "da": "Vækst",
+      "da": "vækst",
       "nl": "groei",
       "de": "Wachstum",
       "af": "groei",
@@ -98,7 +98,7 @@
     "forms": {
       "en": "doubt",
       "sv": "tvivel",
-      "da": "Tvivl",
+      "da": "tvivl",
       "nl": "twijfel",
       "de": "Zweifel",
       "af": "twyfel",
@@ -126,7 +126,7 @@
     "forms": {
       "en": "trouble",
       "sv": "bekymmer",
-      "da": "Bekymring",
+      "da": "bekymring",
       "nl": "zorg",
       "de": "Sorge",
       "af": "sorg",
@@ -154,7 +154,7 @@
     "forms": {
       "en": "owner",
       "sv": "ägare",
-      "da": "Ejer",
+      "da": "ejer",
       "nl": "eigenaar",
       "de": "Eigentümer",
       "af": "eienaar",
@@ -185,7 +185,7 @@
     "forms": {
       "en": "proof",
       "sv": "bevis",
-      "da": "Bevis",
+      "da": "bevis",
       "nl": "bewijs",
       "de": "Beweis",
       "af": "bewys",

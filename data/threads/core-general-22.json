@@ -6,7 +6,7 @@
     "forms": {
       "en": "stay",
       "sv": "uppehåll",
-      "da": "Ophold",
+      "da": "ophold",
       "nl": "verblijf",
       "de": "Aufenthalt",
       "af": "verblyf",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "defense",
       "sv": "försvar",
-      "da": "Forsvar",
+      "da": "forsvar",
       "nl": "verdediging",
       "de": "Verteidigung",
       "af": "verdediging",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "description",
       "sv": "beskrivning",
-      "da": "Beskrivelse",
+      "da": "beskrivelse",
       "nl": "beschrijving",
       "de": "Beschreibung",
       "af": "beskrywing",
@@ -75,7 +75,7 @@
     "forms": {
       "en": "hole",
       "sv": "hål",
-      "da": "Hul",
+      "da": "hul",
       "nl": "gat",
       "de": "Loch",
       "af": "gat",
@@ -98,7 +98,7 @@
     "forms": {
       "en": "suggestion",
       "sv": "förslag",
-      "da": "Forslag",
+      "da": "forslag",
       "nl": "voorstel",
       "de": "Vorschlag",
       "af": "voorstel",
@@ -121,7 +121,7 @@
     "forms": {
       "en": "speed (2)",
       "sv": "hastighet",
-      "da": "Fart",
+      "da": "fart",
       "nl": "snelheid",
       "de": "Geschwindigkeit",
       "af": "spoed",
@@ -149,7 +149,7 @@
     "forms": {
       "en": "vacation",
       "sv": "semester",
-      "da": "Ferie",
+      "da": "ferie",
       "nl": "vakantie",
       "de": "Ferien",
       "af": "vakansie",
@@ -182,7 +182,7 @@
     "forms": {
       "en": "pull",
       "sv": "drag",
-      "da": "Træk",
+      "da": "træk",
       "nl": "trek",
       "de": "Zug",
       "af": "trek",

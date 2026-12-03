@@ -6,7 +6,7 @@
     "forms": {
       "en": "ship",
       "sv": "skepp",
-      "da": "Skib",
+      "da": "skib",
       "nl": "schip",
       "de": "Schiff",
       "af": "skip",
@@ -54,7 +54,7 @@
     "forms": {
       "en": "boat",
       "sv": "båt",
-      "da": "Båd",
+      "da": "båd",
       "nl": "boot",
       "de": "Boot",
       "af": "boot",
@@ -85,7 +85,7 @@
     "forms": {
       "en": "captain",
       "sv": "kapten",
-      "da": "Kaptajn",
+      "da": "kaptajn",
       "nl": "kapitein",
       "de": "Kapitän",
       "af": "kaptein",
@@ -132,7 +132,7 @@
     "forms": {
       "en": "bridge (2)",
       "sv": "brygga",
-      "da": "Bro",
+      "da": "bro",
       "nl": "brug",
       "de": "Brücke",
       "af": "brug",
@@ -174,7 +174,7 @@
     "forms": {
       "en": "flag",
       "sv": "flagga",
-      "da": "Flag",
+      "da": "flag",
       "nl": "vlag",
       "de": "Flagge",
       "af": "vlag",
@@ -211,7 +211,7 @@
     "forms": {
       "en": "crew",
       "sv": "besättning",
-      "da": "Mandskab",
+      "da": "mandskab",
       "nl": "bemanning",
       "de": "Mannschaft",
       "af": "bemanning",
@@ -234,7 +234,7 @@
     "forms": {
       "en": "deck",
       "sv": "däck",
-      "da": "Dæk",
+      "da": "dæk",
       "nl": "dek",
       "de": "Deck",
       "af": "dek",
@@ -278,7 +278,7 @@
     "forms": {
       "en": "rope",
       "sv": "rep",
-      "da": "Reb",
+      "da": "reb",
       "nl": "touw",
       "de": "Tau",
       "af": "tou",
@@ -314,7 +314,7 @@
     "forms": {
       "en": "anchor",
       "sv": "ankare",
-      "da": "Anker",
+      "da": "anker",
       "nl": "anker",
       "de": "Anker",
       "af": "anker",
@@ -362,7 +362,7 @@
     "forms": {
       "en": "sail",
       "sv": "segel",
-      "da": "Sejl",
+      "da": "sejl",
       "nl": "zeil",
       "de": "Segel",
       "af": "seil",

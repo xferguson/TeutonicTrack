@@ -6,7 +6,7 @@
     "forms": {
       "en": "hip",
       "sv": "höft",
-      "da": "Hofte",
+      "da": "hofte",
       "nl": "heup",
       "de": "Hüfte",
       "af": "heup",
@@ -42,7 +42,7 @@
     "forms": {
       "en": "cough",
       "sv": "hosta",
-      "da": "Hoste",
+      "da": "hoste",
       "nl": "hoest",
       "de": "Husten",
       "af": "hoes",
@@ -82,7 +82,7 @@
     "forms": {
       "en": "toe",
       "sv": "tå",
-      "da": "Tå",
+      "da": "tå",
       "nl": "teen",
       "de": "Zehe",
       "af": "toon",
@@ -110,7 +110,7 @@
     "forms": {
       "en": "chin",
       "sv": "haka",
-      "da": "Hage",
+      "da": "hage",
       "nl": "kin",
       "de": "Kinn",
       "af": "ken",
@@ -156,7 +156,7 @@
     "forms": {
       "en": "tear",
       "sv": "tår",
-      "da": "Tåre",
+      "da": "tåre",
       "nl": "traan",
       "de": "Träne",
       "af": "traan",
@@ -204,7 +204,7 @@
     "forms": {
       "en": "lip",
       "sv": "läpp",
-      "da": "Læbe",
+      "da": "læbe",
       "nl": "lip",
       "de": "Lippe",
       "af": "lip",
@@ -239,7 +239,7 @@
     "forms": {
       "en": "nail",
       "sv": "nagel",
-      "da": "Negl",
+      "da": "negl",
       "nl": "nagel",
       "de": "Nagel",
       "af": "nael",
@@ -282,7 +282,7 @@
     "forms": {
       "en": "wrist",
       "sv": "handled",
-      "da": "Håndled",
+      "da": "håndled",
       "nl": "pols",
       "de": "Handgelenk",
       "af": "pols",

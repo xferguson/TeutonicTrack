@@ -6,7 +6,7 @@
     "forms": {
       "en": "yard",
       "sv": "gård",
-      "da": "Gård",
+      "da": "gård",
       "nl": "binnenplaats",
       "de": "Hof",
       "af": "erf",
@@ -40,7 +40,7 @@
     "forms": {
       "en": "flower",
       "sv": "blomma",
-      "da": "Blomst",
+      "da": "blomst",
       "nl": "bloem",
       "de": "Blume",
       "af": "blom",
@@ -63,7 +63,7 @@
     "forms": {
       "en": "stairs",
       "sv": "trappa",
-      "da": "Trappe",
+      "da": "trappe",
       "nl": "trap",
       "de": "Treppe",
       "af": "trap",
@@ -100,7 +100,7 @@
     "forms": {
       "en": "ash (2)",
       "sv": "aska",
-      "da": "Aske",
+      "da": "aske",
       "nl": "as",
       "de": "Asche",
       "af": "as",
@@ -145,7 +145,7 @@
     "forms": {
       "en": "furniture",
       "sv": "möbler",
-      "da": "Møbler",
+      "da": "møbler",
       "nl": "meubels",
       "de": "Möbel",
       "af": "meubels",
@@ -168,7 +168,7 @@
     "forms": {
       "en": "blanket",
       "sv": "filt",
-      "da": "Tæppe",
+      "da": "tæppe",
       "nl": "deken",
       "de": "Decke",
       "af": "kombers",
@@ -196,7 +196,7 @@
     "forms": {
       "en": "ground floor",
       "sv": "bottenvåning",
-      "da": "Stueetage",
+      "da": "stueetage",
       "nl": "begane grond",
       "de": "Erdgeschoss",
       "af": "gelykvloers",
@@ -219,7 +219,7 @@
     "forms": {
       "en": "carpet",
       "sv": "matta",
-      "da": "Tæppe",
+      "da": "tæppe",
       "nl": "tapijt",
       "de": "Teppich",
       "af": "tapyt",
@@ -247,7 +247,7 @@
     "forms": {
       "en": "cellar",
       "sv": "källare",
-      "da": "Kælder",
+      "da": "kælder",
       "nl": "kelder",
       "de": "Keller",
       "af": "kelder",

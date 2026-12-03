@@ -6,7 +6,7 @@
     "forms": {
       "en": "rat",
       "sv": "råtta",
-      "da": "Rotte",
+      "da": "rotte",
       "nl": "rat",
       "de": "Ratte",
       "af": "rot",
@@ -46,7 +46,7 @@
     "forms": {
       "en": "bat",
       "sv": "flädermus",
-      "da": "Flagermus",
+      "da": "flagermus",
       "nl": "vleermuis",
       "de": "Fledermaus",
       "af": "vlermuis",
@@ -69,7 +69,7 @@
     "forms": {
       "en": "fur",
       "sv": "päls",
-      "da": "Pels",
+      "da": "pels",
       "nl": "pels",
       "de": "Pelz",
       "af": "pels",
@@ -97,7 +97,7 @@
     "forms": {
       "en": "hare",
       "sv": "hare",
-      "da": "Hare",
+      "da": "hare",
       "nl": "haas",
       "de": "Hase",
       "af": "haas",
@@ -137,7 +137,7 @@
     "forms": {
       "en": "donkey",
       "sv": "åsna",
-      "da": "Æsel",
+      "da": "æsel",
       "nl": "ezel",
       "de": "Esel",
       "af": "donkie",
@@ -160,7 +160,7 @@
     "forms": {
       "en": "worm",
       "sv": "mask",
-      "da": "Orm",
+      "da": "orm",
       "nl": "worm",
       "de": "Wurm",
       "af": "wurm",
@@ -195,7 +195,7 @@
     "forms": {
       "en": "sole (2)",
       "sv": "sjötunga",
-      "da": "Tunge",
+      "da": "tunge",
       "nl": "tong",
       "de": "Seezunge",
       "af": "tongvis",
@@ -218,7 +218,7 @@
     "forms": {
       "en": "goose",
       "sv": "gås",
-      "da": "Gås",
+      "da": "gås",
       "nl": "gans",
       "de": "Gans",
       "af": "gans",
@@ -252,7 +252,7 @@
     "forms": {
       "en": "pigeon",
       "sv": "duva",
-      "da": "Due",
+      "da": "due",
       "nl": "duif",
       "de": "Taube",
       "af": "duif",

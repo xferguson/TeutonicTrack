@@ -6,7 +6,7 @@
     "forms": {
       "en": "idea",
       "sv": "idé",
-      "da": "Ide",
+      "da": "ide",
       "nl": "idee",
       "de": "Idee",
       "af": "idee",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "end",
       "sv": "ände",
-      "da": "Ende",
+      "da": "ende",
       "nl": "einde",
       "de": "Ende",
       "af": "einde",
@@ -67,7 +67,7 @@
     "forms": {
       "en": "price",
       "sv": "pris",
-      "da": "Pris",
+      "da": "pris",
       "nl": "prijs",
       "de": "Preis",
       "af": "prys",
@@ -116,7 +116,7 @@
     "forms": {
       "en": "development",
       "sv": "utveckling",
-      "da": "Udvikling",
+      "da": "udvikling",
       "nl": "ontwikkeling",
       "de": "Entwicklung",
       "af": "ontwikkeling",
@@ -139,7 +139,7 @@
     "forms": {
       "en": "age",
       "sv": "ålder",
-      "da": "Alder",
+      "da": "alder",
       "nl": "leeftijd",
       "de": "Alter",
       "af": "ouderdom",
@@ -162,7 +162,7 @@
     "forms": {
       "en": "answer",
       "sv": "svar",
-      "da": "Svar",
+      "da": "svar",
       "nl": "antwoord",
       "de": "Antwort",
       "af": "antwoord",
@@ -185,7 +185,7 @@
     "forms": {
       "en": "friend",
       "sv": "vän",
-      "da": "Ven",
+      "da": "ven",
       "nl": "vriend",
       "de": "Freund",
       "af": "vriend",
@@ -221,7 +221,7 @@
     "forms": {
       "en": "hope",
       "sv": "hopp",
-      "da": "Håb",
+      "da": "håb",
       "nl": "hoop",
       "de": "Hoffnung",
       "af": "hoop",
@@ -252,7 +252,7 @@
     "forms": {
       "en": "plan",
       "sv": "plan",
-      "da": "Plan",
+      "da": "plan",
       "nl": "plan",
       "de": "Plan",
       "af": "plan",

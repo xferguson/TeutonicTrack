@@ -6,7 +6,7 @@
     "forms": {
       "en": "tree",
       "sv": "träd",
-      "da": "Træ",
+      "da": "træ",
       "nl": "boom",
       "de": "Baum",
       "af": "boom",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "leaf",
       "sv": "blad",
-      "da": "Blad",
+      "da": "blad",
       "nl": "blad",
       "de": "Blatt",
       "af": "blaar",
@@ -57,7 +57,7 @@
     "forms": {
       "en": "apple",
       "sv": "äpple",
-      "da": "Æble",
+      "da": "æble",
       "nl": "appel",
       "de": "Apfel",
       "af": "appel",
@@ -98,7 +98,7 @@
     "forms": {
       "en": "fruit",
       "sv": "frukt",
-      "da": "Frugt",
+      "da": "frugt",
       "nl": "vrucht",
       "de": "Frucht",
       "af": "vrug",
@@ -129,7 +129,7 @@
     "forms": {
       "en": "branch",
       "sv": "gren",
-      "da": "Gren",
+      "da": "gren",
       "nl": "tak",
       "de": "Ast",
       "af": "tak",
@@ -152,7 +152,7 @@
     "forms": {
       "en": "root",
       "sv": "rot",
-      "da": "Rod",
+      "da": "rod",
       "nl": "wortel",
       "de": "Wurzel",
       "af": "wortel",
@@ -193,7 +193,7 @@
     "forms": {
       "en": "fir",
       "sv": "gran",
-      "da": "Gran",
+      "da": "gran",
       "nl": "den",
       "de": "Tanne",
       "af": "spar",
@@ -216,7 +216,7 @@
     "forms": {
       "en": "tree trunk",
       "sv": "stam",
-      "da": "Stamme",
+      "da": "stamme",
       "nl": "stam",
       "de": "Stamm",
       "af": "stam",
@@ -239,7 +239,7 @@
     "forms": {
       "en": "oak",
       "sv": "ek",
-      "da": "Eg",
+      "da": "eg",
       "nl": "eik",
       "de": "Eiche",
       "af": "eik",

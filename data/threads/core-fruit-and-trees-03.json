@@ -6,7 +6,7 @@
     "forms": {
       "en": "grapes",
       "sv": "vindruvor",
-      "da": "Vindruer",
+      "da": "vindruer",
       "nl": "druiven",
       "de": "Trauben",
       "af": "druiwe",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "pear",
       "sv": "päron",
-      "da": "Pære",
+      "da": "pære",
       "nl": "peer",
       "de": "Birne",
       "af": "peer",
@@ -66,7 +66,7 @@
     "forms": {
       "en": "willow",
       "sv": "pil",
-      "da": "Pil",
+      "da": "pil",
       "nl": "wilg",
       "de": "Weide",
       "af": "wilger",
@@ -97,7 +97,7 @@
     "forms": {
       "en": "cherry",
       "sv": "körsbär",
-      "da": "Kirsebær",
+      "da": "kirsebær",
       "nl": "kers",
       "de": "Kirsche",
       "af": "kersie",
@@ -143,7 +143,7 @@
     "forms": {
       "en": "pineapple",
       "sv": "ananas",
-      "da": "Ananas",
+      "da": "ananas",
       "nl": "ananas",
       "de": "Ananas",
       "af": "pynappel",
@@ -166,7 +166,7 @@
     "forms": {
       "en": "bark",
       "sv": "bark",
-      "da": "Bark",
+      "da": "bark",
       "nl": "schors",
       "de": "Rinde",
       "af": "bas",
@@ -194,7 +194,7 @@
     "forms": {
       "en": "birch",
       "sv": "björk",
-      "da": "Birk",
+      "da": "birk",
       "nl": "berk",
       "de": "Birke",
       "af": "berk",
@@ -242,7 +242,7 @@
     "forms": {
       "en": "strawberry",
       "sv": "jordgubbe",
-      "da": "Jordbær",
+      "da": "jordbær",
       "nl": "aardbei",
       "de": "Erdbeere",
       "af": "aarbei",

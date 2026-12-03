@@ -6,7 +6,7 @@
     "forms": {
       "en": "grade crossing",
       "sv": "järnvägsövergång",
-      "da": "Togoverskæring",
+      "da": "togoverskæring",
       "nl": "overweg",
       "de": "Bahnübergang",
       "af": "spooroorgang",
@@ -38,7 +38,7 @@
     "forms": {
       "en": "pedal",
       "sv": "pedal",
-      "da": "Pedal",
+      "da": "pedal",
       "nl": "pedaal",
       "de": "Pedal",
       "af": "pedaal",
@@ -66,7 +66,7 @@
     "forms": {
       "en": "steering wheel",
       "sv": "ratt",
-      "da": "Rat",
+      "da": "rat",
       "nl": "stuurrad",
       "de": "Steuerrad",
       "af": "stuurwiel",
@@ -89,7 +89,7 @@
     "forms": {
       "en": "radiator",
       "sv": "kylare",
-      "da": "Køler",
+      "da": "køler",
       "nl": "koeler",
       "de": "Kühler",
       "af": "verkoeler",
@@ -112,7 +112,7 @@
     "forms": {
       "en": "bumper",
       "sv": "koffångare",
-      "da": "Kofanger",
+      "da": "kofanger",
       "nl": "bumper",
       "de": "Stoßstange",
       "af": "stootskraper",
@@ -135,7 +135,7 @@
     "forms": {
       "en": "jack",
       "sv": "domkraft",
-      "da": "Donkraft",
+      "da": "donkraft",
       "nl": "krik",
       "de": "Wagenheber",
       "af": "domkrag",
@@ -170,7 +170,7 @@
     "forms": {
       "en": "bonnet",
       "sv": "motorhuv",
-      "da": "Motorhjælm",
+      "da": "motorhjælm",
       "nl": "motorkap",
       "de": "Motorhaube",
       "af": "enjinkap",
@@ -193,7 +193,7 @@
     "forms": {
       "en": "piston",
       "sv": "pistong",
-      "da": "Stempel",
+      "da": "stempel",
       "nl": "zuiger",
       "de": "Kolben",
       "af": "suier",

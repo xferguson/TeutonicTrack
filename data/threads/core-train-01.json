@@ -6,7 +6,7 @@
     "forms": {
       "en": "seat",
       "sv": "plats",
-      "da": "Plads",
+      "da": "plads",
       "nl": "plaats",
       "de": "Platz",
       "af": "sitplek",
@@ -37,7 +37,7 @@
     "forms": {
       "en": "train",
       "sv": "tåg",
-      "da": "Tog",
+      "da": "tog",
       "nl": "trein",
       "de": "Zug",
       "af": "trein",
@@ -60,7 +60,7 @@
     "forms": {
       "en": "station",
       "sv": "station",
-      "da": "Station",
+      "da": "station",
       "nl": "station",
       "de": "Bahnhof",
       "af": "stasie",
@@ -91,7 +91,7 @@
     "forms": {
       "en": "connection",
       "sv": "förbindelse",
-      "da": "Forbindelse",
+      "da": "forbindelse",
       "nl": "aansluiting",
       "de": "Verbindung",
       "af": "aansluiting",
@@ -114,7 +114,7 @@
     "forms": {
       "en": "frontier",
       "sv": "gräns",
-      "da": "Grænse",
+      "da": "grænse",
       "nl": "grens",
       "de": "Grenze",
       "af": "grens",
@@ -137,7 +137,7 @@
     "forms": {
       "en": "passport",
       "sv": "pass",
-      "da": "Pas",
+      "da": "pas",
       "nl": "paspoort",
       "de": "Pass",
       "af": "paspoort",
@@ -160,7 +160,7 @@
     "forms": {
       "en": "stop",
       "sv": "hållplats",
-      "da": "Holdeplads",
+      "da": "holdeplads",
       "nl": "halte",
       "de": "Haltestelle",
       "af": "halte",
@@ -183,7 +183,7 @@
     "forms": {
       "en": "coach",
       "sv": "vagn",
-      "da": "Vogn",
+      "da": "vogn",
       "nl": "wagon",
       "de": "Wagen",
       "af": "wa",
@@ -211,7 +211,7 @@
     "forms": {
       "en": "arrival",
       "sv": "ankomst",
-      "da": "Ankomst",
+      "da": "ankomst",
       "nl": "aankomst",
       "de": "Ankunft",
       "af": "aankoms",
@@ -234,7 +234,7 @@
     "forms": {
       "en": "entrance",
       "sv": "ingång",
-      "da": "Indgang",
+      "da": "indgang",
       "nl": "ingang",
       "de": "Eingang",
       "af": "ingang",

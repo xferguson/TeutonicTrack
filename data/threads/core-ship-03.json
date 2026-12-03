@@ -6,7 +6,7 @@
     "forms": {
       "en": "hold",
       "sv": "lastrum",
-      "da": "Lastrum",
+      "da": "lastrum",
       "nl": "scheepsruim",
       "de": "Laderaum",
       "af": "ruim",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "tug",
       "sv": "bogserbåt",
-      "da": "Bugserbåd",
+      "da": "bugserbåd",
       "nl": "sleepboot",
       "de": "Schlepper",
       "af": "sleepboot",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "cabin",
       "sv": "kajuta",
-      "da": "Kahyt",
+      "da": "kahyt",
       "nl": "kajuit",
       "de": "Kajüte",
       "af": "kajuit",
@@ -80,7 +80,7 @@
     "forms": {
       "en": "oar",
       "sv": "åra",
-      "da": "Åre",
+      "da": "åre",
       "nl": "roeiriem",
       "de": "Ruder",
       "af": "roeispaan",
@@ -114,7 +114,7 @@
     "forms": {
       "en": "lifeboat",
       "sv": "räddningsbåt",
-      "da": "Redningsbåd",
+      "da": "redningsbåd",
       "nl": "reddingsboot",
       "de": "Rettungsboot",
       "af": "reddingsboot",
@@ -137,7 +137,7 @@
     "forms": {
       "en": "purser",
       "sv": "intendent",
-      "da": "Hovmester",
+      "da": "hovmester",
       "nl": "hofmeester",
       "de": "Zahlmeister",
       "af": "purser",
@@ -160,7 +160,7 @@
     "forms": {
       "en": "seasickness",
       "sv": "sjösjuka",
-      "da": "Søsyge",
+      "da": "søsyge",
       "nl": "zeeziekte",
       "de": "Seekrankheit",
       "af": "seesiekte",
@@ -209,7 +209,7 @@
     "forms": {
       "en": "gangway",
       "sv": "landgång",
-      "da": "Landgang",
+      "da": "landgang",
       "nl": "loopplank",
       "de": "Laufplanke",
       "af": "loopplank",
@@ -232,7 +232,7 @@
     "forms": {
       "en": "lifebelt",
       "sv": "räddningsbälte",
-      "da": "Redningsbælte",
+      "da": "redningsbælte",
       "nl": "reddingsgordel",
       "de": "Rettungsgürtel",
       "af": "reddingsgordel",

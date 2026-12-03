@@ -6,7 +6,7 @@
     "forms": {
       "en": "breath",
       "sv": "andning",
-      "da": "Ånde",
+      "da": "ånde",
       "nl": "adem",
       "de": "Atem",
       "af": "asem",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "fever",
       "sv": "feber",
-      "da": "Feber",
+      "da": "feber",
       "nl": "koorts",
       "de": "Fieber",
       "af": "koors",
@@ -57,7 +57,7 @@
     "forms": {
       "en": "shoulder",
       "sv": "skuldra",
-      "da": "Skulder",
+      "da": "skulder",
       "nl": "schouder",
       "de": "Schulter",
       "af": "skouer",
@@ -101,7 +101,7 @@
     "forms": {
       "en": "wound",
       "sv": "sår",
-      "da": "Sår",
+      "da": "sår",
       "nl": "wond",
       "de": "Wunde",
       "af": "wond",
@@ -129,7 +129,7 @@
     "forms": {
       "en": "beard",
       "sv": "skägg",
-      "da": "Skæg",
+      "da": "skæg",
       "nl": "baard",
       "de": "Bart",
       "af": "baard",
@@ -163,7 +163,7 @@
     "forms": {
       "en": "headache",
       "sv": "huvudvärk",
-      "da": "Hovedpine",
+      "da": "hovedpine",
       "nl": "hoofdpijn",
       "de": "Kopfschmerzen",
       "af": "hoofpyn",
@@ -198,7 +198,7 @@
     "forms": {
       "en": "belly",
       "sv": "buk",
-      "da": "Bug",
+      "da": "bug",
       "nl": "buik",
       "de": "Bauch",
       "af": "buik",
@@ -221,7 +221,7 @@
     "forms": {
       "en": "cold (noun)",
       "sv": "förkylning",
-      "da": "Forkølelse",
+      "da": "forkølelse",
       "nl": "verkoudheid",
       "de": "Erkältung",
       "af": "verkoue",

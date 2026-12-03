@@ -6,7 +6,7 @@
     "forms": {
       "en": "space",
       "sv": "rum",
-      "da": "Rum",
+      "da": "rum",
       "nl": "ruimte",
       "de": "Raum",
       "af": "ruimte",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "belief",
       "sv": "tro",
-      "da": "Tro",
+      "da": "tro",
       "nl": "geloof",
       "de": "Glaube",
       "af": "geloof",
@@ -52,7 +52,7 @@
     "forms": {
       "en": "point (in space or time)",
       "sv": "punkt",
-      "da": "Punkt",
+      "da": "punkt",
       "nl": "punt",
       "de": "Punkt",
       "af": "punt",
@@ -80,7 +80,7 @@
     "forms": {
       "en": "shape",
       "sv": "form",
-      "da": "Form",
+      "da": "form",
       "nl": "vorm",
       "de": "Form",
       "af": "vorm",
@@ -103,7 +103,7 @@
     "forms": {
       "en": "number (numeral)",
       "sv": "tal",
-      "da": "Tal",
+      "da": "tal",
       "nl": "getal",
       "de": "Zahl",
       "af": "getal",
@@ -126,7 +126,7 @@
     "forms": {
       "en": "politics",
       "sv": "politik",
-      "da": "Politik",
+      "da": "politik",
       "nl": "politiek",
       "de": "Politik",
       "af": "politiek",
@@ -169,7 +169,7 @@
     "forms": {
       "en": "society",
       "sv": "samhälle",
-      "da": "Samfund",
+      "da": "samfund",
       "nl": "maatschappij",
       "de": "Gesellschaft",
       "af": "samelewing",
@@ -192,7 +192,7 @@
     "forms": {
       "en": "top",
       "sv": "topp",
-      "da": "Top",
+      "da": "top",
       "nl": "top",
       "de": "Spitze",
       "af": "top",
@@ -223,7 +223,7 @@
     "forms": {
       "en": "order",
       "sv": "ordning",
-      "da": "Ordning",
+      "da": "ordning",
       "nl": "orde",
       "de": "Ordnung",
       "af": "orde",

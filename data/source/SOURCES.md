@@ -32,6 +32,8 @@ It also modernises spelling (German ß, Dutch after 1947, Swedish after 1906), f
 Every row's `note` starts with its reason (`usage`, `cognate`, `meaning`, `spelling`, `form`, `gender` or `slip`), then says why.
 Like the drafted translations, these choices have not been checked by a native speaker.
 
+Danish is written in lowercase except for proper names, as Danish has been since 1948; the sheet's capitals are changed when the words load (`docs/adr/2026-12-03-modern-danish-case.md`).
+
 ## Frequencies
 
 `data/words/frequency.json` comes from the `wordfreq` Python package, whose data is licensed CC BY-SA 4.0.

@@ -28,7 +28,7 @@
     "forms": {
       "en": "engine",
       "sv": "lokomotiv",
-      "da": "Lokomotiv",
+      "da": "lokomotiv",
       "nl": "locomotief",
       "de": "Lokomotive",
       "af": "lokomotief",
@@ -51,7 +51,7 @@
     "forms": {
       "en": "guard",
       "sv": "konduktör",
-      "da": "Konduktør",
+      "da": "konduktør",
       "nl": "conducteur",
       "de": "Schaffner",
       "af": "kondukteur",
@@ -74,7 +74,7 @@
     "forms": {
       "en": "time table",
       "sv": "tidtabell",
-      "da": "Køreplan",
+      "da": "køreplan",
       "nl": "spoorboekje",
       "de": "Fahrplan",
       "af": "rooster",
@@ -97,7 +97,7 @@
     "forms": {
       "en": "waiting room",
       "sv": "väntsal",
-      "da": "Ventesal",
+      "da": "ventesal",
       "nl": "wachtkamer",
       "de": "Wartesaal",
       "af": "wagkamer",
@@ -129,7 +129,7 @@
     "forms": {
       "en": "porter (2)",
       "sv": "bärare",
-      "da": "Drager",
+      "da": "drager",
       "nl": "kruier",
       "de": "Gepäckträger",
       "af": "kruier",
@@ -158,7 +158,7 @@
     "forms": {
       "en": "compartment",
       "sv": "kupé",
-      "da": "Kupé",
+      "da": "kupé",
       "nl": "coupé",
       "de": "Abteil",
       "af": "kompartement",
@@ -186,7 +186,7 @@
     "forms": {
       "en": "station master",
       "sv": "stationsinspektor",
-      "da": "Stationforstander",
+      "da": "stationforstander",
       "nl": "stationschef",
       "de": "Bahnhofsvorsteher",
       "af": "stasiemeester",
@@ -209,7 +209,7 @@
     "forms": {
       "en": "cloakroom (2)",
       "sv": "garderob",
-      "da": "Garderobe",
+      "da": "garderobe",
       "nl": "bagage-depot",
       "de": "Gepäckabgabe",
       "af": "bagasiebewaarplek",

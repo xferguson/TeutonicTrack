@@ -6,7 +6,7 @@
     "forms": {
       "en": "lobster",
       "sv": "hummer",
-      "da": "Hummer",
+      "da": "hummer",
       "nl": "kreeft",
       "de": "Hummer",
       "af": "kreef",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "seal",
       "sv": "säl",
-      "da": "Sæl",
+      "da": "sæl",
       "nl": "zeehond",
       "de": "Seehund",
       "af": "rob",
@@ -57,7 +57,7 @@
     "forms": {
       "en": "pike",
       "sv": "gädda",
-      "da": "Gedde",
+      "da": "gedde",
       "nl": "snoek",
       "de": "Hecht",
       "af": "snoek",
@@ -85,7 +85,7 @@
     "forms": {
       "en": "toad",
       "sv": "padda",
-      "da": "Tudse",
+      "da": "tudse",
       "nl": "pad",
       "de": "Kröte",
       "af": "padda",
@@ -113,7 +113,7 @@
     "forms": {
       "en": "mole",
       "sv": "mullvad",
-      "da": "Muldvarp",
+      "da": "muldvarp",
       "nl": "mol",
       "de": "Maulwurf",
       "af": "mol",
@@ -136,7 +136,7 @@
     "forms": {
       "en": "ox",
       "sv": "oxe",
-      "da": "Okse",
+      "da": "okse",
       "nl": "os",
       "de": "Ochse",
       "af": "os",
@@ -178,7 +178,7 @@
     "forms": {
       "en": "scale",
       "sv": "fjäll",
-      "da": "Skæl",
+      "da": "skæl",
       "nl": "schub",
       "de": "Schuppe",
       "af": "skub",
@@ -215,7 +215,7 @@
     "forms": {
       "en": "cod",
       "sv": "torsk",
-      "da": "Torsk",
+      "da": "torsk",
       "nl": "kabeljauw",
       "de": "Kabeljau",
       "af": "kabeljou",

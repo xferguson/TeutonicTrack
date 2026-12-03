@@ -6,7 +6,7 @@
     "forms": {
       "en": "last week",
       "sv": "förra veckan",
-      "da": "sidste Uge",
+      "da": "sidste uge",
       "nl": "verleden week",
       "de": "letzte Woche",
       "af": "verlede week",
@@ -53,7 +53,7 @@
     "forms": {
       "en": "last night",
       "sv": "i går kväll",
-      "da": "sidste Nat",
+      "da": "sidste nat",
       "nl": "gisteravond",
       "de": "gestern abend",
       "af": "gisteraand",
@@ -103,7 +103,7 @@
     "forms": {
       "en": "tomorrow evening",
       "sv": "i morgon kväll",
-      "da": "i Morgen Aften",
+      "da": "i morgen aften",
       "nl": "morgen avond",
       "de": "morgen abend",
       "af": "môreaand",
@@ -118,7 +118,7 @@
     "forms": {
       "en": "at present",
       "sv": "för närvarande",
-      "da": "nu for Tiden",
+      "da": "nu for tiden",
       "nl": "tegenwoordig",
       "de": "gegenwärtig",
       "af": "tans",

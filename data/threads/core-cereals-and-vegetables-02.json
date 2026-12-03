@@ -6,7 +6,7 @@
     "forms": {
       "en": "cucumber",
       "sv": "gurka",
-      "da": "Agurk",
+      "da": "agurk",
       "nl": "komkommer",
       "de": "Gurke",
       "af": "komkommer",
@@ -47,7 +47,7 @@
     "forms": {
       "en": "bean",
       "sv": "böna",
-      "da": "Bønne",
+      "da": "bønne",
       "nl": "boon",
       "de": "Bohne",
       "af": "boontjie",
@@ -97,7 +97,7 @@
     "forms": {
       "en": "oats",
       "sv": "havre",
-      "da": "Havre",
+      "da": "havre",
       "nl": "haver",
       "de": "Hafer",
       "af": "hawer",
@@ -120,7 +120,7 @@
     "forms": {
       "en": "spinach",
       "sv": "spenat",
-      "da": "Spinat",
+      "da": "spinat",
       "nl": "spinazie",
       "de": "Spinat",
       "af": "spinasie",
@@ -148,7 +148,7 @@
     "forms": {
       "en": "rye",
       "sv": "råg",
-      "da": "Rug",
+      "da": "rug",
       "nl": "rogge",
       "de": "Roggen",
       "af": "rog",
@@ -171,7 +171,7 @@
     "forms": {
       "en": "carrot",
       "sv": "morot",
-      "da": "Gulerod",
+      "da": "gulerod",
       "nl": "peen",
       "de": "Karotte",
       "af": "wortel",
@@ -200,7 +200,7 @@
     "forms": {
       "en": "asparagus",
       "sv": "sparris",
-      "da": "Asparges",
+      "da": "asparges",
       "nl": "asperge",
       "de": "Spargel",
       "af": "aspersie",
@@ -223,7 +223,7 @@
     "forms": {
       "en": "cauliflower",
       "sv": "blomkål",
-      "da": "Blomkål",
+      "da": "blomkål",
       "nl": "bloemkool",
       "de": "Blumenkohl",
       "af": "blomkool",
@@ -246,7 +246,7 @@
     "forms": {
       "en": "parsley",
       "sv": "persilja",
-      "da": "Persille",
+      "da": "persille",
       "nl": "peterselie",
       "de": "Petersilie",
       "af": "pietersielie",

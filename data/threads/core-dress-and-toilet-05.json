@@ -6,7 +6,7 @@
     "forms": {
       "en": "glove",
       "sv": "handske",
-      "da": "Handske",
+      "da": "handske",
       "nl": "handschoen",
       "de": "Handschuh",
       "af": "handskoen",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "sock",
       "sv": "strumpa",
-      "da": "Sok",
+      "da": "sok",
       "nl": "sok",
       "de": "Socke",
       "af": "sokkie",
@@ -74,7 +74,7 @@
     "forms": {
       "en": "cigar",
       "sv": "cigarr",
-      "da": "Cigar",
+      "da": "cigar",
       "nl": "sigaar",
       "de": "Zigarre",
       "af": "sigaar",
@@ -112,7 +112,7 @@
     "forms": {
       "en": "knickers",
       "sv": "trosor",
-      "da": "Trusser",
+      "da": "trusser",
       "nl": "slipje",
       "de": "Schlüpfer",
       "af": "broekie",
@@ -135,7 +135,7 @@
     "forms": {
       "en": "cotton wool",
       "sv": "bomull",
-      "da": "Vat",
+      "da": "vat",
       "nl": "watten",
       "de": "Watte",
       "af": "watte",
@@ -158,7 +158,7 @@
     "forms": {
       "en": "toothpaste",
       "sv": "tandpasta",
-      "da": "Tandpasta",
+      "da": "tandpasta",
       "nl": "tandpasta",
       "de": "Zahnpasta",
       "af": "tandepasta",
@@ -210,7 +210,7 @@
     "forms": {
       "en": "pin",
       "sv": "knappnål",
-      "da": "Knappenål",
+      "da": "knappenål",
       "nl": "speld",
       "de": "Stecknadel",
       "af": "speld",
@@ -233,7 +233,7 @@
     "forms": {
       "en": "stocking",
       "sv": "strumpa",
-      "da": "Strømpe",
+      "da": "strømpe",
       "nl": "kous",
       "de": "Strumpf",
       "af": "kous",

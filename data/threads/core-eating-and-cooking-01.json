@@ -6,7 +6,7 @@
     "forms": {
       "en": "glass (2)",
       "sv": "glas",
-      "da": "Glas",
+      "da": "glas",
       "nl": "glas",
       "de": "Glas",
       "af": "glas",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "cup",
       "sv": "kopp",
-      "da": "Kop",
+      "da": "kop",
       "nl": "kopje",
       "de": "Tasse",
       "af": "koppie",
@@ -72,7 +72,7 @@
     "forms": {
       "en": "bottle",
       "sv": "flaska",
-      "da": "Flaske",
+      "da": "flaske",
       "nl": "fles",
       "de": "Flasche",
       "af": "bottel",
@@ -112,7 +112,7 @@
     "forms": {
       "en": "knife",
       "sv": "kniv",
-      "da": "Kniv",
+      "da": "kniv",
       "nl": "mes",
       "de": "Messer",
       "af": "mes",
@@ -154,7 +154,7 @@
     "forms": {
       "en": "plate",
       "sv": "tallrik",
-      "da": "Tallerken",
+      "da": "tallerken",
       "nl": "bord",
       "de": "Teller",
       "af": "bord",
@@ -177,7 +177,7 @@
     "forms": {
       "en": "spoon",
       "sv": "sked",
-      "da": "Ske",
+      "da": "ske",
       "nl": "lepel",
       "de": "Löffel",
       "af": "lepel",
@@ -200,7 +200,7 @@
     "forms": {
       "en": "basin",
       "sv": "skål",
-      "da": "Kumme",
+      "da": "kumme",
       "nl": "bekken",
       "de": "Becken",
       "af": "wasbak",
@@ -223,7 +223,7 @@
     "forms": {
       "en": "dish",
       "sv": "fat",
-      "da": "Fad",
+      "da": "fad",
       "nl": "schotel",
       "de": "Schüssel",
       "af": "skottel",
@@ -251,7 +251,7 @@
     "forms": {
       "en": "lid",
       "sv": "lock",
-      "da": "Låg",
+      "da": "låg",
       "nl": "deksel",
       "de": "Deckel",
       "af": "deksel",
@@ -274,7 +274,7 @@
     "forms": {
       "en": "fork",
       "sv": "gaffel",
-      "da": "Gaffel",
+      "da": "gaffel",
       "nl": "vork",
       "de": "Gabel",
       "af": "vurk",
@@ -305,7 +305,7 @@
     "forms": {
       "en": "kettle",
       "sv": "kittel",
-      "da": "Kedel",
+      "da": "kedel",
       "nl": "ketel",
       "de": "Kessel",
       "af": "ketel",

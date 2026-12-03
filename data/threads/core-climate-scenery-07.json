@@ -6,7 +6,7 @@
     "forms": {
       "en": "pond",
       "sv": "damm",
-      "da": "Dam",
+      "da": "dam",
       "nl": "vijver",
       "de": "Teich",
       "af": "dam",
@@ -29,7 +29,7 @@
     "forms": {
       "en": "hay",
       "sv": "hö",
-      "da": "Hø",
+      "da": "hø",
       "nl": "hooi",
       "de": "Heu",
       "af": "hooi",
@@ -57,7 +57,7 @@
     "forms": {
       "en": "salt water",
       "sv": "saltvatten",
-      "da": "Saltvand",
+      "da": "saltvand",
       "nl": "zout water",
       "de": "Salzwasser",
       "af": "soutwater",
@@ -89,7 +89,7 @@
     "forms": {
       "en": "thunder",
       "sv": "åska",
-      "da": "Torden",
+      "da": "torden",
       "nl": "donder",
       "de": "Donner",
       "af": "donder",
@@ -134,7 +134,7 @@
     "forms": {
       "en": "high tide",
       "sv": "flod",
-      "da": "Flod",
+      "da": "flod",
       "nl": "vloed",
       "de": "Flut",
       "af": "vloed",
@@ -157,7 +157,7 @@
     "forms": {
       "en": "fresh water",
       "sv": "sötvatten",
-      "da": "Ferskvand",
+      "da": "ferskvand",
       "nl": "zoet water",
       "de": "Süßwasser",
       "af": "varswater",
@@ -194,7 +194,7 @@
     "forms": {
       "en": "waterfall",
       "sv": "vattenfall",
-      "da": "Vandfald",
+      "da": "vandfald",
       "nl": "waterval",
       "de": "Wasserfall",
       "af": "waterval",
@@ -228,7 +228,7 @@
     "forms": {
       "en": "meadow",
       "sv": "äng",
-      "da": "Eng",
+      "da": "eng",
       "nl": "weide",
       "de": "Wiese",
       "af": "weiland",

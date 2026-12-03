@@ -6,7 +6,7 @@
     "forms": {
       "en": "hearing",
       "sv": "hörsel",
-      "da": "Hørelse",
+      "da": "hørelse",
       "nl": "gehoor",
       "de": "Gehör",
       "af": "gehoor",
@@ -44,7 +44,7 @@
     "forms": {
       "en": "juice",
       "sv": "saft",
-      "da": "Saft",
+      "da": "saft",
       "nl": "sap",
       "de": "Saft",
       "af": "sap",
@@ -72,7 +72,7 @@
     "forms": {
       "en": "smell",
       "sv": "lukt",
-      "da": "Lugt",
+      "da": "lugt",
       "nl": "reuk",
       "de": "Geruch",
       "af": "reuk",
@@ -95,7 +95,7 @@
     "forms": {
       "en": "tendency",
       "sv": "tendens",
-      "da": "Tendens",
+      "da": "tendens",
       "nl": "neiging",
       "de": "Neigung",
       "af": "neiging",
@@ -118,7 +118,7 @@
     "forms": {
       "en": "greeting",
       "sv": "hälsning",
-      "da": "Hilsen",
+      "da": "hilsen",
       "nl": "groet",
       "de": "Gruß",
       "af": "groet",
@@ -152,7 +152,7 @@
     "forms": {
       "en": "observation",
       "sv": "iakttagelse",
-      "da": "Iagttagelse",
+      "da": "iagttagelse",
       "nl": "opmerking",
       "de": "Beobachtung",
       "af": "waarneming",
@@ -180,7 +180,7 @@
     "forms": {
       "en": "effort",
       "sv": "ansträngning",
-      "da": "Anstrengelse",
+      "da": "anstrengelse",
       "nl": "inspanning",
       "de": "Anstrengung",
       "af": "inspanning",
@@ -208,7 +208,7 @@
     "forms": {
       "en": "rumor",
       "sv": "rykte",
-      "da": "Rygte",
+      "da": "rygte",
       "nl": "gerucht",
       "de": "Gerücht",
       "af": "gerug",
