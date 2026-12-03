@@ -1,5 +1,6 @@
 import { signal, type Signal } from '@preact/signals';
-import type { LangCode } from '../contracts/content';
+import type { Gender, LangCode } from '../contracts/content';
+import { cleanGenderColours, type GenderColours } from '../lang/genderColours';
 import { LANGUAGES } from '../lang/languages';
 import { getSetting, setSetting } from '../storage';
 
@@ -91,6 +92,8 @@ const loomThread = new Setting<string | null>('loomThread', null, (raw) =>
   typeof raw === 'string' && raw !== '' ? raw : null,
 );
 
+const genderColourSetting = new Setting<GenderColours>('genderColours', {}, cleanGenderColours);
+
 /** Sound is off until the learner turns it on (design direction). */
 export const soundOn = sound.value;
 
@@ -102,14 +105,16 @@ export const settingsLoaded = signal(false);
 
 export async function loadSettings(): Promise<void> {
   try {
-    const [s, l, t] = await Promise.all([
+    const [s, l, t, g] = await Promise.all([
       getSetting<unknown>('soundOn', null),
       getSetting<unknown>('activeLangs', null),
       getSetting<unknown>('loomThread', null),
+      getSetting<unknown>('genderColours', null),
     ]);
     sound.loaded(s);
     languages.loaded(l);
     loomThread.loaded(t);
+    genderColourSetting.loaded(g);
   } finally {
     settingsLoaded.value = true;
   }
@@ -141,7 +146,23 @@ export function setLoomThread(id: string): Promise<boolean> {
   return loomThread.change(() => id);
 }
 
+/** The gender colours the learner chose; a gender left out keeps its default (see genderInks). */
+export const genderColours = genderColourSetting.value;
+
+/** Choose a `#rrggbb` colour for one gender and persist it. Returns false if the colour is malformed or saving failed. */
+export function setGenderColour(gender: Gender, colour: string): Promise<boolean> {
+  const clean = cleanGenderColours({ [gender]: colour });
+  if (!clean?.[gender]) return Promise.resolve(false);
+  return genderColourSetting.change((current) => ({ ...current, ...clean }));
+}
+
+/** Put every gender back to its tuned default colour. Returns false if saving failed. */
+export function resetGenderColours(): Promise<boolean> {
+  return genderColourSetting.change(() => ({}));
+}
+
 export function resetSettingsForTests(): void {
+  genderColourSetting.reset();
   sound.reset();
   languages.reset();
   loomThread.reset();

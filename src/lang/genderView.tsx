@@ -1,7 +1,8 @@
 import './gender.css';
 import { useEffect } from 'preact/hooks';
 import type { Gender, LangCode, Thread } from '../contracts/content';
-import { GENDER_INFO, GENDER_LANGS, genderOf, WASH } from './genderColours';
+import { genderColours } from '../settings/store';
+import { GENDER_INFO, GENDER_LANGS, genderInks, WASH } from './genderColours';
 import { genderTint, loadGenderTint } from './genderTint';
 
 /** What a word's element needs to show its gender: spread `attrs` on it and render `mark` beside it. */
@@ -22,16 +23,27 @@ export function useGenderTintLoaded(): void {
   useEffect(() => void loadGenderTint(), []);
 }
 
+/** The custom properties gender.css reads to tint an element, in the learner's colours. */
+export function genderStyle(gender: Gender): Record<string, string> {
+  const { light, dark } = genderInks(gender, genderColours.value);
+  return { '--g-light': light, '--g-dark': dark, '--g-wash': `${WASH * 100}%` };
+}
+
 /** `useGenderTile` without the hook, for tiles rendered in a list. Call `useGenderTintLoaded` once in the screen. */
 export function genderTile(thread: Thread, lang: LangCode, idBase: string): GenderTile {
-  const g = genderOf(thread, lang);
-  if (!g) return NONE;
+  return genderTileFor(lang, thread.gender?.[lang], idBase);
+}
+
+/** A tile for a word whose gender is known directly (Drift data), rather than through a thread. */
+export function genderTileFor(lang: LangCode, gender: Gender | undefined, idBase: string): GenderTile {
+  if (gender === undefined || GENDER_LANGS[lang] === undefined) return NONE;
+  const g = { gender, ...GENDER_INFO[gender] };
   const id = `gender-${idBase}`;
   const tinted = genderTint.value;
   return {
     attrs: {
       'aria-describedby': id,
-      ...(tinted ? { class: 'gendered', style: { '--g-light': g.light, '--g-dark': g.dark, '--g-wash': `${WASH * 100}%` } } : {}),
+      ...(tinted ? { class: 'gendered', style: genderStyle(gender) } : {}),
     },
     mark: (
       <span class="gender-mark" data-gender={g.gender}>
@@ -73,10 +85,7 @@ export function GenderLegend({ langs }: { langs: LangCode[] }) {
   return (
     <p class="gender-legend muted">
       {genders.map((g) => (
-        <span
-          class={`gender-key${tinted ? ' gendered' : ''}`}
-          style={{ '--g-light': GENDER_INFO[g].light, '--g-dark': GENDER_INFO[g].dark, '--g-wash': `${WASH * 100}%` }}
-        >
+        <span class={`gender-key${tinted ? ' gendered' : ''}`} data-gender={g} style={genderStyle(g)}>
           <b aria-hidden="true">{GENDER_INFO[g].mark}</b> {GENDER_INFO[g].name}
         </span>
       ))}

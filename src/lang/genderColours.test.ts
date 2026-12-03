@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import type { Gender, LangCode, Thread } from '../contracts/content';
 import { contrastRatio, deltaE, simulate, VISION } from '../theme/colourBlind';
 import { PAPER, PIGMENTS, type ThemeName } from '../theme/pigments';
-import { GENDER_INFO, GENDER_LANGS, genderOf, mixOver } from './genderColours';
+import { cleanGenderColours, GENDER_INFO, GENDER_LANGS, genderInks, genderOf, mixOver } from './genderColours';
 
 const THEMES: ThemeName[] = ['light', 'dark'];
 const GENDERS = Object.keys(GENDER_INFO) as Gender[];
@@ -98,5 +98,31 @@ describe('mixOver', () => {
   it('is the base at 0 and the ink at 1', () => {
     expect(mixOver('#ff0000', '#000000', 0)).toBe('#000000');
     expect(mixOver('#ff0000', '#000000', 1)).toBe('#ff0000');
+  });
+});
+
+describe('genderInks: the learner\'s own colours', () => {
+  it('gives the tuned defaults when the learner has chosen nothing', () => {
+    expect(genderInks('m', {})).toEqual({ light: GENDER_INFO.m.light, dark: GENDER_INFO.m.dark });
+  });
+
+  it('uses a chosen colour in both themes, and leaves the other genders alone', () => {
+    const own = { f: '#123456' };
+    expect(genderInks('f', own)).toEqual({ light: '#123456', dark: '#123456' });
+    expect(genderInks('n', own)).toEqual({ light: GENDER_INFO.n.light, dark: GENDER_INFO.n.dark });
+  });
+});
+
+describe('cleanGenderColours: stored colours are untrusted', () => {
+  it('keeps well-formed #rrggbb colours for known genders, lower-cased', () => {
+    expect(cleanGenderColours({ m: '#AABBCC', c: '#00ff00' })).toEqual({ m: '#aabbcc', c: '#00ff00' });
+  });
+
+  it('drops unknown genders and anything that is not a #rrggbb colour', () => {
+    expect(cleanGenderColours({ m: 'red', f: '#abc', n: 7, x: '#000000', pl: '#0000001' })).toEqual({});
+  });
+
+  it('refuses something that is not an object at all', () => {
+    for (const raw of [null, 'm', ['#000000'], 3]) expect(cleanGenderColours(raw)).toBeNull();
   });
 });

@@ -56,6 +56,27 @@ export function genderOf(thread: Thread, lang: LangCode): (GenderInfo & { gender
   return gender === undefined ? null : { gender, ...GENDER_INFO[gender] };
 }
 
+/** Colours the learner chose in Settings, by gender; a gender left out keeps its tuned default. */
+export type GenderColours = Partial<Record<Gender, string>>;
+
+const HEX = /^#[0-9a-f]{6}$/i;
+
+/** The inks a gender is drawn in: the learner's own colour in both themes if they chose one, else the defaults. */
+export function genderInks(gender: Gender, own: GenderColours): { light: string; dark: string } {
+  const chosen = own[gender];
+  return chosen ? { light: chosen, dark: chosen } : { light: GENDER_INFO[gender].light, dark: GENDER_INFO[gender].dark };
+}
+
+/** A stored GenderColours with the unusable entries dropped; null when it is not an object at all. */
+export function cleanGenderColours(raw: unknown): GenderColours | null {
+  if (typeof raw !== 'object' || raw === null || Array.isArray(raw)) return null;
+  const out: GenderColours = {};
+  for (const [key, value] of Object.entries(raw)) {
+    if (key in GENDER_INFO && typeof value === 'string' && HEX.test(value)) out[key as Gender] = value.toLowerCase();
+  }
+  return out;
+}
+
 /** How much of the gender ink a tinted tile's background takes. */
 export const WASH = 0.22;
 

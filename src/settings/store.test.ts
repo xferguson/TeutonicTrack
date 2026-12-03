@@ -3,6 +3,9 @@ import * as storage from '../storage';
 import { closeDB, DB_NAME, getSetting } from '../storage';
 import {
   activeLangs,
+  genderColours,
+  resetGenderColours,
+  setGenderColour,
   loadSettings,
   loomThreadId,
   resetSettingsForTests,
@@ -159,6 +162,52 @@ describe('settings store: Loom position', () => {
     await storage.setSetting('loomThread', 7);
     await loadSettings();
     expect(loomThreadId.value).toBeNull();
+  });
+});
+
+describe('settings store: gender colours', () => {
+  it('starts with no colours of the learner\'s own', async () => {
+    await loadSettings();
+    expect(genderColours.value).toEqual({});
+  });
+
+  it('persists a chosen colour, and a reload reads it back', async () => {
+    await loadSettings();
+    expect(await setGenderColour('m', '#123456')).toBe(true);
+    expect(genderColours.value).toEqual({ m: '#123456' });
+    expect(await getSetting('genderColours', null)).toEqual({ m: '#123456' });
+    resetSettingsForTests();
+    await loadSettings();
+    expect(genderColours.value).toEqual({ m: '#123456' });
+  });
+
+  it('refuses a colour that is not #rrggbb, changing nothing', async () => {
+    await loadSettings();
+    expect(await setGenderColour('m', 'blue')).toBe(false);
+    expect(genderColours.value).toEqual({});
+  });
+
+  it('puts every gender back to its default', async () => {
+    await loadSettings();
+    await setGenderColour('m', '#123456');
+    await setGenderColour('f', '#654321');
+    expect(await resetGenderColours()).toBe(true);
+    expect(genderColours.value).toEqual({});
+    expect(await getSetting('genderColours', null)).toEqual({});
+  });
+
+  it('ignores the unusable parts of a stored value', async () => {
+    await storage.setSetting('genderColours', { m: '#123456', f: 'pink' });
+    await loadSettings();
+    expect(genderColours.value).toEqual({ m: '#123456' });
+  });
+
+  it('keeps the shown colour when saving fails, and says so', async () => {
+    await loadSettings();
+    vi.spyOn(storage, 'setSetting').mockRejectedValueOnce(new Error('blocked'));
+    vi.spyOn(console, 'error').mockImplementation(() => {});
+    expect(await setGenderColour('n', '#abcdef')).toBe(false);
+    expect(genderColours.value).toEqual({});
   });
 });
 
